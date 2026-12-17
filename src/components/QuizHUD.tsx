@@ -1,12 +1,12 @@
 import React from 'react';
 import {
+  ArrowLeft,
   Cloud,
   Compass,
   Download,
   Eye,
   EyeOff,
   HelpCircle,
-  LayoutGrid,
   RotateCcw,
   Volume2,
   VolumeX,
@@ -92,19 +92,33 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
   return (
     <header className="pointer-events-none fixed inset-x-0 top-0 z-30 flex flex-col items-center gap-2 p-3 sm:p-4">
       {/* Barra superior */}
-      <div className="pointer-events-auto flex w-full max-w-4xl items-center justify-between gap-2 rounded-2xl border border-white/15 bg-slate-950/80 px-3 py-2 shadow-xl backdrop-blur-md">
+      <div className="pointer-events-auto flex w-full max-w-4xl items-center justify-between gap-2 rounded-2xl border border-white/15 bg-slate-950/85 px-2.5 py-2 shadow-xl backdrop-blur-md sm:px-3">
         <div className="flex min-w-0 items-center gap-2">
+          {/* Botón claro para salir del mapa y volver al menú */}
           <button
             onClick={onOpenCatalog}
-            className="flex items-center gap-2 rounded-xl bg-sky-500/20 px-3 py-1.5 text-xs font-bold text-sky-200 border border-sky-400/40 transition hover:bg-sky-500/30 active:scale-95"
+            aria-label="Salir al menú de quizzes"
+            className="flex shrink-0 items-center gap-1.5 rounded-xl border border-rose-400/40 bg-rose-500/20 px-3 py-1.5 text-xs font-bold text-rose-100 transition hover:bg-rose-500/35 active:scale-95"
           >
-            <LayoutGrid className="h-4 w-4 text-sky-300" />
-            <span className="max-w-[130px] truncate sm:max-w-[200px]">{regionName}</span>
+            <ArrowLeft className="h-4 w-4 text-rose-300" />
+            <span>Salir</span>
           </button>
 
-          <span className="hidden rounded-lg bg-white/10 px-2 py-1 text-[11px] font-semibold text-slate-200 sm:inline-block">
-            {modeBadgeLabel}
-          </span>
+          <button
+            onClick={onOpenCatalog}
+            className="hidden min-w-0 items-center gap-1.5 rounded-xl border border-sky-400/30 bg-sky-500/15 px-2.5 py-1.5 text-xs font-semibold text-sky-200 transition hover:bg-sky-500/25 sm:flex"
+          >
+            <span className="max-w-[160px] truncate">{regionName}</span>
+            <span className="rounded-md bg-white/10 px-1.5 py-0.5 text-[10px] font-bold text-slate-200">
+              {modeBadgeLabel}
+            </span>
+          </button>
+
+          {mode === 'explore' && (
+            <span className="truncate text-xs font-bold text-sky-200 sm:hidden">
+              {regionName}
+            </span>
+          )}
         </div>
 
         {/* Estadísticas en vivo (solo en modo quiz) */}
@@ -121,9 +135,9 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
             <div className="font-mono text-amber-200">{formatDuration(elapsedMs)}</div>
           </div>
         ) : (
-          <div className="hidden items-center gap-1.5 text-xs font-medium text-sky-200/80 sm:flex">
+          <div className="hidden items-center gap-1.5 text-xs font-medium text-sky-200/80 md:flex">
             <Compass className="h-3.5 w-3.5 text-sky-400" />
-            <span>Toca cualquier país del globo para ver sus datos</span>
+            <span>Toca cualquier territorio del globo para ver sus datos</span>
           </div>
         )}
 
@@ -136,7 +150,7 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
               className="flex h-8 items-center gap-1 rounded-xl border border-emerald-400/40 bg-emerald-500/20 px-2.5 text-[11px] font-bold text-emerald-200 transition hover:bg-emerald-500/30 active:scale-95"
             >
               <Download className="h-3.5 w-3.5" />
-              <span className="hidden xs:inline sm:inline">Instalar</span>
+              <span className="hidden sm:inline">Instalar</span>
             </button>
           )}
           {mode !== 'explore' && (
@@ -189,8 +203,8 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
                 </span>
               )}
               <div className="min-w-0">
-                <div className="text-[10px] font-bold uppercase tracking-wider text-sky-400">
-                  {promptVerb}
+                <div className="truncate text-[10px] font-bold uppercase tracking-wider text-sky-400">
+                  {promptVerb} · {regionName}
                 </div>
                 <div className="truncate text-base font-extrabold text-white sm:text-lg">
                   {targetTitle}
@@ -204,7 +218,6 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
             </div>
 
             <div className="flex shrink-0 items-center gap-2">
-              {/* Indicador de intentos restantes (3 puntos) */}
               <div className="flex items-center gap-1" title="Intentos fallidos en este objetivo">
                 {[0, 1, 2].map((idx) => (
                   <span
@@ -225,7 +238,6 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
             </div>
           </div>
 
-          {/* Barra de progreso */}
           <div className="mt-2 h-1 w-full overflow-hidden rounded-full bg-white/10">
             <div
               className="h-full rounded-full bg-gradient-to-r from-sky-400 to-emerald-400 transition-all duration-300"

@@ -80,6 +80,21 @@ export function App() {
     return () => window.removeEventListener('beforeinstallprompt', handler);
   }, []);
 
+  // Botón atrás del móvil / navegador vuelve al menú en lugar de cerrar la app
+  useEffect(() => {
+    if (!catalogOpen && window.history.state?.view !== 'map') {
+      window.history.pushState({ view: 'map' }, '');
+    }
+  }, [catalogOpen]);
+
+  useEffect(() => {
+    const onPopState = () => {
+      setCatalogOpen(true);
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
   const handleInstallApp = useCallback(async () => {
     if (!installPrompt) return;
     await installPrompt.prompt();
