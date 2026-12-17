@@ -1,0 +1,211 @@
+import React from 'react';
+import {
+  Cloud,
+  Compass,
+  Eye,
+  EyeOff,
+  HelpCircle,
+  LayoutGrid,
+  RotateCcw,
+  Volume2,
+  VolumeX,
+} from 'lucide-react';
+import { formatDuration, iso2ToFlag } from '../lib/geoUtils';
+import { QuizMode } from '../types/geo';
+
+interface QuizHUDProps {
+  regionName: string;
+  mode: QuizMode;
+  targetTitle: string | null;
+  targetSubtitle: string | null;
+  targetIso2: string | null;
+  completedCount: number;
+  totalCount: number;
+  accuracyPercent: number;
+  elapsedMs: number;
+  attemptsOnCurrent: number;
+  soundEnabled: boolean;
+  showHintInfo: boolean;
+  isSupabaseConnected: boolean;
+  onToggleSound: () => void;
+  onToggleHintInfo: () => void;
+  onOpenCatalog: () => void;
+  onRestart: () => void;
+  onRevealHint: () => void;
+  onOpenCloud: () => void;
+}
+
+export const QuizHUD: React.FC<QuizHUDProps> = ({
+  regionName,
+  mode,
+  targetTitle,
+  targetSubtitle,
+  targetIso2,
+  completedCount,
+  totalCount,
+  accuracyPercent,
+  elapsedMs,
+  attemptsOnCurrent,
+  soundEnabled,
+  showHintInfo,
+  isSupabaseConnected,
+  onToggleSound,
+  onToggleHintInfo,
+  onOpenCatalog,
+  onRestart,
+  onRevealHint,
+  onOpenCloud,
+}) => {
+  const progressPct = totalCount > 0 ? Math.round((completedCount / totalCount) * 100) : 0;
+
+  const modeBadgeLabel =
+    mode === 'countries'
+      ? 'Países'
+      : mode === 'capitals'
+      ? 'Capitales'
+      : mode === 'cities'
+      ? 'Ciudades'
+      : 'Atlas 3D';
+
+  return (
+    <header className="pointer-events-none fixed inset-x-0 top-0 z-30 flex flex-col items-center gap-2 p-3 sm:p-4">
+      {/* Barra superior */}
+      <div className="pointer-events-auto flex w-full max-w-4xl items-center justify-between gap-2 rounded-2xl border border-white/15 bg-slate-950/80 px-3 py-2 shadow-xl backdrop-blur-md">
+        <div className="flex min-w-0 items-center gap-2">
+          <button
+            onClick={onOpenCatalog}
+            className="flex items-center gap-2 rounded-xl bg-sky-500/20 px-3 py-1.5 text-xs font-bold text-sky-200 border border-sky-400/40 transition hover:bg-sky-500/30 active:scale-95"
+          >
+            <LayoutGrid className="h-4 w-4 text-sky-300" />
+            <span className="max-w-[130px] truncate sm:max-w-[200px]">{regionName}</span>
+          </button>
+
+          <span className="hidden rounded-lg bg-white/10 px-2 py-1 text-[11px] font-semibold text-slate-200 sm:inline-block">
+            {modeBadgeLabel}
+          </span>
+        </div>
+
+        {/* Estadísticas en vivo (solo en modo quiz) */}
+        {mode !== 'explore' ? (
+          <div className="flex items-center gap-2.5 text-xs font-semibold sm:gap-4">
+            <div className="flex items-center gap-1 text-slate-200">
+              <span className="text-sky-400">{completedCount}</span>
+              <span className="text-slate-500">/</span>
+              <span>{totalCount}</span>
+            </div>
+            <div className="hidden items-center gap-1 text-emerald-300 sm:flex">
+              <span>{accuracyPercent}%</span>
+            </div>
+            <div className="font-mono text-amber-200">{formatDuration(elapsedMs)}</div>
+          </div>
+        ) : (
+          <div className="hidden items-center gap-1.5 text-xs font-medium text-sky-200/80 sm:flex">
+            <Compass className="h-3.5 w-3.5 text-sky-400" />
+            <span>Toca cualquier país del globo para ver sus datos</span>
+          </div>
+        )}
+
+        {/* Acciones rápidas */}
+        <div className="flex items-center gap-1">
+          {mode !== 'explore' && (
+            <>
+              <button
+                onClick={onToggleHintInfo}
+                title={showHintInfo ? 'Ocultar pistas (bandera/país)' : 'Mostrar pistas (bandera/país)'}
+                className="flex h-8 w-8 items-center justify-center rounded-xl bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
+              >
+                {showHintInfo ? <Eye className="h-4 w-4" /> : <EyeOff className="h-4 w-4" />}
+              </button>
+              <button
+                onClick={onRestart}
+                title="Reiniciar quiz"
+                className="flex h-8 w-8 items-center justify-center rounded-xl bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
+              >
+                <RotateCcw className="h-4 w-4" />
+              </button>
+            </>
+          )}
+          <button
+            onClick={onToggleSound}
+            title={soundEnabled ? 'Silenciar sonidos' : 'Activar sonidos'}
+            className="flex h-8 w-8 items-center justify-center rounded-xl bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
+          >
+            {soundEnabled ? <Volume2 className="h-4 w-4" /> : <VolumeX className="h-4 w-4" />}
+          </button>
+          <button
+            onClick={onOpenCloud}
+            title="Guardado local y conexión Supabase"
+            className={`flex h-8 w-8 items-center justify-center rounded-xl transition ${
+              isSupabaseConnected
+                ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-400/30'
+                : 'bg-white/5 text-slate-300 hover:bg-white/15 hover:text-white'
+            }`}
+          >
+            <Cloud className="h-4 w-4" />
+          </button>
+        </div>
+      </div>
+
+      {/* Tarjeta de pregunta activa (estilo Seterra flotante sobre el globo) */}
+      {mode !== 'explore' && targetTitle && (
+        <div className="pointer-events-auto relative flex w-full max-w-md flex-col overflow-hidden rounded-2xl border border-sky-400/35 bg-slate-950/88 px-4 py-2.5 shadow-2xl backdrop-blur-md">
+          <div className="flex items-center justify-between gap-3">
+            <div className="flex min-w-0 items-center gap-2.5">
+              {showHintInfo && targetIso2 && (
+                <span className="text-2xl leading-none select-none" aria-hidden="true">
+                  {iso2ToFlag(targetIso2)}
+                </span>
+              )}
+              <div className="min-w-0">
+                <div className="text-[10px] font-bold uppercase tracking-wider text-sky-400">
+                  {mode === 'countries'
+                    ? 'Encuentra el país'
+                    : mode === 'capitals'
+                    ? 'Encuentra la capital'
+                    : 'Encuentra la ciudad'}
+                </div>
+                <div className="truncate text-base font-extrabold text-white sm:text-lg">
+                  {targetTitle}
+                </div>
+                {showHintInfo && targetSubtitle && (
+                  <div className="truncate text-[11px] font-medium text-slate-400">
+                    {targetSubtitle}
+                  </div>
+                )}
+              </div>
+            </div>
+
+            <div className="flex shrink-0 items-center gap-2">
+              {/* Indicador de intentos restantes (3 puntos) */}
+              <div className="flex items-center gap-1" title="Intentos fallidos en este objetivo">
+                {[0, 1, 2].map((idx) => (
+                  <span
+                    key={idx}
+                    className={`h-2 w-2 rounded-full transition ${
+                      idx < attemptsOnCurrent ? 'bg-red-500' : 'bg-white/20'
+                    }`}
+                  />
+                ))}
+              </div>
+              <button
+                onClick={onRevealHint}
+                title="Mostrar ubicación (pista)"
+                className="flex h-8 w-8 items-center justify-center rounded-xl border border-amber-400/30 bg-amber-500/15 text-amber-300 transition hover:bg-amber-500/25 active:scale-95"
+              >
+                <HelpCircle className="h-4 w-4" />
+              </button>
+            </div>
+          </div>
+
+          {/* Barra de progreso */}
+          <div className="mt-2 h-1 w-full overflow-hidden rounded-full bg-white/10">
+            <div
+              className="h-full rounded-full bg-gradient-to-r from-sky-400 to-emerald-400 transition-all duration-300"
+              style={{ width: `${progressPct}%` }}
+            />
+          </div>
+        </div>
+      )}
+    </header>
+  );
+};
