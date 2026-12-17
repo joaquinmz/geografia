@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import maplibregl from 'maplibre-gl';
+import * as maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { Compass, Globe, Map as MapIcon, Plus, Minus } from 'lucide-react';
 import {
@@ -120,10 +120,16 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
           countries: {
             type: 'geojson',
             data: countriesGeoJSON,
+            tolerance: 0.1,
+            buffer: 128,
+            maxzoom: 12,
           },
           subdivisions: {
             type: 'geojson',
             data: EMPTY_GEOJSON,
+            tolerance: 0.08,
+            buffer: 128,
+            maxzoom: 12,
           },
           pins: {
             type: 'geojson',
@@ -167,7 +173,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
             source: 'countries',
             paint: {
               'fill-color': ['get', 'atlasColor'],
-              'fill-opacity': 0.92,
+              'fill-opacity': 1,
             },
           },
           {
@@ -196,7 +202,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
             source: 'subdivisions',
             paint: {
               'fill-color': ['get', 'atlasColor'],
-              'fill-opacity': 0.96,
+              'fill-opacity': 1,
             },
           },
           {
@@ -435,7 +441,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
     // 1. Capa de países base
     if (isSpainScope) {
       map.setPaintProperty('countries-fill', 'fill-color', '#1f364b');
-      map.setPaintProperty('countries-fill', 'fill-opacity', 0.92);
+      map.setPaintProperty('countries-fill', 'fill-opacity', 1);
       map.setPaintProperty('countries-border', 'line-color', '#0a2238');
     } else if (mode === 'explore') {
       const selectedId = selectedExploreCountry?.id;
@@ -476,12 +482,12 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
       map.setPaintProperty('countries-fill', 'fill-opacity', [
         'case',
         ['==', ['get', 'isSovereign'], true],
-        0.92,
-        0.35,
+        1,
+        0.55,
       ]);
     } else {
       const activeSet = new Set(activeCountryIds);
-      const matchArgs: (string | string[])[] = [];
+      const matchArgs: string[] = [];
 
       for (const cid of activeSet) {
         if (wrongFlashId && cid === wrongFlashId) {
@@ -506,12 +512,12 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
           ['get', 'countryId'],
           ...matchArgs,
           '#29465b',
-        ]);
+        ] as unknown as maplibregl.ExpressionSpecification);
       } else {
         map.setPaintProperty('countries-fill', 'fill-color', '#29465b');
       }
 
-      map.setPaintProperty('countries-fill', 'fill-opacity', 0.94);
+      map.setPaintProperty('countries-fill', 'fill-opacity', 1);
       map.setPaintProperty('countries-border', 'line-color', '#082035');
       map.setPaintProperty('countries-border', 'line-width', [
         'interpolate',
@@ -569,7 +575,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
     }
 
     const activeSubSet = new Set(activeSubdivisionIds);
-    const subMatchArgs: (string | string[])[] = [];
+    const subMatchArgs: string[] = [];
 
     for (const sid of activeSubSet) {
       if (wrongFlashId && sid === wrongFlashId) {
@@ -594,7 +600,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
         ['get', 'subdivisionId'],
         ...subMatchArgs,
         '#2e4d63',
-      ]);
+      ] as unknown as maplibregl.ExpressionSpecification);
     } else {
       map.setPaintProperty('subdivisions-fill', 'fill-color', '#2e4d63');
     }

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'geografia-pwa-v4';
+const CACHE_NAME = 'geografia-pwa-v5';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

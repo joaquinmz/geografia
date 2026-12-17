@@ -1,6 +1,6 @@
 import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
-import type { FeatureCollection, Feature, Geometry, LineString, Point } from 'geojson';
+import type { FeatureCollection, Feature, Geometry, LineString, Point, Position } from 'geojson';
 import worldAtlasRaw from 'world-atlas/countries-50m.json';
 import spainCCAARaw from 'es-atlas/es/autonomous_regions.json';
 import spainProvincesRaw from 'es-atlas/es/provinces.json';
@@ -48,6 +48,156 @@ export const EMPTY_GEOJSON: FeatureCollection<Geometry> = {
   features: [],
 };
 
+// ==================== SANEAMIENTO GEOMÉTRICO (RFC 7946 + ANTIMERIDIANO ±180°) ====================
+// Corrige dos causas clásicas de artefactos sobre el océano en MapLibre Globe:
+// 1) Polígonos que cruzan ±180° (Rusia, Fiyi) sin partir → generaban bandas cruzando el mar.
+// 2) Anillos con sentido horario invertido (world-atlas / es-atlas siguen convención D3 en vez de RFC 7946).
+
+type Pt = [number, number];
+
+function signedRingArea(ring: Pt[]): number {
+  let area = 0;
+  for (let i = 0; i < ring.length - 1; i++) {
+    area += ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1];
+  }
+  return area / 2;
+}
+
+function cleanAndWindRing(raw: Position[], isExterior: boolean): Pt[] | null {
+  if (!raw || raw.length < 3) return null;
+  const pts: Pt[] = [];
+  for (let i = 0; i < raw.length; i++) {
+    const lng = Math.max(-179.999, Math.min(179.999, raw[i][0]));
+    const lat = Math.max(-84.5, Math.min(84.5, raw[i][1]));
+    const prev = pts[pts.length - 1];
+    if (!prev || Math.abs(lng - prev[0]) > 1e-7 || Math.abs(lat - prev[1]) > 1e-7) {
+      pts.push([lng, lat]);
+    }
+  }
+  if (pts.length < 3) return null;
+  const first = pts[0];
+  const last = pts[pts.length - 1];
+  if (Math.abs(first[0] - last[0]) > 1e-7 || Math.abs(first[1] - last[1]) > 1e-7) {
+    pts.push([first[0], first[1]]);
+  } else {
+    pts[pts.length - 1] = [first[0], first[1]];
+  }
+  if (pts.length < 4) return null;
+
+  const area = signedRingArea(pts);
+  if (Math.abs(area) < 1e-9) return null;
+
+  // RFC 7946: exterior = antihorario (area > 0), hueco interior = horario (area < 0)
+  if ((isExterior && area < 0) || (!isExterior && area > 0)) {
+    pts.reverse();
+  }
+  return pts;
+}
+
+function hasAntimeridianJump(ring: Position[]): boolean {
+  for (let i = 1; i < ring.length; i++) {
+    if (Math.abs(ring[i][0] - ring[i - 1][0]) > 180) {
+      return true;
+    }
+  }
+  return false;
+}
+
+function clipRingByMeridian180(unwrapped: Pt[], keepEast: boolean): Pt[] {
+  const out: Pt[] = [];
+  const inside = (p: Pt) => (keepEast ? p[0] <= 180 : p[0] >= 180);
+  const intersect = (a: Pt, b: Pt): Pt => {
+    const dx = b[0] - a[0];
+    const t = Math.abs(dx) < 1e-12 ? 0 : (180 - a[0]) / dx;
+    return [180, a[1] + (b[1] - a[1]) * t];
+  };
+
+  // Ignorar el último punto si cierra con el primero para recorrer aristas una vez
+  const len =
+    unwrapped.length > 1 &&
+    unwrapped[0][0] === unwrapped[unwrapped.length - 1][0] &&
+    unwrapped[0][1] === unwrapped[unwrapped.length - 1][1]
+      ? unwrapped.length - 1
+      : unwrapped.length;
+
+  for (let i = 0; i < len; i++) {
+    const a = unwrapped[i];
+    const b = unwrapped[(i + 1) % len];
+    const aIn = inside(a);
+    const bIn = inside(b);
+
+    if (aIn && bIn) {
+      out.push(b);
+    } else if (aIn && !bIn) {
+      out.push(intersect(a, b));
+    } else if (!aIn && bIn) {
+      out.push(intersect(a, b));
+      out.push(b);
+    }
+  }
+  return out;
+}
+
+function sanitizePolygon(poly: Position[][]): Pt[][][] {
+  if (!poly || poly.length === 0) return [];
+  const exterior = poly[0];
+  const holes = poly.slice(1);
+
+  if (!hasAntimeridianJump(exterior)) {
+    const cleanedExt = cleanAndWindRing(exterior, true);
+    if (!cleanedExt) return [];
+    const cleanedHoles = holes
+      .map((h) => cleanAndWindRing(h, false))
+      .filter((h): h is Pt[] => h !== null);
+    return [[cleanedExt, ...cleanedHoles]];
+  }
+
+  // Desenvolver coordenadas cruzando 180°: longitudes negativas pasan a [180, 360)
+  const unwrapped: Pt[] = exterior.map(([lng, lat]) => [lng < 0 ? lng + 360 : lng, lat]);
+
+  const eastRaw = clipRingByMeridian180(unwrapped, true);
+  const westRaw = clipRingByMeridian180(unwrapped, false).map<Pt>(([lng, lat]) => [
+    lng - 360,
+    lat,
+  ]);
+
+  const eastRing = cleanAndWindRing(eastRaw, true);
+  const westRing = cleanAndWindRing(westRaw, true);
+
+  const eastHoles: Pt[][] = [];
+  const westHoles: Pt[][] = [];
+  for (const h of holes) {
+    const cleaned = cleanAndWindRing(h, false);
+    if (!cleaned) continue;
+    const avgLng = cleaned.reduce((acc, p) => acc + p[0], 0) / cleaned.length;
+    if (avgLng >= 0) eastHoles.push(cleaned);
+    else westHoles.push(cleaned);
+  }
+
+  const result: Pt[][][] = [];
+  if (eastRing) result.push([eastRing, ...eastHoles]);
+  if (westRing) result.push([westRing, ...westHoles]);
+  return result;
+}
+
+function sanitizeGeometry(geometry: Geometry): Geometry | null {
+  if (geometry.type === 'Polygon') {
+    const polys = sanitizePolygon(geometry.coordinates);
+    if (polys.length === 0) return null;
+    if (polys.length === 1) return { type: 'Polygon', coordinates: polys[0] };
+    return { type: 'MultiPolygon', coordinates: polys };
+  }
+  if (geometry.type === 'MultiPolygon') {
+    const allPolys: Pt[][][] = [];
+    for (const poly of geometry.coordinates) {
+      allPolys.push(...sanitizePolygon(poly));
+    }
+    if (allPolys.length === 0) return null;
+    return { type: 'MultiPolygon', coordinates: allPolys };
+  }
+  return geometry;
+}
+
 let cachedCountriesGeoJSON: FeatureCollection<Geometry> | null = null;
 
 export function getCountriesGeoJSON(): FeatureCollection<Geometry> {
@@ -62,33 +212,36 @@ export function getCountriesGeoJSON(): FeatureCollection<Geometry> {
     { name?: string }
   >;
 
-  const enrichedFeatures: Feature<Geometry>[] = fc.features
-    .filter((f) => {
-      const rawId = f.id ? String(f.id).padStart(3, '0') : '';
-      return rawId !== '010';
-    })
-    .map((f, idx) => {
-      const rawName = f.properties?.name || '';
-      let countryId = f.id ? String(f.id).padStart(3, '0') : '';
-      if (rawName === 'Kosovo') {
-        countryId = 'XKX';
-      }
-      const country = COUNTRIES_BY_ID[countryId];
-      return {
-        type: 'Feature',
-        id: idx + 1,
-        geometry: f.geometry,
-        properties: {
-          countryId: country ? country.id : `TERR_${idx}`,
-          isSovereign: Boolean(country),
-          name: country ? country.name : rawName,
-          capital: country ? country.capital : '',
-          continent: country ? country.continent : '',
-          subregion: country ? country.subregion : '',
-          atlasColor: country ? getAtlasColor(country.id) : '#334155',
-        },
-      };
+  const enrichedFeatures: Feature<Geometry>[] = [];
+
+  fc.features.forEach((f, idx) => {
+    const rawId = f.id ? String(f.id).padStart(3, '0') : '';
+    if (rawId === '010') return; // Omitir Antártida
+
+    const cleanGeom = sanitizeGeometry(f.geometry);
+    if (!cleanGeom) return;
+
+    const rawName = f.properties?.name || '';
+    let countryId = rawId;
+    if (rawName === 'Kosovo') {
+      countryId = 'XKX';
+    }
+    const country = COUNTRIES_BY_ID[countryId];
+    enrichedFeatures.push({
+      type: 'Feature',
+      id: idx + 1,
+      geometry: cleanGeom,
+      properties: {
+        countryId: country ? country.id : `TERR_${idx}`,
+        isSovereign: Boolean(country),
+        name: country ? country.name : rawName,
+        capital: country ? country.capital : '',
+        continent: country ? country.continent : '',
+        subregion: country ? country.subregion : '',
+        atlasColor: country ? getAtlasColor(country.id) : '#334155',
+      },
     });
+  });
 
   cachedCountriesGeoJSON = {
     type: 'FeatureCollection',
@@ -111,24 +264,25 @@ export function getSpainCCAAGeoJSON(): FeatureCollection<Geometry> {
     { name?: string }
   >;
 
-  const enriched: Feature<Geometry>[] = fc.features
-    .map((f, idx) => {
-      const ine = String(f.id ?? '').padStart(2, '0');
-      const sub = SPAIN_CCAA_BY_INE[ine];
-      if (!sub) return null;
-      return {
-        type: 'Feature' as const,
-        id: idx + 1,
-        geometry: f.geometry,
-        properties: {
-          subdivisionId: sub.id,
-          name: sub.name,
-          capital: sub.capital,
-          atlasColor: getAtlasColor(sub.id),
-        },
-      };
-    })
-    .filter((f): f is NonNullable<typeof f> => f !== null);
+  const enriched: Feature<Geometry>[] = [];
+  fc.features.forEach((f, idx) => {
+    const ine = String(f.id ?? '').padStart(2, '0');
+    const sub = SPAIN_CCAA_BY_INE[ine];
+    if (!sub) return;
+    const cleanGeom = sanitizeGeometry(f.geometry);
+    if (!cleanGeom) return;
+    enriched.push({
+      type: 'Feature',
+      id: idx + 1,
+      geometry: cleanGeom,
+      properties: {
+        subdivisionId: sub.id,
+        name: sub.name,
+        capital: sub.capital,
+        atlasColor: getAtlasColor(sub.id),
+      },
+    });
+  });
 
   cachedSpainCCAAGeoJSON = {
     type: 'FeatureCollection',
@@ -151,24 +305,25 @@ export function getSpainProvincesGeoJSON(): FeatureCollection<Geometry> {
     { name?: string }
   >;
 
-  const enriched: Feature<Geometry>[] = fc.features
-    .map((f, idx) => {
-      const ine = String(f.id ?? '').padStart(2, '0');
-      const sub = SPAIN_PROVINCES_BY_INE[ine];
-      if (!sub) return null;
-      return {
-        type: 'Feature' as const,
-        id: idx + 1,
-        geometry: f.geometry,
-        properties: {
-          subdivisionId: sub.id,
-          name: sub.name,
-          capital: sub.capital,
-          atlasColor: getAtlasColor(sub.id),
-        },
-      };
-    })
-    .filter((f): f is NonNullable<typeof f> => f !== null);
+  const enriched: Feature<Geometry>[] = [];
+  fc.features.forEach((f, idx) => {
+    const ine = String(f.id ?? '').padStart(2, '0');
+    const sub = SPAIN_PROVINCES_BY_INE[ine];
+    if (!sub) return;
+    const cleanGeom = sanitizeGeometry(f.geometry);
+    if (!cleanGeom) return;
+    enriched.push({
+      type: 'Feature',
+      id: idx + 1,
+      geometry: cleanGeom,
+      properties: {
+        subdivisionId: sub.id,
+        name: sub.name,
+        capital: sub.capital,
+        atlasColor: getAtlasColor(sub.id),
+      },
+    });
+  });
 
   cachedSpainProvincesGeoJSON = {
     type: 'FeatureCollection',
@@ -183,10 +338,11 @@ export function getGraticuleGeoJSON(): FeatureCollection<LineString> {
   if (cachedGraticule) return cachedGraticule;
   const features: Feature<LineString>[] = [];
 
-  for (let lng = -180; lng < 180; lng += 30) {
+  for (let lng = -150; lng <= 180; lng += 30) {
+    const safeLng = lng === 180 ? 179.9 : lng;
     const coords: [number, number][] = [];
-    for (let lat = -80; lat <= 80; lat += 4) {
-      coords.push([lng, lat]);
+    for (let lat = -78; lat <= 78; lat += 4) {
+      coords.push([safeLng, lat]);
     }
     features.push({
       type: 'Feature',
@@ -197,7 +353,7 @@ export function getGraticuleGeoJSON(): FeatureCollection<LineString> {
 
   for (let lat = -60; lat <= 60; lat += 30) {
     const coords: [number, number][] = [];
-    for (let lng = -180; lng <= 180; lng += 4) {
+    for (let lng = -179.5; lng <= 179.5; lng += 4) {
       coords.push([lng, lat]);
     }
     features.push({
