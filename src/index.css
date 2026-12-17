@@ -85,6 +85,16 @@ body,
   animation: floatToast 1.65s ease-out forwards;
 }
 
+/* Margen superior cómodo en móviles y PWA instalada (evita notch y barra de estado) */
+.safe-top-hud {
+  padding-top: calc(max(env(safe-area-inset-top, 0px), 32px) + 12px);
+}
+@media (min-width: 640px) {
+  .safe-top-hud {
+    padding-top: calc(env(safe-area-inset-top, 0px) + 16px);
+  }
+}
+
 /* Scrollbar limpia */
 ::-webkit-scrollbar {
   width: 6px;

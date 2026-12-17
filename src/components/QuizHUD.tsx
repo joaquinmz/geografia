@@ -90,7 +90,7 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
       : 'Encuentra la ciudad';
 
   return (
-    <header className="pointer-events-none fixed inset-x-0 top-0 z-30 flex flex-col items-center gap-2 p-3 sm:p-4">
+    <header className="safe-top-hud pointer-events-none fixed inset-x-0 top-0 z-30 flex flex-col items-center gap-2 px-3 pb-3 sm:px-4">
       {/* Barra superior */}
       <div className="pointer-events-auto flex w-full max-w-4xl items-center justify-between gap-2 rounded-2xl border border-white/15 bg-slate-950/85 px-2.5 py-2 shadow-xl backdrop-blur-md sm:px-3">
         <div className="flex min-w-0 items-center gap-2">
@@ -98,7 +98,7 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
           <button
             onClick={onOpenCatalog}
             aria-label="Salir al menú de quizzes"
-            className="flex shrink-0 items-center gap-1.5 rounded-xl border border-rose-400/40 bg-rose-500/20 px-3 py-1.5 text-xs font-bold text-rose-100 transition hover:bg-rose-500/35 active:scale-95"
+            className="flex min-h-[38px] shrink-0 items-center gap-1.5 rounded-xl border border-rose-400/45 bg-rose-500/25 px-3.5 py-2 text-xs font-bold text-rose-100 transition hover:bg-rose-500/35 active:scale-95"
           >
             <ArrowLeft className="h-4 w-4 text-rose-300" />
             <span>Salir</span>

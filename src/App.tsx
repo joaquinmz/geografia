@@ -682,7 +682,7 @@ export function App() {
       {toast && (
         <div
           key={toast.id}
-          className={`feedback-pill pointer-events-none fixed left-1/2 top-40 z-30 rounded-full px-4 py-1.5 text-xs font-bold shadow-xl backdrop-blur-md border ${
+          className={`feedback-pill pointer-events-none fixed left-1/2 top-48 z-30 rounded-full px-4 py-1.5 text-xs font-bold shadow-xl backdrop-blur-md border ${
             toast.kind === 'ok'
               ? 'border-emerald-400/50 bg-emerald-950/90 text-emerald-200'
               : toast.kind === 'wrong'
