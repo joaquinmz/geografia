@@ -50,7 +50,7 @@ export interface SpainSubdivision {
   capitalCoords: [number, number];
   center: [number, number];
   parentName: string; // 'España' for CCAA, or Comunidad Autónoma name for Province
-  zone: 'norte' | 'centro-sur';
+  zone: 'norte' | 'centro' | 'sur-islas';
   needsPin?: boolean;
   populationM?: number;
   areaKm2?: number;
@@ -76,7 +76,7 @@ export interface RegionPreset {
   description: string;
   group: 'mundo' | 'espana' | ContinentId;
   scope?: RegionScope;
-  spainZone?: 'norte' | 'centro-sur';
+  spainZone?: 'norte' | 'centro' | 'sur-islas';
   continent?: ContinentId;
   subregion?: SubregionId;
   camera: {
