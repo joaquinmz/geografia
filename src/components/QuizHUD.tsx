@@ -2,6 +2,7 @@ import React from 'react';
 import {
   Cloud,
   Compass,
+  Download,
   Eye,
   EyeOff,
   HelpCircle,
@@ -27,6 +28,8 @@ interface QuizHUDProps {
   soundEnabled: boolean;
   showHintInfo: boolean;
   isSupabaseConnected: boolean;
+  canInstallApp?: boolean;
+  onInstallApp?: () => void;
   onToggleSound: () => void;
   onToggleHintInfo: () => void;
   onOpenCatalog: () => void;
@@ -49,6 +52,8 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
   soundEnabled,
   showHintInfo,
   isSupabaseConnected,
+  canInstallApp,
+  onInstallApp,
   onToggleSound,
   onToggleHintInfo,
   onOpenCatalog,
@@ -107,6 +112,16 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
 
         {/* Acciones rápidas */}
         <div className="flex items-center gap-1">
+          {canInstallApp && onInstallApp && (
+            <button
+              onClick={onInstallApp}
+              title="Instalar app en el móvil"
+              className="flex h-8 items-center gap-1 rounded-xl border border-emerald-400/40 bg-emerald-500/20 px-2.5 text-[11px] font-bold text-emerald-200 transition hover:bg-emerald-500/30 active:scale-95"
+            >
+              <Download className="h-3.5 w-3.5" />
+              <span className="hidden xs:inline sm:inline">Instalar</span>
+            </button>
+          )}
           {mode !== 'explore' && (
             <>
               <button

@@ -1,0 +1,32 @@
+{
+  "name": "Geografía — Globo 3D y Quizzes",
+  "short_name": "Geografía",
+  "description": "Globo terráqueo 3D interactivo y quizzes de países, capitales y ciudades por continentes y subregiones.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#060f1d",
+  "theme_color": "#071222",
+  "lang": "es",
+  "categories": ["education", "games"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

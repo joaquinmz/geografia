@@ -47,6 +47,11 @@ interface DiscoveredLabel {
   outcome: ItemOutcome;
 }
 
+interface BeforeInstallPromptEvent extends Event {
+  prompt: () => Promise<void>;
+  userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
+}
+
 const DEFAULT_REGION =
   REGION_PRESETS.find((r) => r.id === 'asia-este') || REGION_PRESETS[0];
 
@@ -62,6 +67,25 @@ export function App() {
   const [cloudModalOpen, setCloudModalOpen] = useState(false);
   const [soundEnabled, setSoundEnabled] = useState(true);
   const [showHintInfo, setShowHintInfo] = useState(true);
+  const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
+
+  useEffect(() => {
+    const handler = (e: Event) => {
+      e.preventDefault();
+      setInstallPrompt(e as BeforeInstallPromptEvent);
+    };
+    window.addEventListener('beforeinstallprompt', handler);
+    return () => window.removeEventListener('beforeinstallprompt', handler);
+  }, []);
+
+  const handleInstallApp = useCallback(async () => {
+    if (!installPrompt) return;
+    await installPrompt.prompt();
+    const { outcome } = await installPrompt.userChoice;
+    if (outcome === 'accepted') {
+      setInstallPrompt(null);
+    }
+  }, [installPrompt]);
 
   // Persistencia
   const [scores, setScores] = useState<QuizScoreRecord[]>(() => loadLocalScores());
@@ -524,6 +548,8 @@ export function App() {
         soundEnabled={soundEnabled}
         showHintInfo={showHintInfo}
         isSupabaseConnected={isSupabaseConfigured}
+        canInstallApp={Boolean(installPrompt)}
+        onInstallApp={handleInstallApp}
         onToggleSound={() => setSoundEnabled((v) => !v)}
         onToggleHintInfo={() => setShowHintInfo((v) => !v)}
         onOpenCatalog={() => setCatalogOpen(true)}
