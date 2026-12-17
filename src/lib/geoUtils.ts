@@ -2,9 +2,18 @@ import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import type { FeatureCollection, Feature, Geometry, LineString, Point } from 'geojson';
 import worldAtlasRaw from 'world-atlas/countries-50m.json';
+import spainCCAARaw from 'es-atlas/es/autonomous_regions.json';
+import spainProvincesRaw from 'es-atlas/es/provinces.json';
 import { COUNTRIES, COUNTRIES_BY_ID } from '../data/countries';
 import { CITIES } from '../data/cities';
-import { City, Country, ItemOutcome, RegionPreset } from '../types/geo';
+import {
+  SPAIN_CCAA,
+  SPAIN_CCAA_BY_INE,
+  SPAIN_CITIES,
+  SPAIN_PROVINCES,
+  SPAIN_PROVINCES_BY_INE,
+} from '../data/spain';
+import { City, Country, ItemOutcome, RegionPreset, SpainSubdivision } from '../types/geo';
 
 // Paleta estilo atlas StudyGe (armoniosa, viva y con buen contraste sobre el océano)
 const ATLAS_PALETTE = [
@@ -30,9 +39,14 @@ function hashString(str: string): number {
   return Math.abs(h);
 }
 
-export function getAtlasColor(countryId: string): string {
-  return ATLAS_PALETTE[hashString(countryId) % ATLAS_PALETTE.length];
+export function getAtlasColor(id: string): string {
+  return ATLAS_PALETTE[hashString(id) % ATLAS_PALETTE.length];
 }
+
+export const EMPTY_GEOJSON: FeatureCollection<Geometry> = {
+  type: 'FeatureCollection',
+  features: [],
+};
 
 let cachedCountriesGeoJSON: FeatureCollection<Geometry> | null = null;
 
@@ -50,7 +64,6 @@ export function getCountriesGeoJSON(): FeatureCollection<Geometry> {
 
   const enrichedFeatures: Feature<Geometry>[] = fc.features
     .filter((f) => {
-      // Omitimos Antártida (010) para mantener el globo limpio y enfocado en países
       const rawId = f.id ? String(f.id).padStart(3, '0') : '';
       return rawId !== '010';
     })
@@ -84,13 +97,92 @@ export function getCountriesGeoJSON(): FeatureCollection<Geometry> {
   return cachedCountriesGeoJSON;
 }
 
+let cachedSpainCCAAGeoJSON: FeatureCollection<Geometry> | null = null;
+
+export function getSpainCCAAGeoJSON(): FeatureCollection<Geometry> {
+  if (cachedSpainCCAAGeoJSON) return cachedSpainCCAAGeoJSON;
+
+  const topology = spainCCAARaw as unknown as Topology<{
+    autonomous_regions: GeometryCollection<{ name?: string }>;
+  }>;
+
+  const fc = feature(topology, topology.objects.autonomous_regions) as FeatureCollection<
+    Geometry,
+    { name?: string }
+  >;
+
+  const enriched: Feature<Geometry>[] = fc.features
+    .map((f, idx) => {
+      const ine = String(f.id ?? '').padStart(2, '0');
+      const sub = SPAIN_CCAA_BY_INE[ine];
+      if (!sub) return null;
+      return {
+        type: 'Feature' as const,
+        id: idx + 1,
+        geometry: f.geometry,
+        properties: {
+          subdivisionId: sub.id,
+          name: sub.name,
+          capital: sub.capital,
+          atlasColor: getAtlasColor(sub.id),
+        },
+      };
+    })
+    .filter((f): f is NonNullable<typeof f> => f !== null);
+
+  cachedSpainCCAAGeoJSON = {
+    type: 'FeatureCollection',
+    features: enriched,
+  };
+  return cachedSpainCCAAGeoJSON;
+}
+
+let cachedSpainProvincesGeoJSON: FeatureCollection<Geometry> | null = null;
+
+export function getSpainProvincesGeoJSON(): FeatureCollection<Geometry> {
+  if (cachedSpainProvincesGeoJSON) return cachedSpainProvincesGeoJSON;
+
+  const topology = spainProvincesRaw as unknown as Topology<{
+    provinces: GeometryCollection<{ name?: string }>;
+  }>;
+
+  const fc = feature(topology, topology.objects.provinces) as FeatureCollection<
+    Geometry,
+    { name?: string }
+  >;
+
+  const enriched: Feature<Geometry>[] = fc.features
+    .map((f, idx) => {
+      const ine = String(f.id ?? '').padStart(2, '0');
+      const sub = SPAIN_PROVINCES_BY_INE[ine];
+      if (!sub) return null;
+      return {
+        type: 'Feature' as const,
+        id: idx + 1,
+        geometry: f.geometry,
+        properties: {
+          subdivisionId: sub.id,
+          name: sub.name,
+          capital: sub.capital,
+          atlasColor: getAtlasColor(sub.id),
+        },
+      };
+    })
+    .filter((f): f is NonNullable<typeof f> => f !== null);
+
+  cachedSpainProvincesGeoJSON = {
+    type: 'FeatureCollection',
+    features: enriched,
+  };
+  return cachedSpainProvincesGeoJSON;
+}
+
 let cachedGraticule: FeatureCollection<LineString> | null = null;
 
 export function getGraticuleGeoJSON(): FeatureCollection<LineString> {
   if (cachedGraticule) return cachedGraticule;
   const features: Feature<LineString>[] = [];
 
-  // Meridianos cada 30 grados
   for (let lng = -180; lng < 180; lng += 30) {
     const coords: [number, number][] = [];
     for (let lat = -80; lat <= 80; lat += 4) {
@@ -103,7 +195,6 @@ export function getGraticuleGeoJSON(): FeatureCollection<LineString> {
     });
   }
 
-  // Paralelos cada 30 grados (+ ecuador destacado)
   for (let lat = -60; lat <= 60; lat += 30) {
     const coords: [number, number][] = [];
     for (let lng = -180; lng <= 180; lng += 4) {
@@ -120,6 +211,19 @@ export function getGraticuleGeoJSON(): FeatureCollection<LineString> {
   return cachedGraticule;
 }
 
+export function getSpainSubdivisionsForRegion(region: RegionPreset): SpainSubdivision[] {
+  if (region.scope === 'spain-ccaa') {
+    return SPAIN_CCAA;
+  }
+  if (region.scope === 'spain-provinces') {
+    if (region.spainZone) {
+      return SPAIN_PROVINCES.filter((p) => p.zone === region.spainZone);
+    }
+    return SPAIN_PROVINCES;
+  }
+  return [];
+}
+
 export function getCountriesForRegion(
   region: RegionPreset,
   customCountryIds?: string[]
@@ -127,6 +231,9 @@ export function getCountriesForRegion(
   if (customCountryIds && customCountryIds.length > 0) {
     const set = new Set(customCountryIds);
     return COUNTRIES.filter((c) => set.has(c.id));
+  }
+  if (region.scope === 'spain-ccaa' || region.scope === 'spain-provinces') {
+    return COUNTRIES.filter((c) => c.id === '724');
   }
   if (region.id === 'world') return COUNTRIES;
   if (region.subregion) {
@@ -146,7 +253,6 @@ export function getCitiesForRegion(
     const set = new Set(customCountryIds);
     const matching = CITIES.filter((c) => set.has(c.countryId));
     if (matching.length > 0) return matching;
-    // Si los países seleccionados no tienen ciudades no-capitales, usamos sus capitales
     return COUNTRIES.filter((c) => set.has(c.id)).map((c) => ({
       id: `cap-${c.id}`,
       name: c.capital,
@@ -158,6 +264,9 @@ export function getCitiesForRegion(
       subregion: c.subregion,
       isCapital: true,
     }));
+  }
+  if (region.scope === 'spain-ccaa' || region.scope === 'spain-provinces') {
+    return SPAIN_CITIES;
   }
   if (region.id === 'world') return CITIES;
   if (region.subregion) {

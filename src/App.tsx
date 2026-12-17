@@ -9,9 +9,11 @@ import { CloudSyncModal } from './components/CloudSyncModal';
 import { REGION_PRESETS } from './data/regions';
 import { COUNTRIES_BY_ID } from './data/countries';
 import { CITIES_BY_ID } from './data/cities';
+import { SPAIN_CITIES_BY_ID, SPAIN_SUBDIVISIONS_BY_ID } from './data/spain';
 import {
   getCitiesForRegion,
   getCountriesForRegion,
+  getSpainSubdivisionsForRegion,
   shuffleArray,
 } from './lib/geoUtils';
 import {
@@ -32,6 +34,8 @@ import {
   QuizMode,
   QuizScoreRecord,
   RegionPreset,
+  RegionScope,
+  SpainSubdivision,
 } from './types/geo';
 
 interface FeedbackToast {
@@ -53,15 +57,13 @@ interface BeforeInstallPromptEvent extends Event {
 }
 
 const DEFAULT_REGION =
-  REGION_PRESETS.find((r) => r.id === 'asia-este') || REGION_PRESETS[0];
+  REGION_PRESETS.find((r) => r.id === 'es-ccaa') || REGION_PRESETS[0];
 
 export function App() {
-  // Región activa y modo actual
   const [activeRegion, setActiveRegion] = useState<RegionPreset>(DEFAULT_REGION);
   const [activeCustomQuiz, setActiveCustomQuiz] = useState<CustomQuiz | null>(null);
   const [mode, setMode] = useState<QuizMode>('countries');
 
-  // UI overlays
   const [catalogOpen, setCatalogOpen] = useState(true);
   const [customBuilderOpen, setCustomBuilderOpen] = useState(false);
   const [cloudModalOpen, setCloudModalOpen] = useState(false);
@@ -87,13 +89,11 @@ export function App() {
     }
   }, [installPrompt]);
 
-  // Persistencia
   const [scores, setScores] = useState<QuizScoreRecord[]>(() => loadLocalScores());
   const [customQuizzes, setCustomQuizzes] = useState<CustomQuiz[]>(() =>
     loadCustomQuizzes()
   );
 
-  // Estado del Quiz
   const [queueIds, setQueueIds] = useState<string[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [outcomes, setOutcomes] = useState<Record<string, ItemOutcome>>({});
@@ -107,15 +107,15 @@ export function App() {
   const [finalDurationMs, setFinalDurationMs] = useState(0);
   const [finalScorePct, setFinalScorePct] = useState(100);
 
-  // Feedback visual sobre el globo
   const [revealedTargetCoords, setRevealedTargetCoords] = useState<[number, number] | null>(null);
   const [revealedTargetLabel, setRevealedTargetLabel] = useState<string | null>(null);
-  const [wrongFlashCountryId, setWrongFlashCountryId] = useState<string | null>(null);
+  const [wrongFlashId, setWrongFlashId] = useState<string | null>(null);
   const [discoveredLabels, setDiscoveredLabels] = useState<DiscoveredLabel[]>([]);
   const [toast, setToast] = useState<FeedbackToast | null>(null);
   const [selectedExploreCountry, setSelectedExploreCountry] = useState<Country | null>(null);
+  const [selectedExploreSubdivision, setSelectedExploreSubdivision] =
+    useState<SpainSubdivision | null>(null);
 
-  // Cámara del globo
   const [cameraTarget, setCameraTarget] = useState<{
     center: [number, number];
     zoom: number;
@@ -128,9 +128,17 @@ export function App() {
 
   const flashTimeoutRef = useRef<number | null>(null);
 
-  // Países y ciudades activos para la región o quiz personalizado
+  const regionScope: RegionScope = activeCustomQuiz
+    ? 'world'
+    : activeRegion.scope || 'world';
+
   const activeCountries = useMemo(
     () => getCountriesForRegion(activeRegion, activeCustomQuiz?.countryIds),
+    [activeRegion, activeCustomQuiz]
+  );
+
+  const activeSubdivisions = useMemo(
+    () => (activeCustomQuiz ? [] : getSpainSubdivisionsForRegion(activeRegion)),
     [activeRegion, activeCustomQuiz]
   );
 
@@ -144,17 +152,20 @@ export function App() {
     [activeCountries]
   );
 
+  const activeSubdivisionIds = useMemo(
+    () => activeSubdivisions.map((s) => s.id),
+    [activeSubdivisions]
+  );
+
   const activeCityMap = useMemo<Record<string, City>>(
     () => Object.fromEntries(activeCities.map((c) => [c.id, c])),
     [activeCities]
   );
 
-  // Helper de notificación breve
   const showToast = useCallback((text: string, kind: 'ok' | 'wrong' | 'info') => {
     setToast({ id: Date.now() + Math.random(), text, kind });
   }, []);
 
-  // Calcular cámara promedio para un quiz personalizado
   const computeCameraForCountries = useCallback((countries: Country[]) => {
     if (countries.length === 0) return { center: [12, 20] as [number, number], zoom: 1.5 };
     const avgLng = countries.reduce((acc, c) => acc + c.center[0], 0) / countries.length;
@@ -163,7 +174,6 @@ export function App() {
     return { center: [avgLng, avgLat] as [number, number], zoom };
   }, []);
 
-  // Iniciar o reiniciar sesión de quiz
   const startSession = useCallback(
     (
       region: RegionPreset,
@@ -177,9 +187,10 @@ export function App() {
       setCatalogOpen(false);
       setQuizFinished(false);
       setSelectedExploreCountry(null);
+      setSelectedExploreSubdivision(null);
       setRevealedTargetCoords(null);
       setRevealedTargetLabel(null);
-      setWrongFlashCountryId(null);
+      setWrongFlashId(null);
       setDiscoveredLabels([]);
       setAttemptsOnCurrent(0);
       setTotalClicks(0);
@@ -188,7 +199,9 @@ export function App() {
       setIsNewBest(false);
 
       const countries = getCountriesForRegion(region, customQuiz?.countryIds);
+      const subdivisions = customQuiz ? [] : getSpainSubdivisionsForRegion(region);
       const cities = getCitiesForRegion(region, customQuiz?.countryIds);
+      const nextScope: RegionScope = customQuiz ? 'world' : region.scope || 'world';
 
       const cam = customQuiz ? computeCameraForCountries(countries) : region.camera;
       setCameraTarget((prev) => ({ center: cam.center, zoom: cam.zoom, seq: prev.seq + 1 }));
@@ -205,6 +218,8 @@ export function App() {
           ? onlyIds
           : nextMode === 'cities'
           ? cities.map((c) => c.id)
+          : nextScope !== 'world'
+          ? subdivisions.map((s) => s.id)
           : countries.map((c) => c.id);
 
       const shuffled = shuffleArray(poolIds);
@@ -221,7 +236,6 @@ export function App() {
     [computeCameraForCountries]
   );
 
-  // Temporizador en vivo mientras el quiz está activo
   useEffect(() => {
     if (mode === 'explore' || !startedAt || quizFinished || catalogOpen) return;
     const interval = window.setInterval(() => {
@@ -230,7 +244,6 @@ export function App() {
     return () => window.clearInterval(interval);
   }, [mode, startedAt, quizFinished, catalogOpen]);
 
-  // Objetivo actual
   const currentTargetId =
     mode !== 'explore' && !quizFinished && currentIndex < queueIds.length
       ? queueIds[currentIndex]
@@ -238,8 +251,12 @@ export function App() {
 
   const currentTargetInfo = useMemo(() => {
     if (!currentTargetId) return null;
+
     if (mode === 'cities') {
-      const city = activeCityMap[currentTargetId] || CITIES_BY_ID[currentTargetId];
+      const city =
+        activeCityMap[currentTargetId] ||
+        SPAIN_CITIES_BY_ID[currentTargetId] ||
+        CITIES_BY_ID[currentTargetId];
       if (!city) return null;
       return {
         id: city.id,
@@ -249,6 +266,28 @@ export function App() {
         coords: city.coords,
       };
     }
+
+    if (regionScope !== 'world') {
+      const sub = SPAIN_SUBDIVISIONS_BY_ID[currentTargetId];
+      if (!sub) return null;
+      if (mode === 'capitals') {
+        return {
+          id: sub.id,
+          title: sub.capital,
+          subtitle: sub.name,
+          iso2: 'ES',
+          coords: sub.capitalCoords,
+        };
+      }
+      return {
+        id: sub.id,
+        title: sub.name,
+        subtitle: sub.kind === 'province' ? sub.parentName : null,
+        iso2: 'ES',
+        coords: sub.center,
+      };
+    }
+
     const country = COUNTRIES_BY_ID[currentTargetId];
     if (!country) return null;
     if (mode === 'capitals') {
@@ -267,9 +306,8 @@ export function App() {
       iso2: country.iso2,
       coords: country.center,
     };
-  }, [currentTargetId, mode, activeCityMap]);
+  }, [currentTargetId, mode, regionScope, activeCityMap]);
 
-  // Finalizar quiz y guardar puntuación
   const finishQuiz = useCallback(
     async (
       finalOutcomes: Record<string, ItemOutcome>,
@@ -306,16 +344,17 @@ export function App() {
     [startedAt, elapsedMs, soundEnabled, mode, activeCustomQuiz, activeRegion.id, queueIds.length]
   );
 
-  // Evaluar respuesta (país o pin clicado)
   const evaluateGuess = useCallback(
     (clickedId: string) => {
       if (mode === 'explore' || quizFinished || !currentTargetId || !currentTargetInfo) return;
 
-      // Si ya fue resuelto, ignoramos el clic para no penalizar al usuario
       if (outcomes[clickedId] && outcomes[clickedId] !== 'pending') {
         const label =
           mode === 'cities'
-            ? (activeCityMap[clickedId] || CITIES_BY_ID[clickedId])?.name
+            ? (activeCityMap[clickedId] || SPAIN_CITIES_BY_ID[clickedId] || CITIES_BY_ID[clickedId])
+                ?.name
+            : regionScope !== 'world'
+            ? SPAIN_SUBDIVISIONS_BY_ID[clickedId]?.name
             : COUNTRIES_BY_ID[clickedId]?.name;
         if (label) showToast(`Ya encontraste ${label}`, 'info');
         return;
@@ -325,7 +364,6 @@ export function App() {
       setTotalClicks(nextTotalClicks);
 
       if (clickedId === currentTargetId) {
-        // ¡Acierto!
         const outcome: ItemOutcome =
           attemptsOnCurrent === 0
             ? 'first'
@@ -343,7 +381,7 @@ export function App() {
         setAttemptsOnCurrent(0);
         setRevealedTargetCoords(null);
         setRevealedTargetLabel(null);
-        setWrongFlashCountryId(null);
+        setWrongFlashId(null);
 
         setDiscoveredLabels((prev) => [
           ...prev,
@@ -365,23 +403,28 @@ export function App() {
           setCurrentIndex(nextIdx);
         }
       } else {
-        // Error: mostramos qué tocó el usuario (estilo Seterra) y tras 3 fallos revelamos el objetivo
         playWrongSound(soundEnabled);
         const nextAttempts = attemptsOnCurrent + 1;
         setAttemptsOnCurrent(nextAttempts);
 
         if (mode !== 'cities') {
-          setWrongFlashCountryId(clickedId);
+          setWrongFlashId(clickedId);
           if (flashTimeoutRef.current) window.clearTimeout(flashTimeoutRef.current);
           flashTimeoutRef.current = window.setTimeout(() => {
-            setWrongFlashCountryId(null);
+            setWrongFlashId(null);
           }, 420);
         }
 
         let clickedLabel = 'otro lugar';
         if (mode === 'cities') {
-          const c = activeCityMap[clickedId] || CITIES_BY_ID[clickedId];
+          const c =
+            activeCityMap[clickedId] || SPAIN_CITIES_BY_ID[clickedId] || CITIES_BY_ID[clickedId];
           if (c) clickedLabel = `${c.name} (${c.countryName})`;
+        } else if (regionScope !== 'world') {
+          const s = SPAIN_SUBDIVISIONS_BY_ID[clickedId];
+          if (s) {
+            clickedLabel = mode === 'capitals' ? `${s.capital} (${s.name})` : s.name;
+          }
         } else {
           const c = COUNTRIES_BY_ID[clickedId];
           if (c) {
@@ -399,6 +442,7 @@ export function App() {
     },
     [
       mode,
+      regionScope,
       quizFinished,
       currentTargetId,
       currentTargetInfo,
@@ -415,12 +459,12 @@ export function App() {
     ]
   );
 
-  // Handlers del globo
   const handleCountryClick = useCallback(
     (countryId: string) => {
       if (mode === 'explore') {
         const c = COUNTRIES_BY_ID[countryId];
         if (c) {
+          setSelectedExploreSubdivision(null);
           setSelectedExploreCountry(c);
           setCameraTarget((prev) => ({
             center: c.center,
@@ -437,19 +481,51 @@ export function App() {
     [mode, evaluateGuess]
   );
 
-  const handlePinClick = useCallback(
-    (pinId: string) => {
+  const handleSubdivisionClick = useCallback(
+    (subdivisionId: string) => {
       if (mode === 'explore') {
-        const c = COUNTRIES_BY_ID[pinId];
-        if (c) setSelectedExploreCountry(c);
+        const s = SPAIN_SUBDIVISIONS_BY_ID[subdivisionId];
+        if (s) {
+          setSelectedExploreCountry(null);
+          setSelectedExploreSubdivision(s);
+          setCameraTarget((prev) => ({
+            center: s.center,
+            zoom: Math.max(5.2, Math.min(6.6, prev.zoom)),
+            seq: prev.seq + 1,
+          }));
+        }
         return;
       }
-      evaluateGuess(pinId);
+      if (mode === 'countries' || mode === 'capitals') {
+        evaluateGuess(subdivisionId);
+      }
     },
     [mode, evaluateGuess]
   );
 
-  // Botón de pista manual
+  const handlePinClick = useCallback(
+    (pinId: string) => {
+      if (mode === 'explore') {
+        if (regionScope !== 'world') {
+          const s = SPAIN_SUBDIVISIONS_BY_ID[pinId];
+          if (s) {
+            setSelectedExploreCountry(null);
+            setSelectedExploreSubdivision(s);
+          }
+          return;
+        }
+        const c = COUNTRIES_BY_ID[pinId];
+        if (c) {
+          setSelectedExploreSubdivision(null);
+          setSelectedExploreCountry(c);
+        }
+        return;
+      }
+      evaluateGuess(pinId);
+    },
+    [mode, regionScope, evaluateGuess]
+  );
+
   const handleRevealHint = useCallback(() => {
     if (!currentTargetInfo) return;
     setAttemptsOnCurrent((prev) => Math.max(prev, 3));
@@ -458,7 +534,6 @@ export function App() {
     showToast(`Ubicación de ${currentTargetInfo.title}`, 'info');
   }, [currentTargetInfo, showToast]);
 
-  // Pines que renderizamos sobre el globo según el modo
   const pinItems = useMemo<GlobePinItem[]>(() => {
     if (mode === 'cities') {
       return activeCities.map((city) => ({
@@ -468,6 +543,30 @@ export function App() {
         outcome: outcomes[city.id] || 'pending',
       }));
     }
+
+    if (regionScope !== 'world') {
+      if (mode === 'capitals') {
+        return activeSubdivisions.map((sub) => ({
+          id: sub.id,
+          label: sub.capital,
+          coords: sub.capitalCoords,
+          outcome: outcomes[sub.id] || 'pending',
+        }));
+      }
+      if (mode === 'countries' || mode === 'explore') {
+        // Pines para Ceuta y Melilla para que sean facilísimos de tocar en móvil
+        return activeSubdivisions
+          .filter((s) => s.needsPin)
+          .map((sub) => ({
+            id: sub.id,
+            label: sub.name,
+            coords: sub.center,
+            outcome: outcomes[sub.id] || 'pending',
+          }));
+      }
+      return [];
+    }
+
     if (mode === 'capitals') {
       return activeCountries.map((country) => ({
         id: country.id,
@@ -477,7 +576,6 @@ export function App() {
       }));
     }
     if (mode === 'countries') {
-      // Pines clicables para microestados / islas pequeñas en modo Países
       return activeCountries
         .filter((c) => c.isMicrostate)
         .map((country) => ({
@@ -488,7 +586,7 @@ export function App() {
         }));
     }
     return [];
-  }, [mode, activeCities, activeCountries, outcomes]);
+  }, [mode, regionScope, activeCities, activeCountries, activeSubdivisions, outcomes]);
 
   const completedCount = useMemo(
     () => Object.values(outcomes).filter((v) => v !== 'pending').length,
@@ -515,28 +613,36 @@ export function App() {
     startSession(preset, 'countries', null);
   };
 
+  const handlePlaySpainPresetFromAtlas = (presetId: 'es-ccaa' | 'es-provinces') => {
+    const preset = REGION_PRESETS.find((r) => r.id === presetId) || REGION_PRESETS[0];
+    startSession(preset, 'countries', null);
+  };
+
   return (
     <div className="relative h-full w-full overflow-hidden select-none">
-      {/* Globo 3D interactivo a pantalla completa */}
       <GlobeView
         mode={mode}
+        regionScope={regionScope}
         activeCountryIds={activeCountryIds}
+        activeSubdivisionIds={activeSubdivisionIds}
         countryOutcomes={outcomes}
         pinItems={pinItems}
         revealedTargetCoords={revealedTargetCoords}
         revealedTargetLabel={revealedTargetLabel}
         selectedExploreCountry={selectedExploreCountry}
+        selectedExploreSubdivision={selectedExploreSubdivision}
         cameraTarget={cameraTarget}
-        wrongFlashCountryId={wrongFlashCountryId}
+        wrongFlashId={wrongFlashId}
         discoveredLabels={discoveredLabels}
         onCountryClick={handleCountryClick}
+        onSubdivisionClick={handleSubdivisionClick}
         onPinClick={handlePinClick}
       />
 
-      {/* HUD superior + tarjeta de objetivo */}
       <QuizHUD
         regionName={activeRegionLabel}
         mode={mode}
+        regionScope={regionScope}
         targetTitle={currentTargetInfo?.title ?? null}
         targetSubtitle={currentTargetInfo?.subtitle ?? null}
         targetIso2={currentTargetInfo?.iso2 ?? null}
@@ -558,7 +664,6 @@ export function App() {
         onOpenCloud={() => setCloudModalOpen(true)}
       />
 
-      {/* Toast flotante de acierto / fallo ("Eso es Francia") */}
       {toast && (
         <div
           key={toast.id}
@@ -574,16 +679,19 @@ export function App() {
         </div>
       )}
 
-      {/* Tarjeta de Atlas estilo StudyGe (Modo Explorar) */}
       {mode === 'explore' && (
         <CountryInfoCard
           country={selectedExploreCountry}
-          onClose={() => setSelectedExploreCountry(null)}
+          subdivision={selectedExploreSubdivision}
+          onClose={() => {
+            setSelectedExploreCountry(null);
+            setSelectedExploreSubdivision(null);
+          }}
           onPlaySubregion={handlePlaySubregionFromAtlas}
+          onPlaySpainPreset={handlePlaySpainPresetFromAtlas}
         />
       )}
 
-      {/* Catálogo principal de Quizzes por Continente / Subregión */}
       <QuizCatalog
         isOpen={catalogOpen}
         onClose={() => {
@@ -598,12 +706,13 @@ export function App() {
         scores={scores}
         customQuizzes={customQuizzes}
         onStartRegion={(preset, chosenMode) => startSession(preset, chosenMode, null)}
-        onStartCustomQuiz={(cq) => startSession(REGION_PRESETS[0], cq.mode, cq)}
+        onStartCustomQuiz={(cq) =>
+          startSession(REGION_PRESETS.find((r) => r.id === 'world') || REGION_PRESETS[0], cq.mode, cq)
+        }
         onDeleteCustomQuiz={(id) => setCustomQuizzes(deleteCustomQuiz(id))}
         onOpenCustomBuilder={() => setCustomBuilderOpen(true)}
       />
 
-      {/* Creador de Quizzes Personalizados */}
       <CustomQuizModal
         isOpen={customBuilderOpen}
         onClose={() => setCustomBuilderOpen(false)}
@@ -611,11 +720,14 @@ export function App() {
           const updated = saveCustomQuiz(draft);
           setCustomQuizzes(updated);
           setCustomBuilderOpen(false);
-          startSession(REGION_PRESETS[0], draft.mode, updated[0]);
+          startSession(
+            REGION_PRESETS.find((r) => r.id === 'world') || REGION_PRESETS[0],
+            draft.mode,
+            updated[0]
+          );
         }}
       />
 
-      {/* Resumen final al terminar un quiz */}
       {mode !== 'explore' && (
         <SummaryModal
           isOpen={quizFinished}
@@ -637,7 +749,6 @@ export function App() {
         />
       )}
 
-      {/* Modal de progreso local + Supabase */}
       <CloudSyncModal
         isOpen={cloudModalOpen}
         onClose={() => setCloudModalOpen(false)}

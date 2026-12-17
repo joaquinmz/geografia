@@ -12,11 +12,12 @@ import {
   VolumeX,
 } from 'lucide-react';
 import { formatDuration, iso2ToFlag } from '../lib/geoUtils';
-import { QuizMode } from '../types/geo';
+import { QuizMode, RegionScope } from '../types/geo';
 
 interface QuizHUDProps {
   regionName: string;
   mode: QuizMode;
+  regionScope: RegionScope;
   targetTitle: string | null;
   targetSubtitle: string | null;
   targetIso2: string | null;
@@ -41,6 +42,7 @@ interface QuizHUDProps {
 export const QuizHUD: React.FC<QuizHUDProps> = ({
   regionName,
   mode,
+  regionScope,
   targetTitle,
   targetSubtitle,
   targetIso2,
@@ -65,12 +67,27 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
 
   const modeBadgeLabel =
     mode === 'countries'
-      ? 'Países'
+      ? regionScope === 'spain-ccaa'
+        ? 'CC. AA.'
+        : regionScope === 'spain-provinces'
+        ? 'Provincias'
+        : 'Países'
       : mode === 'capitals'
       ? 'Capitales'
       : mode === 'cities'
       ? 'Ciudades'
       : 'Atlas 3D';
+
+  const promptVerb =
+    mode === 'countries'
+      ? regionScope === 'spain-ccaa'
+        ? 'Encuentra la comunidad autónoma'
+        : regionScope === 'spain-provinces'
+        ? 'Encuentra la provincia'
+        : 'Encuentra el país'
+      : mode === 'capitals'
+      ? 'Encuentra la capital'
+      : 'Encuentra la ciudad';
 
   return (
     <header className="pointer-events-none fixed inset-x-0 top-0 z-30 flex flex-col items-center gap-2 p-3 sm:p-4">
@@ -173,11 +190,7 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
               )}
               <div className="min-w-0">
                 <div className="text-[10px] font-bold uppercase tracking-wider text-sky-400">
-                  {mode === 'countries'
-                    ? 'Encuentra el país'
-                    : mode === 'capitals'
-                    ? 'Encuentra la capital'
-                    : 'Encuentra la ciudad'}
+                  {promptVerb}
                 </div>
                 <div className="truncate text-base font-extrabold text-white sm:text-lg">
                   {targetTitle}

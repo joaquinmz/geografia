@@ -22,6 +22,7 @@ export type SubregionId =
 
 export type QuizMode = 'countries' | 'capitals' | 'cities' | 'explore';
 export type PlayableQuizMode = 'countries' | 'capitals' | 'cities';
+export type RegionScope = 'world' | 'spain-ccaa' | 'spain-provinces';
 
 export interface Country {
   /** ISO 3166-1 numeric string padded to 3 digits, matching world-atlas */
@@ -34,6 +35,23 @@ export interface Country {
   continent: ContinentId;
   subregion: SubregionId;
   isMicrostate?: boolean;
+  populationM?: number;
+  areaKm2?: number;
+}
+
+export interface SpainSubdivision {
+  /** Prefixed id: 'es-ca-01' for CCAA or 'es-pr-01' for Provinces */
+  id: string;
+  /** Raw INE 2-digit code matching es-atlas */
+  ineCode: string;
+  kind: 'ccaa' | 'province';
+  name: string;
+  capital: string;
+  capitalCoords: [number, number];
+  center: [number, number];
+  parentName: string; // 'España' for CCAA, or Comunidad Autónoma name for Province
+  zone: 'norte' | 'centro-sur';
+  needsPin?: boolean;
   populationM?: number;
   areaKm2?: number;
 }
@@ -56,7 +74,9 @@ export interface RegionPreset {
   name: string;
   shortName: string;
   description: string;
-  group: 'mundo' | ContinentId;
+  group: 'mundo' | 'espana' | ContinentId;
+  scope?: RegionScope;
+  spainZone?: 'norte' | 'centro-sur';
   continent?: ContinentId;
   subregion?: SubregionId;
   camera: {

@@ -13,7 +13,12 @@ import {
   X,
 } from 'lucide-react';
 import { CONTINENT_TABS, REGION_PRESETS } from '../data/regions';
-import { formatDuration, getCitiesForRegion, getCountriesForRegion } from '../lib/geoUtils';
+import {
+  formatDuration,
+  getCitiesForRegion,
+  getCountriesForRegion,
+  getSpainSubdivisionsForRegion,
+} from '../lib/geoUtils';
 import { getBestScore } from '../lib/storage';
 import { CustomQuiz, PlayableQuizMode, QuizMode, QuizScoreRecord, RegionPreset } from '../types/geo';
 
@@ -37,7 +42,7 @@ const MODE_OPTIONS: {
   desc: string;
   icon: React.ComponentType<{ className?: string }>;
 }[] = [
-  { id: 'countries', label: 'Países', desc: 'Toca el país en el globo', icon: Flag },
+  { id: 'countries', label: 'Territorios', desc: 'Países, CC. AA. o provincias', icon: Flag },
   { id: 'capitals', label: 'Capitales', desc: 'Ubica cada capital', icon: Landmark },
   { id: 'cities', label: 'Ciudades', desc: 'Grandes ciudades y pines', icon: Building2 },
   { id: 'explore', label: 'Atlas 3D', desc: 'Explora libremente (StudyGe)', icon: Compass },
@@ -236,10 +241,25 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
           {/* Presets por continente y subregión */}
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {filteredPresets.map((preset) => {
+              const isSpainCCAA = preset.scope === 'spain-ccaa';
+              const isSpainProv = preset.scope === 'spain-provinces';
               const count =
                 selectedMode === 'cities'
                   ? getCitiesForRegion(preset).length
+                  : isSpainCCAA || isSpainProv
+                  ? getSpainSubdivisionsForRegion(preset).length
                   : getCountriesForRegion(preset).length;
+
+              const unitLabel =
+                selectedMode === 'cities'
+                  ? 'ciudades'
+                  : selectedMode === 'capitals'
+                  ? 'capitales'
+                  : isSpainCCAA
+                  ? 'CC. AA.'
+                  : isSpainProv
+                  ? 'provincias'
+                  : 'países';
 
               const best =
                 selectedMode !== 'explore'
@@ -268,7 +288,7 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
                         {preset.name}
                       </h3>
                       <span className="shrink-0 rounded-full bg-slate-950/70 px-2 py-0.5 text-[11px] font-semibold text-sky-300 border border-white/10">
-                        {count} {selectedMode === 'cities' ? 'ciudades' : selectedMode === 'capitals' ? 'capitales' : 'países'}
+                        {count} {unitLabel}
                       </span>
                     </div>
                     <p className="mt-1.5 text-xs leading-relaxed text-slate-400">

@@ -4,11 +4,14 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import { Compass, Globe, Map as MapIcon, Plus, Minus } from 'lucide-react';
 import {
   buildPinGeoJSON,
+  EMPTY_GEOJSON,
   getCountriesGeoJSON,
   getGraticuleGeoJSON,
+  getSpainCCAAGeoJSON,
+  getSpainProvincesGeoJSON,
   OUTCOME_COLORS,
 } from '../lib/geoUtils';
-import { City, Country, ItemOutcome, QuizMode } from '../types/geo';
+import { Country, ItemOutcome, QuizMode, RegionScope, SpainSubdivision } from '../types/geo';
 import { COUNTRIES_BY_ID } from '../data/countries';
 
 export interface GlobePinItem {
@@ -21,32 +24,39 @@ export interface GlobePinItem {
 
 interface GlobeViewProps {
   mode: QuizMode;
+  regionScope: RegionScope;
   activeCountryIds: string[];
+  activeSubdivisionIds: string[];
   countryOutcomes: Record<string, ItemOutcome>;
   pinItems: GlobePinItem[];
   revealedTargetCoords: [number, number] | null;
   revealedTargetLabel: string | null;
   selectedExploreCountry: Country | null;
+  selectedExploreSubdivision: SpainSubdivision | null;
   cameraTarget: { center: [number, number]; zoom: number; seq: number };
-  wrongFlashCountryId: string | null;
+  wrongFlashId: string | null;
   discoveredLabels: { id: string; label: string; coords: [number, number]; outcome: ItemOutcome }[];
   onCountryClick: (countryId: string) => void;
+  onSubdivisionClick: (subdivisionId: string) => void;
   onPinClick: (pinId: string) => void;
-  activeCitiesForExplore?: City[];
 }
 
 export const GlobeView: React.FC<GlobeViewProps> = ({
   mode,
+  regionScope,
   activeCountryIds,
+  activeSubdivisionIds,
   countryOutcomes,
   pinItems,
   revealedTargetCoords,
   revealedTargetLabel,
   selectedExploreCountry,
+  selectedExploreSubdivision,
   cameraTarget,
-  wrongFlashCountryId,
+  wrongFlashId,
   discoveredLabels,
   onCountryClick,
+  onSubdivisionClick,
   onPinClick,
 }) => {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -59,18 +69,20 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
   const [mapReady, setMapReady] = useState(false);
   const [hoveredName, setHoveredName] = useState<string | null>(null);
 
-  // Refs para callbacks actualizados dentro de listeners de MapLibre
   const modeRef = useRef(mode);
   modeRef.current = mode;
+  const scopeRef = useRef(regionScope);
+  scopeRef.current = regionScope;
   const onCountryClickRef = useRef(onCountryClick);
   onCountryClickRef.current = onCountryClick;
+  const onSubdivisionClickRef = useRef(onSubdivisionClick);
+  onSubdivisionClickRef.current = onSubdivisionClick;
   const onPinClickRef = useRef(onPinClick);
   onPinClickRef.current = onPinClick;
 
   const countriesGeoJSON = useMemo(() => getCountriesGeoJSON(), []);
   const graticuleGeoJSON = useMemo(() => getGraticuleGeoJSON(), []);
 
-  // Inicializar mapa MapLibre con proyección Globo 3D
   useEffect(() => {
     if (!containerRef.current) return;
 
@@ -80,7 +92,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
       center: cameraTarget.center,
       zoom: cameraTarget.zoom,
       minZoom: 0.7,
-      maxZoom: 8.5,
+      maxZoom: 9.0,
       pitch: 0,
       dragRotate: false,
       renderWorldCopies: true,
@@ -108,6 +120,10 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
           countries: {
             type: 'geojson',
             data: countriesGeoJSON,
+          },
+          subdivisions: {
+            type: 'geojson',
+            data: EMPTY_GEOJSON,
           },
           pins: {
             type: 'geojson',
@@ -172,6 +188,35 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
                 1.8,
               ],
               'line-opacity': 0.85,
+            },
+          },
+          {
+            id: 'subdivisions-fill',
+            type: 'fill',
+            source: 'subdivisions',
+            paint: {
+              'fill-color': ['get', 'atlasColor'],
+              'fill-opacity': 0.96,
+            },
+          },
+          {
+            id: 'subdivisions-border',
+            type: 'line',
+            source: 'subdivisions',
+            paint: {
+              'line-color': '#061a2e',
+              'line-width': [
+                'interpolate',
+                ['linear'],
+                ['zoom'],
+                3,
+                0.9,
+                5,
+                1.4,
+                8,
+                2.0,
+              ],
+              'line-opacity': 0.92,
             },
           },
           {
@@ -247,7 +292,6 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
       setMapReady(true);
     });
 
-    // Click inteligente: priorizamos pins (microestados / capitales / ciudades) con un área táctil generosa para móvil
     map.on('click', (e) => {
       const pad = 12;
       const bbox: [maplibregl.PointLike, maplibregl.PointLike] = [
@@ -255,6 +299,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
         [e.point.x + pad, e.point.y + pad],
       ];
 
+      // 1. Priorizar pines clicables (microestados, Ceuta/Melilla, capitales, ciudades)
       const pinHits = map.queryRenderedFeatures(bbox, { layers: ['pins-circle', 'pins-halo'] });
       if (pinHits.length > 0) {
         const pinId = pinHits[0].properties?.itemId;
@@ -264,11 +309,24 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
         }
       }
 
-      // En modo ciudades solo se seleccionan pines de ciudades
       if (modeRef.current === 'cities') {
         return;
       }
 
+      // 2. Si estamos en mapa de España (CCAA o Provincias), detectar clic en la subdivisión
+      if (scopeRef.current !== 'world') {
+        const subHits = map.queryRenderedFeatures(e.point, { layers: ['subdivisions-fill'] });
+        if (subHits.length > 0) {
+          const sid = subHits[0].properties?.subdivisionId;
+          if (sid) {
+            onSubdivisionClickRef.current(String(sid));
+            return;
+          }
+        }
+        return;
+      }
+
+      // 3. En modo Mundo / Continentes, detectar país
       const countryHits = map.queryRenderedFeatures(e.point, { layers: ['countries-fill'] });
       if (countryHits.length > 0) {
         const cid = countryHits[0].properties?.countryId;
@@ -283,22 +341,32 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
       const pinHits = map.queryRenderedFeatures(e.point, { layers: ['pins-circle', 'pins-halo'] });
       if (pinHits.length > 0) {
         map.getCanvas().style.cursor = 'pointer';
-        if (modeRef.current === 'explore') {
-          setHoveredName(String(pinHits[0].properties?.label || ''));
-        } else {
-          setHoveredName(null);
+        setHoveredName(
+          modeRef.current === 'explore' ? String(pinHits[0].properties?.label || '') : null
+        );
+        return;
+      }
+
+      if (scopeRef.current !== 'world') {
+        const subHits = map.queryRenderedFeatures(e.point, { layers: ['subdivisions-fill'] });
+        if (subHits.length > 0) {
+          map.getCanvas().style.cursor = modeRef.current === 'cities' ? 'grab' : 'pointer';
+          setHoveredName(
+            modeRef.current === 'explore' ? String(subHits[0].properties?.name || '') : null
+          );
+          return;
         }
+        map.getCanvas().style.cursor = 'grab';
+        setHoveredName(null);
         return;
       }
 
       const countryHits = map.queryRenderedFeatures(e.point, { layers: ['countries-fill'] });
       if (countryHits.length > 0 && countryHits[0].properties?.isSovereign) {
         map.getCanvas().style.cursor = modeRef.current === 'cities' ? 'grab' : 'pointer';
-        if (modeRef.current === 'explore') {
-          setHoveredName(String(countryHits[0].properties?.name || ''));
-        } else {
-          setHoveredName(null);
-        }
+        setHoveredName(
+          modeRef.current === 'explore' ? String(countryHits[0].properties?.name || '') : null
+        );
       } else {
         map.getCanvas().style.cursor = 'grab';
         setHoveredName(null);
@@ -322,14 +390,30 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
     };
   }, [countriesGeoJSON, graticuleGeoJSON]);
 
-  // Cambiar entre Globo 3D y Mapa 2D (como StudyGe)
+  // Cambiar entre Globo 3D y Mapa 2D
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !mapReady) return;
     map.setProjection({ type: isGlobe ? 'globe' : 'mercator' });
   }, [isGlobe, mapReady]);
 
-  // Animar la cámara suavemente al cambiar de región o cuando se revela un objetivo
+  // Cargar geometría de subdivisiones de España cuando corresponda
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !mapReady) return;
+    const src = map.getSource('subdivisions') as maplibregl.GeoJSONSource | undefined;
+    if (!src) return;
+
+    if (regionScope === 'spain-ccaa') {
+      src.setData(getSpainCCAAGeoJSON());
+    } else if (regionScope === 'spain-provinces') {
+      src.setData(getSpainProvincesGeoJSON());
+    } else {
+      src.setData(EMPTY_GEOJSON);
+    }
+  }, [regionScope, mapReady]);
+
+  // Animar la cámara suavemente al cambiar de región
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !mapReady) return;
@@ -341,15 +425,19 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
     });
   }, [cameraTarget.seq, mapReady]);
 
-  // Actualizar colores de los países en el globo según modo y progreso del quiz
+  // Actualizar colores de países y subdivisiones (CCAA / Provincias de España)
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !mapReady) return;
 
-    const activeSet = new Set(activeCountryIds);
+    const isSpainScope = regionScope !== 'world';
 
-    if (mode === 'explore') {
-      // Estilo StudyGe Atlas: colores vivos + país seleccionado destacado
+    // 1. Capa de países base
+    if (isSpainScope) {
+      map.setPaintProperty('countries-fill', 'fill-color', '#1f364b');
+      map.setPaintProperty('countries-fill', 'fill-opacity', 0.92);
+      map.setPaintProperty('countries-border', 'line-color', '#0a2238');
+    } else if (mode === 'explore') {
       const selectedId = selectedExploreCountry?.id;
       if (selectedId) {
         map.setPaintProperty('countries-fill', 'fill-color', [
@@ -391,68 +479,151 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
         0.92,
         0.35,
       ]);
+    } else {
+      const activeSet = new Set(activeCountryIds);
+      const matchArgs: (string | string[])[] = [];
+
+      for (const cid of activeSet) {
+        if (wrongFlashId && cid === wrongFlashId) {
+          matchArgs.push(cid, '#f43f5e');
+          continue;
+        }
+        if (mode === 'cities') {
+          matchArgs.push(cid, '#3b7c68');
+        } else {
+          const outcome = countryOutcomes[cid] || 'pending';
+          matchArgs.push(cid, outcome === 'pending' ? '#86c88a' : OUTCOME_COLORS[outcome]);
+        }
+      }
+
+      if (wrongFlashId && !activeSet.has(wrongFlashId) && !wrongFlashId.startsWith('es-')) {
+        matchArgs.push(wrongFlashId, '#f43f5e');
+      }
+
+      if (matchArgs.length > 0) {
+        map.setPaintProperty('countries-fill', 'fill-color', [
+          'match',
+          ['get', 'countryId'],
+          ...matchArgs,
+          '#29465b',
+        ]);
+      } else {
+        map.setPaintProperty('countries-fill', 'fill-color', '#29465b');
+      }
+
+      map.setPaintProperty('countries-fill', 'fill-opacity', 0.94);
+      map.setPaintProperty('countries-border', 'line-color', '#082035');
+      map.setPaintProperty('countries-border', 'line-width', [
+        'interpolate',
+        ['linear'],
+        ['zoom'],
+        1,
+        0.7,
+        4,
+        1.3,
+        7,
+        1.9,
+      ]);
+    }
+
+    // 2. Capa de subdivisiones de España (CCAA / Provincias)
+    if (!isSpainScope) return;
+
+    if (mode === 'explore') {
+      const selectedSubId = selectedExploreSubdivision?.id;
+      if (selectedSubId) {
+        map.setPaintProperty('subdivisions-fill', 'fill-color', [
+          'case',
+          ['==', ['get', 'subdivisionId'], selectedSubId],
+          '#fef08a',
+          ['get', 'atlasColor'],
+        ]);
+        map.setPaintProperty('subdivisions-border', 'line-color', [
+          'case',
+          ['==', ['get', 'subdivisionId'], selectedSubId],
+          '#ffffff',
+          '#061a2e',
+        ]);
+        map.setPaintProperty('subdivisions-border', 'line-width', [
+          'case',
+          ['==', ['get', 'subdivisionId'], selectedSubId],
+          2.6,
+          1.2,
+        ]);
+      } else {
+        map.setPaintProperty('subdivisions-fill', 'fill-color', ['get', 'atlasColor']);
+        map.setPaintProperty('subdivisions-border', 'line-color', '#061a2e');
+        map.setPaintProperty('subdivisions-border', 'line-width', [
+          'interpolate',
+          ['linear'],
+          ['zoom'],
+          3,
+          0.9,
+          5,
+          1.4,
+          8,
+          2.0,
+        ]);
+      }
       return;
     }
 
-    // En modo Quiz (Países / Capitales / Ciudades)
-    const matchArgs: (string | string[])[] = [];
+    const activeSubSet = new Set(activeSubdivisionIds);
+    const subMatchArgs: (string | string[])[] = [];
 
-    for (const cid of activeSet) {
-      if (wrongFlashCountryId && cid === wrongFlashCountryId) {
-        matchArgs.push(cid, '#f43f5e');
+    for (const sid of activeSubSet) {
+      if (wrongFlashId && sid === wrongFlashId) {
+        subMatchArgs.push(sid, '#f43f5e');
         continue;
       }
       if (mode === 'cities') {
-        // En modo ciudades resaltamos suavemente los países de la región como contexto geográfico
-        matchArgs.push(cid, '#3b7c68');
+        subMatchArgs.push(sid, '#3b7c68');
       } else {
-        const outcome = countryOutcomes[cid] || 'pending';
-        if (outcome === 'pending') {
-          matchArgs.push(cid, '#86c88a'); // Verde Seterra limpio para países activos por responder
-        } else {
-          matchArgs.push(cid, OUTCOME_COLORS[outcome]);
-        }
+        const outcome = countryOutcomes[sid] || 'pending';
+        subMatchArgs.push(sid, outcome === 'pending' ? '#86c88a' : OUTCOME_COLORS[outcome]);
       }
     }
 
-    if (wrongFlashCountryId && !activeSet.has(wrongFlashCountryId)) {
-      matchArgs.push(wrongFlashCountryId, '#f43f5e');
+    if (wrongFlashId && !activeSubSet.has(wrongFlashId) && wrongFlashId.startsWith('es-')) {
+      subMatchArgs.push(wrongFlashId, '#f43f5e');
     }
 
-    if (matchArgs.length > 0) {
-      map.setPaintProperty('countries-fill', 'fill-color', [
+    if (subMatchArgs.length > 0) {
+      map.setPaintProperty('subdivisions-fill', 'fill-color', [
         'match',
-        ['get', 'countryId'],
-        ...matchArgs,
-        '#29465b', // Países fuera de la región del quiz (azul-gris tenue)
+        ['get', 'subdivisionId'],
+        ...subMatchArgs,
+        '#2e4d63',
       ]);
     } else {
-      map.setPaintProperty('countries-fill', 'fill-color', '#29465b');
+      map.setPaintProperty('subdivisions-fill', 'fill-color', '#2e4d63');
     }
 
-    map.setPaintProperty('countries-fill', 'fill-opacity', 0.94);
-    map.setPaintProperty('countries-border', 'line-color', '#082035');
-    map.setPaintProperty('countries-border', 'line-width', [
+    map.setPaintProperty('subdivisions-border', 'line-color', '#061a2e');
+    map.setPaintProperty('subdivisions-border', 'line-width', [
       'interpolate',
       ['linear'],
       ['zoom'],
-      1,
-      0.7,
-      4,
-      1.3,
-      7,
-      1.9,
+      3,
+      0.9,
+      5,
+      1.4,
+      8,
+      2.0,
     ]);
   }, [
     mode,
+    regionScope,
     activeCountryIds,
+    activeSubdivisionIds,
     countryOutcomes,
     selectedExploreCountry,
-    wrongFlashCountryId,
+    selectedExploreSubdivision,
+    wrongFlashId,
     mapReady,
   ]);
 
-  // Actualizar capa de pines (microestados en Países, capitales en Capitales, ciudades en Ciudades)
+  // Actualizar capa de pines
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !mapReady) return;
@@ -462,7 +633,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
     }
   }, [pinItems, mapReady]);
 
-  // Pulso rojo animado cuando se revela el objetivo tras 3 fallos (estilo Seterra)
+  // Pulso rojo animado al revelar tras 3 fallos
   useEffect(() => {
     const map = mapRef.current;
     pulseMarkerRef.current?.remove();
@@ -485,12 +656,12 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
 
     map.flyTo({
       center: revealedTargetCoords,
-      zoom: Math.max(map.getZoom(), 3.2),
+      zoom: Math.max(map.getZoom(), regionScope === 'world' ? 3.2 : 5.5),
       duration: 900,
     });
-  }, [revealedTargetCoords, revealedTargetLabel, mapReady]);
+  }, [revealedTargetCoords, revealedTargetLabel, regionScope, mapReady]);
 
-  // Etiquetas limpias para elementos recién descubiertos (mostramos las últimas 18 para mantener el globo nítido)
+  // Etiquetas limpias para elementos descubiertos
   useEffect(() => {
     const map = mapRef.current;
     discoveredMarkersRef.current.forEach((m) => m.remove());
@@ -510,32 +681,47 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
     });
   }, [discoveredLabels, mode, mapReady]);
 
-  // Marcador de capital en Modo Explorar cuando se selecciona un país
+  // Marcador de capital en Modo Explorar (País o CCAA/Provincia de España)
   useEffect(() => {
     const map = mapRef.current;
     exploreCapitalMarkerRef.current?.remove();
     exploreCapitalMarkerRef.current = null;
 
-    if (!map || !mapReady || mode !== 'explore' || !selectedExploreCountry) return;
+    if (!map || !mapReady || mode !== 'explore') return;
+
+    const targetCap =
+      regionScope !== 'world' && selectedExploreSubdivision
+        ? {
+            name: selectedExploreSubdivision.capital,
+            coords: selectedExploreSubdivision.capitalCoords,
+          }
+        : selectedExploreCountry
+        ? {
+            name: selectedExploreCountry.capital,
+            coords: selectedExploreCountry.capitalCoords,
+          }
+        : null;
+
+    if (!targetCap) return;
 
     const el = document.createElement('div');
     el.className = 'pointer-events-none flex flex-col items-center';
     el.innerHTML = `
       <div class="rounded-full bg-slate-950/90 px-2.5 py-0.5 text-[11px] font-semibold text-amber-300 shadow-lg border border-amber-400/50 whitespace-nowrap mb-1">
-        ★ ${selectedExploreCountry.capital}
+        ★ ${targetCap.name}
       </div>
       <div class="h-3 w-3 rounded-full bg-amber-400 border-2 border-slate-950 shadow"></div>
     `;
 
     exploreCapitalMarkerRef.current = new maplibregl.Marker({ element: el, anchor: 'bottom' })
-      .setLngLat(selectedExploreCountry.capitalCoords)
+      .setLngLat(targetCap.coords)
       .addTo(map);
-  }, [selectedExploreCountry, mode, mapReady]);
+  }, [selectedExploreCountry, selectedExploreSubdivision, regionScope, mode, mapReady]);
 
   const handleZoom = (delta: number) => {
     const map = mapRef.current;
     if (!map) return;
-    map.easeTo({ zoom: Math.min(8.5, Math.max(0.8, map.getZoom() + delta)), duration: 280 });
+    map.easeTo({ zoom: Math.min(9.0, Math.max(0.8, map.getZoom() + delta)), duration: 280 });
   };
 
   const handleRecenter = () => {
@@ -552,14 +738,36 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
     <div className="globe-canvas-wrapper">
       <div ref={containerRef} className="h-full w-full" />
 
-      {/* Etiqueta hover en modo Explorar (escritorio) */}
+      {/* Etiqueta hover en modo Explorar */}
       {mode === 'explore' && hoveredName && (
         <div className="pointer-events-none fixed bottom-20 left-1/2 z-20 -translate-x-1/2 rounded-full bg-slate-950/85 px-3.5 py-1 text-xs font-semibold text-sky-200 backdrop-blur border border-sky-400/30 shadow-lg">
           {hoveredName}
         </div>
       )}
 
-      {/* Controles del globo (estilo StudyGe: 3D/2D + Zoom + Centrar) */}
+      {/* Botón rápido de Canarias cuando estás en mapa de España */}
+      {regionScope !== 'world' && (
+        <div className="fixed bottom-5 left-3.5 z-20 flex items-center gap-2 sm:bottom-6 sm:left-5">
+          <button
+            onClick={() => {
+              const map = mapRef.current;
+              if (!map) return;
+              map.flyTo({ center: [-15.7, 28.3], zoom: 6.2, duration: 850 });
+            }}
+            className="rounded-2xl border border-amber-400/40 bg-slate-900/90 px-3 py-2 text-xs font-bold text-amber-200 shadow-lg backdrop-blur transition hover:bg-slate-800 active:scale-95"
+          >
+            🏝️ Ir a Canarias
+          </button>
+          <button
+            onClick={handleRecenter}
+            className="rounded-2xl border border-sky-400/30 bg-slate-900/90 px-3 py-2 text-xs font-bold text-sky-200 shadow-lg backdrop-blur transition hover:bg-slate-800 active:scale-95"
+          >
+            🇪🇸 Península
+          </button>
+        </div>
+      )}
+
+      {/* Controles del globo (3D/2D + Zoom + Centrar) */}
       <div className="fixed bottom-5 right-3.5 z-20 flex flex-col gap-2 sm:bottom-6 sm:right-5">
         <button
           onClick={() => setIsGlobe((v) => !v)}
@@ -607,8 +815,8 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
         </div>
       </div>
 
-      {/* Leyenda rápida de intentos en modo quiz */}
-      {mode !== 'explore' && (
+      {/* Leyenda rápida de intentos en modo quiz (ocultada en móvil o si está el botón de Canarias en móvil) */}
+      {mode !== 'explore' && regionScope === 'world' && (
         <div className="pointer-events-none fixed bottom-5 left-3.5 z-20 hidden items-center gap-2.5 rounded-2xl bg-slate-950/75 px-3 py-1.5 text-[11px] font-medium text-slate-300 backdrop-blur border border-white/10 sm:flex">
           <span className="flex items-center gap-1">
             <span className="h-2.5 w-2.5 rounded-full bg-green-500" /> 1º intento
@@ -628,5 +836,4 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
   );
 };
 
-// Re-export helper so callers can check country existence cleanly
 export { COUNTRIES_BY_ID };
