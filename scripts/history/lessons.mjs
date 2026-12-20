@@ -70,7 +70,7 @@ export function validateLesson(lesson, raw) {
       if (!t) { problems.push(`escena ${i + 1}: falta el texto ${lang}`); continue; }
       const words = t.split(/\s+/).length;
       if (words > 70) problems.push(`escena ${i + 1} ${lang}: ${words} palabras (máx. 70)`);
-      const { missingNumbers, missingNames } = checkLessonText(t, texts, lesson.allowNames ?? []);
+      const { missingNumbers, missingNames } = checkLessonText(t, texts, lesson.aliases ?? {});
       if (missingNumbers.length) problems.push(`escena ${i + 1} ${lang}: cifras sin fuente: ${missingNumbers.join(', ')}`);
       if (missingNames.length) problems.push(`escena ${i + 1} ${lang}: nombres sin fuente: ${missingNames.join(', ')}`);
     }
@@ -80,6 +80,12 @@ export function validateLesson(lesson, raw) {
     }
     if (s.photo && !raw.photos[s.photo]?.allowed) problems.push(`escena ${i + 1}: foto sin licencia libre o no descargada: ${s.photo}`);
   });
+  for (const lang of ['es', 'en']) {
+    (lesson.summary?.[lang] ?? []).forEach((t, i) => {
+      const { missingNumbers, missingNames } = checkLessonText(t, texts, lesson.aliases ?? {});
+      if (missingNumbers.length || missingNames.length) problems.push(`resumen ${lang} ${i + 1}: sin fuente: ${[...missingNumbers, ...missingNames].join(', ')}`);
+    });
+  }
   return problems.map((p) => `${lesson.id}: ${p}`);
 }
 

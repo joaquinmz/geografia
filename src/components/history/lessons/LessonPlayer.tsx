@@ -99,7 +99,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
         type: 'fill',
         source: 'countries',
         filter: ['in', ['get', 'countryId'], ['literal', []]],
-        paint: { 'fill-color': '#f59e0b', 'fill-opacity': 0.55, 'fill-opacity-transition': { duration: 900 } },
+        paint: { 'fill-color': '#f59e0b', 'fill-opacity': 0.85, 'fill-opacity-transition': { duration: 900 } },
       },
       before,
     );
@@ -132,7 +132,11 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       paint: { 'icon-color': ['get', 'color'], 'icon-opacity': ['get', 'o'] },
     });
     for (const l of POINT_LAYERS) if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', 'none');
+    // Mapa apagado (como una pizarra) para que resalten las zonas y las flechas.
+    const fill = map.getPaintProperty('countries-fill', 'fill-color');
+    map.setPaintProperty('countries-fill', 'fill-color', '#2b3f57');
     return () => {
+      map.setPaintProperty('countries-fill', 'fill-color', fill ?? ['get', 'atlasColor']);
       document.body.classList.remove('lesson-open');
       window.speechSynthesis?.cancel();
       for (const l of ['lesson-heads', 'lesson-arrows-line', 'lesson-arrows-glow', 'lesson-highlight']) if (map.getLayer(l)) map.removeLayer(l);

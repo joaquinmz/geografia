@@ -1,13 +1,13 @@
 // Iconos de los puntos de Historia: un dibujo blanco por tipo sobre un círculo del color de la categoría.
 // Se dibujan en un canvas al cargar el mapa (sin archivos de imagen que descargar).
 
-export const CATEGORY_META: Record<string, { label: string; color: string }> = {
-  monumentos: { label: 'Monumentos y patrimonio', color: '#d97706' },
-  guerras: { label: 'Guerras y batallas', color: '#dc2626' },
-  ciencia: { label: 'Ciencia', color: '#0891b2' },
-  hitos: { label: 'Hitos históricos', color: '#7c3aed' },
-  ingenieria: { label: 'Ingeniería', color: '#475569' },
-  arte: { label: 'Arte, exploraciones y descubrimientos', color: '#db2777' },
+export const CATEGORY_META: Record<string, { label: string; labelEn: string; color: string }> = {
+  monumentos: { label: 'Monumentos y patrimonio', labelEn: 'Monuments and heritage', color: '#d97706' },
+  guerras: { label: 'Guerras y batallas', labelEn: 'Wars and battles', color: '#dc2626' },
+  ciencia: { label: 'Ciencia', labelEn: 'Science', color: '#0891b2' },
+  hitos: { label: 'Hitos históricos', labelEn: 'Historic milestones', color: '#7c3aed' },
+  ingenieria: { label: 'Ingeniería', labelEn: 'Engineering', color: '#475569' },
+  arte: { label: 'Arte, exploraciones y descubrimientos', labelEn: 'Art, exploration and discovery', color: '#db2777' },
 };
 
 // Trazos en una caja de 24×24 (líneas blancas).

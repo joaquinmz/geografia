@@ -20,12 +20,16 @@ export function lessonClaims(text) {
   return { numbers, names: [...names] };
 }
 
-export function checkLessonText(text, sources, allowNames = []) {
+/**
+ * @param aliases nombre en el texto → forma en que sale en las fuentes (p. ej. «Hawái» → «Hawaii»):
+ *                la forma de la fuente también tiene que aparecer.
+ */
+export function checkLessonText(text, sources, aliases = {}) {
   const hay = joinThousands(norm(sources.join(' \n ')));
-  const allow = new Set(allowNames.map(norm));
+  const alias = Object.fromEntries(Object.entries(aliases).flatMap(([k, v]) => k.split(/\s+/).map((w) => [norm(w), norm(v)])));
   const { numbers, names } = lessonClaims(text);
   return {
     missingNumbers: numbers.filter((n) => !hay.includes(n.replace(',', '.')) && !hay.includes(n)),
-    missingNames: names.filter((n) => !hay.includes(norm(n)) && !allow.has(norm(n))),
+    missingNames: names.filter((n) => !hay.includes(norm(n)) && !(alias[norm(n)] && hay.includes(alias[norm(n)]))),
   };
 }
