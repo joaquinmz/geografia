@@ -2,6 +2,359 @@
   {
     "qid": "Q48314",
     "rank": 1,
-    "type": "batalla"
+    "type": "batalla",
+    "name": "Batalla de Waterloo"
+  },
+  {
+    "qid": "Q38789",
+    "rank": 1,
+    "type": "batalla",
+    "name": "Batalla de Stalingrado"
+  },
+  {
+    "qid": "Q16470",
+    "rank": 1,
+    "type": "batalla",
+    "name": "Desembarco de Normandía"
+  },
+  {
+    "qid": "Q52418",
+    "rank": 1,
+    "type": "bombardeo",
+    "name": "Ataque a Pearl Harbor"
+  },
+  {
+    "qid": "Q703203",
+    "rank": 1,
+    "type": "bombardeo",
+    "name": "Bombardeo atómico de Hiroshima"
+  },
+  {
+    "qid": "Q4382340",
+    "rank": 2,
+    "type": "bombardeo",
+    "name": "Bombardeo atómico de Nagasaki"
+  },
+  {
+    "qid": "Q170351",
+    "rank": 1,
+    "type": "bombardeo",
+    "name": "Bombardeo de Guernica"
+  },
+  {
+    "qid": "Q131969",
+    "rank": 1,
+    "type": "batalla",
+    "name": "Batalla de las Termópilas"
+  },
+  {
+    "qid": "Q83224",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla de Hastings"
+  },
+  {
+    "qid": "Q134114",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla de Austerlitz"
+  },
+  {
+    "qid": "Q184320",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla de Borodinó"
+  },
+  {
+    "qid": "Q171416",
+    "rank": 2,
+    "type": "naval",
+    "name": "Batalla de Trafalgar",
+    "sea": true
+  },
+  {
+    "qid": "Q151005",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Leipzig"
+  },
+  {
+    "qid": "Q154426",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Jena-Auerstedt"
+  },
+  {
+    "qid": "Q1364346",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Bailén"
+  },
+  {
+    "qid": "Q209716",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Sitio de Zaragoza"
+  },
+  {
+    "qid": "Q130847",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla de Verdún"
+  },
+  {
+    "qid": "Q132568",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla del Somme"
+  },
+  {
+    "qid": "Q164983",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla de Galípoli"
+  },
+  {
+    "qid": "Q33132",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla de Gettysburg"
+  },
+  {
+    "qid": "Q459447",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Yorktown"
+  },
+  {
+    "qid": "Q173034",
+    "rank": 2,
+    "type": "naval",
+    "name": "Batalla de Midway",
+    "sea": true
+  },
+  {
+    "qid": "Q192660",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Okinawa"
+  },
+  {
+    "qid": "Q180182",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Iwo Jima"
+  },
+  {
+    "qid": "Q130861",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla de Kursk"
+  },
+  {
+    "qid": "Q151860",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Sitio de Leningrado"
+  },
+  {
+    "qid": "Q154182",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla de Berlín"
+  },
+  {
+    "qid": "Q151018",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de las Ardenas"
+  },
+  {
+    "qid": "Q335288",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Montecassino"
+  },
+  {
+    "qid": "Q189930",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Arnhem"
+  },
+  {
+    "qid": "Q208529",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Dunkerque"
+  },
+  {
+    "qid": "Q533034",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla de Westerplatte"
+  },
+  {
+    "qid": "Q1402078",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Alzamiento de Varsovia"
+  },
+  {
+    "qid": "Q1280119",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla del Ebro"
+  },
+  {
+    "qid": "Q1467456",
+    "rank": 4,
+    "type": "batalla",
+    "name": "Batalla de Teruel"
+  },
+  {
+    "qid": "Q165425",
+    "rank": 2,
+    "type": "naval",
+    "name": "Batalla de Lepanto",
+    "sea": true
+  },
+  {
+    "qid": "Q178850",
+    "rank": 3,
+    "type": "naval",
+    "name": "Batalla de Salamina",
+    "sea": true
+  },
+  {
+    "qid": "Q31900",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla de Maratón"
+  },
+  {
+    "qid": "Q179591",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Batalla de Cannas"
+  },
+  {
+    "qid": "Q179670",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Gaugamela"
+  },
+  {
+    "qid": "Q131386",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Alesia"
+  },
+  {
+    "qid": "Q87779",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla del bosque de Teutoburgo"
+  },
+  {
+    "qid": "Q219697",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de las Navas de Tolosa"
+  },
+  {
+    "qid": "Q160077",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Caída de Constantinopla"
+  },
+  {
+    "qid": "Q200855",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Viena"
+  },
+  {
+    "qid": "Q33570",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Grunwald"
+  },
+  {
+    "qid": "Q152486",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Poltava"
+  },
+  {
+    "qid": "Q188495",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Agincourt"
+  },
+  {
+    "qid": "Q604897",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Dien Bien Phu"
+  },
+  {
+    "qid": "Q82542",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Ofensiva del Tet"
+  },
+  {
+    "qid": "Q934157",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Ayacucho"
+  },
+  {
+    "qid": "Q1150410",
+    "rank": 4,
+    "type": "batalla",
+    "name": "Batalla de Boyacá"
+  },
+  {
+    "qid": "Q234188",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Sekigahara"
+  },
+  {
+    "qid": "Q153858",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Tannenberg"
+  },
+  {
+    "qid": "Q815108",
+    "rank": 4,
+    "type": "batalla",
+    "name": "Asedio del Alcázar de Toledo"
+  },
+  {
+    "qid": "Q173077",
+    "rank": 3,
+    "type": "batalla",
+    "name": "Batalla de Tours"
+  },
+  {
+    "qid": "Q483039",
+    "rank": 4,
+    "type": "batalla",
+    "name": "Batalla de Incheon"
+  },
+  {
+    "qid": "Q747589",
+    "rank": 4,
+    "type": "batalla",
+    "name": "Battle of Isandlwana"
+  },
+  {
+    "qid": "Q153376",
+    "rank": 2,
+    "type": "batalla",
+    "name": "Segunda batalla de El Alamein"
   }
 ]
