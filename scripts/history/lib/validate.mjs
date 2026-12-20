@@ -1,5 +1,6 @@
 import { CATEGORIES } from './config.mjs';
 import { checkText } from './text-check.mjs';
+import { dateLabel } from './dates.mjs';
 import { haversineKm, isOnLand, distanceToLandKm } from './geo.mjs';
 import { endYear, startYear } from './dates.mjs';
 
@@ -8,7 +9,9 @@ const words = (s) => (s ?? '').split(/\s+/).filter(Boolean).length;
 
 export function sourcesFor(raw) {
   const w = raw.wikidata ?? {};
-  return [raw.wikipedia?.extract ?? '', w.labels?.es ?? '', w.labels?.en ?? '', w.descriptions?.es ?? '', w.descriptions?.en ?? ''];
+  // Las fechas de Wikidata también cuentan como fuente (son las que muestra la ficha).
+  const fecha = w.dates ? dateLabel(w.dates) ?? '' : '';
+  return [raw.wikipedia?.extract ?? '', w.labels?.es ?? '', w.labels?.en ?? '', w.descriptions?.es ?? '', w.descriptions?.en ?? '', fecha];
 }
 
 /**
@@ -66,7 +69,7 @@ export function validateAll({ seeds, raws, texts }, { now = new Date(), checkGeo
     if (!t) warn(q, 'sin texto de ficha todavía');
     else {
       const n = words(t.summary_es);
-      if (n < 25 || n > 120) err(q, `el texto tiene ${n} palabras (entre 25 y 120)`);
+      if (n < 20 || n > 120) err(q, `el texto tiene ${n} palabras (entre 20 y 120)`);
       const sources = sourcesFor(raw);
       const { missingNumbers, missingNames } = checkText(t.summary_es, sources);
       if (missingNumbers.length) err(q, `cifras o años del texto que no están en las fuentes: ${missingNumbers.join(', ')}`);

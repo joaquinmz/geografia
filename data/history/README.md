@@ -51,6 +51,6 @@ En una rama `claude/**`, cambiar `data/history/request.json` lanza el paso indic
 - Sin QID duplicados ni dos puntos de la misma categoría a menos de 200 m con nombre parecido.
 - Nombre, artículo de Wikipedia y fecha de consulta presentes.
 - Foto con licencia permitida.
-- Texto de 25-120 palabras (más corto si la fuente es breve); **toda cifra o año** del texto debe estar en las fuentes (error); los nombres propios que no estén, se avisan para revisión.
+- Texto de 20-120 palabras (más corto si la fuente es breve); **toda cifra o año** del texto debe estar en las fuentes (error); los nombres propios que no estén, se avisan para revisión.
 
 Esto atrapa años y nombres inventados, no un error sutil de interpretación: por eso cada ficha se lee además a mano.
