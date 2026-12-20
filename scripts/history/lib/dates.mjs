@@ -7,7 +7,7 @@ export function dateEs(d) {
   const y = Math.abs(d.y);
   if (d.precision >= 11 && d.m && d.d) return `${d.d} de ${MESES[d.m - 1]} de ${y}${era}`;
   if (d.precision === 10 && d.m) return `${MESES[d.m - 1]} de ${y}${era}`;
-  if (d.precision === 8) return `${Math.floor(y / 10) * 10}s${era}`;
+  if (d.precision === 8) return `década de ${Math.floor(y / 10) * 10}${era}`;
   if (d.precision === 7) return `siglo ${toRoman(Math.ceil(y / 100))}${era}`;
   return `${y}${era}`;
 }

@@ -35,7 +35,7 @@ test('parseTime respeta la precisión', () => {
 });
 
 test('licencias de foto', () => {
-  for (const l of ['CC BY-SA 4.0', 'CC BY 3.0', 'CC0', 'Public domain']) assert.ok(isAllowedLicense(l), l);
+  for (const l of ['CC BY-SA 4.0', 'CC BY 3.0', 'CC0', 'Public domain', 'FAL', 'GFDL 1.2', 'Attribution']) assert.ok(isAllowedLicense(l), l);
   for (const l of ['CC BY-NC 4.0', 'All rights reserved', '']) assert.ok(!isAllowedLicense(l), l);
 });
 
