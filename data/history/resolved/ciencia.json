@@ -182,12 +182,6 @@
     ]
   },
   {
-    "name": "Observatorio Ulugh Beg",
-    "rank": 3,
-    "type": "observatorio",
-    "candidates": []
-  },
-  {
     "name": "Jantar Mantar (Jaipur)",
     "rank": 3,
     "type": "observatorio",
@@ -415,12 +409,6 @@
     ]
   },
   {
-    "name": "Centro Espacial Kennedy",
-    "rank": 1,
-    "type": "cohete",
-    "candidates": []
-  },
-  {
     "name": "Cosmódromo de Baikonur",
     "rank": 1,
     "type": "cohete",
@@ -490,12 +478,6 @@
         "description": "proyecto de desarrollo núclear liderado por Estados Unidos durante la Segunda Guerra Mundial"
       }
     ]
-  },
-  {
-    "name": "Laboratorio de Menlo Park",
-    "rank": 2,
-    "type": "laboratorio",
-    "candidates": []
   },
   {
     "name": "Bletchley Park",
@@ -588,12 +570,6 @@
         "description": "biblioteca de la Antigüedad, en el Antiguo Egipto; en su época, la más grande del mundo"
       }
     ]
-  },
-  {
-    "name": "Observatorio de Maragheh",
-    "rank": 3,
-    "type": "observatorio",
-    "candidates": []
   },
   {
     "name": "Instituto de Tecnología de Massachusetts",
@@ -820,6 +796,80 @@
         "qid": "Q61509",
         "label": "viaje",
         "description": "movimiento de personas entre ubicaciones geográficas"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio de Ulugh Beg",
+    "rank": 3,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q608580",
+        "label": "Observatorio de Ulugh Beg",
+        "description": "observatorio astronómico en Samarcanda"
+      }
+    ]
+  },
+  {
+    "name": "Centro espacial John F. Kennedy",
+    "rank": 1,
+    "type": "cohete",
+    "candidates": [
+      {
+        "qid": "Q48821",
+        "label": "Centro Espacial John F. Kennedy",
+        "description": "sitio de lanzamiento espacial de los Estados Unidos en Florida"
+      }
+    ]
+  },
+  {
+    "name": "Thomas Edison National Historical Park",
+    "rank": 2,
+    "type": "laboratorio",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q7789244",
+        "label": "Thomas Edison National Historical Park",
+        "description": "national Historical Park of the United States"
+      }
+    ]
+  },
+  {
+    "name": "Maragheh observatory",
+    "rank": 3,
+    "type": "observatorio",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q2461462",
+        "label": "Maragheh Observatory",
+        "description": "observatory in Maragheh, Iranian national heritage site"
+      }
+    ]
+  },
+  {
+    "name": "Torre Einstein",
+    "rank": 3,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q321789",
+        "label": "Torre Einstein",
+        "description": "observatorio astrofísico"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio Lowell",
+    "rank": 4,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q466895",
+        "label": "Observatorio Lowell",
+        "description": "observatorio astronómico de Estados Unidos"
       }
     ]
   }

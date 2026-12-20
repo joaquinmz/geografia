@@ -92,18 +92,6 @@
     ]
   },
   {
-    "name": "Ferrocarril Liverpool-Mánchester",
-    "rank": 2,
-    "type": "ferrocarril",
-    "candidates": []
-  },
-  {
-    "name": "Ferrocarril Stockton-Darlington",
-    "rank": 2,
-    "type": "ferrocarril",
-    "candidates": []
-  },
-  {
     "name": "Ferrocarril Transiberiano",
     "rank": 2,
     "type": "ferrocarril",
@@ -508,12 +496,6 @@
     ]
   },
   {
-    "name": "Muralla de Adriano",
-    "rank": 2,
-    "type": "muralla",
-    "candidates": []
-  },
-  {
     "name": "Línea Maginot",
     "rank": 3,
     "type": "muralla",
@@ -708,6 +690,124 @@
         "qid": "Q52505",
         "label": "puente de Rialto",
         "description": "puente de Venecia"
+      }
+    ]
+  },
+  {
+    "name": "Liverpool and Manchester Railway",
+    "rank": 2,
+    "type": "ferrocarril",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q1398696",
+        "label": "Liverpool and Manchester Railway",
+        "description": "railway opened on 15 September 1830 between the Lancashire towns of Liverpool and Manchester"
+      },
+      {
+        "qid": "Q119836232",
+        "label": "Liverpool and Manchester Railway 0–2–2 Locomotive 'Northumbrian'",
+        "description": "painting by Henry Maurice Whitcombe (1900–1984), National Railway Museum"
+      },
+      {
+        "qid": "Q119721434",
+        "label": "Liverpool and Manchester Railway 0–4–0 Locomotive 'Samson'",
+        "description": "painting by G. Harrison (active 20th C), National Railway Museum"
+      },
+      {
+        "qid": "Q132739781",
+        "label": "Liverpool and Manchester Railway Operations, 1831-1845",
+        "description": "journal article from 'Technology and Culture' published in 1975"
+      }
+    ]
+  },
+  {
+    "name": "Stockton and Darlington Railway",
+    "rank": 2,
+    "type": "ferrocarril",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q375044",
+        "label": "Stockton and Darlington Railway",
+        "description": "English railway company, 1825 to 1863"
+      },
+      {
+        "qid": "Q738131",
+        "label": "Stockton and Darlington Railway No. 1 “Locomotion”",
+        "description": "early steam locomotive"
+      },
+      {
+        "qid": "Q26568076",
+        "label": "Stockton And Darlington Railway Marker About 530 Metres South Of Weatherhill Engine",
+        "description": "architectural structure in Stanhope, County Durham, England, UK"
+      },
+      {
+        "qid": "Q119061613",
+        "label": "Stockton and Darlington Railway 2–2–2 Locomotive No. 52 'Comet'",
+        "description": "painting by unknown artist, National Railway Museum"
+      },
+      {
+        "qid": "Q119518099",
+        "label": "Stockton and Darlington Railway Locomotive No. 1, 'Locomotion'",
+        "description": "painting by R. Wake, National Railway Museum"
+      }
+    ]
+  },
+  {
+    "name": "Muro de Adriano",
+    "rank": 2,
+    "type": "muralla",
+    "candidates": [
+      {
+        "qid": "Q57357",
+        "label": "Muro de Adriano",
+        "description": "muralla romana"
+      }
+    ]
+  },
+  {
+    "name": "The Iron Bridge",
+    "rank": 2,
+    "type": "puente",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q99200",
+        "label": "The Iron Bridge",
+        "description": "bridge that crosses the River Severn in Shropshire, England"
+      },
+      {
+        "qid": "Q97441248",
+        "label": "The Iron Bridge",
+        "description": "book published in 1979"
+      },
+      {
+        "qid": "Q97441236",
+        "label": "The Iron Bridge",
+        "description": "book by Neil Cossons and Barrie Trinder"
+      },
+      {
+        "qid": "Q76399871",
+        "label": "The Iron Bridge",
+        "description": "2019 Polish film"
+      },
+      {
+        "qid": "Q70628069",
+        "label": "Iron Bridge",
+        "description": "pub in Exeter, Devon, UK"
+      }
+    ]
+  },
+  {
+    "name": "Puente de Vizcaya",
+    "rank": 3,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q331996",
+        "label": "puente Vizcaya",
+        "description": "patrimonio construído vasco destacado en Portugalete y Bilbao"
       }
     ]
   }

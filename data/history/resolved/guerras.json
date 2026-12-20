@@ -339,12 +339,6 @@
     ]
   },
   {
-    "name": "Batalla de Tannenberg (1914)",
-    "rank": 3,
-    "type": "batalla",
-    "candidates": []
-  },
-  {
     "name": "Batalla de Tannenberg (1410)",
     "rank": 3,
     "type": "batalla",
@@ -626,12 +620,6 @@
     ]
   },
   {
-    "name": "Sitio del Alcázar de Toledo",
-    "rank": 4,
-    "type": "batalla",
-    "candidates": []
-  },
-  {
     "name": "Batalla de Lepanto",
     "rank": 2,
     "type": "naval",
@@ -763,12 +751,6 @@
     ]
   },
   {
-    "name": "Batalla de Poitiers (732)",
-    "rank": 3,
-    "type": "batalla",
-    "candidates": []
-  },
-  {
     "name": "Batalla de las Navas de Tolosa",
     "rank": 3,
     "type": "batalla",
@@ -885,12 +867,6 @@
     ]
   },
   {
-    "name": "Batalla de Inchon",
-    "rank": 4,
-    "type": "batalla",
-    "candidates": []
-  },
-  {
     "name": "Batalla de Ayacucho",
     "rank": 3,
     "type": "batalla",
@@ -930,12 +906,6 @@
     ]
   },
   {
-    "name": "Batalla de Isandlwana",
-    "rank": 4,
-    "type": "batalla",
-    "candidates": []
-  },
-  {
     "name": "Batalla de Sekigahara",
     "rank": 3,
     "type": "batalla",
@@ -944,6 +914,94 @@
         "qid": "Q234188",
         "label": "Batalla de Sekigahara",
         "description": "Batalla Decisiva del Japón Feudal Durante Sengoku Jidai"
+      }
+    ]
+  },
+  {
+    "name": "Batalla de Tannenberg",
+    "rank": 3,
+    "type": "batalla",
+    "candidates": [
+      {
+        "qid": "Q153858",
+        "label": "Batalla de Tannenberg",
+        "description": "batalla del frente oriental durante la Primera Guerra Mundial"
+      },
+      {
+        "qid": "Q298370",
+        "label": "Batalla de Tannenberg",
+        "description": "página de desambiguación de Wikimedia"
+      }
+    ]
+  },
+  {
+    "name": "Asedio del Alcázar de Toledo",
+    "rank": 4,
+    "type": "batalla",
+    "candidates": [
+      {
+        "qid": "Q815108",
+        "label": "Asedio del Alcázar de Toledo",
+        "description": "batalla de la guerra civil española"
+      }
+    ]
+  },
+  {
+    "name": "Batalla de Tours",
+    "rank": 3,
+    "type": "batalla",
+    "candidates": [
+      {
+        "qid": "Q173077",
+        "label": "Batalla de Poitiers",
+        "description": "batalla que evitó la expansión del Islam por Europa"
+      },
+      {
+        "qid": "Q125178968",
+        "label": "batalla de Tours (1589)",
+        "description": "1589 battle"
+      }
+    ]
+  },
+  {
+    "name": "Batalla de Incheon",
+    "rank": 4,
+    "type": "batalla",
+    "candidates": [
+      {
+        "qid": "Q483039",
+        "label": "Batalla de Incheon",
+        "description": "Operación militar durante la Guerra de Corea"
+      }
+    ]
+  },
+  {
+    "name": "Battle of Isandlwana",
+    "rank": 4,
+    "type": "batalla",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q747589",
+        "label": "Battle of Isandlwana",
+        "description": "1879 first major encounter in the Anglo–Zulu War"
+      },
+      {
+        "qid": "Q119668731",
+        "label": "Battle of Isandlwana",
+        "description": "painting by Chester Joseph Barecki (1915–1979), The Regimental Museum of The Royal Welsh"
+      }
+    ]
+  },
+  {
+    "name": "Segunda batalla de El Alamein",
+    "rank": 2,
+    "type": "batalla",
+    "candidates": [
+      {
+        "qid": "Q153376",
+        "label": "Segunda batalla de El Alamein",
+        "description": "batalla en el norte de África durante la Segunda Guerra Mundial"
       }
     ]
   }

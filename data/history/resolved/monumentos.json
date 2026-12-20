@@ -666,12 +666,6 @@
     ]
   },
   {
-    "name": "Castillo de Neuschwanstein",
-    "rank": 2,
-    "type": "castillo",
-    "candidates": []
-  },
-  {
     "name": "Mezquita-catedral de Córdoba",
     "rank": 2,
     "type": "mezquita",
@@ -748,12 +742,6 @@
         "description": "type of small wooden figures from Easter Island"
       }
     ]
-  },
-  {
-    "name": "Templo de Borobudur",
-    "rank": 2,
-    "type": "templo",
-    "candidates": []
   },
   {
     "name": "Teotihuacán",
@@ -974,12 +962,6 @@
     ]
   },
   {
-    "name": "Hagia Sophia de Kiev",
-    "rank": 3,
-    "type": "iglesia",
-    "candidates": []
-  },
-  {
     "name": "Castillo de Malbork",
     "rank": 2,
     "type": "castillo",
@@ -1004,18 +986,6 @@
     ]
   },
   {
-    "name": "Plaza del Mercado de Cracovia",
-    "rank": 3,
-    "type": "monumento",
-    "candidates": []
-  },
-  {
-    "name": "Casco antiguo de Varsovia",
-    "rank": 2,
-    "type": "monumento",
-    "candidates": []
-  },
-  {
     "name": "Catedral de Vilna",
     "rank": 3,
     "type": "iglesia",
@@ -1026,18 +996,6 @@
         "description": "cathedral in Lithuania"
       }
     ]
-  },
-  {
-    "name": "Casco antiguo de Riga",
-    "rank": 3,
-    "type": "monumento",
-    "candidates": []
-  },
-  {
-    "name": "Casco antiguo de Tallin",
-    "rank": 3,
-    "type": "monumento",
-    "candidates": []
   },
   {
     "name": "Castillo de Praga",
@@ -1228,12 +1186,6 @@
     ]
   },
   {
-    "name": "Gran Mezquita de La Meca",
-    "rank": 2,
-    "type": "mezquita",
-    "candidates": []
-  },
-  {
     "name": "Cúpula de la Roca",
     "rank": 2,
     "type": "mezquita",
@@ -1285,12 +1237,6 @@
         "description": "mosque in Djenné, Mali"
       }
     ]
-  },
-  {
-    "name": "Iglesias excavadas en la roca de Lalibela",
-    "rank": 2,
-    "type": "iglesia",
-    "candidates": []
   },
   {
     "name": "Templo del Cielo",
@@ -1377,6 +1323,178 @@
         "qid": "Q7801871",
         "label": "Tikal",
         "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Castillo de Neuschwanstein",
+    "rank": 2,
+    "type": "castillo",
+    "candidates": []
+  },
+  {
+    "name": "Borobudur",
+    "rank": 2,
+    "type": "templo",
+    "candidates": [
+      {
+        "qid": "Q4119591",
+        "label": "Borobudur",
+        "description": "distrito indonesio"
+      },
+      {
+        "qid": "Q13091929",
+        "label": "Borobudur",
+        "description": "pueblo de Indonesia"
+      },
+      {
+        "qid": "Q42798",
+        "label": "Borobudur",
+        "description": "monumento budista"
+      },
+      {
+        "qid": "Q29070",
+        "label": "conjunto de Borobudur",
+        "description": "sitio del Patrimonio Mundial en Java Central, Indonesia, formado por los templos budistas de Borobudur, Mendut y Pawon"
+      },
+      {
+        "qid": "Q103893995",
+        "label": "Borobudur",
+        "description": "artículo de enciclopedia"
+      }
+    ]
+  },
+  {
+    "name": "Catedral de Santa Sofía de Kiev",
+    "rank": 3,
+    "type": "iglesia",
+    "candidates": [
+      {
+        "qid": "Q830054",
+        "label": "Catedral de Santa Sofía",
+        "description": "monumento arquitectónico religioso en Ucrania"
+      }
+    ]
+  },
+  {
+    "name": "Main Square, Kraków",
+    "rank": 3,
+    "type": "monumento",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q770631",
+        "label": "Main Square",
+        "description": "market square of the Old Town in Kraków, Poland"
+      }
+    ]
+  },
+  {
+    "name": "Centro histórico de Varsovia",
+    "rank": 2,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q1139084",
+        "label": "Centro histórico de Varsovia",
+        "description": "Barrio antiguo de Varsovia"
+      }
+    ]
+  },
+  {
+    "name": "Historic Centre of Riga",
+    "rank": 3,
+    "type": "monumento",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q1026415",
+        "label": "Vecrīga",
+        "description": "historical center and neighbourhood of Riga, Latvia"
+      },
+      {
+        "qid": "Q20404338",
+        "label": "historic centre of Riga",
+        "description": ""
+      },
+      {
+        "qid": "Q50378922",
+        "label": "Silhouette of Historic Centre of Riga",
+        "description": ""
+      },
+      {
+        "qid": "Q142737758",
+        "label": "Historic Centre of Riga as a UNESCO World Heritage Site",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Tallinn Old Town",
+    "rank": 3,
+    "type": "monumento",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q726803",
+        "label": "Tallinn Old Town",
+        "description": "historic centre of Tallinn, Estonia"
+      },
+      {
+        "qid": "Q12376212",
+        "label": "Tallinn Old Town Adult Gymnasium",
+        "description": "school in Tallinn, Estonia"
+      },
+      {
+        "qid": "Q18625966",
+        "label": "Tallinn Old Town Days",
+        "description": "festival in Tallinn"
+      }
+    ]
+  },
+  {
+    "name": "Masjid al-Haram",
+    "rank": 2,
+    "type": "mezquita",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q428858",
+        "label": "Al-Masjid Al-Haram",
+        "description": "Islam's holiest mosque in Mecca, Saudi Arabia"
+      },
+      {
+        "qid": "Q138050148",
+        "label": "Masjid al-Haram",
+        "description": "Mosque in Saudi Arabia"
+      },
+      {
+        "qid": "Q30672277",
+        "label": "Masjid al-Haram in 20th century",
+        "description": "painting by Hafez Abdul Mannan"
+      },
+      {
+        "qid": "Q133504410",
+        "label": "Masjid al-Haram Power Stations",
+        "description": "Power stations supplying the Sacred Mosque in Makkah, Saudi Arabia."
+      },
+      {
+        "qid": "Q20966269",
+        "label": "Mecca crane collapse",
+        "description": "disaster which occurred on 11 September 2015"
+      }
+    ]
+  },
+  {
+    "name": "Rock-Hewn Churches, Lalibela",
+    "rank": 2,
+    "type": "iglesia",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q642979",
+        "label": "Monolithic churches in Lalibela",
+        "description": "Churches made from a single block of stone in Ethiopia"
       }
     ]
   }

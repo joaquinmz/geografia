@@ -287,24 +287,6 @@
     ]
   },
   {
-    "name": "Esfinge de Guiza",
-    "rank": 2,
-    "type": "estatua",
-    "candidates": []
-  },
-  {
-    "name": "Casa de Monet en Giverny",
-    "rank": 3,
-    "type": "casa",
-    "candidates": []
-  },
-  {
-    "name": "Casa Rembrandt",
-    "rank": 3,
-    "type": "casa",
-    "candidates": []
-  },
-  {
     "name": "Casa natal de Mozart",
     "rank": 3,
     "type": "casa",
@@ -315,12 +297,6 @@
         "description": "edificio y museo de Salzburgo, Austria"
       }
     ]
-  },
-  {
-    "name": "Casa de Shakespeare en Stratford",
-    "rank": 3,
-    "type": "casa",
-    "candidates": []
   },
   {
     "name": "Globe Theatre",
@@ -387,12 +363,6 @@
     ]
   },
   {
-    "name": "Casa Azul Frida Kahlo",
-    "rank": 3,
-    "type": "casa",
-    "candidates": []
-  },
-  {
     "name": "Líneas de Nazca",
     "rank": 2,
     "type": "ruinas",
@@ -435,12 +405,6 @@
         "description": "ship built in 1953"
       }
     ]
-  },
-  {
-    "name": "Olimpia (Grecia)",
-    "rank": 2,
-    "type": "ruinas",
-    "candidates": []
   },
   {
     "name": "Delfos",
@@ -557,12 +521,6 @@
     ]
   },
   {
-    "name": "San Salvador (Bahamas)",
-    "rank": 3,
-    "type": "barco",
-    "candidates": []
-  },
-  {
     "name": "Islas Galápagos",
     "rank": 2,
     "type": "barco",
@@ -578,12 +536,6 @@
         "description": "provincia de Ecuador"
       }
     ]
-  },
-  {
-    "name": "Estación Polo Sur Amundsen-Scott",
-    "rank": 2,
-    "type": "barco",
-    "candidates": []
   },
   {
     "name": "Monumento a los Descubrimientos",
@@ -664,12 +616,6 @@
     ]
   },
   {
-    "name": "Valle de Bamiyán",
-    "rank": 3,
-    "type": "estatua",
-    "candidates": []
-  },
-  {
     "name": "Casa Batlló",
     "rank": 3,
     "type": "casa",
@@ -678,6 +624,132 @@
         "qid": "Q461371",
         "label": "Casa Batlló",
         "description": "edificio modernista en Barcelona"
+      }
+    ]
+  },
+  {
+    "name": "Gran Esfinge de Guiza",
+    "rank": 2,
+    "type": "estatua",
+    "candidates": [
+      {
+        "qid": "Q130958",
+        "label": "Gran Esfinge de Guiza",
+        "description": "escultura del antiguo Egipto"
+      }
+    ]
+  },
+  {
+    "name": "Fondation Claude Monet",
+    "rank": 3,
+    "type": "casa",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q1473446",
+        "label": "Claude Monet Foundation",
+        "description": "Property of Claude Monet at Giverny (Eure)."
+      }
+    ]
+  },
+  {
+    "name": "Museo Casa de Rembrandt",
+    "rank": 3,
+    "type": "casa",
+    "candidates": [
+      {
+        "qid": "Q277316",
+        "label": "Museo Casa de Rembrandt",
+        "description": "historic house and art museum in Amsterdam in the Netherlands"
+      }
+    ]
+  },
+  {
+    "name": "Shakespeare's Birthplace",
+    "rank": 3,
+    "type": "casa",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q1770409",
+        "label": "Shakespeare's Birthplace",
+        "description": "Grade I listed birth house in Stratford-upon-Avon, United Kingdom"
+      },
+      {
+        "qid": "Q119941528",
+        "label": "Shakespeare's Birthplace, and the 'Swan and Maidenhead Inn'",
+        "description": "painting by British School, Shakespeare Birthplace Trust"
+      },
+      {
+        "qid": "Q119114839",
+        "label": "Shakespeare's Birthplace, Henley Street, Stratford-upon-Avon, Warwickshire",
+        "description": "painting by British School, Shakespeare Birthplace Trust"
+      }
+    ]
+  },
+  {
+    "name": "Museo Frida Kahlo",
+    "rank": 3,
+    "type": "casa",
+    "candidates": [
+      {
+        "qid": "Q2663377",
+        "label": "Museo Frida Kahlo",
+        "description": "Sitio histórico y museo dedicado a Frida Kahlo y Diego Rivera"
+      }
+    ]
+  },
+  {
+    "name": "Antigua Olimpia",
+    "rank": 2,
+    "type": "ruinas",
+    "candidates": [
+      {
+        "qid": "Q3252409",
+        "label": "municipio de la Antigua Olimpia",
+        "description": "municipio de la unidad periférica de Ileia, periferia de Grecia Occidental, Grecia"
+      }
+    ]
+  },
+  {
+    "name": "Isla San Salvador",
+    "rank": 3,
+    "type": "barco",
+    "candidates": [
+      {
+        "qid": "Q408217",
+        "label": "Isla Santiago",
+        "description": "Island in the Galápagos Archipelago, Ecuador"
+      },
+      {
+        "qid": "Q12374677",
+        "label": "San Salvadori saar",
+        "description": "página de desambiguación de Wikimedia"
+      }
+    ]
+  },
+  {
+    "name": "Amundsen–Scott South Pole Station",
+    "rank": 2,
+    "type": "barco",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q243307",
+        "label": "Amundsen–Scott South Pole Station",
+        "description": "US scientific research station at the South Pole, Antarctica"
+      }
+    ]
+  },
+  {
+    "name": "Budas de Bamiyán",
+    "rank": 3,
+    "type": "estatua",
+    "candidates": [
+      {
+        "qid": "Q484458",
+        "label": "Budas de Bāmiyān",
+        "description": "milenarias estatuas de Buda destruidas por el régimen Talibán"
       }
     ]
   }

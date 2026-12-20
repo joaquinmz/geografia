@@ -109,12 +109,6 @@
     ]
   },
   {
-    "name": "Fábrica de Schindler",
-    "rank": 3,
-    "type": "museo",
-    "candidates": []
-  },
-  {
     "name": "Astillero de Gdansk",
     "rank": 2,
     "type": "monumento",
@@ -495,18 +489,6 @@
     ]
   },
   {
-    "name": "Palacio de Wannsee",
-    "rank": 3,
-    "type": "casa",
-    "candidates": []
-  },
-  {
-    "name": "Palacio de Justicia de Núremberg",
-    "rank": 2,
-    "type": "palacio",
-    "candidates": []
-  },
-  {
     "name": "Valle de los Caídos",
     "rank": 3,
     "type": "memorial",
@@ -783,6 +765,155 @@
         "qid": "Q280209",
         "label": "mas",
         "description": "construcción rural tradicional de ciertas regiones de Provenza, Cataluña y Aragón"
+      }
+    ]
+  },
+  {
+    "name": "Oskar Schindler's Enamel Factory",
+    "rank": 3,
+    "type": "museo",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q286522",
+        "label": "Oskar Schindler's Enamel Factory",
+        "description": "architectural structure"
+      }
+    ]
+  },
+  {
+    "name": "House of the Wannsee Conference",
+    "rank": 3,
+    "type": "casa",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q28144141",
+        "label": "House of the Wannsee Conference",
+        "description": "museum in Berlin, Germany"
+      }
+    ]
+  },
+  {
+    "name": "Palace of Justice, Nuremberg",
+    "rank": 2,
+    "type": "palacio",
+    "lang": "en",
+    "candidates": []
+  },
+  {
+    "name": "Plaza de la Bastilla",
+    "rank": 2,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q778784",
+        "label": "Plaza de la Bastilla",
+        "description": "Plaza de París, Francia"
+      },
+      {
+        "qid": "Q27668217",
+        "label": "Plaza de la Bastilla",
+        "description": "cuadro de José María Sicilia"
+      }
+    ]
+  },
+  {
+    "name": "Herculaneum",
+    "rank": 3,
+    "type": "ruinas",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q178813",
+        "label": "Herculaneum",
+        "description": "Roman town destroyed by eruption of Mount Vesuvius"
+      },
+      {
+        "qid": "Q961668",
+        "label": "Herculaneum",
+        "description": "city in Jefferson County, Missouri, United States"
+      },
+      {
+        "qid": "Q64786987",
+        "label": "Herculaneum",
+        "description": "painting by Lambert Maria Wintersberger"
+      },
+      {
+        "qid": "Q24064957",
+        "label": "Herculaneum",
+        "description": "crater on Mars"
+      },
+      {
+        "qid": "Q1609583",
+        "label": "Herculaneum",
+        "description": "jazz band"
+      }
+    ]
+  },
+  {
+    "name": "Troy",
+    "rank": 2,
+    "type": "ruinas",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q1158289",
+        "label": "Troy",
+        "description": "male given name"
+      },
+      {
+        "qid": "Q1817686",
+        "label": "Troy University",
+        "description": "university in Alabama"
+      },
+      {
+        "qid": "Q990271",
+        "label": "Troy",
+        "description": "city in Oakland County, Michigan, United States"
+      },
+      {
+        "qid": "Q79862",
+        "label": "Troy",
+        "description": "city in Pike County, Alabama, United States"
+      },
+      {
+        "qid": "Q20727180",
+        "label": "Troy",
+        "description": "family name"
+      }
+    ]
+  },
+  {
+    "name": "Carthage",
+    "rank": 2,
+    "type": "ruinas",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q976381",
+        "label": "Carthage",
+        "description": "city in and county seat of Panola County, Texas, United States"
+      },
+      {
+        "qid": "Q1993002",
+        "label": "Carthage",
+        "description": "town in Moore County, North Carolina, United States of America"
+      },
+      {
+        "qid": "Q6343",
+        "label": "Carthage",
+        "description": "historical city in Tunisia"
+      },
+      {
+        "qid": "Q107636921",
+        "label": "Carthage",
+        "description": "male given name"
+      },
+      {
+        "qid": "Q2940581",
+        "label": "Carthage",
+        "description": "1990 video game"
       }
     ]
   }
