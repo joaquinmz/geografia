@@ -1,0 +1,28 @@
+import { getJson } from './http.mjs';
+
+// Solo licencias que permiten mostrar la foto con atribución.
+const ALLOWED = /^(CC0|Public domain|PD[ -]\S+|CC BY(-SA)?( [1-4]\.0)?)( .*)?$/i;
+export const isAllowedLicense = (short) => ALLOWED.test((short ?? '').trim());
+
+const stripHtml = (s) => (s ?? '').replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+
+export async function getPhotoInfo(fileName) {
+  const title = `File:${fileName}`;
+  const url =
+    `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata` +
+    `&iiurlwidth=640&titles=${encodeURIComponent(title)}`;
+  const data = await getJson(url);
+  const info = Object.values(data.query?.pages ?? {})[0]?.imageinfo?.[0];
+  if (!info) return null;
+  const md = info.extmetadata ?? {};
+  const license = stripHtml(md.LicenseShortName?.value);
+  return {
+    file: fileName,
+    author: stripHtml(md.Artist?.value) || 'Autor desconocido',
+    license,
+    licenseUrl: md.LicenseUrl?.value ?? null,
+    pageUrl: info.descriptionurl,
+    thumb: info.thumburl,
+    allowed: isAllowedLicense(license),
+  };
+}

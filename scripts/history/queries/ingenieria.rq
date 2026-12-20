@@ -1,0 +1,7 @@
+# Presas, canales, puentes, túneles y estaciones famosas
+SELECT ?item ?itemLabel ?itemDescription ?sl ?coord WHERE {
+  VALUES ?cls { wd:Q12323 wd:Q12284 wd:Q12280 wd:Q44377 wd:Q55488 }
+  ?item wdt:P31 ?cls; wdt:P625 ?coord; wikibase:sitelinks ?sl.
+  FILTER(?sl >= 50)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+} ORDER BY DESC(?sl) LIMIT 150

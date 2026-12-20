@@ -6,7 +6,13 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 5173",
     "build": "tsc -b && vite build",
-    "preview": "vite preview --host 0.0.0.0 --port 4173"
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "history:candidates": "node scripts/history/candidates.mjs",
+    "history:resolve": "node scripts/history/resolve.mjs",
+    "history:fetch": "node scripts/history/fetch.mjs",
+    "history:validate": "node scripts/history/validate.mjs",
+    "history:build": "node scripts/history/build.mjs",
+    "history:test": "node --test scripts/history/test/history.test.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.4",

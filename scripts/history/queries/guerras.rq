@@ -1,0 +1,7 @@
+# Batallas, batallas navales y asedios
+SELECT ?item ?itemLabel ?itemDescription ?sl ?coord WHERE {
+  VALUES ?cls { wd:Q178561 wd:Q1261499 wd:Q1785271 wd:Q645883 }
+  ?item wdt:P31 ?cls; wdt:P625 ?coord; wikibase:sitelinks ?sl.
+  FILTER(?sl >= 30)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+} ORDER BY DESC(?sl) LIMIT 250

@@ -1,0 +1,75 @@
+# Descarga datos de Wikidata, Wikipedia y Commons para la sección Historia.
+# Se ejecuta a mano (workflow_dispatch) o al cambiar data/history/request.json en una rama claude/**.
+# Guarda los resultados en la misma rama con un commit.
+name: Datos de Historia
+
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: 'candidates | resolve | fetch | further'
+        required: true
+        default: candidates
+      cat:
+        description: 'Categoría (opcional)'
+        required: false
+  push:
+    branches: ['claude/**']
+    paths: ['data/history/request.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: history-data-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Leer qué paso ejecutar
+        id: req
+        env:
+          IN_STEP: ${{ inputs.step }}
+          IN_CAT: ${{ inputs.cat }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "step=$IN_STEP" >> "$GITHUB_OUTPUT"
+            echo "cat=$IN_CAT" >> "$GITHUB_OUTPUT"
+          else
+            echo "step=$(node -p "require('./data/history/request.json').step")" >> "$GITHUB_OUTPUT"
+            echo "cat=$(node -p "require('./data/history/request.json').cat || ''")" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Ejecutar
+        id: exec
+        env:
+          STEP: ${{ steps.req.outputs.step }}
+          CAT: ${{ steps.req.outputs.cat }}
+        run: |
+          case "$STEP" in
+            candidates) npm run history:candidates -- $CAT ;;
+            resolve)    npm run history:resolve -- $CAT ;;
+            fetch)      if [ -n "$CAT" ]; then npm run history:fetch -- --cat "$CAT"; else npm run history:fetch; fi ;;
+            further)    npm run history:fetch -- --further ;;
+            *) echo "Paso desconocido: $STEP"; exit 1 ;;
+          esac
+        continue-on-error: true
+      - name: Guardar resultados en la rama
+        run: |
+          git config user.name "history-data-bot"
+          git config user.email "history-data-bot@users.noreply.github.com"
+          git add data/history
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Datos de Historia: ${{ steps.req.outputs.step }} ${{ steps.req.outputs.cat }}"
+          git push
+      - name: Fallar si el paso falló (después de guardar lo conseguido)
+        if: steps.exec.outcome == 'failure'
+        run: exit 1

@@ -1,0 +1,92 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { dateEs, dateLabel } from '../lib/dates.mjs';
+import { checkText } from '../lib/text-check.mjs';
+import { parseTime } from '../lib/wikidata.mjs';
+import { isAllowedLicense } from '../lib/commons.mjs';
+import { validateAll } from '../lib/validate.mjs';
+import { buildOutputs } from '../lib/build.mjs';
+
+const extract = 'La batalla de Waterloo se libró el 18 de junio de 1815 cerca de Bruselas. Napoleón Bonaparte fue derrotado por el duque de Wellington y Blücher.';
+const summary = 'En Waterloo, cerca de Bruselas, se enfrentaron el 18 de junio de 1815 el ejército de Napoleón Bonaparte y las fuerzas aliadas del duque de Wellington y de Blücher. La derrota francesa puso fin al Imperio napoleónico y cerró más de veinte años de guerras en Europa. Hoy el campo de batalla es un lugar de memoria y de visita, con un museo y un gran montículo coronado por un león de bronce que recuerda aquellos días.';
+
+const okRaw = () => ({
+  qid: 'Q48314', fetched: '2026-12-20',
+  wikidata: { labels: { es: 'Batalla de Waterloo', en: 'Battle of Waterloo' }, descriptions: {}, coords: [50.68, 4.41], dates: { start: null, end: null, point: { y: 1815, m: 6, d: 18, precision: 11 } } },
+  wikipedia: { url: 'https://es.wikipedia.org/wiki/Batalla_de_Waterloo', rev: 1, extract },
+  commons: { file: 'a.jpg', author: 'X', license: 'CC BY-SA 4.0', allowed: true, thumb: 'https://upload.wikimedia.org/a.jpg', pageUrl: 'u' },
+});
+const seed = { qid: 'Q48314', cat: 'guerras', rank: 1, type: 'batalla' };
+const run = (over = {}) => {
+  const raw = { ...okRaw(), ...(over.raw ?? {}) };
+  return validateAll({ seeds: [{ ...seed, ...(over.seed ?? {}) }, ...(over.extraSeeds ?? [])], raws: { Q48314: raw, ...(over.extraRaws ?? {}) }, texts: over.texts ?? { Q48314: { summary_es: summary } } });
+};
+
+test('fechas en español', () => {
+  assert.equal(dateEs({ y: 1815, m: 6, d: 18, precision: 11 }), '18 de junio de 1815');
+  assert.equal(dateEs({ y: -44, m: 3, d: 15, precision: 11 }), '15 de marzo de 44 a. C.');
+  assert.equal(dateEs({ y: 1889, precision: 9 }), '1889');
+  assert.equal(dateLabel({ start: { y: 1914, precision: 9 }, end: { y: 1918, precision: 9 } }), '1914–1918');
+});
+
+test('parseTime respeta la precisión', () => {
+  assert.deepEqual(parseTime({ time: '+1815-06-18T00:00:00Z', precision: 11 }), { y: 1815, m: 6, d: 18, precision: 11 });
+  assert.deepEqual(parseTime({ time: '+1889-01-01T00:00:00Z', precision: 9 }), { y: 1889, m: null, d: null, precision: 9 });
+});
+
+test('licencias de foto', () => {
+  for (const l of ['CC BY-SA 4.0', 'CC BY 3.0', 'CC0', 'Public domain']) assert.ok(isAllowedLicense(l), l);
+  for (const l of ['CC BY-NC 4.0', 'All rights reserved', '']) assert.ok(!isAllowedLicense(l), l);
+});
+
+test('el texto contra fuentes detecta años y nombres inventados', () => {
+  const ok = checkText('Napoleón fue derrotado en 1815.', [extract]);
+  assert.deepEqual(ok.missingNumbers, []);
+  const bad = checkText('Napoleón fue derrotado en 1816 por Kutuzov.', [extract]);
+  assert.deepEqual(bad.missingNumbers, ['1816']);
+  assert.deepEqual(bad.missingNames, ['Kutuzov']);
+});
+
+test('un punto correcto no da errores', () => {
+  const { errors } = run();
+  assert.deepEqual(errors, []);
+});
+
+test('coordenadas inválidas o en el mar', () => {
+  assert.match(run({ raw: { wikidata: { ...okRaw().wikidata, coords: [95, 4] } } }).errors.join(), /fuera de rango/);
+  assert.match(run({ raw: { wikidata: { ...okRaw().wikidata, coords: [0, 0] } } }).errors.join(), /\(0,0\)/);
+  assert.match(run({ raw: { wikidata: { ...okRaw().wikidata, coords: [0, -140] } } }).errors.join(), /mar/);
+  assert.deepEqual(run({ seed: { sea: true }, raw: { wikidata: { ...okRaw().wikidata, coords: [0, -140] } } }).errors, []);
+});
+
+test('fechas incoherentes y futuras', () => {
+  const w = okRaw().wikidata;
+  assert.match(run({ raw: { wikidata: { ...w, dates: { start: { y: 1900 }, end: { y: 1800 }, point: null } } } }).errors.join(), /posterior/);
+  assert.match(run({ raw: { wikidata: { ...w, dates: { start: { y: 3000 }, end: null, point: null } } } }).errors.join(), /futuro/);
+  assert.match(run({ raw: { wikidata: { ...w, dates: { start: null, end: null, point: null } } } }).errors.join(), /necesita fecha/);
+});
+
+test('duplicados por QID y por cercanía', () => {
+  assert.match(run({ extraSeeds: [seed] }).errors.join(), /duplicado/);
+  const other = { qid: 'Q1', cat: 'guerras', rank: 2, type: 'batalla' };
+  const raw2 = { ...okRaw(), qid: 'Q1', wikidata: { ...okRaw().wikidata, labels: { es: 'Waterloo', en: 'Waterloo' }, coords: [50.6801, 4.4101] } };
+  assert.match(run({ extraSeeds: [other], extraRaws: { Q1: raw2 } }).errors.join(), /posible duplicado/);
+});
+
+test('licencia no permitida, texto con cifra inventada y lectura sin verificar', () => {
+  assert.match(run({ raw: { commons: { ...okRaw().commons, license: 'CC BY-NC 4.0', allowed: false } } }).errors.join(), /licencia/);
+  const t = { Q48314: { summary_es: summary.replace('1815', '1816') } };
+  assert.match(run({ texts: t }).errors.join(), /1816/);
+  const t2 = { Q48314: { summary_es: summary, further: { kind: 'libro', title: 'X', wikipedia_url: 'https://es.wikipedia.org/wiki/X' } } };
+  assert.match(run({ texts: t2 }).errors.join(), /verificada/);
+});
+
+test('build une datos y omite puntos sin texto', () => {
+  const data = { seeds: [seed, { qid: 'Q2', cat: 'guerras', rank: 2, type: 'batalla' }], raws: { Q48314: okRaw() }, texts: { Q48314: { summary_es: summary } } };
+  const { index, details, skipped } = buildOutputs(data);
+  assert.equal(index.length, 1);
+  assert.equal(index[0].n, 'Batalla de Waterloo');
+  assert.equal(details.guerras.Q48314.date, '18 de junio de 1815');
+  assert.equal(details.guerras.Q48314.sources.length, 2);
+  assert.deepEqual(skipped, ['Q2']);
+});

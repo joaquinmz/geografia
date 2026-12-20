@@ -1,0 +1,7 @@
+# Observatorios, laboratorios e institutos de investigación
+SELECT ?item ?itemLabel ?itemDescription ?sl ?coord WHERE {
+  VALUES ?cls { wd:Q62832 wd:Q483242 wd:Q31855 }
+  ?item wdt:P31 ?cls; wdt:P625 ?coord; wikibase:sitelinks ?sl.
+  FILTER(?sl >= 25)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+} ORDER BY DESC(?sl) LIMIT 150
