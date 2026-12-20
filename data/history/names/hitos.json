@@ -35,11 +35,6 @@
   "type": "memorial"
  },
  {
-  "name": "Fábrica de Schindler",
-  "rank": 3,
-  "type": "museo"
- },
- {
   "name": "Astillero de Gdansk",
   "rank": 2,
   "type": "monumento"
@@ -140,16 +135,6 @@
   "type": "campo"
  },
  {
-  "name": "Palacio de Wannsee",
-  "rank": 3,
-  "type": "casa"
- },
- {
-  "name": "Palacio de Justicia de Núremberg",
-  "rank": 2,
-  "type": "palacio"
- },
- {
   "name": "Valle de los Caídos",
   "rank": 3,
   "type": "memorial"
@@ -198,5 +183,46 @@
   "name": "Masada",
   "rank": 3,
   "type": "ruinas"
+ },
+ {
+  "name": "Oskar Schindler's Enamel Factory",
+  "rank": 3,
+  "type": "museo",
+  "lang": "en"
+ },
+ {
+  "name": "House of the Wannsee Conference",
+  "rank": 3,
+  "type": "casa",
+  "lang": "en"
+ },
+ {
+  "name": "Palace of Justice, Nuremberg",
+  "rank": 2,
+  "type": "palacio",
+  "lang": "en"
+ },
+ {
+  "name": "Plaza de la Bastilla",
+  "rank": 2,
+  "type": "monumento"
+ },
+ {
+  "name": "Herculaneum",
+  "rank": 3,
+  "type": "ruinas",
+  "lang": "en"
+ },
+ {
+  "name": "Troy",
+  "rank": 2,
+  "type": "ruinas",
+  "lang": "en"
+ },
+ {
+  "name": "Carthage",
+  "rank": 2,
+  "type": "ruinas",
+  "lang": "en"
  }
 ]
