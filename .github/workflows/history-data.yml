@@ -61,6 +61,7 @@ jobs:
             further)    npm run history:fetch -- --further ;;
             extra-en)   npm run history:fetch -- --extra-en ;;
             bulk-candidates) npm run history:bulk -- candidates ;;
+            bulk-thin)  npm run history:bulk -- thin ;;
             bulk-fetch) npm run history:bulk -- fetch ;;
             *) echo "Paso desconocido: $STEP"; exit 1 ;;
           esac

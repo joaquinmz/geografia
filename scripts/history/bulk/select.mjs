@@ -1,7 +1,7 @@
 // Elige qué candidatos entran en el mapa: reparto por país y categoría, sin red.
 import { countryOf } from '../lib/countries.mjs';
 import { haversineKm } from '../lib/geo.mjs';
-import { CLASSES } from './classes.mjs';
+import { CLASSES, EXTRA_CLASSES } from './classes.mjs';
 
 // Reparto: como mucho PER_COUNTRY lugares por país y PER_CAT por categoría dentro de un país.
 export const PER_COUNTRY = 60;
@@ -10,12 +10,13 @@ const SEA_MAX = 60;
 const UNESCO_BONUS = 25;
 
 export function select(cands, curatedQids) {
-  const byClass = Object.fromEntries(CLASSES.map((c) => [c.q, c]));
+  const byClass = Object.fromEntries([...EXTRA_CLASSES, ...CLASSES].map((c) => [c.q, c]));
   const pool = [];
   for (const k of cands) {
     if (curatedQids.has(k.qid)) continue;
     const cls = k.cls ? byClass[k.cls] : null;
-    if (cls && k.sl < cls.min && !k.unesco) continue;
+    // Los de la consulta "thin" (países con pocos lugares) ya vienen con umbral bajo.
+    if (cls && !k.thin && k.sl < cls.min && !k.unesco) continue;
     const meta = cls ?? { cat: 'monumentos', type: 'monumento' };
     const country = countryOf(k.lat, k.lon);
     if (!country && !meta.sea) continue;

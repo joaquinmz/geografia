@@ -77,3 +77,27 @@ export const unescoQuery = () => `SELECT ?item ?sl ?coord WHERE {
   ?item wdt:P1435 wd:${UNESCO}; wdt:P625 ?coord; wikibase:sitelinks ?sl.
   ?art schema:about ?item; schema:isPartOf <https://es.wikipedia.org/>.
 }`;
+
+// Clases más amplias que solo se usan en los países con muy pocos lugares (consulta "thin").
+export const EXTRA_CLASSES = [
+  { q: 'Q16970', cat: 'monumentos', type: 'iglesia', min: 2 }, // iglesia
+  { q: 'Q35112127', cat: 'monumentos', type: 'monumento', min: 2 }, // edificio histórico
+  { q: 'Q2065736', cat: 'monumentos', type: 'monumento', min: 2 }, // bien cultural
+  { q: 'Q570116', cat: 'monumentos', type: 'monumento', min: 2 }, // atracción turística
+  { q: 'Q174782', cat: 'monumentos', type: 'monumento', min: 2 }, // plaza
+  { q: 'Q1349084', cat: 'hitos', type: 'monumento', min: 2 }, // sitio de patrimonio nacional (aprox.)
+];
+
+/** Lugares de los países con pocos resultados, por su código ISO numérico (P299), con umbral bajo. */
+export function thinQuery(isoCodes) {
+  const isos = isoCodes.map((c) => `"${c}"`).join(' ');
+  const classes = [...CLASSES, ...EXTRA_CLASSES].map((c) => `wd:${c.q}`).join(' ');
+  return `SELECT ?item ?cls ?sl ?coord WHERE {
+  VALUES ?iso { ${isos} }
+  VALUES ?cls { ${classes} }
+  ?country wdt:P299 ?iso.
+  ?item wdt:P17 ?country; wdt:P31 ?cls; wdt:P625 ?coord; wikibase:sitelinks ?sl.
+  FILTER(?sl >= 2)
+  ?art schema:about ?item; schema:isPartOf <https://es.wikipedia.org/>.
+}`;
+}

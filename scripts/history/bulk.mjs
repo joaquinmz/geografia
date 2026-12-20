@@ -2,6 +2,7 @@
 // artículo de Wikipedia en español citado tal cual (sin textos redactados por IA).
 //   node bulk.mjs candidates   consulta Wikidata por clases (necesita red)
 //   node bulk.mjs select       elige los lugares por país (sin red)
+//   node bulk.mjs thin        2.ª consulta para los países con pocos lugares (necesita red)
 //   node bulk.mjs fetch        descarga datos, textos y fotos por lotes (necesita red)
 //   node bulk.mjs all          los tres seguidos
 import { existsSync } from 'node:fs';
@@ -10,7 +11,8 @@ import { DATA, loadAll, readJson, writeJson } from './lib/config.mjs';
 import { sparql, getEntities, simplifyEntity } from './lib/wikidata.mjs';
 import { getExtracts } from './lib/wikipedia.mjs';
 import { getPhotoInfos } from './lib/commons.mjs';
-import { CLASSES, classQuery, unescoQuery } from './bulk/classes.mjs';
+import { CLASSES, classQuery, thinQuery, unescoQuery } from './bulk/classes.mjs';
+import { countryNames } from './lib/countries.mjs';
 import { select } from './bulk/select.mjs';
 
 const BULK = join(DATA, 'bulk');
@@ -66,6 +68,32 @@ async function candidates() {
   return failed;
 }
 
+// Países con menos de THIN lugares elegidos: segunda consulta con clases más amplias y umbral bajo.
+const THIN = 8;
+async function thin() {
+  const data = readJson(CANDIDATES);
+  const sel = readJson(SELECTION).points;
+  const count = {};
+  for (const p of sel) if (p.country) count[p.country] = (count[p.country] ?? 0) + 1;
+  const isos = Object.keys(countryNames()).filter((id) => (count[id] ?? 0) < THIN);
+  console.log(`${isos.length} países con menos de ${THIN} lugares`);
+  const byQid = new Map(data.candidates.map((c) => [c.qid, c]));
+  let added = 0;
+  for (let i = 0; i < isos.length; i += 15) {
+    const rows = await sparql(thinQuery(isos.slice(i, i + 15)));
+    for (const r of rows) {
+      const qid = r.item.value.split('/').pop();
+      const p = parsePoint(r.coord?.value);
+      if (!p || byQid.has(qid)) continue;
+      byQid.set(qid, { qid, sl: Number(r.sl.value), lat: p[0], lon: p[1], cls: r.cls.value.split('/').pop(), thin: true });
+      added++;
+    }
+  }
+  data.candidates = [...byQid.values()].sort((a, b) => b.sl - a.sl);
+  writeJson(CANDIDATES, data, false);
+  console.log(`✓ ${added} candidatos nuevos en países con pocos lugares`);
+}
+
 async function fetchAll({ refresh = false } = {}) {
   const sel = readJson(SELECTION).points;
   const raw = refresh ? {} : readJson(RAW, {});
@@ -108,6 +136,7 @@ if (cmd === 'select' || cmd === 'all') {
   const countries = new Set(points.map((p) => p.country).filter(Boolean));
   console.log(`✓ ${points.length} lugares elegidos en ${countries.size} países`);
 }
+if (cmd === 'thin') await thin();
 if (cmd === 'fetch' || cmd === 'all') await fetchAll({ refresh: process.argv.includes('--refresh') });
-if (!['candidates', 'select', 'fetch', 'all'].includes(cmd)) { console.error('Uso: node bulk.mjs candidates|select|fetch|all'); process.exit(2); }
+if (!['candidates', 'select', 'thin', 'fetch', 'all'].includes(cmd)) { console.error('Uso: node bulk.mjs candidates|select|fetch|all'); process.exit(2); }
 process.exit(failed ? 1 : 0);
