@@ -7,6 +7,10 @@ import { CATEGORY_META, ICON_PIXEL_RATIO, iconKey, renderIcon } from './icons';
 import { loadDetail, loadIndex } from './data';
 import { LayerPanel } from './LayerPanel';
 import { PointSheet } from './PointSheet';
+import { StoryPlayer } from './StoryPlayer';
+import { WhereGame } from './WhereGame';
+import { saveProgress } from './quiz';
+import { Gamepad2 } from 'lucide-react';
 import type { HistoryDetail, HistoryPoint } from './types';
 
 // Zoom mínimo según la importancia: lejos, pocos puntos; cerca, todos.
@@ -43,9 +47,16 @@ const HistoryMap: React.FC = () => {
   const [selected, setSelected] = useState<HistoryPoint | null>(null);
   const [detail, setDetail] = useState<HistoryDetail | null | undefined>(undefined);
   const [mapReady, setMapReady] = useState(false);
+  const [story, setStory] = useState(false);
+  const [game, setGame] = useState(false);
+  const [zoom, setZoom] = useState(1.6);
 
   const pointsById = useMemo(() => new Map(points.map((p) => [p.id, p])), [points]);
   const pointsByIdRef = useRef(pointsById);
+  const gameRef = useRef(game);
+  gameRef.current = game;
+  const storyRef = useRef(story);
+  storyRef.current = story;
   pointsByIdRef.current = pointsById;
 
   const counts = useMemo(() => {
@@ -134,9 +145,13 @@ const HistoryMap: React.FC = () => {
       },
     });
     mapRef.current = map;
+    // Solo en desarrollo: acceso al mapa para las pruebas automáticas.
+    if (import.meta.env.DEV) (window as unknown as { __historyMap?: maplibregl.Map }).__historyMap = map;
 
     map.on('load', () => setMapReady(true));
+    map.on('zoomend', () => setZoom(map.getZoom()));
     map.on('click', POINT_LAYERS, (e) => {
+      if (gameRef.current) return;
       const id = e.features?.[0]?.properties?.id as string | undefined;
       const p = id ? pointsByIdRef.current.get(id) : undefined;
       if (p) setSelected(p);
@@ -180,14 +195,24 @@ const HistoryMap: React.FC = () => {
     );
   }, [active, mapReady]);
 
+  // Durante el juego se ocultan los puntos (si no, se vería la respuesta).
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !mapReady) return;
+    for (const l of POINT_LAYERS) map.setLayoutProperty(l, 'visibility', game ? 'none' : 'visible');
+  }, [game, mapReady]);
+
+  const activePoints = useMemo(() => points.filter((p) => active.includes(p.c)), [points, active]);
+
   // Ficha del punto elegido.
   useEffect(() => {
     if (!selected) return;
     setDetail(undefined);
+    saveProgress((p) => (p.seen.includes(selected.id) ? p : { ...p, seen: [...p.seen, selected.id] }));
     let cancelled = false;
-    loadDetail(selected.c, selected.id).then((d) => !cancelled && setDetail(d));
-    // Centrar el punto en la parte visible, por encima de la ficha.
-    mapRef.current?.easeTo({
+    loadDetail(selected.id).then((d) => !cancelled && setDetail(d));
+    // Centrar el punto en la parte visible, por encima de la ficha (en la historia animada ya vuela ella).
+    if (!storyRef.current) mapRef.current?.easeTo({
       center: [selected.lon, selected.lat],
       padding: { top: 0, left: 0, right: 0, bottom: window.innerWidth < 768 ? window.innerHeight * 0.55 : 0 },
       duration: 600,
@@ -205,13 +230,13 @@ const HistoryMap: React.FC = () => {
   return (
     <div className="absolute inset-0">
       <div ref={containerRef} className="globe-canvas-wrapper" />
-      <LayerPanel
+      {!game && !story && <LayerPanel
         open={panelOpen}
         onToggleOpen={() => setPanelOpen((o) => !o)}
         active={active}
         counts={counts}
         onToggle={toggleCategory}
-      />
+      />}
       {mapReady && points.length === 0 && (
         <div
           className="pointer-events-none absolute inset-x-0 flex justify-center px-4"
@@ -222,8 +247,31 @@ const HistoryMap: React.FC = () => {
           </p>
         </div>
       )}
-      {selected && <PointSheet point={selected} detail={detail} onClose={() => setSelected(null)} />}
-      {SATELLITE_ENABLED && !selected && (
+      {!game && !story && (
+        <button
+          onClick={() => { setSelected(null); setPanelOpen(false); setGame(true); }}
+          className="absolute left-3 z-20 flex items-center gap-1.5 rounded-full border border-white/15 bg-slate-950/80 px-3 py-2 text-xs font-bold text-slate-100 shadow-lg backdrop-blur-md"
+          style={{ top: 'calc(env(safe-area-inset-top, 0px) + 52px)' }}
+        >
+          <Gamepad2 size={14} /> Jugar
+        </button>
+      )}
+      {selected && !story && !game && (
+        <PointSheet point={selected} detail={detail} onClose={() => setSelected(null)} onPlayStory={() => setStory(true)} />
+      )}
+      {story && selected && detail && mapRef.current && (
+        <StoryPlayer
+          key={selected.id}
+          map={mapRef.current}
+          point={selected}
+          detail={detail}
+          points={activePoints}
+          onClose={() => setStory(false)}
+          onOpen={(p) => setSelected(p)}
+        />
+      )}
+      {game && mapRef.current && <WhereGame map={mapRef.current} pool={activePoints.length ? activePoints : points} onExit={() => setGame(false)} />}
+      {SATELLITE_ENABLED && !selected && !game && zoom >= 11 && (
         <p
           className="pointer-events-none absolute bottom-0 right-0 max-w-[80%] bg-slate-950/60 px-2 py-0.5 text-[10px] text-slate-300"
           style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 2px)' }}

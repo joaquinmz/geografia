@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: 'candidates | resolve | fetch | further | extra-en'
+        description: 'candidates | resolve | fetch | further | extra-en | bulk-candidates | bulk-fetch'
         required: true
         default: candidates
       cat:
@@ -60,6 +60,9 @@ jobs:
             fetch)      if [ -n "$CAT" ]; then npm run history:fetch -- --cat "$CAT"; else npm run history:fetch; fi ;;
             further)    npm run history:fetch -- --further ;;
             extra-en)   npm run history:fetch -- --extra-en ;;
+            bulk-candidates) npm run history:bulk -- candidates ;;
+            bulk-thin)  npm run history:bulk -- thin ;;
+            bulk-fetch) npm run history:bulk -- fetch ;;
             *) echo "Paso desconocido: $STEP"; exit 1 ;;
           esac
         continue-on-error: true

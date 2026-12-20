@@ -1,5 +1,6 @@
 import React from 'react';
-import { BookOpen, ExternalLink, Film, X } from 'lucide-react';
+import { BookOpen, ExternalLink, Film, Play, X } from 'lucide-react';
+import { PointQuiz } from './PointQuiz';
 import { CATEGORY_META } from './icons';
 import type { HistoryDetail, HistoryPoint } from './types';
 
@@ -7,10 +8,11 @@ interface PointSheetProps {
   point: HistoryPoint;
   detail: HistoryDetail | null | undefined; // undefined = cargando
   onClose: () => void;
+  onPlayStory: () => void;
 }
 
 /** Ficha de un punto: panel inferior en móvil, lateral en pantallas anchas. */
-export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose }) => {
+export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose, onPlayStory }) => {
   const meta = CATEGORY_META[point.c];
   return (
     <div
@@ -54,7 +56,26 @@ export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose }
         {detail === null && <p className="text-sm text-slate-400">No se ha podido cargar la ficha.</p>}
         {detail && (
           <>
-            <p className="text-sm leading-relaxed text-slate-200">{detail.summary}</p>
+            {detail.quote ? (
+              <blockquote className="border-l-2 border-sky-500/60 pl-3 text-sm leading-relaxed text-slate-200">
+                {detail.summary}
+                <footer className="mt-1 text-[10px] text-slate-500">
+                  Wikipedia en español ·{' '}
+                  <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noreferrer" className="underline">
+                    CC BY-SA 4.0
+                  </a>
+                </footer>
+              </blockquote>
+            ) : (
+              <p className="text-sm leading-relaxed text-slate-200">{detail.summary}</p>
+            )}
+            <button
+              onClick={onPlayStory}
+              className="flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-sky-600 to-indigo-600 px-3 py-2.5 text-sm font-bold text-white shadow-lg active:scale-[0.99]"
+            >
+              <Play size={16} fill="currentColor" /> Ver la historia animada
+            </button>
+            <PointQuiz key={point.id} point={point} />
             <div className="flex flex-wrap gap-2">
               <a
                 href={detail.wikipedia}
@@ -89,7 +110,11 @@ export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose }
                   </li>
                 ))}
               </ul>
-              <p className="mt-1">El texto lo ha redactado una IA a partir de estas fuentes y se ha comprobado contra ellas.</p>
+              <p className="mt-1">
+                {detail.quote
+                  ? 'El texto es el inicio del artículo de Wikipedia, citado tal cual.'
+                  : 'El texto lo ha redactado una IA a partir de estas fuentes y se ha comprobado contra ellas.'}
+              </p>
             </details>
           </>
         )}

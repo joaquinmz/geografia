@@ -15,15 +15,19 @@ export function loadIndex(): Promise<HistoryPoint[]> {
   return indexPromise;
 }
 
-export function loadDetail(cat: string, id: string): Promise<HistoryDetail | null> {
-  if (!detailCache.has(cat)) {
+// Las fichas están repartidas en archivos por número de QID (ver scripts/history/lib/build.mjs).
+const BUCKETS = 40;
+
+export function loadDetail(id: string): Promise<HistoryDetail | null> {
+  const b = String(Number(id.slice(1)) % BUCKETS);
+  if (!detailCache.has(b)) {
     detailCache.set(
-      cat,
-      fetch(`/history/details/${cat}.json`).then((r) => (r.ok ? r.json() : {})).catch(() => {
-        detailCache.delete(cat);
+      b,
+      fetch(`/history/details/${b}.json`).then((r) => (r.ok ? r.json() : {})).catch(() => {
+        detailCache.delete(b);
         return {};
       }),
     );
   }
-  return detailCache.get(cat)!.then((d) => d[id] ?? null);
+  return detailCache.get(b)!.then((d) => d[id] ?? null);
 }

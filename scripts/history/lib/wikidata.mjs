@@ -17,8 +17,8 @@ export async function searchEntities(name, lang = 'es', limit = 5) {
 
 export async function getEntities(qids) {
   const out = {};
-  for (let i = 0; i < qids.length; i += 25) {
-    const ids = qids.slice(i, i + 25).join('|');
+  for (let i = 0; i < qids.length; i += 50) {
+    const ids = qids.slice(i, i + 50).join('|');
     const url = `${API}?action=wbgetentities&format=json&ids=${ids}&props=labels|descriptions|claims|sitelinks&languages=es|en`;
     const data = await getJson(url);
     Object.assign(out, data.entities ?? {});

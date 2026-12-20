@@ -54,3 +54,16 @@ En una rama `claude/**`, cambiar `data/history/request.json` lanza el paso indic
 - Texto de 20-120 palabras (más corto si la fuente es breve); **toda cifra o año** del texto debe estar en las fuentes (error); los nombres propios que no estén, se avisan para revisión.
 
 Esto atrapa años y nombres inventados, no un error sutil de interpretación: por eso cada ficha se lee además a mano.
+
+## Mapa masivo (`bulk/`)
+
+Además de los ~285 lugares curados (texto redactado y comprobado), el mapa incluye unos 5000 lugares de
+todos los países sacados de Wikidata por tipo (batallas, yacimientos, castillos, templos, museos, puentes…,
+ver `scripts/history/bulk/classes.mjs`) y todo el Patrimonio de la Humanidad. Su ficha muestra **el inicio
+del artículo de Wikipedia en español citado tal cual** (CC BY-SA 4.0), sin texto de IA.
+
+1. `bulk-candidates` (Action): consulta Wikidata → `bulk/candidates.json`.
+2. `npm run history:bulk -- select` (sin red): reparte por país (máx. 60 por país y 18 por categoría) → `bulk/selection.json`.
+3. `bulk-thin` (Action): segunda consulta, con umbral bajo, para los países con menos de 8 lugares; luego repetir el paso 2.
+4. `bulk-fetch` (Action): datos, textos y fotos por lotes → `bulk/raw.json` (se corta sola a la hora y guarda; relanzar para seguir).
+5. `npm run history:build`: descarta los que no tienen artículo en español o tienen fechas incoherentes.
