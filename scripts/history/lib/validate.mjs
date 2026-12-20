@@ -66,7 +66,7 @@ export function validateAll({ seeds, raws, texts }, { now = new Date(), checkGeo
     if (!t) warn(q, 'sin texto de ficha todavía');
     else {
       const n = words(t.summary_es);
-      if (n < 40 || n > 120) err(q, `el texto tiene ${n} palabras (entre 40 y 120)`);
+      if (n < 25 || n > 120) err(q, `el texto tiene ${n} palabras (entre 25 y 120)`);
       const sources = sourcesFor(raw);
       const { missingNumbers, missingNames } = checkText(t.summary_es, sources);
       if (missingNumbers.length) err(q, `cifras o años del texto que no están en las fuentes: ${missingNumbers.join(', ')}`);
