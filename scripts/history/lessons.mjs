@@ -1,0 +1,129 @@
+// Clases de historia: descarga de fuentes, validación y construcción.
+//   node scripts/history/lessons.mjs fetch     → data/history/lessons/raw/<id>.json (necesita red: se ejecuta en la Action)
+//   node scripts/history/lessons.mjs validate  → comprueba que cada cifra y nombre de las clases sale en sus fuentes
+//   node scripts/history/lessons.mjs build     → public/history/lessons/<id>.json + index.json
+import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { getJson } from './lib/http.mjs';
+import { getPhotoInfos } from './lib/commons.mjs';
+import { checkLessonText } from './lib/lessons.mjs';
+
+const DIR = 'data/history/lessons';
+const OUT = 'public/history/lessons';
+const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
+const ids = (sub) => (existsSync(join(DIR, sub)) ? readdirSync(join(DIR, sub)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)) : []);
+
+/** Artículo completo en texto plano, con su imagen principal y sus coordenadas. */
+async function getArticle(lang, title) {
+  const url =
+    `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&redirects=1` +
+    `&prop=extracts|revisions|info|pageimages|coordinates&explaintext=1&rvprop=ids&inprop=url&piprop=name` +
+    `&titles=${encodeURIComponent(title)}`;
+  const data = await getJson(url);
+  const p = Object.values(data.query?.pages ?? {})[0];
+  if (!p || p.missing !== undefined || !p.extract) return null;
+  const c = p.coordinates?.[0];
+  return {
+    lang,
+    title: p.title,
+    url: p.fullurl,
+    rev: p.revisions?.[0]?.revid ?? null,
+    image: p.pageimage ?? null,
+    coord: c ? [Math.round(c.lon * 1e4) / 1e4, Math.round(c.lat * 1e4) / 1e4] : null,
+    // Sin las secciones de referencias, que solo añaden ruido.
+    text: p.extract.split(/\n== (Referencias|Notas|Bibliografía|Véase también|Enlaces externos|References|Notes|See also|Further reading|External links|Bibliography) ==/)[0].trim(),
+  };
+}
+
+async function fetchAll() {
+  const only = process.argv[3];
+  for (const id of ids('sources')) {
+    if (only && id !== only) continue;
+    const src = readJson(join(DIR, 'sources', `${id}.json`));
+    const articles = {};
+    const missing = [];
+    for (const [lang, titles] of Object.entries(src.articles)) {
+      for (const t of titles) {
+        const a = await getArticle(lang, t);
+        if (a) articles[`${lang}:${t}`] = a;
+        else missing.push(`${lang}:${t}`);
+      }
+    }
+    const files = [...new Set([...Object.values(articles).map((a) => a.image), ...(src.photos ?? [])].filter(Boolean))];
+    const photos = await getPhotoInfos(files);
+    writeFileSync(join(DIR, 'raw', `${id}.json`), JSON.stringify({ id, fetched: new Date().toISOString(), missing, articles, photos }, null, 1));
+    console.log(`${id}: ${Object.keys(articles).length} artículos, ${missing.length} sin encontrar, ${Object.keys(photos).length} fotos`);
+    if (missing.length) console.log('  sin encontrar:', missing.join(', '));
+  }
+}
+
+/** Devuelve la lista de problemas de una clase. */
+export function validateLesson(lesson, raw) {
+  const problems = [];
+  if (!raw) return [`${lesson.id}: faltan las fuentes (raw)`];
+  const texts = Object.values(raw.articles).map((a) => a.text);
+  const place = (k) => raw.articles[k];
+  lesson.scenes.forEach((s, i) => {
+    for (const lang of ['es', 'en']) {
+      const t = s.text?.[lang];
+      if (!t) { problems.push(`escena ${i + 1}: falta el texto ${lang}`); continue; }
+      const words = t.split(/\s+/).length;
+      if (words > 70) problems.push(`escena ${i + 1} ${lang}: ${words} palabras (máx. 70)`);
+      const { missingNumbers, missingNames } = checkLessonText(t, texts, lesson.allowNames ?? []);
+      if (missingNumbers.length) problems.push(`escena ${i + 1} ${lang}: cifras sin fuente: ${missingNumbers.join(', ')}`);
+      if (missingNames.length) problems.push(`escena ${i + 1} ${lang}: nombres sin fuente: ${missingNames.join(', ')}`);
+    }
+    for (const m of s.markers ?? []) {
+      if (m.place && !place(m.place)?.coord) problems.push(`escena ${i + 1}: el lugar ${m.place} no tiene coordenadas en Wikipedia`);
+      if (!m.place && !m.at) problems.push(`escena ${i + 1}: marcador sin lugar`);
+    }
+    if (s.photo && !raw.photos[s.photo]?.allowed) problems.push(`escena ${i + 1}: foto sin licencia libre o no descargada: ${s.photo}`);
+  });
+  return problems.map((p) => `${lesson.id}: ${p}`);
+}
+
+function validateAll() {
+  let n = 0;
+  for (const id of ids('').filter((x) => x !== 'curriculum')) {
+    const lesson = readJson(join(DIR, `${id}.json`));
+    const rawPath = join(DIR, 'raw', `${id}.json`);
+    const problems = validateLesson(lesson, existsSync(rawPath) ? readJson(rawPath) : null);
+    problems.forEach((p) => console.log('✗', p));
+    if (!problems.length) console.log('✓', id);
+    n += problems.length;
+  }
+  if (n) process.exit(1);
+}
+
+function buildAll() {
+  mkdirSync(OUT, { recursive: true });
+  const ready = [];
+  for (const id of ids('')) {
+    const lesson = readJson(join(DIR, `${id}.json`));
+    const raw = readJson(join(DIR, 'raw', `${id}.json`));
+    const problems = validateLesson(lesson, raw);
+    if (problems.length) { console.log(`✗ ${id} no se publica (${problems.length} problemas)`); continue; }
+    const usedSources = new Map();
+    const scenes = lesson.scenes.map((s) => ({
+      ...s,
+      markers: s.markers?.map((m) => {
+        const a = m.place ? raw.articles[m.place] : null;
+        if (a) usedSources.set(m.place, a);
+        return { at: a?.coord ?? m.at, label: m.label, approx: !a };
+      }),
+      photo: s.photo ? (({ thumb, author, license, licenseUrl, pageUrl }) => ({ thumb, author, license, licenseUrl, pageUrl }))(raw.photos[s.photo]) : undefined,
+    }));
+    for (const k of lesson.sources ?? []) if (raw.articles[k]) usedSources.set(k, raw.articles[k]);
+    const sources = [...usedSources.values()].map(({ lang, title, url, rev }) => ({ lang, title, url, rev }));
+    writeFileSync(join(OUT, `${id}.json`), JSON.stringify({ id, title: lesson.title, era: lesson.era, scenes, sources, summary: lesson.summary }));
+    ready.push(id);
+    console.log(`✓ ${id}: ${scenes.length} escenas`);
+  }
+  writeFileSync(join(OUT, 'index.json'), JSON.stringify({ ready }));
+}
+
+const cmd = process.argv[2];
+if (cmd === 'fetch') await fetchAll();
+else if (cmd === 'validate') validateAll();
+else if (cmd === 'build') buildAll();
+else if (cmd) { console.error('Uso: lessons.mjs fetch|validate|build'); process.exit(1); }
