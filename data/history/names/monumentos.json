@@ -1,0 +1,352 @@
+[
+ {
+  "name": "Torre Eiffel",
+  "rank": 1,
+  "type": "torre"
+ },
+ {
+  "name": "Coliseo",
+  "rank": 1,
+  "type": "ruinas"
+ },
+ {
+  "name": "Gran Pirámide de Guiza",
+  "rank": 1,
+  "type": "piramide"
+ },
+ {
+  "name": "Taj Mahal",
+  "rank": 1,
+  "type": "templo"
+ },
+ {
+  "name": "Gran Muralla China",
+  "rank": 1,
+  "type": "muralla"
+ },
+ {
+  "name": "Machu Picchu",
+  "rank": 1,
+  "type": "ruinas"
+ },
+ {
+  "name": "Acrópolis de Atenas",
+  "rank": 1,
+  "type": "ruinas"
+ },
+ {
+  "name": "Estatua de la Libertad",
+  "rank": 1,
+  "type": "estatua"
+ },
+ {
+  "name": "Cristo Redentor",
+  "rank": 1,
+  "type": "estatua"
+ },
+ {
+  "name": "Petra",
+  "rank": 1,
+  "type": "ruinas"
+ },
+ {
+  "name": "Chichén Itzá",
+  "rank": 1,
+  "type": "piramide"
+ },
+ {
+  "name": "Angkor Wat",
+  "rank": 1,
+  "type": "templo"
+ },
+ {
+  "name": "Sagrada Familia",
+  "rank": 1,
+  "type": "iglesia"
+ },
+ {
+  "name": "Alhambra",
+  "rank": 1,
+  "type": "palacio"
+ },
+ {
+  "name": "Basílica de San Pedro",
+  "rank": 1,
+  "type": "iglesia"
+ },
+ {
+  "name": "Santa Sofía",
+  "rank": 1,
+  "type": "mezquita"
+ },
+ {
+  "name": "Kremlin de Moscú",
+  "rank": 1,
+  "type": "palacio"
+ },
+ {
+  "name": "Stonehenge",
+  "rank": 1,
+  "type": "ruinas"
+ },
+ {
+  "name": "Ciudad Prohibida",
+  "rank": 1,
+  "type": "palacio"
+ },
+ {
+  "name": "Ópera de Sídney",
+  "rank": 1,
+  "type": "monumento"
+ },
+ {
+  "name": "Torre de Londres",
+  "rank": 2,
+  "type": "castillo"
+ },
+ {
+  "name": "Palacio de Westminster",
+  "rank": 2,
+  "type": "palacio"
+ },
+ {
+  "name": "Catedral de Notre Dame de París",
+  "rank": 2,
+  "type": "iglesia"
+ },
+ {
+  "name": "Palacio de Versalles",
+  "rank": 2,
+  "type": "palacio"
+ },
+ {
+  "name": "Puerta de Brandeburgo",
+  "rank": 2,
+  "type": "monumento"
+ },
+ {
+  "name": "Mont Saint-Michel",
+  "rank": 2,
+  "type": "iglesia"
+ },
+ {
+  "name": "Torre de Pisa",
+  "rank": 2,
+  "type": "torre"
+ },
+ {
+  "name": "Panteón de Roma",
+  "rank": 2,
+  "type": "templo"
+ },
+ {
+  "name": "Castillo de Neuschwanstein",
+  "rank": 2,
+  "type": "castillo"
+ },
+ {
+  "name": "Mezquita-catedral de Córdoba",
+  "rank": 2,
+  "type": "mezquita"
+ },
+ {
+  "name": "Catedral de Colonia",
+  "rank": 2,
+  "type": "iglesia"
+ },
+ {
+  "name": "Catedral de San Basilio",
+  "rank": 2,
+  "type": "iglesia"
+ },
+ {
+  "name": "Moái",
+  "rank": 2,
+  "type": "estatua"
+ },
+ {
+  "name": "Templo de Borobudur",
+  "rank": 2,
+  "type": "templo"
+ },
+ {
+  "name": "Teotihuacán",
+  "rank": 2,
+  "type": "piramide"
+ },
+ {
+  "name": "Abu Simbel",
+  "rank": 2,
+  "type": "templo"
+ },
+ {
+  "name": "Karnak",
+  "rank": 2,
+  "type": "templo"
+ },
+ {
+  "name": "Persépolis",
+  "rank": 2,
+  "type": "ruinas"
+ },
+ {
+  "name": "Palacio de Potala",
+  "rank": 2,
+  "type": "palacio"
+ },
+ {
+  "name": "Fushimi Inari-taisha",
+  "rank": 3,
+  "type": "templo"
+ },
+ {
+  "name": "Templo Dorado de Amritsar",
+  "rank": 3,
+  "type": "templo"
+ },
+ {
+  "name": "Mezquita Azul",
+  "rank": 2,
+  "type": "mezquita"
+ },
+ {
+  "name": "Duomo de Florencia",
+  "rank": 2,
+  "type": "iglesia"
+ },
+ {
+  "name": "Hagia Sophia de Kiev",
+  "rank": 3,
+  "type": "iglesia"
+ },
+ {
+  "name": "Castillo de Malbork",
+  "rank": 2,
+  "type": "castillo"
+ },
+ {
+  "name": "Castillo de Wawel",
+  "rank": 2,
+  "type": "castillo"
+ },
+ {
+  "name": "Plaza del Mercado de Cracovia",
+  "rank": 3,
+  "type": "monumento"
+ },
+ {
+  "name": "Casco antiguo de Varsovia",
+  "rank": 2,
+  "type": "monumento"
+ },
+ {
+  "name": "Catedral de Vilna",
+  "rank": 3,
+  "type": "iglesia"
+ },
+ {
+  "name": "Casco antiguo de Riga",
+  "rank": 3,
+  "type": "monumento"
+ },
+ {
+  "name": "Casco antiguo de Tallin",
+  "rank": 3,
+  "type": "monumento"
+ },
+ {
+  "name": "Castillo de Praga",
+  "rank": 2,
+  "type": "castillo"
+ },
+ {
+  "name": "Puente de Carlos",
+  "rank": 3,
+  "type": "puente"
+ },
+ {
+  "name": "Palacio de Schönbrunn",
+  "rank": 3,
+  "type": "palacio"
+ },
+ {
+  "name": "Palacio de Invierno",
+  "rank": 2,
+  "type": "palacio"
+ },
+ {
+  "name": "Isla de los Museos",
+  "rank": 3,
+  "type": "museo"
+ },
+ {
+  "name": "Reichstag",
+  "rank": 2,
+  "type": "palacio"
+ },
+ {
+  "name": "Catedral de Santiago de Compostela",
+  "rank": 2,
+  "type": "iglesia"
+ },
+ {
+  "name": "Monasterio de El Escorial",
+  "rank": 3,
+  "type": "palacio"
+ },
+ {
+  "name": "Acueducto de Segovia",
+  "rank": 2,
+  "type": "ruinas"
+ },
+ {
+  "name": "Gran Mezquita de La Meca",
+  "rank": 2,
+  "type": "mezquita"
+ },
+ {
+  "name": "Cúpula de la Roca",
+  "rank": 2,
+  "type": "mezquita"
+ },
+ {
+  "name": "Muro de las Lamentaciones",
+  "rank": 2,
+  "type": "ruinas"
+ },
+ {
+  "name": "Gran Zimbabue",
+  "rank": 2,
+  "type": "ruinas"
+ },
+ {
+  "name": "Gran Mezquita de Djenné",
+  "rank": 2,
+  "type": "mezquita"
+ },
+ {
+  "name": "Iglesias excavadas en la roca de Lalibela",
+  "rank": 2,
+  "type": "iglesia"
+ },
+ {
+  "name": "Templo del Cielo",
+  "rank": 3,
+  "type": "templo"
+ },
+ {
+  "name": "Kinkaku-ji",
+  "rank": 3,
+  "type": "templo"
+ },
+ {
+  "name": "Monte Rushmore",
+  "rank": 2,
+  "type": "estatua"
+ },
+ {
+  "name": "Tikal",
+  "rank": 2,
+  "type": "piramide"
+ }
+]
