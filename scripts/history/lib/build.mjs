@@ -28,6 +28,7 @@ export function buildOutputs({ seeds, raws, texts }) {
       sources: [
         { kind: 'wikidata', id: s.qid, url: `https://www.wikidata.org/wiki/${s.qid}`, fetched: raw.fetched },
         { kind: 'wikipedia', url: wp.url, rev: wp.rev, fetched: raw.fetched },
+        ...(raw.wikipedia_en ? [{ kind: 'wikipedia', url: raw.wikipedia_en.url, rev: raw.wikipedia_en.rev, fetched: raw.fetched }] : []),
       ],
     };
   }
