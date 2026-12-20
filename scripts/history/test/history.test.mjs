@@ -123,3 +123,12 @@ test('los lugares masivos sin artículo en español se descartan', () => {
   assert.equal(details[bucketOf('Q1')].Q1.quote, true);
   assert.equal(dropped['sin artículo en español'], 1);
 });
+
+import { checkLessonText } from '../lib/lessons.mjs';
+test('clases: cifras con separador de miles y alias de nombres', () => {
+  const src = ['Modern humans reached Europe about 45,000 years ago and Hawaii later.'];
+  assert.deepEqual(checkLessonText('Llegaron a Europa hace 45 000 años.', src).missingNumbers, []);
+  assert.deepEqual(checkLessonText('Llegaron hace 46 000 años.', src).missingNumbers, ['46000']);
+  assert.deepEqual(checkLessonText('Luego vino Narnia.', src).missingNames, ['Narnia']);
+  assert.deepEqual(checkLessonText('Después llegaron a la isla Hawái.', src, { Hawái: 'Hawaii' }).missingNames, []);
+});

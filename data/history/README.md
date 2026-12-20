@@ -67,3 +67,17 @@ del artículo de Wikipedia en español citado tal cual** (CC BY-SA 4.0), sin tex
 3. `bulk-thin` (Action): segunda consulta, con umbral bajo, para los países con menos de 8 lugares; luego repetir el paso 2.
 4. `bulk-fetch` (Action): datos, textos y fotos por lotes → `bulk/raw.json` (se corta sola a la hora y guarda; relanzar para seguir).
 5. `npm run history:build`: descarta los que no tienen artículo en español o tienen fechas incoherentes.
+
+## Clases de historia
+
+Curso de historia del mundo (temario en `src/components/history/lessons/curriculum.ts`).
+Cada clase se hace así:
+
+1. `lessons/sources/<id>.json`: artículos de Wikipedia (es y en) que sirven de fuente.
+2. Paso `lessons-fetch` de la Action (en `request.json`): descarga el artículo completo, su foto principal,
+   sus coordenadas y la licencia de cada foto en `lessons/raw/<id>.json`.
+3. `lessons/<id>.json`: escenas (cámara, fecha, texto es/en, países resaltados, flechas, lugares, foto).
+   Los lugares solo usan coordenadas de Wikipedia (`place`); las flechas son rutas aproximadas.
+4. `npm run history:lessons -- validate`: cada cifra y cada nombre de los textos (es y en) debe salir en las
+   fuentes; `aliases` traduce nombres (Hawái → Hawaii) y la forma de la fuente también se comprueba.
+5. `npm run history:lessons -- build` → `public/history/lessons/` (solo las clases sin problemas).

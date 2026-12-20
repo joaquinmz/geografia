@@ -1,0 +1,479 @@
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import maplibregl from 'maplibre-gl';
+import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw, Volume2, VolumeX, X } from 'lucide-react';
+import { setLang, tr, useLang, type Lang, type Text } from '../../../lib/i18n';
+import { agoLabel, fmtNum, sentences, yearLabel } from './format';
+import { arrowHeadImage, cumulative, easeInOut, partial, smoothPath } from './arrows';
+import type { Lesson, LessonScene, LngLat } from './types';
+
+// Reproductor de una clase: el mapa es la pizarra. En cada escena la cámara vuela, se iluminan
+// países, crecen flechas de movimiento, aparecen lugares y una línea del tiempo viaja a la fecha,
+// mientras el texto (y la voz del móvil, si quieres) lo explica. Todo hecho con código.
+
+const POINT_LAYERS = [1, 2, 3, 4].map((r) => `history-points-r${r}`);
+const ARROW_MS = 2600;
+const UI: Record<string, Text> = {
+  close: { es: 'Cerrar', en: 'Close' },
+  voice: { es: 'Voz', en: 'Voice' },
+  prev: { es: 'Anterior', en: 'Previous' },
+  next: { es: 'Siguiente', en: 'Next' },
+  pause: { es: 'Pausa', en: 'Pause' },
+  play: { es: 'Seguir', en: 'Play' },
+  approx: { es: 'Rutas aproximadas', en: 'Approximate routes' },
+  done: { es: 'Clase terminada', en: 'Lesson complete' },
+  keys: { es: 'Lo esencial', en: 'Key points' },
+  sources: { es: 'Fuentes (Wikipedia)', en: 'Sources (Wikipedia)' },
+  replay: { es: 'Repetir', en: 'Replay' },
+  nextLesson: { es: 'Siguiente clase', en: 'Next lesson' },
+  menu: { es: 'Temario', en: 'Course' },
+  photo: { es: 'Foto', en: 'Photo' },
+};
+
+function pickVoice(lang: Lang) {
+  const voices = window.speechSynthesis.getVoices();
+  const want = lang === 'es' ? ['es-ES', 'es'] : ['en-GB', 'en-US', 'en'];
+  for (const w of want) {
+    const v = voices.find((x) => x.lang.replace('_', '-').startsWith(w));
+    if (v) return v;
+  }
+  return undefined;
+}
+
+/** Duración de una escena según lo que hay que leer (unas 2,4 palabras por segundo). */
+const sceneMs = (s: LessonScene, lang: Lang) => Math.max(7000, tr(s.text, lang).split(/\s+/).length * 420 + 1500);
+
+/** Valor que se anima suavemente hacia su objetivo (para el contador de años). */
+function useTween(target: number | undefined, log: boolean, ms = 1600) {
+  const [v, setV] = useState(target);
+  const from = useRef(target);
+  useEffect(() => {
+    if (target == null) return;
+    const start = from.current ?? target;
+    const t0 = performance.now();
+    let raf = 0;
+    const step = (t: number) => {
+      const k = easeInOut(Math.min(1, (t - t0) / ms));
+      const val = log && start > 0 && target > 0 ? Math.exp(Math.log(start) + (Math.log(target) - Math.log(start)) * k) : start + (target - start) * k;
+      from.current = val;
+      setV(val);
+      if (k < 1) raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(raf);
+  }, [target, log, ms]);
+  return v;
+}
+
+interface Props {
+  map: maplibregl.Map;
+  lesson: Lesson;
+  onClose: () => void;
+  onDone?: () => void;
+  next?: { title: Text; open: () => void };
+}
+
+export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, next }) => {
+  const lang = useLang();
+  const [idx, setIdx] = useState(0);
+  const [ended, setEnded] = useState(false);
+  const [playing, setPlaying] = useState(true);
+  const [sound, setSound] = useState(() => localStorage.getItem('historia-voz') !== 'no');
+  const [elapsed, setElapsed] = useState(0);
+  const cardRef = useRef<HTMLDivElement | null>(null);
+  const speakingRef = useRef(false);
+  const scene = lesson.scenes[idx];
+  const total = lesson.scenes.length;
+  const ms = sceneMs(scene, lang);
+
+  // ---------- Capas del mapa (se crean al abrir la clase y se borran al cerrarla) ----------
+  useEffect(() => {
+    document.body.classList.add('lesson-open');
+    if (!map.hasImage('lesson-head')) map.addImage('lesson-head', arrowHeadImage(), { sdf: true, pixelRatio: 2 });
+    const empty: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
+    map.addSource('lesson-arrows', { type: 'geojson', data: empty });
+    map.addSource('lesson-heads', { type: 'geojson', data: empty });
+    const before = map.getLayer('countries-border') ? 'countries-border' : undefined;
+    map.addLayer(
+      {
+        id: 'lesson-highlight',
+        type: 'fill',
+        source: 'countries',
+        filter: ['in', ['get', 'countryId'], ['literal', []]],
+        paint: { 'fill-color': '#f59e0b', 'fill-opacity': 0.85, 'fill-opacity-transition': { duration: 900 } },
+      },
+      before,
+    );
+    map.addLayer({
+      id: 'lesson-arrows-glow',
+      type: 'line',
+      source: 'lesson-arrows',
+      layout: { 'line-cap': 'round', 'line-join': 'round' },
+      paint: { 'line-color': ['get', 'color'], 'line-width': 11, 'line-blur': 7, 'line-opacity': ['*', 0.45, ['get', 'o']] },
+    });
+    map.addLayer({
+      id: 'lesson-arrows-line',
+      type: 'line',
+      source: 'lesson-arrows',
+      layout: { 'line-cap': 'round', 'line-join': 'round' },
+      paint: { 'line-color': ['get', 'color'], 'line-width': 3.5, 'line-opacity': ['get', 'o'] },
+    });
+    map.addLayer({
+      id: 'lesson-heads',
+      type: 'symbol',
+      source: 'lesson-heads',
+      layout: {
+        'icon-image': 'lesson-head',
+        'icon-size': 0.75,
+        'icon-rotate': ['get', 'rot'],
+        'icon-rotation-alignment': 'map',
+        'icon-allow-overlap': true,
+        'icon-ignore-placement': true,
+      },
+      paint: { 'icon-color': ['get', 'color'], 'icon-opacity': ['get', 'o'] },
+    });
+    for (const l of POINT_LAYERS) if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', 'none');
+    // Mapa apagado (como una pizarra) para que resalten las zonas y las flechas.
+    const fill = map.getPaintProperty('countries-fill', 'fill-color');
+    map.setPaintProperty('countries-fill', 'fill-color', '#2b3f57');
+    return () => {
+      map.setPaintProperty('countries-fill', 'fill-color', fill ?? ['get', 'atlasColor']);
+      document.body.classList.remove('lesson-open');
+      window.speechSynthesis?.cancel();
+      for (const l of ['lesson-heads', 'lesson-arrows-line', 'lesson-arrows-glow', 'lesson-highlight']) if (map.getLayer(l)) map.removeLayer(l);
+      for (const s of ['lesson-arrows', 'lesson-heads']) if (map.getSource(s)) map.removeSource(s);
+      for (const l of POINT_LAYERS) if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', 'visible');
+    };
+  }, [map]);
+
+  // Curvas suavizadas de todas las flechas (se calculan una vez).
+  const curves = useMemo(
+    () =>
+      lesson.scenes.map((s) =>
+        (s.arrows ?? []).map((a) => {
+          const line = smoothPath(a.path);
+          return { line, acc: cumulative(line), color: a.color ?? '#fbbf24', delay: a.delay ?? 0 };
+        }),
+      ),
+    [lesson],
+  );
+
+  // ---------- Lo que pasa en el mapa en cada escena ----------
+  useEffect(() => {
+    if (ended) return;
+    const s = lesson.scenes[idx];
+    const bottom = Math.min((cardRef.current?.offsetHeight ?? 260) + 40, window.innerHeight * 0.55);
+    map.flyTo({
+      center: s.camera.center,
+      zoom: s.camera.zoom,
+      bearing: s.camera.bearing ?? 0,
+      pitch: s.camera.pitch ?? 0,
+      duration: s.camera.duration ?? 3200,
+      padding: { top: 80, bottom, left: 10, right: 10 },
+      essential: true,
+    });
+    map.setFilter('lesson-highlight', ['in', ['get', 'countryId'], ['literal', s.highlight ?? []]]);
+
+    // Flechas de escenas anteriores (desde el último «clear»): quietas y más tenues.
+    let first = idx;
+    while (first > 0 && !lesson.scenes[first].clear) first--;
+    const old = curves.slice(first, idx).flat();
+    const cur = curves[idx];
+    const feature = (coords: LngLat[], color: string, o: number): GeoJSON.Feature => ({
+      type: 'Feature',
+      geometry: { type: 'LineString', coordinates: coords },
+      properties: { color, o },
+    });
+    const head = (at: LngLat, rot: number, color: string, o: number): GeoJSON.Feature => ({
+      type: 'Feature',
+      geometry: { type: 'Point', coordinates: at },
+      properties: { rot, color, o },
+    });
+    const oldLines = old.map((c) => feature(c.line, c.color, 0.4));
+    const oldHeads = old.map((c) => {
+      const p = partial(c.line, c.acc, 1);
+      return head(p.tip, p.bearing, c.color, 0.4);
+    });
+    const arrows = map.getSource('lesson-arrows') as maplibregl.GeoJSONSource;
+    const heads = map.getSource('lesson-heads') as maplibregl.GeoJSONSource;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Las flechas empiezan cuando la cámara casi ha llegado.
+    const t0 = performance.now() + (reduced ? 0 : Math.min(1800, (s.camera.duration ?? 3200) * 0.55));
+    let raf = 0;
+    const frame = (t: number) => {
+      let running = false;
+      const lines = [...oldLines];
+      const tips = [...oldHeads];
+      for (const c of cur) {
+        const k = reduced ? 1 : (t - t0 - c.delay) / ARROW_MS;
+        if (k < 1) running = true;
+        if (k <= 0) continue;
+        const p = partial(c.line, c.acc, easeInOut(Math.min(1, k)));
+        if (p.coords.length > 1) lines.push(feature(p.coords, c.color, 1));
+        tips.push(head(p.tip, p.bearing, c.color, 1));
+      }
+      arrows.setData({ type: 'FeatureCollection', features: lines });
+      heads.setData({ type: 'FeatureCollection', features: tips });
+      if (running) raf = requestAnimationFrame(frame);
+    };
+    raf = requestAnimationFrame(frame);
+
+    // Lugares: aparecen al terminar el vuelo, con un pulso.
+    const markers: maplibregl.Marker[] = [];
+    const timer = window.setTimeout(() => {
+      (s.markers ?? []).forEach((m, i) => {
+        const el = document.createElement('div');
+        el.className = 'lesson-marker';
+        el.style.animationDelay = `${i * 250}ms`;
+        el.innerHTML = '<span class="lesson-marker-dot"></span><span class="lesson-marker-label"></span>';
+        (el.lastChild as HTMLElement).textContent = tr(m.label);
+        markers.push(new maplibregl.Marker({ element: el, anchor: 'left', offset: [-7, 0] }).setLngLat(m.at).addTo(map));
+      });
+    }, reduced ? 0 : Math.min(2200, s.camera.duration ?? 3200));
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(timer);
+      markers.forEach((m) => m.remove());
+    };
+  }, [idx, ended, lesson, curves, map]);
+
+  // Las etiquetas de los lugares cambian de idioma sin repetir la animación.
+  useEffect(() => {
+    document.querySelectorAll<HTMLElement>('.lesson-marker').forEach((el, i) => {
+      const m = scene.markers?.[i];
+      if (m) (el.lastChild as HTMLElement).textContent = tr(m.label, lang);
+    });
+  }, [lang, scene]);
+
+  // ---------- Voz ----------
+  useEffect(() => {
+    const synth = window.speechSynthesis;
+    if (!synth) return;
+    synth.cancel();
+    speakingRef.current = false;
+    if (!sound || !playing || ended) return;
+    const u = new SpeechSynthesisUtterance(tr(scene.text, lang));
+    u.lang = lang === 'es' ? 'es-ES' : 'en-GB';
+    const v = pickVoice(lang);
+    if (v) u.voice = v;
+    u.rate = lang === 'en' ? 0.95 : 1;
+    u.onend = u.onerror = () => (speakingRef.current = false);
+    // Pequeña espera para que la voz no pise el inicio del vuelo.
+    const t = window.setTimeout(() => {
+      speakingRef.current = true;
+      synth.speak(u);
+    }, 600);
+    return () => {
+      clearTimeout(t);
+      synth.cancel();
+    };
+  }, [scene, lang, sound, playing, ended]);
+
+  // ---------- Reloj de la escena ----------
+  useEffect(() => setElapsed(0), [idx]);
+  useEffect(() => {
+    if (ended) return;
+    let raf = 0;
+    let last = performance.now();
+    const tick = (t: number) => {
+      const dt = t - last;
+      last = t;
+      if (playing) {
+        setElapsed((e) => {
+          const n = e + dt;
+          // Con voz, se espera a que termine de hablar antes de pasar.
+          if (n >= ms && !(sound && speakingRef.current)) {
+            if (idx + 1 < total) setIdx(idx + 1);
+            else {
+              setEnded(true);
+              onDone?.();
+            }
+            return 0;
+          }
+          return Math.min(n, ms);
+        });
+      }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [playing, ms, idx, total, sound, ended, onDone]);
+
+  const go = useCallback(
+    (d: number) => {
+      setEnded(false);
+      setIdx((i) => Math.max(0, Math.min(total - 1, i + d)));
+      setElapsed(0);
+    },
+    [total],
+  );
+
+  const toggleSound = () =>
+    setSound((s) => {
+      localStorage.setItem('historia-voz', s ? 'no' : 'si');
+      return !s;
+    });
+
+  // ---------- Línea del tiempo ----------
+  const useAgo = lesson.era.ago != null;
+  const [eMin, eMax] = useAgo ? [lesson.era.ago![1], lesson.era.ago![0]] : lesson.era.year!;
+  const dateOf = (s: LessonScene) => (useAgo ? s.ago : s.year);
+  const target = dateOf(scene);
+  const shown = useTween(target, useAgo);
+  const pos = (v: number) =>
+    useAgo
+      ? (Math.log(eMax) - Math.log(Math.max(v, eMin))) / (Math.log(eMax) - Math.log(eMin))
+      : (v - eMin) / (eMax - eMin || 1);
+  const dateText = (v: number) => (useAgo ? agoLabel(v, lang) : yearLabel(Math.round(v), lang));
+  // Al animar, se redondea para que los números no bailen.
+  const roundShown = (v: number) => {
+    const mag = 10 ** Math.max(0, Math.floor(Math.log10(Math.abs(v) || 1)) - 1);
+    return Math.round(v / mag) * mag;
+  };
+
+  // Frases que van apareciendo según avanza la escena.
+  const parts = sentences(tr(scene.text, lang));
+  const visible = Math.min(parts.length, 1 + Math.floor((elapsed / ms) * parts.length * 1.15));
+
+  return (
+    <div className="pointer-events-none absolute inset-0 z-40 flex flex-col">
+      {/* Cabecera: progreso por escenas, título y botones */}
+      <div className="pointer-events-auto bg-gradient-to-b from-slate-950/90 to-transparent px-3 pb-6" style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 8px)' }}>
+        <div className="flex gap-1">
+          {lesson.scenes.map((_, i) => (
+            <button key={i} onClick={() => go(i - idx)} className="h-1 flex-1 overflow-hidden rounded-full bg-white/25" aria-label={`${i + 1}`}>
+              <div className="h-full bg-amber-400" style={{ width: i < idx || ended ? '100%' : i === idx ? `${(elapsed / ms) * 100}%` : '0%' }} />
+            </button>
+          ))}
+        </div>
+        <div className="mt-2 flex items-center gap-2">
+          <div className="min-w-0 flex-1">
+            <p className="text-[10px] font-bold uppercase tracking-widest text-amber-300">{lang === 'es' ? 'Clase' : 'Lesson'} {Number(lesson.id.slice(0, 2))}</p>
+            <h2 className="truncate text-base font-black text-white">{tr(lesson.title, lang)}</h2>
+          </div>
+          <button
+            onClick={() => setLang(lang === 'es' ? 'en' : 'es')}
+            className="rounded-full border border-white/20 bg-slate-900/80 px-2.5 py-1.5 text-[11px] font-bold text-white"
+            aria-label="Idioma / Language"
+          >
+            {lang === 'es' ? 'ES → EN' : 'EN → ES'}
+          </button>
+          <button onClick={toggleSound} className="rounded-full border border-white/20 bg-slate-900/80 p-2 text-white" aria-label={tr(UI.voice, lang)}>
+            {sound ? <Volume2 size={16} /> : <VolumeX size={16} />}
+          </button>
+          <button onClick={onClose} className="rounded-full border border-white/20 bg-slate-900/80 p-2 text-white" aria-label={tr(UI.close, lang)}>
+            <X size={16} />
+          </button>
+        </div>
+      </div>
+
+      <div className="flex-1" />
+
+      {!ended && (
+        <div ref={cardRef} className="pointer-events-auto mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 10px)' }}>
+          {/* Línea del tiempo */}
+          {target != null && shown != null && (
+            <div className="mb-2 rounded-2xl border border-white/10 bg-slate-950/75 px-3 pb-2 pt-1.5 backdrop-blur-md">
+              <div className="flex items-baseline justify-between">
+                <span className="text-lg font-black tabular-nums text-amber-300">{dateText(roundShown(shown))}</span>
+                {scene.arrows?.length ? <span className="text-[10px] text-slate-400">{tr(UI.approx, lang)}</span> : null}
+              </div>
+              <div className="relative mt-1 h-1.5 rounded-full bg-white/15">
+                <div className="absolute inset-y-0 left-0 rounded-full bg-gradient-to-r from-amber-600 to-amber-300" style={{ width: `${pos(shown) * 100}%` }} />
+                {lesson.scenes.map((s, i) => {
+                  const d = dateOf(s);
+                  return d == null ? null : (
+                    <span key={i} className={`absolute top-1/2 h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-slate-950 ${i <= idx ? 'bg-amber-300' : 'bg-slate-500'}`} style={{ left: `${pos(d) * 100}%` }} />
+                  );
+                })}
+              </div>
+              <div className="mt-1 flex justify-between text-[9px] text-slate-500">
+                <span>{dateText(useAgo ? eMax : eMin)}</span>
+                <span>{dateText(useAgo ? eMin : eMax)}</span>
+              </div>
+            </div>
+          )}
+
+          {/* Texto de la escena */}
+          <div key={`${idx}-${lang}`} className="story-fade-up overflow-hidden rounded-2xl border border-white/10 bg-slate-950/85 shadow-2xl backdrop-blur-md">
+            {scene.photo && (
+              <figure className="relative h-28 overflow-hidden bg-slate-900">
+                <img src={scene.photo.thumb} alt="" className="story-kenburns-0 h-full w-full object-cover" />
+                <figcaption className="absolute bottom-0 right-0 max-w-full truncate bg-black/60 px-1.5 text-[9px] text-slate-300">
+                  <a href={scene.photo.pageUrl} target="_blank" rel="noreferrer">{tr(UI.photo, lang)}: {scene.photo.author} · {scene.photo.license}</a>
+                </figcaption>
+              </figure>
+            )}
+            <div className="px-4 pb-3 pt-3">
+              {scene.title && <p className="mb-1 text-[11px] font-bold uppercase tracking-wider text-amber-300">{tr(scene.title, lang)}</p>}
+              <p className="text-[15px] leading-relaxed text-slate-100">
+                {parts.map((p, i) => (
+                  <span key={i} className={`transition-opacity duration-700 ${i < visible ? 'opacity-100' : 'opacity-0'}`}>{p} </span>
+                ))}
+              </p>
+              <div className="mt-3 flex items-center justify-between">
+                <button onClick={() => go(-1)} disabled={idx === 0} className="rounded-full p-2 text-slate-300 disabled:opacity-30" aria-label={tr(UI.prev, lang)}>
+                  <ChevronLeft size={22} />
+                </button>
+                <span className="text-[11px] tabular-nums text-slate-500">{idx + 1} / {total}</span>
+                <button onClick={() => setPlaying((p) => !p)} className="rounded-full bg-amber-400 p-2.5 text-slate-950" aria-label={tr(playing ? UI.pause : UI.play, lang)}>
+                  {playing ? <Pause size={18} /> : <Play size={18} />}
+                </button>
+                <span className="w-10" />
+                <button
+                  onClick={() => (idx + 1 < total ? go(1) : (setEnded(true), onDone?.()))}
+                  className="rounded-full p-2 text-slate-300"
+                  aria-label={tr(UI.next, lang)}
+                >
+                  <ChevronRight size={22} />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {ended && (
+        <div className="pointer-events-auto mx-auto max-h-[75vh] w-full max-w-xl overflow-y-auto px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 10px)' }}>
+          <div className="story-fade-up rounded-2xl border border-white/10 bg-slate-950/90 p-4 shadow-2xl backdrop-blur-md">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">{tr(UI.done, lang)}</p>
+            <h3 className="mt-0.5 text-lg font-black text-white">{tr(lesson.title, lang)}</h3>
+            {lesson.summary && (
+              <>
+                <p className="mt-3 text-xs font-bold text-slate-400">{tr(UI.keys, lang)}</p>
+                <ul className="mt-1 space-y-1.5 text-sm text-slate-200">
+                  {lesson.summary[lang].map((k, i) => (
+                    <li key={i} className="flex gap-2"><span className="text-amber-400">•</span><span>{k}</span></li>
+                  ))}
+                </ul>
+              </>
+            )}
+            <div className="mt-4 flex flex-wrap gap-2">
+              <button onClick={() => { setEnded(false); setIdx(0); setElapsed(0); setPlaying(true); }} className="flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-2 text-xs font-bold text-slate-100">
+                <RotateCcw size={14} /> {tr(UI.replay, lang)}
+              </button>
+              <button onClick={onClose} className="rounded-full border border-white/15 px-3 py-2 text-xs font-bold text-slate-100">{tr(UI.menu, lang)}</button>
+              {next && (
+                <button onClick={next.open} className="rounded-full bg-amber-400 px-3 py-2 text-xs font-bold text-slate-950">
+                  {tr(UI.nextLesson, lang)}: {tr(next.title, lang)}
+                </button>
+              )}
+            </div>
+            <details className="mt-4 text-xs text-slate-400">
+              <summary className="cursor-pointer font-bold">{tr(UI.sources, lang)}</summary>
+              <ul className="mt-1 space-y-0.5">
+                {lesson.sources.map((s) => (
+                  <li key={s.url}>
+                    <a className="underline" href={s.rev ? `${s.url}?oldid=${s.rev}` : s.url} target="_blank" rel="noreferrer">
+                      {s.title} ({s.lang})
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-1">CC BY-SA 4.0 · {fmtNum(lesson.scenes.length, lang)} {lang === 'es' ? 'escenas' : 'scenes'}</p>
+            </details>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};
