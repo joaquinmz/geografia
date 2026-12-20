@@ -79,8 +79,14 @@ async function thin() {
   console.log(`${isos.length} países con menos de ${THIN} lugares`);
   const byQid = new Map(data.candidates.map((c) => [c.qid, c]));
   let added = 0;
-  for (let i = 0; i < isos.length; i += 15) {
-    const rows = await sparql(thinQuery(isos.slice(i, i + 15)));
+  for (const iso of isos) {
+    let rows = [];
+    try {
+      rows = await sparql(thinQuery([iso]));
+    } catch (e) {
+      console.error(`✗ ${countryNames()[iso]}: ${e.message}`);
+      continue;
+    }
     for (const r of rows) {
       const qid = r.item.value.split('/').pop();
       const p = parsePoint(r.coord?.value);
