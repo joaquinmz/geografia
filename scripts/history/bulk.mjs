@@ -107,8 +107,12 @@ async function fetchAll({ refresh = false } = {}) {
   console.log(`${todo.length} lugares por descargar`);
   const today = new Date().toISOString().slice(0, 10);
   // De 500 en 500, guardando cada lote para no perder lo hecho si algo falla.
-  for (let i = 0; i < todo.length; i += 500) {
-    const batch = todo.slice(i, i + 500);
+  // Límite de tiempo propio para que la Action guarde lo descargado antes de su tiempo máximo.
+  const deadline = Date.now() + Number(process.env.BULK_MAX_SECONDS ?? 3600) * 1000;
+  for (let i = 0; i < todo.length; i += 250) {
+    if (Date.now() > deadline) { console.log('⏱ Tiempo agotado: se guarda lo descargado; vuelve a lanzar bulk-fetch para seguir.'); break; }
+    const batch = todo.slice(i, i + 250);
+    const t0 = Date.now();
     const ents = await getEntities(batch);
     const simple = {};
     for (const q of batch) if (ents[q] && ents[q].missing === undefined) simple[q] = simplifyEntity(ents[q]);
@@ -128,7 +132,7 @@ async function fetchAll({ refresh = false } = {}) {
       };
     }
     writeJson(RAW, raw, false);
-    console.log(`  ${Math.min(i + 500, todo.length)}/${todo.length}`);
+    console.log(`  ${Math.min(i + 250, todo.length)}/${todo.length} (${Math.round((Date.now() - t0) / 1000)} s)`);
   }
 }
 
