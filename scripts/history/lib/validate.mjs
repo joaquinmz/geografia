@@ -11,7 +11,7 @@ export function sourcesFor(raw) {
   const w = raw.wikidata ?? {};
   // Las fechas de Wikidata también cuentan como fuente (son las que muestra la ficha).
   const fecha = w.dates ? dateLabel(w.dates) ?? '' : '';
-  return [raw.wikipedia?.extract ?? '', w.labels?.es ?? '', w.labels?.en ?? '', w.descriptions?.es ?? '', w.descriptions?.en ?? '', fecha];
+  return [raw.wikipedia?.extract ?? '', raw.wikipedia_en?.extract ?? '', w.labels?.es ?? '', w.labels?.en ?? '', w.descriptions?.es ?? '', w.descriptions?.en ?? '', fecha];
 }
 
 /**

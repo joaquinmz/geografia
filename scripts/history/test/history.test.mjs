@@ -90,3 +90,14 @@ test('build une datos y omite puntos sin texto', () => {
   assert.equal(details.guerras.Q48314.sources.length, 2);
   assert.deepEqual(skipped, ['Q2']);
 });
+
+test('el artículo en inglés también cuenta como fuente', async () => {
+  const { sourcesFor } = await import('../lib/validate.mjs');
+  const { checkText } = await import('../lib/text-check.mjs');
+  const raw = {
+    wikidata: { labels: { es: 'Isla Ellis' }, dates: null },
+    wikipedia: { extract: 'Pequeño islote del puerto de Nueva York.' },
+    wikipedia_en: { extract: 'It was the busiest immigrant inspection station from 1892 to 1954.' },
+  };
+  assert.deepEqual(checkText('Funcionó entre 1892 y 1954.', sourcesFor(raw)).missingNumbers, []);
+});

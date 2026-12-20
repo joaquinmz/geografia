@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: 'candidates | resolve | fetch | further'
+        description: 'candidates | resolve | fetch | further | extra-en'
         required: true
         default: candidates
       cat:
@@ -59,6 +59,7 @@ jobs:
             resolve)    npm run history:resolve -- $CAT ;;
             fetch)      if [ -n "$CAT" ]; then npm run history:fetch -- --cat "$CAT"; else npm run history:fetch; fi ;;
             further)    npm run history:fetch -- --further ;;
+            extra-en)   npm run history:fetch -- --extra-en ;;
             *) echo "Paso desconocido: $STEP"; exit 1 ;;
           esac
         continue-on-error: true
