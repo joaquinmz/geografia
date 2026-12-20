@@ -1,0 +1,826 @@
+[
+  {
+    "name": "CERN",
+    "rank": 1,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q42944",
+        "label": "Organización Europea para la Investigación Nuclear",
+        "description": "centro de investigación multinacional"
+      },
+      {
+        "qid": "Q236",
+        "label": "Montenegro",
+        "description": "país de Europa del Sur"
+      },
+      {
+        "qid": "Q21448970",
+        "label": "Černý",
+        "description": "apellido"
+      },
+      {
+        "qid": "Q339112",
+        "label": "Černošice",
+        "description": "municipio de la República Checa"
+      },
+      {
+        "qid": "Q244421",
+        "label": "Cernobbio",
+        "description": "comuna italiana"
+      }
+    ]
+  },
+  {
+    "name": "Laboratorio Nacional de Los Álamos",
+    "rank": 1,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q379848",
+        "label": "Laboratorio Nacional de Los Álamos",
+        "description": "centro de investigación"
+      }
+    ]
+  },
+  {
+    "name": "Laboratorio Cavendish",
+    "rank": 2,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q181892",
+        "label": "Laboratorios Cavendish",
+        "description": "physics laboratory at the University of Cambridge"
+      }
+    ]
+  },
+  {
+    "name": "Uraniborg",
+    "rank": 2,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q79220",
+        "label": "Uraniborg",
+        "description": "observatory constructed by Tycho Brahe"
+      },
+      {
+        "qid": "Q106067013",
+        "label": "Uraniborg",
+        "description": "Swedish ferry"
+      },
+      {
+        "qid": "Q115633518",
+        "label": "Uraniborg Observatory",
+        "description": "Astronomical observatory"
+      },
+      {
+        "qid": "Q142081909",
+        "label": "Uraniborg",
+        "description": ""
+      },
+      {
+        "qid": "Q58446597",
+        "label": "Uraniborg — the most extraordinary castle and garden design in Scandinavia",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Einsteinhaus",
+    "rank": 2,
+    "type": "casa",
+    "candidates": [
+      {
+        "qid": "Q390003",
+        "label": "Einsteinhaus",
+        "description": "museo y antigua residencia de Albert Einstein en la ciudad de Berna, Suiza"
+      },
+      {
+        "qid": "Q1309294",
+        "label": "Einsteinhaus Caputh",
+        "description": "from 1929 to 1932 house of Albert Einstein"
+      },
+      {
+        "qid": "Q1309291",
+        "label": "Einsteinhaus",
+        "description": "página de desambiguación de Wikimedia"
+      }
+    ]
+  },
+  {
+    "name": "Real Observatorio de Greenwich",
+    "rank": 1,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q192988",
+        "label": "Real Observatorio de Greenwich",
+        "description": "observatorio astronómico en Reino Unido"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio Paranal",
+    "rank": 2,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q10914152",
+        "label": "Observatorio Paranal",
+        "description": "observatorio astronómico de Chile"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio del Roque de los Muchachos",
+    "rank": 3,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q1068376",
+        "label": "Observatorio del Roque de los Muchachos",
+        "description": "observatorio astronómico español"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio de Mauna Kea",
+    "rank": 3,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q831790",
+        "label": "Observatorio Mauna Kea",
+        "description": "observatorio astronómico de Estados Unidos"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio de Arecibo",
+    "rank": 3,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q102327045",
+        "label": "Observatorio de Arecibo",
+        "description": "Observatorio ubicado en el municipio de Arecibo, Puerto Rico"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio de Monte Palomar",
+    "rank": 3,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q191684",
+        "label": "Observatorio Palomar",
+        "description": "observatorio astronómico de Estados Unidos"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio Ulugh Beg",
+    "rank": 3,
+    "type": "observatorio",
+    "candidates": []
+  },
+  {
+    "name": "Jantar Mantar (Jaipur)",
+    "rank": 3,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q508634",
+        "label": "Jantar Mantar",
+        "description": "Observatorio"
+      }
+    ]
+  },
+  {
+    "name": "Down House",
+    "rank": 2,
+    "type": "casa",
+    "candidates": [
+      {
+        "qid": "Q3038318",
+        "label": "Down House",
+        "description": "former home of the English naturalist Charles Darwin and his family"
+      },
+      {
+        "qid": "Q4155282",
+        "label": "Down House",
+        "description": "película de 2001 dirigida por Roman Kachanov"
+      },
+      {
+        "qid": "Q48838838",
+        "label": "Down House",
+        "description": "historic house in Louisiana, United States"
+      },
+      {
+        "qid": "Q26636348",
+        "label": "Down House",
+        "description": "house in Warbleton, Wealden, East Sussex, England, UK"
+      },
+      {
+        "qid": "Q26268224",
+        "label": "Down House",
+        "description": "house in Rottingdean, Brighton and Hove, England, UK"
+      }
+    ]
+  },
+  {
+    "name": "Woolsthorpe Manor",
+    "rank": 2,
+    "type": "casa",
+    "candidates": [
+      {
+        "qid": "Q3316008",
+        "label": "Woolsthorpe Manor",
+        "description": "casa de campo en Woolsthorpe-by-Colsterworth, Inglaterra"
+      },
+      {
+        "qid": "Q140914992",
+        "label": "Woolsthorpe Manor House",
+        "description": "scholarly article published in Notes and Records of the Royal Society, vol. 5, no. 1 (1947) (DOI: 10.1098/RSNR.1947.0005)"
+      }
+    ]
+  },
+  {
+    "name": "Villa Il Gioiello",
+    "rank": 3,
+    "type": "casa",
+    "candidates": [
+      {
+        "qid": "Q4012102",
+        "label": "Villa Il Gioiello",
+        "description": "building in Florence, Italy"
+      }
+    ]
+  },
+  {
+    "name": "Casa de Copérnico",
+    "rank": 3,
+    "type": "casa",
+    "candidates": [
+      {
+        "qid": "Q4165354",
+        "label": "Nicolaus Copernicus native house in Toruń",
+        "description": "house in Toruń, Poland"
+      }
+    ]
+  },
+  {
+    "name": "Museo Maria Skłodowska-Curie",
+    "rank": 2,
+    "type": "casa",
+    "candidates": [
+      {
+        "qid": "Q3559646",
+        "label": "Museo Maria Skłodowska-Curie",
+        "description": "Museo en Polonia"
+      }
+    ]
+  },
+  {
+    "name": "Instituto Pasteur",
+    "rank": 2,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q391083",
+        "label": "Instituto Pasteur",
+        "description": "organización de salud"
+      },
+      {
+        "qid": "Q89819676",
+        "label": "Instituto Pasteur",
+        "description": "hospital público en Buenos Aires"
+      },
+      {
+        "qid": "Q4201403",
+        "label": "Instituto Pasteur (São Paulo)",
+        "description": "pasteur institute in Brasil"
+      },
+      {
+        "qid": "Q17013593",
+        "label": "Instituto Pasteur de Irán",
+        "description": "biomedical research center in Tehran, Iranian national heritage site"
+      },
+      {
+        "qid": "Q3151786",
+        "label": "Institut Pasteur in Ho Chi Minh City",
+        "description": "Vietnamese research institute"
+      }
+    ]
+  },
+  {
+    "name": "Instituto Niels Bohr",
+    "rank": 2,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q263761",
+        "label": "Instituto Niels Bohr",
+        "description": "scientific research institute located in Copenhagen, Denmark"
+      },
+      {
+        "qid": "Q10302615",
+        "label": "Instituto Niels Bohr de Astronomia, Física e Geofísica",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Instituto Curie",
+    "rank": 3,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q2451973",
+        "label": "Instituto Curie",
+        "description": "centro de investigación científica"
+      },
+      {
+        "qid": "Q1054401",
+        "label": "Instituto Curie (Varsovia)",
+        "description": "hospital"
+      }
+    ]
+  },
+  {
+    "name": "Royal Institution",
+    "rank": 3,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q2171086",
+        "label": "Royal Institution",
+        "description": "scientific education and research organisation based in London, United Kingdom"
+      },
+      {
+        "qid": "Q201492",
+        "label": "Universidad McGill",
+        "description": "universidad pública en Montreal, Quebec, Canadá"
+      },
+      {
+        "qid": "Q7374339",
+        "label": "Royal Institution of Naval Architects",
+        "description": "organization"
+      },
+      {
+        "qid": "Q26501484",
+        "label": "Royal Institution",
+        "description": "architectural structure in Liverpool, Merseyside, England, UK"
+      },
+      {
+        "qid": "Q600467",
+        "label": "Royal Institution Christmas Lectures",
+        "description": "scientific lecture series aimed at children"
+      }
+    ]
+  },
+  {
+    "name": "Bell Labs",
+    "rank": 3,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q217365",
+        "label": "Bell Labs",
+        "description": "empresa de investigación y desarrollo científico"
+      },
+      {
+        "qid": "Q127815",
+        "label": "Bell Labs Technical Journal",
+        "description": "revista científica"
+      },
+      {
+        "qid": "Q45134019",
+        "label": "Bell Labs, Alcaltel-Lucent",
+        "description": "business enterprise in United States of America"
+      },
+      {
+        "qid": "Q4883199",
+        "label": "Bell Labs Holmdel Complex",
+        "description": "Mixed-use commercial complex in Holmdel, New Jersey"
+      },
+      {
+        "qid": "Q105303920",
+        "label": "Bell Labs Early Stereo Collection",
+        "description": "collection of material related to two 1979 Bell Telephone Laboratories albums titled \"Early Hi-Fi ; Wide Range and Stereo Recordings"
+      }
+    ]
+  },
+  {
+    "name": "Centro Espacial Kennedy",
+    "rank": 1,
+    "type": "cohete",
+    "candidates": []
+  },
+  {
+    "name": "Cosmódromo de Baikonur",
+    "rank": 1,
+    "type": "cohete",
+    "candidates": [
+      {
+        "qid": "Q177477",
+        "label": "Cosmódromo de Baikonur",
+        "description": "instalación de lanzamiento espacial"
+      },
+      {
+        "qid": "Q165413",
+        "label": "Baikonur",
+        "description": "ciudad de Kazajistán"
+      },
+      {
+        "qid": "Q258129",
+        "label": "sitio 31/6 del Cosmódromo de Baikonur",
+        "description": "plataforma de lanzamiento en Kazajistán"
+      }
+    ]
+  },
+  {
+    "name": "Peenemünde",
+    "rank": 3,
+    "type": "cohete",
+    "candidates": [
+      {
+        "qid": "Q490398",
+        "label": "Peenemünde",
+        "description": "localidad alemana en el estado de Mecklemburgo-Pomerania Occidental"
+      },
+      {
+        "qid": "Q50332142",
+        "label": "Peenemünde",
+        "description": "apeadero de tren en Alemania"
+      },
+      {
+        "qid": "Q65297070",
+        "label": "Peenemünde",
+        "description": "play by William Owen Roberts"
+      },
+      {
+        "qid": "Q1372104",
+        "label": "Peenemünder Haken, Struck und Ruden - Gebietsteil A",
+        "description": "área protegida de Alemania"
+      },
+      {
+        "qid": "Q321876",
+        "label": "Peenemünde airfield",
+        "description": "aerodrome in Germany"
+      }
+    ]
+  },
+  {
+    "name": "Chicago Pile-1",
+    "rank": 2,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q284681",
+        "label": "Chicago Pile-1",
+        "description": "reactor nuclear artificial"
+      },
+      {
+        "qid": "Q127050",
+        "label": "Proyecto Manhattan",
+        "description": "proyecto de desarrollo núclear liderado por Estados Unidos durante la Segunda Guerra Mundial"
+      }
+    ]
+  },
+  {
+    "name": "Laboratorio de Menlo Park",
+    "rank": 2,
+    "type": "laboratorio",
+    "candidates": []
+  },
+  {
+    "name": "Bletchley Park",
+    "rank": 2,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q155921",
+        "label": "Bletchley Park",
+        "description": "oficina del MI6 para descifrar mensajes durante la Segunda Guerra Mundial"
+      },
+      {
+        "qid": "Q56613012",
+        "label": "Bletchley Park",
+        "description": "electoral ward of the unitary authority of Milton Keynes"
+      },
+      {
+        "qid": "Q106715601",
+        "label": "Bletchley Park",
+        "description": "episode of Historiepodden published on 18 January 2015 (E39)"
+      },
+      {
+        "qid": "Q59536181",
+        "label": "Bletchley Park Trust",
+        "description": "organization in London, United Kingdom"
+      },
+      {
+        "qid": "Q112622440",
+        "label": "Bletchley Park Veterans Memorial",
+        "description": "war memorial in the UK"
+      }
+    ]
+  },
+  {
+    "name": "Universidad de Bolonia",
+    "rank": 3,
+    "type": "universidad",
+    "candidates": [
+      {
+        "qid": "Q131262",
+        "label": "Universidad de Bolonia",
+        "description": "universidad italiana"
+      }
+    ]
+  },
+  {
+    "name": "Universidad de Oxford",
+    "rank": 2,
+    "type": "universidad",
+    "candidates": [
+      {
+        "qid": "Q34433",
+        "label": "Universidad de Oxford",
+        "description": "universidad pública en Inglaterra, Reino Unido"
+      }
+    ]
+  },
+  {
+    "name": "Universidad de Cambridge",
+    "rank": 2,
+    "type": "universidad",
+    "candidates": [
+      {
+        "qid": "Q35794",
+        "label": "Universidad de Cambridge",
+        "description": "universidad británica"
+      }
+    ]
+  },
+  {
+    "name": "Universidad de Gotinga",
+    "rank": 3,
+    "type": "universidad",
+    "candidates": [
+      {
+        "qid": "Q152838",
+        "label": "Universidad de Gotinga",
+        "description": "universidad en la ciudad de Göttingen, Alemania"
+      }
+    ]
+  },
+  {
+    "name": "Biblioteca de Alejandría",
+    "rank": 2,
+    "type": "universidad",
+    "candidates": [
+      {
+        "qid": "Q435",
+        "label": "Biblioteca de Alejandría",
+        "description": "biblioteca de la Antigüedad, en el Antiguo Egipto; en su época, la más grande del mundo"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio de Maragheh",
+    "rank": 3,
+    "type": "observatorio",
+    "candidates": []
+  },
+  {
+    "name": "Instituto de Tecnología de Massachusetts",
+    "rank": 3,
+    "type": "universidad",
+    "candidates": [
+      {
+        "qid": "Q49108",
+        "label": "Instituto Tecnológico de Massachusetts",
+        "description": "universidad privada localizada en Cambridge, Massachusetts, Estados Unidos"
+      }
+    ]
+  },
+  {
+    "name": "Instituto Max Planck de Física",
+    "rank": 4,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q463326",
+        "label": "Instituto Max Planck de Física",
+        "description": "physics research institute near Munich, Germany"
+      },
+      {
+        "qid": "Q2778415",
+        "label": "Instituto Max Planck de Física Gravitacional",
+        "description": "Physics Institute"
+      },
+      {
+        "qid": "Q822371",
+        "label": "Instituto Max Planck de Física Extraterrestre",
+        "description": "instituto de investigación alemán"
+      },
+      {
+        "qid": "Q1912086",
+        "label": "Max Planck Institute for the Physics of Complex Systems",
+        "description": "research institute in Dresden, Germany"
+      },
+      {
+        "qid": "Q881298",
+        "label": "Instituto Max Planck para Física de Plasma",
+        "description": "German research institute"
+      }
+    ]
+  },
+  {
+    "name": "Instituto Karolinska",
+    "rank": 3,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q219564",
+        "label": "Instituto Karolinska",
+        "description": "universidad médica ubicada en Estocolmo, Suecia"
+      }
+    ]
+  },
+  {
+    "name": "Museo Nobel",
+    "rank": 3,
+    "type": "museo",
+    "candidates": [
+      {
+        "qid": "Q1968711",
+        "label": "Museo Nobel",
+        "description": "museo en Estocolmo, Suecia"
+      },
+      {
+        "qid": "Q2525526",
+        "label": "museum of Villa Nobel",
+        "description": "Italian museum"
+      }
+    ]
+  },
+  {
+    "name": "Laboratorio Nacional de Oak Ridge",
+    "rank": 3,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q714439",
+        "label": "Laboratorio Nacional Oak Ridge",
+        "description": "government research facility in Tennessee, United States"
+      }
+    ]
+  },
+  {
+    "name": "Sitio de Trinity",
+    "rank": 2,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q207342",
+        "label": "Prueba Trinity",
+        "description": "prueba nuclear"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio Jodrell Bank",
+    "rank": 3,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q1569783",
+        "label": "Observatorio Jodrell Bank",
+        "description": "observatorio astronómico británico"
+      }
+    ]
+  },
+  {
+    "name": "Laboratorio de propulsión a reacción",
+    "rank": 3,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q189325",
+        "label": "Laboratorio de Propulsión a Reacción",
+        "description": "centro de investigación y desarrollo de la NASA"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio Pulkovo",
+    "rank": 3,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q845924",
+        "label": "Observatorio de Pulkovo",
+        "description": "observatory in Russia"
+      }
+    ]
+  },
+  {
+    "name": "Ciudad de las estrellas",
+    "rank": 3,
+    "type": "cohete",
+    "candidates": [
+      {
+        "qid": "Q335565",
+        "label": "Ciudad de las Estrellas",
+        "description": "población rusa"
+      },
+      {
+        "qid": "Q7600666",
+        "label": "Ciudad de las Estrellas",
+        "description": "area in Zvyozdny gorodok, Moscow Oblast, Russia"
+      },
+      {
+        "qid": "Q133567755",
+        "label": "Ciudad de las Estrellas",
+        "description": "serie de televisión web estadounidense"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio de Tartu",
+    "rank": 4,
+    "type": "observatorio",
+    "candidates": [
+      {
+        "qid": "Q581794",
+        "label": "Observatorio de Tartu",
+        "description": "astronomical observatory in Estonia"
+      },
+      {
+        "qid": "Q91068780",
+        "label": "Tartu Observatory",
+        "description": "research institute in Estonia"
+      }
+    ]
+  },
+  {
+    "name": "Observatorio Real de Berlín",
+    "rank": 4,
+    "type": "observatorio",
+    "candidates": []
+  },
+  {
+    "name": "Museo Kepler",
+    "rank": 4,
+    "type": "casa",
+    "candidates": []
+  },
+  {
+    "name": "Instituto Kurchatov",
+    "rank": 4,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q1794356",
+        "label": "Instituto Kurchátov",
+        "description": "Instituto de investigación nuclear"
+      }
+    ]
+  },
+  {
+    "name": "ITER",
+    "rank": 3,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q104529362",
+        "label": "Iter",
+        "description": "apellido"
+      },
+      {
+        "qid": "Q191788",
+        "label": "ITER",
+        "description": "Megaproyecto internacional de investigación e ingeniería de fusión nuclear liderado por la Unión Europea"
+      },
+      {
+        "qid": "Q6448726",
+        "label": "Instituto Tecnológico y de Energías Renovables, S.A.",
+        "description": "empresa pública española de investigación"
+      },
+      {
+        "qid": "Q1855",
+        "label": "iterbio",
+        "description": "elemento químico de la tabla periódica que tiene el símbolo Yb y el número atómico 70"
+      },
+      {
+        "qid": "Q61509",
+        "label": "viaje",
+        "description": "movimiento de personas entre ubicaciones geográficas"
+      }
+    ]
+  }
+]
