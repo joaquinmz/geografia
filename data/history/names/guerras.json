@@ -1,0 +1,306 @@
+[
+ {
+  "name": "Batalla de Waterloo",
+  "rank": 1,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Stalingrado",
+  "rank": 1,
+  "type": "batalla"
+ },
+ {
+  "name": "Desembarco de Normandía",
+  "rank": 1,
+  "type": "batalla"
+ },
+ {
+  "name": "Ataque a Pearl Harbor",
+  "rank": 1,
+  "type": "bombardeo"
+ },
+ {
+  "name": "Bombardeo atómico de Hiroshima",
+  "rank": 1,
+  "type": "bombardeo"
+ },
+ {
+  "name": "Bombardeo atómico de Nagasaki",
+  "rank": 2,
+  "type": "bombardeo"
+ },
+ {
+  "name": "Bombardeo de Guernica",
+  "rank": 1,
+  "type": "bombardeo"
+ },
+ {
+  "name": "Batalla de las Termópilas",
+  "rank": 1,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Hastings",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Austerlitz",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Borodinó",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Trafalgar",
+  "rank": 2,
+  "type": "naval",
+  "sea": true
+ },
+ {
+  "name": "Batalla de Leipzig",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Jena-Auerstedt",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Bailén",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Sitio de Zaragoza",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Verdún",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla del Somme",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Galípoli",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Tannenberg (1914)",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Tannenberg (1410)",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Gettysburg",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Yorktown",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Midway",
+  "rank": 2,
+  "type": "naval",
+  "sea": true
+ },
+ {
+  "name": "Batalla de Okinawa",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Iwo Jima",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Kursk",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Sitio de Leningrado",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Berlín",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de las Ardenas",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de El Alamein",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Montecassino",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Arnhem",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Dunkerque",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Westerplatte",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Alzamiento de Varsovia",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla del Ebro",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Teruel",
+  "rank": 4,
+  "type": "batalla"
+ },
+ {
+  "name": "Sitio del Alcázar de Toledo",
+  "rank": 4,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Lepanto",
+  "rank": 2,
+  "type": "naval",
+  "sea": true
+ },
+ {
+  "name": "Batalla de Salamina",
+  "rank": 3,
+  "type": "naval",
+  "sea": true
+ },
+ {
+  "name": "Batalla de Maratón",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Cannas",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Gaugamela",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Alesia",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla del bosque de Teutoburgo",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Poitiers (732)",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de las Navas de Tolosa",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Caída de Constantinopla",
+  "rank": 2,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Viena",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Grunwald",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Poltava",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Agincourt",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Dien Bien Phu",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Ofensiva del Tet",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Inchon",
+  "rank": 4,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Ayacucho",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Boyacá",
+  "rank": 4,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Isandlwana",
+  "rank": 4,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Sekigahara",
+  "rank": 3,
+  "type": "batalla"
+ }
+]

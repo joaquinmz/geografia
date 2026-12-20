@@ -9,9 +9,11 @@ for (const cat of Object.keys(CATEGORIES)) {
   if (only && only !== cat) continue;
   const names = readJson(join(DATA, 'names', `${cat}.json`), []);
   if (!names.length) continue;
+  // Reanuda: los nombres ya resueltos en una ejecución anterior no se vuelven a buscar.
+  const prev = new Map(readJson(join(DATA, 'resolved', `${cat}.json`), []).map((r) => [r.name, r]));
   const out = [];
   for (const n of names) {
-    out.push({ ...n, candidates: await searchEntities(n.name, n.lang ?? 'es') });
+    out.push(prev.get(n.name)?.candidates?.length ? { ...n, candidates: prev.get(n.name).candidates } : { ...n, candidates: await searchEntities(n.name, n.lang ?? 'es') });
   }
   writeJson(join(DATA, 'resolved', `${cat}.json`), out);
   console.log(`✓ ${cat}: ${out.length} nombres resueltos`);
