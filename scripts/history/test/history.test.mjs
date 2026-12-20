@@ -5,7 +5,7 @@ import { checkText } from '../lib/text-check.mjs';
 import { parseTime } from '../lib/wikidata.mjs';
 import { isAllowedLicense } from '../lib/commons.mjs';
 import { validateAll } from '../lib/validate.mjs';
-import { buildOutputs } from '../lib/build.mjs';
+import { buildOutputs, bucketOf, quoteSummary } from '../lib/build.mjs';
 
 const extract = 'La batalla de Waterloo se libró el 18 de junio de 1815 cerca de Bruselas. Napoleón Bonaparte fue derrotado por el duque de Wellington y Blücher.';
 const summary = 'En Waterloo, cerca de Bruselas, se enfrentaron el 18 de junio de 1815 el ejército de Napoleón Bonaparte y las fuerzas aliadas del duque de Wellington y de Blücher. La derrota francesa puso fin al Imperio napoleónico y cerró más de veinte años de guerras en Europa. Hoy el campo de batalla es un lugar de memoria y de visita, con un museo y un gran montículo coronado por un león de bronce que recuerda aquellos días.';
@@ -86,8 +86,8 @@ test('build une datos y omite puntos sin texto', () => {
   const { index, details, skipped } = buildOutputs(data);
   assert.equal(index.length, 1);
   assert.equal(index[0].n, 'Batalla de Waterloo');
-  assert.equal(details.guerras.Q48314.date, '18 de junio de 1815');
-  assert.equal(details.guerras.Q48314.sources.length, 2);
+  assert.equal(details[bucketOf('Q48314')].Q48314.date, '18 de junio de 1815');
+  assert.equal(details[bucketOf('Q48314')].Q48314.sources.length, 2);
   assert.deepEqual(skipped, ['Q2']);
 });
 
@@ -100,4 +100,26 @@ test('el artículo en inglés también cuenta como fuente', async () => {
     wikipedia_en: { extract: 'It was the busiest immigrant inspection station from 1892 to 1954.' },
   };
   assert.deepEqual(checkText('Funcionó entre 1892 y 1954.', sourcesFor(raw)).missingNumbers, []);
+});
+
+test('la cita de Wikipedia corta por frases completas y limpia restos de formato', () => {
+  const ex = 'La Alhambra ( ) es una ciudad palatina andalusí situada en Granada. ' + 'Fue residencia de la dinastía nazarí y hoy es uno de los monumentos más visitados de España. '.repeat(3) + 'Final que no debe salir.';
+  const q = quoteSummary(ex);
+  assert.ok(q.startsWith('La Alhambra es una ciudad palatina'));
+  assert.ok(q.endsWith('.'));
+  assert.ok(!q.includes('Final que no debe salir'));
+});
+
+test('los lugares masivos sin artículo en español se descartan', () => {
+  const bulk = {
+    points: [{ qid: 'Q1', cat: 'guerras', type: 'batalla', rank: 3, country: '250' }, { qid: 'Q2', cat: 'guerras', type: 'batalla', rank: 3, country: '250' }],
+    raw: {
+      Q1: { fetched: '2026-12-20', wikidata: { labels: { es: 'Batalla A' }, coords: [48, 2], dates: { start: { y: 1500, m: null, d: null, precision: 9 }, end: null, point: null } }, wikipedia: { url: 'https://es.wikipedia.org/wiki/A', rev: 1, extract: 'La batalla A fue un enfrentamiento librado en el año 1500 cerca de París entre dos ejércitos muy numerosos.' }, commons: null },
+      Q2: { fetched: '2026-12-20', wikidata: { labels: { es: 'Batalla B' }, coords: [48, 2], dates: null }, wikipedia: null, commons: null },
+    },
+  };
+  const { index, details, dropped } = buildOutputs({ seeds: [], raws: {}, texts: {} }, bulk);
+  assert.deepEqual(index.map((p) => p.id), ['Q1']);
+  assert.equal(details[bucketOf('Q1')].Q1.quote, true);
+  assert.equal(dropped['sin artículo en español'], 1);
 });

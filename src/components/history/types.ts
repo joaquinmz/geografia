@@ -8,12 +8,14 @@ export interface HistoryPoint {
   lon: number;
   y0: number | null;
   y1: number | null;
+  k: string | null; // país (id numérico de src/data/countries.ts)
 }
 
 export interface HistoryDetail {
   name: string;
   date: string | null;
   summary: string;
+  quote: boolean; // true = inicio del artículo de Wikipedia citado tal cual
   photo: { thumb: string; author: string; license: string; licenseUrl: string | null; pageUrl: string } | null;
   wikipedia: string;
   further: { kind: 'libro' | 'documental' | 'película'; title: string; author?: string; year?: number; url: string } | null;
