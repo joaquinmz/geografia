@@ -10,7 +10,13 @@ import { PointSheet } from './PointSheet';
 import { StoryPlayer } from './StoryPlayer';
 import { WhereGame } from './WhereGame';
 import { saveProgress } from './quiz';
-import { Gamepad2 } from 'lucide-react';
+import { Gamepad2, GraduationCap } from 'lucide-react';
+import { LessonsMenu } from './lessons/LessonsMenu';
+import { LessonPlayer } from './lessons/LessonPlayer';
+import { CURRICULUM } from './lessons/curriculum';
+import { loadDone, loadLesson, loadReady, markDone } from './lessons/data';
+import type { Lesson } from './lessons/types';
+import { useLang } from '../../lib/i18n';
 import type { HistoryDetail, HistoryPoint } from './types';
 
 // Zoom mínimo según la importancia: lejos, pocos puntos; cerca, todos.
@@ -50,6 +56,24 @@ const HistoryMap: React.FC = () => {
   const [story, setStory] = useState(false);
   const [game, setGame] = useState(false);
   const [zoom, setZoom] = useState(1.6);
+  const lang = useLang();
+  // Clases: temario abierto, clase en curso, clases disponibles y terminadas.
+  const [menu, setMenu] = useState(false);
+  const [lesson, setLesson] = useState<Lesson | null>(null);
+  const [ready, setReady] = useState<string[]>([]);
+  const [done, setDone] = useState<string[]>(loadDone);
+  const allLessons = useMemo(() => CURRICULUM.flatMap((u) => u.lessons), []);
+  const openLesson = useCallback(async (id: string) => {
+    const l = await loadLesson(id);
+    if (!l) return;
+    setSelected(null);
+    setPanelOpen(false);
+    setMenu(false);
+    setLesson(l);
+  }, []);
+  useEffect(() => {
+    loadReady().then(setReady);
+  }, []);
 
   const pointsById = useMemo(() => new Map(points.map((p) => [p.id, p])), [points]);
   const pointsByIdRef = useRef(pointsById);
@@ -57,7 +81,9 @@ const HistoryMap: React.FC = () => {
   gameRef.current = game;
   const storyRef = useRef(story);
   storyRef.current = story;
+  const lessonRef = useRef(false);
   pointsByIdRef.current = pointsById;
+  lessonRef.current = lesson != null || menu;
 
   const counts = useMemo(() => {
     const c: Record<string, number> = {};
@@ -151,7 +177,7 @@ const HistoryMap: React.FC = () => {
     map.on('load', () => setMapReady(true));
     map.on('zoomend', () => setZoom(map.getZoom()));
     map.on('click', POINT_LAYERS, (e) => {
-      if (gameRef.current) return;
+      if (gameRef.current || lessonRef.current) return;
       const id = e.features?.[0]?.properties?.id as string | undefined;
       const p = id ? pointsByIdRef.current.get(id) : undefined;
       if (p) setSelected(p);
@@ -230,7 +256,7 @@ const HistoryMap: React.FC = () => {
   return (
     <div className="absolute inset-0">
       <div ref={containerRef} className="globe-canvas-wrapper" />
-      {!game && !story && <LayerPanel
+      {!game && !story && !lesson && !menu && <LayerPanel
         open={panelOpen}
         onToggleOpen={() => setPanelOpen((o) => !o)}
         active={active}
@@ -243,20 +269,42 @@ const HistoryMap: React.FC = () => {
           style={{ top: 'calc(env(safe-area-inset-top, 0px) + 100px)' }}
         >
           <p className="rounded-full border border-white/10 bg-slate-950/70 px-3 py-1 text-[11px] text-slate-300 backdrop-blur-md">
-            Todavía no hay puntos cargados
+            {lang === 'es' ? 'Todavía no hay puntos cargados' : 'No places loaded yet'}
           </p>
         </div>
       )}
-      {!game && !story && (
-        <button
-          onClick={() => { setSelected(null); setPanelOpen(false); setGame(true); }}
-          className="absolute left-3 z-20 flex items-center gap-1.5 rounded-full border border-white/15 bg-slate-950/80 px-3 py-2 text-xs font-bold text-slate-100 shadow-lg backdrop-blur-md"
-          style={{ top: 'calc(env(safe-area-inset-top, 0px) + 52px)' }}
-        >
-          <Gamepad2 size={14} /> Jugar
-        </button>
+      {!game && !story && !lesson && !menu && (
+        <div className="absolute left-3 z-20 flex flex-col items-start gap-2" style={{ top: 'calc(env(safe-area-inset-top, 0px) + 52px)' }}>
+          <button
+            onClick={() => { setSelected(null); setPanelOpen(false); setMenu(true); }}
+            className="flex items-center gap-1.5 rounded-full border border-amber-300/40 bg-amber-400 px-3 py-2 text-xs font-black text-slate-950 shadow-lg"
+          >
+            <GraduationCap size={15} /> {lang === 'es' ? 'Clases' : 'Lessons'}
+          </button>
+          <button
+            onClick={() => { setSelected(null); setPanelOpen(false); setGame(true); }}
+            className="flex items-center gap-1.5 rounded-full border border-white/15 bg-slate-950/80 px-3 py-2 text-xs font-bold text-slate-100 shadow-lg backdrop-blur-md"
+          >
+            <Gamepad2 size={14} /> {lang === 'es' ? 'Jugar' : 'Play'}
+          </button>
+        </div>
       )}
-      {selected && !story && !game && (
+      {menu && <LessonsMenu ready={ready} done={done} onOpen={openLesson} onClose={() => setMenu(false)} />}
+      {lesson && mapRef.current && (() => {
+        const i = allLessons.findIndex((l) => l.id === lesson.id);
+        const nxt = allLessons[i + 1];
+        return (
+          <LessonPlayer
+            key={lesson.id}
+            map={mapRef.current}
+            lesson={lesson}
+            onClose={() => { setLesson(null); setMenu(true); }}
+            onDone={() => setDone(markDone(lesson.id))}
+            next={nxt && ready.includes(nxt.id) ? { title: nxt.title, open: () => openLesson(nxt.id) } : undefined}
+          />
+        );
+      })()}
+      {selected && !story && !game && !lesson && (
         <PointSheet point={selected} detail={detail} onClose={() => setSelected(null)} onPlayStory={() => setStory(true)} />
       )}
       {story && selected && detail && mapRef.current && (
@@ -271,7 +319,7 @@ const HistoryMap: React.FC = () => {
         />
       )}
       {game && mapRef.current && <WhereGame map={mapRef.current} pool={activePoints.length ? activePoints : points} onExit={() => setGame(false)} />}
-      {SATELLITE_ENABLED && !selected && !game && zoom >= 11 && (
+      {SATELLITE_ENABLED && !selected && !game && !menu && zoom >= 11 && (
         <p
           className="pointer-events-none absolute bottom-0 right-0 max-w-[80%] bg-slate-950/60 px-2 py-0.5 text-[10px] text-slate-300"
           style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 2px)' }}

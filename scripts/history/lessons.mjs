@@ -51,6 +51,7 @@ async function fetchAll() {
     }
     const files = [...new Set([...Object.values(articles).map((a) => a.image), ...(src.photos ?? [])].filter(Boolean))];
     const photos = await getPhotoInfos(files);
+    mkdirSync(join(DIR, 'raw'), { recursive: true });
     writeFileSync(join(DIR, 'raw', `${id}.json`), JSON.stringify({ id, fetched: new Date().toISOString(), missing, articles, photos }, null, 1));
     console.log(`${id}: ${Object.keys(articles).length} artículos, ${missing.length} sin encontrar, ${Object.keys(photos).length} fotos`);
     if (missing.length) console.log('  sin encontrar:', missing.join(', '));
