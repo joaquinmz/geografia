@@ -1,0 +1,63 @@
+{
+  "qid": "Q483039",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q483039",
+    "labels": {
+      "es": "Batalla de Incheon",
+      "en": "Battle of Inchon"
+    },
+    "descriptions": {
+      "es": "Operación militar durante la Guerra de Corea",
+      "en": "1950 amphibious invasion during the Korean War in Incheon resulting in a victory and strategic reversal in favor of the UN Command"
+    },
+    "coords": [
+      37.47611111111111,
+      126.60277777777777
+    ],
+    "dates": {
+      "start": {
+        "y": 1950,
+        "m": 9,
+        "d": 15,
+        "precision": 11
+      },
+      "end": {
+        "y": 1950,
+        "m": 9,
+        "d": 19,
+        "precision": 11
+      },
+      "point": null
+    },
+    "image": "Lopez scaling seawall.jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q491559",
+      "Q884"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Incheon",
+      "enwiki": "Battle of Inchon",
+      "count": 33
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Incheon",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Incheon",
+    "rev": 174169216,
+    "extract": "La batalla de Incheon (en coreano: 인천 상륙 작전, Incheon Sangryuk Jakjeon), denominada en clave Operación Chromite, fue un ataque anfibio llevado a cabo por las fuerzas de las Naciones Unidas en la ciudad de Incheon, actualmente Corea del Sur, y que involucró aproximadamente 75 000 soldados y 261 buques de guerra, durante la guerra de Corea entre el 15 y el 19 de septiembre de 1950, en contra de las fuerzas norcoreanas que mantenían ocupada la región. La operación comenzó a las 06:25 (hora local) con el desembarco de tropas en la cercana isla de Wolmi-do —Green Beach—. De forma estratégica, la batalla resultó en una decisiva victoria a favor de las Naciones Unidas, dando como resultado el retroceso del enemigo, la reducción de la presión militar sobre el Perímetro de Pusán y, la recaptura de la capital surcoreana Seúl —entonces ocupada por los norcoreanos— dos semanas después de la ofensiva.​\nLuego del sorpresivo ataque anfibio, la indefensa ciudad de Incheon fue asegurada luego de ser bombardeada por las tropas de la ONU con la ayuda de las fuerzas surcoreanas. La batalla terminó con una serie de victorias sobre el Ejército Popular de Corea o Inmin Gun. La mayoría de las fuerzas terrestres de las Naciones Unidas involucradas durante el conflicto fueron marines estadounidenses. El plan involucró a cerca de 70 000 efectivos y 261 buques de guerra al mando del general de ejército Douglas MacArthur, en contra de aproximadamente 6000 norcoreanos.​ MacArthur fue la fuerza impulsora detrás de la operación, superando las fuertes reticencias de los más cautelosos generales, por un arriesgado asalto en un desfavorable terreno. La retirada norcoreana hacia el norte del territorio, y el avance de las tropas de la ONU más allá del paralelo 38 causó la intervención de China en el conflicto. En 1953, tras el Armisticio de Panmunjon, Corea del Norte y Corea del Sur marcaron su frontera en el paralelo 38, dando fin a la guerra.​"
+  },
+  "commons": {
+    "file": "Lopez scaling seawall.jpg",
+    "author": "Unknown Marine",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lopez_scaling_seawall.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Lopez_scaling_seawall.jpg/960px-Lopez_scaling_seawall.jpg",
+    "allowed": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "qid": "Q770631",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q770631",
+    "labels": {
+      "es": "Plaza del Mercado",
+      "en": "Main Square"
+    },
+    "descriptions": {
+      "es": "plaza en el centro histórico de Cracovia",
+      "en": "market square of the Old Town in Kraków, Poland"
+    },
+    "coords": [
+      50.06167,
+      19.93722
+    ],
+    "dates": {
+      "start": {
+        "y": 1257,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Krakow - Cloth Hall from Basilica - 1.jpg",
+    "instanceOf": [
+      "Q13033698"
+    ],
+    "countries": [
+      "Q36"
+    ],
+    "sitelinks": {
+      "eswiki": "Plaza del Mercado de Cracovia",
+      "enwiki": "Main Square, Kraków",
+      "count": 30
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Plaza del Mercado de Cracovia",
+    "url": "https://es.wikipedia.org/wiki/Plaza_del_Mercado_de_Cracovia",
+    "rev": 170485713,
+    "extract": "La Plaza Mayor del Mercado (en polaco: Rynek Główny) es la plaza más importante de Cracovia y de Polonia. Se sitúa en el Casco Antiguo, en el centro de la ciudad. Su origen se remonta al siglo XIII, y tiene alrededor de 40.000 m² (430.000 pies cuadrados). Siendo la plaza medieval más grande de Europa​ \nLa \"Rynek Główny\" es una amplia plaza rodeada de casas antiguas e históricas (kamienice), palacios e iglesias. El centro de la plaza está dominado por el Sukiennice (en su interior, entre otras cosas, hay un museo de arte Polaca del siglo XIX), reconstruida en 1555 en estilo renacentista, rematada por un bonito ático o parapeto polaco, decorado con máscaras talladas. A un lado de la Sukiennice está la torre del ayuntamiento (Wieża Ratuszowa), en el otro lado se localiza la iglesia de San Adalberto (San Wojciech) del siglo X y, a su lado desde 1898, el monumento a Adam Mickiewicz. Por encima de la plaza resaltan las torres góticas de la basílica de Santa María (Kościół Mariacki)."
+  },
+  "commons": {
+    "file": "Krakow - Cloth Hall from Basilica - 1.jpg",
+    "author": "Ingo Mehling",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Krakow_-_Cloth_Hall_from_Basilica_-_1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Krakow_-_Cloth_Hall_from_Basilica_-_1.jpg/960px-Krakow_-_Cloth_Hall_from_Basilica_-_1.jpg",
+    "allowed": true
+  }
+}

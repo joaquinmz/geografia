@@ -1,0 +1,59 @@
+{
+  "qid": "Q172822",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q172822",
+    "labels": {
+      "es": "Presa Hoover",
+      "en": null
+    },
+    "descriptions": {
+      "es": "presa hidroeléctrica en el río Colorado, Estados Unidos",
+      "en": "hydroelectric dam on the Colorado River, United States"
+    },
+    "coords": [
+      36.01583333333333,
+      -114.73777777777778
+    ],
+    "dates": {
+      "start": {
+        "y": 1931,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Ansel Adams - National Archives 79-AAB-01.jpg",
+    "instanceOf": [
+      "Q357679",
+      "Q15911738",
+      "Q1244922"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Presa Hoover",
+      "enwiki": "Hoover Dam",
+      "count": 70
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Presa Hoover",
+    "url": "https://es.wikipedia.org/wiki/Presa_Hoover",
+    "rev": 176604663,
+    "extract": "La presa Hoover (Hoover Dam, en inglés) es una presa de hormigón de arco-gravedad, ubicada en el curso del río Colorado, en la frontera entre los estados de Arizona y Nevada (EE. UU.). Está situada 48 km al sureste de Las Vegas.\nInicialmente se llamó presa de Boulder, pero finalmente recibió el nombre de Presa Hoover, en honor de Herbert Hoover, que jugó un papel fundamental en su construcción, primero como secretario de Comercio y después como presidente de Estados Unidos.\nSe construyó durante la época de la Gran Depresión, entre 1931 y 1936, completándose dos años antes de lo previsto. Está gestionada por el Bureau of Reclamation del Departamento de Interior. Desde 1981 figura en el Registro Nacional de Lugares Históricos.\nEl lago creado aguas arriba recibe el nombre de lago Mead, en honor de Elwood Mead, ingeniero que previó la necesidad de la presa."
+  },
+  "commons": {
+    "file": "Ansel Adams - National Archives 79-AAB-01.jpg",
+    "author": "Ansel Adams",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_National_Archives_79-AAB-01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ansel_Adams_-_National_Archives_79-AAB-01.jpg/960px-Ansel_Adams_-_National_Archives_79-AAB-01.jpg",
+    "allowed": true
+  }
+}

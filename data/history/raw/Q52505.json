@@ -1,0 +1,62 @@
+{
+  "qid": "Q52505",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q52505",
+    "labels": {
+      "es": "puente de Rialto",
+      "en": "Rialto Bridge"
+    },
+    "descriptions": {
+      "es": "puente de Venecia",
+      "en": "one of four bridges spanning the Grand Canal in Venice, Italy"
+    },
+    "coords": [
+      45.438008,
+      12.335639
+    ],
+    "dates": {
+      "start": {
+        "y": 1588,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Rialto 2025 4.jpg",
+    "instanceOf": [
+      "Q3397526",
+      "Q158438",
+      "Q1068842",
+      "Q1825472",
+      "Q3397551",
+      "Q132775089"
+    ],
+    "countries": [
+      "Q38"
+    ],
+    "sitelinks": {
+      "eswiki": "Puente de Rialto",
+      "enwiki": "Rialto Bridge",
+      "count": 51
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Puente de Rialto",
+    "url": "https://es.wikipedia.org/wiki/Puente_de_Rialto",
+    "rev": 175105851,
+    "extract": "El puente de Rialto (del italiano: Ponte di Rialto) es el más antiguo de los cuatro puentes de Venecia (Véneto, Italia) que cruzan el Gran Canal y probablemente el más famoso de la ciudad."
+  },
+  "commons": {
+    "file": "Rialto 2025 4.jpg",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rialto_2025_4.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rialto_2025_4.jpg/960px-Rialto_2025_4.jpg",
+    "allowed": true
+  }
+}

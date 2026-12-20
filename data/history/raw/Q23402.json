@@ -1,0 +1,59 @@
+{
+  "qid": "Q23402",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q23402",
+    "labels": {
+      "es": "Museo de Orsay",
+      "en": "Musée d'Orsay"
+    },
+    "descriptions": {
+      "es": "pinacoteca que se encuentra en París, Francia",
+      "en": "art museum in Paris, France"
+    },
+    "coords": [
+      48.859972,
+      2.326527
+    ],
+    "dates": {
+      "start": {
+        "y": 1986,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "MuseeDOrsay.jpg",
+    "instanceOf": [
+      "Q207694",
+      "Q17431399",
+      "Q11396960"
+    ],
+    "countries": [
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Museo de Orsay",
+      "enwiki": "Musée d'Orsay",
+      "count": 120
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Museo de Orsay",
+    "url": "https://es.wikipedia.org/wiki/Museo_de_Orsay",
+    "rev": 176809845,
+    "extract": "El Museo de Orsay (en francés: Musée d'Orsay) es una pinacoteca ubicada en París (Francia) dedicada a las artes plásticas del siglo XIX y, más en concreto, del periodo 1848-1914. Ocupa el antiguo edificio de la estación ferroviaria de Orsay.\nJunto con obras de otros estilos, alberga la mayor colección mundial de obras impresionistas, con obras maestras de la pintura y de la escultura como Almuerzo sobre la hierba y Olympia de Édouard Manet, un ejemplar de la estatua La pequeña bailarina de catorce años de Degas, Baile en el Moulin de la Galette de Renoir, varias obras esenciales de Courbet (El origen del mundo, Entierro en Ornans, El taller del pintor) e incluso cinco cuadros de la Serie des Catedrales de Rouen de Monet. Cronológicamente, este museo cubre la historia del arte entre los maestros antiguos (que están en el Museo del Louvre) y el arte moderno y contemporáneo (en el Centro Georges Pompidou)."
+  },
+  "commons": {
+    "file": "MuseeDOrsay.jpg",
+    "author": "Sanchezn",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:MuseeDOrsay.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/MuseeDOrsay.jpg/960px-MuseeDOrsay.jpg",
+    "allowed": true
+  }
+}

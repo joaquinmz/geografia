@@ -30,16 +30,6 @@
   "type": "puente"
  },
  {
-  "name": "Ferrocarril Liverpool-Mánchester",
-  "rank": 2,
-  "type": "ferrocarril"
- },
- {
-  "name": "Ferrocarril Stockton-Darlington",
-  "rank": 2,
-  "type": "ferrocarril"
- },
- {
   "name": "Ferrocarril Transiberiano",
   "rank": 2,
   "type": "ferrocarril"
@@ -150,11 +140,6 @@
   "type": "puente"
  },
  {
-  "name": "Muralla de Adriano",
-  "rank": 2,
-  "type": "muralla"
- },
- {
   "name": "Línea Maginot",
   "rank": 3,
   "type": "muralla"
@@ -196,6 +181,34 @@
  },
  {
   "name": "Puente de Rialto",
+  "rank": 3,
+  "type": "puente"
+ },
+ {
+  "name": "Liverpool and Manchester Railway",
+  "rank": 2,
+  "type": "ferrocarril",
+  "lang": "en"
+ },
+ {
+  "name": "Stockton and Darlington Railway",
+  "rank": 2,
+  "type": "ferrocarril",
+  "lang": "en"
+ },
+ {
+  "name": "Muro de Adriano",
+  "rank": 2,
+  "type": "muralla"
+ },
+ {
+  "name": "The Iron Bridge",
+  "rank": 2,
+  "type": "puente",
+  "lang": "en"
+ },
+ {
+  "name": "Puente de Vizcaya",
   "rank": 3,
   "type": "puente"
  }

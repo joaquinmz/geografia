@@ -1,0 +1,60 @@
+{
+  "qid": "Q131330",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q131330",
+    "labels": {
+      "es": "Palacio de Schönbrunn",
+      "en": "Schönbrunn Palace"
+    },
+    "descriptions": {
+      "es": "máxima residencia de los Habsburgo, ubicado en Viena, Austria",
+      "en": "palace in Vienna, Austria"
+    },
+    "coords": [
+      48.18479,
+      16.31227
+    ],
+    "dates": {
+      "start": {
+        "y": 1638,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Wien - Schloss Schönbrunn.JPG",
+    "instanceOf": [
+      "Q751876",
+      "Q570116",
+      "Q33506",
+      "Q53536964"
+    ],
+    "countries": [
+      "Q40"
+    ],
+    "sitelinks": {
+      "eswiki": "Palacio de Schönbrunn",
+      "enwiki": "Schönbrunn Palace",
+      "count": 65
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Palacio de Schönbrunn",
+    "url": "https://es.wikipedia.org/wiki/Palacio_de_Sch%C3%B6nbrunn",
+    "rev": 176236600,
+    "extract": "El Palacio de Schönbrunn (en alemán: Schloss Schönbrunn, pronunciado /ˈʃlɔs ʃøːnˈbʁʊn/ (); en bávaro central: Schloss Scheenbrunn) fue la principal residencia de verano de los soberanos de la casa de Habsburgo, situada en Hietzing, el 13.º distrito de Viena (Austria). El nombre Schönbrunn (literalmente, «fuente bonita») tiene sus orígenes en un pozo artesiano del que se obtenía el agua que consumía la corte.\nEl palacio, de estilo barroco, tiene 1441 habitaciones y es uno de los monumentos arquitectónicos, culturales e históricos más importantes del país. La historia del palacio y sus amplios jardines abarca más de trescientos años, reflejando los cambiantes gustos, intereses y aspiraciones de los sucesivos monarcas de la casa de Habsburgo. Ha sido una importante atracción turística desde mediados de la década de 1950.​"
+  },
+  "commons": {
+    "file": "Wien - Schloss Schönbrunn.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG/960px-Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+    "allowed": true
+  }
+}

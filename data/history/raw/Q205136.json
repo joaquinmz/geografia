@@ -1,0 +1,61 @@
+{
+  "qid": "Q205136",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q205136",
+    "labels": {
+      "es": "Catedral Basílica Metropolitana de Santiago de Compostela",
+      "en": "Santiago de Compostela Cathedral"
+    },
+    "descriptions": {
+      "es": "templo católico de Galicia (España)",
+      "en": "Roman Catholic cathedral of the archdiocese of Santiago de Compostela in Galicia, Spain"
+    },
+    "coords": [
+      42.88055555555555,
+      -8.544444444444444
+    ],
+    "dates": {
+      "start": {
+        "y": 801,
+        "m": null,
+        "d": null,
+        "precision": 7
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Santiago cathedral 2021.jpg",
+    "instanceOf": [
+      "Q56242215",
+      "Q811165",
+      "Q10631691",
+      "Q120560",
+      "Q16970"
+    ],
+    "countries": [
+      "Q29"
+    ],
+    "sitelinks": {
+      "eswiki": "Catedral de Santiago de Compostela",
+      "enwiki": "Santiago de Compostela Cathedral",
+      "count": 65
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Catedral de Santiago de Compostela",
+    "url": "https://es.wikipedia.org/wiki/Catedral_de_Santiago_de_Compostela",
+    "rev": 176212480,
+    "extract": "La Santa Apostólica y Metropolitana Iglesia Catedral de Santiago de Compostela es un templo de culto católico situado en Santiago de Compostela, en la provincia de La Coruña, en Galicia, España. Acoge el que, según la tradición, es el sepulcro del Apóstol Santiago, hecho que convirtió a este templo en uno de los principales destinos de peregrinación de Europa durante la Edad Media a través del llamado Camino de Santiago, una ruta religiosa que comunicaba la península ibérica con el resto del continente. Esta vía de comunicación fue determinante para que los reinos hispánicos medievales participaran en los movimientos culturales de la época, y en la actualidad, tras haber sido revitalizada a lo largo del siglo XX, sigue siendo un importante itinerario internacional de peregrinación. Un privilegio concedido en 1122 por el papa Calixto II declaró que serían «Año Santo» o «Año Jubilar» en Compostela todos los años en que el día 25 de julio, día de Santiago, coincidieran en domingo; este privilegio fue confirmado por el papa Alejandro III en su bula Regis aeterni en 1179.​\nFue declarada bien de interés cultural en 1896,​ y la ciudad vieja de Santiago de Compostela, que se concentra en torno a la catedral, fue declarada bien cultural Patrimonio de la Humanidad por la Unesco en 1985.​\nEn 2015, en la aprobación por la Unesco de la ampliación del Camino de Santiago en España a «Caminos de Santiago de Compostela: Camino francés y Caminos del Norte de España», fue incluido como uno de los bienes individuales (n.º ref. 669bis-010).​"
+  },
+  "commons": {
+    "file": "Santiago cathedral 2021.jpg",
+    "author": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/960px-Santiago_cathedral_2021.jpg",
+    "allowed": true
+  }
+}

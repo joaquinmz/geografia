@@ -1,0 +1,60 @@
+{
+  "qid": "Q44440",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q44440",
+    "labels": {
+      "es": "puente Golden Gate",
+      "en": "Golden Gate Bridge"
+    },
+    "descriptions": {
+      "es": "puente colgante situado en la bahía de San Francisco, California, Estados Unidos",
+      "en": "suspension bridge on the San Francisco Bay"
+    },
+    "coords": [
+      37.819722222222,
+      -122.47861111111
+    ],
+    "dates": {
+      "start": {
+        "y": 1937,
+        "m": 5,
+        "d": 27,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "GoldenGateBridge-001.jpg",
+    "instanceOf": [
+      "Q12570",
+      "Q12042110",
+      "Q7814330",
+      "Q537127"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Puente Golden Gate",
+      "enwiki": "Golden Gate Bridge",
+      "count": 107
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Puente Golden Gate",
+    "url": "https://es.wikipedia.org/wiki/Puente_Golden_Gate",
+    "rev": 176006798,
+    "extract": "El puente Golden Gate (en español: Puente de puerta de oro) es un puente colgante situado en California, Estados Unidos, que une la península de San Francisco por el norte con el sur del condado de Marin, cerca de Sausalito. Golden Gate es también el nombre del estrecho en el cual el puente está construido, y recibe su nombre del estrecho en Constantinopla, llamado también la Puerta Dorada, ya que comunicaba Europa con Asia.​\nEl Golden Gate es el puente más famoso de San Francisco a pesar de no ser el mayor en esta ciudad, ya que el puente de la Bahía es la vía principal.\nEn la década posterior a la Primera Guerra Mundial el tráfico rodado en la región de la bahía de San Francisco se multiplicó por siete, de modo que el sistema de ferris fue incapaz de absorber ese crecimiento. Catalogado como puente colgante, construido entre 1933 y 1937, con una longitud aproximada de 1280 metros, está suspendido de dos torres de 227 m de altura. Tiene una calzada de seis carriles (tres en cada dirección) y dispone de carriles protegidos accesibles para peatones y bicicletas. El puente se utiliza para el cruce de tendidos eléctricos y conducciones de combustible. Bajo su estructura, deja 67 m de altura para el paso de los barcos a través de la bahía. El Golden Gate constituyó la mayor obra de ingeniería de su época, Fue pintado con suma urgencia para evitar la rápida oxidación producida en el acero de su estructura por el océano Pacífico."
+  },
+  "commons": {
+    "file": "GoldenGateBridge-001.jpg",
+    "author": "Rich Niewiroski Jr.",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:GoldenGateBridge-001.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/GoldenGateBridge-001.jpg/960px-GoldenGateBridge-001.jpg",
+    "allowed": true
+  }
+}

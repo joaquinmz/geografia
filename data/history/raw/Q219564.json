@@ -1,0 +1,59 @@
+{
+  "qid": "Q219564",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q219564",
+    "labels": {
+      "es": "Instituto Karolinska",
+      "en": "Karolinska Institutet"
+    },
+    "descriptions": {
+      "es": "universidad médica ubicada en Estocolmo, Suecia",
+      "en": "medical university located in Stockholm, Sweden"
+    },
+    "coords": [
+      59.348888888889,
+      18.026666666667
+    ],
+    "dates": {
+      "start": {
+        "y": 1810,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Karolinska Institutet, infart från Solnavägen 20060723.jpg",
+    "instanceOf": [
+      "Q3918",
+      "Q43229",
+      "Q68295960"
+    ],
+    "countries": [
+      "Q34"
+    ],
+    "sitelinks": {
+      "eswiki": "Instituto Karolinska",
+      "enwiki": "Karolinska Institute",
+      "count": 58
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Instituto Karolinska",
+    "url": "https://es.wikipedia.org/wiki/Instituto_Karolinska",
+    "rev": 166947164,
+    "extract": "El Instituto Karolinska (KI; en sueco: Karolinska Institutet;​ a veces referido como el (Real) Instituto Carolino en Español​​) es una institución universitaria médica situada en Solna, cerca de Estocolmo, en Suecia, y es uno de los principales centros educativos universitarios del mundo en el campo de la medicina, siendo referencia principalmente en los campos de ginecología, genética y neurociencia.​​\nLa Asamblea Nobel del Instituto Karolinska entrega los Premios Nobel en Fisiología y Medicina. La asamblea consiste en cincuenta profesores de varias disciplinas médicas de la universidad. El actual  rector del Instituto Karolinska ess Ole Petter Ottersen, quien asumió en agosto de 2017. El Instituto Karolinska es consistentemente mencionado entre las mejores escuelas de medicina del mundo, alcanzando el sexto lugar mundialmente en 2021."
+  },
+  "commons": {
+    "file": "Karolinska Institutet, infart från Solnavägen 20060723.jpg",
+    "author": "Oscar Franzén",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karolinska_Institutet,_infart_fr%C3%A5n_Solnav%C3%A4gen_20060723.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Karolinska_Institutet%2C_infart_fr%C3%A5n_Solnav%C3%A4gen_20060723.jpg/960px-Karolinska_Institutet%2C_infart_fr%C3%A5n_Solnav%C3%A4gen_20060723.jpg",
+    "allowed": true
+  }
+}

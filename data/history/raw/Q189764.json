@@ -1,0 +1,61 @@
+{
+  "qid": "Q189764",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q189764",
+    "labels": {
+      "es": "puente del Gard",
+      "en": "Pont du Gard"
+    },
+    "descriptions": {
+      "es": "acueducto romano en el sur de Francia",
+      "en": "ancient Roman aqueduct bridge that crosses the Gardon River in Vers-Pont-du-Gard, France"
+    },
+    "coords": [
+      43.9473,
+      4.5355
+    ],
+    "dates": {
+      "start": {
+        "y": 50,
+        "m": null,
+        "d": null,
+        "precision": 7
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Pont du Gard BLS.jpg",
+    "instanceOf": [
+      "Q158438",
+      "Q3397526",
+      "Q13218676",
+      "Q1223230",
+      "Q14752696"
+    ],
+    "countries": [
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Puente del Gard",
+      "enwiki": "Pont du Gard",
+      "count": 56
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Puente del Gard",
+    "url": "https://es.wikipedia.org/wiki/Puente_del_Gard",
+    "rev": 175637942,
+    "extract": "El puente del Gard (en francés: Pont du Gard) es un acueducto situado en el sur de Francia construido por el Imperio romano. Se encuentra junto al pueblo de Remoulins, en el departamento de Gard. El puente se construyó durante el siglo I d. C. y formaba parte del acueducto de Nîmes, una conducción hidráulica por gravedad de 50 kilómetros de longitud que llevaba el agua de un manantial en Uzès a la colonia romana de Nemausus (Nimes).​"
+  },
+  "commons": {
+    "file": "Pont du Gard BLS.jpg",
+    "author": "Benh LIEU SONG (Flickr)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/960px-Pont_du_Gard_BLS.jpg",
+    "allowed": true
+  }
+}

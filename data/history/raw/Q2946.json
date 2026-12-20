@@ -1,0 +1,60 @@
+{
+  "qid": "Q2946",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q2946",
+    "labels": {
+      "es": "Palacio de Versalles",
+      "en": "Palace of Versailles"
+    },
+    "descriptions": {
+      "es": "recinto palaciego en Francia que desempeñó las funciones de una residencia real en siglos pasados",
+      "en": "palace in Versailles, France and location of the Museum of the History of France"
+    },
+    "coords": [
+      48.804722222222225,
+      2.120277777777778
+    ],
+    "dates": {
+      "start": {
+        "y": 1661,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Vue aérienne du domaine de Versailles par ToucanWings - Creative Commons By Sa 3.0 - 083.jpg",
+    "instanceOf": [
+      "Q751876",
+      "Q16560",
+      "Q53536964",
+      "Q207694"
+    ],
+    "countries": [
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Palacio de Versalles",
+      "enwiki": "Palace of Versailles",
+      "count": 105
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Palacio de Versalles",
+    "url": "https://es.wikipedia.org/wiki/Palacio_de_Versalles",
+    "rev": 175978645,
+    "extract": "El Palacio de Versalles (en francés: château de Versailles)​ es una antigua residencia real construida por el rey Luis XIV situada en Versalles, a unos 19 kilómetros al oeste de París (Francia). El palacio es propiedad de la República Francesa y desde 1995 está gestionado, bajo la dirección del Ministerio de Cultura francés, por el Establecimiento Público del Palacio, Museo y Dominio Nacional de Versalles.​ Alrededor de 15 millones de personas visitan cada año el palacio, el parque o los jardines de Versalles, lo que lo convierte en una de las atracciones turísticas más populares del mundo.​\nLuis XIII construyó un sencillo pabellón de caza en el emplazamiento del Palacio de Versalles en 1623. Tras su muerte llegó Luis XIV, que amplió el castillo hasta convertirlo en los inicios de un palacio que pasó por varios cambios y fases desde 1661 hasta 1715. Fue la residencia favorita de ambos reyes y, en 1682, Luis XIV trasladó la sede de su corte y gobierno a Versalles, convirtiendo el palacio en la capital de facto de Francia. Esta situación se mantuvo con los reyes Luis XV y Luis XVI, que principalmente realizaron reformas interiores en el palacio, pero en 1789 la familia real y la capital de Francia regresaron a París. Durante el resto de la Revolución francesa, el Palacio de Versalles fue abandonado en gran parte y despojado de sus bienes, y la población de la ciudad circundante cayó en picado.\nNapoleón I, tras su coronación, utilizó Versalles como residencia de verano de 1810 a 1814, pero únicamente restauró el Gran Trianón. Tras la Restauración borbónica, cuando el rey volvió al trono, residió en París y no fue hasta la década de 1830 cuando se volvió a restaurar una parte importante del palacio. En su interior se instaló un museo de historia de Francia que sustituyó a los aposentos del ala sur.\nEl palacio y el parque fueron designados Patrimonio de la Humanidad por la UNESCO en 1979 por su importancia como centro del poder, el arte y la ciencia en Francia durante los siglos XVII y XVIII.​ El Ministerio de Cultura francés ha incluido el palacio, sus jardines y algunas de sus estructuras subsidiarias en su lista de monumentos de importancia cultural."
+  },
+  "commons": {
+    "file": "Vue aérienne du domaine de Versailles par ToucanWings - Creative Commons By Sa 3.0 - 083.jpg",
+    "author": "ToucanWings",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg/960px-Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg",
+    "allowed": true
+  }
+}

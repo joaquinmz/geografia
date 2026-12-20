@@ -1,0 +1,58 @@
+{
+  "qid": "Q1794356",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q1794356",
+    "labels": {
+      "es": "Instituto Kurchátov",
+      "en": "National Research Centre Kurchatov Institute"
+    },
+    "descriptions": {
+      "es": "Instituto de investigación nuclear",
+      "en": "Russian research institute dedicated to the development of nuclear energy"
+    },
+    "coords": [
+      55.801389,
+      37.476944
+    ],
+    "dates": {
+      "start": {
+        "y": 1943,
+        "m": 2,
+        "d": 11,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "RIAN archive 502968 At Kurchatov Institute of Atomic Energy.jpg",
+    "instanceOf": [
+      "Q31855"
+    ],
+    "countries": [
+      "Q159",
+      "Q15180"
+    ],
+    "sitelinks": {
+      "eswiki": "Instituto Kurchátov",
+      "enwiki": "Kurchatov Institute",
+      "count": 26
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Instituto Kurchátov",
+    "url": "https://es.wikipedia.org/wiki/Instituto_Kurch%C3%A1tov",
+    "rev": 166580538,
+    "extract": "El Instituto Kurchátov (en ruso: Hациональный исследовательский центр «Курчатовский Институт») (en español: Centro Nacional de Investigación \"Instituto Kurchátov\") es la principal institución de investigación y desarrollo de Rusia, en el campo de la energía nuclear. El instituto lleva el nombre de Ígor Kurchátov y se encuentra en la Plaza Kurchátov, en Moscú. En la época de la Unión Soviética era conocido como: \"Instituto Kurchátov de la Energía Atómica\" (en ruso: Институт Атомной Энергии им. И.В. Курчатова)."
+  },
+  "commons": {
+    "file": "RIAN archive 502968 At Kurchatov Institute of Atomic Energy.jpg",
+    "author": "V. Sakk / В. Сакк",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:RIAN_archive_502968_At_Kurchatov_Institute_of_Atomic_Energy.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/RIAN_archive_502968_At_Kurchatov_Institute_of_Atomic_Energy.jpg/960px-RIAN_archive_502968_At_Kurchatov_Institute_of_Atomic_Energy.jpg",
+    "allowed": true
+  }
+}

@@ -9,6 +9,7 @@
     "preview": "vite preview --host 0.0.0.0 --port 4173",
     "history:candidates": "node scripts/history/candidates.mjs",
     "history:resolve": "node scripts/history/resolve.mjs",
+    "history:seeds": "node scripts/history/seeds-from-resolved.mjs",
     "history:fetch": "node scripts/history/fetch.mjs",
     "history:validate": "node scripts/history/validate.mjs",
     "history:build": "node scripts/history/build.mjs",

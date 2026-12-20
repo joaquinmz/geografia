@@ -1,0 +1,57 @@
+{
+  "qid": "Q1150410",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q1150410",
+    "labels": {
+      "es": "Batalla de Boyacá",
+      "en": "Battle of Boyacá"
+    },
+    "descriptions": {
+      "es": "batalla de la guerra de independencia de Colombia, Venezuela y Ecuador",
+      "en": "1819 battle"
+    },
+    "coords": [
+      5.45,
+      -73.4292
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": {
+        "y": 1819,
+        "m": 8,
+        "d": 7,
+        "precision": 11
+      }
+    },
+    "image": "Batalla de Boyaca de Martin Tovar y Tovar.jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q739"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Boyacá",
+      "enwiki": "Battle of Boyacá",
+      "count": 24
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Boyacá",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Boyac%C3%A1",
+    "rev": 174822152,
+    "extract": "La batalla de Boyacá o  batalla del puente de Boyacá fue la confrontación más importante de la guerra de independencia de Colombia que garantizó el éxito de la Campaña Libertadora de Nueva Granada. Este acontecimiento tuvo lugar el día 7 de agosto de 1819 en el cruce del río Teatinos, en inmediaciones de Tunja. La batalla finaliza  con la rendición en masa de la división realista, y fue la culminación de 78 días de  campaña iniciada desde Venezuela para liberar la Nueva Granada."
+  },
+  "commons": {
+    "file": "Batalla de Boyaca de Martin Tovar y Tovar.jpg",
+    "author": "Martin Tovar y Tovar",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Batalla_de_Boyaca_de_Martin_Tovar_y_Tovar.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Batalla_de_Boyaca_de_Martin_Tovar_y_Tovar.jpg/960px-Batalla_de_Boyaca_de_Martin_Tovar_y_Tovar.jpg",
+    "allowed": true
+  }
+}

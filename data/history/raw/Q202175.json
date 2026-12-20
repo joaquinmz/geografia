@@ -1,0 +1,53 @@
+{
+  "qid": "Q202175",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q202175",
+    "labels": {
+      "es": "Isla Ellis",
+      "en": "Ellis Island"
+    },
+    "descriptions": {
+      "es": "isla en el puerto de Nueva York en los Estados Unidos de América",
+      "en": "island in New York Harbor in the United States of America"
+    },
+    "coords": [
+      40.699444444444445,
+      -74.03972222222222
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": null
+    },
+    "image": "Ellis island air photo.jpg",
+    "instanceOf": [
+      "Q23442",
+      "Q893775"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Isla Ellis",
+      "enwiki": "Ellis Island",
+      "count": 56
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Isla Ellis",
+    "url": "https://es.wikipedia.org/wiki/Isla_Ellis",
+    "rev": 175194310,
+    "extract": "La isla Ellis (en inglés: Ellis Island) es un pequeño islote situado en el puerto de Nueva York, en la zona superior de la bahía próxima a Jersey City.\nEl 12 de abril de 2017, el parque fue incluido en la Lista indicativa de Estados Unidos, los bienes que el país remite a la UNESCO al considerarlos candidatos a ser declarados Patrimonio de la Humanidad.​"
+  },
+  "commons": {
+    "file": "Ellis island air photo.jpg",
+    "author": "Autor desconocido",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ellis_island_air_photo.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ellis_island_air_photo.jpg/960px-Ellis_island_air_photo.jpg",
+    "allowed": true
+  }
+}

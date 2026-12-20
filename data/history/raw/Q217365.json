@@ -1,0 +1,59 @@
+{
+  "qid": "Q217365",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q217365",
+    "labels": {
+      "es": "Bell Labs",
+      "en": "Bell Labs"
+    },
+    "descriptions": {
+      "es": "empresa de investigación y desarrollo científico",
+      "en": "research and scientific development company"
+    },
+    "coords": [
+      40.68333333333333,
+      -74.40027777777777
+    ],
+    "dates": {
+      "start": {
+        "y": 1925,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Lucent HQ.gif",
+    "instanceOf": [
+      "Q1589009",
+      "Q31855",
+      "Q2085381"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Bell Labs",
+      "enwiki": "Bell Labs",
+      "count": 57
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Bell Labs",
+    "url": "https://es.wikipedia.org/wiki/Bell_Labs",
+    "rev": 167284446,
+    "extract": "Nokia Bell Labs (anteriormente llamados AT&T Bell Laboratories, Bell Telephone Laboratories y Bell Labs) es una compañía estadounidense de investigación y desarrollo científico, actualmente propiedad de la empresa finlandesa Nokia. Su sede se encuentra en Murray Hill, Nueva Jersey, además de tener laboratorios en otros lugares de los Estados Unidos y en otros países, incluida España. Su origen se remonta a los Laboratorios Telefónicos Bell, fundados en el año 1925 por la empresa AT&T y que luego fueron propiedad de Lucent Technologies.\nDurante muchos años, los laboratorios manejaron uno de los presupuestos más elevados en el mundo de la investigación tecnológica a raíz del monopolio ejercido por AT&T en la industria telefónica estadounidense. Entre sus patentes y descubrimientos más importantes destacan el transistor, el láser, la fibra óptica, la tecnología DSL, la telefonía móvil, los satélites de comunicaciones, el sistema operativo Unix, el reloj de cuarzo, la célula solar, el sensor CCD, el mosfet, la teoría de la información, la libreta de un solo uso, el lenguaje de programación B, el lenguaje de programación C, el lenguaje de programación C++, y el mapa de Karnaugh.​​​​​ Sus investigadores han ganado nueve Premios Nobel, cuatro Premios Turing, dos Grammy y un Emmy.​​​\nEn 1984, a raíz de la reestructuración de AT&T, una parte de los laboratorios se convirtió en la empresa Bellcore. El resto pasó a formar parte de Lucent Technologies en 1996 y posteriormente sus empleados fueron divididos entre los departamentos de investigación y desarrollo de las empresas AT&T Research y Lucent Technologies. Bell Labs permaneció en esta última, y ha continuado como una referencia mundial de innovación tecnológica tras la fusión con Alcatel para formar Alcatel-Lucent, y su posterior adquisición por Nokia."
+  },
+  "commons": {
+    "file": "Lucent HQ.gif",
+    "author": "en:User:Blaxthos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lucent_HQ.gif",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Lucent_HQ.gif/960px-Lucent_HQ.gif",
+    "allowed": true
+  }
+}

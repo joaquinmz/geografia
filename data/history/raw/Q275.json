@@ -1,0 +1,60 @@
+{
+  "qid": "Q275",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q275",
+    "labels": {
+      "es": "Forth Bridge",
+      "en": "Forth Bridge"
+    },
+    "descriptions": {
+      "es": "puente en ménsula para ferrocarril, en Escocia",
+      "en": "railway bridge in eastern Scotland"
+    },
+    "coords": [
+      55.9984,
+      -3.3876
+    ],
+    "dates": {
+      "start": {
+        "y": 1890,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Forthrailbridgefromsouthqueensferry.jpg",
+    "instanceOf": [
+      "Q1429218",
+      "Q12042110",
+      "Q158218",
+      "Q1210334"
+    ],
+    "countries": [
+      "Q145"
+    ],
+    "sitelinks": {
+      "eswiki": "Puente de Forth",
+      "enwiki": "Forth Bridge",
+      "count": 52
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Puente de Forth",
+    "url": "https://es.wikipedia.org/wiki/Puente_de_Forth",
+    "rev": 176078102,
+    "extract": "El puente de Forth (del inglés: Forth Bridge) es un viaducto ferroviario en ménsula de varias arcadas que atraviesa el fiordo de Forth, en el este de Escocia (Reino Unido), a 14 km del centro de Edimburgo. En los últimos años es denominado frecuentemente Forth Rail Bridge ('puente de tren de Forth') para distinguirlo del Forth Road Bridge ('puente de carretera de Forth'). El Forth Bridge, inaugurado en 1890, conecta Edimburgo con Fife y sirve como arteria de comunicación entre el noreste y el sureste del país. El puente y su infraestructura asociada es propiedad de Network Rail. Ha sido descrito como uno de los monumentos más reconocibles de Escocia.​\nEl 5 de julio de 2015, el puente fue declarado Patrimonio de la Humanidad por la Unesco, con el código 1485.​​"
+  },
+  "commons": {
+    "file": "Forthrailbridgefromsouthqueensferry.jpg",
+    "author": "George Gastin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Forthrailbridgefromsouthqueensferry.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Forthrailbridgefromsouthqueensferry.jpg/960px-Forthrailbridgefromsouthqueensferry.jpg",
+    "allowed": true
+  }
+}

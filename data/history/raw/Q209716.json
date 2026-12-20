@@ -1,0 +1,63 @@
+{
+  "qid": "Q209716",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q209716",
+    "labels": {
+      "es": "sitio de Zaragoza (1808)",
+      "en": "First Siege of Zaragoza"
+    },
+    "descriptions": {
+      "es": "asedio en 1808 por tropas napoleónicas (1808)",
+      "en": "1808 Siege during the Peninsular War"
+    },
+    "coords": [
+      41.65,
+      -0.88333333333333
+    ],
+    "dates": {
+      "start": {
+        "y": 1808,
+        "m": 6,
+        "d": 15,
+        "precision": 11
+      },
+      "end": {
+        "y": 1808,
+        "m": 8,
+        "d": 14,
+        "precision": 11
+      },
+      "point": null
+    },
+    "image": "Suchodolski Assault on Saragossa.jpg",
+    "instanceOf": [
+      "Q188055"
+    ],
+    "countries": [
+      "Q3399982",
+      "Q29"
+    ],
+    "sitelinks": {
+      "eswiki": "Sitio de Zaragoza (1808)",
+      "enwiki": "Siege of Zaragoza (1808)",
+      "count": 12
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Sitio de Zaragoza (1808)",
+    "url": "https://es.wikipedia.org/wiki/Sitio_de_Zaragoza_(1808)",
+    "rev": 176329009,
+    "extract": "Los sitios de Zaragoza fueron dos asedios sufridos por la ciudad aragonesa de Zaragoza durante la guerra de la Independencia española, que enfrentó a los ejércitos de ocupación del Primer Imperio francés de Napoleón Bonaparte y a fuerzas españolas leales a la dinastía Borbón.\nLa plaza era clave para garantizar las comunicaciones del noreste y el abastecimiento de las tropas en Cataluña, así como para controlar Aragón. Por ello, tras la sublevación de la ciudad a consecuencia de los sucesos del Dos de mayo de 1808, se envió a un ejército a restablecer el control de la ciudad. Aunque las tropas francesas eran superiores en número y armamento, la ciudad resistió.\nSin embargo, a finales de año, los franceses regresaron en mayor número, reanudándose el sitio. A pesar de la feroz resistencia de la ciudad, inmortalizada por varios cronistas, la ciudad, diezmada por la guerra y las epidemias derivadas del sitio, capituló finalmente el 21 de febrero de 1809.\nLos sitios de Zaragoza fueron uno de los acontecimientos más representativos de la guerra de Independencia española, legando un gran número de héroes y leyendas a la tradición popular, y siendo fuente de inspiración para varios escritores."
+  },
+  "commons": {
+    "file": "Suchodolski Assault on Saragossa.jpg",
+    "author": "January Suchodolski",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Suchodolski_Assault_on_Saragossa.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Suchodolski_Assault_on_Saragossa.jpg",
+    "allowed": true
+  }
+}

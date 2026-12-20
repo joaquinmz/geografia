@@ -1,0 +1,57 @@
+{
+  "qid": "Q41116",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q41116",
+    "labels": {
+      "es": "Plaza Roja",
+      "en": "Red Square"
+    },
+    "descriptions": {
+      "es": "lugar ilustre de la ciudad de Moscú, Rusia",
+      "en": "the main square in Moscow, Russia"
+    },
+    "coords": [
+      55.754166666667,
+      37.62
+    ],
+    "dates": {
+      "start": {
+        "y": 1500,
+        "m": null,
+        "d": null,
+        "precision": 7
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Kremlin and Red Square.1.jpg",
+    "instanceOf": [
+      "Q174782"
+    ],
+    "countries": [
+      "Q159"
+    ],
+    "sitelinks": {
+      "eswiki": "Plaza Roja",
+      "enwiki": "Red Square",
+      "count": 99
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Plaza Roja",
+    "url": "https://es.wikipedia.org/wiki/Plaza_Roja",
+    "rev": 176357605,
+    "extract": "La plaza Roja (en ruso Красная площадь, Krásnaya plóshchad’) es la plaza más famosa de Moscú en el barrio comercial conocido como Kitay-górod. Posee 330 m de longitud y 70 m de ancho, sumando una superficie de 23 100 m². La traducción más precisa de su nombre sería «plaza hermosa», y en ruso antiguo красная (Krásnaya) significaba 'hermoso', pero también 'rojo'.\nEn 1990, la plaza Roja fue inscrita, junto con el conjunto del Kremlin, en la lista del Patrimonio de la Humanidad de la Unesco.​"
+  },
+  "commons": {
+    "file": "Kremlin and Red Square.1.jpg",
+    "author": "mos.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kremlin_and_Red_Square.1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kremlin_and_Red_Square.1.jpg/960px-Kremlin_and_Red_Square.1.jpg",
+    "allowed": true
+  }
+}

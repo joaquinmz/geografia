@@ -1,0 +1,53 @@
+{
+  "qid": "Q1210083",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q1210083",
+    "labels": {
+      "es": "Raj Ghat",
+      "en": "Raj Ghat and associated memorials"
+    },
+    "descriptions": {
+      "es": null,
+      "en": "memorial dedicated to Mahatma Gandhi in Delhi, India"
+    },
+    "coords": [
+      28.64055,
+      77.249433
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": null
+    },
+    "image": "Gandhi Memorial.jpg",
+    "instanceOf": [
+      "Q5003624",
+      "Q1010155"
+    ],
+    "countries": [
+      "Q668"
+    ],
+    "sitelinks": {
+      "eswiki": "Raj Ghat",
+      "enwiki": "Raj Ghat and associated memorials",
+      "count": 23
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Raj Ghat",
+    "url": "https://es.wikipedia.org/wiki/Raj_Ghat",
+    "rev": 161199877,
+    "extract": "El Raj Ghat (patio real) es un memorial en recuerdo del líder hindú Mahatma Gandhi, que se encuentra en la ciudad de Nueva Delhi (India). Se trata de una simple losa de mármol negro, que marca el lugar en el que Gandhi fue incinerado el 31 de enero de 1948."
+  },
+  "commons": {
+    "file": "Gandhi Memorial.jpg",
+    "author": "Humayunn Niaz Ahmed Peerzaada from Mumbai, India",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Gandhi_Memorial.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Gandhi_Memorial.jpg/960px-Gandhi_Memorial.jpg",
+    "allowed": true
+  }
+}

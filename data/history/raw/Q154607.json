@@ -1,0 +1,64 @@
+{
+  "qid": "Q154607",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q154607",
+    "labels": {
+      "es": "Gueto de Varsovia",
+      "en": "Warsaw Ghetto"
+    },
+    "descriptions": {
+      "es": "gueto judío en Varsovia durante la ocupación nazi en Polonia",
+      "en": "Nazi ghetto in occupied Poland (1940–1943)"
+    },
+    "coords": [
+      52.25,
+      21
+    ],
+    "dates": {
+      "start": {
+        "y": 1940,
+        "m": 10,
+        "d": 12,
+        "precision": 11
+      },
+      "end": {
+        "y": 1943,
+        "m": 5,
+        "d": null,
+        "precision": 10
+      },
+      "point": null
+    },
+    "image": "Bundesarchiv Bild 101I-134-0791-29A, Polen, Ghetto Warschau, Ghettomauer.jpg",
+    "instanceOf": [
+      "Q2583015",
+      "Q124126697"
+    ],
+    "countries": [
+      "Q156111",
+      "Q36"
+    ],
+    "sitelinks": {
+      "eswiki": "Gueto de Varsovia",
+      "enwiki": "Warsaw Ghetto",
+      "count": 54
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Gueto de Varsovia",
+    "url": "https://es.wikipedia.org/wiki/Gueto_de_Varsovia",
+    "rev": 176648325,
+    "extract": "El gueto de Varsovia (Getto warszawskie, en polaco; Warschauer Ghetto, en alemán) fue el mayor gueto judío establecido en Europa por la Alemania nazi durante el Holocausto, en el contexto de la Segunda Guerra Mundial. Fue implantado en el centro de la capital polaca en noviembre de 1940, cuando comenzó la construcción del muro y existió hasta su destrucción total en mayo de 1943, un mes después de iniciado el levantamiento armado judío, el primero en una ciudad europea en contra de la ocupación alemana. En el gueto fueron confinados sobre todo los judíos de Varsovia, así como también de otras regiones de Polonia bajo control alemán. También fueron internados los judíos deportados de Alemania y de los diferentes países ocupados por los nazis.\nFue concebido principalmente como campo de tránsito de las deportaciones para un destino final: el campo de exterminio de Treblinka, entre otros, y, como tal, formaba parte del exterminio en masa organizado, denominado con la expresión eufemística de «Solución final de la cuestión judía».\nEl gueto de Varsovia tenía una población estimada de 400 000 personas,​ un 30% de la población de Varsovia, que se encontraban hacinadas en una superficie equivalente al 2,4% de la misma ciudad. Durante los tres años de su existencia, el hambre, las enfermedades y las deportaciones a campos de concentración y de exterminio redujeron su población a 50 000 habitantes. Este gueto fue el escenario de la mayor acción de la resistencia judía contra el genocidio, conocida como el Levantamiento del gueto de Varsovia, iniciada en la noche de Pésaj del 19 de abril de 1943 y acabada el 16 de mayo del mismo año, siendo este alzamiento una de las primeras revueltas contra el nazismo en Europa."
+  },
+  "commons": {
+    "file": "Bundesarchiv Bild 101I-134-0791-29A, Polen, Ghetto Warschau, Ghettomauer.jpg",
+    "author": "Ludwig Knobloch",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-134-0791-29A,_Polen,_Ghetto_Warschau,_Ghettomauer.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Bundesarchiv_Bild_101I-134-0791-29A%2C_Polen%2C_Ghetto_Warschau%2C_Ghettomauer.jpg",
+    "allowed": true
+  }
+}

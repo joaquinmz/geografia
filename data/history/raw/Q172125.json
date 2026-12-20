@@ -1,0 +1,53 @@
+{
+  "qid": "Q172125",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q172125",
+    "labels": {
+      "es": "Cueva de Lascaux",
+      "en": "Lascaux"
+    },
+    "descriptions": {
+      "es": "gruta en Francia",
+      "en": "cave in southwestern France famous for its Paleolithic cave paintings"
+    },
+    "coords": [
+      45.053766,
+      1.170959
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": null
+    },
+    "image": "Lascaux painting.jpg",
+    "instanceOf": [
+      "Q11269813",
+      "Q12137573"
+    ],
+    "countries": [
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Cueva de Lascaux",
+      "enwiki": "Lascaux",
+      "count": 68
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Cueva de Lascaux",
+    "url": "https://es.wikipedia.org/wiki/Cueva_de_Lascaux",
+    "rev": 175669714,
+    "extract": "La cueva de Lascaux es un sistema de cuevas en Dordoña (Francia) en donde se han descubierto significativas muestras del arte rupestre y paleolítico.\nEn 1979, el yacimiento fue inscrito Patrimonio Mundial por la Unesco, como parte de los \"sitios prehistóricos y cuevas con pinturas del valle del Vézère\", con el código 85bis-011.​"
+  },
+  "commons": {
+    "file": "Lascaux painting.jpg",
+    "author": "EU",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg",
+    "allowed": true
+  }
+}

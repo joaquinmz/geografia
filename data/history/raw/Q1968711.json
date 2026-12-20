@@ -1,0 +1,57 @@
+{
+  "qid": "Q1968711",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q1968711",
+    "labels": {
+      "es": "Museo Nobel",
+      "en": "Nobel Prize Museum"
+    },
+    "descriptions": {
+      "es": "museo en Estocolmo, Suecia",
+      "en": "museum about Alfred Nobel and the Nobel Prize"
+    },
+    "coords": [
+      59.3252155,
+      18.0708309
+    ],
+    "dates": {
+      "start": {
+        "y": 2001,
+        "m": 4,
+        "d": 1,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Nobel Prize Museum Entrance Stockholm 20240611.JPG",
+    "instanceOf": [
+      "Q33506"
+    ],
+    "countries": [
+      "Q34"
+    ],
+    "sitelinks": {
+      "eswiki": "Museo Nobel",
+      "enwiki": "Nobel Prize Museum",
+      "count": 35
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Museo Nobel",
+    "url": "https://es.wikipedia.org/wiki/Museo_Nobel",
+    "rev": 159315820,
+    "extract": "El museo Nobel (en sueco: Nobelmuseet) es un museo situado en la ciudad vieja de Estocolmo en Suecia, en la plaza Stortorget en el mismo edificio (Börshuset) que la Academia Sueca y la Biblioteca Nobel. Abrió sus puertas en 2001, conmemorando los 100 años de Premio Nobel. Presenta los laureados del Premio Nobel, desde 1901, así como sus trabajos, y la vida de Alfred Nobel (1833-1896), describiendo así la evolución de la ciencia durante más de un siglo. El museo también dispone de una galería donde se exhiben objetos donados por los galardonados del premio.​"
+  },
+  "commons": {
+    "file": "Nobel Prize Museum Entrance Stockholm 20240611.JPG",
+    "author": "Hajotthu",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_Museum_Entrance_Stockholm_20240611.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nobel_Prize_Museum_Entrance_Stockholm_20240611.JPG/960px-Nobel_Prize_Museum_Entrance_Stockholm_20240611.JPG",
+    "allowed": true
+  }
+}

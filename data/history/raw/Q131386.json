@@ -1,0 +1,61 @@
+{
+  "qid": "Q131386",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q131386",
+    "labels": {
+      "es": "Batalla de Alesia",
+      "en": "Battle of Alesia"
+    },
+    "descriptions": {
+      "es": "conflicto armado",
+      "en": "decisive Roman victory in which Rome secures the conquest of Gaul"
+    },
+    "coords": [
+      47.53722222,
+      4.50027778
+    ],
+    "dates": {
+      "start": {
+        "y": -52,
+        "m": 7,
+        "d": null,
+        "precision": 10
+      },
+      "end": {
+        "y": -52,
+        "m": 9,
+        "d": null,
+        "precision": 10
+      },
+      "point": null
+    },
+    "image": "SiegeAlesia.png",
+    "instanceOf": [
+      "Q178561",
+      "Q188055"
+    ],
+    "countries": [],
+    "sitelinks": {
+      "eswiki": "Batalla de Alesia",
+      "enwiki": "Battle of Alesia",
+      "count": 49
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Alesia",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Alesia",
+    "rev": 175621686,
+    "extract": "La batalla de Alesia o el sitio de Alesia fue un enfrentamiento militar librado en el año 52 a. C., en la capital de la tribu gala de los mandubios, la fortaleza homónima. En ella se enfrentaron las legiones de la República romana dirigidas por el procónsul Cayo Julio César, sus legados Tito Labieno y Cayo Trebonio y con Marco Antonio al mando de su caballería, con una confederación de tribus galas liderada por Vercingétorix, jefe de los arvernos. Fue una batalla decisiva que aseguró la victoria final de los romanos en la larga guerra de las Galias, las pocas tribus que siguieron resistiendo después fueron vencidas al año siguiente y en el 50 a. C. el territorio conquistado, conocido como Galia Comata, sería convertido en provincia romana. El Senado romano se negó a otorgar a César los honores por su conquista, siendo uno de los factores desencadenantes de la guerra civil de los años 49 a  45 a. C.\nEl sitio de Alesia es considerado uno de los grandes éxitos militares de César e incluso en la actualidad es utilizado como un ejemplo clásico de sitio. Ha sido descrito por numerosos autores de la época, incluyendo a César en el libro VII de sus Comentarios a la guerra de las Galias."
+  },
+  "commons": {
+    "file": "SiegeAlesia.png",
+    "author": "Muriel Gottrop at English Wikipedia",
+    "license": "CC BY-SA 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:SiegeAlesia.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/SiegeAlesia.png/960px-SiegeAlesia.png",
+    "allowed": true
+  }
+}

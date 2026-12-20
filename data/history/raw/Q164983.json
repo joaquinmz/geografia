@@ -1,0 +1,64 @@
+{
+  "qid": "Q164983",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q164983",
+    "labels": {
+      "es": "Batalla de Galípoli",
+      "en": "Gallipoli Campaign"
+    },
+    "descriptions": {
+      "es": "batalla de la Primera Guerra Mundial",
+      "en": "1915–1916 military campaign during World War I"
+    },
+    "coords": [
+      40.2375,
+      26.2775
+    ],
+    "dates": {
+      "start": {
+        "y": 1915,
+        "m": 4,
+        "d": 25,
+        "precision": 11
+      },
+      "end": {
+        "y": 1916,
+        "m": 1,
+        "d": 9,
+        "precision": 11
+      },
+      "point": null
+    },
+    "image": "G.C. 18 March 1915 Gallipoli Campaign Article.jpg",
+    "instanceOf": [
+      "Q831663",
+      "Q2001676"
+    ],
+    "countries": [
+      "Q12560",
+      "Q43"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Galípoli",
+      "enwiki": "Gallipoli campaign",
+      "count": 74
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Galípoli",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Gal%C3%ADpoli",
+    "rev": 176350909,
+    "extract": "La batalla de Galípoli o batalla de los Dardanelos se libró en la península turca de Galípoli en 1915, durante la Primera Guerra Mundial. La campaña se conoce en Turquía con el nombre de Çanakkale Savaşlari (Guerra de Çanakkale). En el Reino Unido se le llama «Campaña de los Dardanelos», mientras que en Australia, Nueva Zelanda y el resto del mundo se la conoce como la «Batalla de Galípoli».\nLa batalla se inició en febrero de 1915 con un bombardeo masivo desde buques de guerra británicos y franceses contra los fuertes otomanos que defendían el estrecho, y que fracasó principalmente debido a la presencia de minas en el mar, colocadas por los militares turcos. Este fracaso promovió entre mandos y gobiernos la necesidad de una operación combinada, en forma de desembarco, entre británicos y franceses con el fin de conquistar la capital otomana de Estambul (la antigua Constantinopla). El control de los estrechos permitiría a Francia y el Reino Unido revitalizar al Imperio ruso y encerrar a los imperios centrales. Los rusos necesitaban urgentemente armamento para enfrentarse a los imperios centrales que le hacían frontera: el Imperio alemán, el Imperio austrohúngaro y el Imperio otomano.\nEsta idea, defendida sobre todo por Winston Churchill, se iniciaría con el desembarco cerca de Galípoli, pero los aliados no consiguieron penetrar por sorpresa en el territorio otomano y fracasaron en las sucesivas ofensivas, con un resultado de unas 250 000 bajas por cada uno de los dos bandos."
+  },
+  "commons": {
+    "file": "G.C. 18 March 1915 Gallipoli Campaign Article.jpg",
+    "author": "LoudHmen",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:G.C._18_March_1915_Gallipoli_Campaign_Article.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4f/G.C._18_March_1915_Gallipoli_Campaign_Article.jpg",
+    "allowed": true
+  }
+}

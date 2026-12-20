@@ -1,0 +1,59 @@
+{
+  "qid": "Q224124",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q224124",
+    "labels": {
+      "es": "Museo van Gogh",
+      "en": "Van Gogh Museum"
+    },
+    "descriptions": {
+      "es": "museo en Ámsterdam, Países Bajos",
+      "en": "art museum in Amsterdam, Netherlands"
+    },
+    "coords": [
+      52.358333333333,
+      4.8811111111111
+    ],
+    "dates": {
+      "start": {
+        "y": 1973,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Van Gogh Museum.jpg",
+    "instanceOf": [
+      "Q207694",
+      "Q33506",
+      "Q3152824"
+    ],
+    "countries": [
+      "Q55"
+    ],
+    "sitelinks": {
+      "eswiki": "Museo Van Gogh",
+      "enwiki": "Van Gogh Museum",
+      "count": 61
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Museo Van Gogh",
+    "url": "https://es.wikipedia.org/wiki/Museo_Van_Gogh",
+    "rev": 173691951,
+    "extract": "El Museo Van Gogh es una pinacoteca ubicada en Ámsterdam, Países Bajos, que alberga una colección de obras del pintor neerlandés Vincent van Gogh."
+  },
+  "commons": {
+    "file": "Van Gogh Museum.jpg",
+    "author": "Warrox",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_Museum.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Van_Gogh_Museum.jpg/960px-Van_Gogh_Museum.jpg",
+    "allowed": true
+  }
+}

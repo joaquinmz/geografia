@@ -1,0 +1,814 @@
+[
+  {
+    "name": "Canal de Panamá",
+    "rank": 1,
+    "type": "canal",
+    "candidates": [
+      {
+        "qid": "Q7350",
+        "label": "Canal de Panamá",
+        "description": "canal navegable artificial entre los océanos Atlántico y Pacífico"
+      },
+      {
+        "qid": "Q498979",
+        "label": "Zona del Canal de Panamá",
+        "description": "antiguo territorio estadounidense dentro de la República de Panamá"
+      },
+      {
+        "qid": "Q42206536",
+        "label": "Panama Canal",
+        "description": "canal in New Mexico, United States"
+      },
+      {
+        "qid": "Q124131467",
+        "label": "Canal de Panamá : la verdadera historia de la prórroga",
+        "description": "obra de Nicolás Esguerra"
+      },
+      {
+        "qid": "Q34735360",
+        "label": "Panama Canal",
+        "description": "canal in Louisiana, United States"
+      }
+    ]
+  },
+  {
+    "name": "Canal de Suez",
+    "rank": 1,
+    "type": "canal",
+    "candidates": [
+      {
+        "qid": "Q899",
+        "label": "canal de Suez",
+        "description": "canal artificial navegable de Egipto"
+      }
+    ]
+  },
+  {
+    "name": "Presa Hoover",
+    "rank": 1,
+    "type": "presa",
+    "candidates": [
+      {
+        "qid": "Q172822",
+        "label": "Presa Hoover",
+        "description": "presa hidroeléctrica en el río Colorado, Estados Unidos"
+      }
+    ]
+  },
+  {
+    "name": "Presa de las Tres Gargantas",
+    "rank": 1,
+    "type": "presa",
+    "candidates": [
+      {
+        "qid": "Q12514",
+        "label": "Presa de las Tres Gargantas",
+        "description": "mayor obra hidráulica de China"
+      }
+    ]
+  },
+  {
+    "name": "Puente Golden Gate",
+    "rank": 1,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q44440",
+        "label": "puente Golden Gate",
+        "description": "puente colgante situado en la bahía de San Francisco, California, Estados Unidos"
+      }
+    ]
+  },
+  {
+    "name": "Puente de Forth",
+    "rank": 3,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q275",
+        "label": "Forth Bridge",
+        "description": "puente en ménsula para ferrocarril, en Escocia"
+      }
+    ]
+  },
+  {
+    "name": "Ferrocarril Transiberiano",
+    "rank": 2,
+    "type": "ferrocarril",
+    "candidates": [
+      {
+        "qid": "Q58767",
+        "label": "Transiberiano",
+        "description": "línea de ferrocarril de Rusia"
+      }
+    ]
+  },
+  {
+    "name": "Eurotúnel",
+    "rank": 2,
+    "type": "ferrocarril",
+    "candidates": [
+      {
+        "qid": "Q10257",
+        "label": "Eurotúnel",
+        "description": "túnel ferroviario que cruza el Canal de la Mancha, uniendo Francia con el Reino Unido"
+      }
+    ]
+  },
+  {
+    "name": "Túnel de San Gotardo",
+    "rank": 3,
+    "type": "ferrocarril",
+    "candidates": [
+      {
+        "qid": "Q193002",
+        "label": "Túnel de base San Gotardo",
+        "description": "túnel ferroviario bajo los Alpes suizos inaugurado en 2016"
+      },
+      {
+        "qid": "Q410957",
+        "label": "Túnel de San Gotardo",
+        "description": "página de desambiguación de Wikimedia"
+      }
+    ]
+  },
+  {
+    "name": "Puente de Brooklyn",
+    "rank": 2,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q125006",
+        "label": "Puente de Brooklyn",
+        "description": "puente en la ciudad de Nueva York, Estados Unidos, que cruza sobre el río Este"
+      },
+      {
+        "qid": "Q2612593",
+        "label": "Puente de Brooklyn–City Hall",
+        "description": "New York City subway station"
+      },
+      {
+        "qid": "Q16623066",
+        "label": "Puente de Brooklyn–City Hall/Calle Chambers",
+        "description": "página de desambiguación de Wikimedia"
+      }
+    ]
+  },
+  {
+    "name": "Tower Bridge",
+    "rank": 2,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q83125",
+        "label": "puente de la Torre",
+        "description": "puente levadizo situado en Londres"
+      },
+      {
+        "qid": "Q28473814",
+        "label": "Tower Bridge",
+        "description": "cuadro de James Hill"
+      },
+      {
+        "qid": "Q55045743",
+        "label": "Tower Bridge",
+        "description": "bridge in Bawnnafinny, County Cork, Ireland"
+      },
+      {
+        "qid": "Q114505736",
+        "label": "Tower Bridge",
+        "description": "episode of Modern Marvels (S7 E13)"
+      },
+      {
+        "qid": "Q85567702",
+        "label": "Tower Bridge",
+        "description": "cuadro de Maurice de Vlaminck"
+      }
+    ]
+  },
+  {
+    "name": "Puente de Øresund",
+    "rank": 3,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q297871",
+        "label": "puente de Oresund",
+        "description": "conecta las dos áreas metropolitanas de la Región de Oresund: la capital danesa, Copenhague, y la ciudad sueca de Malmö"
+      }
+    ]
+  },
+  {
+    "name": "Puente Akashi Kaikyō",
+    "rank": 3,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q184213",
+        "label": "Gran Puente de Akashi Kaikyō",
+        "description": "suspension bridge in Kobe, Japan"
+      }
+    ]
+  },
+  {
+    "name": "Viaducto de Millau",
+    "rank": 3,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q99236",
+        "label": "Viaducto de Millau",
+        "description": "puente sobre el valle del Tarn"
+      }
+    ]
+  },
+  {
+    "name": "Puente de Hierro",
+    "rank": 2,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q12042110",
+        "label": "puente de acero",
+        "description": "estructura de acero"
+      },
+      {
+        "qid": "Q5495612",
+        "label": "puente de Hierro",
+        "description": "puente sobre el Tajo en Talavera de la Reina"
+      },
+      {
+        "qid": "Q24036576",
+        "label": "puente de Lata",
+        "description": "Puente metálico de principios del siglo XX en Dúrcal, Andalucía."
+      },
+      {
+        "qid": "Q20492232",
+        "label": "puente de Sangüesa",
+        "description": "puente sobre el río Aragón en Sangüesa (España)"
+      },
+      {
+        "qid": "Q97620126",
+        "label": "Puente de hierro",
+        "description": "puente, patrimonio histórico de Andalucía de importancia arquitectónica en San Fernando, España"
+      }
+    ]
+  },
+  {
+    "name": "Burj Khalifa",
+    "rank": 1,
+    "type": "torre",
+    "candidates": [
+      {
+        "qid": "Q12495",
+        "label": "Burj Khalifa",
+        "description": "rascacielos más alto del mundo, ubicado en la ciudad de Dubái, Emiratos Árabes Unidos"
+      },
+      {
+        "qid": "Q620734",
+        "label": "Centro Dubái",
+        "description": "neighborhood"
+      },
+      {
+        "qid": "Q677823",
+        "label": "The Address",
+        "description": "rascacielos en los Emiratos Árabes Unidos"
+      },
+      {
+        "qid": "Q4998884",
+        "label": "Burj Khalifa/Dubai Mall (Dubai Metro)",
+        "description": "The Burj Khalifa/Dubai Mall Metro is a station on the Red Line of the Dubai Metro. It serves the areas of Downtown Dubai and Al Wasl."
+      },
+      {
+        "qid": "Q28222086",
+        "label": "Burj Khalifa Lake",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Empire State Building",
+    "rank": 2,
+    "type": "torre",
+    "candidates": [
+      {
+        "qid": "Q9188",
+        "label": "Empire State Building",
+        "description": "rascacielos de la ciudad de Nueva York, Estados Unidos"
+      },
+      {
+        "qid": "Q20796420",
+        "label": "Empire State Building",
+        "description": "cuadro de Kalervo Palsa"
+      },
+      {
+        "qid": "Q85759212",
+        "label": "Empire State Building",
+        "description": "historic building in Spokane, Washington"
+      },
+      {
+        "qid": "Q76456869",
+        "label": "Empire State Building",
+        "description": "print in the National Gallery of Art (NGA 147656)"
+      },
+      {
+        "qid": "Q76442882",
+        "label": "Empire State Building",
+        "description": "print in the National Gallery of Art (NGA 145963)"
+      }
+    ]
+  },
+  {
+    "name": "Torre CN",
+    "rank": 3,
+    "type": "torre",
+    "candidates": [
+      {
+        "qid": "Q134883",
+        "label": "Torre CN",
+        "description": "torre de comunicaciones y observación en el centro de Toronto, Canadá"
+      }
+    ]
+  },
+  {
+    "name": "Faro de Alejandría",
+    "rank": 3,
+    "type": "faro",
+    "candidates": [
+      {
+        "qid": "Q43244",
+        "label": "Faro de Alejandría",
+        "description": "faro en la isla de Faro, Alejandría, Egipto y parte de las siete maravillas del mundo antiguo"
+      },
+      {
+        "qid": "Q111120103",
+        "label": "Faro de Alejandria Hostel",
+        "description": "hostel in Santa Marta"
+      }
+    ]
+  },
+  {
+    "name": "Presa de Asuán",
+    "rank": 2,
+    "type": "presa",
+    "candidates": [
+      {
+        "qid": "Q38891",
+        "label": "Presa de Asuán",
+        "description": "presas de materiales sueltos in Asuán, Egipto"
+      }
+    ]
+  },
+  {
+    "name": "Presa de Itaipú",
+    "rank": 2,
+    "type": "presa",
+    "candidates": [
+      {
+        "qid": "Q244169",
+        "label": "Central hidroeléctrica Itaipu",
+        "description": "central hidroeléctrica en Hernandarias, Departamento de Alto Paraná, Brasil"
+      }
+    ]
+  },
+  {
+    "name": "Canal de Kiel",
+    "rank": 3,
+    "type": "canal",
+    "candidates": [
+      {
+        "qid": "Q144825",
+        "label": "Canal de Kiel",
+        "description": "vía de agua artificial entre los mares Báltico y del Norte"
+      }
+    ]
+  },
+  {
+    "name": "Canal de Corinto",
+    "rank": 3,
+    "type": "canal",
+    "candidates": [
+      {
+        "qid": "Q182873",
+        "label": "Canal de Corinto",
+        "description": "vía de agua artificial entre el mar Egeo y el golfo de Corinto"
+      }
+    ]
+  },
+  {
+    "name": "Canal Erie",
+    "rank": 3,
+    "type": "canal",
+    "candidates": [
+      {
+        "qid": "Q459578",
+        "label": "Canal de Erie",
+        "description": "canal in New York State"
+      },
+      {
+        "qid": "Q49247903",
+        "label": "Erie Canal",
+        "description": "canal in Mesa County, Colorado, United States of America"
+      },
+      {
+        "qid": "Q34671678",
+        "label": "Erie Canal",
+        "description": "canal in Pickaway County, Ohio, United States of America"
+      },
+      {
+        "qid": "Q49262803",
+        "label": "Miami Erie Canal",
+        "description": "canal in Shelby County, Ohio, United States of America"
+      }
+    ]
+  },
+  {
+    "name": "Gran Canal de China",
+    "rank": 2,
+    "type": "canal",
+    "candidates": [
+      {
+        "qid": "Q31347",
+        "label": "Gran Canal de China",
+        "description": "canal o río artificial más largo del mundo"
+      }
+    ]
+  },
+  {
+    "name": "Canal du Midi",
+    "rank": 3,
+    "type": "canal",
+    "candidates": [
+      {
+        "qid": "Q202494",
+        "label": "Canal del Mediodía",
+        "description": "canal de navegación entre Toulouse y el mar mediterráneo"
+      },
+      {
+        "qid": "Q21712002",
+        "label": "Canal du Midi",
+        "description": "cuadro de Henri Matisse"
+      },
+      {
+        "qid": "Q2935865",
+        "label": "Canal du Midi",
+        "description": "estación de metro de Toulouse (Francia)"
+      },
+      {
+        "qid": "Q22976681",
+        "label": "Canal du Midi",
+        "description": ""
+      },
+      {
+        "qid": "Q22976269",
+        "label": "Maison éclusière de Laurens de Mas-Saintes-Puelles",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Puente de Alcántara",
+    "rank": 3,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q581532",
+        "label": "Puente de Alcántara",
+        "description": "puente de Toledo, España"
+      },
+      {
+        "qid": "Q996197",
+        "label": "puente de Alcántara",
+        "description": "puente romano sobre el río Tajo, España"
+      }
+    ]
+  },
+  {
+    "name": "Puente del Gard",
+    "rank": 2,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q189764",
+        "label": "puente del Gard",
+        "description": "acueducto romano en el sur de Francia"
+      }
+    ]
+  },
+  {
+    "name": "Línea Maginot",
+    "rank": 3,
+    "type": "muralla",
+    "candidates": [
+      {
+        "qid": "Q162746",
+        "label": "línea Maginot",
+        "description": "serie de fortificaciones defensivas construidas en la fronteras orientales francesas tras la Primera Guerra Mundial"
+      },
+      {
+        "qid": "Q57306794",
+        "label": "Alpine Line",
+        "description": "part of the Maginot Line in the Alps"
+      }
+    ]
+  },
+  {
+    "name": "Central nuclear de Óbninsk",
+    "rank": 3,
+    "type": "laboratorio",
+    "candidates": [
+      {
+        "qid": "Q1739453",
+        "label": "Central nuclear de Óbninsk",
+        "description": "first in the world reactor electricity"
+      }
+    ]
+  },
+  {
+    "name": "Estación de Tokio",
+    "rank": 3,
+    "type": "ferrocarril",
+    "candidates": [
+      {
+        "qid": "Q283196",
+        "label": "Estación de Tokio",
+        "description": "estación de ferrocarril en Chiyoda, Tokyo, Japón"
+      }
+    ]
+  },
+  {
+    "name": "Metro de Londres",
+    "rank": 2,
+    "type": "ferrocarril",
+    "candidates": [
+      {
+        "qid": "Q20075",
+        "label": "Metro de Londres",
+        "description": "sistema de transporte público en el Reino Unido"
+      },
+      {
+        "qid": "Q1869108",
+        "label": "London Underground S Stock",
+        "description": "type of rolling stock used on the sub-surface lines of the London Underground"
+      },
+      {
+        "qid": "Q1869094",
+        "label": "London Underground A60 and A62 Stock",
+        "description": "class of sub-surface train run on the London Underground, built in 1960"
+      },
+      {
+        "qid": "Q944440",
+        "label": "Serie 1995 metro de Londres",
+        "description": "Type of rolling stock used on the Northern line of the London Underground"
+      },
+      {
+        "qid": "Q6670972",
+        "label": "London Underground in popular culture",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Delta Works",
+    "rank": 2,
+    "type": "presa",
+    "candidates": [
+      {
+        "qid": "Q217480",
+        "label": "Plan Delta",
+        "description": "sistema de defensa contra el mar neerlandés"
+      },
+      {
+        "qid": "Q112934194",
+        "label": "Delta Works: Adaptive Reuse of the Industrial Shed",
+        "description": "2017 master's thesis by Julitta Lam at University of Auckland"
+      }
+    ]
+  },
+  {
+    "name": "Afsluitdijk",
+    "rank": 3,
+    "type": "presa",
+    "candidates": [
+      {
+        "qid": "Q240960",
+        "label": "Afsluitdijk",
+        "description": "dique neerlandés"
+      },
+      {
+        "qid": "Q58198353",
+        "label": "Afsluitdijk",
+        "description": "street in Zaltbommel, Netherlands"
+      },
+      {
+        "qid": "Q18932272",
+        "label": "Afsluitdijk",
+        "description": "street in Kornwerderzand, the Netherlands"
+      },
+      {
+        "qid": "Q18932271",
+        "label": "Afsluitdijk",
+        "description": "street in Den Oever, the Netherlands"
+      },
+      {
+        "qid": "Q18932270",
+        "label": "Afsluitdijk",
+        "description": "street in Breezanddijk, the Netherlands"
+      }
+    ]
+  },
+  {
+    "name": "Palacio de Cristal",
+    "rank": 3,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q2420025",
+        "label": "Palacio de Cristal del Retiro",
+        "description": "edificio de la ciudad de Madrid (España)"
+      },
+      {
+        "qid": "Q5191303",
+        "label": "Palacio de Cristal",
+        "description": "rascacielos en Liubliana, Eslovenia"
+      },
+      {
+        "qid": "Q202902",
+        "label": "The Crystal Palace",
+        "description": "edificación de hierro fundido y cristal construida en el Hyde Park, en Londres, Inglaterra"
+      },
+      {
+        "qid": "Q61112585",
+        "label": "Palacio de Cristal",
+        "description": ""
+      },
+      {
+        "qid": "Q28663153",
+        "label": "Palacio de Cristal de Guayaquil",
+        "description": "building in Guayaquil, Ecuador"
+      }
+    ]
+  },
+  {
+    "name": "Atomium",
+    "rank": 3,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q180901",
+        "label": "Atomium",
+        "description": "monumento de Bruselas"
+      },
+      {
+        "qid": "Q31891418",
+        "label": "Atomium",
+        "description": "single"
+      },
+      {
+        "qid": "Q111632898",
+        "label": "Atomium",
+        "description": "non-profit tasked with exploiting the Atomium"
+      },
+      {
+        "qid": "Q2869584",
+        "label": "Atomium",
+        "description": "Belgian beer brand"
+      },
+      {
+        "qid": "Q137467629",
+        "label": "Atomium",
+        "description": "private educational institution in Morocco"
+      }
+    ]
+  },
+  {
+    "name": "Puente de Rialto",
+    "rank": 3,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q52505",
+        "label": "puente de Rialto",
+        "description": "puente de Venecia"
+      }
+    ]
+  },
+  {
+    "name": "Liverpool and Manchester Railway",
+    "rank": 2,
+    "type": "ferrocarril",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q1398696",
+        "label": "Liverpool and Manchester Railway",
+        "description": "railway opened on 15 September 1830 between the Lancashire towns of Liverpool and Manchester"
+      },
+      {
+        "qid": "Q119836232",
+        "label": "Liverpool and Manchester Railway 0–2–2 Locomotive 'Northumbrian'",
+        "description": "painting by Henry Maurice Whitcombe (1900–1984), National Railway Museum"
+      },
+      {
+        "qid": "Q119721434",
+        "label": "Liverpool and Manchester Railway 0–4–0 Locomotive 'Samson'",
+        "description": "painting by G. Harrison (active 20th C), National Railway Museum"
+      },
+      {
+        "qid": "Q132739781",
+        "label": "Liverpool and Manchester Railway Operations, 1831-1845",
+        "description": "journal article from 'Technology and Culture' published in 1975"
+      }
+    ]
+  },
+  {
+    "name": "Stockton and Darlington Railway",
+    "rank": 2,
+    "type": "ferrocarril",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q375044",
+        "label": "Stockton and Darlington Railway",
+        "description": "English railway company, 1825 to 1863"
+      },
+      {
+        "qid": "Q738131",
+        "label": "Stockton and Darlington Railway No. 1 “Locomotion”",
+        "description": "early steam locomotive"
+      },
+      {
+        "qid": "Q26568076",
+        "label": "Stockton And Darlington Railway Marker About 530 Metres South Of Weatherhill Engine",
+        "description": "architectural structure in Stanhope, County Durham, England, UK"
+      },
+      {
+        "qid": "Q119061613",
+        "label": "Stockton and Darlington Railway 2–2–2 Locomotive No. 52 'Comet'",
+        "description": "painting by unknown artist, National Railway Museum"
+      },
+      {
+        "qid": "Q119518099",
+        "label": "Stockton and Darlington Railway Locomotive No. 1, 'Locomotion'",
+        "description": "painting by R. Wake, National Railway Museum"
+      }
+    ]
+  },
+  {
+    "name": "Muro de Adriano",
+    "rank": 2,
+    "type": "muralla",
+    "candidates": [
+      {
+        "qid": "Q57357",
+        "label": "Muro de Adriano",
+        "description": "muralla romana"
+      }
+    ]
+  },
+  {
+    "name": "The Iron Bridge",
+    "rank": 2,
+    "type": "puente",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q99200",
+        "label": "The Iron Bridge",
+        "description": "bridge that crosses the River Severn in Shropshire, England"
+      },
+      {
+        "qid": "Q97441248",
+        "label": "The Iron Bridge",
+        "description": "book published in 1979"
+      },
+      {
+        "qid": "Q97441236",
+        "label": "The Iron Bridge",
+        "description": "book by Neil Cossons and Barrie Trinder"
+      },
+      {
+        "qid": "Q76399871",
+        "label": "The Iron Bridge",
+        "description": "2019 Polish film"
+      },
+      {
+        "qid": "Q70628069",
+        "label": "Iron Bridge",
+        "description": "pub in Exeter, Devon, UK"
+      }
+    ]
+  },
+  {
+    "name": "Puente de Vizcaya",
+    "rank": 3,
+    "type": "puente",
+    "candidates": [
+      {
+        "qid": "Q331996",
+        "label": "puente Vizcaya",
+        "description": "patrimonio construído vasco destacado en Portugalete y Bilbao"
+      }
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "qid": "Q191684",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q191684",
+    "labels": {
+      "es": "Observatorio Palomar",
+      "en": "Palomar Observatory"
+    },
+    "descriptions": {
+      "es": "observatorio astronómico de Estados Unidos",
+      "en": "observatory in Southern California"
+    },
+    "coords": [
+      33.356388888889,
+      -116.865
+    ],
+    "dates": {
+      "start": {
+        "y": 1928,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Pti aerial photo B.jpg",
+    "instanceOf": [
+      "Q1254933"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Observatorio Palomar",
+      "enwiki": "Palomar Observatory",
+      "count": 64
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Observatorio Palomar",
+    "url": "https://es.wikipedia.org/wiki/Observatorio_Palomar",
+    "rev": 166371021,
+    "extract": "El observatorio Palomar u observatorio del monte Palomar es un observatorio astronómico estadounidense de propiedad privada localizado en San Diego, California, a 140 km al sudeste del Observatorio Monte Wilson. Sus coordenadas geográficas son: 33°21′22,8″ N, 116°51′53,14″ O; y su altitud es de 1706 m s. n. m.\nEs propiedad y está operado por el Instituto de Tecnología de California (Caltech) ubicado en Pasadena, California. Se concede tiempo de investigación a Caltech y a sus socios de investigación, que incluyen el Jet Propulsion Laboratory (JPL) y la Universidad de Cornell.​\nSu mayor telescopio es el Hale, de 508 cm de diámetro, bautizado así en honor de George Hale, promotor del observatorio y de la construcción del gigantesco espejo.\nDesde sus instalaciones se han realizado gran cantidad de descubrimientos astronómicos, cosmológicos y astrofísicos, como el descubrimiento del planeta enano Sedna."
+  },
+  "commons": {
+    "file": "Pti aerial photo B.jpg",
+    "author": "Gerard T. van Belle",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pti_aerial_photo_B.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Pti_aerial_photo_B.jpg/960px-Pti_aerial_photo_B.jpg",
+    "allowed": true
+  }
+}

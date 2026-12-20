@@ -1,0 +1,61 @@
+{
+  "qid": "Q190804",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q190804",
+    "labels": {
+      "es": "Rijksmuseum",
+      "en": "Rijksmuseum"
+    },
+    "descriptions": {
+      "es": "museo nacional en Amsterdam, Países Bajos",
+      "en": "museum in Amsterdam, Netherlands"
+    },
+    "coords": [
+      52.36,
+      4.885277777777778
+    ],
+    "dates": {
+      "start": {
+        "y": 1800,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Rijksmuseum in Amsterdam.jpg",
+    "instanceOf": [
+      "Q17431399",
+      "Q207694",
+      "Q16735822",
+      "Q11396960",
+      "Q1172284"
+    ],
+    "countries": [
+      "Q55"
+    ],
+    "sitelinks": {
+      "eswiki": "Rijksmuseum",
+      "enwiki": "Rijksmuseum",
+      "count": 68
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Rijksmuseum",
+    "url": "https://es.wikipedia.org/wiki/Rijksmuseum",
+    "rev": 175378034,
+    "extract": "El Rijksmuseum /ˈrɛɪksmyˌzeːʏm/ (en español: Museo del Reino) o Museo Nacional de Ámsterdam se encuentra ubicado en Ámsterdam, Países Bajos. Está dedicado al arte, la artesanía y la historia. Posee la más famosa colección de pinturas del Siglo de Oro neerlandés así como una rica colección de arte asiático y egipcio.\nEl Rijksmuseum alberga obras significativas de casi todos los grandes maestros neerlandeses de los siglos XV al XVII: Geertgen tot Sint Jans, Lucas van Leyden, Hendrick Goltzius, Frans Hals, Jan Vermeer, Ferdinand Bol, Nicolaes Maes, Guerrit Dou, Jacob Ruysdael, y un repertorio generoso del maestro Rembrandt van Rijn. Cuenta también con pintores de otros países, como Fra Angélico, Piero di Cosimo, Paolo Veronese, Hugo van der Goes, Peter Paul Rubens y Francisco de Goya, así como con numerosos dibujos y grabados, porcelanas orientales, mobiliario y demás artes decorativas, pintura moderna (van Gogh, Mondrian, Karel Appel) y objetos de diseño del siglo XX.\nDe todas formas, el principal atractivo del museo radica en las 22 pinturas de Rembrandt, entre las que se cuentan: La ronda de noche, La novia judía, El árbol de Jesé, La muerte de los inocentes y varios paisajes de los antiguos Países Bajos.\nSometido a unas largas y difíciles obras de reforma con un coste de 375 millones de euros, el museo reabrió sus puertas en abril de 2013."
+  },
+  "commons": {
+    "file": "Rijksmuseum in Amsterdam.jpg",
+    "author": "Marco Almbauer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rijksmuseum_in_Amsterdam.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Rijksmuseum_in_Amsterdam.jpg/960px-Rijksmuseum_in_Amsterdam.jpg",
+    "allowed": true
+  }
+}

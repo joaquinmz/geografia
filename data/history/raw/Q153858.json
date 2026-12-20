@@ -1,0 +1,62 @@
+{
+  "qid": "Q153858",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q153858",
+    "labels": {
+      "es": "Batalla de Tannenberg",
+      "en": "Battle of Tannenberg"
+    },
+    "descriptions": {
+      "es": "batalla del frente oriental durante la Primera Guerra Mundial",
+      "en": "1914 battle between Russia and Germany"
+    },
+    "coords": [
+      53.75,
+      20.5
+    ],
+    "dates": {
+      "start": {
+        "y": 1914,
+        "m": 8,
+        "d": 23,
+        "precision": 11
+      },
+      "end": {
+        "y": 1914,
+        "m": 8,
+        "d": 30,
+        "precision": 11
+      },
+      "point": null
+    },
+    "image": "BattleOfTannenberg1.jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q36"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Tannenberg (1914)",
+      "enwiki": "Battle of Tannenberg",
+      "count": 50
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Tannenberg (1914)",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Tannenberg_(1914)",
+    "rev": 175657920,
+    "extract": "La batalla de Tannenberg, también conocida como la segunda batalla de Tannenberg, la cual se dio en 1914, enfrentó a los imperios ruso (1.º y 2.º ejércitos) y alemán (8.º Ejército) al comienzo de la Primera Guerra Mundial (en el primer mes de la guerra), cerca de la localidad de Allenstein en Prusia Oriental. Este enfrentamiento resultó ser de considerable importancia en la Gran Guerra, y tuvo lugar del 23 al 30 de agosto de 1914. ​\nLa batalla tuvo como consecuencia la casi total aniquilación del 2.º Ejército ruso y del suicidio de  su comandante general: Aleksandr Samsónov. Una serie de batallas inmediatamente posteriores (primera batalla de los Lagos Masurianos), destruyeron la mayor parte del 1.° Ejército ruso también, lo cual dejó en muy mala situación bélica a Rusia hasta la primavera de 1915.\nEste enfrentamiento es notable por la rápida movilización de tropas del 8.º Ejército (Imperio alemán) por ferrocarril, lo cual permitió a un solo ejército alemán concentrarse y presentar un único frente de batalla, alternadamente (uno después del otro) contra dos ejércitos rusos de mayor tamaño aunque de movimientos bastante más lentos (primero, provocando el retraso del 1.º, para atacar al 2.º en ese tiempo, hasta destruirlo, para algunos días después, volverse contra el 1.º y lograr su derrota). Otro  factor muy importante fue el pésimo sistema de códigos utilizados en sus mensajes, por el mando militar ruso, los cuales eran muy fácilmente interceptados y descifrados por el mando militar alemán, lo cual les permitió tener la seguridad que podrían atacar en estos casos, sin temor a ser flanqueados por el enemigo. \nSi bien la batalla sucedió realmente en las afueras de la población de Allenstein, mientras que Tannenberg se halla a unos 30 kilómetros al oeste, Hindenburg la denominó «batalla de Tannenberg» por motivos de propaganda, para mitigar el recuerdo de la derrota de la Orden Teutónica a manos de tropas polaco-lituanas en la batalla homónima de 1410."
+  },
+  "commons": {
+    "file": "BattleOfTannenberg1.jpg",
+    "author": "Department of Military Art and Engineering, at the U.S. Military Academy (West Point)",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:BattleOfTannenberg1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/BattleOfTannenberg1.jpg/960px-BattleOfTannenberg1.jpg",
+    "allowed": true
+  }
+}

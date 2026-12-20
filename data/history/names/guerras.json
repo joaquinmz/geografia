@@ -96,11 +96,6 @@
   "type": "batalla"
  },
  {
-  "name": "Batalla de Tannenberg (1914)",
-  "rank": 3,
-  "type": "batalla"
- },
- {
   "name": "Batalla de Tannenberg (1410)",
   "rank": 3,
   "type": "batalla"
@@ -192,11 +187,6 @@
   "type": "batalla"
  },
  {
-  "name": "Sitio del Alcázar de Toledo",
-  "rank": 4,
-  "type": "batalla"
- },
- {
   "name": "Batalla de Lepanto",
   "rank": 2,
   "type": "naval",
@@ -230,11 +220,6 @@
  },
  {
   "name": "Batalla del bosque de Teutoburgo",
-  "rank": 3,
-  "type": "batalla"
- },
- {
-  "name": "Batalla de Poitiers (732)",
   "rank": 3,
   "type": "batalla"
  },
@@ -279,11 +264,6 @@
   "type": "batalla"
  },
  {
-  "name": "Batalla de Inchon",
-  "rank": 4,
-  "type": "batalla"
- },
- {
   "name": "Batalla de Ayacucho",
   "rank": 3,
   "type": "batalla"
@@ -294,13 +274,39 @@
   "type": "batalla"
  },
  {
-  "name": "Batalla de Isandlwana",
+  "name": "Batalla de Sekigahara",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Tannenberg",
+  "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Asedio del Alcázar de Toledo",
   "rank": 4,
   "type": "batalla"
  },
  {
-  "name": "Batalla de Sekigahara",
+  "name": "Batalla de Tours",
   "rank": 3,
+  "type": "batalla"
+ },
+ {
+  "name": "Batalla de Incheon",
+  "rank": 4,
+  "type": "batalla"
+ },
+ {
+  "name": "Battle of Isandlwana",
+  "rank": 4,
+  "type": "batalla",
+  "lang": "en"
+ },
+ {
+  "name": "Segunda batalla de El Alamein",
+  "rank": 2,
   "type": "batalla"
  }
 ]

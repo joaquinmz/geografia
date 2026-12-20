@@ -1,0 +1,55 @@
+{
+  "qid": "Q389646",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q389646",
+    "labels": {
+      "es": "Cadena Báltica",
+      "en": "Baltic Way"
+    },
+    "descriptions": {
+      "es": "manifestación independentista, a través de una cadena humana, de Estonia, Lituania y Letonia",
+      "en": "1989 peaceful demonstration in the form of a human chain"
+    },
+    "coords": null,
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": {
+        "y": 1989,
+        "m": 8,
+        "d": 23,
+        "precision": 11
+      }
+    },
+    "image": "BaltskýŘetěz.jpg",
+    "instanceOf": [
+      "Q273120",
+      "Q1562095"
+    ],
+    "countries": [
+      "Q15180"
+    ],
+    "sitelinks": {
+      "eswiki": "Cadena Báltica",
+      "enwiki": "Baltic Way",
+      "count": 57
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Cadena Báltica",
+    "url": "https://es.wikipedia.org/wiki/Cadena_B%C3%A1ltica",
+    "rev": 175119007,
+    "extract": "Se conoce como Cadena Báltica (en estonio, Balti kett, en letón Baltijas ceļš, en lituano Baltijos kelias) al evento que tuvo lugar a las siete de la tarde, hora local (16.00 UTC),​ el 23 de agosto de 1989, cuando más de un millón y medio de personas se tomaron de las manos para formar una cadena humana de más de 600 kilómetros de longitud, cruzando las tres repúblicas bálticas (Estonia, Letonia y Lituania), y pasando por sus tres capitales (Tallin, Riga y Vilna, respectivamente).​ \nLa manifestación se organizó para llamar la atención de la opinión pública mundial sobre el destino común que habían sufrido las tres repúblicas. De hecho, se celebró coincidiendo con el cincuentenario de la firma del Pacto Mólotov-Ribbentrop. De acuerdo con el Protocolo Adicional Secreto de dicho tratado, la Unión Soviética y la Alemania nazi se dividían esferas de influencia en la Europa del Este, llevando a la ocupación por parte de los soviéticos de los tres países.​ En la convocatoria se solicitaba directamente la «retirada de las fuerzas de ocupación» soviéticas.​"
+  },
+  "commons": {
+    "file": "BaltskýŘetěz.jpg",
+    "author": "Kusurija",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Baltsk%C3%BD%C5%98et%C4%9Bz.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Baltsk%C3%BD%C5%98et%C4%9Bz.jpg/960px-Baltsk%C3%BD%C5%98et%C4%9Bz.jpg",
+    "allowed": true
+  }
+}

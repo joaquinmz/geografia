@@ -1,0 +1,63 @@
+{
+  "qid": "Q1364346",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q1364346",
+    "labels": {
+      "es": "batalla de Bailén",
+      "en": "Battle of Bailén"
+    },
+    "descriptions": {
+      "es": "batalla de la guerra de la Independencia Española (19 de julio de 1808)",
+      "en": "1808 battle during the Peninsular War"
+    },
+    "coords": [
+      38.1,
+      -3.8
+    ],
+    "dates": {
+      "start": {
+        "y": 1808,
+        "m": 7,
+        "d": 16,
+        "precision": 11
+      },
+      "end": {
+        "y": 1808,
+        "m": 7,
+        "d": 19,
+        "precision": 11
+      },
+      "point": null
+    },
+    "image": "La Rendición de Bailén (Casado del Alisal).jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q3399982",
+      "Q29"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Bailén",
+      "enwiki": "Battle of Bailén",
+      "count": 24
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Bailén",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Bail%C3%A9n",
+    "rev": 176772784,
+    "extract": "La batalla de Bailén se libró durante la guerra de la Independencia española y supuso la primera derrota en campo abierto de la historia del ejército napoleónico. Tuvo lugar el 19 de julio de 1808 junto a la ciudad jienense de Bailén. Enfrentó a un ejército francés de unos 22 000 soldados al mando del general Dupont con otro español más numeroso (unos 29 770) a las órdenes del general Teodoro Reding, aunque el general en jefe del llamado Ejército de Andalucía era el general Castaños. Aunque la primera derrota del Ejército de Napoleón en territorio español ocurrió entre el 8 y el 14 de junio de 1808, en la batalla de la Poza de Santa Isabel, en la bahía de Cádiz."
+  },
+  "commons": {
+    "file": "La Rendición de Bailén (Casado del Alisal).jpg",
+    "author": "José Casado del Alisal",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:La_Rendici%C3%B3n_de_Bail%C3%A9n_(Casado_del_Alisal).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/La_Rendici%C3%B3n_de_Bail%C3%A9n_%28Casado_del_Alisal%29.jpg/960px-La_Rendici%C3%B3n_de_Bail%C3%A9n_%28Casado_del_Alisal%29.jpg",
+    "allowed": true
+  }
+}

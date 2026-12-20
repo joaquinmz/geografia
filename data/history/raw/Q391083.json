@@ -1,0 +1,58 @@
+{
+  "qid": "Q391083",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q391083",
+    "labels": {
+      "es": "Instituto Pasteur",
+      "en": "Pasteur Institute"
+    },
+    "descriptions": {
+      "es": "organización de salud",
+      "en": "French research institute (1887-)"
+    },
+    "coords": [
+      48.840278,
+      2.311111
+    ],
+    "dates": {
+      "start": {
+        "y": 1887,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Institut Pasteur, Paris 28 November 2016.jpg",
+    "instanceOf": [
+      "Q31855",
+      "Q163740"
+    ],
+    "countries": [
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Instituto Pasteur",
+      "enwiki": "Pasteur Institute",
+      "count": 40
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Instituto Pasteur",
+    "url": "https://es.wikipedia.org/wiki/Instituto_Pasteur",
+    "rev": 174058432,
+    "extract": "El Instituto Pasteur de París es una fundación francesa sin fines de lucro cuya misión es contribuir a la prevención y el tratamiento de las enfermedades, especialmente las infecciosas, a través de la investigación, la enseñanza y acciones de salud pública. Fue fundado el 4 de junio de 1887, gracias a una suscripción nacional e inaugurado el 14 de noviembre de 1888.​\nSu nombre alude a Louis Pasteur, fundador y primer director que desarrolló el suero antirrábico. Durante más de un siglo, el Instituto Pasteur ha desarrollado investigación puntera en enfermedades infecciosas. A lo largo de su existencia, ha contribuido con descubrimientos que han permitido a la medicina controlar enfermedades virulentias como la difteria, el tétanos, la tuberculosis, la poliomielitis, la gripe y la fiebre amarilla, y fue el primer laboratorio que logró aislar el VIH, que provoca el sida.\nDiez científicos de este Instituto han obtenido el Premio Nobel de Fisiología o Medicina: en 1907 le fue concedido a Alphonse Laveran; en 1908 a Elie Metchnikoff (compartido con Paul Ehrlich); en 1919 a Jules Bordet; en 1928 a Charles Nicolle; en 1957 a Daniel Bovet; en 1965 a André Lwoff, François Jacob y Jacques Monod; y en 2008 a Luc Montagnier y Françoise Barré-Sinoussi."
+  },
+  "commons": {
+    "file": "Institut Pasteur, Paris 28 November 2016.jpg",
+    "author": "Guilhem Vellut from Paris, France",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Institut_Pasteur,_Paris_28_November_2016.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Institut_Pasteur%2C_Paris_28_November_2016.jpg/960px-Institut_Pasteur%2C_Paris_28_November_2016.jpg",
+    "allowed": true
+  }
+}

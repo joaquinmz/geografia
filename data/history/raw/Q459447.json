@@ -1,0 +1,68 @@
+{
+  "qid": "Q459447",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q459447",
+    "labels": {
+      "es": "Batalla de Yorktown",
+      "en": "Siege of Yorktown"
+    },
+    "descriptions": {
+      "es": "enfrentamiento bélico decisivo de la Guerra de Independencia de los Estados Unidos",
+      "en": "siege, part of American Revolutionary War"
+    },
+    "coords": [
+      37.23083333333334,
+      -76.5025
+    ],
+    "dates": {
+      "start": {
+        "y": 1781,
+        "m": 9,
+        "d": 28,
+        "precision": 11
+      },
+      "end": {
+        "y": 1781,
+        "m": 10,
+        "d": 19,
+        "precision": 11
+      },
+      "point": {
+        "y": 1781,
+        "m": null,
+        "d": null,
+        "precision": 9
+      }
+    },
+    "image": "Surrender of Lord Cornwallis.jpg",
+    "instanceOf": [
+      "Q178561",
+      "Q188055"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Yorktown (1781)",
+      "enwiki": "Siege of Yorktown",
+      "count": 44
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Yorktown (1781)",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Yorktown_(1781)",
+    "rev": 174367822,
+    "extract": "La batalla de Yorktown tuvo lugar durante la guerra de Independencia de los Estados Unidos entre el 28 de septiembre y el 19 de octubre de 1781. Enfrentó a los independentistas y sus aliados franceses —tanto los enviados oficialmente al mando del conde de Rochambeau como los voluntarios del marqués de La Fayette— contra los británicos al mando de lord Cornwallis."
+  },
+  "commons": {
+    "file": "Surrender of Lord Cornwallis.jpg",
+    "author": "John Trumbull",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/960px-Surrender_of_Lord_Cornwallis.jpg",
+    "allowed": true
+  }
+}

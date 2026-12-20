@@ -1,0 +1,57 @@
+{
+  "qid": "Q778784",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q778784",
+    "labels": {
+      "es": "Plaza de la Bastilla",
+      "en": "Place de la Bastille"
+    },
+    "descriptions": {
+      "es": "Plaza de París, Francia",
+      "en": "square in Paris, France"
+    },
+    "coords": [
+      48.853138888889,
+      2.3691111111111
+    ],
+    "dates": {
+      "start": {
+        "y": 1792,
+        "m": 6,
+        "d": 27,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Place de la Bastille, avril 2021.jpg",
+    "instanceOf": [
+      "Q174782"
+    ],
+    "countries": [
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Plaza de la Bastilla",
+      "enwiki": "Place de la Bastille",
+      "count": 41
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Plaza de la Bastilla",
+    "url": "https://es.wikipedia.org/wiki/Plaza_de_la_Bastilla",
+    "rev": 172360247,
+    "extract": "La plaza de Bastilla (en francés, Place de la Bastille) es una plaza de París, lugar simbólico de la Revolución francesa, situada en el emplazamiento de la antigua fortaleza de la Bastilla, que fue tomada el 14 de julio de 1789."
+  },
+  "commons": {
+    "file": "Place de la Bastille, avril 2021.jpg",
+    "author": "Guillaume Flament",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Place_de_la_Bastille,_avril_2021.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Place_de_la_Bastille%2C_avril_2021.jpg/960px-Place_de_la_Bastille%2C_avril_2021.jpg",
+    "allowed": true
+  }
+}

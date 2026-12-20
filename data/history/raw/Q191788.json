@@ -1,0 +1,59 @@
+{
+  "qid": "Q191788",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q191788",
+    "labels": {
+      "es": "ITER",
+      "en": "ITER"
+    },
+    "descriptions": {
+      "es": "Megaproyecto internacional de investigación e ingeniería de fusión nuclear liderado por la Unión Europea",
+      "en": "international nuclear fusion research and engineering megaproject led by the European Union"
+    },
+    "coords": [
+      43.707777777778,
+      5.7773833333333
+    ],
+    "dates": {
+      "start": {
+        "y": 2006,
+        "m": 10,
+        "d": 24,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "ITER site 2018 aerial view (41809720041).jpg",
+    "instanceOf": [
+      "Q1298668",
+      "Q188589",
+      "Q2475641"
+    ],
+    "countries": [
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "ITER",
+      "enwiki": "ITER",
+      "count": 55
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "ITER",
+    "url": "https://es.wikipedia.org/wiki/ITER",
+    "rev": 176828207,
+    "extract": "El ITER (del inglés International Thermonuclear Experimental Reactor, en español Reactor Termonuclear Experimental Internacional) es un experimento científico liderado por la Unión Europea a gran escala que intenta producir un plasma de fusión que tenga diez veces más potencia térmica que la potencia necesaria para calentar el plasma. Como sistema de reactor, el ITER será equivalente a un reactor de potencia cero (neto).​ El ITER se está construyendo en Cadarache (Francia). Está gestionado por Euratom, institución de la Unión Europea. Los participantes en el diseño conceptual de actividades del ITER eligieron esta palabra para expresar sus esperanzas comunes en que el proyecto podría conducir al desarrollo de una nueva forma de energía.\nEs un proyecto de gran complejidad ideado en 1986 entre la Unión Soviética y Estados Unidos, para demostrar la factibilidad científica y tecnológica de la fusión nuclear, costará 24 000 millones de euros aproximadamente, convirtiéndolo en el quinto proyecto más costoso de la historia, después del Programa Apolo, de la Estación Espacial Internacional, del Proyecto Manhattan y del desarrollo del sistema GPS.​\n«ITER», además, significa «el camino» en latín, y este doble sentido refleja el rol del ITER en el perfeccionamiento de la fusión nuclear como una fuente de energía para usos pacíficos e innovadores."
+  },
+  "commons": {
+    "file": "ITER site 2018 aerial view (41809720041).jpg",
+    "author": "Oak Ridge National Laboratory",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:ITER_site_2018_aerial_view_(41809720041).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/ITER_site_2018_aerial_view_%2841809720041%29.jpg/960px-ITER_site_2018_aerial_view_%2841809720041%29.jpg",
+    "allowed": true
+  }
+}

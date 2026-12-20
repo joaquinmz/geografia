@@ -1,0 +1,63 @@
+{
+  "qid": "Q151005",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q151005",
+    "labels": {
+      "es": "Batalla de Leipzig",
+      "en": "Battle of Leipzig"
+    },
+    "descriptions": {
+      "es": "Batalla de las guerras napoleónicas",
+      "en": "major battle during the War of the Sixth Coalition against Napoleon (1813)"
+    },
+    "coords": [
+      51.312222222222225,
+      12.413333333333334
+    ],
+    "dates": {
+      "start": {
+        "y": 1813,
+        "m": 10,
+        "d": 16,
+        "precision": 11
+      },
+      "end": {
+        "y": 1813,
+        "m": 10,
+        "d": 19,
+        "precision": 11
+      },
+      "point": null
+    },
+    "image": "Battle of Leipzig MKL Bd. 10 1890 (128443424).jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q153015",
+      "Q183"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Leipzig",
+      "enwiki": "Battle of Leipzig",
+      "count": 63
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Leipzig",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Leipzig",
+    "rev": 174653140,
+    "extract": "La batalla de Leipzig (16 al 19 de octubre de 1813),​ también llamada batalla de las Naciones,​ fue el mayor enfrentamiento armado de todas las guerras napoleónicas y la batalla más importante perdida por Napoleón Bonaparte."
+  },
+  "commons": {
+    "file": "Battle of Leipzig MKL Bd. 10 1890 (128443424).jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Leipzig_MKL_Bd._10_1890_(128443424).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Battle_of_Leipzig_MKL_Bd._10_1890_%28128443424%29.jpg/960px-Battle_of_Leipzig_MKL_Bd._10_1890_%28128443424%29.jpg",
+    "allowed": true
+  }
+}

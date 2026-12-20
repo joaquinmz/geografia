@@ -1,0 +1,58 @@
+{
+  "qid": "Q99200",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q99200",
+    "labels": {
+      "es": "puente de Coalbrookdale",
+      "en": "The Iron Bridge"
+    },
+    "descriptions": {
+      "es": null,
+      "en": "bridge that crosses the River Severn in Shropshire, England"
+    },
+    "coords": [
+      52.627361111111114,
+      -2.4854444444444446
+    ],
+    "dates": {
+      "start": {
+        "y": 1779,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Ironbridge 2014.jpg",
+    "instanceOf": [
+      "Q14276458",
+      "Q537127"
+    ],
+    "countries": [
+      "Q145"
+    ],
+    "sitelinks": {
+      "eswiki": "Iron Bridge",
+      "enwiki": "The Iron Bridge",
+      "count": 32
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Iron Bridge",
+    "url": "https://es.wikipedia.org/wiki/Iron_Bridge",
+    "rev": 174927699,
+    "extract": "El Iron Bridge o puente de Hierro (del inglés: Iron Bridge) es un puente de hierro inglés que cruza el río Severn  a la altura de la garganta de Ironbridge, cerca de Coalbrookdale, en Shropshire. Se hizo famoso durante la Revolución industrial al convertirse en el primer puente en arco fabricado utilizando hierro fundido, que anteriormente era demasiado costoso como para usarlo en grandes estructuras. Sin embargo, un nuevo alto horno cercano permitió disminuir el costo y alentó a los arquitectos e ingenieros locales a solucionar el antiguo problema que representaba cruzar el río. El puente no se llama Coalbrookdale como aparece en algunos sitios, sino \"Iron Bridge\", por eso el pueblo en el que está localizado cambió su nombre a Ironbridge. El nombre de Coalbrookdale aparece escrito en el arco pero solo indica que el puente fue fundido allí, a un kilómetro de distancia."
+  },
+  "commons": {
+    "file": "Ironbridge 2014.jpg",
+    "author": "Colin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ironbridge_2014.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ironbridge_2014.jpg/960px-Ironbridge_2014.jpg",
+    "allowed": true
+  }
+}

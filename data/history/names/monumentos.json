@@ -140,11 +140,6 @@
   "type": "templo"
  },
  {
-  "name": "Castillo de Neuschwanstein",
-  "rank": 2,
-  "type": "castillo"
- },
- {
   "name": "Mezquita-catedral de Córdoba",
   "rank": 2,
   "type": "mezquita"
@@ -163,11 +158,6 @@
   "name": "Moái",
   "rank": 2,
   "type": "estatua"
- },
- {
-  "name": "Templo de Borobudur",
-  "rank": 2,
-  "type": "templo"
  },
  {
   "name": "Teotihuacán",
@@ -215,11 +205,6 @@
   "type": "iglesia"
  },
  {
-  "name": "Hagia Sophia de Kiev",
-  "rank": 3,
-  "type": "iglesia"
- },
- {
   "name": "Castillo de Malbork",
   "rank": 2,
   "type": "castillo"
@@ -230,29 +215,9 @@
   "type": "castillo"
  },
  {
-  "name": "Plaza del Mercado de Cracovia",
-  "rank": 3,
-  "type": "monumento"
- },
- {
-  "name": "Casco antiguo de Varsovia",
-  "rank": 2,
-  "type": "monumento"
- },
- {
   "name": "Catedral de Vilna",
   "rank": 3,
   "type": "iglesia"
- },
- {
-  "name": "Casco antiguo de Riga",
-  "rank": 3,
-  "type": "monumento"
- },
- {
-  "name": "Casco antiguo de Tallin",
-  "rank": 3,
-  "type": "monumento"
  },
  {
   "name": "Castillo de Praga",
@@ -300,11 +265,6 @@
   "type": "ruinas"
  },
  {
-  "name": "Gran Mezquita de La Meca",
-  "rank": 2,
-  "type": "mezquita"
- },
- {
   "name": "Cúpula de la Roca",
   "rank": 2,
   "type": "mezquita"
@@ -325,11 +285,6 @@
   "type": "mezquita"
  },
  {
-  "name": "Iglesias excavadas en la roca de Lalibela",
-  "rank": 2,
-  "type": "iglesia"
- },
- {
   "name": "Templo del Cielo",
   "rank": 3,
   "type": "templo"
@@ -348,5 +303,55 @@
   "name": "Tikal",
   "rank": 2,
   "type": "piramide"
+ },
+ {
+  "name": "Castillo de Neuschwanstein",
+  "rank": 2,
+  "type": "castillo"
+ },
+ {
+  "name": "Borobudur",
+  "rank": 2,
+  "type": "templo"
+ },
+ {
+  "name": "Catedral de Santa Sofía de Kiev",
+  "rank": 3,
+  "type": "iglesia"
+ },
+ {
+  "name": "Main Square, Kraków",
+  "rank": 3,
+  "type": "monumento",
+  "lang": "en"
+ },
+ {
+  "name": "Centro histórico de Varsovia",
+  "rank": 2,
+  "type": "monumento"
+ },
+ {
+  "name": "Historic Centre of Riga",
+  "rank": 3,
+  "type": "monumento",
+  "lang": "en"
+ },
+ {
+  "name": "Tallinn Old Town",
+  "rank": 3,
+  "type": "monumento",
+  "lang": "en"
+ },
+ {
+  "name": "Masjid al-Haram",
+  "rank": 2,
+  "type": "mezquita",
+  "lang": "en"
+ },
+ {
+  "name": "Rock-Hewn Churches, Lalibela",
+  "rank": 2,
+  "type": "iglesia",
+  "lang": "en"
  }
 ]

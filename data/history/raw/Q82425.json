@@ -1,0 +1,64 @@
+{
+  "qid": "Q82425",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q82425",
+    "labels": {
+      "es": "Puerta de Brandeburgo",
+      "en": "Brandenburg Gate"
+    },
+    "descriptions": {
+      "es": "puerta triunfal clásica en Berlín",
+      "en": "triumphal arch in Berlin, Germany"
+    },
+    "coords": [
+      52.516272222222,
+      13.377722222222
+    ],
+    "dates": {
+      "start": {
+        "y": 1791,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Brandenburger Tor morgens.jpg",
+    "instanceOf": [
+      "Q143912",
+      "Q2319498",
+      "Q757292",
+      "Q1128637",
+      "Q82117"
+    ],
+    "countries": [
+      "Q183",
+      "Q16957",
+      "Q1206012",
+      "Q27306"
+    ],
+    "sitelinks": {
+      "eswiki": "Puerta de Brandeburgo",
+      "enwiki": "Brandenburg Gate",
+      "count": 84
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Puerta de Brandeburgo",
+    "url": "https://es.wikipedia.org/wiki/Puerta_de_Brandeburgo",
+    "rev": 173678667,
+    "extract": "La Puerta de Brandeburgo (en alemán: Brandenburger Tor; pronunciado /ˈbʁandn̩ˌbʊʁɡɐ ˈtoːɐ̯/ ()) es un monumento neoclásico del siglo xviii situado en Berlín, construido por orden del rey de Prusia, Federico Guillermo II, después de reprimir la revuelta popular holandesa y restaurar el poder orangista en los Países Bajos.​ Es uno de los monumentos más conocidos de Alemania, y fue construida en la ubicación de la antigua puerta de la ciudad en la que comenzaba la carretera que conducía de Berlín a la Ciudad de Brandeburgo (en alemán: Brandenburg an der Havel), que era la capital del Margraviato de Brandeburgo.\nEstá situada en la parte occidental del centro de Berlín, en Mitte, en la intersección de Unter den Linden y Ebertstraße, al oeste de la plaza de París. Una manzana al norte está el edificio del Reichstag, que alberga el Parlamento alemán (Bundestag). La puerta constituye la entrada monumental a Unter den Linden, un bulevar con tilos que conduce directamente al Palacio Real de los monarcas prusianos.\nA lo largo de toda su historia, en la Puerta de Brandeburgo se han producido importantes eventos históricos y en la actualidad es considerada un símbolo no solo de la tumultuosa historia de Alemania y de Europa, sino también de la paz y de la integración europea.​"
+  },
+  "commons": {
+    "file": "Brandenburger Tor morgens.jpg",
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brandenburger_Tor_morgens.jpg/960px-Brandenburger_Tor_morgens.jpg",
+    "allowed": true
+  }
+}

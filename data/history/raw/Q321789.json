@@ -1,0 +1,58 @@
+{
+  "qid": "Q321789",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q321789",
+    "labels": {
+      "es": "Torre Einstein",
+      "en": "Einstein Tower"
+    },
+    "descriptions": {
+      "es": "observatorio astrofísico",
+      "en": "astrophysical observatory in Potsdam, Germany"
+    },
+    "coords": [
+      52.37888888888889,
+      13.063611111111111
+    ],
+    "dates": {
+      "start": {
+        "y": 1919,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Potsdam Telegrafenberg asv2023-09 img4.jpg",
+    "instanceOf": [
+      "Q12518",
+      "Q1254933"
+    ],
+    "countries": [
+      "Q183"
+    ],
+    "sitelinks": {
+      "eswiki": "Torre Einstein",
+      "enwiki": "Einstein Tower",
+      "count": 30
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Torre Einstein",
+    "url": "https://es.wikipedia.org/wiki/Torre_Einstein",
+    "rev": 174570160,
+    "extract": "La Torre Einstein es un observatorio astrofísico situado en el Parque de las Ciencias de Albert Einstein, en la ciudad alemana de Potsdam, diseñado por el arquitecto Erich Mendelsohn.​​\nFue construida para el astrónomo Erwin Finlay-Freundlich con el fin de albergar experimentos y observaciones que pudieran validar la Teoría de la relatividad de Albert Einstein. La construcción fue concebida inicialmente en 1917, construida entre 1920 y 1921, e inaugurada en 1924. Todavía hoy sigue abierta, como parte del Instituto de Astrofísica de Potsdam.​\nEsta obra fue una de las principales de Mendelsohn, completada cuando un joven Richard Neutra trabajaba en su equipo. La torre es también el edificio más característico de la arquitectura expresionista.\nEl exterior fue originalmente diseñado en hormigón. Sin embargo, debido a dificultades constructivas, la mayoría del edificio fue finalmente construido con ladrillo, y recubierto con estuco. Justo en 1999 fue completamente renovado, para la celebración de su 75.º aniversario, con el fin de corregir los problemas generados por el paso del tiempo.\nSupuestamente, Einstein fue guiado por Mendelsohn en una visita guiada por el edificio, ya que el arquitecto quería conocer el punto de vista y la aprobación del físico. Einstein no emitió opinión alguna acerca del edificio hasta horas después, cuando durante una reunión con el equipo de obra, murmuró: \"Organic\". ​ ​"
+  },
+  "commons": {
+    "file": "Potsdam Telegrafenberg asv2023-09 img4.jpg",
+    "author": "A.Savin",
+    "license": "FAL",
+    "licenseUrl": "http://artlibre.org/licence/lal/en",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Potsdam_Telegrafenberg_asv2023-09_img4.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Potsdam_Telegrafenberg_asv2023-09_img4.jpg/960px-Potsdam_Telegrafenberg_asv2023-09_img4.jpg",
+    "allowed": true
+  }
+}

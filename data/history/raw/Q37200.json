@@ -1,0 +1,61 @@
+{
+  "qid": "Q37200",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q37200",
+    "labels": {
+      "es": "Gran pirámide de Giza",
+      "en": "Great Pyramid of Giza"
+    },
+    "descriptions": {
+      "es": "construcción de bloques de piedra del Antiguo Egipto y parte de las siete maravillas del mundo antiguo",
+      "en": "oldest and largest of the three pyramids in the Giza Necropolis; one of the seven ancient wonders of the world"
+    },
+    "coords": [
+      29.97915,
+      31.13422
+    ],
+    "dates": {
+      "start": {
+        "y": -2560,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Great Pyramid of Giza - Pyramid of Khufu.jpg",
+    "instanceOf": [
+      "Q4363262",
+      "Q839954",
+      "Q66108498",
+      "Q175582",
+      "Q381885"
+    ],
+    "countries": [
+      "Q79"
+    ],
+    "sitelinks": {
+      "eswiki": "Gran Pirámide de Guiza",
+      "enwiki": "Great Pyramid of Giza",
+      "count": 123
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Gran Pirámide de Guiza",
+    "url": "https://es.wikipedia.org/wiki/Gran_Pir%C3%A1mide_de_Guiza",
+    "rev": 176607915,
+    "extract": "La Gran Pirámide de Guiza (también conocida como pirámide de Keops o de Jufu) es, además de la mayor de las pirámides de Egipto, la más antigua de las siete maravillas del mundo antiguo y la única que todavía perdura. Fue ordenada a construir por el faraón Keops de la cuarta dinastía del Antiguo Egipto. Acerca del arquitecto de dicha obra, algunos estudiosos nombran a Hemiunu, pero no está comprobado.​\n\nLa fecha estimada de terminación de la construcción de la Gran Pirámide es alrededor de 2,600 a. C., siendo la primera y mayor de las tres grandes pirámides de la necrópolis de Guiza, situada en las afueras de El Cairo. Fue el edificio más alto de la Tierra durante 3800 años,​ hasta que en el siglo XIV fue superado por el chapitel de la catedral de Lincoln, en Inglaterra,​ y el edificio de piedra más alto del mundo hasta bien entrado el siglo XIX, siendo entonces superado por la aguja de la iglesia de San Nicolás, en Hamburgo.​"
+  },
+  "commons": {
+    "file": "Great Pyramid of Giza - Pyramid of Khufu.jpg",
+    "author": "Douwe C. van der Zee",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/960px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+    "allowed": true
+  }
+}

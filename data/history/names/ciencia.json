@@ -55,11 +55,6 @@
   "type": "observatorio"
  },
  {
-  "name": "Observatorio Ulugh Beg",
-  "rank": 3,
-  "type": "observatorio"
- },
- {
   "name": "Jantar Mantar (Jaipur)",
   "rank": 3,
   "type": "observatorio"
@@ -115,11 +110,6 @@
   "type": "laboratorio"
  },
  {
-  "name": "Centro Espacial Kennedy",
-  "rank": 1,
-  "type": "cohete"
- },
- {
   "name": "Cosmódromo de Baikonur",
   "rank": 1,
   "type": "cohete"
@@ -131,11 +121,6 @@
  },
  {
   "name": "Chicago Pile-1",
-  "rank": 2,
-  "type": "laboratorio"
- },
- {
-  "name": "Laboratorio de Menlo Park",
   "rank": 2,
   "type": "laboratorio"
  },
@@ -168,11 +153,6 @@
   "name": "Biblioteca de Alejandría",
   "rank": 2,
   "type": "universidad"
- },
- {
-  "name": "Observatorio de Maragheh",
-  "rank": 3,
-  "type": "observatorio"
  },
  {
   "name": "Instituto de Tecnología de Massachusetts",
@@ -248,5 +228,37 @@
   "name": "ITER",
   "rank": 3,
   "type": "laboratorio"
+ },
+ {
+  "name": "Observatorio de Ulugh Beg",
+  "rank": 3,
+  "type": "observatorio"
+ },
+ {
+  "name": "Centro espacial John F. Kennedy",
+  "rank": 1,
+  "type": "cohete"
+ },
+ {
+  "name": "Thomas Edison National Historical Park",
+  "rank": 2,
+  "type": "laboratorio",
+  "lang": "en"
+ },
+ {
+  "name": "Maragheh observatory",
+  "rank": 3,
+  "type": "observatorio",
+  "lang": "en"
+ },
+ {
+  "name": "Torre Einstein",
+  "rank": 3,
+  "type": "observatorio"
+ },
+ {
+  "name": "Observatorio Lowell",
+  "rank": 4,
+  "type": "observatorio"
  }
 ]

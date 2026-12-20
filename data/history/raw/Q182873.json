@@ -1,0 +1,57 @@
+{
+  "qid": "Q182873",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q182873",
+    "labels": {
+      "es": "Canal de Corinto",
+      "en": "Corinth Canal"
+    },
+    "descriptions": {
+      "es": "vía de agua artificial entre el mar Egeo y el golfo de Corinto",
+      "en": "canal in Peloponnese, Greece"
+    },
+    "coords": [
+      37.927031,
+      22.994623
+    ],
+    "dates": {
+      "start": {
+        "y": 1893,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Canal of korinth greece.jpg",
+    "instanceOf": [
+      "Q949819"
+    ],
+    "countries": [
+      "Q41"
+    ],
+    "sitelinks": {
+      "eswiki": "Canal de Corinto",
+      "enwiki": "Corinth Canal",
+      "count": 62
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Canal de Corinto",
+    "url": "https://es.wikipedia.org/wiki/Canal_de_Corinto",
+    "rev": 175076618,
+    "extract": "El canal de Corinto es una vía de agua artificial que une el golfo de Corinto con el mar Egeo por el istmo de Corinto, abriendo esta vía al transporte marítimo​ y separando el Peloponeso del resto de Grecia.​ Mide 6,3 km de largo​ y se construyó entre 1881 y 1893.​ Fue construido por el ingeniero húngaro István Türr (1825-1908).​ Bajo los proyectos de Ferdinand de Lesseps, que recogían el antiguo trazado de Nerón, Türr dirigió las obras del canal de Corinto desde 1881. El canal fue inaugurado el 9 de noviembre de 1893.​\nEl canal evita el rodeo de 400 km alrededor de la península del Peloponeso a los barcos pequeños, ya que solo tiene 21 m de ancho y 8 de profundidad.​ A pesar de estas limitaciones, cerca de 11000 barcos cruzan el canal cada año, en su mayoría pertenecientes a rutas turísticas.​"
+  },
+  "commons": {
+    "file": "Canal of korinth greece.jpg",
+    "author": "Vancouverquadra at en.wikipedia",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Canal_of_korinth_greece.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Canal_of_korinth_greece.jpg",
+    "allowed": true
+  }
+}

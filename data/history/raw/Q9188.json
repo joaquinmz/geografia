@@ -1,0 +1,58 @@
+{
+  "qid": "Q9188",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q9188",
+    "labels": {
+      "es": "Empire State Building",
+      "en": "Empire State Building"
+    },
+    "descriptions": {
+      "es": "rascacielos de la ciudad de Nueva York, Estados Unidos",
+      "en": "skyscraper located in Midtown Manhattan, New York City, USA"
+    },
+    "coords": [
+      40.748333333333335,
+      -73.98555555555555
+    ],
+    "dates": {
+      "start": {
+        "y": 1931,
+        "m": 5,
+        "d": 1,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Empire State Building (aerial view).jpg",
+    "instanceOf": [
+      "Q1021645",
+      "Q11303"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Empire State Building",
+      "enwiki": "Empire State Building",
+      "count": 119
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Empire State Building",
+    "url": "https://es.wikipedia.org/wiki/Empire_State_Building",
+    "rev": 176131201,
+    "extract": "El Empire State Building es un rascacielos situado en la intersección de la Quinta Avenida con la calle 34 Oeste, en la ciudad de Nueva York (Estados Unidos). Su nombre deriva del apodo del Estado de Nueva York. Fue el edificio más alto del mundo durante cuarenta años, desde su finalización en 1931 hasta 1971, año en que se completó la construcción de la torre norte del World Trade Center. Tras la destrucción del World Trade Center el 11 de septiembre de 2001, el Empire State Building se convirtió nuevamente en el edificio más alto de la ciudad de Nueva York y del Estado de Nueva York, hasta que fue otra vez sobrepasado por One World Trade Center el 30 de abril de 2012, quedando el Empire State en segundo lugar.​ Actualmente, el Empire State es de los rascacielos más emblemáticos e icónicos del mundo por su historia y su gran altura destacable en el siglo pasado. Incluyendo la antena, su altura es de 443 metros (1453,4 pies) convirtiéndolo en el tercer edificio más alto de la ciudad de Nueva York por detrás de One World Trade Center y Central Park Tower.​​\nLa arquitectura Art Déco, la altura y las plataformas de observación del edificio lo han convertido en una atracción popular. Alrededor de cuatro millones de turistas de todo el mundo visitan anualmente los observatorios de los pisos 86 y 102 del edificio; en 2019 se inauguró un observatorio interior adicional en el piso 80. El Empire State Building es un ícono cultural internacional: ha aparecido en más de 250 series de televisión y películas desde que se estrenó la película King Kong en 1933. El Empire State Building ha sido nombrado por la Sociedad Estadounidense de Ingenieros Civiles como una de las siete maravillas de la ingeniería civil del siglo XX.​ El edificio y su interior son catalogados como monumentos de la Comisión para la Preservación de Monumentos Históricos de Nueva York, y confirmado por la Junta de Estimación de la ciudad de Nueva York. Fue designado como un monumento Histórico Nacional en 1986. El edificio es propiedad y está gestionado por W&H Properties."
+  },
+  "commons": {
+    "file": "Empire State Building (aerial view).jpg",
+    "author": "Sam Valadi",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/10/Empire_State_Building_%28aerial_view%29.jpg",
+    "allowed": true
+  }
+}

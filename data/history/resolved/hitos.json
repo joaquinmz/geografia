@@ -1,0 +1,920 @@
+[
+  {
+    "name": "Casa de Ana Frank",
+    "rank": 1,
+    "type": "casa",
+    "candidates": [
+      {
+        "qid": "Q165366",
+        "label": "Casa de Ana Frank",
+        "description": "museo dedicado a Ana Frank, situado en Ámsterdam, Países Bajos"
+      }
+    ]
+  },
+  {
+    "name": "Campo de concentración de Auschwitz",
+    "rank": 1,
+    "type": "campo",
+    "candidates": [
+      {
+        "qid": "Q7341",
+        "label": "Campo de concentración de Auschwitz",
+        "description": "campo de concentración"
+      }
+    ]
+  },
+  {
+    "name": "Muro de Berlín",
+    "rank": 1,
+    "type": "muralla",
+    "candidates": [
+      {
+        "qid": "Q5086",
+        "label": "Muro de Berlín",
+        "description": "sección de la frontera interalemana"
+      },
+      {
+        "qid": "Q56550011",
+        "label": "Muro de Berlín",
+        "description": "fragmentos del Muro de Berlín en el parque de Berlín (Madrid)"
+      }
+    ]
+  },
+  {
+    "name": "Checkpoint Charlie",
+    "rank": 2,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q68689",
+        "label": "Checkpoint Charlie",
+        "description": "Paso fronterizo del Muro de Berlín"
+      },
+      {
+        "qid": "Q12305725",
+        "label": "Checkpoint Charlie",
+        "description": "1999 studio album by Johnny Madsen"
+      },
+      {
+        "qid": "Q10448670",
+        "label": "Checkpoint Charlie",
+        "description": "Swedish musical group"
+      },
+      {
+        "qid": "Q83719478",
+        "label": "Checkpoint Charlie",
+        "description": "German band"
+      },
+      {
+        "qid": "Q17762164",
+        "label": "Checkpoint Charlie Audio Productions",
+        "description": "Norwegian record label"
+      }
+    ]
+  },
+  {
+    "name": "Monumento a los judíos de Europa asesinados",
+    "rank": 2,
+    "type": "memorial",
+    "candidates": [
+      {
+        "qid": "Q160700",
+        "label": "Monumento a los judíos de Europa asesinados",
+        "description": "Memorial in Berlin for the Jews murdered under the National Socialist regime"
+      }
+    ]
+  },
+  {
+    "name": "Topografía del Terror",
+    "rank": 3,
+    "type": "museo",
+    "candidates": [
+      {
+        "qid": "Q819081",
+        "label": "Topografía del terror",
+        "description": "Es un museo en Berlín, Alemania."
+      }
+    ]
+  },
+  {
+    "name": "Gueto de Varsovia",
+    "rank": 2,
+    "type": "memorial",
+    "candidates": [
+      {
+        "qid": "Q154607",
+        "label": "Gueto de Varsovia",
+        "description": "gueto judío en Varsovia durante la ocupación nazi en Polonia"
+      }
+    ]
+  },
+  {
+    "name": "Astillero de Gdansk",
+    "rank": 2,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q1736541",
+        "label": "Astillero de Gdańsk",
+        "description": "Astillero polaco"
+      }
+    ]
+  },
+  {
+    "name": "Cadena Báltica",
+    "rank": 3,
+    "type": "memorial",
+    "candidates": [
+      {
+        "qid": "Q389646",
+        "label": "Cadena Báltica",
+        "description": "manifestación independentista, a través de una cadena humana, de Estonia, Lituania y Letonia"
+      }
+    ]
+  },
+  {
+    "name": "Colina de las Cruces",
+    "rank": 3,
+    "type": "memorial",
+    "candidates": [
+      {
+        "qid": "Q223726",
+        "label": "Colina de las Cruces",
+        "description": "pilgrimage site in northern Lithuania"
+      }
+    ]
+  },
+  {
+    "name": "Monumento de la Paz de Hiroshima",
+    "rank": 1,
+    "type": "memorial",
+    "candidates": [
+      {
+        "qid": "Q231140",
+        "label": "Monumento de la Paz de Hiroshima",
+        "description": "monumento Conmemorativo tras la devastación nuclear"
+      }
+    ]
+  },
+  {
+    "name": "Yad Vashem",
+    "rank": 2,
+    "type": "memorial",
+    "candidates": [
+      {
+        "qid": "Q156591",
+        "label": "Yad Vashem",
+        "description": "institución oficial israelí en memoria de las víctimas del Holocausto"
+      },
+      {
+        "qid": "Q59522549",
+        "label": "Central Database of Shoah Victims' Names",
+        "description": "La base central de datos de nombres de cíctimas de la Shoá"
+      },
+      {
+        "qid": "Q112197",
+        "label": "Justos entre las Naciones",
+        "description": "persona no judía que cumple los Siete Preceptos de las Naciones"
+      },
+      {
+        "qid": "Q28824119",
+        "label": "The Yad Vashem Encyclopedia of the Ghettos During the Holocaust",
+        "description": "Holocaust ghettos encyclopedia by Yad Vashem"
+      },
+      {
+        "qid": "Q132795970",
+        "label": "Yad Vashem",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Isla Robben",
+    "rank": 2,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q192493",
+        "label": "Isla Robben",
+        "description": "island in Table Bay, South Africa"
+      }
+    ]
+  },
+  {
+    "name": "Independence Hall",
+    "rank": 2,
+    "type": "palacio",
+    "candidates": [
+      {
+        "qid": "Q390028",
+        "label": "Independence Hall",
+        "description": "edificio histórico ubicado en Filadelfia, Pensilvania, Estados Unidos de América"
+      },
+      {
+        "qid": "Q2620299",
+        "label": "Salón de la Independencia (Israel)",
+        "description": "building in Tel Aviv, Israel"
+      },
+      {
+        "qid": "Q7210801",
+        "label": "Independence Hall",
+        "description": "museum within Independence Hall, Tel Aviv"
+      },
+      {
+        "qid": "Q4641464",
+        "label": "Calle 5 (Metro de Filadelfia)",
+        "description": "subway station in Philadelphia, Pennsylvania"
+      },
+      {
+        "qid": "Q77009554",
+        "label": "Independence Hall",
+        "description": "print in the National Gallery of Art (NGA 170294)"
+      }
+    ]
+  },
+  {
+    "name": "Bastilla",
+    "rank": 2,
+    "type": "castillo",
+    "candidates": [
+      {
+        "qid": "Q4868295",
+        "label": "Bastilla",
+        "description": "género de insectos"
+      },
+      {
+        "qid": "Q1865480",
+        "label": "Bastilla",
+        "description": "Prisión de París hasta la Revolución Francesa"
+      },
+      {
+        "qid": "Q545992",
+        "label": "Bastilla",
+        "description": "fortress overlooking Grenoble, France"
+      },
+      {
+        "qid": "Q4868332",
+        "label": "Bastilla proxima",
+        "description": "especie de insecto"
+      },
+      {
+        "qid": "Q49058860",
+        "label": "Bastilla praetermissa",
+        "description": "species of moth"
+      }
+    ]
+  },
+  {
+    "name": "Plaza de Tiananmén",
+    "rank": 2,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q164055",
+        "label": "Plaza de Tian'anmen",
+        "description": "espacio público ubicado en la ciudad de Pekín, República Popular China"
+      }
+    ]
+  },
+  {
+    "name": "Plaza Roja",
+    "rank": 2,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q41116",
+        "label": "Plaza Roja",
+        "description": "lugar ilustre de la ciudad de Moscú, Rusia"
+      },
+      {
+        "qid": "Q63986433",
+        "label": "plaza de la Constitución",
+        "description": "plaza en el distrito de Puente de Vallecas (Madrid)"
+      },
+      {
+        "qid": "Q16283401",
+        "label": "Plaza Roja",
+        "description": "página de desambiguación de Wikimedia"
+      }
+    ]
+  },
+  {
+    "name": "Palacio de Cecilienhof",
+    "rank": 3,
+    "type": "palacio",
+    "candidates": [
+      {
+        "qid": "Q321783",
+        "label": "Palacio Cecilienhof",
+        "description": "historic Prussian palace and museum in Potsdam, Germany"
+      }
+    ]
+  },
+  {
+    "name": "Palacio de Livadia",
+    "rank": 3,
+    "type": "palacio",
+    "candidates": [
+      {
+        "qid": "Q1055311",
+        "label": "Palacio de Livadia",
+        "description": "residencia de verano de la familia imperial rusa"
+      }
+    ]
+  },
+  {
+    "name": "Monumento a Lincoln",
+    "rank": 3,
+    "type": "memorial",
+    "candidates": [
+      {
+        "qid": "Q213559",
+        "label": "Monumento a Lincoln",
+        "description": "monumento nacional de los Estados Unidos"
+      }
+    ]
+  },
+  {
+    "name": "Casa Blanca",
+    "rank": 2,
+    "type": "palacio",
+    "candidates": [
+      {
+        "qid": "Q35525",
+        "label": "Casa Blanca",
+        "description": "residencia oficial y principal centro de trabajo del presidente de los Estados Unidos"
+      },
+      {
+        "qid": "Q5047792",
+        "label": "Casa Blanca",
+        "description": "lugar designado por el censo del condado de  en el estado de Arizona, Estados Unidos de América"
+      },
+      {
+        "qid": "Q1046658",
+        "label": "Casa Blanca",
+        "description": "Poblado del departamento de Paysandú, Uruguay"
+      },
+      {
+        "qid": "Q20236143",
+        "label": "Casa Blanca",
+        "description": "localidad del municipio de Maravatío, Michoacán, México"
+      },
+      {
+        "qid": "Q20229172",
+        "label": "Casa Blanca",
+        "description": "localidad del municipio de Tilapa, Puebla, México"
+      }
+    ]
+  },
+  {
+    "name": "Dealey Plaza",
+    "rank": 3,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q1181004",
+        "label": "Plaza Dealey",
+        "description": "plaza de Dallas, Estados Unidos, lugar del asesinato de JFK"
+      },
+      {
+        "qid": "Q61088541",
+        "label": "Dealey Plaza",
+        "description": ""
+      },
+      {
+        "qid": "Q134282375",
+        "label": "Dealey Plaza",
+        "description": "2014 novel by John Russo"
+      },
+      {
+        "qid": "Q124064700",
+        "label": "Dealey Plaza Paintball",
+        "description": "videojuego de 2017"
+      }
+    ]
+  },
+  {
+    "name": "Raj Ghat",
+    "rank": 3,
+    "type": "memorial",
+    "candidates": [
+      {
+        "qid": "Q1210083",
+        "label": "Raj Ghat",
+        "description": "memorial dedicated to Mahatma Gandhi in Delhi, India"
+      },
+      {
+        "qid": "Q7285290",
+        "label": "Raj Ghatak",
+        "description": "actor británico"
+      },
+      {
+        "qid": "Q26807924",
+        "label": "Rāj Ghāt",
+        "description": ""
+      },
+      {
+        "qid": "Q69982291",
+        "label": "Raj Ghat Branch Post Office",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Isla de Elba",
+    "rank": 3,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q45328",
+        "label": "Isla de Elba",
+        "description": "Mediterranean island in Tuscany, Italy"
+      }
+    ]
+  },
+  {
+    "name": "Longwood House",
+    "rank": 3,
+    "type": "casa",
+    "candidates": [
+      {
+        "qid": "Q578060",
+        "label": "Longwood House",
+        "description": "residence of Napoleon Bonaparte on Saint Helena"
+      },
+      {
+        "qid": "Q15242824",
+        "label": "Longwood House",
+        "description": "historic home located at Farmville, Virginia, United States"
+      },
+      {
+        "qid": "Q99598179",
+        "label": "Longwood House",
+        "description": "English country estate in Hampshire"
+      },
+      {
+        "qid": "Q133968528",
+        "label": "Longwood House",
+        "description": "historic house in Greenwood, Florida, United States"
+      },
+      {
+        "qid": "Q26634943",
+        "label": "Longwood House",
+        "description": "house in Nayland-with-Wissington, Babergh, Suffolk, England, UK"
+      }
+    ]
+  },
+  {
+    "name": "Campo de concentración de Dachau",
+    "rank": 2,
+    "type": "campo",
+    "candidates": [
+      {
+        "qid": "Q151198",
+        "label": "Campo de concentración de Dachau",
+        "description": "campo de concentración nazi en Múnich"
+      }
+    ]
+  },
+  {
+    "name": "Campo de exterminio de Treblinka",
+    "rank": 3,
+    "type": "campo",
+    "candidates": [
+      {
+        "qid": "Q152010",
+        "label": "Campo de exterminio de Treblinka",
+        "description": "Campo de exterminio nazi"
+      }
+    ]
+  },
+  {
+    "name": "Valle de los Caídos",
+    "rank": 3,
+    "type": "memorial",
+    "candidates": [
+      {
+        "qid": "Q940833",
+        "label": "complejo monumental del Valle de Cuelgamuros",
+        "description": "conjunto arquitectónico monumental español"
+      },
+      {
+        "qid": "Q56006059",
+        "label": "Basílica Pontificia de la Santa Cruz",
+        "description": "iglesia basílica en el municipio de San Lorenzo de El Escorial"
+      },
+      {
+        "qid": "Q110021468",
+        "label": "Valle de los Caídos 271/2009 MADR",
+        "description": "fosa de la Guerra Civil Española recogida en el mapa de fosas"
+      },
+      {
+        "qid": "Q141730588",
+        "label": "Valle de los Caídos: ni presos políticos, ni trabajos forzados",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "name": "Palacio de la Moncloa",
+    "rank": 4,
+    "type": "palacio",
+    "candidates": [
+      {
+        "qid": "Q1367970",
+        "label": "Palacio de la Moncloa",
+        "description": "sede de la Presidencia del Gobierno de España y residencia del jefe del Gobierno español"
+      },
+      {
+        "qid": "Q22947415",
+        "label": "antiguo palacio de la Moncloa",
+        "description": "antiguo edificio de Madrid, destruido durante la guerra civil y sustituido por el actual Palacio de la Moncloa"
+      }
+    ]
+  },
+  {
+    "name": "Ellis Island",
+    "rank": 3,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q202175",
+        "label": "Isla Ellis",
+        "description": "isla en el puerto de Nueva York en los Estados Unidos de América"
+      },
+      {
+        "qid": "Q11612443",
+        "label": "Ellis Island",
+        "description": "película de 1938 dirigida por Alfred L. Werker"
+      },
+      {
+        "qid": "Q60827320",
+        "label": "Ellis Island",
+        "description": "song"
+      },
+      {
+        "qid": "Q5365907",
+        "label": "Ellis Island",
+        "description": "serie de televisión"
+      },
+      {
+        "qid": "Q5365906",
+        "label": "Ellis Island",
+        "description": "island in Queensland, Australia"
+      }
+    ]
+  },
+  {
+    "name": "Chernóbil",
+    "rank": 2,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q129677",
+        "label": "Chernóbil",
+        "description": "ciudad de Ucrania"
+      },
+      {
+        "qid": "Q65154504",
+        "label": "Chernóbil",
+        "description": "película de 2021 dirigida por Danila Kozlovski"
+      },
+      {
+        "qid": "Q5765821",
+        "label": "Chernóbil, la noche del fin del mundo",
+        "description": "documental de 2008 dirigido por Iker Jiménez"
+      },
+      {
+        "qid": "Q486",
+        "label": "accidente de Chernóbil",
+        "description": "accidente nuclear en la Central Nuclear de Chernóbil en Ucrania en 1986"
+      },
+      {
+        "qid": "Q3503794",
+        "label": "chernobilita",
+        "description": "technogenic mineral"
+      }
+    ]
+  },
+  {
+    "name": "Palacio de Topkapı",
+    "rank": 2,
+    "type": "palacio",
+    "candidates": [
+      {
+        "qid": "Q170495",
+        "label": "palacio de Topkapı",
+        "description": "palacio de la Puerta de los Cañones"
+      }
+    ]
+  },
+  {
+    "name": "Pompeya",
+    "rank": 1,
+    "type": "ruinas",
+    "candidates": [
+      {
+        "qid": "Q43332",
+        "label": "Pompeya",
+        "description": "ciudad de la Antigua Roma dentro de la Italia romana"
+      },
+      {
+        "qid": "Q36471",
+        "label": "Pompeya",
+        "description": "municipio italiano"
+      },
+      {
+        "qid": "Q17485207",
+        "label": "Pompeya",
+        "description": "Banda de rock rusa"
+      },
+      {
+        "qid": "Q61257390",
+        "label": "Pompeya",
+        "description": ""
+      },
+      {
+        "qid": "Q234825",
+        "label": "Pompeya",
+        "description": "esposa de Julio César"
+      }
+    ]
+  },
+  {
+    "name": "Herculano",
+    "rank": 3,
+    "type": "ruinas",
+    "candidates": [
+      {
+        "qid": "Q21286007",
+        "label": "Herculano",
+        "description": "nombre masculino"
+      },
+      {
+        "qid": "Q37470796",
+        "label": "Herculano",
+        "description": "apellido"
+      },
+      {
+        "qid": "Q178813",
+        "label": "Herculano",
+        "description": "antigua ciudad romana, sepultada en la erupción del volcán Vesubio en el año 79 d. C"
+      },
+      {
+        "qid": "Q1410655",
+        "label": "Flavio Basso Herculano",
+        "description": "cónsul romano del siglo V, esposo de Honoria Augusta"
+      },
+      {
+        "qid": "Q19709389",
+        "label": "Herculano Passos",
+        "description": "político brasileño"
+      }
+    ]
+  },
+  {
+    "name": "Troya",
+    "rank": 2,
+    "type": "ruinas",
+    "candidates": [
+      {
+        "qid": "Q37453303",
+        "label": "Troya",
+        "description": "apellido"
+      },
+      {
+        "qid": "Q2122051",
+        "label": "Troya",
+        "description": "género de arañas"
+      },
+      {
+        "qid": "Q104052868",
+        "label": "Troya",
+        "description": "academic, member of the Accademia delle Scienze di Torino since 1783"
+      },
+      {
+        "qid": "Q22647",
+        "label": "Troya",
+        "description": "ciudad histórica y legendaria de Asia Menor; en ella se desarrolló la mítica guerra de Troya"
+      },
+      {
+        "qid": "Q186587",
+        "label": "Troya",
+        "description": "película de 2004 dirigida por Wolfgang Petersen"
+      }
+    ]
+  },
+  {
+    "name": "Cartago",
+    "rank": 2,
+    "type": "ruinas",
+    "candidates": [
+      {
+        "qid": "Q30617",
+        "label": "Cartago",
+        "description": "ciudad de Costa Rica"
+      },
+      {
+        "qid": "Q1024460",
+        "label": "Club Sport Cartaginés",
+        "description": "club de fútbol costarricense"
+      },
+      {
+        "qid": "Q502181",
+        "label": "Provincia de Cartago",
+        "description": "provincia de Costa Rica"
+      },
+      {
+        "qid": "Q6343",
+        "label": "Cartago",
+        "description": "antigua ciudad capital de la república homónima"
+      },
+      {
+        "qid": "Q2185499",
+        "label": "Cantón de Cartago",
+        "description": "cantón de Costa Rica"
+      }
+    ]
+  },
+  {
+    "name": "Masada",
+    "rank": 3,
+    "type": "ruinas",
+    "candidates": [
+      {
+        "qid": "Q186312",
+        "label": "Masada",
+        "description": "yacimiento arqueológico en Israel"
+      },
+      {
+        "qid": "Q10577910",
+        "label": "Masada",
+        "description": "álbum de Alpha Blondy"
+      },
+      {
+        "qid": "Q932475",
+        "label": "Masada",
+        "description": "grupo musical"
+      },
+      {
+        "qid": "Q2888546",
+        "label": "Masada",
+        "description": "kibutz ubicado en el norte de Israel"
+      },
+      {
+        "qid": "Q280209",
+        "label": "mas",
+        "description": "construcción rural tradicional de ciertas regiones de Provenza, Cataluña y Aragón"
+      }
+    ]
+  },
+  {
+    "name": "Oskar Schindler's Enamel Factory",
+    "rank": 3,
+    "type": "museo",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q286522",
+        "label": "Oskar Schindler's Enamel Factory",
+        "description": "architectural structure"
+      }
+    ]
+  },
+  {
+    "name": "House of the Wannsee Conference",
+    "rank": 3,
+    "type": "casa",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q28144141",
+        "label": "House of the Wannsee Conference",
+        "description": "museum in Berlin, Germany"
+      }
+    ]
+  },
+  {
+    "name": "Palace of Justice, Nuremberg",
+    "rank": 2,
+    "type": "palacio",
+    "lang": "en",
+    "candidates": []
+  },
+  {
+    "name": "Plaza de la Bastilla",
+    "rank": 2,
+    "type": "monumento",
+    "candidates": [
+      {
+        "qid": "Q778784",
+        "label": "Plaza de la Bastilla",
+        "description": "Plaza de París, Francia"
+      },
+      {
+        "qid": "Q27668217",
+        "label": "Plaza de la Bastilla",
+        "description": "cuadro de José María Sicilia"
+      }
+    ]
+  },
+  {
+    "name": "Herculaneum",
+    "rank": 3,
+    "type": "ruinas",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q178813",
+        "label": "Herculaneum",
+        "description": "Roman town destroyed by eruption of Mount Vesuvius"
+      },
+      {
+        "qid": "Q961668",
+        "label": "Herculaneum",
+        "description": "city in Jefferson County, Missouri, United States"
+      },
+      {
+        "qid": "Q64786987",
+        "label": "Herculaneum",
+        "description": "painting by Lambert Maria Wintersberger"
+      },
+      {
+        "qid": "Q24064957",
+        "label": "Herculaneum",
+        "description": "crater on Mars"
+      },
+      {
+        "qid": "Q1609583",
+        "label": "Herculaneum",
+        "description": "jazz band"
+      }
+    ]
+  },
+  {
+    "name": "Troy",
+    "rank": 2,
+    "type": "ruinas",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q1158289",
+        "label": "Troy",
+        "description": "male given name"
+      },
+      {
+        "qid": "Q1817686",
+        "label": "Troy University",
+        "description": "university in Alabama"
+      },
+      {
+        "qid": "Q990271",
+        "label": "Troy",
+        "description": "city in Oakland County, Michigan, United States"
+      },
+      {
+        "qid": "Q79862",
+        "label": "Troy",
+        "description": "city in Pike County, Alabama, United States"
+      },
+      {
+        "qid": "Q20727180",
+        "label": "Troy",
+        "description": "family name"
+      }
+    ]
+  },
+  {
+    "name": "Carthage",
+    "rank": 2,
+    "type": "ruinas",
+    "lang": "en",
+    "candidates": [
+      {
+        "qid": "Q976381",
+        "label": "Carthage",
+        "description": "city in and county seat of Panola County, Texas, United States"
+      },
+      {
+        "qid": "Q1993002",
+        "label": "Carthage",
+        "description": "town in Moore County, North Carolina, United States of America"
+      },
+      {
+        "qid": "Q6343",
+        "label": "Carthage",
+        "description": "historical city in Tunisia"
+      },
+      {
+        "qid": "Q107636921",
+        "label": "Carthage",
+        "description": "male given name"
+      },
+      {
+        "qid": "Q2940581",
+        "label": "Carthage",
+        "description": "1990 video game"
+      }
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "qid": "Q173077",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q173077",
+    "labels": {
+      "es": "Batalla de Poitiers",
+      "en": "Battle of Tours"
+    },
+    "descriptions": {
+      "es": "batalla que evitó la expansión del Islam por Europa",
+      "en": "battle fought in 732 by Merovingian Franks against the Umayyad Caliphate"
+    },
+    "coords": [
+      46.987611111111114,
+      0.5343888888888889
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": {
+        "y": 732,
+        "m": 10,
+        "d": 10,
+        "precision": 11
+      }
+    },
+    "image": "Steuben - Bataille de Poitiers.png",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Poitiers (732)",
+      "enwiki": "Battle of Tours",
+      "count": 65
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Poitiers (732)",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Poitiers_(732)",
+    "rev": 175731108,
+    "extract": "La batalla de Poitiers, antiguamente llamada batalla de Tours,​ tuvo lugar el 10 de octubre de 732 entre las fuerzas comandadas por el líder franco Carlos Martel y un ejército musulmán a las órdenes del valí (gobernador) de Al-Ándalus Abd ar-Rahman ibn Abd Allah al-Gafiqi, cerca de la ciudad de Tours, en la actual Francia. Durante la batalla, los francos (cristianos) derrotaron al ejército musulmán y al-Gafiqi resultó muerto.​ Esta batalla frenó la expansión musulmana hacia el norte desde la península ibérica y es considerada por muchos historiadores como un acontecimiento de gran importancia histórica, al haber impedido la invasión de Europa Central por parte de los musulmanes y preservado el cristianismo como la fe dominante durante un periodo en el que el islam estaba sometiendo gran parte de los territorios del Imperio romano de Oriente y había acabado por conquistar al Imperio persa sasánida, expansión que comenzó en el 632 tras la muerte de Mahoma.​​ Las fuentes de esta batalla son escasas, y ni siquiera se sabe con certeza el año de la batalla, puesto que las fuentes musulmanas de Al-Ándalus de la época la situaron en torno al 732, pero la Crónica de 754, cristiana y coetánea, sugirió que el combate se produjo a finales de 733 o 734, probablemente en octubre.​"
+  },
+  "commons": {
+    "file": "Steuben - Bataille de Poitiers.png",
+    "author": "Charles de Steuben",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Steuben_-_Bataille_de_Poitiers.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Steuben_-_Bataille_de_Poitiers.png/960px-Steuben_-_Bataille_de_Poitiers.png",
+    "allowed": true
+  }
+}

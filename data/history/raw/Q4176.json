@@ -1,0 +1,58 @@
+{
+  "qid": "Q4176",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q4176",
+    "labels": {
+      "es": "Catedral de Colonia",
+      "en": "Cologne Cathedral"
+    },
+    "descriptions": {
+      "es": "templo católico y monumento de Colonia (Alemania)",
+      "en": "Roman-Catholic cathedral in Cologne, Germany"
+    },
+    "coords": [
+      50.94138888888889,
+      6.958333333333333
+    ],
+    "dates": {
+      "start": {
+        "y": 1248,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Kölner Dom von Osten.jpg",
+    "instanceOf": [
+      "Q56242215",
+      "Q811979"
+    ],
+    "countries": [
+      "Q183"
+    ],
+    "sitelinks": {
+      "eswiki": "Catedral de Colonia",
+      "enwiki": "Cologne Cathedral",
+      "count": 84
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Catedral de Colonia",
+    "url": "https://es.wikipedia.org/wiki/Catedral_de_Colonia",
+    "rev": 176538333,
+    "extract": "La catedral de Colonia (en alemán: Kölner Dom, pronunciado /ˌkœlnɐ ˈdoːm/ (), nombrada oficialmente Hohe Domkirche Sankt Petrus) es un templo católico de estilo gótico, que empezó a construirse en 1248 y se terminó en 1880. Está situada en el centro de la ciudad alemana de Colonia, en el estado de Renania del Norte-Westfalia. Con sus 157 metros de altura, fue la estructura más alta del mundo hasta la culminación del Monumento a Washington en 1884, de 170 metros. Es quizás el monumento más visitado de Alemania.​​​ Es además la sede del arzobispo y de la administración del arzobispado de Colonia.\nFue declarada Patrimonio de la Humanidad por la Unesco en 1996.​"
+  },
+  "commons": {
+    "file": "Kölner Dom von Osten.jpg",
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/K%C3%B6lner_Dom_von_Osten.jpg/960px-K%C3%B6lner_Dom_von_Osten.jpg",
+    "allowed": true
+  }
+}

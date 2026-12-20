@@ -80,27 +80,7 @@
   "type": "ruinas"
  },
  {
-  "name": "Esfinge de Guiza",
-  "rank": 2,
-  "type": "estatua"
- },
- {
-  "name": "Casa de Monet en Giverny",
-  "rank": 3,
-  "type": "casa"
- },
- {
-  "name": "Casa Rembrandt",
-  "rank": 3,
-  "type": "casa"
- },
- {
   "name": "Casa natal de Mozart",
-  "rank": 3,
-  "type": "casa"
- },
- {
-  "name": "Casa de Shakespeare en Stratford",
   "rank": 3,
   "type": "casa"
  },
@@ -115,22 +95,12 @@
   "type": "monumento"
  },
  {
-  "name": "Casa Azul Frida Kahlo",
-  "rank": 3,
-  "type": "casa"
- },
- {
   "name": "Líneas de Nazca",
   "rank": 2,
   "type": "ruinas"
  },
  {
   "name": "Knossos",
-  "rank": 2,
-  "type": "ruinas"
- },
- {
-  "name": "Olimpia (Grecia)",
   "rank": 2,
   "type": "ruinas"
  },
@@ -156,17 +126,7 @@
   "type": "barco"
  },
  {
-  "name": "San Salvador (Bahamas)",
-  "rank": 3,
-  "type": "barco"
- },
- {
   "name": "Islas Galápagos",
-  "rank": 2,
-  "type": "barco"
- },
- {
-  "name": "Estación Polo Sur Amundsen-Scott",
   "rank": 2,
   "type": "barco"
  },
@@ -191,13 +151,56 @@
   "type": "museo"
  },
  {
-  "name": "Valle de Bamiyán",
-  "rank": 3,
-  "type": "estatua"
- },
- {
   "name": "Casa Batlló",
   "rank": 3,
   "type": "casa"
+ },
+ {
+  "name": "Gran Esfinge de Guiza",
+  "rank": 2,
+  "type": "estatua"
+ },
+ {
+  "name": "Fondation Claude Monet",
+  "rank": 3,
+  "type": "casa",
+  "lang": "en"
+ },
+ {
+  "name": "Museo Casa de Rembrandt",
+  "rank": 3,
+  "type": "casa"
+ },
+ {
+  "name": "Shakespeare's Birthplace",
+  "rank": 3,
+  "type": "casa",
+  "lang": "en"
+ },
+ {
+  "name": "Museo Frida Kahlo",
+  "rank": 3,
+  "type": "casa"
+ },
+ {
+  "name": "Antigua Olimpia",
+  "rank": 2,
+  "type": "ruinas"
+ },
+ {
+  "name": "Isla San Salvador",
+  "rank": 3,
+  "type": "barco"
+ },
+ {
+  "name": "Amundsen–Scott South Pole Station",
+  "rank": 2,
+  "type": "barco",
+  "lang": "en"
+ },
+ {
+  "name": "Budas de Bamiyán",
+  "rank": 3,
+  "type": "estatua"
  }
 ]

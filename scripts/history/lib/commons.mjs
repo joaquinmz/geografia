@@ -1,7 +1,7 @@
 import { getJson } from './http.mjs';
 
-// Solo licencias que permiten mostrar la foto con atribución.
-const ALLOWED = /^(CC0|Public domain|PD[ -]\S+|CC BY(-SA)?( [1-4]\.0)?)( .*)?$/i;
+// Solo licencias libres que permiten mostrar la foto con atribución (CC0, dominio público, CC BY/BY-SA, Arte Libre, GFDL).
+const ALLOWED = /^(CC0|Public domain|PD[ -]\S+|CC BY(-SA)?( [1-4]\.0)?|FAL|GFDL( [\d.]+)?|Attribution)( .*)?$/i;
 export const isAllowedLicense = (short) => ALLOWED.test((short ?? '').trim());
 
 const stripHtml = (s) => (s ?? '').replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();

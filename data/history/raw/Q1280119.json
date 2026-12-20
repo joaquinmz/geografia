@@ -1,0 +1,62 @@
+{
+  "qid": "Q1280119",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q1280119",
+    "labels": {
+      "es": "Batalla del Ebro",
+      "en": "Battle of the Ebro"
+    },
+    "descriptions": {
+      "es": "evento de la Guerra Civil Española (1938)",
+      "en": "major battle of the Spanish Civil War"
+    },
+    "coords": [
+      41.163888888889,
+      0.475
+    ],
+    "dates": {
+      "start": {
+        "y": 1938,
+        "m": 7,
+        "d": 25,
+        "precision": 11
+      },
+      "end": {
+        "y": 1938,
+        "m": 11,
+        "d": 16,
+        "precision": 11
+      },
+      "point": null
+    },
+    "image": "Битва на эбро.jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q29"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla del Ebro",
+      "enwiki": "Battle of the Ebro",
+      "count": 25
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla del Ebro",
+    "url": "https://es.wikipedia.org/wiki/Batalla_del_Ebro",
+    "rev": 176371513,
+    "extract": "La batalla del Ebro fue una batalla librada durante la guerra civil española. Fue la batalla en que más combatientes participaron, la más larga y una de las más sangrientas de toda la guerra. Tuvo lugar en el cauce bajo del valle del Ebro, entre la zona occidental de la provincia de Tarragona (Tierra Alta) y en la zona oriental de la provincia de Zaragoza (Mequinenza) y se desarrolló durante los meses de julio a noviembre de 1938.\nEsta batalla constituyó el enfrentamiento decisivo de la contienda, ya que en ella se decidió el final de la Guerra Civil, en un contexto europeo inmerso en la crisis de los Sudetes, que parecía a punto de estallar, y que, efectivamente, acabaría uniendo la guerra europea con la guerra de España. Aunque el ejército republicano logró obtener una importante victoria inicial, la victoria final fue para los sublevados. Un gran número de bajas humanas y materiales y cuatro meses y medio de lucha después, las tropas republicanas volvieron a cruzar el río Ebro. Tras una decisiva ofensiva sublevada, quedó sellado el destino de la Segunda República española.\nDurante la batalla se hicieron populares canciones como «El paso del Ebro» y «Si me quieres escribir», que posteriormente se han convertido en iconos de la cultura popular ligados a la batalla, y darían lugar posteriormente, a las más famosas canciones de la guerra civil española."
+  },
+  "commons": {
+    "file": "Битва на эбро.jpg",
+    "author": "Augusto ferrer dalmau",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%82%D0%B2%D0%B0_%D0%BD%D0%B0_%D1%8D%D0%B1%D1%80%D0%BE.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%D0%91%D0%B8%D1%82%D0%B2%D0%B0_%D0%BD%D0%B0_%D1%8D%D0%B1%D1%80%D0%BE.jpg/960px-%D0%91%D0%B8%D1%82%D0%B2%D0%B0_%D0%BD%D0%B0_%D1%8D%D0%B1%D1%80%D0%BE.jpg",
+    "allowed": true
+  }
+}

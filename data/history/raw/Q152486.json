@@ -1,0 +1,57 @@
+{
+  "qid": "Q152486",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q152486",
+    "labels": {
+      "es": "Batalla de Poltava",
+      "en": "Battle of Poltava"
+    },
+    "descriptions": {
+      "es": null,
+      "en": "decisive battle in the Great Northern War between Tsardom Russia and the Swedish Empire in 1709"
+    },
+    "coords": [
+      49.631388888888885,
+      34.55277777777778
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": {
+        "y": 1709,
+        "m": 6,
+        "d": 27,
+        "precision": 11
+      }
+    },
+    "image": "Marten's Poltava.jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q212"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Poltava",
+      "enwiki": "Battle of Poltava",
+      "count": 60
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Poltava",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Poltava",
+    "rev": 174719726,
+    "extract": "La batalla de Poltava se libró entre el ejército del zar Pedro I de Rusia y el del  rey Carlos XII de Suecia, el 8 de julio de 1709, y es una de las más famosas batallas de la Gran Guerra del Norte. Terminó con la victoria rusa, iniciando el fin del Imperio sueco como potencia en Europa."
+  },
+  "commons": {
+    "file": "Marten's Poltava.jpg",
+    "author": "Pierre-Denis Martin",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Marten%27s_Poltava.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Marten%27s_Poltava.jpg/960px-Marten%27s_Poltava.jpg",
+    "allowed": true
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "qid": "Q6373",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q6373",
+    "labels": {
+      "es": "Museo Británico",
+      "en": "British Museum"
+    },
+    "descriptions": {
+      "es": "museo con sede en Londres, Gran Bretaña",
+      "en": "national museum in London, United Kingdom"
+    },
+    "coords": [
+      51.519444444444446,
+      -0.12694444444444444
+    ],
+    "dates": {
+      "start": {
+        "y": 1753,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "British Museum from NE 2 (cropped).JPG",
+    "instanceOf": [
+      "Q17431399",
+      "Q3343298",
+      "Q207694",
+      "Q33506",
+      "Q708676"
+    ],
+    "countries": [
+      "Q145"
+    ],
+    "sitelinks": {
+      "eswiki": "Museo Británico",
+      "enwiki": "British Museum",
+      "count": 107
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Museo Británico",
+    "url": "https://es.wikipedia.org/wiki/Museo_Brit%C3%A1nico",
+    "rev": 173697892,
+    "extract": "El Museo Británico (en inglés, The British Museum) es un museo de la ciudad de Londres, Reino Unido, uno de los museos más importantes y visitados del mundo. Sus colecciones abarcan campos diversos del saber humano, como la historia, la arqueología, la etnografía y el arte.\nEl museo fue una de las primeras instituciones de este tipo en Europa, siendo el primer museo nacional en el mundo.​ Custodia más de ocho millones de objetos de todos los continentes, muchos de los cuales se encuentran almacenados para su estudio y restauración, o guardados por falta de espacio para exhibirlos. Cuenta con la mayor sala de lectura de la Biblioteca Británica, biblioteca que, aunque ahora tiene sede propia, hasta el año 1973 también formaba parte del museo, al igual que el Museo de Historia Natural de Londres, que cambió a sede propia en el año 1963.\nLa sección del Antiguo Egipto es la más importante del mundo después de la del Museo Egipcio de El Cairo. La entrada al museo y a muchos de los servicios que ofrece —como el de la sala de lectura— es libre y gratuita, a excepción de algunas exposiciones temporales."
+  },
+  "commons": {
+    "file": "British Museum from NE 2 (cropped).JPG",
+    "author": "Ham",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2_(cropped).JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/British_Museum_from_NE_2_%28cropped%29.JPG/960px-British_Museum_from_NE_2_%28cropped%29.JPG",
+    "allowed": true
+  }
+}

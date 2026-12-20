@@ -1,0 +1,61 @@
+{
+  "qid": "Q283196",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q283196",
+    "labels": {
+      "es": "Estación de Tokio",
+      "en": "Tokyo Station"
+    },
+    "descriptions": {
+      "es": "estación de ferrocarril en Chiyoda, Tokyo, Japón",
+      "en": "railway and metro station in Chiyoda, Tokyo, Japan. Central station of Tokyo"
+    },
+    "coords": [
+      35.680833333333,
+      139.76694444444
+    ],
+    "dates": {
+      "start": {
+        "y": 1914,
+        "m": 12,
+        "d": 20,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Tokyo-STA Marunouchi-Entrance 2023.jpg",
+    "instanceOf": [
+      "Q18543139",
+      "Q55491",
+      "Q11670533",
+      "Q55488",
+      "Q1147171"
+    ],
+    "countries": [
+      "Q17"
+    ],
+    "sitelinks": {
+      "eswiki": "Estación de Tokio",
+      "enwiki": "Tokyo Station",
+      "count": 38
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Estación de Tokio",
+    "url": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Tokio",
+    "rev": 166424910,
+    "extract": "La Estación de Tokio (東京駅, Tōkyō-eki?) es una estación ferroviaria localizada en el distrito comercial Marunouchi en Chiyoda, Tokio, Japón, cerca del Palacio Imperial y el distrito comercial de Ginza. \nEs la estación más concurrida en términos de números de trenes por día (sobre 3.000) y la quinta más concurrida en el este de Japón en términos de pasajeros.​ Es la terminal de la mayoría de las líneas del Shinkansen o tren bala que cubren el territorio japonés, y es conexión para muchas líneas locales y regionales de Japan Railways, además del punto de transbordo para la línea Marunouchi del Metro de Tokio y la línea de tren urbano Yamanote.\nEl edificio original fue inaugurado en 1914, aunque quedó gravemente afectado durante los bombardeos al final la Segunda Guerra Mundial (1945) y durante la posguerra fue reconstruida. En 1949 quedó integrada en la red de los Ferrocarriles Nacionales Japoneses (JNR), y desde la privatización de los ferrocarriles nipones en 1987 pertenece a red de la JR East."
+  },
+  "commons": {
+    "file": "Tokyo-STA Marunouchi-Entrance 2023.jpg",
+    "author": "MaedaAkihiko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Tokyo-STA_Marunouchi-Entrance_2023.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tokyo-STA_Marunouchi-Entrance_2023.jpg/960px-Tokyo-STA_Marunouchi-Entrance_2023.jpg",
+    "allowed": true
+  }
+}

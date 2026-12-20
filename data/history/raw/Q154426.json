@@ -1,0 +1,57 @@
+{
+  "qid": "Q154426",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q154426",
+    "labels": {
+      "es": "Batalla de Jena",
+      "en": "Battle of Jena–Auerstedt"
+    },
+    "descriptions": {
+      "es": "batalla decisiva de las Guerras Napoleónicas",
+      "en": "1806 pair of battles during the War of the Fourth Coalition"
+    },
+    "coords": [
+      50.95,
+      11.575
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": {
+        "y": 1806,
+        "m": 10,
+        "d": 14,
+        "precision": 11
+      }
+    },
+    "image": "Battle of Jena-Auerstedt - Map01.jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q183"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Jena",
+      "enwiki": "Battle of Jena–Auerstedt",
+      "count": 47
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Jena",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Jena",
+    "rev": 174386293,
+    "extract": "La batalla de Jena se libró el 14 de octubre de 1806 y enfrentó al ejército francés bajo el mando de Napoleón contra el segundo ejército prusiano comandado por Federico Guillermo III de Prusia. Esta batalla, junto a la batalla de Auerstädt, significó la derrota de Prusia y su salida de las guerras napoleónicas hasta 1813."
+  },
+  "commons": {
+    "file": "Battle of Jena-Auerstedt - Map01.jpg",
+    "author": "Autor desconocido",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Jena-Auerstedt_-_Map01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Battle_of_Jena-Auerstedt_-_Map01.jpg/960px-Battle_of_Jena-Auerstedt_-_Map01.jpg",
+    "allowed": true
+  }
+}
