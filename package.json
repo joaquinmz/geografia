@@ -13,6 +13,7 @@
     "history:fetch": "node scripts/history/fetch.mjs",
     "history:validate": "node scripts/history/validate.mjs",
     "history:build": "node scripts/history/build.mjs",
+    "history:bulk": "node scripts/history/bulk.mjs",
     "history:test": "node --test scripts/history/test/history.test.mjs"
   },
   "dependencies": {
