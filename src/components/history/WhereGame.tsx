@@ -20,7 +20,7 @@ interface WhereGameProps {
 export const WhereGame: React.FC<WhereGameProps> = ({ map, pool, onExit }) => {
   const pick = useCallback(() => {
     // Sobre todo lugares importantes y con fecha; sin repetir.
-    const good = pool.filter((p) => p.r <= 3);
+    const good = pool.filter((p) => p.r <= 2);
     const out: HistoryPoint[] = [];
     while (out.length < ROUNDS && out.length < good.length) {
       const p = good[Math.floor(Math.random() * good.length)];
