@@ -1,0 +1,61 @@
+{
+  "qid": "Q182147",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q182147",
+    "labels": {
+      "es": "Palacio de Invierno",
+      "en": "Winter Palace"
+    },
+    "descriptions": {
+      "es": "Palacio de Invierno en San Petersburgo",
+      "en": "former imperial palace in Saint Petersburg, Russia"
+    },
+    "coords": [
+      59.940277777778,
+      30.313888888889
+    ],
+    "dates": {
+      "start": {
+        "y": 1754,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Winter Palace Panorama 3.jpg",
+    "instanceOf": [
+      "Q751876",
+      "Q16560",
+      "Q24699794"
+    ],
+    "countries": [
+      "Q159",
+      "Q34266",
+      "Q15180"
+    ],
+    "sitelinks": {
+      "eswiki": "Palacio de Invierno",
+      "enwiki": "Winter Palace",
+      "count": 74
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Palacio de Invierno",
+    "url": "https://es.wikipedia.org/wiki/Palacio_de_Invierno",
+    "rev": 176354694,
+    "extract": "El Palacio de Invierno (en ruso: Зимний дворец, romanizado: Zimniy dvorets) es una gran edificación que se encuentra en San Petersburgo (Rusia), la cual fue entre 1732 y 1917 la residencia oficial de los zares. Actualmente es la sede del museo del Hermitage."
+  },
+  "commons": {
+    "file": "Winter Palace Panorama 3.jpg",
+    "author": "Florstein (Telegram:WikiPhoto.Space)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_Palace_Panorama_3.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Winter_Palace_Panorama_3.jpg/960px-Winter_Palace_Panorama_3.jpg",
+    "allowed": true
+  }
+}

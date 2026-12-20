@@ -1,0 +1,63 @@
+{
+  "qid": "Q533034",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q533034",
+    "labels": {
+      "es": "Batalla de Westerplatte",
+      "en": "Battle of Westerplatte"
+    },
+    "descriptions": {
+      "es": "batalla de la segunda guerra mundial",
+      "en": "first battle in the invasion of Poland, the beginning of the Second World War"
+    },
+    "coords": [
+      54.4075,
+      18.671388888889
+    ],
+    "dates": {
+      "start": {
+        "y": 1939,
+        "m": 9,
+        "d": 1,
+        "precision": 11
+      },
+      "end": {
+        "y": 1939,
+        "m": 9,
+        "d": 7,
+        "precision": 11
+      },
+      "point": null
+    },
+    "image": "Bundesarchiv Bild 183-2008-0513-500, Danzig, Westerplatte, Wald.jpg",
+    "instanceOf": [
+      "Q188055",
+      "Q178561"
+    ],
+    "countries": [
+      "Q36"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Westerplatte",
+      "enwiki": "Battle of Westerplatte",
+      "count": 36
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Westerplatte",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Westerplatte",
+    "rev": 170524102,
+    "extract": "La batalla de Westerplatte fue un ataque militar alemán ocurrido durante la Invasión de Polonia en 1939. Los combates se iniciaron 1 de septiembre en Westerplatte, cerca de la desembocadura del río Vístula en Polonia, y enfrentó a las tropas alemanas con las polacas en el contexto inicial de la Segunda Guerra Mundial. Después de una semana de resistencia polaca, los alemanes se hicieron con el control de la fortaleza y esto aseguró el control alemán de Gdansk."
+  },
+  "commons": {
+    "file": "Bundesarchiv Bild 183-2008-0513-500, Danzig, Westerplatte, Wald.jpg",
+    "author": "Haine",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2008-0513-500,_Danzig,_Westerplatte,_Wald.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Bundesarchiv_Bild_183-2008-0513-500%2C_Danzig%2C_Westerplatte%2C_Wald.jpg",
+    "allowed": true
+  }
+}

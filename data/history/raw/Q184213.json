@@ -1,0 +1,59 @@
+{
+  "qid": "Q184213",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q184213",
+    "labels": {
+      "es": "Gran Puente de Akashi Kaikyō",
+      "en": "Akashi Kaikyō Bridge"
+    },
+    "descriptions": {
+      "es": null,
+      "en": "suspension bridge in Kobe, Japan"
+    },
+    "coords": [
+      34.616388888889,
+      135.02027777778
+    ],
+    "dates": {
+      "start": {
+        "y": 1996,
+        "m": 9,
+        "d": 18,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Akashi Bridge.JPG",
+    "instanceOf": [
+      "Q12570",
+      "Q12042110",
+      "Q537127"
+    ],
+    "countries": [
+      "Q17"
+    ],
+    "sitelinks": {
+      "eswiki": "Puente del estrecho de Akashi",
+      "enwiki": "Akashi Kaikyo Bridge",
+      "count": 70
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Puente del estrecho de Akashi",
+    "url": "https://es.wikipedia.org/wiki/Puente_del_estrecho_de_Akashi",
+    "rev": 175240814,
+    "extract": "El Gran Puente del Estrecho Akashi Kaikyō (明石海峡大橋, Akashi-kaikyō Ōhashi?) o Gran Puente del Estrecho de Akashi es un puente colgante de Japón que une la ciudad de Kōbe con la isla de Awaji, cruzando uno de los estrechos más transitados del mundo (más de 1000 embarcaciones diarias). Inaugurado en 1998, tiene una longitud de 3911 m y su vano central, de 1991 m, lo convirtieron en el puente colgante más largo del mundo, hasta que fue superado en marzo de 2022 por el puente Çanakkale 1915, una estructura que cruza los Dardanelos en Turquía y cuyo vano central alcanza los 2023 m de luz. Es soportado por dos cables que estaban considerados también como los más resistentes y pesados del mundo."
+  },
+  "commons": {
+    "file": "Akashi Bridge.JPG",
+    "author": "Tysto",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Akashi_Bridge.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Akashi_Bridge.JPG/960px-Akashi_Bridge.JPG",
+    "allowed": true
+  }
+}

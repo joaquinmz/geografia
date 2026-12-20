@@ -1,0 +1,62 @@
+{
+  "qid": "Q71229",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q71229",
+    "labels": {
+      "es": "Potala",
+      "en": "Potala Palace"
+    },
+    "descriptions": {
+      "es": "palacio budista en Lasha, antigua residencia del Dalai Lama",
+      "en": "7th-century Tibetan fortress and palace in Lhasa, rebuilt in the 17th century as the winter seat of the Dalai Lamas"
+    },
+    "coords": [
+      29.657777777777778,
+      91.11694444444444
+    ],
+    "dates": {
+      "start": {
+        "y": 637,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Potala.jpg",
+    "instanceOf": [
+      "Q16560",
+      "Q5393308",
+      "Q4588528",
+      "Q6838244",
+      "Q10300916"
+    ],
+    "countries": [
+      "Q2444884",
+      "Q148"
+    ],
+    "sitelinks": {
+      "eswiki": "Potala",
+      "enwiki": "Potala Palace",
+      "count": 84
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Potala",
+    "url": "https://es.wikipedia.org/wiki/Potala",
+    "rev": 176536801,
+    "extract": "El Potala o templo de Lhasa es la máxima expresión de la arquitectura tibetana y residencia de los dalái lama desde que Lozang Gyatso lo fundó en 1648 en Lhasa, la capital del Tíbet. Fue la residencia de los máximos representantes del budismo hasta 1959, cuando el decimocuarto dalái lama Tenzin Gyatso se exilió a Dharamsala (India) debido a la revuelta popular contra China.​\nEl monumento se sitúa sobre la llamada Colina Roja, a una altitud de 3650 metros sobre el nivel del mar,​​ y alcanza 400 m en su eje este-oeste y 350 en el norte-sur. Sus muros de piedra inclinados tienen un grosor medio de tres metros (de cinco en la base); sobre sus cimientos se vierte cobre para proteger la estructura contra los terremotos.​ Potala cuenta con edificios de trece pisos, con más de mil habitaciones, diez mil santuarios y unas doscientas mil estatuas, que se elevan 117 m sobre la colina.​\nFue clasificado como Patrimonio de la Humanidad por la Unesco, en el año 1994.​ Esta declaración se amplió en los años 2000 y 2001, para abarcar a los monumentos vecinos del palacio Norbulingka y el templo de Jokhang.​ En 2017 recibió más de 1,45 millones de visitantes, un 5,8 % más que el período anterior; ante la masificación turística las autoridades locales decidieron limitar el acceso diario a un máximo de cinco mil personas durante la temporada alta.​"
+  },
+  "commons": {
+    "file": "Potala.jpg",
+    "author": "Ondřej Žváček",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Potala.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Potala.jpg/960px-Potala.jpg",
+    "allowed": true
+  }
+}

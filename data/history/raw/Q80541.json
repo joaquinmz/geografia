@@ -1,0 +1,58 @@
+{
+  "qid": "Q80541",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q80541",
+    "labels": {
+      "es": "Mezquita Azul",
+      "en": "Sultan Ahmed Mosque"
+    },
+    "descriptions": {
+      "es": "mezquita turca",
+      "en": "historic mosque located in Istanbul, Turkey, also known as Blue Mosque"
+    },
+    "coords": [
+      41.0053851,
+      28.9768247
+    ],
+    "dates": {
+      "start": {
+        "y": 1609,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Exterior of Sultan Ahmed I Mosque in Istanbul, Turkey 002.jpg",
+    "instanceOf": [
+      "Q32815",
+      "Q35112127"
+    ],
+    "countries": [
+      "Q43"
+    ],
+    "sitelinks": {
+      "eswiki": "Mezquita Azul",
+      "enwiki": "Blue Mosque, Istanbul",
+      "count": 87
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Mezquita Azul",
+    "url": "https://es.wikipedia.org/wiki/Mezquita_Azul",
+    "rev": 174181540,
+    "extract": "La mezquita Azul o mezquita del Sultán Ahmed (en turco: Sultan Ahmet Camii) es una de las grandes mezquitas de Estambul, obra de Sedefkar Mehmet Ağa, discípulo del arquitecto Mimar Sinan. Está situada frente a la Gran Mezquita de Santa Sofía, separadas ambas por un jardín, y fue la única de la ciudad con seis alminares hasta la construcción de la mezquita de Çamlıca, inaugurada en 2016. En latín significaba \"la casa de la luna\" y tardó 4 años desde que mandaron construirla hasta que se empezó a construir, ya que en aquella época había una gran crisis económica y no se disponía del dinero suficiente para construirla.\nEs uno de los monumentos más impresionantes del mundo. Se trata de uno de los elementos incluidos en el complejo que construyó Ahmed I para competir con Hagia Sophia.​"
+  },
+  "commons": {
+    "file": "Exterior of Sultan Ahmed I Mosque in Istanbul, Turkey 002.jpg",
+    "author": "Moonik",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul,_Turkey_002.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg/960px-Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg",
+    "allowed": true
+  }
+}

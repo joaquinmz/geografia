@@ -1,0 +1,58 @@
+{
+  "qid": "Q1281237",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q1281237",
+    "labels": {
+      "es": "Catedral de Vilna",
+      "en": "Vilnius Cathedral"
+    },
+    "descriptions": {
+      "es": null,
+      "en": "cathedral in Lithuania"
+    },
+    "coords": [
+      54.685888888889,
+      25.287877777778
+    ],
+    "dates": {
+      "start": {
+        "y": 1387,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Vilnius - Cathedral 01.jpg",
+    "instanceOf": [
+      "Q2977",
+      "Q120560"
+    ],
+    "countries": [
+      "Q37"
+    ],
+    "sitelinks": {
+      "eswiki": "Catedral de Vilna",
+      "enwiki": "Vilnius Cathedral",
+      "count": 34
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Catedral de Vilna",
+    "url": "https://es.wikipedia.org/wiki/Catedral_de_Vilna",
+    "rev": 162990151,
+    "extract": "La catedral de Vilna es la principal iglesia católica de Lituania. Se encuentra en la plaza de la Catedral del centro histórico de la ciudad de Vilna, inscrito como Patrimonio Mundial de la UNESCO. Está advocada a Estanislao de Cracovia y Ladislao I de Hungría.\nLas coronaciones del soberano del Gran Ducado de Lituania se celebraron en este templo. Asimismo, en sus criptas y catacumbas se encuentran los restos de algunos monarcas como Vitautas el Grande, su esposa Anna, su hermano Segismundo I Kęstutaitis, su primo Švitrigaila, Casimiro de Polonia, Alejandro I Jagellón, así como dos esposas de Segismundo II de Polonia: Elisabeth de Austria (1526-1545) y Bárbara Radziwill.\nEn el interior de la catedral, hay más de 40 obras de arte (frescos y pinturas), datadas entre los siglos XVI y XIX. Durante la restauración de la catedral, fueron descubiertos lo que se cree eran el altar y el suelo original de un templo pagano construido en la época del bautismo del rey Mindaugas, además de los restos de la catedral construida en 1387. Un fresco que data del siglo XIV, el fresco más antiguo conocido en Lituania, fue descubierto en la pared de una de las capillas subterráneas."
+  },
+  "commons": {
+    "file": "Vilnius - Cathedral 01.jpg",
+    "author": "Lestat (Jan Mehlich)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Vilnius_-_Cathedral_01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Vilnius_-_Cathedral_01.jpg/960px-Vilnius_-_Cathedral_01.jpg",
+    "allowed": true
+  }
+}

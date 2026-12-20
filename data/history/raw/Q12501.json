@@ -1,0 +1,58 @@
+{
+  "qid": "Q12501",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q12501",
+    "labels": {
+      "es": "Gran Muralla china",
+      "en": "Great Wall of China"
+    },
+    "descriptions": {
+      "es": "antigua fortificación china para defensa ante posibles ataques y una de las 7 maravillas del mundo moderno",
+      "en": "series of fortifications built along the historical border of China"
+    },
+    "coords": [
+      40.43138888888889,
+      116.56444444444445
+    ],
+    "dates": {
+      "start": {
+        "y": -700,
+        "m": null,
+        "d": null,
+        "precision": 8
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Badaling China Great-Wall-of-China-06.jpg",
+    "instanceOf": [
+      "Q1784293",
+      "Q42948"
+    ],
+    "countries": [
+      "Q148"
+    ],
+    "sitelinks": {
+      "eswiki": "Gran Muralla china",
+      "enwiki": "Great Wall of China",
+      "count": 177
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Gran Muralla china",
+    "url": "https://es.wikipedia.org/wiki/Gran_Muralla_china",
+    "rev": 176417830,
+    "extract": "La Gran Muralla china es una antigua fortificación china, construida y reconstruida entre el siglo V a. C. y el siglo XVI para proteger la frontera norte del Imperio chino durante las sucesivas dinastías imperiales de los ataques de los nómadas xiongnu de Mongolia y Manchuria.\nContando sus ramificaciones y construcciones secundarias, se calcula que tiene unos 21 200 km de longitud,​ desde la frontera con Corea, al borde del río Yalu, hasta el desierto de Gobi, a lo largo de un arco que delinea aproximadamente el borde sur de Mongolia Interior, aunque hoy solo se conserva un 30 % de ella.​ En promedio, mide de 6 a 7 m de alto y de 4 a 5 m de ancho.\nLa muralla fue designada Patrimonio de la Humanidad por la Unesco en 1987.​"
+  },
+  "commons": {
+    "file": "Badaling China Great-Wall-of-China-06.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-06.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Badaling_China_Great-Wall-of-China-06.jpg/960px-Badaling_China_Great-Wall-of-China-06.jpg",
+    "allowed": true
+  }
+}

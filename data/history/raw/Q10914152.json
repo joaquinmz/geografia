@@ -1,0 +1,52 @@
+{
+  "qid": "Q10914152",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q10914152",
+    "labels": {
+      "es": "Observatorio Paranal",
+      "en": "Paranal Observatory"
+    },
+    "descriptions": {
+      "es": "observatorio astronómico de Chile",
+      "en": "astronomical observatory in the Atacama Desert"
+    },
+    "coords": [
+      -24.627222222222,
+      -70.404166666667
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": null
+    },
+    "image": "Aerial view of the ESO Very Large Telescope (VLT).jpg",
+    "instanceOf": [
+      "Q1254933"
+    ],
+    "countries": [
+      "Q298"
+    ],
+    "sitelinks": {
+      "eswiki": "Observatorio Paranal",
+      "enwiki": "Paranal Observatory",
+      "count": 35
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Observatorio Paranal",
+    "url": "https://es.wikipedia.org/wiki/Observatorio_Paranal",
+    "rev": 176690578,
+    "extract": "El Observatorio Paranal es un observatorio astronómico óptico operado por el Observatorio Europeo Austral, ubicado en la comuna de Taltal, región de Antofagasta, Chile.\nSe encuentra sobre el Cerro Paranal en el desierto de Atacama, perteneciente a la cordillera de la Costa, a 2635,43 m s. n. m., a 130 km al sur de Antofagasta y a 12 km de la costa"
+  },
+  "commons": {
+    "file": "Aerial view of the ESO Very Large Telescope (VLT).jpg",
+    "author": "European Southern Observatory",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_ESO_Very_Large_Telescope_(VLT).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Aerial_view_of_the_ESO_Very_Large_Telescope_%28VLT%29.jpg/960px-Aerial_view_of_the_ESO_Very_Large_Telescope_%28VLT%29.jpg",
+    "allowed": true
+  }
+}

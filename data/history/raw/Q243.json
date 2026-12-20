@@ -1,0 +1,59 @@
+{
+  "qid": "Q243",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q243",
+    "labels": {
+      "es": "torre Eiffel",
+      "en": "Eiffel Tower"
+    },
+    "descriptions": {
+      "es": "monumento en París, Francia",
+      "en": "tower located on the Champ de Mars in Paris, France"
+    },
+    "coords": [
+      48.858296,
+      2.294479
+    ],
+    "dates": {
+      "start": {
+        "y": 1887,
+        "m": 1,
+        "d": 28,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Tour Eiffel Wikimedia Commons.jpg",
+    "instanceOf": [
+      "Q1440476",
+      "Q1440300",
+      "Q2319498"
+    ],
+    "countries": [
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Torre Eiffel",
+      "enwiki": "Eiffel Tower",
+      "count": 178
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Torre Eiffel",
+    "url": "https://es.wikipedia.org/wiki/Torre_Eiffel",
+    "rev": 176593021,
+    "extract": "La torre Eiffel​ (en francés: Tour Eiffel, pronunciado /tuʁ ɛfɛl/; inicialmente llamada Tour de 300 mètres, «Torre de 300 metros») es una estructura de tipo torre de celosía de hierro pudelado, nombrada ante el ingeniero francés Gustave Eiffel, cuya empresa y sus colaboradores diseñaron y construyeron la torre para la Exposición Universal de 1889 en París (Francia).​\nUbicada en el extremo del Campo de Marte a la orilla del río Sena, este monumento parisino, símbolo de Francia y de su capital, es la estructura más alta de la ciudad y el monumento turístico más visitado del mundo, con 7,1 millones de turistas cada año.​ Con una altura de 300 metros, prolongada más tarde con una antena hasta los 324 metros, la torre Eiffel fue la estructura más elevada del mundo durante cuarenta y un años.​ Es el monumento de pago más visitado del mundo.​\nFue construida en dos años, dos meses y cinco días, y en su momento generó cierta controversia entre los artistas de la época, que la veían como un «monstruo» de hierro.​ Tras finalizar su función como parte de las Exposiciones Universales de 1889 y 1900, fue utilizada en pruebas del ejército francés con antenas de comunicación,​ y hoy en día sirve, además de atractivo turístico, como emisora de programas radiofónicos y televisivos.​ El 15 de marzo de 2022 se sustituyó la antena de radio con la ayuda de un helicóptero, pasando de 324 a 330 m de altura total.​"
+  },
+  "commons": {
+    "file": "Tour Eiffel Wikimedia Commons.jpg",
+    "author": "Benh LIEU SONG",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/960px-Tour_Eiffel_Wikimedia_Commons.jpg",
+    "allowed": true
+  }
+}

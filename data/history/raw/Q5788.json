@@ -1,0 +1,59 @@
+{
+  "qid": "Q5788",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q5788",
+    "labels": {
+      "es": "Petra",
+      "en": "Petra"
+    },
+    "descriptions": {
+      "es": "antigua ciudad nabatea en Jordania y una de las 7 maravillas del mundo moderno",
+      "en": "ancient rock-cut historical city in Jordan"
+    },
+    "coords": [
+      30.328888888889,
+      35.440277777778
+    ],
+    "dates": {
+      "start": {
+        "y": -800,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "The Treasury, Petra, Jordan5.jpg",
+    "instanceOf": [
+      "Q15661340",
+      "Q515",
+      "Q839954"
+    ],
+    "countries": [
+      "Q810"
+    ],
+    "sitelinks": {
+      "eswiki": "Petra",
+      "enwiki": "Petra",
+      "count": 102
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Petra",
+    "url": "https://es.wikipedia.org/wiki/Petra",
+    "rev": 176229673,
+    "extract": "Petra (en griego antiguo, Πέτρα, en árabe, البتراء, al-Batrā´) es un importante enclave arqueológico en Jordania y la capital del antiguo reino nabateo, cuyos pobladores la llamaban Raqmu (en árabe nabateo: الرقيم).​ El nombre de Petra proviene del griego πέτρα, que significa piedra.\nEl asentamiento de Petra se localiza en un valle angosto, al este del valle de Arabá que se extiende desde el mar Muerto hasta el golfo de Áqaba. Los restos más célebres de Petra son sin duda sus construcciones labradas en la misma roca del valle (hemispeos), en particular, los edificios conocidos como el Khazneh (‘el Tesoro’) y el Deir (‘el Monasterio’).\nFundada a finales del siglo VIII a. C. por los edomitas, fue ocupada en el siglo VI a. C. por los nabateos que la hicieron prosperar gracias a su situación en la ruta de las caravanas que llevaban el incienso, las especias y otros productos de lujo entre Egipto, Siria, Arabia y el sur del Mediterráneo.\nHacia el siglo VI d. C., el cambio de las rutas comerciales y los terremotos sufridos condujeron al abandono de la ciudad por sus habitantes. Cayó en el olvido hasta que en 1812 el lugar fue redescubierto para el mundo occidental por el explorador suizo Jean Louis Burckhardt (1784-1817).\nNumerosos edificios, cuyas fachadas están directamente esculpidas en la roca, forman un conjunto monumental único que, a partir del 6 de diciembre de 1985, está inscrito en la Lista del Patrimonio Mundial de la Unesco. La zona que rodea el lugar es también, desde 1993, parque nacional arqueológico."
+  },
+  "commons": {
+    "file": "The Treasury, Petra, Jordan5.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Treasury,_Petra,_Jordan5.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/The_Treasury%2C_Petra%2C_Jordan5.jpg/960px-The_Treasury%2C_Petra%2C_Jordan5.jpg",
+    "allowed": true
+  }
+}

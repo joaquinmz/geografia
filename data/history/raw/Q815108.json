@@ -1,0 +1,67 @@
+{
+  "qid": "Q815108",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q815108",
+    "labels": {
+      "es": "Asedio del Alcázar de Toledo",
+      "en": "Siege of the Alcázar"
+    },
+    "descriptions": {
+      "es": "batalla de la guerra civil española",
+      "en": "Nationalist victory in Toledo (1936) at the opening stages of the Spanish Civil War"
+    },
+    "coords": [
+      39.8582,
+      -4.0206
+    ],
+    "dates": {
+      "start": {
+        "y": 1936,
+        "m": 7,
+        "d": 21,
+        "precision": 11
+      },
+      "end": {
+        "y": 1936,
+        "m": 9,
+        "d": 27,
+        "precision": 11
+      },
+      "point": {
+        "y": 1936,
+        "m": null,
+        "d": null,
+        "precision": 9
+      }
+    },
+    "image": "Alcazar of Toledo - Toledo, Spain - Dec 2006.jpg",
+    "instanceOf": [
+      "Q188055"
+    ],
+    "countries": [
+      "Q29"
+    ],
+    "sitelinks": {
+      "eswiki": "Asedio del Alcázar de Toledo",
+      "enwiki": "Siege of the Alcázar",
+      "count": 20
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Asedio del Alcázar de Toledo",
+    "url": "https://es.wikipedia.org/wiki/Asedio_del_Alc%C3%A1zar_de_Toledo",
+    "rev": 176066123,
+    "extract": "El asedio del alcázar de Toledo fue una batalla de gran valor simbólico que ocurrió en los comienzos de la guerra civil española. En ella se enfrentaron fuerzas gubernamentales compuestas fundamentalmente por milicianos del Frente Popular y guardias de asalto contra las fuerzas sublevadas de la guarnición de Toledo, reforzadas por la Guardia Civil de la provincia y un centenar de civiles militarizados sublevados contra el Gobierno de la República. Los sublevados se refugiaron en el alcázar de Toledo, entonces Academia de Infantería, Caballería e Intendencia, acompañados de sus familias. Las fuerzas republicanas empezaron el asedio sobre el fortín de los sublevados el 21 de julio de 1936 y no lo levantarían hasta el 27 de septiembre, tras la llegada del Ejército de África al mando del general José Enrique Varela, haciendo el general Francisco Franco su entrada en la ciudad al día siguiente. El día 30 se hacía público el nombramiento del general Franco como Generalísimo y Jefe del Gobierno del Estado."
+  },
+  "commons": {
+    "file": "Alcazar of Toledo - Toledo, Spain - Dec 2006.jpg",
+    "author": "Diliff",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Alcazar_of_Toledo_-_Toledo,_Spain_-_Dec_2006.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Alcazar_of_Toledo_-_Toledo%2C_Spain_-_Dec_2006.jpg/960px-Alcazar_of_Toledo_-_Toledo%2C_Spain_-_Dec_2006.jpg",
+    "allowed": true
+  }
+}

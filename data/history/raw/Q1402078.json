@@ -1,0 +1,67 @@
+{
+  "qid": "Q1402078",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q1402078",
+    "labels": {
+      "es": "Alzamiento de Varsovia",
+      "en": "Warsaw Uprising"
+    },
+    "descriptions": {
+      "es": "rebelión civil contra el dominio nazi en la Segunda Guerra Mundial",
+      "en": "major World War II operation by the Polish resistance Home Army"
+    },
+    "coords": [
+      52.23,
+      21.010833333333
+    ],
+    "dates": {
+      "start": {
+        "y": 1944,
+        "m": 8,
+        "d": 1,
+        "precision": 11
+      },
+      "end": {
+        "y": 1944,
+        "m": 10,
+        "d": 2,
+        "precision": 11
+      },
+      "point": {
+        "y": 1944,
+        "m": 10,
+        "d": 2,
+        "precision": 11
+      }
+    },
+    "image": "Polish Soldier's Grave Warsaw 1945.jpg",
+    "instanceOf": [
+      "Q1323212"
+    ],
+    "countries": [
+      "Q36"
+    ],
+    "sitelinks": {
+      "eswiki": "Alzamiento de Varsovia",
+      "enwiki": "Warsaw Uprising",
+      "count": 60
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Alzamiento de Varsovia",
+    "url": "https://es.wikipedia.org/wiki/Alzamiento_de_Varsovia",
+    "rev": 174716638,
+    "extract": "El Alzamiento o Levantamiento de Varsovia (en polaco: powstanie warszawskie; en alemán:  Warschauer Aufstand) fue la mayor rebelión civil contra la Alemania nazi en la Segunda Guerra Mundial. Tuvo lugar durante la ocupación alemana de Varsovia, entre el 1 de agosto y el 2 de octubre de 1944. Fue planificado por el Armia Krajowa o Ejército Nacional, que representaba al gobierno constitucional en el exilio. Formaba parte de la Operación Tempestad, cuyo objetivo era liberar Polonia antes de que lo hiciera la Unión Soviética. Las tropas polacas resistieron 63 días el asedio nazi, pero ante la falta de apoyo aliado, fueron superadas por las mucho mejor equipadas tropas alemanas. El final se saldó con 250 000 civiles de Varsovia muertos, la mayoría ejecutados, y más del 85 % de los edificios destruidos.\nCuando empezó el Levantamiento, el Ejército Rojo se encontraba a decenas de kilómetros de la capital, y al llegar el 16 de septiembre solo debían cruzar el río Vístula para liberar Varsovia. Sin embargo, se detuvieron, lo que ha llevado a la mayoría de los historiadores a concluir que Stalin prefería que la sublevación fracasara, para gobernar Polonia con mayor facilidad durante la Guerra Fría. Los soviéticos aseguraron que frenaron por problemas de abastecimiento, ya que sus líneas de suministros estaban sobreextendidas desde la Operación Bagration.\nLas bajas durante el Levantamiento de Varsovia fueron catastróficas. Aunque se desconoce el número exacto, se estima que 16.000 miembros de la resistencia murieron y seis mil resultaron malheridos. Entre 150.000 y 200.000 civiles polacos cayeron ejecutados en masa."
+  },
+  "commons": {
+    "file": "Polish Soldier's Grave Warsaw 1945.jpg",
+    "author": "Tadeusz Bukowski",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Polish_Soldier%27s_Grave_Warsaw_1945.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Polish_Soldier%27s_Grave_Warsaw_1945.jpg",
+    "allowed": true
+  }
+}

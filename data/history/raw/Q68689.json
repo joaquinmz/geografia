@@ -1,0 +1,57 @@
+{
+  "qid": "Q68689",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q68689",
+    "labels": {
+      "es": "Checkpoint Charlie",
+      "en": "Checkpoint Charlie"
+    },
+    "descriptions": {
+      "es": "Paso fronterizo del Muro de Berlín",
+      "en": "border checkpoint between East Berlin and West Berlin"
+    },
+    "coords": [
+      52.5075,
+      13.390277777777778
+    ],
+    "dates": {
+      "start": {
+        "y": 1961,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Checkpoint Charlie Berlin.jpg",
+    "instanceOf": [
+      "Q456362"
+    ],
+    "countries": [
+      "Q183"
+    ],
+    "sitelinks": {
+      "eswiki": "Punto de control Charlie",
+      "enwiki": "Checkpoint Charlie",
+      "count": 49
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Punto de control Charlie",
+    "url": "https://es.wikipedia.org/wiki/Punto_de_control_Charlie",
+    "rev": 163300454,
+    "extract": "El punto de control Charlie,​ también llamado Checkpoint Charlie por su nombre en inglés, fue el más famoso de los pasos fronterizos del Muro de Berlín entre 1945 y 1990. Se encontraba en la Friedrichstraße y abría el paso a la zona de control aliada con la soviética, donde actualmente se unen los barrios de Mitte y Kreuzberg. Solo se permitía usarlo a empleados militares y de embajadas de los aliados, extranjeros, trabajadores de la delegación permanente de la RFA y funcionarios de la RDA.\nLa denominación Charlie procede del alfabeto fonético de la OTAN y es su tercera letra. Checkpoint Alpha era el paso por la autopista en Helmstedt, Checkpoint Bravo el paso de autopista en Dreilinden."
+  },
+  "commons": {
+    "file": "Checkpoint Charlie Berlin.jpg",
+    "author": "Adrian Purser from London, UK",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Checkpoint_Charlie_Berlin.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Checkpoint_Charlie_Berlin.jpg/960px-Checkpoint_Charlie_Berlin.jpg",
+    "allowed": true
+  }
+}

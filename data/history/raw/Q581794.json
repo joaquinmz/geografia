@@ -1,0 +1,58 @@
+{
+  "qid": "Q581794",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q581794",
+    "labels": {
+      "es": "Observatorio de Tartu",
+      "en": "Tartu Observatory"
+    },
+    "descriptions": {
+      "es": null,
+      "en": "astronomical observatory in Estonia"
+    },
+    "coords": [
+      58.26539598,
+      26.4662691
+    ],
+    "dates": {
+      "start": {
+        "y": 1964,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Tartu obs main b.jpg",
+    "instanceOf": [
+      "Q1254933"
+    ],
+    "countries": [
+      "Q191",
+      "Q15180"
+    ],
+    "sitelinks": {
+      "eswiki": "Observatorio de Tartu",
+      "enwiki": "Tartu Observatory",
+      "count": 27
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Observatorio de Tartu",
+    "url": "https://es.wikipedia.org/wiki/Observatorio_de_Tartu",
+    "rev": 176438573,
+    "extract": "El Observatorio de Tartu (en estonio: Tartu Observatoorium) es el mayor observatorio astronómico de Estonia. Está situado en la colina de Tõravere a unos 20 km al sudoeste de Tartu en el municipio de Nõo Parish en el condado de Tartu.\nEl antiguo observatorio de Tartu es mundialmente conocido por ser el primer punto de referencia para el Arco Geodésico de Struve, un sistema de medición geodésica desarrollado por el astrónomo alemán  Friedrich Georg Wilhelm von Struve.​​"
+  },
+  "commons": {
+    "file": "Tartu obs main b.jpg",
+    "author": "Oth",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Tartu_obs_main_b.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tartu_obs_main_b.jpg/960px-Tartu_obs_main_b.jpg",
+    "allowed": true
+  }
+}

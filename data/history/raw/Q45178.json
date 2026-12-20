@@ -1,0 +1,59 @@
+{
+  "qid": "Q45178",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q45178",
+    "labels": {
+      "es": "Ópera de Sídney",
+      "en": "Sydney Opera House"
+    },
+    "descriptions": {
+      "es": "edificio de Nueva Gales del Sur, Australia",
+      "en": "multi-venue performing arts centre in Sydney, New South Wales, Australia"
+    },
+    "coords": [
+      -33.857058,
+      151.214897
+    ],
+    "dates": {
+      "start": {
+        "y": 1973,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "00 1375 Sydney Opera House (Australia).jpg",
+    "instanceOf": [
+      "Q153562",
+      "Q2319498",
+      "Q38048707"
+    ],
+    "countries": [
+      "Q408"
+    ],
+    "sitelinks": {
+      "eswiki": "Ópera de Sídney",
+      "enwiki": "Sydney Opera House",
+      "count": 95
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Ópera de Sídney",
+    "url": "https://es.wikipedia.org/wiki/%C3%93pera_de_S%C3%ADdney",
+    "rev": 174873459,
+    "extract": "La Ópera de Sídney, situada en la ciudad de Sídney, estado de Nueva Gales del Sur, Australia, es uno de los edificios más famosos y distintivos del siglo XX. Declarado en 2007 Patrimonio de la Humanidad, fue diseñado por el arquitecto danés Jørn Utzon en 1957 e inaugurado el 20 de octubre de 1973.\nEn el edificio se realizan obras de teatro, ballet, ópera o producciones musicales. Es sede de la compañía de Ópera de Australia, la Compañía de Teatro de Sídney y la Orquesta Sinfónica de Sídney. Está administrada por la Opera House Trust, un organismo público del gobierno estatal de Nueva Gales del Sur."
+  },
+  "commons": {
+    "file": "00 1375 Sydney Opera House (Australia).jpg",
+    "author": "W. Bulach",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:00_1375_Sydney_Opera_House_(Australia).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/00_1375_Sydney_Opera_House_%28Australia%29.jpg/960px-00_1375_Sydney_Opera_House_%28Australia%29.jpg",
+    "allowed": true
+  }
+}

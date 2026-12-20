@@ -1,0 +1,58 @@
+{
+  "qid": "Q20075",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q20075",
+    "labels": {
+      "es": "Metro de Londres",
+      "en": "London Underground"
+    },
+    "descriptions": {
+      "es": "sistema de transporte público en el Reino Unido",
+      "en": "public rapid transit system in London, UK"
+    },
+    "coords": [
+      51.49277778,
+      -0.10083333
+    ],
+    "dates": {
+      "start": {
+        "y": 1890,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Lancaster Gate tube.jpg",
+    "instanceOf": [
+      "Q5503",
+      "Q1268865"
+    ],
+    "countries": [
+      "Q145"
+    ],
+    "sitelinks": {
+      "eswiki": "Metro de Londres",
+      "enwiki": "London Underground",
+      "count": 85
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Metro de Londres",
+    "url": "https://es.wikipedia.org/wiki/Metro_de_Londres",
+    "rev": 173457041,
+    "extract": "El Metro de Londres (del inglés: London Underground) es una red de ferrocarril metropolitano operada por organismo público Transport for London y que da servicio al Gran Londres así como algunas zonas de los condados adyacentes de Buckinghamshire, Essex y Hertfordshire en Inglaterra.​ Coloquialmente también se le conoce como the Tube (el tubo), debido a la forma tubular característica de sus túneles.\nTiene sus orígenes en el Metropolitan Railway, el primer sistema ferroviario subterráneo de transporte de pasajeros del mundo. Fue inaugurado el 10 de enero de 1863,​ y su trazado ahora forma parte de las líneas Circle, District, Hammersmith & City y Metropolitan. La primera locomotora eléctrica se usó en 1890, en el trayecto que ahora forma parte de la línea Northern. En el año 2021 tuvo 296 millones de pasajeros,​ siendo la primera red a nivel mundial en esta magnitud.​\nLos primeros túneles fueron construidos a pocos metros bajo tierra, utilizando la técnica cut-and-cover. Más tarde, se excavaron a mayor profundidad túneles más pequeños y más o menos circulares, que dieron lugar a su apodo.​ La red cuenta con 11 líneas y 272 estaciones, a lo largo de más de 400 kilómetros.​ A pesar de su nombre, solo el 45% del sistema está soterrado: una buena parte del trazado a las afueras de Londres se encuentra en superficie.​ Además, el metro no cubre la mayoría de zonas al sur de Londres, ya que solo cuenta con 33 estaciones al sur del río Támesis.​\nLas primeras líneas de metro, originalmente propiedad de varias empresas privadas, se unificaron bajo la marca Underground a principios del siglo XX, y finalmente se fusionaron junto con las líneas subterráneas y los servicios de autobús en 1933 para formar London Transport bajo el control de la organización London Passenger Transport Board (LPTB). El operador actual, London Underground Limited (LUL), es una filial de Transport for London (TfL), la corporación legal responsable de la mayoría de medios de transporte público de Londres.​ En 2015, el 92% de los costes operativos eran cubiertos por los billetes de los pasajeros.​\nEl metro de Londres es reconocido por sus contribuciones al diseño gráfico inglés y su influencia en el de otros medios de transporte del resto del mundo.​​​ El plano esquemático, diseñado por Harry Beck en 1931, fue galardonado en 2006 como icono nacional del diseño. Su identidad corporativa se extendió a otros sistemas de transporte público de la ciudad como el Overground, los autobuses de Londres el Docklands Light Railway o la Elizabeth Line. Otros elementos famosos de la marca Undeground incluyen su redondel (roundel) y la tipografía Johnston, creada por Edward Johnston en 1916."
+  },
+  "commons": {
+    "file": "Lancaster Gate tube.jpg",
+    "author": "tompagenet (Tom Page)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lancaster_Gate_tube.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lancaster_Gate_tube.jpg/960px-Lancaster_Gate_tube.jpg",
+    "allowed": true
+  }
+}

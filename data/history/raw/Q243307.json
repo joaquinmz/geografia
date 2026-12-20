@@ -1,0 +1,56 @@
+{
+  "qid": "Q243307",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q243307",
+    "labels": {
+      "es": "Base Amundsen-Scott",
+      "en": "Amundsen–Scott South Pole Station"
+    },
+    "descriptions": {
+      "es": "base antártica estadounidense en el Polo Sur geográfico",
+      "en": "US scientific research station at the South Pole, Antarctica"
+    },
+    "coords": [
+      -89.9975,
+      139.2728
+    ],
+    "dates": {
+      "start": {
+        "y": 1956,
+        "m": 11,
+        "d": null,
+        "precision": 10
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Amundsen–Scott South Pole Station 01.jpg",
+    "instanceOf": [
+      "Q749622",
+      "Q1254933"
+    ],
+    "countries": [],
+    "sitelinks": {
+      "eswiki": "Base Amundsen-Scott",
+      "enwiki": "Amundsen–Scott South Pole Station",
+      "count": 49
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Base Amundsen-Scott",
+    "url": "https://es.wikipedia.org/wiki/Base_Amundsen-Scott",
+    "rev": 176331845,
+    "extract": "La base Amundsen-Scott es una estación de Estados Unidos que se encuentra prácticamente en el polo sur geográfico. Es el lugar más meridional del planeta. Está habitado de manera permanente. Su nombre honra a Roald Amundsen y a Robert F. Scott, los primeros que alcanzaron el polo sur en 1911 y 1912, respectivamente. La base cuenta con un aeropuerto denominado Aeródromo Jack F. Paulus con una pista de 3658 m de longitud, que entre octubre y febrero de cada año recibe varios vuelos diarios de aviones equipados con esquíes desde la base McMurdo para el transporte de suministros, operación colectivamente denominada Deep Freeze."
+  },
+  "commons": {
+    "file": "Amundsen–Scott South Pole Station 01.jpg",
+    "author": "Christopher Michel",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Amundsen%E2%80%93Scott_South_Pole_Station_01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Amundsen%E2%80%93Scott_South_Pole_Station_01.jpg/960px-Amundsen%E2%80%93Scott_South_Pole_Station_01.jpg",
+    "allowed": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "qid": "Q10257",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q10257",
+    "labels": {
+      "es": "Eurotúnel",
+      "en": "Channel Tunnel"
+    },
+    "descriptions": {
+      "es": "túnel ferroviario que cruza el Canal de la Mancha, uniendo Francia con el Reino Unido",
+      "en": "rail tunnel beneath the English Channel between France and Great Britain"
+    },
+    "coords": [
+      51.01669444444445,
+      1.45
+    ],
+    "dates": {
+      "start": {
+        "y": 1993,
+        "m": 6,
+        "d": 20,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "TGV TMST 3011-2 - Sortie Tunnel sous la Manche à Coquelles.jpg",
+    "instanceOf": [
+      "Q26263224",
+      "Q1317590",
+      "Q1311958"
+    ],
+    "countries": [
+      "Q142",
+      "Q145"
+    ],
+    "sitelinks": {
+      "eswiki": "Eurotúnel",
+      "enwiki": "Channel Tunnel",
+      "count": 83
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Eurotúnel",
+    "url": "https://es.wikipedia.org/wiki/Eurot%C3%BAnel",
+    "rev": 176277976,
+    "extract": "El Eurotúnel o túnel del canal de la Mancha (en francés: Tunnel sous la Manche; en inglés: Channel Tunnel o Chunnel) es un túnel ferroviario, abierto el 6 de mayo de 1994, que cruza el canal de la Mancha, uniendo Francia con el Reino Unido.​ Es una importante obra de infraestructura del transporte internacional. La travesía se puede hacer en automóvil particular (embarcando este en el tren lanzadera \"Shuttle\"), o bien como pasajero en el tren Eurostar, en un viaje que dura aproximadamente 35 minutos entre Coquelles (ciudad de Calais) en Francia y Folkestone en Reino Unido. Es el tercer túnel más largo del mundo, solo superado por el túnel Seikan y por el túnel de San Gotardo, y el que tiene el tramo submarino más largo del mundo, con una profundidad de 50 metros en promedio.\nEl túnel es propiedad de la empresa Getlink, que se encarga de su explotación. En 2013 alcanzó un volumen de facturación de 1 090 000 000 de euros, sobrepasando por primera vez la cifra de 1 000 000 000.​"
+  },
+  "commons": {
+    "file": "TGV TMST 3011-2 - Sortie Tunnel sous la Manche à Coquelles.jpg",
+    "author": "Billy69150 (voir les conditions d'utilisation / see licensing below)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg/960px-TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg",
+    "allowed": true
+  }
+}

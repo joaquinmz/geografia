@@ -1,0 +1,67 @@
+{
+  "qid": "Q244947",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q244947",
+    "labels": {
+      "es": "Acueducto de Segovia",
+      "en": "Aqueduct of Segovia"
+    },
+    "descriptions": {
+      "es": "acueducto romano declarado Patrimonio de la Humanidad",
+      "en": "aqueduct bridge in Segovia, Spain"
+    },
+    "coords": [
+      40.94788888888889,
+      -4.117805555555556
+    ],
+    "dates": {
+      "start": {
+        "y": 200,
+        "m": null,
+        "d": null,
+        "precision": 7
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Aqueduct of Segovia 08.jpg",
+    "instanceOf": [
+      "Q3397526",
+      "Q158438",
+      "Q811165",
+      "Q13218676"
+    ],
+    "countries": [
+      "Q29",
+      "Q2277",
+      "Q3307686",
+      "Q2940142",
+      "Q123559",
+      "Q1249230",
+      "Q179293",
+      "Q217196"
+    ],
+    "sitelinks": {
+      "eswiki": "Acueducto de Segovia",
+      "enwiki": "Aqueduct of Segovia",
+      "count": 57
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Acueducto de Segovia",
+    "url": "https://es.wikipedia.org/wiki/Acueducto_de_Segovia",
+    "rev": 176766104,
+    "extract": "El Acueducto de Segovia es un acueducto que llevaba agua a la ciudad española de Segovia hasta 1973.​ Su construcción data de principios del siglo II d. C., a finales del reinado del emperador Trajano o principios del de Adriano, durante el imperio romano. La parte más visible, y por lo tanto famosa, es la arquería que cruza la plaza del Azoguejo.\nEn 1884 fue declarado monumento nacional,​\npor lo que es bien de interés cultural con categoría de Monumento.​​\nEn 1985 fue declarado patrimonio de la humanidad junto con la ciudad antigua.​"
+  },
+  "commons": {
+    "file": "Aqueduct of Segovia 08.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Aqueduct_of_Segovia_08.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Aqueduct_of_Segovia_08.jpg/960px-Aqueduct_of_Segovia_08.jpg",
+    "allowed": true
+  }
+}

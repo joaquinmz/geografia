@@ -1,0 +1,58 @@
+{
+  "qid": "Q102327045",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q102327045",
+    "labels": {
+      "es": "Observatorio de Arecibo",
+      "en": "Arecibo Observatory"
+    },
+    "descriptions": {
+      "es": "Observatorio ubicado en el municipio de Arecibo, Puerto Rico",
+      "en": "observatory located in the municipality of Arecibo, Puerto Rico"
+    },
+    "coords": [
+      18.346666666666668,
+      -66.75333333333333
+    ],
+    "dates": {
+      "start": {
+        "y": 1963,
+        "m": 11,
+        "d": 1,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Arecibo radio telescope SJU 06 2019 6144.jpg",
+    "instanceOf": [
+      "Q1254933"
+    ],
+    "countries": [
+      "Q30",
+      "Q1183"
+    ],
+    "sitelinks": {
+      "eswiki": "Observatorio de Arecibo",
+      "enwiki": "Arecibo Observatory",
+      "count": 41
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Observatorio de Arecibo",
+    "url": "https://es.wikipedia.org/wiki/Observatorio_de_Arecibo",
+    "rev": 176061978,
+    "extract": "El Observatorio de Arecibo, también conocido como el Centro Nacional de Astronomía e Ionosfera (en inglés: National Astronomy and Ionosphere Center, NAIC) y anteriormente conocido como el Observatorio Ionosférico de Arecibo (Arecibo Ionosphere Observatory), es un observatorio en el barrio Esperanza, Arecibo, Puerto Rico, propiedad de la Fundación Nacional de Ciencias (NSF) de EE. UU.\nEl instrumento principal del observatorio fue el Telescopio de Arecibo, una antena reflectora esférica de 305 metros (1000,7 pies) construido dentro de un sumidero natural, con un receptor direccionable montado en cables y varios transmisores de radar para emitir señales montados a 150 metros (492,1 pies) sobre el plato. Terminado en 1963, fue el telescopio de una sola apertura más grande del mundo durante 53 años, superado en julio de 2016 por el Telescopio Esférico de Apertura de Quinientos Metros (FAST) en China. El 10 de agosto y el 6 de noviembre de 2020, dos de los cables de soporte del receptor se rompieron y la NSF anunció que desmantelaría el telescopio. El telescopio colapsó el 1 de diciembre de 2020.​ En 2022, la NSF anunció que el telescopio no sería reconstruido y que se establecería una instalación educativa en el sitio.\nEl observatorio también incluye un radiotelescopio más pequeño, una instalación LIDAR y un centro de visitantes, que permanecieron operativos después del colapso del telescopio.​​ El asteroide (4337) Arecibo recibió su nombre del observatorio por Steven J. Ostro, en reconocimiento a las contribuciones del observatorio a la caracterización de los cuerpos del Sistema Solar.​"
+  },
+  "commons": {
+    "file": "Arecibo radio telescope SJU 06 2019 6144.jpg",
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Arecibo_radio_telescope_SJU_06_2019_6144.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Arecibo_radio_telescope_SJU_06_2019_6144.jpg/960px-Arecibo_radio_telescope_SJU_06_2019_6144.jpg",
+    "allowed": true
+  }
+}

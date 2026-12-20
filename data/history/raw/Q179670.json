@@ -1,0 +1,58 @@
+{
+  "qid": "Q179670",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q179670",
+    "labels": {
+      "es": "batalla de Gaugamela",
+      "en": "Battle of Gaugamela"
+    },
+    "descriptions": {
+      "es": "batalla de las guerras de Alejandro Magno",
+      "en": "decisive battle of Alexander the Great's invasion of the Persian Achaemenid Empire"
+    },
+    "coords": [
+      36.36,
+      43.25
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": {
+        "y": -331,
+        "m": 10,
+        "d": 1,
+        "precision": 11
+      }
+    },
+    "image": "Battle of Gaugamela.jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q389688",
+      "Q796"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Gaugamela",
+      "enwiki": "Battle of Gaugamela",
+      "count": 63
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Gaugamela",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Gaugamela",
+    "rev": 176477327,
+    "extract": "La batalla de Gaugamela tuvo lugar el 1 de octubre de 331 a. C. en las proximidades de la ribera del río Bumodos, tributario del Gran Zab, a unos 27 km al noreste de Mosul y a 52 km de Arbela. En ella se enfrentaron el ejército persa a las órdenes de su rey, Darío III, y el ejército macedonio bajo el mando de Alejandro Magno. Darío eligió esta localización debido a que era una amplia llanura que favorecía a sus numerosas fuerzas montadas. Sin embargo, fue derrotado y la batalla marcó el hundimiento del Imperio persa.  Gaugamela es considerada como una obra maestra en la táctica militar y la mayor victoria de Alejandro Magno."
+  },
+  "commons": {
+    "file": "Battle of Gaugamela.jpg",
+    "author": "Jan Brueghel the Elder",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Gaugamela.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Battle_of_Gaugamela.jpg/960px-Battle_of_Gaugamela.jpg",
+    "allowed": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "qid": "Q747589",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q747589",
+    "labels": {
+      "es": "Batalla de Isandhlwana",
+      "en": "Battle of Isandlwana"
+    },
+    "descriptions": {
+      "es": "batalla de la guerra anglo-zulú (1879)",
+      "en": "1879 first major encounter in the Anglo–Zulu War"
+    },
+    "coords": [
+      -28.35638888888889,
+      30.6525
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": {
+        "y": 1879,
+        "m": 1,
+        "d": 22,
+        "precision": 11
+      }
+    },
+    "image": "Isandlwana.jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q729768"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Isandlwana",
+      "enwiki": "Battle of Isandlwana",
+      "count": 31
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Isandlwana",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Isandlwana",
+    "rev": 175572531,
+    "extract": "La batalla de Isandhlwana tuvo lugar el 22 de enero de 1879 en el contexto de la guerra anglo-zulú. Fue la primera gran batalla de la guerra entre el Imperio británico y el Reino zulú. Once días después de que los británicos comenzaran la invasión del territorio zulú en Sudáfrica, un ejército nativo formado por unos veinte mil soldados atacó a una columna del ejército británico compuesta por mil ochocientos hombres, algunos de ellos africanos y, quizás, cuatrocientos civiles. Los zulúes estaban armados principalmente con azagayas, lanzas de punta de hierro y escudos de piel de vaca, aunque también contaban con varios mosquetes y fusiles viejos. Las tropas británicas y coloniales iban armadas con modernos fusiles de retrocarga Martini-Henry, dos cañones de montaña de 76 mm y una batería de cohetes Hale. A pesar de la tremenda diferencia en tecnología militar, el gran número de soldados zulúes acabó derrotando a un contingente británico mal dirigido y desplegado, que sufrió 1300 muertos, entre ellos todos los que lucharon en primera línea de combate. El ejército zulú contabilizó alrededor de mil caídos."
+  },
+  "commons": {
+    "file": "Isandlwana.jpg",
+    "author": "After John Charles Dollman",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Isandlwana.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/38/Isandlwana.jpg",
+    "allowed": true
+  }
+}

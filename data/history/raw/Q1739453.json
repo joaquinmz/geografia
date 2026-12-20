@@ -1,0 +1,59 @@
+{
+  "qid": "Q1739453",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q1739453",
+    "labels": {
+      "es": "Central nuclear de Óbninsk",
+      "en": "Obninsk Nuclear Power Plant"
+    },
+    "descriptions": {
+      "es": null,
+      "en": "first in the world reactor electricity"
+    },
+    "coords": [
+      55.083888888888886,
+      36.57138888888889
+    ],
+    "dates": {
+      "start": {
+        "y": 1954,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Obninsk-AES.jpg",
+    "instanceOf": [
+      "Q134447",
+      "Q1081138"
+    ],
+    "countries": [
+      "Q159",
+      "Q15180"
+    ],
+    "sitelinks": {
+      "eswiki": "Central nuclear de Óbninsk",
+      "enwiki": "Obninsk Nuclear Power Plant",
+      "count": 26
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Central nuclear de Óbninsk",
+    "url": "https://es.wikipedia.org/wiki/Central_nuclear_de_%C3%93bninsk",
+    "rev": 157816655,
+    "extract": "La Central nuclear de Óbninsk (en ruso: Обнинская атомная электростанция) fue una central nuclear soviética ubicada en Óbninsk, actual Rusia y que entró en funcionamiento el 26 de junio de 1954, convirtiéndose en la primera central nuclear civil de la historia. Tenía un reactor de uranio y grafito, de tipo AM-1 (en ruso: Atom Mirnij átomo pacífico). Generaba 5 MW con solo un 17% de rendimiento térmico. \nFue desactivada el 29 de abril de 2002 y convertida en un museo."
+  },
+  "commons": {
+    "file": "Obninsk-AES.jpg",
+    "author": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Obninsk-AES.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Obninsk-AES.jpg/960px-Obninsk-AES.jpg",
+    "allowed": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "qid": "Q160236",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q160236",
+    "labels": {
+      "es": "Museo Metropolitano de Arte",
+      "en": "Metropolitan Museum of Art"
+    },
+    "descriptions": {
+      "es": "museo de arte en Nueva York, Estados Unidos",
+      "en": "art museum in New York City, United States"
+    },
+    "coords": [
+      40.779444444444444,
+      -73.96333333333334
+    ],
+    "dates": {
+      "start": {
+        "y": 1870,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Metropolitan Museum of Art (The Met) - Central Park, NYC.jpg",
+    "instanceOf": [
+      "Q207694",
+      "Q2085381",
+      "Q11396960",
+      "Q163740"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Museo Metropolitano de Arte",
+      "enwiki": "Metropolitan Museum of Art",
+      "count": 87
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Museo Metropolitano de Arte",
+    "url": "https://es.wikipedia.org/wiki/Museo_Metropolitano_de_Arte",
+    "rev": 176541511,
+    "extract": "El Museo Metropolitano de Arte (en inglés: Metropolitan Museum of Art o simplemente Met) es uno de los museos de arte más destacados  del mundo. Situado en el distrito de Manhattan, en la ciudad de Nueva York (Estados Unidos), abrió sus puertas el 20 de febrero de 1872.​​​​​\nLa colección del museo es de más de dos millones de obras de arte de todo el mundo.​ Las colecciones abarcan desde tesoros de la antigüedad clásica, representada en sus galerías de Grecia y Chipre, hasta pinturas y esculturas de casi todos los maestros de Europa, y una gran colección de obras estadounidenses. Se exponen obras maestras de Rafael, Tiziano, el Greco, Rembrandt, Velázquez, Picasso, Pollock, Braque, Van Gogh​ y muchos más.​​​​​\nEl museo posee además un gran acervo de arte egipcio, africano, asiático, de Oceanía, Oriente Medio, bizantino e islámico. Las galerías André Meyer encierran grandes obras de arte europeo del siglo XIX, con particular énfasis en los pintores impresionistas y post-impresionistas, así como una gran colección de esculturas de Rodin.​​ Sus salas y demás estancias suman unos 200 000 metros cuadrados, por lo cual es el cuarto museo más grande del mundo."
+  },
+  "commons": {
+    "file": "Metropolitan Museum of Art (The Met) - Central Park, NYC.jpg",
+    "author": "Hugo Schneider",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park,_NYC.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg/960px-Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg",
+    "allowed": true
+  }
+}

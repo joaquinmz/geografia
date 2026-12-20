@@ -1,0 +1,59 @@
+{
+  "qid": "Q390003",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q390003",
+    "labels": {
+      "es": "Einsteinhaus",
+      "en": "Einsteinhaus"
+    },
+    "descriptions": {
+      "es": "museo y antigua residencia de Albert Einstein en la ciudad de Berna, Suiza",
+      "en": "museum and a former residence of Albert Einstein in the city of Bern, Switzerland"
+    },
+    "coords": [
+      46.94767,
+      7.44997
+    ],
+    "dates": {
+      "start": {
+        "y": 1979,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Albert einstein house bern.JPG",
+    "instanceOf": [
+      "Q33506",
+      "Q699405",
+      "Q24699794"
+    ],
+    "countries": [
+      "Q39"
+    ],
+    "sitelinks": {
+      "eswiki": "Einsteinhaus",
+      "enwiki": "Einsteinhaus",
+      "count": 10
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Einsteinhaus",
+    "url": "https://es.wikipedia.org/wiki/Einsteinhaus",
+    "rev": 172971707,
+    "extract": "Einsteinhouse (alemán: Casa de Einstein) es un museo organizado en la antigua residencia de Albert Einstein, ubicada en la calle Kramgasse 49 de Berna, Suiza.\nConmemora la estancia de Einstein en Berna desde 1902 hasta 1909. El edificio conserva el estilo de decoración de la época, y está abierto al público.\nUn apartamento en el segundo piso de la casa fue ocupado por Albert Einstein, su esposa Mileva Marić y su hijo Hans Albert Einstein desde 1903 hasta 1905. Esta época coincidió con los Años maravillosos de Einstein, durante los que redactó una serie de artículos que contribuyeron sustancialmente a la fundación de la física moderna. Fueron escritos por Einstein en 1905, mientras trabajaba en el Instituto Federal de la Propiedad Intelectual. Desarrolló algunas de sus teorías fundamentales y revolucionarias de la física moderna, incluyendo la teoría de la relatividad y su ecuación E=mc².\nLas condiciones de vida de Einstein y de su familia se muestran con precisión en el apartamento del segundo piso, decorado con muebles de aquella época. La biografía de Einstein y distintos documentos acerca de su vida y obra se exhiben en la tercera planta.\nUna exposición permanente más grande se encuentra en el Museo de Historia de Berna."
+  },
+  "commons": {
+    "file": "Albert einstein house bern.JPG",
+    "author": "Dsmntl",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Albert_einstein_house_bern.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Albert_einstein_house_bern.JPG/960px-Albert_einstein_house_bern.JPG",
+    "allowed": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "qid": "Q207342",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q207342",
+    "labels": {
+      "es": "Prueba Trinity",
+      "en": "Trinity"
+    },
+    "descriptions": {
+      "es": "prueba nuclear",
+      "en": "1945 first detonation of a nuclear weapon"
+    },
+    "coords": [
+      33.67722222222222,
+      -106.47527777777778
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": {
+        "y": 1945,
+        "m": 7,
+        "d": 16,
+        "precision": 11
+      }
+    },
+    "image": "Trinity Test Fireball 16ms.jpg",
+    "instanceOf": [
+      "Q2656967",
+      "Q210112"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Prueba Trinity",
+      "enwiki": "Trinity (nuclear test)",
+      "count": 52
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Prueba Trinity",
+    "url": "https://es.wikipedia.org/wiki/Prueba_Trinity",
+    "rev": 174831108,
+    "extract": "La prueba Trinity fue la primera explosión de un arma nuclear realizada por el ser humano, llevada a cabo por los Estados Unidos el 16 de julio de 1945, durante la Segunda Guerra Mundial. La bomba detonada usaba como material fisionable plutonio, igual que la lanzada más tarde sobre Nagasaki, Japón.\nAntes de iniciarse la Segunda Guerra Mundial, la física austriaca Lise Meitner, quien había partido de Berlín a Estocolmo en 1938, y Otto Robert Frisch explicaron el fenómeno de la fisión nuclear, observado en el laboratorio de Otto Hahn en Berlín. Las noticias llegaron a los Estados Unidos en enero de 1939 por medio de Niels Bohr, lo que desencadenó en los Estados Unidos una gran actividad científica y tecnológica que culminaría en la prueba Trinity en julio de 1945."
+  },
+  "commons": {
+    "file": "Trinity Test Fireball 16ms.jpg",
+    "author": "Berlyn Brixner / Los Alamos National Laboratory",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Trinity_Test_Fireball_16ms.jpg/960px-Trinity_Test_Fireball_16ms.jpg",
+    "allowed": true
+  }
+}

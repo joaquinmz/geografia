@@ -1,0 +1,59 @@
+{
+  "qid": "Q390028",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q390028",
+    "labels": {
+      "es": "Independence Hall",
+      "en": "Independence Hall"
+    },
+    "descriptions": {
+      "es": "edificio histórico ubicado en Filadelfia, Pensilvania, Estados Unidos de América",
+      "en": "historic building in Philadelphia, Pennsylvania, USA"
+    },
+    "coords": [
+      39.948888888889,
+      -75.15
+    ],
+    "dates": {
+      "start": {
+        "y": 1753,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Exterior of the Independence Hall, Aug 2019.jpg",
+    "instanceOf": [
+      "Q30124446",
+      "Q358",
+      "Q839954"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Independence Hall",
+      "enwiki": "Independence Hall",
+      "count": 47
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Independence Hall",
+    "url": "https://es.wikipedia.org/wiki/Independence_Hall",
+    "rev": 176662459,
+    "extract": "Independence Hall es un monumento nacional (National landmark) de los Estados Unidos de América situado en Filadelfia (Pensilvania), en Chestnut Street, entre las calles Quinta y Sexta. Es conocido fundamentalmente como el lugar en el que se debatió y adoptó la Declaración de Independencia de los Estados Unidos.\nEl edificio forma parte del Parque Nacional Histórico de la Independencia, autorizado el 28 de junio de 1948 y establecido el 4 de julio de 1956. También fue declarado Patrimonio de la Humanidad por la Unesco en 1979."
+  },
+  "commons": {
+    "file": "Exterior of the Independence Hall, Aug 2019.jpg",
+    "author": "Mys 721tx",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Independence_Hall,_Aug_2019.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg/960px-Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg",
+    "allowed": true
+  }
+}

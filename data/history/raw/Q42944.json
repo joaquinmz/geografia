@@ -1,0 +1,59 @@
+{
+  "qid": "Q42944",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q42944",
+    "labels": {
+      "es": "Organización Europea para la Investigación Nuclear",
+      "en": "CERN"
+    },
+    "descriptions": {
+      "es": "centro de investigación multinacional",
+      "en": "international organization which operates the world's largest particle physics laboratory"
+    },
+    "coords": [
+      46.234493,
+      6.049129
+    ],
+    "dates": {
+      "start": {
+        "y": 1954,
+        "m": 9,
+        "d": 29,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "CERN-aerial 1.jpg",
+    "instanceOf": [
+      "Q484652",
+      "Q109909183"
+    ],
+    "countries": [
+      "Q39",
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Organización Europea para la Investigación Nuclear",
+      "enwiki": "CERN",
+      "count": 97
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Organización Europea para la Investigación Nuclear",
+    "url": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Europea_para_la_Investigaci%C3%B3n_Nuclear",
+    "rev": 174288143,
+    "extract": "La Organización Europea para la Investigación Nuclear (nombre oficial en español),​ comúnmente conocida por la sigla CERN (sigla provisional utilizada en 1952, que responde al nombre en francés Conseil Européen pour la Recherche Nucléaire, es decir, Consejo Europeo para la Investigación Nuclear),​ es una organización de investigación europea que opera el laboratorio de Física más grande del mundo.\nLa organización tiene 22 Estados miembros​ —Israel es el único país no europeo con una membresía plena concedida—​ y está oficialmente observado por las Naciones Unidas.​\nEl laboratorio principal, también llamado con el acrónimo CERN, está situado en Suiza, en la comuna de Meyrin, cerca de la frontera con Francia.\nComo instalación internacional que es, el CERN no está oficialmente bajo jurisdicción francesa ni suiza. Los Estados miembros contribuyen conjunta y anualmente con 1 000 millones de CHF (aproximadamente 664 millones de euros o 1 000 millones de dólares).​\nEl centro fue premiado en 2013 con el Premio Príncipe de Asturias de Investigación Científica y Técnica junto a Peter Higgs,  y François Englert."
+  },
+  "commons": {
+    "file": "CERN-aerial 1.jpg",
+    "author": "Brücke-Osteuropa",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:CERN-aerial_1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/CERN-aerial_1.jpg/960px-CERN-aerial_1.jpg",
+    "allowed": true
+  }
+}

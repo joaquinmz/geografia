@@ -1,0 +1,58 @@
+{
+  "qid": "Q272434",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q272434",
+    "labels": {
+      "es": "The Globe",
+      "en": "Globe Theatre"
+    },
+    "descriptions": {
+      "es": "antiguo teatro de Londres, Inglaterra, asociado con William Shakespeare",
+      "en": "former theatre in London, England, associated with William Shakespeare"
+    },
+    "coords": [
+      51.50666666666667,
+      -0.09472222222222222
+    ],
+    "dates": {
+      "start": {
+        "y": 1599,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Hollar Globe.gif",
+    "instanceOf": [
+      "Q24354",
+      "Q64654999"
+    ],
+    "countries": [
+      "Q145"
+    ],
+    "sitelinks": {
+      "eswiki": "The Globe",
+      "enwiki": "Globe Theatre",
+      "count": 45
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "The Globe",
+    "url": "https://es.wikipedia.org/wiki/The_Globe",
+    "rev": 176573537,
+    "extract": "El Globe Theatre fue un teatro de Londres, Inglaterra, asociado con William Shakespeare. Fue construido en 1599 por la compañía teatral de Shakespeare, los Lord Chamberlain's Men, en unos terrenos propiedad de Thomas Brend y heredados por su hijo Nicholas Brend y su nieto Sir Matthew Brend, y fue destruido por un incendio el 29 de junio de 1613.​ En junio de 1614 se construyó un segundo Globe Theatre en ese mismo lugar, que estuvo en funcionamiento hasta que fue cerrado por una ordenanza emitida el 6 de septiembre de 1642.​\nEn 1997 abrió sus puertas una reconstrucción moderna del Globe, llamada Shakespeare's Globe, aproximadamente a 230 metros de la parcela del teatro original.​ Desde 1909, el actual Teatro Gielgud se llamó Globe Theatre, hasta que fue renombrado en honor a John Gielgud en 1994."
+  },
+  "commons": {
+    "file": "Hollar Globe.gif",
+    "author": "Wenceslaus Hollar",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hollar_Globe.gif",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Hollar_Globe.gif",
+    "allowed": true
+  }
+}

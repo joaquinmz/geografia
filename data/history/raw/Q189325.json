@@ -1,0 +1,59 @@
+{
+  "qid": "Q189325",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q189325",
+    "labels": {
+      "es": "Laboratorio de Propulsión a Reacción",
+      "en": "Jet Propulsion Laboratory"
+    },
+    "descriptions": {
+      "es": "centro de investigación y desarrollo de la NASA",
+      "en": "research and development center and NASA field center in California, United States"
+    },
+    "coords": [
+      34.201388888888886,
+      -118.1725
+    ],
+    "dates": {
+      "start": {
+        "y": 1936,
+        "m": 10,
+        "d": 31,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Site du JPL en Californie.jpg",
+    "instanceOf": [
+      "Q16986465",
+      "Q1192221",
+      "Q22338329"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Laboratorio de Propulsión a Chorro",
+      "enwiki": "Jet Propulsion Laboratory",
+      "count": 56
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Laboratorio de Propulsión a Chorro",
+    "url": "https://es.wikipedia.org/wiki/Laboratorio_de_Propulsi%C3%B3n_a_Chorro",
+    "rev": 175314753,
+    "extract": "El Laboratorio de Propulsión a Reacción o Laboratorio de Propulsión a Chorro​ —JPL por sus siglas en inglés: Jet Propulsion Laboratory—, ubicado en La Cañada Flintridge, cerca de Los Ángeles (Estados Unidos), es un centro dedicado a la construcción y operación de naves espaciales no tripuladas para la agencia espacial estadounidense NASA.\nFundado en la década de 1930 por investigadores de Caltech, el JPL es propiedad de la NASA y está gestionado por el cercano Instituto Tecnológico de California (Caltech).​ La función principal del laboratorio es la construcción y operación de naves espaciales robóticas planetarias, aunque también realiza misiones en órbita terrestre y de astronomía. También es responsable del funcionamiento de la Red del Espacio Profundo.\nEntre los principales proyectos activos del laboratorio se encuentran la misión Mars 2020, que incluye el explorador Perseverance y el helicóptero de Marte Ingenuity; la misión Mars Science Laboratory, incluyendo el rover Curiosity; el módulo de aterrizaje InSight (Exploración interior mediante investigaciones sísmicas, geodésicas y de transporte de calor); la nave espacial Mars Reconnaissance Orbiter; la nave espacial Juno que orbita alrededor de Júpiter; el satélite SMAP para el control de la humedad del suelo en la superficie terrestre; el telescopio de rayos X NuSTAR; y el próximo orbitador de asteroides Psyche. También es responsable de gestionar la Base de datos de cuerpos pequeños del JPL, y proporciona datos físicos y listas de publicaciones de todos los cuerpos pequeños del sistema solar conocidos.\nEl Centro de Operaciones de Vuelos Espaciales y el Simulador Espacial de Veinticinco Pies del JPL han sido designados Monumento Histórico Nacional."
+  },
+  "commons": {
+    "file": "Site du JPL en Californie.jpg",
+    "author": "NASA",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Site_du_JPL_en_Californie.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Site_du_JPL_en_Californie.jpg/960px-Site_du_JPL_en_Californie.jpg",
+    "allowed": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "qid": "Q155921",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q155921",
+    "labels": {
+      "es": "Bletchley Park",
+      "en": "Bletchley Park"
+    },
+    "descriptions": {
+      "es": "oficina del MI6 para descifrar mensajes durante la Segunda Guerra Mundial",
+      "en": "WWII code-breaking site and British country house, and museum, United Kingdom"
+    },
+    "coords": [
+      51.99805555555555,
+      -0.7411111111111112
+    ],
+    "dates": {
+      "start": {
+        "y": 1877,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Bletchley Park Mansion.jpg",
+    "instanceOf": [
+      "Q2087181",
+      "Q1343246",
+      "Q2772772",
+      "Q115154402"
+    ],
+    "countries": [
+      "Q145"
+    ],
+    "sitelinks": {
+      "eswiki": "Bletchley Park",
+      "enwiki": "Bletchley Park",
+      "count": 38
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Bletchley Park",
+    "url": "https://es.wikipedia.org/wiki/Bletchley_Park",
+    "rev": 174262949,
+    "extract": "Bletchley Park es el nombre de una instalación militar localizada en Buckinghamshire, Inglaterra, en la que se realizaron los trabajos de descifrado de códigos alemanes durante la Segunda Guerra Mundial. Recibe su nombre de la mansión victoriana que domina el enclave. La primera computadora Colossus fue diseñada y construida en Bletchley Park, y permitió romper los códigos de la máquina alemana Enigma.​ Gran parte de su personal, en torno al 75 %, fueron mujeres, entre ellas la matemática Ann Mitchell.​"
+  },
+  "commons": {
+    "file": "Bletchley Park Mansion.jpg",
+    "author": "DeFacto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bletchley_Park_Mansion.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bletchley_Park_Mansion.jpg/960px-Bletchley_Park_Mansion.jpg",
+    "allowed": true
+  }
+}

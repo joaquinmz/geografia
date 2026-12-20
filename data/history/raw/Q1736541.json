@@ -1,0 +1,55 @@
+{
+  "qid": "Q1736541",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q1736541",
+    "labels": {
+      "es": "Astillero de Gdańsk",
+      "en": "Gdańsk Shipyard"
+    },
+    "descriptions": {
+      "es": "Astillero polaco",
+      "en": "shipyard in Gdańsk, Poland"
+    },
+    "coords": null,
+    "dates": {
+      "start": {
+        "y": 1945,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "StoczniaGdanska2.jpg",
+    "instanceOf": [
+      "Q4830453",
+      "Q190928"
+    ],
+    "countries": [
+      "Q36"
+    ],
+    "sitelinks": {
+      "eswiki": "Astillero de Gdansk",
+      "enwiki": "Gdańsk Shipyard",
+      "count": 25
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Astillero de Gdansk",
+    "url": "https://es.wikipedia.org/wiki/Astillero_de_Gdansk",
+    "rev": 173165570,
+    "extract": "El Astillero de Gdańsk (Stocznia Gdańska) es uno de los mayores astilleros polacos. Está situado en Gdańsk, en la ribera izquierda del Martwa Wisła y en la isla Ostrów. Fue creado tras 1945 en los terrenos previamente ocupados por los astilleros Kaiserliche Werft (fundado en 1844) y Schichau-Werft (fundado en 1890). Durante la época de la República Popular de Polonia fue conocido como el Astillero Lenin. Tiene la categoría de Patrimonio Europeo.\nEl astillero Gdansk obtuvo fama internacional cuando fue fundado el sindicato Solidaridad (Solidarność) en septiembre de 1980."
+  },
+  "commons": {
+    "file": "StoczniaGdanska2.jpg",
+    "author": "Stanislaw Kosiedowski",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:StoczniaGdanska2.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5a/StoczniaGdanska2.jpg",
+    "allowed": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "qid": "Q1181004",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q1181004",
+    "labels": {
+      "es": "Plaza Dealey",
+      "en": "Dealey Plaza"
+    },
+    "descriptions": {
+      "es": "plaza de Dallas, Estados Unidos, lugar del asesinato de JFK",
+      "en": "historic district in Dallas, Dallas County, Texas"
+    },
+    "coords": [
+      32.77861111111111,
+      -96.8086111111111
+    ],
+    "dates": {
+      "start": {
+        "y": 1940,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "View of Dealey Plaza from Reunion Tower August 2015 01.jpg",
+    "instanceOf": [
+      "Q15243209"
+    ],
+    "countries": [
+      "Q30"
+    ],
+    "sitelinks": {
+      "eswiki": "Plaza Dealey",
+      "enwiki": "Dealey Plaza",
+      "count": 19
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Plaza Dealey",
+    "url": "https://es.wikipedia.org/wiki/Plaza_Dealey",
+    "rev": 171924375,
+    "extract": "La plaza Dealey es una plaza de la ciudad de Dallas, Texas, Estados Unidos, famosa por ser el lugar donde fue asesinado el presidente de Estados Unidos, John F. Kennedy, el 22 de noviembre de 1963."
+  },
+  "commons": {
+    "file": "View of Dealey Plaza from Reunion Tower August 2015 01.jpg",
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:View_of_Dealey_Plaza_from_Reunion_Tower_August_2015_01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/View_of_Dealey_Plaza_from_Reunion_Tower_August_2015_01.jpg/960px-View_of_Dealey_Plaza_from_Reunion_Tower_August_2015_01.jpg",
+    "allowed": true
+  }
+}

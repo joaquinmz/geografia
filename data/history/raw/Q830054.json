@@ -1,0 +1,59 @@
+{
+  "qid": "Q830054",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q830054",
+    "labels": {
+      "es": "Catedral de Santa Sofía",
+      "en": "Saint Sophia Cathedral"
+    },
+    "descriptions": {
+      "es": "monumento arquitectónico religioso en Ucrania",
+      "en": "cathedral in Kyiv, Ukraine"
+    },
+    "coords": [
+      50.452777777778,
+      30.514444444444
+    ],
+    "dates": {
+      "start": {
+        "y": 1001,
+        "m": null,
+        "d": null,
+        "precision": 7
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "80-391-0151 Kyiv St.Sophia's Cathedral RB 18 2 (cropped).jpg",
+    "instanceOf": [
+      "Q56242225",
+      "Q811165",
+      "Q16970"
+    ],
+    "countries": [
+      "Q212"
+    ],
+    "sitelinks": {
+      "eswiki": "Catedral de Santa Sofía (Kiev)",
+      "enwiki": "Saint Sophia Cathedral, Kyiv",
+      "count": 63
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Catedral de Santa Sofía (Kiev)",
+    "url": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Sof%C3%ADa_(Kiev)",
+    "rev": 172321158,
+    "extract": "La catedral de Santa Sofía en Kiev (en ucraniano: Собор Святої Софії, Sobor Sviatoyi Sofiyi) es un monumento arquitectónico sobresaliente de la Rus de Kiev. Hoy en día, es uno de los monumentos más conocidos de la ciudad y el primer patrimonio ucraniano inscrito de la Lista del Patrimonio Mundial de la Unesco, junto con el Monasterio de las Cuevas de Kiev.\nEl complejo de la catedral es el principal componente del Santuario Nacional «Sofía de Kiev», la institución estatal responsable de la conservación del complejo catedralicio junto con otros monumentos históricos de la ciudad."
+  },
+  "commons": {
+    "file": "80-391-0151 Kyiv St.Sophia's Cathedral RB 18 2 (cropped).jpg",
+    "author": "Rbrechko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2_(cropped).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2_%28cropped%29.jpg/960px-80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2_%28cropped%29.jpg",
+    "allowed": true
+  }
+}

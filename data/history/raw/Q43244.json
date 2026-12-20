@@ -1,0 +1,59 @@
+{
+  "qid": "Q43244",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q43244",
+    "labels": {
+      "es": "Faro de Alejandría",
+      "en": "Lighthouse of Alexandria"
+    },
+    "descriptions": {
+      "es": "faro en la isla de Faro, Alejandría, Egipto y parte de las siete maravillas del mundo antiguo",
+      "en": "lighthouse in Egypt, built in the 3rd century BC and destroyed in the Middle Ages"
+    },
+    "coords": [
+      31.214167,
+      29.885
+    ],
+    "dates": {
+      "start": {
+        "y": -279,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Lighthouse - Thiersch.png",
+    "instanceOf": [
+      "Q39715",
+      "Q19860854",
+      "Q66108498"
+    ],
+    "countries": [
+      "Q79"
+    ],
+    "sitelinks": {
+      "eswiki": "Faro de Alejandría",
+      "enwiki": "Lighthouse of Alexandria",
+      "count": 94
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Faro de Alejandría",
+    "url": "https://es.wikipedia.org/wiki/Faro_de_Alejandr%C3%ADa",
+    "rev": 176323683,
+    "extract": "El Faro de Alejandría (en griego: Φάρος της Αλεξάνδρειας) fue una torre construida en el siglo III a. C. durante la dinastía ptolemaica, en el reinado de Ptolomeo II (280-247 a. C.) en la isla de Faro en Alejandría, Egipto, para servir como punto de referencia del puerto y como faro, con una altura estimada de al menos 100 metros. Fue una de las estructuras más altas hechas por el hombre durante muchos siglos, y forma parte de las siete maravillas del mundo antiguo por Antípatro de Sidón.​\nEl faro fue gravemente dañado por tres terremotos acontecidos entre los años 956 y 1323,​ convirtiéndose en un edificio en ruinas. Fue la tercera maravilla del mundo antiguo más longeva, tras el Mausoleo de Halicarnaso y la Gran Pirámide de Guiza, sobreviviendo en parte hasta 1480, cuando las últimas piedras fueron utilizadas en la construcción del Fuerte de Qaitbey en el mismo lugar.\nEn 1994, un grupo de arqueólogos franceses descubrieron numerosos restos del faro en la plataforma marina mientras buceaban a escasa profundidad en el puerto oriental de Alejandría.​ En 2016 el ministro de Antigüedades de Egipto anunció algunos proyectos para convertir las ruinas subacuáticas de Alejandría, incluyendo el faro, en un museo subacuático.​"
+  },
+  "commons": {
+    "file": "Lighthouse - Thiersch.png",
+    "author": "Prof. Hermann Thiersch (1874–1939)",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lighthouse_-_Thiersch.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lighthouse_-_Thiersch.png/960px-Lighthouse_-_Thiersch.png",
+    "allowed": true
+  }
+}

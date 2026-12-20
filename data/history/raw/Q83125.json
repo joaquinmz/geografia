@@ -1,0 +1,61 @@
+{
+  "qid": "Q83125",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q83125",
+    "labels": {
+      "es": "puente de la Torre",
+      "en": "Tower Bridge"
+    },
+    "descriptions": {
+      "es": "puente levadizo situado en Londres",
+      "en": "bascule and suspension bridge in London"
+    },
+    "coords": [
+      51.50555555555555,
+      -0.07527777777777778
+    ],
+    "dates": {
+      "start": {
+        "y": 1886,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "London - London Tower Bridge - 140806 171049.jpg",
+    "instanceOf": [
+      "Q911663",
+      "Q12042110",
+      "Q537127",
+      "Q12570",
+      "Q132775289"
+    ],
+    "countries": [
+      "Q145"
+    ],
+    "sitelinks": {
+      "eswiki": "Puente de la Torre",
+      "enwiki": "Tower Bridge",
+      "count": 85
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Puente de la Torre",
+    "url": "https://es.wikipedia.org/wiki/Puente_de_la_Torre",
+    "rev": 171670431,
+    "extract": "El Puente de la Torre (en inglés: Tower Bridge) es un puente basculante y colgante de Londres, construido entre 1886 y 1894, que cruza el río Támesis cerca de la Torre de Londres y se ha convertido en uno de los símbolos de la ciudad. Por esto, es confundido a veces con el Puente de Londres, situado unos ochocientos metros río arriba. El Puente de la Torre es uno de los cinco puentes de Londres que son actualmente propiedad de Bridge House Estates, un fideicomiso de caridad supervisado por la City of London Corporation. Es el único de los puentes del fideicomiso que no conectan directamente la City de Londres con la orilla de Southwark, dado que su lado norte está en Tower Hamlets. Construido entre 1886 y 1894, fue diseñado por Horace Jones, correspondiendo el proyecto de ingeniería a John Wolfe Barry con la ayuda de Henry Marc Brunel.​\nEl puente consiste en dos torres de puente unidas entre sí en la parte superior por dos pasarelas horizontales, diseñadas para resistir las fuerzas horizontales de tensión ejercidas por las secciones colgantes del puente que se encuentran a ambos lados de las torres. Las componentes verticales de las fuerzas en las secciones colgantes y las reacciones verticales de las dos pasarelas son soportadas por las dos robustas torres. Los pivotes basculantes y la maquinaria están alojados en la base de cada torre. Antes de su restauración en la década de 2010, los colores del puente databan de 1977, cuando fue pintado de rojo, blanco y azul para el Jubileo de Plata de la reina Isabel II. Sus colores fueron posteriormente restaurados a azul y blanco.​​\nLa cubierta del puente es accesible libremente a vehículos y peatones, mientras que las torres gemelas del puente, las pasarelas y las salas de máquinas victorianas forman parte de la Tower Bridge Exhibition, y para acceder a ella hay que pagar una entrada. Las estaciones más cercanas del Metro de Londres son Tower Hill en las líneas Circle y District, London Bridge en las líneas Jubilee y Northern y Bermondsey en la línea Jubilee, y la estación más cercana del Docklands Light Railway es Tower Gateway.​ Las estaciones más cercanas de National Rail son Fenchurch Street y London Bridge."
+  },
+  "commons": {
+    "file": "London - London Tower Bridge - 140806 171049.jpg",
+    "author": "Barcex",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:London_-_London_Tower_Bridge_-_140806_171049.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/London_-_London_Tower_Bridge_-_140806_171049.jpg/960px-London_-_London_Tower_Bridge_-_140806_171049.jpg",
+    "allowed": true
+  }
+}

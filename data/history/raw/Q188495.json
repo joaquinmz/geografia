@@ -1,0 +1,59 @@
+{
+  "qid": "Q188495",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q188495",
+    "labels": {
+      "es": "Batalla de Azincourt",
+      "en": "Battle of Agincourt"
+    },
+    "descriptions": {
+      "es": "batalla con victoria inglesa en la Guerra de los Cien Años",
+      "en": "1415 English victory in the Hundred Years' War"
+    },
+    "coords": [
+      50.463333333333,
+      2.1413888888889
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": {
+        "y": 1415,
+        "m": 10,
+        "d": 25,
+        "precision": 11
+      }
+    },
+    "image": "Battle of Agincourt, St. Alban's Chronicle by Thomas Walsingham.jpg",
+    "instanceOf": [
+      "Q178561",
+      "Q40890151"
+    ],
+    "countries": [
+      "Q70972",
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Azincourt",
+      "enwiki": "Battle of Agincourt",
+      "count": 59
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Azincourt",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Azincourt",
+    "rev": 175416530,
+    "extract": "La batalla de Azincourt fue una inesperada victoria que las fuerzas inglesas lograron sobre las tropas francesas en el otoño de 1415 en esta población del norte de Francia, en el transcurso de la guerra de los Cien Años. Azincourt fue un hito clave de ese larguísimo conflicto, que dio inicio a una nueva fase del mismo, en que los ingleses se apoderaron de media Francia. Superados ampliamente en número (sextuplicados, según algunas fuentes), los soldados de Enrique V de Inglaterra pretendían restaurar los derechos de su rey sobre los territorios que su corona poseía en Francia."
+  },
+  "commons": {
+    "file": "Battle of Agincourt, St. Alban's Chronicle by Thomas Walsingham.jpg",
+    "author": "Unknown - Ms 6 f.243 Battle of Agincourt, 1415, English with Flemish illuminations, from the 'St. Alban's Chronicle' by Thomas Walsingham (vellum), English School, (15th century)",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Agincourt,_St._Alban%27s_Chronicle_by_Thomas_Walsingham.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Battle_of_Agincourt%2C_St._Alban%27s_Chronicle_by_Thomas_Walsingham.jpg/960px-Battle_of_Agincourt%2C_St._Alban%27s_Chronicle_by_Thomas_Walsingham.jpg",
+    "allowed": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "qid": "Q151198",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q151198",
+    "labels": {
+      "es": "Campo de concentración de Dachau",
+      "en": "Dachau concentration camp"
+    },
+    "descriptions": {
+      "es": "campo de concentración nazi en Múnich",
+      "en": "Nazi concentration camp in Bavaria (1933-1945), with the center in the town of Dachau and a large number of geograhically distributed subcamps"
+    },
+    "coords": [
+      48.2699,
+      11.4683
+    ],
+    "dates": {
+      "start": {
+        "y": 1933,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Prisoners liberation dachau.jpg",
+    "instanceOf": [
+      "Q328468",
+      "Q173462",
+      "Q857833"
+    ],
+    "countries": [
+      "Q7318"
+    ],
+    "sitelinks": {
+      "eswiki": "Campo de concentración de Dachau",
+      "enwiki": "Dachau concentration camp",
+      "count": 63
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Campo de concentración de Dachau",
+    "url": "https://es.wikipedia.org/wiki/Campo_de_concentraci%C3%B3n_de_Dachau",
+    "rev": 176801873,
+    "extract": "El campo de concentración de Dachau fue un campo de concentración nazi cercano al pueblo de Dachau, a 13 km al noroeste de Múnich, en Baviera (sur de Alemania).\nEl campo fue construido sobre una fábrica de pólvora en desuso y sus instalaciones principales fueron terminadas el 21 de marzo de 1933. Al día siguiente, fueron internados en el campo​ los primeros presos, unos 150 comunistas y socialdemócratas.​\nGestionado al principio por las SA y SS locales, desde 1934 estuvo bajo la autoridad de las SS. Fue escenario de castigos tremendamente crueles y fue modelo del sistema de campos ordenado y eficaz. Su gestor principal, Theodor Eicke, nombrado por Heinrich Himmler, fue el responsable de que los prisioneros fueran considerados como enemigos infrahumanos del Estado y del especial tratamiento dado a los judíos, en forma de castigos aniquiladores desde el punto de vista físico y psicológico. En Dachau se realizaron también cientos de experimentos médicos ilegales e inhumanos.​ El campo estuvo abierto desde el 22 de marzo de 1933 hasta su liberación el 29 de abril de 1945.\nJunto con el mucho más grande campo de concentración de Auschwitz, Dachau es uno de los campos de concentración nazis más conocidos y visitados por el público."
+  },
+  "commons": {
+    "file": "Prisoners liberation dachau.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Prisoners_liberation_dachau.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Prisoners_liberation_dachau.jpg/960px-Prisoners_liberation_dachau.jpg",
+    "allowed": true
+  }
+}

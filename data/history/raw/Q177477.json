@@ -1,0 +1,61 @@
+{
+  "qid": "Q177477",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q177477",
+    "labels": {
+      "es": "Cosmódromo de Baikonur",
+      "en": "Baikonur Cosmodrome"
+    },
+    "descriptions": {
+      "es": "instalación de lanzamiento espacial",
+      "en": "cosmodrome in Kazakhstan, used by Russia"
+    },
+    "coords": [
+      45.9648,
+      63.3051
+    ],
+    "dates": {
+      "start": {
+        "y": 1955,
+        "m": 6,
+        "d": 2,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Soyuz expedition 19 launch pad.jpg",
+    "instanceOf": [
+      "Q194188",
+      "Q139591396",
+      "Q734818"
+    ],
+    "countries": [
+      "Q232",
+      "Q15180",
+      "Q159"
+    ],
+    "sitelinks": {
+      "eswiki": "Cosmódromo de Baikonur",
+      "enwiki": "Baikonur Cosmodrome",
+      "count": 82
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Cosmódromo de Baikonur",
+    "url": "https://es.wikipedia.org/wiki/Cosm%C3%B3dromo_de_Baikonur",
+    "rev": 176540047,
+    "extract": "El Cosmódromo de Baikonur (en kazajo: Байқоңыр ғарыш айлағы, Bayqoñır ğarış aylağı; en ruso: Космодром Байкону́р, Kosmodrom Baykonur), construido cerca de la localidad de Tiuratam (Kazajistán), es la más antigua y mayor base espacial del mundo. Está situada a 2500 kilómetros de Moscú y en las cercanías de la ciudad de Baikonur, donde se aloja gran parte del personal de las instalaciones.​​Coordenadas 45°57'53.3\"N, 63°18'18.4\"E\nEl puerto espacial está en la estepa desértica de Baikonur, a unos 200 km al este del mar de Aral y al norte del río Syr Darya. Está cerca de la estación de tren de Tiuratam y está a unos 90 m sobre el nivel del mar. El puerto espacial actualmente está alquilado por el Gobierno de Kazajistán a la Federación Rusa hasta 2050 y es administrado conjuntamente por la Corporación Estatal Roscosmos y las Fuerzas Aeroespaciales Rusas. La forma del área arrendada es una elipse, que mide 90 km de este a oeste por 85 km de norte a sur, con el cosmódromo en el centro.\nEl cosmódromo de Baikonur fue establecido el 2 de junio de 1955 por el antiguo Ministerio de Defensa soviético.​ Originalmente fue construido como base de operaciones para el programa espacial soviético. Tanto el Sputnik 1, el primer satélite artificial, como el Vostok 1, el primer vuelo espacial tripulado, fueron lanzados desde Baikonur. La plataforma de lanzamiento utilizada para ambas misiones pasó a llamarse Plataforma Gagarin, en honor al cosmonauta Yuri Gagarin, piloto de Vostok 1 y primer ser humano en el espacio.​ Bajo la administración rusa actual, Baikonur sigue siendo un puerto espacial ocupado, con numerosas misiones comerciales, militares y científicas que se lanzan anualmente.​​"
+  },
+  "commons": {
+    "file": "Soyuz expedition 19 launch pad.jpg",
+    "author": "Bill Ingalls",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Soyuz_expedition_19_launch_pad.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Soyuz_expedition_19_launch_pad.jpg/960px-Soyuz_expedition_19_launch_pad.jpg",
+    "allowed": true
+  }
+}

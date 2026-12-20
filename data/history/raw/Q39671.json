@@ -1,0 +1,61 @@
+{
+  "qid": "Q39671",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q39671",
+    "labels": {
+      "es": "Stonehenge",
+      "en": "Stonehenge"
+    },
+    "descriptions": {
+      "es": "monumento megalítico situado en el condado de Wiltshire, Inglaterra",
+      "en": "Neolithic henge monument in Amesbury, Wiltshire, England, UK"
+    },
+    "coords": [
+      51.17888888888889,
+      -1.826111111111111
+    ],
+    "dates": {
+      "start": {
+        "y": -3000,
+        "m": null,
+        "d": null,
+        "precision": 7
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Stonehenge Total.jpg",
+    "instanceOf": [
+      "Q935773",
+      "Q4989906",
+      "Q839954",
+      "Q16735822",
+      "Q1035294"
+    ],
+    "countries": [
+      "Q145"
+    ],
+    "sitelinks": {
+      "eswiki": "Stonehenge",
+      "enwiki": "Stonehenge",
+      "count": 118
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Stonehenge",
+    "url": "https://es.wikipedia.org/wiki/Stonehenge",
+    "rev": 176609085,
+    "extract": "Stonehenge es un monumento megalítico tipo crómlech, además de otros elementos como hoyos, fosos, montículos, etc., construido entre el final del Neolítico y principios de la Edad del Bronce, situado cerca de Amesbury, en el condado de Wiltshire, Inglaterra, a unos trece kilómetros al norte de Salisbury.\nLos arqueólogos consideran como probables las fechas de construcción de las distintas fases y utilización entre el 3100 a. C. y el 2000 a. C. El foso y montículos circulares, los que constituyen la primera fase del monumento, se han datado en unos 5100 años atrás. La datación por radiocarbono sugiere que la primera piedra azul fue erigida entre el 2400 y el 2200 a. C.,​ aunque no se descarta que hubiera habido asentamiento o uso de la zona anteriores al 3100 a. C.​​​\nEl conjunto megalítico de Stonehenge, Avebury y sitios relacionados fue proclamado Patrimonio de la Humanidad por la Unesco en 1986.​"
+  },
+  "commons": {
+    "file": "Stonehenge Total.jpg",
+    "author": "Stefan Kühn",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge_Total.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Stonehenge_Total.jpg/960px-Stonehenge_Total.jpg",
+    "allowed": true
+  }
+}

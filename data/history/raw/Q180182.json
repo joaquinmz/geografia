@@ -1,0 +1,63 @@
+{
+  "qid": "Q180182",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q180182",
+    "labels": {
+      "es": "Batalla de Iwo Jima",
+      "en": "Battle of Iwo Jima"
+    },
+    "descriptions": {
+      "es": "batalla de la Segunda Guerra Mundial",
+      "en": "1945 major battle in which US Forces captured the island of Iwo Jima from Japan during World War II"
+    },
+    "coords": [
+      24.78,
+      141.32
+    ],
+    "dates": {
+      "start": {
+        "y": 1945,
+        "m": 2,
+        "d": 8,
+        "precision": 11
+      },
+      "end": {
+        "y": 1945,
+        "m": 3,
+        "d": 26,
+        "precision": 11
+      },
+      "point": null
+    },
+    "image": "Stars and Stripes on Mount Suribachi (Iwo Jima).jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q188712",
+      "Q17"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Iwo Jima",
+      "enwiki": "Battle of Iwo Jima",
+      "count": 63
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Iwo Jima",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Iwo_Jima",
+    "rev": 176450455,
+    "extract": "La batalla de Iwo Jima, denominada en clave Operación Detachment, es el nombre que recibe uno de los combates más sangrientos de la Segunda Guerra Mundial, librado en la isla de Iwo Jima entre los infantes de marina de los Estados Unidos y las fuerzas del ejército del Imperio del Japón de febrero a marzo de 1945, durante la guerra del Pacífico.\nAl término de los combates, los estadounidenses lograron conquistar la isla y controlar sus importantes campos de aviación. Sin embargo, durante la cruenta batalla se encontraron con la resistencia extrema de los japoneses, siendo la primera y única batalla en toda la guerra en donde las bajas estadounidenses superaron a las japonesas.\nEn la cima del monte Suribachi de la isla, a los pocos días del inicio de los combates, el periodista Joe Rosenthal tomó una de las imágenes más difundidas de la Segunda Guerra Mundial, titulada Raising the Flag on Iwo Jima, galardonada con el premio Pulitzer, en la que se observa a varios marines empujando el mástil con el que erigieron la bandera estadounidense en aquel lugar. La posterior utilización publicitaria por parte del gobierno de los Estados Unidos provocó una controversia sobre los protagonistas del episodio."
+  },
+  "commons": {
+    "file": "Stars and Stripes on Mount Suribachi (Iwo Jima).jpg",
+    "author": "Photo 26-G-4140, U.S. Department of Transportation. U.S. Coast Guard. Office of Public and International Affairs",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Stars_and_Stripes_on_Mount_Suribachi_(Iwo_Jima).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Stars_and_Stripes_on_Mount_Suribachi_%28Iwo_Jima%29.jpg",
+    "allowed": true
+  }
+}

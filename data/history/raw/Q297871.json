@@ -1,0 +1,62 @@
+{
+  "qid": "Q297871",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q297871",
+    "labels": {
+      "es": "puente de Oresund",
+      "en": "Øresund Bridge"
+    },
+    "descriptions": {
+      "es": "conecta las dos áreas metropolitanas de la Región de Oresund: la capital danesa, Copenhague, y la ciudad sueca de Malmö",
+      "en": "road and railway bridge over Øresund"
+    },
+    "coords": [
+      55.576444444444,
+      12.821638888889
+    ],
+    "dates": {
+      "start": {
+        "y": 1999,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Øresund Bridge from the air in September 2015.jpg",
+    "instanceOf": [
+      "Q6636777",
+      "Q158555",
+      "Q110848334",
+      "Q25297630",
+      "Q1243306"
+    ],
+    "countries": [
+      "Q34",
+      "Q35"
+    ],
+    "sitelinks": {
+      "eswiki": "Puente de Øresund",
+      "enwiki": "Øresund Bridge",
+      "count": 70
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Puente de Øresund",
+    "url": "https://es.wikipedia.org/wiki/Puente_de_%C3%98resund",
+    "rev": 174075099,
+    "extract": "El puente-túnel de Øresund o de Öresund (en danés: Øresundsbroen; en sueco: Öresundsbron; nombre híbrido: Øresundsbron) es un puente-túnel que conecta las dos áreas metropolitanas de la región de Øresund: la capital danesa, Copenhague, y la ciudad sueca de Malmö. Cuenta con dos vías de ferrocarril y cuatro carriles de carretera, siendo el puente combinado tren-carretera más largo de Europa. La ruta internacional europea E20 pasa por este puente. El transporte ferroviario es operado conjuntamente por la empresa sueca Statens Järnvägar (SJ) y la danesa Danske Statsbaner (DSB).\nEl puente, como parte del Enlace del Øresund, conecta las redes de carreteras y ferrocarriles de la península escandinava con las de la Europa Central y Occidental. Un cable de datos también convierte al enlace en la columna vertebral de la transmisión de datos por Internet entre la Europa Central y Suecia.​\nEl puente fue diseñado por Jorgen Nissen y Klaus Falbe Hansen de Ove Arup & Partners, así como Niels Gimsing y Georg Rotne.​\nLa justificación del gasto adicional y la complejidad relacionada con la excavación de un túnel en un tramo del camino, en lugar de levantar esa sección del puente, fue para evitar interferir con el tráfico aéreo del cercano aeropuerto de Copenhague, para proporcionar un canal despejado para los barcos y para evitar que atascos de hielo bloquearan el estrecho. La construcción comenzó en 1995, con la apertura del puente al tráfico el 1 de julio de 2000. El puente recibió el Premio a la Estructura Excepcional de IABSE en 2002.​"
+  },
+  "commons": {
+    "file": "Øresund Bridge from the air in September 2015.jpg",
+    "author": "Nick-D",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%C3%98resund_Bridge_from_the_air_in_September_2015.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%C3%98resund_Bridge_from_the_air_in_September_2015.jpg/960px-%C3%98resund_Bridge_from_the_air_in_September_2015.jpg",
+    "allowed": true
+  }
+}

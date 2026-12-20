@@ -1,0 +1,60 @@
+{
+  "qid": "Q5086",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q5086",
+    "labels": {
+      "es": "Muro de Berlín",
+      "en": "Berlin Wall"
+    },
+    "descriptions": {
+      "es": "sección de la frontera interalemana",
+      "en": "barrier constructed by the German Democratic Republic, enclosing West Berlin (1961–1989)"
+    },
+    "coords": [
+      52.504444444444445,
+      13.44111111111111
+    ],
+    "dates": {
+      "start": {
+        "y": 1961,
+        "m": 8,
+        "d": 13,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Berlin Wall Potsdamer Platz November 1975 looking east crop.jpg",
+    "instanceOf": [
+      "Q1784293",
+      "Q19860854",
+      "Q2973801",
+      "Q27627826"
+    ],
+    "countries": [
+      "Q16957"
+    ],
+    "sitelinks": {
+      "eswiki": "Muro de Berlín",
+      "enwiki": "Berlin Wall",
+      "count": 124
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Muro de Berlín",
+    "url": "https://es.wikipedia.org/wiki/Muro_de_Berl%C3%ADn",
+    "rev": 176748328,
+    "extract": "El Muro de Berlín (en alemán: Berliner Mauer, pronunciado /bɛʁˈliːnɐ ˈmaʊ̯ɐ/ ()) fue un muro de seguridad que formaba parte de la frontera interalemana desde el 13 de agosto de 1961 hasta el 9 de noviembre de 1989. Rodeaba y separaba la zona de la ciudad berlinesa encuadrada en el espacio económico de la República Federal de Alemania (RFA), Berlín Oeste, de la capital de la República Democrática Alemana (RDA), Berlín Este, durante esos años.​ Es el símbolo más conocido de la Guerra Fría y de la división de Alemania.​​ Este muro era denominado Muro de Protección Antifascista (Antifaschistischer Schutzwall)​​ por la RDA, mientras que los medios de comunicación y parte de la opinión pública occidental se referían a él como Muro de la vergüenza (Schandmauer).​​\nEl Bloque del Este dominado por los soviéticos sostenía que el muro fue levantado para proteger a su población de elementos fascistas que conspiraban para impedir la voluntad popular de construir un Estado socialista en la Alemania del Este.​ Un muro de 45 km dividía la ciudad de Berlín en dos, mientras que otros 115 km rodeaban su parte occidental aislándola de la RDA. Es decir, el Muro constituía la frontera estatal entre la RDA y el enclave de Berlín Oeste.\nSe desconoce el número exacto de personas que fallecieron al intentar cruzar la frontera a través del muro, ya que el lado oriental estaba fuertemente vigilado y no se dudaba en disparar a aquellos que intentaban pasar al lado occidental sin permiso. Alrededor de 3000 personas fueron detenidas cuando trataban de cruzar ilegalmente hacia la RFA, ocurriendo la última detención el 5 de febrero de 1989. En cuanto al número de fallecidos, la Fiscalía de Berlín considera que el saldo fue de más de 200 personas, incluyendo 33 que fallecieron como consecuencia de la detonación de minas. Por su parte, el Centro de Estudios Históricos de Potsdam estima en 125 la cifra total de muertos en la zona del muro.​"
+  },
+  "commons": {
+    "file": "Berlin Wall Potsdamer Platz November 1975 looking east crop.jpg",
+    "author": "Edward Valachovic https://www.flickr.com/people/fauxaddress/",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_Potsdamer_Platz_November_1975_looking_east_crop.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Berlin_Wall_Potsdamer_Platz_November_1975_looking_east_crop.jpg/960px-Berlin_Wall_Potsdamer_Platz_November_1975_looking_east_crop.jpg",
+    "allowed": true
+  }
+}

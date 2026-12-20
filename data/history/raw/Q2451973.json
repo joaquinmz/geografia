@@ -1,0 +1,58 @@
+{
+  "qid": "Q2451973",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q2451973",
+    "labels": {
+      "es": "Instituto Curie",
+      "en": "Curie Institute"
+    },
+    "descriptions": {
+      "es": "centro de investigación científica",
+      "en": "scientific research center"
+    },
+    "coords": [
+      48.8433075,
+      2.3444866666666666
+    ],
+    "dates": {
+      "start": {
+        "y": 1920,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "BDD Institut Curie.jpg",
+    "instanceOf": [
+      "Q163740",
+      "Q16519632"
+    ],
+    "countries": [
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Instituto Curie",
+      "enwiki": "Curie Institute (Paris)",
+      "count": 28
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Instituto Curie",
+    "url": "https://es.wikipedia.org/wiki/Instituto_Curie",
+    "rev": 168480945,
+    "extract": "El Instituto Curie (en francés Institut Curie) es un centro de investigación médica, biológica y biofísica. Es gestionado como una fundación privada sin ánimo de lucro, que opera un centro de investigación sobre biofísica, biología celular oncología, radiobiología y un hospital especializado en el tratamiento del cáncer. Está localizado en París (Francia)."
+  },
+  "commons": {
+    "file": "BDD Institut Curie.jpg",
+    "author": "Sabate Cadenas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:BDD_Institut_Curie.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/BDD_Institut_Curie.jpg/960px-BDD_Institut_Curie.jpg",
+    "allowed": true
+  }
+}

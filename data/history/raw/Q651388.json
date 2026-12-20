@@ -1,0 +1,57 @@
+{
+  "qid": "Q651388",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q651388",
+    "labels": {
+      "es": "abadía del Monte Saint-Michel",
+      "en": "Mont-Saint-Michel Abbey"
+    },
+    "descriptions": {
+      "es": "abadía en Mancha, Francia",
+      "en": "abbey in France"
+    },
+    "coords": [
+      48.63605079548847,
+      -1.5113850353584308
+    ],
+    "dates": {
+      "start": {
+        "y": 709,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Mont Saint-Michel - Abbaye - vue externe.jpg",
+    "instanceOf": [
+      "Q44613"
+    ],
+    "countries": [
+      "Q142"
+    ],
+    "sitelinks": {
+      "eswiki": "Abadía del Monte Saint-Michel",
+      "enwiki": "Mont-Saint-Michel Abbey",
+      "count": 19
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Abadía del Monte Saint-Michel",
+    "url": "https://es.wikipedia.org/wiki/Abad%C3%ADa_del_Monte_Saint-Michel",
+    "rev": 172791183,
+    "extract": "La abadía del Monte Saint-Michel (en francés abbaye du Mont-Saint-Michel) es una antigua abadía benedictina francesa que se encuentra en la parte más alta del Monte Saint-Michel, en el departamento de La Mancha, de la región de Normandía.\nLa abadía está clasificada como monumento histórico desde el año 1862​ y desde 1979 el sitio figura en la lista del Patrimonio de la Humanidad de la Unesco como parte del Monte Saint-Michel y su bahía. Está administrada por el Centre des monuments nationaux.​"
+  },
+  "commons": {
+    "file": "Mont Saint-Michel - Abbaye - vue externe.jpg",
+    "author": "AlSepPhoenix",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_vue_externe.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mont_Saint-Michel_-_Abbaye_-_vue_externe.jpg/960px-Mont_Saint-Michel_-_Abbaye_-_vue_externe.jpg",
+    "allowed": true
+  }
+}

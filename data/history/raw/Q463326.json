@@ -1,0 +1,57 @@
+{
+  "qid": "Q463326",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q463326",
+    "labels": {
+      "es": "Instituto Max Planck de Física",
+      "en": "Max Planck Institute for Physics"
+    },
+    "descriptions": {
+      "es": null,
+      "en": "physics research institute near Munich, Germany"
+    },
+    "coords": [
+      48.1842,
+      11.6125
+    ],
+    "dates": {
+      "start": {
+        "y": 1917,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Max-Planck-Institute-for-Physics.jpg",
+    "instanceOf": [
+      "Q6019423"
+    ],
+    "countries": [
+      "Q183"
+    ],
+    "sitelinks": {
+      "eswiki": "Instituto Max Planck de Física",
+      "enwiki": "Max Planck Institute for Physics",
+      "count": 12
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Instituto Max Planck de Física",
+    "url": "https://es.wikipedia.org/wiki/Instituto_Max_Planck_de_F%C3%ADsica",
+    "rev": 143608437,
+    "extract": "El Instituto Max Planck de Física está situado en la ciudad alemana de Múnich, y está centrado fundamentalmente en la Física de Altas Energías y la Astrofísica. Forma parte de la Sociedad Max Planck y también se le conoce como Instituto Werner Heisenberg, en honor a su primer director.\nFue fundado inicialmente como Instituto Kaiser Guillermo de Física en 1917 en Berlín. Albert Einstein, Fritz Haber, Walther Nernst, Max Planck y Peter Debye fueron algunos de sus directores. La Segunda Guerra Mundial obligó a refundar el instituto, primero en Gotinga y luego, como Instituto Max Planck de Física y Astrofísica, en Múnich en 1958. En 1991 el instituto descindió en el instituto actual de Física, que permaneció en su situación original en la ciudad de Múnich, y el Instituto Max Planck de Astrofísica y el Instituto Max Planck de Física Extraterrestre, ambos en Garching, cerca de Múnich."
+  },
+  "commons": {
+    "file": "Max-Planck-Institute-for-Physics.jpg",
+    "author": "Church of emacs",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Max-Planck-Institute-for-Physics.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Max-Planck-Institute-for-Physics.jpg/960px-Max-Planck-Institute-for-Physics.jpg",
+    "allowed": true
+  }
+}

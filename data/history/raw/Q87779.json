@@ -1,0 +1,57 @@
+{
+  "qid": "Q87779",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q87779",
+    "labels": {
+      "es": "Batalla del bosque de Teutoburgo",
+      "en": "Battle of the Teutoburg Forest"
+    },
+    "descriptions": {
+      "es": "emboscada de germanos a las legiones romanas en Teutoburgo",
+      "en": "battle between a coalition of Germanic peoples and an Imperial Roman army, 9 CE"
+    },
+    "coords": [
+      52.4075,
+      8.125833333333333
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": {
+        "y": 9,
+        "m": 9,
+        "d": null,
+        "precision": 10
+      }
+    },
+    "image": "Varus01.jpg",
+    "instanceOf": [
+      "Q178561"
+    ],
+    "countries": [
+      "Q183"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla del bosque de Teutoburgo",
+      "enwiki": "Battle of the Teutoburg Forest",
+      "count": 64
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla del bosque de Teutoburgo",
+    "url": "https://es.wikipedia.org/wiki/Batalla_del_bosque_de_Teutoburgo",
+    "rev": 176698329,
+    "extract": "La batalla del bosque de Teutoburgo o de la selva de Teutoburgo, también llamada Clades Variana, «desastre de Varo», fue un enfrentamiento armado sucedido en el bosque Teutónico, cerca de la moderna Osnabrück (Baja Sajonia, Alemania), en el año 9, entre una alianza de tribus germánicas encabezada por el caudillo Arminio, y tres legiones del Imperio romano dirigidas por Publio Quintilio Varo, legado en la región de Germania, que abarcaba desde el Rin en el oeste a más allá del Vístula en el este, y desde Escandinavia en el norte, que en esos tiempos se creía que era una isla y no una península, hasta el Danubio y el Mar Negro, siendo su parte más oriental conocida como Germania Sarmatica.​\nVaro y su ejército fueron llevados mediante engaños al bosque por Arminio, noble querusco que servía como auxiliar y tenía la ciudadanía romana. En dicho lugar, de complicada orografía, los romanos fueron víctimas de una emboscada donde fueron aniquiladas las legiones XVII, XVIII y XIX, seis cohortes auxiliares y tres alas de caballería. Varo terminó por suicidarse al ver todo perdido y los números de esas legiones jamás volvieron a utilizarse.\nLa catastrófica derrota romana fue decisiva pues, a pesar de las campañas de castigo de Tiberio y Germánico y la creación del limes en los ríos Rin y Danubio, se terminó renunciando a todo intento de conquistar los territorios al este del Rin, fijándose en su curso durante cuatrocientos años la frontera entre el Imperio y los pueblos que llamaban bárbaros."
+  },
+  "commons": {
+    "file": "Varus01.jpg",
+    "author": "Autor desconocido",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Varus01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Varus01.jpg/960px-Varus01.jpg",
+    "allowed": true
+  }
+}

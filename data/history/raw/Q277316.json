@@ -1,0 +1,59 @@
+{
+  "qid": "Q277316",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q277316",
+    "labels": {
+      "es": "Museo Casa de Rembrandt",
+      "en": "Rembrandt House Museum"
+    },
+    "descriptions": {
+      "es": null,
+      "en": "historic house and art museum in Amsterdam in the Netherlands"
+    },
+    "coords": [
+      52.369444,
+      4.901389
+    ],
+    "dates": {
+      "start": {
+        "y": 1907,
+        "m": null,
+        "d": null,
+        "precision": 9
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Rembrandshuis.jpg",
+    "instanceOf": [
+      "Q16735822",
+      "Q207694",
+      "Q2087181"
+    ],
+    "countries": [
+      "Q55"
+    ],
+    "sitelinks": {
+      "eswiki": "Museo Casa de Rembrandt",
+      "enwiki": "Rembrandt House Museum",
+      "count": 27
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Museo Casa de Rembrandt",
+    "url": "https://es.wikipedia.org/wiki/Museo_Casa_de_Rembrandt",
+    "rev": 163150587,
+    "extract": "El Museo Casa de Rembrandt (Rembrandthuis) es un museo dedicado a Rembrandt, ubicado en la casa en la que el artista vivió y trabajó entre 1639 y 1658 en Ámsterdam."
+  },
+  "commons": {
+    "file": "Rembrandshuis.jpg",
+    "author": "14:43, 17 October 2006",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rembrandshuis.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Rembrandshuis.jpg/960px-Rembrandshuis.jpg",
+    "allowed": true
+  }
+}

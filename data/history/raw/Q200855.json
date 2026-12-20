@@ -1,0 +1,59 @@
+{
+  "qid": "Q200855",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q200855",
+    "labels": {
+      "es": "batalla de Kahlenberg",
+      "en": "Battle of Vienna"
+    },
+    "descriptions": {
+      "es": "enfrentamiento militar de 1683 como parte de la Gran Guerra Turca, las guerras habsburgo-otomanas y las guerras polaco-otomanas",
+      "en": "1683 battle between the Christian European States and the Ottomans"
+    },
+    "coords": [
+      48.235,
+      16.335
+    ],
+    "dates": {
+      "start": null,
+      "end": null,
+      "point": {
+        "y": 1683,
+        "m": 9,
+        "d": 12,
+        "precision": 11
+      }
+    },
+    "image": "Juliusz Kossak Sobieski pod Wiedniem.jpeg",
+    "instanceOf": [
+      "Q178561",
+      "Q1345265"
+    ],
+    "countries": [
+      "Q153136",
+      "Q40"
+    ],
+    "sitelinks": {
+      "eswiki": "Batalla de Kahlenberg",
+      "enwiki": "Battle of Vienna",
+      "count": 63
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Batalla de Kahlenberg",
+    "url": "https://es.wikipedia.org/wiki/Batalla_de_Kahlenberg",
+    "rev": 176176723,
+    "extract": "La batalla de Kahlenberg, o segundo sitio de Viena, tuvo lugar en Viena los días 11 y 12​ de septiembre de 1683, tras dos meses de asedio por tropas del Imperio otomano. La batalla se libró en la montaña de Kahlenberg (actualmente Leopoldsberg) en las afueras de Viena, entre las fuerzas combinadas del Sacro Imperio Romano Germánico, la Mancomunidad de Polonia-Lituania (Liga Santa)  contra el Imperio otomano y sus vasallos europeos. La batalla ayudó a la hegemonía de los Habsburgo en Europa Central y el Sacro Imperio Romano Germánico y el comienzo del declive del Imperio otomano en Europa.\nLa desencadenó el gran visir Kara Mustafá, que necesitaba desesperadamente un éxito militar para reforzar su posición inestable. Esperó lograrlo en una campaña contra el emperador Leopoldo I, que estaba distraído con las amenazas de Luis XIV de Francia. Los turcos, que avanzaron con una fuerza abrumadora, habían reunido el mayor ejército musulmán desde los tiempos de Saladino.​ Sitiaron la ciudad el 16 de julio, pero su falta de artillería de asedio y la feroz resistencia de la ciudad permitió a Leopoldo pedir al papa que reuniera un ejército. Y así fue que este proclamó una cruzada, esta vez para defender una ciudad cristiana, Viena.\nA la llamada acudieron todos los países cristianos de Europa (excepto el propio rey de Francia, al que llamaron «el rey moro»), bien con tropas, bien solamente mediante aportación monetaria (como hizo España).[cita requerida] No obstante, la mayor ayuda vino de parte de los polacos y los alemanes, que vencieron al ejército turco en una batalla librada delante de los muros de la ciudad el 12 de septiembre."
+  },
+  "commons": {
+    "file": "Juliusz Kossak Sobieski pod Wiedniem.jpeg",
+    "author": "Juliusz Kossak",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Juliusz_Kossak_Sobieski_pod_Wiedniem.jpeg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/02/Juliusz_Kossak_Sobieski_pod_Wiedniem.jpeg",
+    "allowed": true
+  }
+}

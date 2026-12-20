@@ -1,0 +1,58 @@
+{
+  "qid": "Q192988",
+  "fetched": "2026-12-20",
+  "wikidata": {
+    "qid": "Q192988",
+    "labels": {
+      "es": "Real Observatorio de Greenwich",
+      "en": "Royal Observatory"
+    },
+    "descriptions": {
+      "es": "observatorio astronómico en Reino Unido",
+      "en": "observatory in Greenwich, London, UK"
+    },
+    "coords": [
+      51.477833333333336,
+      -0.0013888888888888887
+    ],
+    "dates": {
+      "start": {
+        "y": 1675,
+        "m": 3,
+        "d": 4,
+        "precision": 11
+      },
+      "end": null,
+      "point": null
+    },
+    "image": "Royal observatory greenwich.jpg",
+    "instanceOf": [
+      "Q1254933",
+      "Q33506"
+    ],
+    "countries": [
+      "Q145"
+    ],
+    "sitelinks": {
+      "eswiki": "Real Observatorio de Greenwich",
+      "enwiki": "Royal Observatory, Greenwich",
+      "count": 60
+    }
+  },
+  "wikipedia": {
+    "lang": "es",
+    "title": "Real Observatorio de Greenwich",
+    "url": "https://es.wikipedia.org/wiki/Real_Observatorio_de_Greenwich",
+    "rev": 167970949,
+    "extract": "El Real Observatorio de Greenwich (en inglés, Royal Observatory, Greenwich)  localizado en el distrito londinense de Greenwich, Inglaterra, es un observatorio astronómico, cuya construcción fue comisionada en 1675 por el rey Carlos II de Inglaterra. \nSu primera piedra se colocó el 11 de agosto. El rey también creó el cargo de «astrónomo real», director del observatorio que debería dedicarse a la «diligencia y cuidado más exacto con la rectificación de las tablas de los movimientos del cielo y los lugares de las estrellas fijas para encontrar la muy deseada longitud de los lugares para perfeccionar el arte de la navegación».​\nDebido a la contaminación ambiental de la ciudad de Londres así como a la iluminación nocturna que dificultaban las observaciones, se trasladó al castillo de Herstmonceux, (de 1957 a 1988), aunque todavía se sigue tomando como origen de los meridianos el emplazamiento original del observatorio. \nEn la actualidad es un museo de herramientas y artefactos de navegación, de astronomía y relojería, entre los cuales destacan los cronómetros H1 al H4 diseñados por John Harrison. En febrero de 2005, el observatorio comenzó a ser remodelado, para instalar un nuevo planetario, galerías de exposición suplementarias y equipo educativo.\nEl Real Observatorio de Greenwich​ tiene un telescopio refractor Jacob Merz (31.75 cm) de 1858.​\nActualmente cuenta con dos áreas claramente diferenciadas: en una se encuentra la casa de Flamsteed y en la otra se encuentra el planetario. Una apunta a la historia del lugar y la astronomía; la otra es principalmente didáctica."
+  },
+  "commons": {
+    "file": "Royal observatory greenwich.jpg",
+    "author": "Autor desconocido",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Royal_observatory_greenwich.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Royal_observatory_greenwich.jpg",
+    "allowed": true
+  }
+}
