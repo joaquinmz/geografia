@@ -34,6 +34,8 @@ export async function getPhotoInfos(fileNames) {
     const batch = fileNames.slice(i, i + 50);
     const url =
       `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata` +
+      // Solo los campos que usamos: pedir todos los metadatos hace la consulta muy lenta.
+      `&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist&iiextmetadatalanguage=en` +
       `&iiurlwidth=640&titles=${encodeURIComponent(batch.map((f) => `File:${f}`).join('|'))}`;
     const data = await getJson(url);
     const final = Object.fromEntries(batch.map((f) => [f, `File:${f}`]));
