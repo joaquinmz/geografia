@@ -1,0 +1,21 @@
+export interface HistoryPoint {
+  id: string;
+  c: string; // categoría
+  t: string; // tipo (icono)
+  r: 1 | 2 | 3 | 4; // importancia: decide desde qué zoom se ve
+  n: string;
+  lat: number;
+  lon: number;
+  y0: number | null;
+  y1: number | null;
+}
+
+export interface HistoryDetail {
+  name: string;
+  date: string | null;
+  summary: string;
+  photo: { thumb: string; author: string; license: string; licenseUrl: string | null; pageUrl: string } | null;
+  wikipedia: string;
+  further: { kind: 'libro' | 'documental'; title: string; author?: string; year?: number; url: string } | null;
+  sources: { kind: 'wikidata' | 'wikipedia'; id?: string; url: string; rev?: number; fetched: string }[];
+}

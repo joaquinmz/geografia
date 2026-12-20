@@ -22,7 +22,7 @@ export async function getPhotoInfo(fileName) {
     license,
     licenseUrl: md.LicenseUrl?.value ?? null,
     pageUrl: info.descriptionurl,
-    thumb: info.thumburl,
+    thumb: info.thumburl?.split('?')[0],
     allowed: isAllowedLicense(license),
   };
 }
