@@ -1,0 +1,6 @@
+# Memoriales
+SELECT ?item ?itemLabel ?itemDescription ?sl ?coord WHERE {
+  ?item wdt:P31 wd:Q5003624; wdt:P625 ?coord; wikibase:sitelinks ?sl.
+  FILTER(?sl >= 40)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+} ORDER BY DESC(?sl) LIMIT 100

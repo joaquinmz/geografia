@@ -48,3 +48,8 @@ git push -u origin main
 ```
 
 Luego importa el repositorio en [Vercel](https://vercel.com), añade (opcionalmente) `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` en *Environment Variables* y haz clic en **Deploy**.
+
+## Sección Historia
+
+Mapa histórico con puntos por categoría, fichas y satélite al máximo zoom. Los datos se generan con los scripts de `scripts/history` (ver `data/history/README.md`).
+Para el satélite hace falta `VITE_ESRI_API_KEY` (clave de ArcGIS restringida por dominio, ver `.env.example`).

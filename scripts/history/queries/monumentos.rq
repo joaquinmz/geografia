@@ -1,0 +1,14 @@
+# Patrimonio de la Humanidad (UNESCO)
+SELECT ?item ?itemLabel ?itemDescription ?sl ?coord WHERE {
+  ?item wdt:P1435 wd:Q9259; wdt:P625 ?coord; wikibase:sitelinks ?sl.
+  FILTER(?sl >= 35)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+} ORDER BY DESC(?sl) LIMIT 200
+# ---
+# Monumentos, palacios, castillos y templos muy conocidos aunque no sean UNESCO
+SELECT ?item ?itemLabel ?itemDescription ?sl ?coord WHERE {
+  VALUES ?cls { wd:Q4989906 wd:Q16560 wd:Q23413 wd:Q44539 wd:Q570116 }
+  ?item wdt:P31 ?cls; wdt:P625 ?coord; wikibase:sitelinks ?sl.
+  FILTER(?sl >= 60)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+} ORDER BY DESC(?sl) LIMIT 200
