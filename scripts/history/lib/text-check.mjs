@@ -28,7 +28,10 @@ export function checkText(text, sources) {
   const { numbers, names } = extractClaims(text);
   const flat = hay.replace(/[.,](?=\d{3}\b)/g, '');
   return {
-    missingNumbers: numbers.filter((n) => !hay.includes(norm(n)) && !flat.includes(norm(n).replace(/[.,]/g, ''))),
+    // "8,2" en español equivale a "8.2" en una fuente inglesa.
+    missingNumbers: numbers.filter(
+      (n) => !hay.includes(norm(n)) && !hay.includes(norm(n).replace(',', '.')) && !flat.includes(norm(n).replace(/[.,]/g, '')),
+    ),
     missingNames: names.filter((n) => !hay.includes(norm(n))),
   };
 }

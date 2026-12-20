@@ -22,15 +22,18 @@ if (has('--further')) {
     if (!t.further || t.further.verified) continue;
     const m = /^https:\/\/(es|en)\.wikipedia\.org\/wiki\/([^#?]+)$/.exec(t.further.wikipedia_url ?? '');
     const page = m && (await getExtract(m[1], decodeURIComponent(m[2])));
-    // El artículo debe existir y mencionar al autor (por su último apellido o nombre).
+    // El artículo debe existir, mencionar al autor (por su último apellido) y el tema del punto
+    // (la palabra de "match"), para no enlazar una obra que no trate de ese lugar.
     const surname = norm((t.further.author ?? '').split(/\s+/).pop() ?? '');
-    if (page && surname && norm(page.extract).includes(surname)) {
+    const match = norm(t.further.match ?? '');
+    const text = page ? norm(page.extract) : '';
+    if (page && surname && match && text.includes(surname) && text.includes(match)) {
       t.further.verified = true;
       writeJson(path, t);
       console.log(`✓ ${f}: «${t.further.title}» verificado`);
     } else {
       bad++;
-      console.error(`✗ ${f}: no se puede verificar «${t.further.title}» (artículo inexistente o no menciona a ${t.further.author}). Quita "further".`);
+      console.error(`✗ ${f}: no se puede verificar «${t.further.title}» (artículo inexistente o no menciona a ${t.further.author} y «${t.further.match}»). Quita "further".`);
     }
   }
   process.exit(bad ? 1 : 0);

@@ -71,7 +71,7 @@ export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose }
                   rel="noreferrer"
                   className="flex items-center gap-1 rounded-full border border-white/15 px-3 py-1.5 text-xs text-slate-200"
                 >
-                  {detail.further.kind === 'documental' ? <Film size={13} /> : <BookOpen size={13} />}
+                  {detail.further.kind !== 'libro' ? <Film size={13} /> : <BookOpen size={13} />}
                   {detail.further.title}
                   {detail.further.author ? `, ${detail.further.author}` : ''}
                 </a>

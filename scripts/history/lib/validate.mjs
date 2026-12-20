@@ -75,6 +75,7 @@ export function validateAll({ seeds, raws, texts }, { now = new Date(), checkGeo
       if (missingNumbers.length) err(q, `cifras o años del texto que no están en las fuentes: ${missingNumbers.join(', ')}`);
       if (missingNames.length) warn(q, `nombres del texto que no aparecen en las fuentes (revisar): ${missingNames.join(', ')}`);
       if (t.further && !t.further.verified) err(q, 'la lectura sugerida no está verificada (ejecuta history:fetch --further)');
+      if (t.further && !['libro', 'documental', 'película'].includes(t.further.kind)) err(q, `tipo de obra desconocido: ${t.further.kind}`);
     }
   }
 

@@ -16,6 +16,6 @@ export interface HistoryDetail {
   summary: string;
   photo: { thumb: string; author: string; license: string; licenseUrl: string | null; pageUrl: string } | null;
   wikipedia: string;
-  further: { kind: 'libro' | 'documental'; title: string; author?: string; year?: number; url: string } | null;
+  further: { kind: 'libro' | 'documental' | 'película'; title: string; author?: string; year?: number; url: string } | null;
   sources: { kind: 'wikidata' | 'wikipedia'; id?: string; url: string; rev?: number; fetched: string }[];
 }

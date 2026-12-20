@@ -16,7 +16,7 @@ La IA solo redacta la ficha con palabras propias y esa redacción se valida cont
 | `texts/<QID>.json` | `{ "summary_es", "name_es"?, "further"? }` redactado y revisado | IA + revisión |
 
 `rank` decide desde qué zoom aparece el punto: 1 desde el globo entero, 2 desde z3, 3 desde z5, 4 desde z7.
-`further` (libro o documental) solo se admite si tiene artículo en Wikipedia que mencione al autor;
+`further` (libro o documental) solo se admite si tiene artículo en Wikipedia cuya introducción mencione al autor y la palabra de `match` (el tema del punto);
 `history:fetch -- --further` lo verifica y marca `verified`.
 
 ## Flujo para ampliar
