@@ -220,6 +220,38 @@ const HistoryMap: React.FC = () => {
     };
   }, [countries, graticule]);
 
+  // Globo vivo: si nadie lo toca durante unos segundos y está lejos, gira despacio.
+  const busyRef = useRef(false);
+  busyRef.current = selected != null || panelOpen || timeYear != null;
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !mapReady) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let last = performance.now();
+    let idleSince = performance.now();
+    let frame = 0;
+    const touch = () => (idleSince = performance.now());
+    const events = ['mousedown', 'touchstart', 'wheel', 'dragstart', 'zoomstart'] as const;
+    events.forEach((ev) => map.on(ev, touch));
+    const step = (now: number) => {
+      const dt = Math.min(now - last, 100);
+      last = now;
+      const busy =
+        busyRef.current || gameRef.current || storyRef.current || lessonRef.current || map.isMoving() || map.getZoom() > 3;
+      if (busy) idleSince = now;
+      else if (now - idleSince > 6000) {
+        const c = map.getCenter();
+        map.setCenter([c.lng + dt * 0.0015, c.lat]);
+      }
+      frame = requestAnimationFrame(step);
+    };
+    frame = requestAnimationFrame(step);
+    return () => {
+      cancelAnimationFrame(frame);
+      events.forEach((ev) => map.off(ev, touch));
+    };
+  }, [mapReady]);
+
   // Pasar los puntos al mapa (y dibujar solo los iconos que se usan).
   useEffect(() => {
     const map = mapRef.current;

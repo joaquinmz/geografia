@@ -1,0 +1,471 @@
+{
+ "id": "33-peste-negra",
+ "title": {
+  "es": "La peste negra",
+  "en": "The Black Death"
+ },
+ "era": {
+  "year": [
+   1338,
+   1353
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "Peste negra": "Peste negra",
+  "peste negra": "peste negra",
+  "Yersinia pestis": "Yersinia pestis",
+  "Asia Central": "Central Asia",
+  "Kirguistán": "Kyrgyzstan",
+  "Issyk-Kul": "Issyk-Kul",
+  "Tian Shan": "Tian Shan",
+  "Caffa": "Caffa",
+  "Crimea": "Crimea",
+  "Horda de Oro": "Golden Horde",
+  "Jani Beg": "Jani Beg",
+  "Constantinopla": "Constantinople",
+  "Sicilia": "Sicily",
+  "Mesina": "Messina",
+  "Génova": "Genoa",
+  "Venecia": "Venice",
+  "Pisa": "Pisa",
+  "Florencia": "Florence",
+  "Francia": "France",
+  "España": "Spain",
+  "Portugal": "Portugal",
+  "Inglaterra": "England",
+  "Escandinavia": "Scandinavia",
+  "Alemania": "Germany",
+  "Escocia": "Scotland",
+  "El Cairo": "Cairo",
+  "La Meca": "Mecca",
+  "Egipto": "Egypt",
+  "París": "Paris",
+  "Estrasburgo": "Strasbourg",
+  "Boccaccio": "Boccaccio",
+  "Decamerón": "Decameron",
+  "Europa": "Europe",
+  "Mediterráneo": "Mediterranean",
+  "Mar Negro": "Black Sea",
+  "Ruta de la Seda": "Silk Road",
+  "Oriente Medio": "Middle East"
+ },
+ "sources": [
+  "en:Black Death",
+  "es:Peste negra",
+  "en:Yersinia pestis",
+  "en:Siege of Caffa",
+  "en:Messina",
+  "en:Silk Road",
+  "en:Flagellant",
+  "en:Black Death in England",
+  "en:Florence",
+  "en:Decameron"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un enemigo invisible",
+    "en": "An invisible enemy"
+   },
+   "year": 1338,
+   "card": {
+    "es": "Asia Central, 1338",
+    "en": "Central Asia, 1338"
+   },
+   "camera": {
+    "center": [
+     72,
+     44
+    ],
+    "zoom": 3.2,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La peste la causa una bacteria, Yersinia pestis, que viven en las pulgas de roedores como las marmotas. Sus primeras víctimas conocidas están en unas tumbas junto al lago Issyk-Kul, en Kirguistán, de 1338 y 1339. Desde allí, la Ruta de la Seda le abrió camino.",
+    "en": "Plague is caused by the bacterium Yersinia pestis, present in fleas carried by ground rodents, including marmots. The earliest victims were found at cemeteries near Lake Issyk-Kul in Kyrgyzstan, with gravesites dating from 1338 to 1339. The Silk Road connected Asia and Europe."
+   },
+   "photo": "Yersinia_pestis.jpg"
+  },
+  {
+   "title": {
+    "es": "Cadáveres por encima del muro",
+    "en": "Corpses over the wall"
+   },
+   "year": 1346,
+   "card": {
+    "es": "Caffa, 1346",
+    "en": "Caffa, 1346"
+   },
+   "camera": {
+    "center": [
+     35.3833,
+     45.0167
+    ],
+    "zoom": 6,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       77.3,
+       42.4
+      ],
+      [
+       60,
+       46
+      ],
+      [
+       47,
+       46
+      ],
+      [
+       35.3833,
+       45.0167
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🐀",
+     "ms": 4000,
+     "dashed": true
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Caffa",
+      "en": "Caffa"
+     },
+     "place": "en:Siege of Caffa",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El ejército de la Horda de Oro de Jani Beg asediaba Caffa, un puerto genovés en Crimea. Sus soldados enfermaban de peste. Según la crónica, catapultaron cadáveres infectados por encima de las murallas para contagiar a los de dentro.",
+    "en": "The Golden Horde army of Jani Beg besieged Caffa, a Genoese trading port in Crimea. Its troops were suffering from the disease, and they catapulted infected corpses over the city walls of Kaffa to infect the inhabitants."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué lanzaron, según la crónica, los sitiadores dentro de Caffa?",
+     "en": "What did the besiegers reportedly throw into Caffa?"
+    },
+    "options": [
+     {
+      "es": "Fuego griego",
+      "en": "Greek fire"
+     },
+     {
+      "es": "Cadáveres infectados",
+      "en": "Infected corpses"
+     },
+     {
+      "es": "Ratas en jaulas",
+      "en": "Rats in cages"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Cadáveres de soldados muertos de peste, catapultados por encima de la muralla.",
+     "en": "Infected corpses, catapulted over the city walls."
+    }
+   },
+   "photo": "THEODOSIA_01.jpg"
+  },
+  {
+   "title": {
+    "es": "Doce galeras de la muerte",
+    "en": "Twelve galleys of death"
+   },
+   "year": 1347,
+   "card": {
+    "es": "Octubre de 1347",
+    "en": "October 1347"
+   },
+   "camera": {
+    "center": [
+     24,
+     41
+    ],
+    "zoom": 3.8,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       35.3833,
+       45.0167
+      ],
+      [
+       32,
+       43.5
+      ],
+      [
+       28.97,
+       41.01
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 2500
+    },
+    {
+     "path": [
+      [
+       28.97,
+       41.01
+      ],
+      [
+       25,
+       37.5
+      ],
+      [
+       19,
+       36.5
+      ],
+      [
+       15.5542,
+       38.1936
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "delay": 2700,
+     "ms": 3200
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Mesina",
+      "en": "Messina"
+     },
+     "place": "en:Messina",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Los comerciantes genoveses huyeron por el Mar Negro a Constantinopla, donde la peste llegó en el verano de 1347. En octubre, doce galeras genovesas la llevaron a Sicilia. Las pulgas viajaban en las ratas negras de los barcos.",
+    "en": "The Genoese traders fled across the Black Sea to Constantinople, where the disease first arrived in summer 1347. Carried by twelve Genoese galleys, plague arrived by ship in Sicily in October 1347. It was carried by fleas living on the black rats that travelled on Genoese ships."
+   },
+   "photo": "Messina_2003.JPG"
+  },
+  {
+   "title": {
+    "es": "Florencia se vacía",
+    "en": "Florence empties"
+   },
+   "year": 1348,
+   "card": {
+    "es": "1348",
+    "en": "1348"
+   },
+   "camera": {
+    "center": [
+     11.2542,
+     43.7714
+    ],
+    "zoom": 6.5,
+    "pitch": 35,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       15.5542,
+       38.1936
+      ],
+      [
+       13.5,
+       41.5
+      ],
+      [
+       11.2542,
+       43.7714
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🐀",
+     "ms": 2500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Florencia",
+      "en": "Florence"
+     },
+     "place": "en:Florence",
+     "kind": "star"
+    }
+   ],
+   "zones": [
+    {
+     "ids": [
+      "380"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "Italia",
+      "en": "Italy"
+     }
+    }
+   ],
+   "text": {
+    "es": "En 1348 la peste subió por Italia. Los registros de impuestos de Florencia sugieren que el 80 % de sus habitantes murió en cuatro meses. En el Decamerón de Boccaccio, siete chicas y tres chicos huyen a una villa a las afueras y se cuentan 100 historias.",
+    "en": "In 1348 the plague spread through Italy. Florence's tax records suggest that 80% of the city's population died within four months in 1348. In Boccaccio's Decameron, seven young women and three young men shelter in a villa just outside Florence and tell 100 tales."
+   },
+   "stat": {
+    "value": 80,
+    "unit": "%",
+    "label": {
+     "es": "de Florencia murió en 4 meses",
+     "en": "of Florence died in 4 months"
+    }
+   },
+   "photo": "Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg"
+  },
+  {
+   "title": {
+    "es": "Toda Europa",
+    "en": "All of Europe"
+   },
+   "year": 1349,
+   "card": {
+    "es": "1348 – 1350",
+    "en": "1348 – 1350"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     14,
+     43
+    ],
+    "zoom": 2.5,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "250",
+      "724",
+      "620",
+      "826"
+     ],
+     "color": "#fb923c",
+     "label": {
+      "es": "Junio de 1348",
+      "en": "June 1348"
+     }
+    },
+    {
+     "ids": [
+      "276",
+      "578",
+      "752",
+      "208"
+     ],
+     "color": "#a78bfa",
+     "label": {
+      "es": "1348 – 1350",
+      "en": "1348 – 1350"
+     }
+    },
+    {
+     "ids": [
+      "818",
+      "682"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "El Cairo y La Meca, 1348",
+      "en": "Cairo and Mecca, 1348"
+     }
+    }
+   ],
+   "text": {
+    "es": "Desde Italia saltó a Francia, España, Portugal e Inglaterra en junio de 1348, y después a Alemania, Escocia y Escandinavia. La mitad de los 100.000 habitantes de París murió. También golpeó El Cairo y La Meca.",
+    "en": "From Italy, the disease spread across Europe, striking France, Spain, Portugal, and England by June 1348, then through Germany, Scotland and Scandinavia from 1348 to 1350. Half of Paris's population of 100,000 people died. It reached Cairo, and Mecca became infected in 1348."
+   },
+   "photo": "1346-1353_spread_of_the_Black_Death_in_Europe_map.svg"
+  },
+  {
+   "title": {
+    "es": "Lo que dejó la peste",
+    "en": "What the plague left behind"
+   },
+   "year": 1353,
+   "card": {
+    "es": "1353",
+    "en": "1353"
+   },
+   "camera": {
+    "center": [
+     12,
+     46
+    ],
+    "zoom": 3.4,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Murieron hasta 50 millones de personas, entre el 30 % y el 60 % de Europa. Hubo odio: en Estrasburgo, en 1349, asesinaron a unos 2.000 judíos. Pero faltaban brazos, y los salarios se dispararon. Algunos se flagelaban en procesión pidiendo perdón.",
+    "en": "It led to the death of up to 50 million people, around 30% to 60% of the European population. In the Strasbourg massacre of February 1349, about 2,000 Jews were murdered. With a labour shortage, wages soared. Flagellants whipped themselves in processions."
+   },
+   "stat": {
+    "value": 50,
+    "unit": {
+     "es": "millones",
+     "en": "million"
+    },
+    "label": {
+     "es": "de muertos",
+     "en": "deaths"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué pasó con los salarios después de la peste?",
+     "en": "What happened to wages after the plague?"
+    },
+    "options": [
+     {
+      "es": "Se dispararon",
+      "en": "They soared"
+     },
+     {
+      "es": "Desaparecieron",
+      "en": "They disappeared"
+     },
+     {
+      "es": "No cambiaron",
+      "en": "Nothing changed"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Faltaban trabajadores, así que los que quedaban cobraban más.",
+     "en": "There was a labour shortage, so wages soared."
+    }
+   },
+   "photo": "Guardia_Sanframondi_(31500390952).jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "La peste la causa una bacteria que viaja en las pulgas.",
+   "Entró en Europa desde Caffa, en Crimea, en 1347.",
+   "Mató hasta 50 millones de personas.",
+   "Tras ella faltaron trabajadores y subieron los salarios."
+  ],
+  "en": [
+   "Plague is caused by a bacterium carried by fleas.",
+   "It entered Europe from Caffa, in Crimea, in 1347.",
+   "It killed up to 50 million people.",
+   "Afterwards labour was scarce and wages rose."
+  ]
+ }
+}
