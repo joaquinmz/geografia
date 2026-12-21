@@ -1,0 +1,426 @@
+{
+ "id": "c10-einstein",
+ "title": {
+  "es": "Einstein y la relatividad",
+  "en": "Einstein and relativity"
+ },
+ "era": {
+  "year": [
+   1879,
+   2015
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "Ulm": "Ulm",
+  "Múnich": "Munich",
+  "Berna": "Bern",
+  "Suiza": "Switzerland",
+  "Alemania": "Germany",
+  "Imperio alemán": "German Empire",
+  "Estados Unidos": "United States",
+  "Princeton": "Princeton",
+  "Oficina de Patentes": "patent office",
+  "Annalen der Physik": "Annalen der Physik",
+  "Eddington": "Eddington",
+  "Príncipe": "Príncipe",
+  "Sobral": "Sobral",
+  "Sol": "Sun",
+  "Nobel": "Nobel",
+  "Roosevelt": "Roosevelt",
+  "Szilard": "Szilard",
+  "GPS": "GPS",
+  "Institute for Advanced Study": "Institute for Advanced Study",
+  "Albert": "Albert",
+  "Einstein": "Einstein",
+  "Brasil": "Brazilian",
+  "África": "African"
+ },
+ "sources": [
+  "en:Albert Einstein",
+  "es:Albert Einstein",
+  "en:Annus mirabilis papers",
+  "es:Relatividad especial",
+  "es:Relatividad general",
+  "en:Eddington experiment",
+  "en:Einstein–Szilard letter",
+  "en:Gravitational wave"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un chico que hacía preguntas",
+    "en": "A boy who asked questions"
+   },
+   "year": 1879,
+   "camera": {
+    "center": [
+     10.8,
+     48.3
+    ],
+    "zoom": 6.3,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Ulm",
+      "en": "Ulm"
+     },
+     "place": "en:Ulm",
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "Múnich",
+      "en": "Munich"
+     },
+     "at": [
+      11.58,
+      48.14
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Albert Einstein nació en Ulm, en el Imperio alemán, el 14 de marzo de 1879. Al año siguiente su familia se mudó a Múnich, donde creció y fue al colegio.",
+    "en": "Albert Einstein was born in Ulm, in the German Empire, on 14 March 1879. The family moved to Munich in 1880, where he grew up and attended school."
+   },
+   "photo": "Ulm_Panorama_01.jpg"
+  },
+  {
+   "title": {
+    "es": "El empleado de la oficina de patentes",
+    "en": "The patent clerk"
+   },
+   "year": 1905,
+   "card": {
+    "es": "1905, el año milagroso",
+    "en": "1905, the miracle year"
+   },
+   "camera": {
+    "center": [
+     7.45,
+     46.95
+    ],
+    "zoom": 7,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       11.58,
+       48.14
+      ],
+      [
+       9.5,
+       47.5
+      ],
+      [
+       7.45,
+       46.95
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🚂",
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Berna",
+      "en": "Bern"
+     },
+     "place": "en:Bern",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En 1905 Einstein era un joven físico desconocido que trabajaba en la Oficina de Patentes de Berna. Ese año publicó cuatro artículos en Annalen der Physik que revolucionaron la idea de espacio, tiempo, masa y energía.",
+    "en": "In 1905 Einstein was an unknown young physicist working at the patent office in Bern. That year he published four papers in Annalen der Physik that revolutionized science's understanding of space, time, mass, and energy."
+   },
+   "stat": {
+    "value": 4,
+    "unit": {
+     "es": "artículos",
+     "en": "papers"
+    },
+    "label": {
+     "es": "en un solo año",
+     "en": "in a single year"
+    }
+   },
+   "photo": "Einstein_patentoffice.jpg"
+  },
+  {
+   "title": {
+    "es": "E = mc²",
+    "en": "E = mc²"
+   },
+   "year": 1905,
+   "camera": {
+    "center": [
+     7.45,
+     46.95
+    ],
+    "zoom": 7,
+    "duration": 2500
+   },
+   "text": {
+    "es": "Uno de ellos explicaba el efecto fotoeléctrico. Otro demostraba que los átomos existen. Otro presentaba la relatividad especial: el tiempo y el espacio cambian según lo rápido que te muevas. Y de ahí salió E = mc², «la ecuación más famosa del mundo».",
+    "en": "One paper explained the photoelectric effect. Another compelled physicists to accept the existence of atoms. Another introduced special relativity: time and space change depending on how fast you move. From it came E = mc2, 'the world's most famous equation'."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Por qué recibió Einstein el premio Nobel?",
+     "en": "What did Einstein win the Nobel Prize for?"
+    },
+    "options": [
+     {
+      "es": "Por la relatividad",
+      "en": "For relativity"
+     },
+     {
+      "es": "Por el efecto fotoeléctrico",
+      "en": "For the photoelectric effect"
+     },
+     {
+      "es": "Por la bomba atómica",
+      "en": "For the atomic bomb"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "El Nobel de Física de 1921 se lo dieron por sus servicios a la física teórica y, sobre todo, por la ley del efecto fotoeléctrico, no por la relatividad.",
+     "en": "The 1921 Nobel Prize in Physics was for his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect, not for relativity."
+    }
+   },
+   "photo": "E=mc²-explication.svg"
+  },
+  {
+   "title": {
+    "es": "La gravedad curva el espacio",
+    "en": "Gravity bends space"
+   },
+   "year": 1915,
+   "camera": {
+    "center": [
+     13.4,
+     52.52
+    ],
+    "zoom": 6,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Berlín",
+      "en": "Berlin"
+     },
+     "at": [
+      13.4,
+      52.52
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En 1915 presentó la relatividad general y reformuló por completo el concepto de la gravedad: las masas curvan el espacio y el tiempo. Predijo, por ejemplo, que la luz de las estrellas se desvía al pasar cerca del Sol.",
+    "en": "In 1915 he presented general relativity and completely reformulated the concept of gravity: masses curve space and time. He predicted, for instance, the gravitational deflection of starlight passing near the Sun."
+   },
+   "photo": "Relativity5_Walk_of_Ideas_Berlin.JPG"
+  },
+  {
+   "title": {
+    "es": "Un eclipse lo demuestra",
+    "en": "An eclipse proves it"
+   },
+   "year": 1919,
+   "card": {
+    "es": "29 de mayo de 1919",
+    "en": "29 May 1919"
+   },
+   "camera": {
+    "center": [
+     -17,
+     0
+    ],
+    "zoom": 2.4,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -1,
+       52
+      ],
+      [
+       -12,
+       30
+      ],
+      [
+       -30,
+       10
+      ],
+      [
+       -40.35,
+       -3.69
+      ]
+     ],
+     "color": "#38bdf8",
+     "icon": "🔭",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       -1,
+       52
+      ],
+      [
+       -10,
+       30
+      ],
+      [
+       0,
+       10
+      ],
+      [
+       7.4,
+       1.6
+      ]
+     ],
+     "color": "#38bdf8",
+     "icon": "🔭",
+     "delay": 300,
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Sobral",
+      "en": "Sobral"
+     },
+     "at": [
+      -40.35,
+      -3.69
+     ],
+     "kind": "star"
+    },
+    {
+     "label": {
+      "es": "Príncipe",
+      "en": "Príncipe"
+     },
+     "at": [
+      7.4,
+      1.6
+     ],
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Para comprobarlo, los británicos Dyson y Eddington enviaron dos expediciones a observar el eclipse total de Sol del 29 de mayo de 1919: una a la isla africana de Príncipe y otra a Sobral, en Brasil. La luz de las estrellas se desviaba: Einstein tenía razón.",
+    "en": "To test it, British astronomers Dyson and Eddington sent two expeditions to observe the total solar eclipse of 29 May 1919: one to the West African island of Príncipe and the other to the Brazilian town of Sobral. Starlight was deflected: Einstein was right."
+   },
+   "photo": "1919_eclipse_positive.jpg"
+  },
+  {
+   "title": {
+    "es": "Huida a América",
+    "en": "Escape to America"
+   },
+   "year": 1933,
+   "camera": {
+    "center": [
+     -35,
+     47
+    ],
+    "zoom": 2.2,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       13.4,
+       52.52
+      ],
+      [
+       -10,
+       52
+      ],
+      [
+       -45,
+       47
+      ],
+      [
+       -74.67,
+       40.36
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🚢",
+     "ms": 4500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Princeton",
+      "en": "Princeton"
+     },
+     "place": "en:Princeton, New Jersey",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Ante el ascenso del nazismo, Einstein dejó Alemania en diciembre de 1932 y se fue a Estados Unidos, donde enseñó en el Institute for Advanced Study de Princeton. En 1939 firmó una carta al presidente Roosevelt advirtiendo de que Alemania podía fabricar bombas atómicas.",
+    "en": "Faced with the rise of Nazism, Einstein left Germany in December 1932 for the United States, where he taught at the Institute for Advanced Study in Princeton. In 1939 he signed a letter to President Roosevelt warning that Germany might develop atomic bombs."
+   },
+   "photo": "Einstein-Roosevelt-letter.png"
+  },
+  {
+   "title": {
+    "es": "Ondas en el espacio-tiempo",
+    "en": "Ripples in spacetime"
+   },
+   "year": 2015,
+   "camera": {
+    "center": [
+     -40,
+     30
+    ],
+    "zoom": 1.4,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Einstein murió en 1955, pero sus ideas siguen dando sorpresas. Predijo las ondas gravitacionales, «ondulaciones» del espacio-tiempo, y desde 2015 se detectan directamente. Y el GPS de tu móvil necesita la relatividad para no equivocarse.",
+    "en": "Einstein died in 1955, but his ideas keep surprising us. He predicted gravitational waves, 'ripples in spacetime curvature', and since 2015 they have been observed directly. And your phone's GPS needs relativity to stay accurate."
+   },
+   "photo": "Albert_Einstein_Head_cleaned.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Einstein nació en Ulm en 1879.",
+   "En 1905, trabajando en la Oficina de Patentes de Berna, publicó cuatro artículos que cambiaron la física.",
+   "La relatividad especial dio lugar a E = mc².",
+   "En 1915 presentó la relatividad general: la gravedad curva el espacio y el tiempo.",
+   "El eclipse de 1919 confirmó su predicción.",
+   "Ganó el Nobel de 1921 por el efecto fotoeléctrico."
+  ],
+  "en": [
+   "Einstein was born in Ulm in 1879.",
+   "In 1905, working at the patent office in Bern, he published four papers that changed physics.",
+   "Special relativity led to E = mc2.",
+   "In 1915 he presented general relativity: gravity curves space and time.",
+   "The 1919 eclipse confirmed his prediction.",
+   "He won the 1921 Nobel Prize for the photoelectric effect."
+  ]
+ }
+}

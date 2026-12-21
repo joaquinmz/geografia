@@ -1,0 +1,527 @@
+{
+ "id": "g02-guerras-medicas",
+ "title": {
+  "es": "Guerras médicas: Maratón y Salamina",
+  "en": "The Persian Wars: Marathon and Salamis"
+ },
+ "era": {
+  "year": [
+   -499,
+   -449
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Persia": "Persia",
+  "Imperio aqueménida": "Achaemenid Empire",
+  "Grecia": "Greece",
+  "Jonia": "Ionia",
+  "Mileto": "Miletus",
+  "Aristágoras": "Aristagoras",
+  "Sardes": "Sardis",
+  "Atenas": "Athens",
+  "Eretria": "Eretria",
+  "Darío": "Darius",
+  "Maratón": "Marathon",
+  "Platea": "Plataea",
+  "Filípides": "Pheidippides",
+  "Esparta": "Sparta",
+  "Jerjes": "Xerxes",
+  "Termópilas": "Thermopylae",
+  "Leónidas": "Leonidas",
+  "Efialtes": "Ephialtes",
+  "Salamina": "Salamis",
+  "Temístocles": "Themistocles",
+  "Mardonio": "Mardonius",
+  "Acrópolis": "Acropolis",
+  "Persépolis": "Persepolis",
+  "Asia Menor": "Asia Minor",
+  "Ciro": "Cyrus",
+  "Robert Browning": "Robert Browning",
+  "Datis": "Datis",
+  "Artafernes": "Artaphernes",
+  "Artemisio": "Artemisium",
+  "Peloponeso": "Peloponnese"
+ },
+ "sources": [
+  "en:Greco-Persian Wars",
+  "es:Guerras médicas",
+  "en:Ionian Revolt",
+  "en:Battle of Marathon",
+  "en:Pheidippides",
+  "en:Battle of Thermopylae",
+  "es:Batalla de las Termópilas",
+  "en:Battle of Salamis",
+  "en:Battle of Plataea"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "El imperio más grande",
+    "en": "The greatest empire"
+   },
+   "year": -499,
+   "camera": {
+    "center": [
+     40,
+     34
+    ],
+    "zoom": 2.8,
+    "duration": 4000
+   },
+   "zones": [
+    {
+     "ids": [
+      "364",
+      "368",
+      "792",
+      "760",
+      "818",
+      "004"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "Imperio persa (aprox., fronteras actuales)",
+      "en": "Persian Empire (approx., modern borders)"
+     }
+    },
+    {
+     "ids": [
+      "300"
+     ],
+     "color": "#60a5fa",
+     "label": {
+      "es": "Grecia actual",
+      "en": "Modern Greece"
+     }
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Persépolis",
+      "en": "Persepolis"
+     },
+     "place": "en:Persepolis",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Persia, el Imperio aqueménida, era un imperio enorme. Ciro el Grande había conquistado Jonia, en Asia Menor, donde vivían griegos. Al otro lado del mar, en Grecia, había decenas de ciudades-estado independientes y rivales.",
+    "en": "Persia, the Achaemenid Empire, was an enormous empire. Cyrus the Great had conquered the Greek-inhabited region of Ionia, in Asia Minor. Across the sea, in Greece, were dozens of independent, fractious city-states."
+   },
+   "photo": "2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg"
+  },
+  {
+   "title": {
+    "es": "La revuelta jónica",
+    "en": "The Ionian Revolt"
+   },
+   "year": -499,
+   "camera": {
+    "center": [
+     26,
+     38.3
+    ],
+    "zoom": 5.5,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       23.73,
+       37.98
+      ],
+      [
+       25.5,
+       38.2
+      ],
+      [
+       27.28,
+       37.53
+      ],
+      [
+       28.04,
+       38.49
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "🔥",
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Sardes",
+      "en": "Sardis"
+     },
+     "at": [
+      28.04,
+      38.49
+     ],
+     "kind": "battle"
+    },
+    {
+     "label": {
+      "es": "Mileto",
+      "en": "Miletus"
+     },
+     "at": [
+      27.28,
+      37.53
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En el 499 a. C., las ciudades griegas de Jonia se rebelaron contra Persia. Atenas y Eretria enviaron ayuda, y juntos quemaron Sardes. El rey persa Darío no lo olvidaría: decidió castigar a Atenas y conquistar Grecia.",
+    "en": "In 499 BC, the Greek cities of Ionia rebelled against Persian rule. Athens and Eretria sent forces to support them, and together they burned Sardis. The Persian king Darius did not forget: he set out to punish Athens and conquer Greece."
+   },
+   "photo": "Ionian_Revolt_Campaign_Map-es.svg"
+  },
+  {
+   "title": {
+    "es": "Maratón",
+    "en": "Marathon"
+   },
+   "year": -490,
+   "card": {
+    "es": "490 a. C.",
+    "en": "490 BC"
+   },
+   "camera": {
+    "center": [
+     24,
+     38.1
+    ],
+    "zoom": 7.2,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       26.5,
+       37.6
+      ],
+      [
+       25,
+       38
+      ],
+      [
+       24.05,
+       38.12
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Maratón",
+      "en": "Marathon"
+     },
+     "place": "en:Battle of Marathon",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En el 490 a. C. un ejército persa desembarcó en Maratón, cerca de Atenas. Los atenienses, ayudados por Platea, aplastaron a los persas, mucho más numerosos. Fue el primer gran giro de la guerra.",
+    "en": "In 490 BC a Persian force landed at Marathon, near Athens. The Athenians, aided by Plataea, inflicted a crushing defeat on the more numerous Persians, marking a turning point in the Greco-Persian Wars."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué carrera moderna se inspira en esta batalla?",
+     "en": "Which modern race was inspired by this battle?"
+    },
+    "options": [
+     {
+      "es": "El maratón",
+      "en": "The marathon"
+     },
+     {
+      "es": "Los 100 metros",
+      "en": "The 100 metres"
+     },
+     {
+      "es": "El triatlón",
+      "en": "The triathlon"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La historia del mensajero Filípides, que corrió desde Atenas, inspiró el maratón. La versión más conocida es un poema de Robert Browning de 1879.",
+     "en": "The story of the running courier Pheidippides inspired the marathon race. The best-known version is the 1879 poem by Robert Browning."
+    }
+   },
+   "photo": "Scene_of_the_Battle_of_Marathon.jpg"
+  },
+  {
+   "title": {
+    "es": "Jerjes vuelve con todo",
+    "en": "Xerxes returns in force"
+   },
+   "year": -480,
+   "camera": {
+    "center": [
+     25,
+     39.5
+    ],
+    "zoom": 5,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       28.04,
+       38.49
+      ],
+      [
+       26.4,
+       40.2
+      ],
+      [
+       24.5,
+       40.8
+      ],
+      [
+       22.6,
+       39.8
+      ],
+      [
+       22.54,
+       38.8
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🛡️",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "Diez años después, el hijo de Darío, Jerjes, volvió con un ejército inmenso para conquistar Grecia. Sus tropas cruzaron de Asia a Europa y bajaron hacia el sur.",
+    "en": "Ten years later, Darius's son Xerxes returned with an immense army to conquer Greece. His troops crossed from Asia into Europe and marched south."
+   },
+   "photo": "Darius_I_(The_Great).jpg"
+  },
+  {
+   "title": {
+    "es": "Las Termópilas",
+    "en": "Thermopylae"
+   },
+   "year": -480,
+   "camera": {
+    "center": [
+     22.54,
+     38.8
+    ],
+    "zoom": 8,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Termópilas",
+      "en": "Thermopylae"
+     },
+     "place": "en:Battle of Thermopylae",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Para frenarlos, un pequeño ejército griego dirigido por el rey espartano Leónidas cerró el paso de las Termópilas. Resistieron tres días, hasta que un traidor, Efialtes, mostró a los persas un camino por la retaguardia. Leónidas se quedó a luchar con sus 300 espartanos y otros aliados.",
+    "en": "To stop them, a small Greek force led by the Spartan king Leonidas blocked the pass of Thermopylae. They held for three days, until a traitor, Ephialtes, showed the Persians a path to the rear. Leonidas stayed to fight with his 300 Spartans and other allies."
+   },
+   "stat": {
+    "value": 300,
+    "unit": {
+     "es": "espartanos",
+     "en": "Spartans"
+    },
+    "label": {
+     "es": "se quedaron con Leónidas",
+     "en": "stayed with Leonidas"
+    }
+   },
+   "photo": "Léonidas_aux_Thermopyles_-_Jacques-Louis_David_-_Musée_du_Louvre_Peintures_INV_3690_;_L_3711.jpg"
+  },
+  {
+   "title": {
+    "es": "Atenas arde",
+    "en": "Athens burns"
+   },
+   "year": -480,
+   "camera": {
+    "center": [
+     23.73,
+     37.98
+    ],
+    "zoom": 8,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Atenas",
+      "en": "Athens"
+     },
+     "at": [
+      23.73,
+      37.98
+     ],
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Tras las Termópilas, los persas invadieron la mayor parte de Grecia e incendiaron Atenas, que había sido evacuada. Desde sus barcos, los atenienses vieron arder la Acrópolis.",
+    "en": "After Thermopylae the Persians invaded most of Greece and burned the evacuated city of Athens. From their ships, the Athenians watched the Acropolis burn."
+   },
+   "photo": "Helmed_Hoplite_Sparta.JPG"
+  },
+  {
+   "title": {
+    "es": "La trampa de Salamina",
+    "en": "The trap at Salamis"
+   },
+   "year": -480,
+   "camera": {
+    "center": [
+     23.55,
+     37.95
+    ],
+    "zoom": 9,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       23.75,
+       37.88
+      ],
+      [
+       23.62,
+       37.94
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 2500
+    },
+    {
+     "path": [
+      [
+       23.48,
+       37.98
+      ],
+      [
+       23.57,
+       37.96
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⛵",
+     "delay": 800,
+     "ms": 2000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Salamina",
+      "en": "Salamis"
+     },
+     "place": "en:Battle of Salamis",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El ateniense Temístocles atrajo a la flota persa a los estrechos de Salamina, donde su número no servía de nada. Los griegos, en inferioridad, ganaron la que quizá fue la mayor batalla naval del mundo antiguo.",
+    "en": "The Athenian Themistocles lured the Persian fleet into the straits of Salamis, where its numbers counted for nothing. The outnumbered Greeks won what was arguably the largest naval battle of the ancient world."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Por qué crees que un estrecho ayudaba a los griegos?",
+     "en": "Why do you think a strait helped the Greeks?"
+    },
+    "options": [
+     {
+      "es": "Los barcos persas no podían usar su ventaja numérica",
+      "en": "The Persian ships couldn't use their numbers"
+     },
+     {
+      "es": "El agua era más profunda",
+      "en": "The water was deeper"
+     },
+     {
+      "es": "Había menos viento",
+      "en": "There was less wind"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "En un espacio estrecho, la enorme flota persa no podía maniobrar y su número dejaba de ser una ventaja.",
+     "en": "In the narrow straits, the huge Persian fleet could not manoeuvre and its numbers were no longer an advantage."
+    }
+   },
+   "photo": "Kaulbach,_Wilhelm_von_-_Die_Seeschlacht_bei_Salamis_-_1868.JPG"
+  },
+  {
+   "title": {
+    "es": "Platea: el final",
+    "en": "Plataea: the end"
+   },
+   "year": -479,
+   "camera": {
+    "center": [
+     23.3,
+     38.2
+    ],
+    "zoom": 7.5,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Platea",
+      "en": "Plataea"
+     },
+     "at": [
+      23.27,
+      38.21
+     ],
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Jerjes se retiró y dejó a su general Mardonio. En agosto del 479 a. C., una gran alianza griega dirigida por Esparta lo derrotó en Platea. Fue la última batalla terrestre de la invasión. Las guerras médicas terminaron en el 449 a. C.",
+    "en": "Xerxes retreated, leaving his general Mardonius. In August 479 BC a Spartan-led Hellenic alliance defeated him at Plataea, the final land battle of the second Persian invasion. The Greco-Persian Wars ended in 449 BC."
+   },
+   "photo": "Scene_of_the_Battle_of_Plataea.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "En el 499 a. C. las ciudades griegas de Jonia se rebelaron contra Persia.",
+   "En Maratón (490 a. C.) los atenienses vencieron a los persas.",
+   "En las Termópilas (480 a. C.) Leónidas y sus 300 espartanos frenaron a Jerjes.",
+   "Los persas incendiaron Atenas.",
+   "Temístocles venció en Salamina, en un estrecho.",
+   "La victoria de Platea (479 a. C.) acabó con la invasión."
+  ],
+  "en": [
+   "In 499 BC the Greek cities of Ionia rebelled against Persia.",
+   "At Marathon (490 BC) the Athenians beat the Persians.",
+   "At Thermopylae (480 BC) Leonidas and his 300 Spartans held off Xerxes.",
+   "The Persians burned Athens.",
+   "Themistocles won at Salamis, in a narrow strait.",
+   "The victory at Plataea (479 BC) ended the invasion."
+  ]
+ }
+}

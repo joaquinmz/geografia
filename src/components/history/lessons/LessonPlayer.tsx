@@ -109,6 +109,15 @@ interface Props {
   next?: { title: Text; open: () => void };
 }
 
+
+/** ¿El punto está en la cara visible del globo? (a menos de ~85° del centro de la vista). */
+function onNearSide(map: maplibregl.Map, [lon, lat]: [number, number]) {
+  const c = map.getCenter();
+  const r = Math.PI / 180;
+  const cos = Math.sin(lat * r) * Math.sin(c.lat * r) + Math.cos(lat * r) * Math.cos(c.lat * r) * Math.cos((lon - c.lng) * r);
+  return cos > Math.cos(85 * r);
+}
+
 export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, next }) => {
   const lang = useLang();
   const [idx, setIdx] = useState(0);
@@ -310,7 +319,8 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
         const rider = riders[i];
         if (rider) {
           rider.setLngLat(p.tip);
-          rider.getElement().style.opacity = '1';
+          // En el globo, un punto de la cara oculta se pintaría «a través» de la Tierra: se esconde.
+          rider.getElement().style.opacity = onNearSide(map, p.tip) ? '1' : '0';
         } else tips.push(head(p.tip, p.bearing, c.color, 1));
       });
       arrows.setData({ type: 'FeatureCollection', features: lines });

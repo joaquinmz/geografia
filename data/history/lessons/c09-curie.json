@@ -1,0 +1,364 @@
+{
+ "id": "c09-curie",
+ "title": {
+  "es": "Marie Curie y la radiactividad",
+  "en": "Marie Curie and radioactivity"
+ },
+ "era": {
+  "year": [
+   1867,
+   1934
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "Varsovia": "Warsaw",
+  "Polonia": "Poland",
+  "París": "Paris",
+  "Francia": "France",
+  "Pierre": "Pierre",
+  "Becquerel": "Becquerel",
+  "Nobel": "Nobel",
+  "Física": "Physics",
+  "Química": "Chemistry",
+  "Rusia": "Russia",
+  "Imperio ruso": "Russian Empire",
+  "Universidad de París": "University of Paris",
+  "Panteón": "Panthéon",
+  "Bronisława": "Bronisława",
+  "Primera Guerra Mundial": "First World War",
+  "Passy": "Passy",
+  "Prusia": "Prussia",
+  "Austria": "Austria",
+  "Universidad Flotante": "Flying University",
+  "Maria": "Maria",
+  "Skłodowska": "Skłodowska",
+  "Marie": "Marie",
+  "Curie": "Curie",
+  "ESPCI": "ESPCI"
+ },
+ "sources": [
+  "en:Marie Curie",
+  "es:Marie Curie",
+  "en:Pierre Curie",
+  "es:Pierre Curie",
+  "en:Polonium",
+  "en:Radium",
+  "en:Henri Becquerel",
+  "en:Radioactive decay"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Una escuela secreta en Varsovia",
+    "en": "A secret school in Warsaw"
+   },
+   "year": 1867,
+   "camera": {
+    "center": [
+     21.01,
+     52.23
+    ],
+    "zoom": 6,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Varsovia",
+      "en": "Warsaw"
+     },
+     "place": "en:Warsaw",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Maria Skłodowska nació en Varsovia en 1867, cuando Polonia estaba repartida entre Rusia, Austria y Prusia. Estudió a escondidas en la «Universidad Flotante», una escuela clandestina, y allí empezó su formación científica.",
+    "en": "Maria Skłodowska was born in Warsaw in 1867, when Poland was partitioned among three empires (Russia, Austria and Prussia). She studied in secret at the clandestine Flying University."
+   },
+   "photo": "Aleja_Niepdleglosci_Warsaw_2022_aerial_(cropped).jpg"
+  },
+  {
+   "title": {
+    "es": "Rumbo a París",
+    "en": "Off to Paris"
+   },
+   "year": 1891,
+   "camera": {
+    "center": [
+     12,
+     51
+    ],
+    "zoom": 4.2,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       21.01,
+       52.23
+      ],
+      [
+       14,
+       52.5
+      ],
+      [
+       7,
+       51
+      ],
+      [
+       2.35,
+       48.86
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🚂",
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "París",
+      "en": "Paris"
+     },
+     "at": [
+      2.35,
+      48.86
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En 1891 siguió a su hermana mayor Bronisława a París para estudiar. Allí se formó, y en 1895 se casó con Pierre Curie, un físico francés. Juntos empezaron a investigar un fenómeno nuevo y misterioso.",
+    "en": "In 1891 she followed her elder sister Bronisława to study in Paris, where she earned her higher degrees. In 1895 she married Pierre Curie, a French physicist. Together they began to investigate a new and mysterious phenomenon."
+   },
+   "photo": "Pierre_Curie_by_Dujardin_c1906.jpg"
+  },
+  {
+   "title": {
+    "es": "Unos rayos invisibles",
+    "en": "Invisible rays"
+   },
+   "year": 1896,
+   "camera": {
+    "center": [
+     2.35,
+     48.85
+    ],
+    "zoom": 8,
+    "duration": 3500
+   },
+   "text": {
+    "es": "En 1896, Henri Becquerel descubrió que las sales de uranio emitían rayos parecidos a los rayos X. Marie decidió estudiarlos a fondo y bautizó el fenómeno con un nombre nuevo: radiactividad.",
+    "en": "In 1896, Henri Becquerel discovered that uranium salts emitted rays that resembled X-rays in their penetrating power. Marie decided to study them in depth and gave the phenomenon a new name: radioactivity, a term she coined."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Dónde crees que trabajaban los Curie?",
+     "en": "Where do you think the Curies worked?"
+    },
+    "options": [
+     {
+      "es": "En un gran laboratorio moderno",
+      "en": "In a large modern laboratory"
+     },
+     {
+      "es": "En un cobertizo",
+      "en": "In a shed"
+     },
+     {
+      "es": "En su casa",
+      "en": "At home"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "No tenían laboratorio propio: la mayor parte de sus investigaciones las hicieron en un cobertizo de la ESPCI. Tuvieron que procesar toneladas de mineral.",
+     "en": "They had no laboratory of their own: most of their research was done in a shed belonging to the ESPCI. They had to process tonnes of ore."
+    }
+   },
+   "photo": "Paul_Nadar_-_Henri_Becquerel.jpg"
+  },
+  {
+   "title": {
+    "es": "Dos elementos nuevos",
+    "en": "Two new elements"
+   },
+   "year": 1898,
+   "card": {
+    "es": "Polonio y radio",
+    "en": "Polonium and radium"
+   },
+   "camera": {
+    "center": [
+     2.35,
+     48.85
+    ],
+    "zoom": 8,
+    "duration": 2500
+   },
+   "text": {
+    "es": "En 1898 los Curie descubrieron dos elementos químicos nuevos. Al primero lo llamaron polonio, en honor de Polonia, el país natal de Marie. El segundo fue el radio, que brilla en la oscuridad.",
+    "en": "In 1898 the Curies discovered two new chemical elements. They named the first one polonium, in honour of her native Poland. The second was radium, which can cause radioluminescence."
+   },
+   "stat": {
+    "value": 1600,
+    "unit": {
+     "es": "años",
+     "en": "years"
+    },
+    "label": {
+     "es": "vida media del radio-226",
+     "en": "half-life of radium-226"
+    }
+   },
+   "photo": "Radium226.jpg"
+  },
+  {
+   "title": {
+    "es": "Dos premios Nobel",
+    "en": "Two Nobel Prizes"
+   },
+   "year": 1911,
+   "camera": {
+    "center": [
+     2.35,
+     48.85
+    ],
+    "zoom": 7,
+    "duration": 3000
+   },
+   "text": {
+    "es": "En 1903 Marie, Pierre y Becquerel compartieron el Nobel de Física. Marie fue la primera mujer en ganar un Nobel. Pierre murió en 1906 en un accidente en una calle de París, y ella siguió sola. En 1911 ganó el Nobel de Química: es la única persona con Nobel en dos ciencias distintas.",
+    "en": "In 1903 Marie, Pierre and Becquerel shared the Nobel Prize in Physics. Marie was the first woman to win a Nobel Prize. Pierre died in 1906 in a Paris street accident, and she carried on. In 1911 she won the Nobel Prize in Chemistry: the only person to win a Nobel Prize in two different scientific fields."
+   },
+   "stat": {
+    "value": 2,
+    "unit": {
+     "es": "premios Nobel",
+     "en": "Nobel Prizes"
+    },
+    "label": {
+     "es": "en dos ciencias distintas",
+     "en": "in two different sciences"
+    }
+   },
+   "photo": "Marie_Curie_(1900).jpg"
+  },
+  {
+   "title": {
+    "es": "Las «pequeñas Curies»",
+    "en": "The 'Little Curies'"
+   },
+   "year": 1914,
+   "camera": {
+    "center": [
+     3.5,
+     49.6
+    ],
+    "zoom": 5.5,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       2.35,
+       48.86
+      ],
+      [
+       3,
+       49.3
+      ],
+      [
+       4.5,
+       49.6
+      ],
+      [
+       5.4,
+       49.2
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🚑",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       2.35,
+       48.86
+      ],
+      [
+       2.8,
+       49.6
+      ],
+      [
+       2.7,
+       50.0
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🚑",
+     "delay": 600,
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "En la Primera Guerra Mundial, Marie aprendió radiología, anatomía y mecánica, y creó unidades móviles de rayos X para los hospitales del frente. Las llamaron «pequeñas Curies». Se calcula que más de un millón de soldados heridos fueron atendidos con ellas.",
+    "en": "During the First World War she learned radiology, anatomy and automotive mechanics, and developed mobile radiography units for field hospitals, known as petites Curies ('Little Curies'). It is estimated that over a million wounded soldiers were treated with her X-ray units."
+   },
+   "photo": "Marie_Curie_c._1920s.jpg"
+  },
+  {
+   "title": {
+    "es": "El precio de la radiación",
+    "en": "The price of radiation"
+   },
+   "year": 1934,
+   "camera": {
+    "center": [
+     2.344,
+     48.846
+    ],
+    "zoom": 9,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Panteón",
+      "en": "Panthéon"
+     },
+     "place": "en:Panthéon",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Marie murió en 1934, a los 66 años, de una anemia aplásica causada probablemente por la radiación. Sus cuadernos siguen siendo radiactivos y se guardan en cajas forradas de plomo. En 1995 fue la primera mujer enterrada por méritos propios en el Panteón de París.",
+    "en": "Marie died in 1934, aged 66, of aplastic anaemia likely from exposure to radiation. Her notebooks are still radioactive and are kept in lead-lined boxes. In 1995 she became the first woman to be entombed on her own merits in the Paris Panthéon."
+   },
+   "photo": "Pantheon_of_Paris_007.JPG"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Maria Skłodowska nació en Varsovia en 1867 y estudió en secreto.",
+   "En París se casó con Pierre Curie y acuñó el término radiactividad.",
+   "En 1898 descubrieron el polonio y el radio.",
+   "Fue la primera mujer en ganar un Nobel y la única con Nobel en dos ciencias (1903 y 1911).",
+   "En la Primera Guerra Mundial creó las «pequeñas Curies».",
+   "Murió en 1934 por la radiación; sus cuadernos aún son radiactivos."
+  ],
+  "en": [
+   "Maria Skłodowska was born in Warsaw in 1867 and studied in secret.",
+   "In Paris she married Pierre Curie and coined the term radioactivity.",
+   "In 1898 they discovered polonium and radium.",
+   "She was the first woman to win a Nobel Prize and the only one in two sciences (1903 and 1911).",
+   "In the First World War she created the 'Little Curies'.",
+   "She died in 1934 from radiation; her notebooks are still radioactive."
+  ]
+ }
+}
