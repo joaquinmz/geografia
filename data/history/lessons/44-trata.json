@@ -1,0 +1,376 @@
+{
+ "id": "44-trata",
+ "title": {
+  "es": "La trata atlántica de esclavos",
+  "en": "The Atlantic slave trade"
+ },
+ "era": {
+  "year": [
+   1482,
+   1888
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "Elmina": "Elmina",
+  "San Jorge de la Mina": "São Jorge da Mina",
+  "portugueses": "Portuguese",
+  "neerlandeses": "Dutch",
+  "Compañía Neerlandesa de las Indias Occidentales": "Dutch West India Company",
+  "golfo de Guinea": "Gulf of Guinea",
+  "África": "Africa",
+  "África occidental": "West Africa",
+  "América": "Americas",
+  "Américas": "Americas",
+  "Europa": "Europe",
+  "Brasil": "Brazil",
+  "Caribe": "Caribbean",
+  "Portugal": "Portugal",
+  "Gran Bretaña": "Britain",
+  "España": "Spain",
+  "Francia": "France",
+  "Países Bajos": "Netherlands",
+  "Estados Unidos": "United States",
+  "Dinamarca": "Denmark",
+  "Pasaje del Medio": "Middle Passage",
+  "Brookes": "Brookes",
+  "Gorea": "Gorée",
+  "Gorée": "Gorée",
+  "Senegal": "Senegal",
+  "UNESCO": "UNESCO",
+  "Haití": "Haiti",
+  "Saint-Domingue": "Saint-Domingue",
+  "Toussaint Louverture": "Toussaint Louverture",
+  "Imperio británico": "British Empire",
+  "Wilberforce": "Wilberforce",
+  "William Wilberforce": "William Wilberforce",
+  "Wedgwood": "Wedgwood",
+  "Josiah Wedgwood": "Josiah Wedgwood",
+  "Olaudah Equiano": "Olaudah Equiano",
+  "Dakar": "Dakar"
+ },
+ "sources": [
+  "es:Trata atlántica de esclavos",
+  "en:Atlantic slave trade",
+  "en:Triangular trade",
+  "en:Middle Passage",
+  "en:Gorée",
+  "en:Elmina Castle",
+  "en:Slave ship",
+  "en:Haitian Revolution",
+  "en:Abolitionism"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un castillo en la costa",
+    "en": "A castle on the coast"
+   },
+   "year": 1482,
+   "camera": {
+    "center": [
+     -1.3481,
+     5.0826
+    ],
+    "zoom": 11,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Elmina",
+      "en": "Elmina"
+     },
+     "place": "en:Elmina Castle",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En 1482 los portugueses levantaron el castillo de San Jorge de la Mina, en Elmina, en el golfo de Guinea. Es el edificio europeo más antiguo que se conserva al sur del Sáhara. Nació como puesto comercial y se convirtió en una de las paradas más importantes de la trata de esclavos.",
+    "en": "In 1482 the Portuguese erected Castelo de São Jorge da Mina at Elmina, on the Gulf of Guinea. It is the oldest extant European building in Sub-Saharan Africa. First a trade settlement, it became one of the most important stops of the Atlantic slave trade."
+   },
+   "photo": "Elmina_Castle_-_Ghana.jpg"
+  },
+  {
+   "title": {
+    "es": "Personas convertidas en mercancía",
+    "en": "People made into cargo"
+   },
+   "year": 1550,
+   "camera": {
+    "center": [
+     -30.0,
+     10.0
+    ],
+    "zoom": 2,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Desde el siglo dieciséis, millones de africanos fueron llevados a la fuerza a América para trabajar en plantaciones de azúcar, café, tabaco y algodón. Los países que más comerciaron con ellos fueron Portugal, Gran Bretaña, España, Francia, los Países Bajos, Estados Unidos y Dinamarca.",
+    "en": "From the 16th century, millions of enslaved Africans were taken to the Americas to work on sugar, coffee, tobacco and cotton plantations. The main slave trading nations, in order of trade volume, were Portugal, Britain, Spain, France, the Netherlands, the United States, and Denmark."
+   },
+   "photo": "Slave_Auction_Ad.jpg"
+  },
+  {
+   "title": {
+    "es": "El triángulo",
+    "en": "The triangle"
+   },
+   "year": 1600,
+   "camera": {
+    "center": [
+     -35.0,
+     18.0
+    ],
+    "zoom": 1.9,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -0.1,
+       51.5
+      ],
+      [
+       -12.0,
+       30.0
+      ],
+      [
+       -1.3,
+       5.1
+      ]
+     ],
+     "color": "#e5e7eb",
+     "icon": "📦",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       -1.3,
+       5.1
+      ],
+      [
+       -25.0,
+       0.0
+      ],
+      [
+       -38.5,
+       -12.97
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛓️",
+     "delay": 3500,
+     "ms": 4000
+    },
+    {
+     "path": [
+      [
+       -1.3,
+       5.1
+      ],
+      [
+       -40.0,
+       12.0
+      ],
+      [
+       -72.3,
+       18.5
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛓️",
+     "delay": 4000,
+     "ms": 4000
+    },
+    {
+     "path": [
+      [
+       -72.3,
+       18.5
+      ],
+      [
+       -74.0,
+       30.0
+      ],
+      [
+       -71.06,
+       42.36
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🍬",
+     "delay": 8000,
+     "ms": 4000,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "En el comercio triangular, los barcos llevaban productos europeos a África occidental, allí los cambiaban por personas esclavizadas, las llevaban a América, sobre todo a Brasil y el Caribe y allí compraban azúcar y melaza para llevarlas a las colonias de Norteamérica.",
+    "en": "In the triangular trade, European merchants shipped manufactured goods to West Africa to get slaves, which they shipped to the Americas, in particular to Brazil and the Caribbean islands, then purchased sugar and molasses and shipped them to the North American colonies."
+   },
+   "photo": "Triangle_trade2.png"
+  },
+  {
+   "title": {
+    "es": "El Pasaje del Medio",
+    "en": "The Middle Passage"
+   },
+   "year": 1700,
+   "camera": {
+    "center": [
+     -30.0,
+     8.0
+    ],
+    "zoom": 2.4,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Unos 12,75 millones de africanos fueron embarcados hacia América. En la travesía, el Pasaje del Medio, murieron unos dos millones. Iban encadenados por parejas durante meses, en bodegas sucias, entre disentería y escorbuto. El barco Brookes llegó a llevar a 609 personas.",
+    "en": "About 12.75 million Africans were loaded onto slave ships for the Americas. During the Middle Passage, an estimated two million died. Captives were chained together in pairs and lived for months in squalid conditions, with dysentery and scurvy. The slave ship Brookes had transported as many as 609 enslaved people."
+   },
+   "stat": {
+    "value": 12.75,
+    "unit": {
+     "es": "millones",
+     "en": "million"
+    },
+    "label": {
+     "es": "de africanos embarcados",
+     "en": "Africans loaded onto ships"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cuántos africanos murieron en la travesía del Atlántico?",
+     "en": "How many Africans died crossing the Atlantic?"
+    },
+    "options": [
+     {
+      "es": "Unos dos millones",
+      "en": "About two million"
+     },
+     {
+      "es": "Unos mil",
+      "en": "About a thousand"
+     },
+     {
+      "es": "Casi ninguno",
+      "en": "Almost none"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Unos dos millones, cerca del 14 % de los embarcados. En algunos viajes murió más de la mitad.",
+     "en": "About two million, around 14%. Ship logs show a mortality rate of up to 47-58% on some voyages."
+    }
+   },
+   "photo": "Slaveshipposter.jpg"
+  },
+  {
+   "title": {
+    "es": "La isla de Gorea",
+    "en": "Gorée Island"
+   },
+   "year": 1780,
+   "camera": {
+    "center": [
+     -17.3983,
+     14.6669
+    ],
+    "zoom": 12.5,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Gorea",
+      "en": "Gorée"
+     },
+     "place": "en:Gorée",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La isla de Gorea, frente a Dakar, en Senegal, es hoy sobre todo un memorial de la trata. En 1978 fue uno de los 12 primeros lugares del mundo en entrar en la lista del patrimonio mundial de la UNESCO.",
+    "en": "Gorée island, off Dakar in Senegal, now serves mostly as a memorial to the slave trade. In 1978 it was one of the first 12 locations in the world to be designated a UNESCO World Heritage Site."
+   },
+   "photo": "Ile-de-goree.jpg"
+  },
+  {
+   "title": {
+    "es": "La revolución de Haití",
+    "en": "The Haitian Revolution"
+   },
+   "year": 1791,
+   "card": {
+    "es": "21 de agosto de 1791",
+    "en": "21 August 1791"
+   },
+   "camera": {
+    "center": [
+     -72.5,
+     19.0
+    ],
+    "zoom": 6.5,
+    "duration": 4500
+   },
+   "highlight": [
+    "332"
+   ],
+   "text": {
+    "es": "El 21 de agosto de 1791, los esclavos de la colonia francesa de Saint-Domingue se sublevaron. Su general más destacado fue el antiguo esclavo Toussaint Louverture. El 1 de enero de 1804 nació Haití: uno de los pocos casos en la historia en que una rebelión de esclavos fundó un país libre de esclavitud.",
+    "en": "On 21 August 1791, the slaves of the French colony of Saint-Domingue revolted. The ex-slave Toussaint Louverture emerged as its most prominent general. On 1 January 1804 Haiti became independent: one of the only known slave rebellions in history that led to the founding of a state free from slavery."
+   },
+   "photo": "Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_révoltés._France_militaire._Martinet_et_Masson.jpg"
+  },
+  {
+   "title": {
+    "es": "¿Acaso no soy un hombre?",
+    "en": "Am I not a man?"
+   },
+   "year": 1807,
+   "camera": {
+    "center": [
+     -30.0,
+     20.0
+    ],
+    "zoom": 1.8,
+    "duration": 4500
+   },
+   "highlight": [
+    "826",
+    "840",
+    "076"
+   ],
+   "text": {
+    "es": "En Gran Bretaña, William Wilberforce llevó la lucha al Parlamento, y una medalla de Wedgwood preguntaba: «¿Acaso no soy un hombre y un hermano?». En 1807 la trata quedó prohibida en el Imperio británico. Estados Unidos abolió la esclavitud en 1865, y Brasil, el último de América, en 1888.",
+    "en": "In Britain, William Wilberforce led the cause of abolition through Parliament, and Josiah Wedgwood's medallion asked “Am I Not A Man and a Brother?”. In 1807 the slave trade was made illegal throughout the British Empire. The United States outlawed slavery in 1865, and in 1888 Brazil became the last country in the Americas to outlaw it."
+   }
+  }
+ ],
+ "summary": {
+  "es": [
+   "Los portugueses levantaron Elmina en 1482.",
+   "Millones de africanos fueron llevados a la fuerza a América.",
+   "El comercio triangular unía Europa, África y América.",
+   "Unos dos millones murieron en el Pasaje del Medio.",
+   "Gorea es hoy un memorial de la trata.",
+   "Haití nació en 1804 de una rebelión de esclavos.",
+   "Brasil fue el último país de América en abolir la esclavitud, en 1888."
+  ],
+  "en": [
+   "The Portuguese built Elmina in 1482.",
+   "Millions of Africans were taken by force to the Americas.",
+   "The triangular trade linked Europe, Africa and the Americas.",
+   "About two million died in the Middle Passage.",
+   "Gorée is now a memorial to the slave trade.",
+   "Haiti was born in 1804 from a slave revolt.",
+   "Brazil was the last country in the Americas to abolish slavery, in 1888."
+  ]
+ }
+}
