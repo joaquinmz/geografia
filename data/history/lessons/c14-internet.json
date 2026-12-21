@@ -1,0 +1,403 @@
+{
+ "id": "c14-internet",
+ "title": {
+  "es": "Ordenadores e internet",
+  "en": "Computers and the internet"
+ },
+ "era": {
+  "year": [
+   1936,
+   1993
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "Alan Turing": "Alan Turing",
+  "Turing": "Turing",
+  "máquina de Turing": "Turing machine",
+  "Bletchley Park": "Bletchley Park",
+  "Enigma": "Enigma",
+  "Bombe": "Bombe",
+  "Segunda Guerra Mundial": "Segunda Guerra Mundial",
+  "Aliados": "Allies",
+  "ENIAC": "ENIAC",
+  "Bell Labs": "Bell Labs",
+  "John Bardeen": "John Bardeen",
+  "Walter Brattain": "Walter Brattain",
+  "William Shockley": "William Shockley",
+  "Premio Nobel": "Nobel Prize",
+  "ARPANET": "ARPANET",
+  "ARPA": "ARPA",
+  "UCLA": "UCLA",
+  "TCP/IP": "TCP/IP",
+  "Tim Berners-Lee": "Tim Berners-Lee",
+  "Berners-Lee": "Berners-Lee",
+  "CERN": "CERN",
+  "Ginebra": "Geneva",
+  "World Wide Web": "World Wide Web",
+  "Web": "Web",
+  "HTML": "HTML",
+  "HTTP": "HTTP",
+  "Silicon Valley": "Silicon Valley",
+  "Estados Unidos": "Estados Unidos",
+  "San Francisco": "San Francisco",
+  "Internet": "Internet",
+  "internet": "internet"
+ },
+ "sources": [
+  "en:Alan Turing",
+  "es:Alan Turing",
+  "es:Internet",
+  "en:Bletchley Park",
+  "en:ENIAC",
+  "en:Transistor",
+  "en:Bell Labs",
+  "en:ARPANET",
+  "en:Internet",
+  "en:Tim Berners-Lee",
+  "en:CERN",
+  "en:World Wide Web",
+  "en:Smartphone",
+  "en:Silicon Valley"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Una máquina contra otra máquina",
+    "en": "A machine against a machine"
+   },
+   "year": 1940,
+   "card": {
+    "es": "Bletchley Park, 1939 – 1945",
+    "en": "Bletchley Park, 1939 – 1945"
+   },
+   "camera": {
+    "center": [
+     -0.7411,
+     51.9981
+    ],
+    "zoom": 7,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Bletchley Park",
+      "en": "Bletchley Park"
+     },
+     "place": "en:Bletchley Park",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Alan Turing imaginó la máquina de Turing, el modelo de cualquier ordenador. En la Segunda Guerra Mundial trabajó en Bletchley Park descifrando los mensajes nazis de la máquina Enigma. Se preguntó: «¿Y si para luchar contra una máquina hiciese falta otra máquina?». Así diseñó la Bombe.",
+    "en": "Alan Turing formalised computation with the Turing machine, a model of a general-purpose computer. In World War II, at Bletchley Park, the centre of Allied code-breaking, his techniques hastened cryptanalysis of the Enigma ciphering system. He designed the Bombe machine."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué máquina diseñó Turing para descifrar Enigma?",
+     "en": "What machine did Turing design to break Enigma?"
+    },
+    "options": [
+     {
+      "es": "La Bombe",
+      "en": "The Bombe"
+     },
+     {
+      "es": "El ENIAC",
+      "en": "ENIAC"
+     },
+     {
+      "es": "El telégrafo",
+      "en": "The telegraph"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La Bombe: una máquina para vencer a otra máquina.",
+     "en": "The Bombe: a machine to beat a machine."
+    }
+   },
+   "photo": "Bletchley_Park_Mansion.jpg"
+  },
+  {
+   "title": {
+    "es": "El primer cerebro electrónico",
+    "en": "The first electronic brain"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -75.1906,
+     39.9523
+    ],
+    "zoom": 7,
+    "pitch": 40,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -0.7411,
+       51.9981
+      ],
+      [
+       -30,
+       52
+      ],
+      [
+       -60,
+       45
+      ],
+      [
+       -75.1906,
+       39.9523
+      ]
+     ],
+     "color": "#67e8f9",
+     "icon": "💾",
+     "ms": 4000,
+     "dashed": true
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "ENIAC",
+      "en": "ENIAC"
+     },
+     "place": "en:ENIAC",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En 1945 se terminó en Estados Unidos el ENIAC, el primer ordenador electrónico, programable y de uso general. Otros tenían algunas de esas cualidades, pero el ENIAC fue el primero en tenerlas todas.",
+    "en": "ENIAC was the first programmable, electronic, general-purpose digital computer, completed in 1945. Other computers had some of these features, but ENIAC was the first to have them all."
+   },
+   "photo": "ENIAC_at_Moore_School_of_Electrical_Engineering_(2026-09-21).webp"
+  },
+  {
+   "title": {
+    "es": "Un interruptor diminuto",
+    "en": "A tiny switch"
+   },
+   "year": 1947,
+   "card": {
+    "es": "1947",
+    "en": "1947"
+   },
+   "camera": {
+    "center": [
+     -74.4003,
+     40.6833
+    ],
+    "zoom": 8,
+    "pitch": 45,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Bell Labs",
+      "en": "Bell Labs"
+     },
+     "place": "en:Bell Labs",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En 1947, en Bell Labs, John Bardeen, Walter Brattain y William Shockley inventaron el transistor, un interruptor diminuto que amplifica señales. Ganaron el Premio Nobel en 1956. Hoy hay transistores en casi toda la electrónica: es uno de los grandes inventos del siglo XX.",
+    "en": "The first working transistor was invented in 1947 by John Bardeen, Walter Brattain, and William Shockley at Bell Labs, who shared the 1956 Nobel Prize in Physics. Transistors are in practically all modern electronics and are considered one of the 20th century's greatest inventions."
+   },
+   "photo": "Transbauformen.jpg"
+  },
+  {
+   "title": {
+    "es": "Ordenadores que hablan",
+    "en": "Computers that talk"
+   },
+   "year": 1969,
+   "card": {
+    "es": "1969",
+    "en": "1969"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -98,
+     39
+    ],
+    "zoom": 3.2,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -118.44,
+       34.07
+      ],
+      [
+       -110,
+       38
+      ],
+      [
+       -95,
+       41
+      ],
+      [
+       -71.1,
+       42.36
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "📡",
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "ARPA, una agencia de Estados Unidos, creó ARPANET para que ordenadores lejanos compartieran recursos. Los primeros se conectaron en 1969, uno de ellos en UCLA. En 1983 ARPANET adoptó el protocolo TCP/IP: así nació Internet, una red de redes.",
+    "en": "ARPANET was established by ARPA to enable resource sharing between remote computers. The first computers were connected in 1969, with work at UCLA. In 1983 ARPANET switched to TCP/IP. The internet is a network of networks."
+   },
+   "photo": "Arpanet_logical_map,_march_1977.png"
+  },
+  {
+   "title": {
+    "es": "La Web nace en Europa",
+    "en": "The Web is born in Europe"
+   },
+   "year": 1989,
+   "card": {
+    "es": "12 de marzo de 1989",
+    "en": "12 March 1989"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     6.0556,
+     46.233
+    ],
+    "zoom": 7.5,
+    "pitch": 45,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "CERN",
+      "en": "CERN"
+     },
+     "place": "en:CERN",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Internet no es lo mismo que la Web. El 12 de marzo de 1989 el inglés Tim Berners-Lee, en el CERN, propuso la World Wide Web: páginas en HTML unidas por enlaces. Creó el primer navegador y el primer servidor web. En 1993 se abrió al público.",
+    "en": "The internet is not the same as the Web. Tim Berners-Lee, an English computer scientist at CERN, wrote the proposal on 12 March 1989. He devised the first Web browser and Web server. Web pages use HTML and hyperlinks. The Web opened to the public in 1993."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Dónde se inventó la World Wide Web?",
+     "en": "Where was the World Wide Web invented?"
+    },
+    "options": [
+     {
+      "es": "En Silicon Valley",
+      "en": "In Silicon Valley"
+     },
+     {
+      "es": "En el CERN, en Europa",
+      "en": "At CERN, in Europe"
+     },
+     {
+      "es": "En Bell Labs",
+      "en": "At Bell Labs"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "En el CERN, el gran laboratorio europeo de física.",
+     "en": "At CERN, the European physics laboratory."
+    }
+   },
+   "photo": "Tim_Berners-Lee_at_the_2025_Web_Summit_(Cropped).jpg"
+  },
+  {
+   "title": {
+    "es": "El mundo en el bolsillo",
+    "en": "The world in your pocket"
+   },
+   "year": 1993,
+   "card": {
+    "es": "Hoy",
+    "en": "Today"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -60,
+     40
+    ],
+    "zoom": 1.7,
+    "duration": 6000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       6.0556,
+       46.233
+      ],
+      [
+       -40,
+       45
+      ],
+      [
+       -122.1111,
+       37.4049
+      ]
+     ],
+     "color": "#67e8f9",
+     "icon": "🌐",
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Silicon Valley",
+      "en": "Silicon Valley"
+     },
+     "place": "en:Silicon Valley",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Silicon Valley, junto a San Francisco, se convirtió en el primer gran centro de alta tecnología del mundo. Y el teléfono inteligente juntó teléfono, ordenador e internet en la mano: navegador, correo y redes sociales.",
+    "en": "Silicon Valley became the first global center for high technology and innovation. A smartphone combines a mobile phone with advanced computing capabilities: web browsing, email, and social media."
+   },
+   "photo": "Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Turing imaginó el ordenador y ayudó a descifrar Enigma.",
+   "El ENIAC (1945) y el transistor (1947) abrieron la era digital.",
+   "ARPANET (1969) fue el origen de Internet.",
+   "Berners-Lee inventó la Web en el CERN en 1989."
+  ],
+  "en": [
+   "Turing imagined the computer and helped break Enigma.",
+   "ENIAC (1945) and the transistor (1947) opened the digital age.",
+   "ARPANET (1969) was the origin of the internet.",
+   "Berners-Lee invented the Web at CERN in 1989."
+  ]
+ }
+}
