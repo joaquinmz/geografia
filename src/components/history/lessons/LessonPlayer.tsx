@@ -564,8 +564,11 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
   return (
     <div className="pointer-events-none absolute inset-0 z-40 flex flex-col">
       <div className="lesson-vignette pointer-events-none absolute inset-0 -z-10" />
+      {/* Grano de película y «corte» a negro entre escenas */}
+      {!calm && <div className="film-grain pointer-events-none absolute inset-0 -z-10" />}
+      {!ended && !intro && idx > 0 && !calm && <div key={`dip-${idx}`} className="film-dip pointer-events-none absolute inset-0 z-30" />}
       {/* Cabecera: progreso por escenas, título y botones */}
-      <div className={`pointer-events-auto bg-gradient-to-b from-slate-950/90 to-transparent px-3 pb-6 transition-opacity duration-700 ${intro ? 'opacity-0' : ''}`} style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 8px)' }}>
+      <div className={`film-top pointer-events-auto relative bg-black px-3 pb-2 transition-opacity duration-700 ${intro ? 'opacity-0' : ''}`} style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 8px)' }}>
         <div className="flex gap-1">
           {lesson.scenes.map((_, i) => (
             <button key={i} onClick={() => go(i - idx)} className="h-1 flex-1 overflow-hidden rounded-full bg-white/25" aria-label={`${i + 1}`}>
@@ -610,11 +613,12 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
 
       {/* Panel de la escena (tras la intro) */}
       {!ended && !intro && (
-        <div ref={cardRef} className="pointer-events-auto relative mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 8px)' }}>
+        <div ref={cardRef} className="film-bottom pointer-events-auto relative w-full bg-black" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 4px)' }}>
+          <div className="relative mx-auto w-full max-w-xl px-3">
           {mascot}
           {/* Línea del tiempo, en una sola fila */}
           {target != null && shown != null && (
-            <div className="mb-1.5 flex items-center gap-3 rounded-2xl border border-white/10 bg-slate-950/80 px-3 py-1.5 backdrop-blur-md">
+            <div className="flex items-center gap-3 px-1 pt-2">
               <span className="shrink-0 text-base font-black tabular-nums text-amber-300">{dateText(useAgo ? roundShown(shown) : Math.round(shown))}</span>
               <div className="relative h-1.5 flex-1 rounded-full bg-white/15">
                 <div className="absolute inset-y-0 left-0 rounded-full bg-gradient-to-r from-amber-600 to-amber-300" style={{ width: `${pos(shown) * 100}%` }} />
@@ -629,17 +633,12 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
           )}
 
           {/* Texto de la escena */}
-          <div key={`${idx}-${lang}`} className="story-fade-up overflow-hidden rounded-2xl border border-white/10 bg-slate-950/90 shadow-2xl backdrop-blur-md">
-            <div className="max-h-[38vh] overflow-y-auto px-4 pb-2 pt-3">
+          <div key={`${idx}-${lang}`} className="story-fade-up overflow-hidden">
+            <div className="max-h-[38vh] overflow-y-auto px-2 pb-1 pt-2">
               <div className="flex items-start gap-3">
-                {scene.photo && (
-                  <button onClick={() => { setZoomPhoto(true); setPlaying(false); }} aria-label={tr(UI.photo, lang)} className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-slate-800 ring-1 ring-white/15">
-                    <img src={scene.photo.thumb} alt="" className="story-kenburns-0 h-full w-full object-cover" onError={(e) => ((e.target as HTMLImageElement).style.display = 'none')} />
-                  </button>
-                )}
-                <div className="min-w-0 flex-1">
-                  {scene.title && <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">{tr(scene.title, lang)}</p>}
-                  <p className="text-[15px] leading-relaxed text-slate-100">
+                <div className="min-w-0 flex-1 text-center">
+                  {scene.title && <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-amber-300/80">{tr(scene.title, lang)}</p>}
+                  <p className="film-sub mt-0.5 text-[17px] font-medium leading-snug text-white">
                     {parts.slice(0, visible).map((p, i) => (
                       <span key={i} className="lesson-sentence">{p} </span>
                     ))}
@@ -679,7 +678,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
                 {[scene.arrows?.length ? tr(UI.approx, lang) : '', scene.zones?.length || scene.highlight?.length ? tr(UI.borders, lang) : '', scene.photo ? `${tr(UI.photo, lang)}: ${scene.photo.author} · ${scene.photo.license}` : ''].filter(Boolean).join(' · ')}
               </p>
             </div>
-            <div className="flex items-center justify-between border-t border-white/5 px-3 py-1">
+            <div className="flex items-center justify-between px-3">
               <button onClick={() => go(-1)} disabled={idx === 0} className="rounded-full p-2 text-slate-300 disabled:opacity-30" aria-label={tr(UI.prev, lang)}>
                 <ChevronLeft size={22} />
               </button>
@@ -696,6 +695,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
                 <ChevronRight size={22} />
               </button>
             </div>
+          </div>
           </div>
         </div>
       )}
@@ -725,10 +725,13 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       )}
 
       {/* Rótulo de cine al empezar la escena (encima de todo, en la parte del mapa), con bandas negras */}
-      {!ended && !intro && scene.card && !calm && (
-        <div key={`bars-${idx}`} className="film-flash pointer-events-none absolute inset-0 z-50">
-          <div className="film-bar film-bar-top" />
-          <div className="film-bar film-bar-bottom" />
+      {/* Rótulo de capítulo en cada escena con título (como los capítulos de un documental) */}
+      {!ended && !intro && !scene.card && scene.title && (
+        <div key={`chap-${idx}-${lang}`} className="film-chapter pointer-events-none absolute inset-x-0 top-[24%] z-50 flex flex-col items-center px-6 text-center">
+          <p className="text-[10px] font-black uppercase tracking-[0.4em] text-amber-300 drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]">
+            {lang === 'es' ? 'Capítulo' : 'Chapter'} {idx + 1}
+          </p>
+          <p className="film-chapter-title mt-1 text-[28px] font-black leading-tight text-white drop-shadow-[0_4px_18px_rgba(0,0,0,0.95)]">{tr(scene.title, lang)}</p>
         </div>
       )}
       {!ended && !intro && scene.card && (
@@ -741,8 +744,11 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       {!ended && !zoomPhoto && scene.photo && (
         <div
           key={`pol-${idx}`}
-          className="lesson-polaroid pointer-events-none absolute right-3 top-[12%] z-40 w-[44%] max-w-[250px]"
-          style={{ animationDelay: scene.card ? '2.6s' : '0.8s' }}
+          className="lesson-polaroid pointer-events-auto absolute right-3 top-[12%] z-40 w-[44%] max-w-[250px]"
+          style={{ animationDelay: scene.card || scene.title ? '2.6s' : '0.8s' }}
+          onClick={() => { setZoomPhoto(true); setPlaying(false); }}
+          role="button"
+          aria-label={tr(UI.photo, lang)}
         >
           <div className="rotate-[2.5deg] rounded-sm bg-[#fbf7ee] p-1.5 pb-6 shadow-[0_18px_40px_rgba(0,0,0,0.55)]">
             <div className="aspect-[4/3] overflow-hidden bg-slate-300">

@@ -204,3 +204,49 @@ body.lesson-open .app-top-switch { display: none; }
   to { opacity: 0; transform: translate(var(--dx), 140px) rotate(540deg); }
 }
 @media (prefers-reduced-motion: reduce) { .lesson-polaroid, .lesson-confetti { display: none; } .lesson-star { animation: none; } }
+
+/* Menú de inicio */
+.home-menu { background: radial-gradient(ellipse at 50% -10%, #1e3a8a 0%, #0b1226 45%, #020617 100%); }
+.home-stars {
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 18%, #fff8, transparent), radial-gradient(1px 1px at 78% 12%, #fff9, transparent),
+    radial-gradient(1px 1px at 33% 64%, #fff6, transparent), radial-gradient(1.5px 1.5px at 88% 46%, #fffa, transparent),
+    radial-gradient(1px 1px at 56% 30%, #fff7, transparent), radial-gradient(1px 1px at 22% 86%, #fff6, transparent),
+    radial-gradient(1.5px 1.5px at 66% 78%, #fff8, transparent), radial-gradient(1px 1px at 6% 52%, #fff7, transparent),
+    radial-gradient(1px 1px at 94% 90%, #fff6, transparent), radial-gradient(1px 1px at 44% 8%, #fff8, transparent);
+  animation: home-twinkle 5s ease-in-out infinite alternate;
+}
+@keyframes home-twinkle { from { opacity: 0.55; } to { opacity: 1; } }
+/* Planeta que asoma por abajo, con su atmósfera. */
+.home-planet {
+  left: 50%; bottom: -70vw; width: 130vw; height: 130vw; max-width: 900px; max-height: 900px; transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 8%, rgba(125, 211, 252, 0.45), transparent 30%), radial-gradient(circle at 50% 50%, #0c4a6e, #082f49 70%);
+  box-shadow: 0 0 90px 14px rgba(56, 189, 248, 0.28), inset 0 30px 60px rgba(186, 230, 253, 0.15);
+  animation: home-glow 6s ease-in-out infinite alternate;
+}
+@keyframes home-glow { from { box-shadow: 0 0 70px 8px rgba(56, 189, 248, 0.2), inset 0 30px 60px rgba(186, 230, 253, 0.12); } to { box-shadow: 0 0 110px 18px rgba(56, 189, 248, 0.35), inset 0 30px 60px rgba(186, 230, 253, 0.2); } }
+.home-rise { animation: film-line 0.7s ease-out both; }
+.home-card { animation: home-card 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes home-card { from { opacity: 0; transform: translateY(30px) scale(0.96); } to { opacity: 1; transform: none; } }
+.home-shine { background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.14) 45%, transparent 60%); background-size: 250% 100%; animation: home-shine 6s ease-in-out infinite; }
+@keyframes home-shine { 0%, 60% { background-position: 120% 0; } 100% { background-position: -120% 0; } }
+@media (prefers-reduced-motion: reduce) { .home-stars, .home-planet, .home-card, .home-shine, .home-rise { animation: none; } }
+
+/* Modo peli durante toda la clase: bandas negras fijas, subtítulos, capítulos, grano y cortes */
+.film-top::after, .film-bottom::before { content: ""; position: absolute; left: 0; right: 0; height: 28px; pointer-events: none; }
+.film-top::after { top: 100%; background: linear-gradient(#000, transparent); }
+.film-bottom::before { bottom: 100%; background: linear-gradient(transparent, #000); }
+.film-sub { text-shadow: 0 1px 2px #000; }
+.film-chapter { animation: film-chapter 2.6s ease-out both; }
+.film-chapter-title { animation: film-title 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) 0.15s both; }
+@keyframes film-chapter { 0% { opacity: 0; } 10%, 78% { opacity: 1; } 100% { opacity: 0; transform: translateY(-6px); } }
+.film-dip { background: #000; animation: film-dip 0.7s ease-out both; }
+@keyframes film-dip { from { opacity: 0.7; } to { opacity: 0; } }
+.film-grain {
+  opacity: 0.07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: film-grain 0.5s steps(4) infinite;
+}
+@keyframes film-grain { 0% { background-position: 0 0; } 25% { background-position: -40px 30px; } 50% { background-position: 30px -50px; } 75% { background-position: -20px -20px; } }
+@media (prefers-reduced-motion: reduce) { .film-chapter { animation: lesson-card-fade 2.4s both; } .film-chapter-title { animation: none; } }

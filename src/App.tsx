@@ -60,7 +60,12 @@ interface BeforeInstallPromptEvent extends Event {
 const DEFAULT_REGION =
   REGION_PRESETS.find((r) => r.id === 'es-ccaa') || REGION_PRESETS[0];
 
-export function App() {
+interface AppProps {
+  /** Desde el menú de inicio: abrir los tests (catálogo) o el globo libre. */
+  launch?: { kind: 'quiz' | 'globe'; seq: number } | null;
+}
+
+export function App({ launch }: AppProps = {}) {
   const lang = useLang();
   const [activeRegion, setActiveRegion] = useState<RegionPreset>(DEFAULT_REGION);
   const [activeCustomQuiz, setActiveCustomQuiz] = useState<CustomQuiz | null>(null);
@@ -252,6 +257,13 @@ export function App() {
     },
     [computeCameraForCountries]
   );
+
+  useEffect(() => {
+    if (!launch) return;
+    if (launch.kind === 'globe') startSession(REGION_PRESETS.find((r) => r.id === 'world') || REGION_PRESETS[0], 'explore');
+    else if (mode === 'explore' || quizFinished || queueIds.length === 0) setCatalogOpen(true);
+    // Solo al pulsar en el menú (cambia seq), no cuando cambia la partida.
+  }, [launch?.seq]);
 
   useEffect(() => {
     if (mode === 'explore' || !startedAt || quizFinished || catalogOpen) return;
