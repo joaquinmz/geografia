@@ -1,0 +1,374 @@
+{
+ "id": "03-arte-megalitos",
+ "title": {
+  "es": "Pintores de cuevas y constructores de megalitos",
+  "en": "Cave painters and megalith builders"
+ },
+ "era": {
+  "year": [
+   -34500,
+   -2200
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Chauvet": "Chauvet",
+  "Altamira": "Altamira",
+  "Lascaux": "Lascaux",
+  "Cantabria": "Cantabria",
+  "España": "Spain",
+  "Francia": "France",
+  "Marcelino Sanz de Sautuola": "Marcelino Sanz de Sautuola",
+  "Sautuola": "Sautuola",
+  "María": "María",
+  "Modesto Cubillas": "Modesto Cubillas",
+  "Marcel Ravidat": "Marcel Ravidat",
+  "Robot": "Robot",
+  "Jean-Marie Chauvet": "Jean-Marie Chauvet",
+  "Ardèche": "Ardèche",
+  "Carnac": "Carnac",
+  "Bretaña": "Brittany",
+  "Merlín": "Merlin",
+  "Newgrange": "Newgrange",
+  "Irlanda": "Ireland",
+  "Stonehenge": "Stonehenge",
+  "Inglaterra": "England",
+  "Gales": "Wales",
+  "Preseli": "Preseli",
+  "Europa": "Europe",
+  "Suecia": "Sweden",
+  "Mediterráneo": "Mediterranean",
+  "UNESCO": "UNESCO",
+  "Paleolítico": "Paleolithic",
+  "Neolítico": "Neolithic",
+  "Egipto": "Egyptian",
+  "Dordoña": "Dordogne",
+  "Montignac": "Montignac"
+ },
+ "sources": [
+  "es:Arte rupestre",
+  "en:Cave painting",
+  "en:Chauvet Cave",
+  "en:Cave of Altamira",
+  "en:Lascaux",
+  "es:Megalitismo",
+  "en:Megalith",
+  "en:Carnac stones",
+  "en:Newgrange",
+  "en:Stonehenge"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Manos en la roca",
+    "en": "Hands on the rock"
+   },
+   "year": -34500,
+   "camera": {
+    "center": [
+     5,
+     46
+    ],
+    "zoom": 3.2,
+    "duration": 4000
+   },
+   "text": {
+    "es": "Mucho antes de la escritura, los humanos ya pintaban. En las paredes de las cuevas dibujaron sobre todo grandes animales salvajes, como bisontes, caballos, uros y ciervos, y también siluetas de sus propias manos. Solo en Francia y España se conocen casi 350 cuevas con arte prehistórico.",
+    "en": "Long before writing, humans were already painting. On cave walls they drew mostly large wild animals, such as bison, horses, aurochs and deer, as well as tracings of their own hands. In France and Spain alone, nearly 350 caves with prehistoric art have been discovered."
+   },
+   "stat": {
+    "value": 350,
+    "unit": {
+     "es": "cuevas",
+     "en": "caves"
+    },
+    "label": {
+     "es": "con arte prehistórico en Francia y España",
+     "en": "with prehistoric art in France and Spain"
+    }
+   },
+   "photo": "SantaCruz-CuevaManos-P2210651b.jpg"
+  },
+  {
+   "title": {
+    "es": "Los leones de Chauvet",
+    "en": "The lions of Chauvet"
+   },
+   "year": -34500,
+   "card": {
+    "es": "Hace 36 500 años",
+    "en": "36,500 years ago"
+   },
+   "camera": {
+    "center": [
+     4.4142,
+     44.3875
+    ],
+    "zoom": 8.5,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Cueva de Chauvet",
+      "en": "Chauvet Cave"
+     },
+     "place": "en:Chauvet Cave",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En 1994, tres espeleólogos entraron en una cueva del Ardèche, en Francia, que hoy lleva el nombre de uno de ellos, Jean-Marie Chauvet. Su pintura más antigua tiene unos 36 500 años. A diferencia de otras cuevas, aquí abundan los depredadores: leones de las cavernas, leopardos, osos y hienas.",
+    "en": "In 1994, three speleologists explored a cave in the Ardèche, France, now named after one of them, Jean-Marie Chauvet. Its oldest painting was created about 36,500 years ago. Unlike other caves, its walls feature many predatory animals: cave lions, leopards, bears and cave hyenas."
+   },
+   "photo": "Paintings_from_the_Chauvet_cave_(museum_replica).jpg"
+  },
+  {
+   "title": {
+    "es": "La niña de Altamira",
+    "en": "The girl of Altamira"
+   },
+   "year": -34000,
+   "camera": {
+    "center": [
+     -4.1203,
+     43.3825
+    ],
+    "zoom": 8.5,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Altamira",
+      "en": "Altamira"
+     },
+     "place": "en:Cave of Altamira",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En Cantabria está Altamira, con pinturas de hasta 36 000 años y un techo lleno de bisontes. En 1879, la hija de ocho años de Marcelino Sanz de Sautuola, María, lo llevó hasta las pinturas. Fueron las primeras de Europa a las que se atribuyó un origen prehistórico.",
+    "en": "In Cantabria lies Altamira, with paintings up to 36,000 years old and a ceiling full of bison. In 1879, Marcelino Sanz de Sautuola was led by his eight-year-old daughter María to the paintings. They were the first European cave paintings for which a prehistoric origin was suggested."
+   },
+   "ask": {
+    "q": {
+     "es": "Muchos expertos dijeron que las pinturas de Altamira no podían ser prehistóricas. ¿Por qué?",
+     "en": "Many experts said the Altamira paintings could not be prehistoric. Why?"
+    },
+    "options": [
+     {
+      "es": "Creían que aquellos humanos no eran capaces de pensamiento abstracto",
+      "en": "They thought those humans lacked the ability for abstract thought"
+     },
+     {
+      "es": "Porque la cueva estaba en una ciudad",
+      "en": "Because the cave was in a city"
+     },
+     {
+      "es": "Porque estaban pintadas con colores modernos",
+      "en": "Because they used modern colours"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Rechazaban su origen prehistórico porque creían que aquellos humanos no eran capaces de pensamiento abstracto. La polémica duró hasta 1902.",
+     "en": "They rejected a prehistoric origin because they thought prehistoric human beings lacked the ability for abstract thought. The controversy continued until 1902."
+    }
+   },
+   "photo": "9_Bisonte_Magdaleniense_polícromo.jpg"
+  },
+  {
+   "title": {
+    "es": "El perro que encontró Lascaux",
+    "en": "The dog that found Lascaux"
+   },
+   "year": -17000,
+   "camera": {
+    "center": [
+     1.17,
+     45.0536
+    ],
+    "zoom": 8.5,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Lascaux",
+      "en": "Lascaux"
+     },
+     "place": "en:Lascaux",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El 12 de septiembre de 1940, en la Dordoña, Marcel Ravidat, de 18 años, siguió a su perro Robot hasta un agujero. Era la entrada de Lascaux: más de 600 pinturas de animales, de entre 17 000 y 22 000 años. Desde 1963 la cueva original está cerrada al público para protegerla.",
+    "en": "On 12 September 1940, in the Dordogne, 18-year-old Marcel Ravidat followed his dog, Robot, to a hole. It was the entrance to Lascaux: over 600 paintings of animals, 17,000 to 22,000 years old. Since 1963 the original cave has been closed to the public to protect it."
+   },
+   "stat": {
+    "value": 600,
+    "unit": {
+     "es": "pinturas",
+     "en": "paintings"
+    },
+    "label": {
+     "es": "en las paredes de Lascaux",
+     "en": "on the walls of Lascaux"
+    }
+   },
+   "photo": "Lascaux_painting.jpg"
+  },
+  {
+   "title": {
+    "es": "Grandes piedras",
+    "en": "Great stones"
+   },
+   "year": -4500,
+   "camera": {
+    "center": [
+     -3.0639,
+     47.5972
+    ],
+    "zoom": 8.5,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Carnac",
+      "en": "Carnac"
+     },
+     "place": "en:Carnac stones",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Con el Neolítico llegaron los megalitos, del griego «gran piedra». En Europa hay más de 35 000, desde Suecia hasta el Mediterráneo. En Carnac, en Bretaña, se alzan más de 3000 piedras en hileras, la mayor colección del mundo, levantadas entre el 4500 y el 3300 a. C.",
+    "en": "With the Neolithic came megaliths, from the Greek for “great stone”. More than 35,000 have been identified across Europe, from Sweden to the Mediterranean. At Carnac, in Brittany, more than 3,000 standing stones stand in rows, the largest such collection in the world, erected between 4500 and 3300 BC."
+   },
+   "ask": {
+    "q": {
+     "es": "Una leyenda de Bretaña explica por qué las piedras de Carnac están en filas rectas. ¿Qué dice?",
+     "en": "A Breton legend explains why the Carnac stones stand in straight lines. What does it say?"
+    },
+    "options": [
+     {
+      "es": "Son una legión romana convertida en piedra por Merlín",
+      "en": "They are a Roman legion turned to stone by Merlin"
+     },
+     {
+      "es": "Las colocó un gigante",
+      "en": "A giant placed them"
+     },
+     {
+      "es": "Las trajo el mar",
+      "en": "The sea brought them"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Según la tradición local, las piedras forman filas tan rectas porque son una legión romana convertida en piedra por el mago Merlín.",
+     "en": "Local tradition claims they stand in such straight lines because they are a Roman legion turned to stone by Merlin the Wizard."
+    }
+   },
+   "photo": "4748.1099_Menhire,_bis_zu_4_Meter_hoch,_von_OstnachWest_in_1167_Meter_Langen_Alignements_(Granit-Steinreihen)_in_einem_Halbkreis_endend_Le_Ménec,_Carnac,_Departement_Morbihan,_Bretagne_Steffen_Heilfort.jpg"
+  },
+  {
+   "title": {
+    "es": "El sol de invierno",
+    "en": "The winter sun"
+   },
+   "year": -3100,
+   "camera": {
+    "center": [
+     -6.4756,
+     53.6947
+    ],
+    "zoom": 8.5,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Newgrange",
+      "en": "Newgrange"
+     },
+     "place": "en:Newgrange",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En Irlanda, hacia el 3100 a. C., se construyó Newgrange, una gran tumba de corredor más antigua que Stonehenge y que las pirámides de Egipto. Está orientada para que el sol del solsticio de invierno entre por una abertura sobre la puerta e ilumine la cámara interior.",
+    "en": "In Ireland, around 3100 BC, Newgrange was built: a grand passage tomb older than Stonehenge and the Egyptian pyramids. It is aligned so that the rising sun on the winter solstice shines through a “roofbox” above the entrance and floods the inner chamber."
+   },
+   "photo": "Irelands_history.jpg"
+  },
+  {
+   "title": {
+    "es": "Stonehenge",
+    "en": "Stonehenge"
+   },
+   "year": -2500,
+   "card": {
+    "es": "Entre el 2600 y el 2400 a. C.",
+    "en": "Between 2600 and 2400 BC"
+   },
+   "camera": {
+    "center": [
+     -1.8261,
+     51.1789
+    ],
+    "zoom": 8.5,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Stonehenge",
+      "en": "Stonehenge"
+     },
+     "place": "en:Stonehenge",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Stonehenge, en Inglaterra, se construyó por fases desde el 3100 a. C. Su círculo de grandes piedras se colocó entre el 2600 y el 2400 a. C.: cada una mide unos 4 metros y pesa unas 25 toneladas. Las piedras azules, más pequeñas, se trajeron probablemente de las colinas de Preseli, en Gales, a 240 km.",
+    "en": "Stonehenge, in England, was built in phases from about 3100 BC. Its circle of large sarsen stones was placed between 2600 and 2400 BC: each is around 4.0 m high and weighs around 25 tons. The smaller bluestones were most likely transported from the Preseli Hills in Wales, 240 km away."
+   },
+   "stat": {
+    "value": 25,
+    "unit": {
+     "es": "toneladas",
+     "en": "tons"
+    },
+    "label": {
+     "es": "pesa cada gran piedra",
+     "en": "each large stone weighs"
+    }
+   },
+   "photo": "Stonehenge2007_07_30.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Las pinturas de las cuevas muestran sobre todo grandes animales y manos.",
+   "La pintura más antigua de Chauvet tiene unos 36 500 años.",
+   "En 1879 María llevó a su padre a las pinturas de Altamira.",
+   "Lascaux se descubrió en 1940 gracias a un perro.",
+   "En Europa hay más de 35 000 megalitos.",
+   "Newgrange (hacia el 3100 a. C.) es más antiguo que las pirámides.",
+   "El círculo de Stonehenge se levantó entre el 2600 y el 2400 a. C."
+  ],
+  "en": [
+   "Cave paintings show mostly large animals and hands.",
+   "Chauvet's oldest painting is about 36,500 years old.",
+   "In 1879 María led her father to the Altamira paintings.",
+   "Lascaux was discovered in 1940 thanks to a dog.",
+   "More than 35,000 megaliths have been identified in Europe.",
+   "Newgrange (c. 3100 BC) is older than the pyramids.",
+   "The Stonehenge circle was raised between 2600 and 2400 BC."
+  ]
+ }
+}
