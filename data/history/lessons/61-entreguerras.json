@@ -667,22 +667,18 @@
    "photo": "Collage_guerra_civile_spagnola.png"
   }
  ],
- "summary": [
-  {
-   "es": "1919: Europa se redibuja en París.",
-   "en": "1919: Europe is redrawn in Paris."
-  },
-  {
-   "es": "Hiperinflación, el crac del 29 y la Gran Depresión hundieron la confianza en la democracia.",
-   "en": "Hyperinflation, the 1929 crash and the Great Depression shattered trust in democracy."
-  },
-  {
-   "es": "Mussolini (1922) y Hitler (1933) montaron dictaduras.",
-   "en": "Mussolini (1922) and Hitler (1933) built dictatorships."
-  },
-  {
-   "es": "España: guerra civil de 1936 a 1939 y dictadura de Franco hasta 1975.",
-   "en": "Spain: civil war from 1936 to 1939 and Franco's dictatorship until 1975."
-  }
- ]
+ "summary": {
+  "es": [
+   "1919: Europa se redibuja en París.",
+   "Hiperinflación, el crac del 29 y la Gran Depresión hundieron la confianza en la democracia.",
+   "Mussolini (1922) y Hitler (1933) montaron dictaduras.",
+   "España: guerra civil de 1936 a 1939 y dictadura de Franco hasta 1975."
+  ],
+  "en": [
+   "1919: Europe is redrawn in Paris.",
+   "Hyperinflation, the 1929 crash and the Great Depression shattered trust in democracy.",
+   "Mussolini (1922) and Hitler (1933) built dictatorships.",
+   "Spain: civil war from 1936 to 1939 and Franco's dictatorship until 1975."
+  ]
+ }
 }

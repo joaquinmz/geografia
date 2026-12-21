@@ -41,6 +41,17 @@ export const LessonsMenu: React.FC<Props> = ({ ready, done, onOpen, onClose }) =
             <p className="mt-1 text-sm text-slate-400">
               {tr(course.blurb, lang)} {totalLessons} {lang === 'es' ? 'clases' : 'lessons'} · {doneHere} {lang === 'es' ? 'terminadas' : 'completed'}
             </p>
+            {(() => {
+              const readyAll = CURRICULUM.flatMap((u) => u.lessons).filter((l) => ready.includes(l.id)).length;
+              return (
+                <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-800" title={`${doneHere}/${totalLessons}`}>
+                  <div className="relative h-full" style={{ width: `${(readyAll / totalLessons) * 100}%` }}>
+                    <div className="absolute inset-0 rounded-full bg-amber-400/30" />
+                    <div className="absolute inset-y-0 left-0 rounded-full bg-amber-400 transition-[width] duration-700" style={{ width: readyAll ? `${(doneHere / readyAll) * 100}%` : 0 }} />
+                  </div>
+                </div>
+              );
+            })()}
           </div>
           <button onClick={onClose} className="rounded-full border border-white/15 bg-slate-900 p-2 text-white" aria-label={lang === 'es' ? 'Cerrar' : 'Close'}>
             <X size={18} />

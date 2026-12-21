@@ -701,22 +701,18 @@
    "photo": "Longwood_House.jpg"
   }
  ],
- "summary": [
-  {
-   "es": "De Córcega a emperador de los franceses en 1804.",
-   "en": "From Corsica to Emperor of the French in 1804."
-  },
-  {
-   "es": "Perdió en el mar (Trafalgar) pero ganó en tierra (Austerlitz).",
-   "en": "He lost at sea (Trafalgar) but won on land (Austerlitz)."
-  },
-  {
-   "es": "España (1808) y Rusia (1812) desangraron su ejército.",
-   "en": "Spain (1808) and Russia (1812) bled his army dry."
-  },
-  {
-   "es": "Waterloo (1815) acabó con él; murió en Santa Elena.",
-   "en": "Waterloo (1815) finished him; he died on Saint Helena."
-  }
- ]
+ "summary": {
+  "es": [
+   "De Córcega a emperador de los franceses en 1804.",
+   "Perdió en el mar (Trafalgar) pero ganó en tierra (Austerlitz).",
+   "España (1808) y Rusia (1812) desangraron su ejército.",
+   "Waterloo (1815) acabó con él; murió en Santa Elena."
+  ],
+  "en": [
+   "From Corsica to Emperor of the French in 1804.",
+   "He lost at sea (Trafalgar) but won on land (Austerlitz).",
+   "Spain (1808) and Russia (1812) bled his army dry.",
+   "Waterloo (1815) finished him; he died on Saint Helena."
+  ]
+ }
 }

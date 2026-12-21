@@ -232,12 +232,13 @@
     "es": "Año 80",
     "en": "AD 80"
    },
+   "clear": true,
    "camera": {
     "center": [
      12.4922,
      41.8903
     ],
-    "zoom": 9,
+    "zoom": 7,
     "pitch": 45,
     "duration": 5000
    },
@@ -297,7 +298,7 @@
      14.47,
      40.79
     ],
-    "zoom": 8.5,
+    "zoom": 7.5,
     "pitch": 40,
     "duration": 5000
    },
@@ -328,7 +329,7 @@
      -4.1178,
      40.9479
     ],
-    "zoom": 9,
+    "zoom": 6.5,
     "pitch": 45,
     "duration": 5000
    },
@@ -525,7 +526,7 @@
      12.4768,
      41.8986
     ],
-    "zoom": 9,
+    "zoom": 7.5,
     "pitch": 50,
     "duration": 5000
    },
@@ -606,22 +607,18 @@
    "photo": "Roman_Empire_Trajan_117AD.png"
   }
  ],
- "summary": [
-  {
-   "es": "Augusto fue el primer emperador y empezó la Pax Romana.",
-   "en": "Augustus was the first emperor and began the Pax Romana."
-  },
-  {
-   "es": "Calzadas, acueductos y hormigón unieron un imperio enorme.",
-   "en": "Roads, aqueducts and concrete held a huge empire together."
-  },
-  {
-   "es": "Trajano, nacido en Hispania, lo llevó a su máxima extensión.",
-   "en": "Trajan, born in Hispania, took it to its maximum extent."
-  },
-  {
-   "es": "Occidente cayó en el 476; Oriente duró hasta 1453.",
-   "en": "The West fell in 476; the East lasted until 1453."
-  }
- ]
+ "summary": {
+  "es": [
+   "Augusto fue el primer emperador y empezó la Pax Romana.",
+   "Calzadas, acueductos y hormigón unieron un imperio enorme.",
+   "Trajano, nacido en Hispania, lo llevó a su máxima extensión.",
+   "Occidente cayó en el 476; Oriente duró hasta 1453."
+  ],
+  "en": [
+   "Augustus was the first emperor and began the Pax Romana.",
+   "Roads, aqueducts and concrete held a huge empire together.",
+   "Trajan, born in Hispania, took it to its maximum extent.",
+   "The West fell in 476; the East lasted until 1453."
+  ]
+ }
 }

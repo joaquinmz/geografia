@@ -33,6 +33,11 @@ const UI: Record<string, Text> = {
   right: { es: '¡Exacto!', en: 'Exactly!' },
   wrong: { es: 'No exactamente…', en: 'Not quite…' },
   lesson: { es: 'clase', en: 'lesson' },
+  score: { es: 'Preguntas acertadas', en: 'Questions answered right' },
+  perfect: { es: '¡Pleno! Lo has clavado.', en: 'Perfect score!' },
+  good: { es: '¡Muy bien!', en: 'Well done!' },
+  retry: { es: 'Repítela y prueba otra vez.', en: 'Replay it and try again.' },
+  commons: { es: 'Ver en Wikimedia Commons', en: 'View on Wikimedia Commons' },
 };
 
 // Colores del mapa según el estilo de la clase.
@@ -78,6 +83,20 @@ function useTween(target: number | undefined, log: boolean, ms = 1600) {
 }
 
 /** Cifra grande que cuenta desde cero. */
+/** Lluvia de confeti (CSS) para un pleno en las preguntas. */
+const CONFETTI = ['#fbbf24', '#f87171', '#34d399', '#60a5fa', '#a78bfa', '#f472b6'];
+const Confetti: React.FC = () => (
+  <div className="pointer-events-none absolute inset-0" aria-hidden>
+    {Array.from({ length: 28 }, (_, i) => (
+      <span
+        key={i}
+        className="lesson-confetti"
+        style={{ left: `${(i * 37) % 100}%`, background: CONFETTI[i % CONFETTI.length], animationDelay: `${(i % 7) * 0.12}s`, ['--dx' as string]: `${((i * 53) % 60) - 30}px` }}
+      />
+    ))}
+  </div>
+);
+
 const Stat: React.FC<{ value: number; unit: string; label: string; lang: Lang }> = ({ value, unit, label, lang }) => {
   const [v, setV] = useState(0);
   useEffect(() => {
@@ -130,6 +149,11 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
   const scene = lesson.scenes[idx];
   const total = lesson.scenes.length;
   const [picked, setPicked] = useState<number | null>(null);
+  const [zoomPhoto, setZoomPhoto] = useState(false);
+  // Respuestas de la clase: índice de escena → acertada o no (para la nota final).
+  const [answers, setAnswers] = useState<Record<number, boolean>>({});
+  const asked = lesson.scenes.filter((x) => x.ask).length;
+  const okCount = Object.values(answers).filter(Boolean).length;
   const baseMs = sceneMs(scene, lang);
   const revealMs = scene.ask ? Math.max(5000, tr(scene.ask.reveal, lang).split(/\s+/).length * 420 + 1500) : 0;
   const ms = baseMs + (picked != null ? revealMs : 0);
@@ -526,9 +550,9 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
             <div className="max-h-[38vh] overflow-y-auto px-4 pb-2 pt-3">
               <div className="flex items-start gap-3">
                 {scene.photo && (
-                  <a href={scene.photo.pageUrl} target="_blank" rel="noreferrer" className="relative h-14 w-14 shrink-0 overflow-hidden rounded-xl bg-slate-800 ring-1 ring-white/15">
+                  <button onClick={() => { setZoomPhoto(true); setPlaying(false); }} aria-label={tr(UI.photo, lang)} className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-slate-800 ring-1 ring-white/15">
                     <img src={scene.photo.thumb} alt="" className="story-kenburns-0 h-full w-full object-cover" onError={(e) => ((e.target as HTMLImageElement).style.display = 'none')} />
-                  </a>
+                  </button>
                 )}
                 <div className="min-w-0 flex-1">
                   {scene.title && <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">{tr(scene.title, lang)}</p>}
@@ -551,7 +575,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
                         <button
                           key={k}
                           disabled={picked != null}
-                          onClick={() => setPicked(k)}
+                          onClick={() => { setPicked(k); setAnswers((a) => (idx in a ? a : { ...a, [idx]: k === scene.ask!.answer })); }}
                           className={`rounded-lg border px-3 py-1.5 text-left text-[13px] transition-colors ${
                             st === 'ok' ? 'border-emerald-400 bg-emerald-500/25 text-white' : st === 'bad' ? 'border-rose-400 bg-rose-500/20 text-white' : st === 'dim' ? 'border-white/5 text-slate-500' : 'border-white/15 bg-slate-900/70 text-slate-100 active:bg-white/10'
                           }`}
@@ -600,11 +624,59 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
         </div>
       )}
 
+      {/* Foto de la escena como una polaroid que entra y sale, como en un documental */}
+      {!ended && !zoomPhoto && scene.photo && (
+        <div
+          key={`pol-${idx}`}
+          className="lesson-polaroid pointer-events-none absolute right-3 top-[12%] z-40 w-[44%] max-w-[250px]"
+          style={{ animationDelay: scene.card ? '2.6s' : '0.8s' }}
+        >
+          <div className="rotate-[2.5deg] rounded-sm bg-[#fbf7ee] p-1.5 pb-6 shadow-[0_18px_40px_rgba(0,0,0,0.55)]">
+            <div className="aspect-[4/3] overflow-hidden bg-slate-300">
+              <img
+                src={scene.photo.thumb}
+                alt=""
+                className="story-kenburns-1 h-full w-full object-cover"
+                onError={(e) => ((e.target as HTMLElement).closest('.lesson-polaroid') as HTMLElement).style.display = 'none'}
+              />
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Foto a pantalla completa */}
+      {zoomPhoto && scene.photo && (
+        <div className="pointer-events-auto absolute inset-0 z-[60] flex flex-col items-center justify-center bg-black/90 p-4 backdrop-blur-sm" onClick={() => { setZoomPhoto(false); setPlaying(true); }}>
+          <img src={scene.photo.thumb} alt="" className="story-fade-up max-h-[70vh] w-full max-w-3xl rounded-lg object-contain shadow-2xl" />
+          {scene.title && <p className="mt-3 text-center text-sm font-bold text-white">{tr(scene.title, lang)}</p>}
+          <p className="mt-1 text-center text-[11px] text-slate-400">{scene.photo.author} · {scene.photo.license}</p>
+          <a href={scene.photo.pageUrl} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()} className="mt-2 text-xs font-bold text-amber-300 underline">{tr(UI.commons, lang)}</a>
+          <button className="absolute right-4 top-4 rounded-full bg-white/10 p-2 text-white" aria-label={tr(UI.close, lang)} style={{ marginTop: 'env(safe-area-inset-top, 0px)' }}>
+            <X size={20} />
+          </button>
+        </div>
+      )}
+
       {ended && (
         <div className="pointer-events-auto mx-auto max-h-[75vh] w-full max-w-xl overflow-y-auto px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 10px)' }}>
           <div className="story-fade-up rounded-2xl border border-white/10 bg-slate-950/90 p-4 shadow-2xl backdrop-blur-md">
             <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">{tr(UI.done, lang)}</p>
             <h3 className="mt-0.5 text-lg font-black text-white">{tr(lesson.title, lang)}</h3>
+            {asked > 0 && (
+              <div className="relative mt-3 overflow-hidden rounded-xl border border-amber-300/25 bg-amber-400/10 p-3">
+                {okCount === asked && <Confetti />}
+                <p className="text-[10px] font-bold uppercase tracking-wider text-amber-300">{tr(UI.score, lang)}</p>
+                <div className="mt-1 flex items-center gap-3">
+                  <span className="text-3xl font-black tabular-nums text-white">{okCount}<span className="text-lg text-slate-400">/{asked}</span></span>
+                  <span className="flex gap-0.5 text-xl" aria-hidden>
+                    {Array.from({ length: asked }, (_, i) => (
+                      <span key={i} className="lesson-star" style={{ animationDelay: `${0.25 + i * 0.18}s`, filter: i < okCount ? 'none' : 'grayscale(1) opacity(0.35)' }}>⭐</span>
+                    ))}
+                  </span>
+                </div>
+                <p className="mt-1 text-xs text-slate-300">{tr(okCount === asked ? UI.perfect : okCount * 2 >= asked ? UI.good : UI.retry, lang)}</p>
+              </div>
+            )}
             {lesson.summary && (
               <>
                 <p className="mt-3 text-xs font-bold text-slate-400">{tr(UI.keys, lang)}</p>
@@ -616,7 +688,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
               </>
             )}
             <div className="mt-4 flex flex-wrap gap-2">
-              <button onClick={() => { setEnded(false); setIdx(0); setElapsed(0); setPlaying(true); }} className="flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-2 text-xs font-bold text-slate-100">
+              <button onClick={() => { setEnded(false); setIdx(0); setElapsed(0); setPlaying(true); setAnswers({}); }} className="flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-2 text-xs font-bold text-slate-100">
                 <RotateCcw size={14} /> {tr(UI.replay, lang)}
               </button>
               <button onClick={onClose} className="rounded-full border border-white/15 px-3 py-2 text-xs font-bold text-slate-100">{tr(UI.menu, lang)}</button>

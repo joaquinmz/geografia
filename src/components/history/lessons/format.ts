@@ -14,5 +14,6 @@ export const yearLabel = (y: number, lang: Lang) =>
   y < 0 ? (lang === 'es' ? `${fmtNum(-y, lang)} a. C.` : `${fmtNum(-y, lang)} BC`) : lang === 'es' ? String(y) : y < 1000 ? `AD ${y}` : String(y);
 
 export function sentences(text: string) {
-  return text.split(/(?<=[.!?…])\s+(?=[\p{Lu}¿¡«"“])/u).filter((s) => s.trim());
+  // No corta tras una inicial suelta («27 a. C.», «J. Watson»).
+  return text.split(/(?<=[.!?…])(?<!(?:^|[\s(])\p{L}\.)\s+(?=[\p{Lu}¿¡«"“])/u).filter((s) => s.trim());
 }
