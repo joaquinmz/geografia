@@ -1,0 +1,444 @@
+{
+ "id": "02-neolitico",
+ "title": {
+  "es": "La revolución neolítica",
+  "en": "The Neolithic Revolution"
+ },
+ "era": {
+  "year": [
+   -13000,
+   -3000
+  ]
+ },
+ "style": "slate",
+ "aliases": {
+  "Creciente Fértil": "Fertile Crescent",
+  "Göbekli Tepe": "Göbekli Tepe",
+  "Turquía": "Turkey",
+  "Jericó": "Jericho",
+  "Çatalhöyük": "Çatalhöyük",
+  "Anatolia": "Anatolia",
+  "Stonehenge": "Stonehenge",
+  "China": "China",
+  "Yangtsé": "Yangtze",
+  "Río Amarillo": "Yellow River",
+  "Yangshao": "Yangshao",
+  "México": "Mexico",
+  "Oaxaca": "Oaxaca",
+  "Guilá Naquitz": "Guilá Naquitz",
+  "Mehrgarh": "Mehrgarh",
+  "Pakistán": "Pakistan",
+  "Europa": "Europe",
+  "Danubio": "Danube",
+  "Elba": "Elbe",
+  "Rin": "Rhine",
+  "Holoceno": "Holocene",
+  "Natufiense": "Natufian",
+  "Neolítico": "Neolithic",
+  "Oriente Medio": "Middle East"
+ },
+ "sources": [
+  "en:Neolithic Revolution",
+  "es:Revolución neolítica",
+  "es:Domesticación",
+  "en:Göbekli Tepe",
+  "es:Göbekli Tepe",
+  "en:Jericho",
+  "es:Neolítico",
+  "en:Çatalhöyük",
+  "es:Çatalhöyük",
+  "en:Yangshao culture",
+  "en:Guilá Naquitz Cave",
+  "en:Linear Pottery culture"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "El mejor amigo",
+    "en": "Best friend"
+   },
+   "year": -13000,
+   "camera": {
+    "center": [
+     40,
+     45
+    ],
+    "zoom": 2,
+    "duration": 3500
+   },
+   "text": {
+    "es": "Antes incluso de la agricultura llegó el primer animal domesticado: el perro, descendiente del lobo, hace al menos quince mil años. Acompañaba a los cazadores y vigilaba los campamentos.",
+    "en": "Even before farming came the first domesticated animal: the dog, descended from the wolf, at least fifteen thousand years ago. It went with hunters and guarded their camps."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué crees que se domesticó primero?",
+     "en": "What do you think was domesticated first?"
+    },
+    "options": [
+     {
+      "es": "El trigo",
+      "en": "Wheat"
+     },
+     {
+      "es": "La vaca",
+      "en": "The cow"
+     },
+     {
+      "es": "El perro",
+      "en": "The dog"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "El perro fue el primer animal domesticado, como comensal, hace al menos quince mil años, mucho antes que los cultivos.",
+     "en": "The dog was the first animal domesticated by humans, at least fifteen thousand years ago, long before any crops."
+    }
+   },
+   "photo": "Murgjo_Sharr_Mountain_Dog_Nedi_Limani.jpg"
+  },
+  {
+   "title": {
+    "es": "El final del hielo",
+    "en": "The end of the ice"
+   },
+   "year": -9700,
+   "card": {
+    "es": "Hace 11 700 años",
+    "en": "11,700 years ago"
+   },
+   "camera": {
+    "center": [
+     30,
+     30
+    ],
+    "zoom": 1.4,
+    "duration": 4000
+   },
+   "text": {
+    "es": "Durante cientos de miles de años, los humanos vivieron de cazar y recolectar. Hace unos 11 700 años terminó la última glaciación y empezó el Holoceno, una época más cálida. Entonces, en distintos lugares del mundo, la gente empezó a hacer algo nuevo: cultivar plantas y criar animales.",
+    "en": "For hundreds of thousands of years, humans lived by hunting and gathering. About 11,700 years ago the last Ice Age ended and the Holocene began, a warmer epoch. Then, in separate locations worldwide, people began to do something new: grow plants and raise animals."
+   },
+   "photo": "Centres_of_origin_and_spread_of_agriculture.svg"
+  },
+  {
+   "title": {
+    "es": "El Creciente Fértil",
+    "en": "The Fertile Crescent"
+   },
+   "year": -9700,
+   "camera": {
+    "center": [
+     40,
+     34
+    ],
+    "zoom": 4,
+    "duration": 4000
+   },
+   "zones": [
+    {
+     "ids": [
+      "368",
+      "760",
+      "422",
+      "376",
+      "275",
+      "400"
+     ],
+     "color": "#34d399",
+     "label": {
+      "es": "Creciente Fértil (aprox., fronteras actuales)",
+      "en": "Fertile Crescent (approx., modern borders)"
+     }
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Creciente Fértil",
+      "en": "Fertile Crescent"
+     },
+     "place": "en:Fertile Crescent",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La agricultura apareció primero en Asia occidental, hace unos 10 000 o 9000 años, en una franja de tierras fértiles llamada Creciente Fértil. Allí se domesticaron el trigo, la cebada, la lenteja, el garbanzo y el lino, y animales como la cabra, la oveja, el cerdo y la vaca.",
+    "en": "Agriculture appeared first in West Asia about 10,000–9,000 years ago, in a fertile arc called the Fertile Crescent. Wheat, barley, lentils, chickpeas and flax were domesticated there, along with animals such as goats, sheep, pigs and cattle."
+   },
+   "photo": "Fertile_crescent_Neolithic_B_circa_7500_BC.svg"
+  },
+  {
+   "title": {
+    "es": "Un templo antes que las ciudades",
+    "en": "A temple before cities"
+   },
+   "year": -9500,
+   "camera": {
+    "center": [
+     38.92,
+     37.22
+    ],
+    "zoom": 7,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Göbekli Tepe",
+      "en": "Göbekli Tepe"
+     },
+     "place": "en:Göbekli Tepe",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En Göbekli Tepe, en la actual Turquía, hacia el 9500 a. C. se levantaron grandes construcciones circulares con pilares de piedra decorados con animales salvajes. Son de los megalitos más antiguos que se conocen, construidos seis mil años antes que Stonehenge.",
+    "en": "At Göbekli Tepe, in modern-day Turkey, around 9500 BCE people raised large circular structures with stone pillars carved with reliefs of wild animals. They are among the world's oldest known megaliths, built six thousand years before Stonehenge."
+   },
+   "stat": {
+    "value": 6000,
+    "unit": {
+     "es": "años",
+     "en": "years"
+    },
+    "label": {
+     "es": "antes que Stonehenge",
+     "en": "before Stonehenge"
+    }
+   },
+   "photo": "Göbekli_Tepe,_Urfa.jpg"
+  },
+  {
+   "title": {
+    "es": "Jericó, la ciudad de las murallas",
+    "en": "Jericho, the walled city"
+   },
+   "year": -9000,
+   "camera": {
+    "center": [
+     35.46,
+     31.86
+    ],
+    "zoom": 7,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Jericó",
+      "en": "Jericho"
+     },
+     "place": "en:Jericho",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Jericó es una de las ciudades más antiguas del mundo: su primer asentamiento tiene 11 000 años. Los arqueólogos han encontrado más de 20 asentamientos superpuestos y la muralla protectora más antigua, con una gran torre circular de piedra de 9 m de altura.",
+    "en": "Jericho is among the oldest cities in the world: its first settlement dates back 11,000 years. Archaeologists have unearthed more than 20 successive settlements and the oldest protective wall, with a large circular stone tower 9 m high."
+   },
+   "photo": "Tell_es-sultan.jpg"
+  },
+  {
+   "title": {
+    "es": "Una ciudad sin calles",
+    "en": "A city without streets"
+   },
+   "year": -7000,
+   "camera": {
+    "center": [
+     32.83,
+     37.67
+    ],
+    "zoom": 7,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Çatalhöyük",
+      "en": "Çatalhöyük"
+     },
+     "place": "en:Çatalhöyük",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Çatalhöyük, en Anatolia, existió del 7500 al 5600 a. C. Sus casas estaban pegadas unas a otras y se entraba por el techo con escaleras: los tejados servían de calles. Cultivaban trigo, cebada, guisantes y lentejas, y su sociedad parece haber sido bastante igualitaria.",
+    "en": "Çatalhöyük, in southern Anatolia, existed from around 7500 BC to 5600 BC. Its houses were packed together and entered through the roof by ladders: the rooftops served as streets. They grew wheat, barley, peas and lentils, and their social structure appears to have been egalitarian."
+   },
+   "ask": {
+    "q": {
+     "es": "Si las casas no tenían puertas a la calle, ¿por dónde entraba el aire y salía el humo?",
+     "en": "If houses had no street doors, how did air come in and smoke get out?"
+    },
+    "options": [
+     {
+      "es": "Por aberturas en el techo",
+      "en": "Through openings in the roof"
+     },
+     {
+      "es": "Por ventanas enormes",
+      "en": "Through huge windows"
+     },
+     {
+      "es": "Por túneles bajo tierra",
+      "en": "Through underground tunnels"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Las aberturas de los techos eran la única fuente de ventilación: daban aire fresco y dejaban salir el humo de cocinas y hogares.",
+     "en": "The roof openings were the only source of ventilation, letting in fresh air and letting out smoke from kitchens and hearths."
+    }
+   },
+   "photo": "Çatalhöyük,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_08.jpg"
+  },
+  {
+   "title": {
+    "es": "Muchos inventores",
+    "en": "Many inventors"
+   },
+   "year": -6500,
+   "camera": {
+    "center": [
+     40,
+     25
+    ],
+    "zoom": 0.9,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Mehrgarh",
+      "en": "Mehrgarh"
+     },
+     "place": "en:Mehrgarh",
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "Río Amarillo",
+      "en": "Yellow River"
+     },
+     "place": "en:Yangshao culture",
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "Guilá Naquitz",
+      "en": "Guilá Naquitz"
+     },
+     "place": "en:Guilá Naquitz Cave",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "La agricultura no se inventó una sola vez. En Mehrgarh, en Pakistán, se cultivaban trigo y cebada. En China se domesticaron el mijo, junto al río Amarillo, y el arroz, en el Yangtsé. Y en México, en la cueva de Guilá Naquitz, aparecen las primeras pruebas del cultivo de la calabaza y del maíz en América.",
+    "en": "Agriculture was not invented only once. At Mehrgarh, in Pakistan, people farmed wheat and barley. In China, millet was domesticated along the Yellow River and rice in the Yangtze. And in Mexico, Guilá Naquitz Cave holds the earliest evidence on the continent for domesticated squash and the earliest known domestication of maize."
+   },
+   "photo": "Zea_mays_Blanco2.279.png"
+  },
+  {
+   "title": {
+    "es": "La agricultura se extiende",
+    "en": "Farming spreads"
+   },
+   "year": -5500,
+   "camera": {
+    "center": [
+     22,
+     44
+    ],
+    "zoom": 3,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       36,
+       38
+      ],
+      [
+       28,
+       40
+      ],
+      [
+       22,
+       42.5
+      ],
+      [
+       19,
+       46
+      ],
+      [
+       14,
+       48.5
+      ],
+      [
+       8,
+       50
+      ]
+     ],
+     "color": "#fb923c",
+     "icon": "🌾",
+     "ms": 5000
+    },
+    {
+     "path": [
+      [
+       33,
+       37
+      ],
+      [
+       24,
+       37.5
+      ],
+      [
+       15,
+       40
+      ],
+      [
+       5,
+       42
+      ],
+      [
+       -3,
+       40
+      ]
+     ],
+     "color": "#fb923c",
+     "icon": "🌾",
+     "delay": 1500,
+     "ms": 5000,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "Desde Anatolia, los agricultores llevaron sus cultivos y animales hacia Europa. Hacia el 5500 a. C., la cultura de la cerámica de bandas se extendió por el Danubio, el Elba y el Rin. Más gente, más aldeas y, con el tiempo, las primeras ciudades y estados.",
+    "en": "From Anatolia, farmers carried their crops and animals into Europe. By around 5500 BC, the Linear Pottery culture spread along the middle Danube, the Elbe and the Rhine. More people, more villages and, in time, the first cities and states."
+   },
+   "photo": "Expansion_of_farming_in_western_Eurasia,_9600–4000_BCE.png"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Hace unos 11 700 años terminó la última glaciación.",
+   "El perro fue el primer animal domesticado, hace al menos quince mil años.",
+   "La agricultura apareció primero en el Creciente Fértil: trigo, cebada, cabras y ovejas.",
+   "Göbekli Tepe es seis mil años anterior a Stonehenge.",
+   "Jericó y Çatalhöyük están entre los primeros grandes asentamientos.",
+   "China, la India y México inventaron la agricultura por su cuenta."
+  ],
+  "en": [
+   "About 11,700 years ago the last Ice Age ended.",
+   "The dog was the first domesticated animal, at least fifteen thousand years ago.",
+   "Agriculture appeared first in the Fertile Crescent: wheat, barley, goats and sheep.",
+   "Göbekli Tepe is six thousand years older than Stonehenge.",
+   "Jericho and Çatalhöyük are among the first large settlements.",
+   "China, South Asia and Mexico developed agriculture independently."
+  ]
+ }
+}
