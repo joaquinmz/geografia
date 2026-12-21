@@ -1,0 +1,610 @@
+{
+ "id": "32-zimbabue-swahili",
+ "title": {
+  "es": "Gran Zimbabue y la costa suajili",
+  "en": "Great Zimbabwe and the Swahili coast"
+ },
+ "era": {
+  "year": [
+   1000,
+   1531
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Gran Zimbabue": "Great Zimbabwe",
+  "Zimbabue": "Zimbabwe",
+  "Gran Recinto": "Great Enclosure",
+  "shona": "Shona",
+  "suajili": "Swahili",
+  "suajilis": "Swahili",
+  "Índico": "Indian Ocean",
+  "Kilwa": "Kilwa",
+  "Gran Mezquita de Kilwa": "Great Mosque of Kilwa",
+  "Ibn Battuta": "Ibn Battuta",
+  "Lamu": "Lamu",
+  "Kenia": "Kenya",
+  "Zheng He": "Zheng He",
+  "Malindi": "Malindi",
+  "Mombasa": "Mombasa",
+  "Vasco da Gama": "Vasco da Gama",
+  "Fuerte Jesús": "Fort Jesus",
+  "Mutapa": "Mutapa",
+  "Rodesia": "Rhodesia",
+  "Vicente Pegado": "Vicente Pegado",
+  "Sofala": "Sofala",
+  "Arabia": "Arabia",
+  "China": "China",
+  "India": "India",
+  "UNESCO": "UNESCO",
+  "Ming": "Ming",
+  "Limpopo": "Limpopo",
+  "Zambeze": "Zambezi",
+  "Tanzania": "Tanzania",
+  "África": "Africa",
+  "Persia": "Persian",
+  "Mapungubwe": "Mapungubwe"
+ },
+ "sources": [
+  "es:Gran Zimbabue",
+  "en:Great Zimbabwe",
+  "en:Kingdom of Zimbabwe",
+  "en:Swahili coast",
+  "en:Kilwa Kisiwani",
+  "en:Great Mosque of Kilwa",
+  "en:Zheng He",
+  "en:Mombasa",
+  "en:Lamu"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Las casas de piedra",
+    "en": "The houses of stone"
+   },
+   "year": 1000,
+   "camera": {
+    "center": [
+     30.5,
+     -19.5
+    ],
+    "zoom": 5,
+    "duration": 4500
+   },
+   "highlight": [
+    "716"
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Gran Zimbabue",
+      "en": "Great Zimbabwe"
+     },
+     "place": "en:Great Zimbabwe",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Hacia el año 1000, antepasados del pueblo shona se asentaron en unas colinas del sureste del actual Zimbabue. Allí crecería Gran Zimbabue, capital de un reino. Su nombre vendría de una expresión shona que significa «grandes casas de piedra».",
+    "en": "From around 1000 AD, ancestral Shona people settled in the south-eastern hills of modern Zimbabwe. There grew Great Zimbabwe, the capital of a kingdom. Zimbabwe is the Shona name of the ruins, often said to mean “houses of stone”."
+   },
+   "photo": "Cefala_Manich_Simbaoe.png"
+  },
+  {
+   "title": {
+    "es": "La gente de la costa",
+    "en": "The people of the coasts"
+   },
+   "year": 1100,
+   "camera": {
+    "center": [
+     41.0,
+     -7.0
+    ],
+    "zoom": 4.4,
+    "duration": 4500
+   },
+   "highlight": [
+    "404",
+    "834",
+    "508"
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       39.5,
+       -8.9
+      ],
+      [
+       44.0,
+       -2.0
+      ],
+      [
+       50.0,
+       8.0
+      ],
+      [
+       57.0,
+       17.0
+      ]
+     ],
+     "color": "#fb923c",
+     "icon": "⛵",
+     "ms": 4500,
+     "dashed": true
+    },
+    {
+     "path": [
+      [
+       72.0,
+       18.0
+      ],
+      [
+       60.0,
+       8.0
+      ],
+      [
+       46.0,
+       -2.0
+      ],
+      [
+       40.0,
+       -4.5
+      ]
+     ],
+     "color": "#fb923c",
+     "icon": "⛵",
+     "delay": 2000,
+     "ms": 4500,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "En la costa del Índico, de Somalia a Mozambique, crecieron ciudades suajilis. «Suajili» viene del árabe sawahil, «costas». Su cultura mezcló raíces africanas y árabes. Los monzones, que cambian de sentido cada año, llevaban y traían los barcos.",
+    "en": "Along the Indian Ocean coast of East Africa grew the Swahili city-states. The word “Swahili” comes from the Arabic sawahil, “coasts”. Swahili culture formed from a mix of African and Arab origins. Yearly monsoon winds helped trade."
+   },
+   "photo": "Ruins_of_Kilwa_Kisiwani_and_Ruins_of_Songo_Mnara-108279.jpg"
+  },
+  {
+   "title": {
+    "es": "Muros sin argamasa",
+    "en": "Walls without mortar"
+   },
+   "year": 1290,
+   "card": {
+    "es": "Siglos XIII y XIV",
+    "en": "13th and 14th centuries"
+   },
+   "camera": {
+    "center": [
+     30.9333,
+     -20.2667
+    ],
+    "zoom": 9.5,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Gran Recinto",
+      "en": "Great Enclosure"
+     },
+     "place": "en:Great Zimbabwe",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Su edificio más impresionante es el Gran Recinto: muros de piedra seca de hasta 11 metros de alto y unos 250 metros de largo, levantados sin argamasa en los siglos trece y catorce. Probablemente era la residencia real.",
+    "en": "Its most formidable edifice is the Great Enclosure: dry stone walls as high as 11 m, extending approximately 250 m, constructed without mortar during the 13th and 14th centuries. It likely served as the royal residence."
+   },
+   "stat": {
+    "value": 11,
+    "unit": {
+     "es": "metros",
+     "en": "metres"
+    },
+    "label": {
+     "es": "de alto, sin argamasa",
+     "en": "high, without mortar"
+    }
+   },
+   "photo": "Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg"
+  },
+  {
+   "title": {
+    "es": "Oro hacia el mar",
+    "en": "Gold to the sea"
+   },
+   "year": 1300,
+   "camera": {
+    "center": [
+     34.5,
+     -19.5
+    ],
+    "zoom": 4.6,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       30.93,
+       -20.27
+      ],
+      [
+       32.5,
+       -20.6
+      ],
+      [
+       34.7,
+       -20.2
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🪙",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       34.7,
+       -20.2
+      ],
+      [
+       40.5,
+       -14.0
+      ],
+      [
+       46.0,
+       2.0
+      ],
+      [
+       55.0,
+       15.0
+      ],
+      [
+       72.0,
+       18.0
+      ]
+     ],
+     "color": "#fb923c",
+     "icon": "⛵",
+     "delay": 2500,
+     "ms": 5000,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "Su riqueza venía de controlar las rutas del oro entre la meseta y la costa. Por puertos como Sofala, el oro y el marfil salían al comercio del Índico. En Gran Zimbabue se han encontrado cerámica china, monedas de Arabia y cuentas de vidrio.",
+    "en": "Its wealth came from dominating the trade routes from the goldfields of the plateau to the Swahili coast. Through city-states such as Sofala, gold and ivory went into the Indian Ocean trade. Chinese pottery shards, coins from Arabia and glass beads have been excavated at Zimbabwe."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué se ha encontrado en Gran Zimbabue, llegado de muy lejos?",
+     "en": "What has been found at Great Zimbabwe that came from far away?"
+    },
+    "options": [
+     {
+      "es": "Cerámica china",
+      "en": "Chinese pottery"
+     },
+     {
+      "es": "Cascos de hierro",
+      "en": "Iron helmets"
+     },
+     {
+      "es": "Relojes de arena",
+      "en": "Hourglasses"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Cerámica china y monedas de Arabia: llegaban por el comercio del Índico a cambio de oro y marfil.",
+     "en": "Chinese pottery and coins from Arabia: they arrived through the Indian Ocean trade, in exchange for gold and ivory."
+    }
+   },
+   "photo": "Swahili_coast.png"
+  },
+  {
+   "title": {
+    "es": "La ciudad más bella",
+    "en": "One of the most beautiful cities"
+   },
+   "year": 1331,
+   "camera": {
+    "center": [
+     39.52,
+     -8.96
+    ],
+    "zoom": 9.5,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Kilwa",
+      "en": "Kilwa"
+     },
+     "place": "en:Kilwa Kisiwani",
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "Gran Mezquita",
+      "en": "Great Mosque"
+     },
+     "place": "en:Great Mosque of Kilwa",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Kilwa, en una isla de la actual Tanzania, fue la capital de un sultanato que dominó gran parte de la costa. En 1331 la visitó el viajero marroquí Ibn Battuta y la describió como una de las ciudades más bellas del mundo. Su Gran Mezquita se levantó con bloques de coral.",
+    "en": "Kilwa, on an island in modern Tanzania, was the centre of a sultanate whose authority stretched along the coast. In 1331 the Moroccan traveller Ibn Battuta visited it and described it as one of the most beautiful cities in the world. Its Great Mosque was built of coral stone."
+   },
+   "stat": {
+    "value": 1331,
+    "unit": {
+     "es": "año",
+     "en": "year"
+    },
+    "label": {
+     "es": "de la visita de Ibn Battuta",
+     "en": "of Ibn Battuta's visit"
+    }
+   },
+   "photo": "Great_Mosque_Kilwa_Interior.jpg"
+  },
+  {
+   "title": {
+    "es": "Lamu",
+    "en": "Lamu"
+   },
+   "year": 1370,
+   "camera": {
+    "center": [
+     40.9022,
+     -2.2694
+    ],
+    "zoom": 9.5,
+    "pitch": 45,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Lamu",
+      "en": "Lamu"
+     },
+     "place": "en:Lamu",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Según la tradición, Lamu se fundó en 1370. Es la ciudad habitada sin interrupción más antigua de Kenia, una de las primeras ciudades suajilis, y hoy está en la lista del patrimonio mundial de la UNESCO.",
+    "en": "Believed to have been established in 1370, Lamu is Kenya's oldest continually inhabited town and one of the original Swahili settlements. Today it is a UNESCO World Heritage Site."
+   },
+   "photo": "Lamu_Old_Town.jpg"
+  },
+  {
+   "title": {
+    "es": "Una jirafa para el emperador",
+    "en": "A giraffe for the emperor"
+   },
+   "year": 1415,
+   "card": {
+    "es": "Entre 1405 y 1433",
+    "en": "Between 1405 and 1433"
+   },
+   "camera": {
+    "center": [
+     75.0,
+     8.0
+    ],
+    "zoom": 2.4,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       118.8,
+       32.0
+      ],
+      [
+       110.0,
+       10.0
+      ],
+      [
+       100.0,
+       4.0
+      ],
+      [
+       80.0,
+       6.0
+      ],
+      [
+       60.0,
+       2.0
+      ],
+      [
+       40.12,
+       -3.22
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🚢",
+     "ms": 6000
+    },
+    {
+     "path": [
+      [
+       40.12,
+       -3.22
+      ],
+      [
+       60.0,
+       4.0
+      ],
+      [
+       80.0,
+       7.0
+      ],
+      [
+       100.0,
+       5.0
+      ],
+      [
+       118.8,
+       32.0
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🦒",
+     "delay": 6000,
+     "ms": 5000,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "Entre 1405 y 1433, las flotas chinas del almirante Zheng He cruzaron el Índico hasta la costa suajili. China recibió avestruces, cebras y marfil. La jirafa que trajo de Malindi se tomó en China por un qilin, un animal sagrado.",
+    "en": "Between 1405 and 1433, the fleets of admiral Zheng He sailed the Indian Ocean as far as the Swahili coast. China received ostriches, zebras and ivory. The giraffe he brought back from Malindi was considered to be a qilin."
+   },
+   "photo": "2016_Malakka,_Stadhuys_(09).jpg"
+  },
+  {
+   "title": {
+    "es": "Llegan los portugueses",
+    "en": "The Portuguese arrive"
+   },
+   "year": 1505,
+   "camera": {
+    "center": [
+     40.0,
+     -6.5
+    ],
+    "zoom": 5.2,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Mombasa",
+      "en": "Mombasa"
+     },
+     "place": "en:Mombasa",
+     "kind": "battle"
+    },
+    {
+     "label": {
+      "es": "Kilwa",
+      "en": "Kilwa"
+     },
+     "place": "en:Kilwa Kisiwani",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       41.5,
+       -10.0
+      ],
+      [
+       39.67,
+       -4.05
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       39.67,
+       -4.05
+      ],
+      [
+       39.6,
+       -6.5
+      ],
+      [
+       39.51,
+       -8.96
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🔥",
+     "delay": 3000,
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "En 1498 Vasco da Gama llegó a Mombasa, donde lo recibieron con frialdad. Dos años después los portugueses saquearon la ciudad, y en julio de 1505 saquearon y quemaron Kilwa. Más tarde levantaron allí el Fuerte Jesús.",
+    "en": "In 1498 Vasco da Gama reached Mombasa, receiving a chilly reception. Two years later the town was sacked by the Portuguese, and in July 1505 they sacked and burnt Kilwa to the ground. Later they built Fort Jesus there."
+   },
+   "photo": "Mombasa_Island.jpg"
+  },
+  {
+   "title": {
+    "es": "Ruinas y nombre de un país",
+    "en": "Ruins that named a country"
+   },
+   "year": 1531,
+   "camera": {
+    "center": [
+     30.9333,
+     -20.2667
+    ],
+    "zoom": 6,
+    "duration": 4500
+   },
+   "highlight": [
+    "716"
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Gran Zimbabue",
+      "en": "Great Zimbabwe"
+     },
+     "place": "en:Great Zimbabwe",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En 1531, el portugués Vicente Pegado describió una fortaleza de piedras enormes sin argamasa. Para entonces el reino de Mutapa ya había sustituido a Gran Zimbabue, que acabó abandonada. Siglos después, el gobierno blanco de Rodesia presionó para negar que la hubieran construido africanos negros. Hoy da nombre al país.",
+    "en": "In 1531 the Portuguese Vicente Pegado described a fortress built of stones of marvelous size, with no mortar. By then the Mutapa Empire had replaced Great Zimbabwe, which was eventually abandoned. Later, the white government of Rhodesia pressured archaeologists to deny its construction by black Africans. The modern state is named after it."
+   },
+   "photo": "Great_Zimbabwe_Closeup.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Gran Zimbabue fue la capital de un reino shona.",
+   "El Gran Recinto tiene muros de 11 metros sin argamasa.",
+   "Su riqueza venía del oro y el marfil que salían al Índico.",
+   "Las ciudades suajilis mezclaron culturas africana y árabe.",
+   "Ibn Battuta visitó Kilwa en 1331.",
+   "Zheng He llegó a la costa suajili.",
+   "Los portugueses saquearon Kilwa en 1505."
+  ],
+  "en": [
+   "Great Zimbabwe was the capital of a Shona kingdom.",
+   "The Great Enclosure has 11 m walls without mortar.",
+   "Its wealth came from gold and ivory sent to the Indian Ocean.",
+   "Swahili towns mixed African and Arab cultures.",
+   "Ibn Battuta visited Kilwa in 1331.",
+   "Zheng He reached the Swahili coast.",
+   "The Portuguese sacked Kilwa in 1505."
+  ]
+ }
+}
