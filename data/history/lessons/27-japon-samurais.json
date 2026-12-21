@@ -1,128 +1,389 @@
 {
-  "id": "27-japon-samurais",
-  "title": {
-    "es": "Japón: de Nara a los samuráis",
-    "en": "Japan: from Nara to the samurai"
-  },
-  "era": {
-    "year": [710, 1333]
-  },
-  "style": "parchment",
-  "aliases": {
-    "Japón": "Japan",
-    "Nara": "Nara",
-    "Kioto": "Kyoto",
-    "Heian": "Heian",
-    "Kamakura": "Kamakura",
-    "Genpei": "Genpei",
-    "Minamoto": "Minamoto",
-    "Yoritomo": "Yoritomo",
-    "Kublai": "Kublai",
-    "Kan": "Khan",
-    "Yuan": "Yuan",
-    "Corea": "Korean",
-    "Goryeo": "Goryeo"
-  },
-  "sources": [
-    "es:Período Nara",
-    "es:Período Heian",
-    "es:Samurái",
-    "es:Shogunato Kamakura",
-    "en:Nara period",
-    "en:Heian period",
-    "en:Samurai",
-    "en:Kyoto",
-    "en:Kamakura shogunate",
-    "en:Minamoto no Yoritomo",
-    "en:Mongol invasions of Japan"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "La corte de Nara y Heian", "en": "The courts of Nara and Heian" },
-      "year": 794,
-      "card": { "es": "710–1185", "en": "710–1185" },
-      "camera": { "center": [135.7681, 35.0116], "zoom": 6.2, "duration": 4200 },
-      "zones": [
-        { "ids": ["392"], "color": "#f59e0b", "label": { "es": "Japón clásico", "en": "Classical Japan" } }
-      ],
-      "markers": [
-        { "label": { "es": "Kioto (Heian-kyō)", "en": "Kyoto (Heian-kyō)" }, "place": "en:Kyoto", "kind": "star" }
-      ],
-      "text": {
-        "es": "Entre 710 y 794 la capital japonesa estuvo en Nara. En 794 el emperador trasladó la corte a Kioto, iniciando el período Heian (794–1185), cumbre de la poesía, la literatura y el arte cortesano.",
-        "en": "From 710 to 794 Japan's capital stood at Nara. In 794 the court moved to Kyoto, starting the Heian period (794–1185), celebrated as the cultural peak of the imperial court."
-      },
-      "photo": "Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg"
-    },
-    {
-      "title": { "es": "El ascenso de los samuráis", "en": "The rise of the samurai" },
-      "year": 1185,
-      "card": { "es": "Shogunato Kamakura", "en": "Kamakura shogunate" },
-      "camera": { "center": [139.55, 35.3167], "zoom": 6.2, "pitch": 40, "duration": 4000 },
-      "arrows": [
-        { "path": [[135.76, 35.01], [139.55, 35.31]], "color": "#ef4444", "icon": "⚔️", "ms": 3400 }
-      ],
-      "markers": [
-        { "label": { "es": "Kamakura", "en": "Kamakura" }, "place": "en:Kamakura shogunate", "kind": "star" }
-      ],
-      "text": {
-        "es": "Tras vencer en la guerra Genpei, Minamoto no Yoritomo fundó el shogunato Kamakura (1185–1333) y gobernó como primer shōgun. Los samuráis, guerreros entrenados en espada, arco y equitación, pasaron a dirigir el país.",
-        "en": "After winning the Genpei War, Minamoto no Yoritomo founded the Kamakura shogunate (1185–1333) as Japan's first shogun. The samurai, trained from youth in swordsmanship, archery and horsemanship, held real power."
-      },
-      "ask": {
-        "q": { "es": "¿Quién fundó el primer gobierno militar samurái, el shogunato Kamakura?", "en": "Who founded Japan's first military shogunate at Kamakura?" },
-        "options": [
-          { "es": "Minamoto no Yoritomo", "en": "Minamoto no Yoritomo" },
-          { "es": "Kublai Kan", "en": "Kublai Khan" },
-          { "es": "El emperador Kanmu", "en": "Emperor Kammu" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "Minamoto no Yoritomo, nombrado shōgun en 1192 tras ganar la guerra Genpei.",
-          "en": "Minamoto no Yoritomo, who became Japan's first de-facto military ruler."
-        }
-      },
-      "photo": "Minamoto_no_Yoritomo.jpg"
-    },
-    {
-      "title": { "es": "Frenando al Imperio mongol", "en": "Stopping the Mongol invasions" },
-      "year": 1281,
-      "card": { "es": "1274 y 1281", "en": "1274 and 1281" },
-      "clear": true,
-      "camera": { "center": [131, 34], "zoom": 5.2, "duration": 4200 },
-      "arrows": [
-        { "path": [[129, 35.1], [130.4, 33.6]], "color": "#ef4444", "icon": "⛵", "ms": 3400 }
-      ],
-      "text": {
-        "es": "En 1274 y 1281, Kublai Kan lanzó grandes flotas desde Corea para conquistar Japón. Ambas invasiones fracasaron, poniendo límite a la expansión mongola y marcando la identidad japonesa.",
-        "en": "In 1274 and 1281, Kublai Khan launched massive fleets from Korea to conquer Japan. Both invasions failed, setting a limit on Mongol expansion and becoming defining moments in Japanese history."
-      },
-      "ask": {
-        "q": { "es": "¿Qué ciudad fue la capital de Japón durante todo el período Heian (794–1185)?", "en": "Which city served as Japan's capital throughout the Heian period (794–1185)?" },
-        "options": [
-          { "es": "Kioto", "en": "Kyoto" },
-          { "es": "Kamakura", "en": "Kamakura" },
-          { "es": "Hangzhou", "en": "Hangzhou" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "Kioto, conocida entonces como Heian-kyō, que significa paz.",
-          "en": "Kyoto, then called Heian-kyō."
-        }
-      },
-      "photo": "Mongol_invasions_of_Japan_1274,_1281.jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "Nara y Kioto (período Heian) forjaron la cultura clásica de Japón.",
-      "Minamoto no Yoritomo instauró el shogunato Kamakura y el poder de los samuráis.",
-      "Japón rechazó las invasiones mongolas de Kublai Kan en 1274 y 1281."
+ "id": "27-japon-samurais",
+ "title": {
+  "es": "Japón: de Nara a los samuráis",
+  "en": "Japan: from Nara to the samurai"
+ },
+ "era": {
+  "year": [
+   710,
+   1400
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Japón": "Japan",
+  "Nara": "Nara",
+  "Heijō-kyō": "Heijō-kyō",
+  "Genmei": "Genmei",
+  "Chang'an": "Chang'an",
+  "China": "China",
+  "Tang": "Tang",
+  "Kojiki": "Kojiki",
+  "Tōdai-ji": "Tōdai-ji",
+  "Gran Buda": "Great Buddha",
+  "Daibutsu": "Daibutsu",
+  "Shōmu": "Shōmu",
+  "Heian": "Heian",
+  "Heian-kyō": "Heian-kyō",
+  "Kioto": "Kyoto",
+  "Kammu": "Kammu",
+  "Murasaki Shikibu": "Murasaki Shikibu",
+  "La historia de Genji": "The Tale of Genji",
+  "Genji": "Genji",
+  "hiragana": "hiragana",
+  "Genpei": "Genpei",
+  "Minamoto no Yoritomo": "Minamoto no Yoritomo",
+  "Kamakura": "Kamakura",
+  "shōgun": "shōgun",
+  "samuráis": "samurai",
+  "Kublai Kan": "Kublai Khan",
+  "Yuan": "Yuan",
+  "Corea": "Korean",
+  "Goryeo": "Goryeo",
+  "kamikaze": "kamikaze",
+  "Segunda Guerra Mundial": "World War II",
+  "Kinkaku-ji": "Kinkaku-ji",
+  "Pabellón de Oro": "Golden Pavilion",
+  "Ashikaga Yoshimitsu": "Ashikaga Yoshimitsu",
+  "zen": "Zen"
+ },
+ "sources": [
+  "es:Período Nara",
+  "es:Samurái",
+  "en:Nara period",
+  "en:Tōdai-ji",
+  "en:Heian period",
+  "en:The Tale of Genji",
+  "en:Kamakura shogunate",
+  "en:Samurai",
+  "en:Mongol invasions of Japan",
+  "en:Kinkaku-ji"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Una capital como Chang'an",
+    "en": "A capital like Chang'an"
+   },
+   "year": 710,
+   "camera": {
+    "center": [
+     136.5,
+     35.5
     ],
-    "en": [
-      "Nara and Kyoto (the Heian period) shaped Japan's classical court culture.",
-      "Minamoto no Yoritomo established the Kamakura shogunate and samurai rule.",
-      "Japan repelled Kublai Khan's Mongol invasions in 1274 and 1281."
-    ]
+    "zoom": 5,
+    "duration": 4500
+   },
+   "highlight": [
+    "392"
+   ],
+   "text": {
+    "es": "En el 710, la emperatriz Genmei fijó la capital de Japón en Heijō-kyō, la actual Nara, construida a imagen de Chang'an, la capital china de los Tang. En el 712 se terminó el Kojiki, una de las primeras historias de Japón.",
+    "en": "In 710, Empress Genmei established the capital of Japan at Heijō-kyō, present-day Nara, modeled after China's capital Chang'an. In 712, the Kojiki was published, one of the first national histories of Japan."
+   },
+   "photo": "Suzakumon_Heijokyo1.jpg"
+  },
+  {
+   "title": {
+    "es": "El Gran Buda de Nara",
+    "en": "The Great Buddha of Nara"
+   },
+   "year": 752,
+   "camera": {
+    "center": [
+     135.8397,
+     34.6892
+    ],
+    "zoom": 9.4,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Tōdai-ji",
+      "en": "Tōdai-ji"
+     },
+     "place": "en:Tōdai-ji",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El emperador Shōmu mandó construir el templo Tōdai-ji y, dentro, el Gran Buda: una estatua de bronce dorado de 16 metros, terminada en el 752. Según el templo, más de 2 600 000 personas ayudaron con arroz, madera, metal o trabajo. Su sala fue el mayor edificio de madera del mundo hasta 1998.",
+    "en": "Emperor Shōmu had Tōdai-ji built and, within it, the Great Buddha: a 16-metre-high, gilt-bronze statue, completed in 752. According to the temple, more than 2,600,000 people helped with rice, wood, metal, cloth or labour. Until 1998, its hall was the world's largest wooden building."
+   },
+   "stat": {
+    "value": 16,
+    "unit": {
+     "es": "metros",
+     "en": "metres"
+    },
+    "label": {
+     "es": "de altura del Gran Buda de bronce",
+     "en": "tall: the bronze Great Buddha"
+    }
+   },
+   "photo": "Tōdai-ji_Kon-dō.jpg"
+  },
+  {
+   "title": {
+    "es": "La paz de Heian",
+    "en": "The peace of Heian"
+   },
+   "year": 794,
+   "camera": {
+    "center": [
+     135.7285,
+     35.0395
+    ],
+    "zoom": 8.6,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       135.8397,
+       34.6892
+      ],
+      [
+       135.78,
+       34.85
+      ],
+      [
+       135.7285,
+       35.0395
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🏯",
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "En el 794, el emperador Kammu trasladó la capital a Heian-kyō, la actual Kioto. Heian significa «paz». Así empezó el periodo Heian, del 794 al 1185, el último periodo de la historia clásica de Japón.",
+    "en": "In 794, Emperor Kammu moved the capital to Heian-kyō, modern Kyoto. Heian means “peace” in Japanese. So began the Heian period, from 794 to 1185, the last division of classical Japanese history."
+   },
+   "photo": "Map-of-Japan-1183-Heian-Genpei-War.png"
+  },
+  {
+   "title": {
+    "es": "La historia de Genji",
+    "en": "The Tale of Genji"
+   },
+   "year": 1010,
+   "camera": {
+    "center": [
+     135.7285,
+     35.0395
+    ],
+    "zoom": 9.2,
+    "pitch": 40,
+    "duration": 4500
+   },
+   "text": {
+    "es": "A principios del siglo XI, la dama de la corte Murasaki Shikibu escribió La historia de Genji. Es la primera novela escrita por una mujer que alcanzó fama mundial. La escribió sobre todo en hiragana, la escritura fonética japonesa asociada entonces a las mujeres.",
+    "en": "In the early 11th century, the lady-in-waiting Murasaki Shikibu wrote The Tale of Genji. It is the first novel written by a woman to have won global recognition. It is written mostly in hiragana, the Japanese phonetic script associated with women's writing of the time."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Quién escribió La historia de Genji?",
+     "en": "Who wrote The Tale of Genji?"
+    },
+    "options": [
+     {
+      "es": "Murasaki Shikibu, una dama de la corte",
+      "en": "Murasaki Shikibu, a lady-in-waiting"
+     },
+     {
+      "es": "Un samurái",
+      "en": "A samurai"
+     },
+     {
+      "es": "Un monje chino",
+      "en": "A Chinese monk"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La escribió la noble y poeta Murasaki Shikibu, dama de la corte de Heian.",
+     "en": "It was written by the noblewoman and poet Murasaki Shikibu, a lady-in-waiting at the Heian court."
+    }
+   },
+   "photo": "Genji_emaki_01003_002.jpg"
+  },
+  {
+   "title": {
+    "es": "El primer shōgun",
+    "en": "The first shōgun"
+   },
+   "year": 1185,
+   "camera": {
+    "center": [
+     139.55,
+     35.3167
+    ],
+    "zoom": 7.5,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Kamakura",
+      "en": "Kamakura"
+     },
+     "place": "en:Kamakura shogunate",
+     "kind": "city"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       135.7285,
+       35.0395
+      ],
+      [
+       137.5,
+       35.0
+      ],
+      [
+       139.55,
+       35.3167
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "Los samuráis, guerreros profesionales que servían a los señores, se entrenaban desde niños con la espada, el arco y el caballo. Tras ganar la guerra Genpei, Minamoto no Yoritomo se nombró shōgun y en 1185 creó en Kamakura un gobierno militar. El emperador siguió reinando, pero mandaban los samuráis.",
+    "en": "The samurai, professional warriors who served as retainers to the lords, trained from a young age in swordsmanship, archery and horsemanship. After victory in the Genpei War, Minamoto no Yoritomo appointed himself shōgun and in 1185 established a military government at Kamakura. The emperor remained, but the samurai ruled."
+   },
+   "photo": "Samurai_on_horseback0.jpg"
+  },
+  {
+   "title": {
+    "es": "El viento divino",
+    "en": "The divine wind"
+   },
+   "year": 1274,
+   "camera": {
+    "center": [
+     129.8,
+     34.0
+    ],
+    "zoom": 5.6,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       126.6,
+       37.5
+      ],
+      [
+       128.6,
+       35.2
+      ],
+      [
+       129.3,
+       34.4
+      ],
+      [
+       130.4,
+       33.6
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "En 1274 y 1281, Kublai Kan, el emperador mongol de China, intentó conquistar Japón desde Corea. Los dos intentos fracasaron. Los tifones que destruyeron sus flotas dieron origen a la creencia en el kamikaze, el «viento divino».",
+    "en": "In 1274 and 1281, Kublai Khan of the Yuan dynasty tried to conquer Japan after the submission of Korea. Both attempts failed. The typhoons that destroyed the Mongol invasion fleets gave rise to the belief of kamikaze, “divine wind”."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué significa «kamikaze»?",
+     "en": "What does “kamikaze” mean?"
+    },
+    "options": [
+     {
+      "es": "Viento divino",
+      "en": "Divine wind"
+     },
+     {
+      "es": "Guerrero valiente",
+      "en": "Brave warrior"
+     },
+     {
+      "es": "Mar furioso",
+      "en": "Angry sea"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Significa «viento divino»: así se llamó a los tifones que destruyeron las flotas mongolas. En la Segunda Guerra Mundial se usó para los pilotos suicidas.",
+     "en": "It means “divine wind”: it described the typhoons that destroyed the Mongol fleets. In World War II it was used for pilots who deliberately crashed into warships."
+    }
+   },
+   "photo": "Mongol_invasions_of_Japan_1274,_1281.jpg"
+  },
+  {
+   "title": {
+    "es": "El Pabellón de Oro",
+    "en": "The Golden Pavilion"
+   },
+   "year": 1397,
+   "camera": {
+    "center": [
+     135.7285,
+     35.0395
+    ],
+    "zoom": 9.6,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Kinkaku-ji",
+      "en": "Kinkaku-ji"
+     },
+     "place": "en:Kinkaku-ji",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En 1397, el shōgun Ashikaga Yoshimitsu compró una villa en Kioto y la transformó en el Kinkaku-ji, el Pabellón de Oro, cuyos dos pisos superiores están cubiertos de pan de oro. Tras su muerte se convirtió en templo zen. El actual se reconstruyó en 1955, tras un incendio provocado.",
+    "en": "In 1397, shōgun Ashikaga Yoshimitsu purchased a villa in Kyoto and transformed it into Kinkaku-ji, the Golden Pavilion, whose top two floors are coated in gold leaf. After his death it became a Zen temple. The current pavilion was rebuilt in 1955 after an arson attack."
+   },
+   "photo": "Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "En el 710 Nara fue la capital, copiando a Chang'an.",
+   "El Gran Buda de bronce del Tōdai-ji mide 16 metros.",
+   "En el 794 la capital pasó a Heian-kyō, Kioto.",
+   "Murasaki Shikibu escribió La historia de Genji.",
+   "En 1185 Yoritomo creó el gobierno de los samuráis en Kamakura.",
+   "Los tifones frenaron a los mongoles: el kamikaze.",
+   "El Pabellón de Oro de Kioto es de 1397."
+  ],
+  "en": [
+   "In 710 Nara became the capital, modeled on Chang'an.",
+   "Tōdai-ji's bronze Great Buddha is 16 metres tall.",
+   "In 794 the capital moved to Heian-kyō, Kyoto.",
+   "Murasaki Shikibu wrote The Tale of Genji.",
+   "In 1185 Yoritomo set up the samurai government at Kamakura.",
+   "Typhoons stopped the Mongols: the kamikaze.",
+   "Kyoto's Golden Pavilion dates from 1397."
+  ]
+ }
 }

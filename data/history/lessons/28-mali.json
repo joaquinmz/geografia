@@ -1,150 +1,458 @@
 {
-  "id": "28-mali",
-  "title": {
-    "es": "Ghana, Malí y Songhai: el oro de África",
-    "en": "Ghana, Mali and Songhai: the gold of Africa"
-  },
-  "era": {
-    "year": [800, 1600]
-  },
-  "style": "parchment",
-  "aliases": {
-    "África": "Africa",
-    "Occidental": "West",
-    "Ghana": "Ghana",
-    "Malí": "Mali",
-    "Songhai": "Songhai",
-    "Sahara": "Sahara",
-    "Níger": "Niger",
-    "Mauritania": "Mauritania",
-    "Sundiata": "Sundiata",
-    "Keita": "Keita",
-    "Mansa": "Mansa",
-    "Musa": "Musa",
-    "Tombuctú": "Timbuktu",
-    "Djenné": "Djenné",
-    "Gao": "Gao",
-    "Sankoré": "Sankoré",
-    "Sonni": "Sonni",
-    "Ali": "Ali"
-  },
-  "sources": [
-    "es:Imperio de Malí",
-    "es:Imperio de Ghana",
-    "es:Imperio songhai",
-    "en:Mali Empire",
-    "en:Ghana Empire",
-    "en:Songhai Empire",
-    "en:Mansa Musa",
-    "en:Timbuktu",
-    "en:Djenné",
-    "en:Gao",
-    "en:Sankore Madrasah"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "El Imperio de Ghana", "en": "The Ghana Empire" },
-      "year": 900,
-      "card": { "es": "Sahel occidental", "en": "Western Sahel" },
-      "camera": { "center": [-8, 15.6667], "zoom": 5, "duration": 4200 },
-      "zones": [
-        { "ids": ["466", "478"], "color": "#f59e0b", "label": { "es": "Imperios del Sahel", "en": "Sahel empires" } }
-      ],
-      "markers": [
-        { "label": { "es": "Imperio de Ghana", "en": "Ghana Empire" }, "place": "en:Ghana Empire", "kind": "star" }
-      ],
-      "text": {
-        "es": "Al sur del Sahara, entre las actuales Mauritania y Malí, prosperó el antiguo Imperio de Ghana, mencionado ya en escritos árabes del año 830 y en pie hasta 1240.",
-        "en": "South of the Sahara, across modern Mauritania and western Mali, flourished the Ghana Empire, noted in Arabic records by 830 and lasting until around 1240."
-      },
-      "photo": "Ghana_empire_map.png"
-    },
-    {
-      "title": { "es": "El Imperio de Malí y Mansa Musa", "en": "The Mali Empire and Mansa Musa" },
-      "year": 1320,
-      "card": { "es": "1235–1610", "en": "1235–1610" },
-      "camera": { "center": [-4.5, 14.5], "zoom": 4.8, "duration": 4200 },
-      "arrows": [
-        { "path": [[-8, 12], [-4.55, 13.9], [-3.01, 16.77]], "color": "#fbbf24", "icon": "🐪", "ms": 3400 }
-      ],
-      "markers": [
-        { "label": { "es": "Djenné", "en": "Djenné" }, "place": "en:Djenné", "kind": "city" },
-        { "label": { "es": "Tombuctú", "en": "Timbuktu" }, "place": "en:Timbuktu", "kind": "star" }
-      ],
-      "text": {
-        "es": "Sundiata Keita fundó el Imperio de Malí hacia 1235 junto al río Níger. Bajo Mansa Musa (1280–1337) alcanzó su máxima extensión y fama por una riqueza que asombró a los cronistas de su tiempo.",
-        "en": "Sundiata Keita founded the Mali Empire around 1235 along the upper Niger. Under Mansa Musa (c. 1280–1337) it reached its peak power and prestige, famed across the world for immense wealth."
-      },
-      "photo": "Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg"
-    },
-    {
-      "title": { "es": "Tombuctú y el saber", "en": "Timbuktu and learning" },
-      "year": 1400,
-      "clear": true,
-      "camera": { "center": [-3.0056, 16.7759], "zoom": 6.4, "pitch": 40, "duration": 4000 },
-      "markers": [
-        { "label": { "es": "Sankoré (Tombuctú)", "en": "Sankoré (Timbuktu)" }, "place": "en:Sankore Madrasah", "kind": "star" }
-      ],
-      "text": {
-        "es": "A 20 kilómetros del río Níger, Tombuctú y la madrasa de Sankoré se convirtieron en grandes centros de estudio, comercio y arquitectura de barro junto a Djenné bajo los imperios de Malí y Songhai.",
-        "en": "Located 20 kilometres north of the Niger River, Timbuktu and the Sankoré Madrasa grew into renowned centres of medieval learning and scholarship alongside Djenné under both Mali and Songhai."
-      },
-      "ask": {
-        "q": { "es": "¿Qué soberano del Imperio de Malí pasó a la historia por su legendaria riqueza?", "en": "Which ruler of the Mali Empire became famous across the world for his immense wealth?" },
-        "options": [
-          { "es": "Mansa Musa", "en": "Mansa Musa" },
-          { "es": "Carlomagno", "en": "Charlemagne" },
-          { "es": "Jayavarman", "en": "Jayavarman" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "Mansa Musa, noveno gobernante de Malí, retratado incluso en el Atlas Catalán.",
-          "en": "Mansa Musa, ninth Mansa of Mali, whose reign marked the zenith of Mali's prestige."
-        }
-      },
-      "photo": "2007_Sankore_Mosque_Timbuktu_02.jpg"
-    },
-    {
-      "title": { "es": "El Imperio songhai", "en": "The Songhai Empire" },
-      "year": 1500,
-      "card": { "es": "Siglos XV y XVI", "en": "15th and 16th centuries" },
-      "camera": { "center": [-0.05, 16.2667], "zoom": 5.4, "duration": 4000 },
-      "arrows": [
-        { "path": [[-0.05, 16.26], [-3.01, 16.77], [-4.55, 13.9]], "color": "#f97316", "icon": "⚔️", "ms": 3400 }
-      ],
-      "markers": [
-        { "label": { "es": "Gao", "en": "Gao" }, "place": "en:Gao", "kind": "star" }
-      ],
-      "text": {
-        "es": "En los siglos XV y XVI, Sonni Ali impulsó desde Gao el Imperio songhai, uno de los mayores imperios de África, controlando el comercio transahariano a lo largo del río Níger.",
-        "en": "In the 15th and 16th centuries, Sonni Ali established Gao as capital of the Songhai Empire, one of the largest African empires in history, dominating trans-Saharan trade along the Niger."
-      },
-      "ask": {
-        "q": { "es": "¿Qué ciudad fue el gran centro medieval de estudio del Sahel con la mezquita de Sankoré?", "en": "Which Sahel city was a renowned medieval centre of learning with the Sankoré mosque?" },
-        "options": [
-          { "es": "Tombuctú", "en": "Timbuktu" },
-          { "es": "Aquisgrán", "en": "Aachen" },
-          { "es": "Kioto", "en": "Kyoto" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "Tombuctú, en la actual Malí, célebre por sus centros de estudio.",
-          "en": "Timbuktu in modern Mali, famous for its medieval schools and mosques."
-        }
-      },
-      "photo": "Tombeau_dAskia_in_Gao_by_David_Sessoms.jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "Ghana, Malí y Songhai se sucedieron como grandes potencias de África occidental.",
-      "Mansa Musa llevó a Malí a su apogeo y Tombuctú brilló como centro del saber.",
-      "Gao fue la capital del extenso Imperio songhai en los siglos XV y XVI."
+ "id": "28-mali",
+ "title": {
+  "es": "Ghana, Malí y Songhai: el oro de África",
+  "en": "Ghana, Mali and Songhai: the gold of Africa"
+ },
+ "era": {
+  "year": [
+   830,
+   1591
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Ghana": "Ghana",
+  "Wagadu": "Wagadu",
+  "Mauritania": "Mauritania",
+  "Malí": "Mali",
+  "Imperio de Malí": "Mali Empire",
+  "Koumbi Saleh": "Koumbi Saleh",
+  "Sáhara": "Sahara",
+  "País del Oro": "Land of Gold",
+  "Al-Juarismi": "Al-Khwarizmi",
+  "Sundiata Keita": "Sundiata Keita",
+  "Sundiata": "Sundiata",
+  "León de Malí": "Lion of Mali",
+  "Kirina": "Kirina",
+  "Soumaoro": "Soumaoro",
+  "Mansa Musa": "Mansa Musa",
+  "Musa": "Musa",
+  "La Meca": "Mecca",
+  "El Cairo": "Cairo",
+  "Egipto": "Egypt",
+  "Tombuctú": "Timbuktu",
+  "Gao": "Gao",
+  "Djinguereber": "Djinguereber",
+  "Djenné": "Djenné",
+  "Atlas catalán": "Catalan Atlas",
+  "Cresques Abraham": "Cresques Abraham",
+  "Mallorca": "Majorcan",
+  "Songhai": "Songhai",
+  "Sonni Ali": "Sonni Ali",
+  "Askia": "Askia",
+  "Tondibi": "Tondibi",
+  "Marruecos": "Morocco",
+  "Níger": "Niger",
+  "UNESCO": "UNESCO",
+  "Bambuk": "Bambuk",
+  "Bure": "Bure",
+  "Mediterráneo": "Mediterranean",
+  "Europa": "Europe",
+  "Sankore": "Sankore",
+  "África occidental": "West Africa",
+  "Kwame Nkrumah": "Kwame Nkrumah",
+  "Costa de Oro": "Gold Coast"
+ },
+ "sources": [
+  "es:Imperio de Malí",
+  "en:Ghana Empire",
+  "en:Mali Empire",
+  "en:Mansa Musa",
+  "en:Sundiata Keita",
+  "en:Timbuktu",
+  "en:Djinguereber Mosque",
+  "en:Great Mosque of Djenné",
+  "en:Songhai Empire",
+  "en:Catalan Atlas"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "El País del Oro",
+    "en": "The Land of Gold"
+   },
+   "year": 833,
+   "camera": {
+    "center": [
+     -7,
+     16
     ],
-    "en": [
-      "Ghana, Mali and Songhai succeeded one another as great West African empires.",
-      "Mansa Musa brought Mali to its peak while Timbuktu flourished as a centre of learning.",
-      "Gao was the capital of the vast Songhai Empire in the 15th and 16th centuries."
-    ]
+    "zoom": 4.6,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Imperio de Ghana",
+      "en": "Ghana Empire"
+     },
+     "place": "en:Ghana Empire",
+     "kind": "city"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       -8.0,
+       15.7
+      ],
+      [
+       -8.5,
+       20.0
+      ],
+      [
+       -7.5,
+       26.0
+      ],
+      [
+       -6.0,
+       31.0
+      ],
+      [
+       -5.0,
+       34.0
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐫",
+     "ms": 5000
+    },
+    {
+     "path": [
+      [
+       -6.0,
+       31.0
+      ],
+      [
+       -7.0,
+       24.0
+      ],
+      [
+       -8.0,
+       15.9
+      ]
+     ],
+     "color": "#e5e7eb",
+     "icon": "🧂",
+     "delay": 2500,
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "En el Sahel, entre la actual Mauritania y Malí, estaba el Imperio de Ghana. Ganaba fortunas controlando el oro que viajaba al norte y la sal que bajaba al sur, en caravanas de camellos que cruzaban el Sáhara. Un autor árabe lo llamó el «País del Oro».",
+    "en": "In the Sahel, in today's Mauritania and western Mali, lay the Ghana Empire. It made its profits from a monopoly on gold heading north and salt heading south, carried by camel caravans across the Sahara. An Arab writer called it the “Land of Gold”."
+   },
+   "ask": {
+    "q": {
+     "es": "Una curiosidad: el país africano de Ghana tomó su nombre de este imperio. ¿Cuándo?",
+     "en": "A curiosity: the African country of Ghana took its name from this empire. When?"
+    },
+    "options": [
+     {
+      "es": "Al independizarse en 1957",
+      "en": "At independence in 1957"
+     },
+     {
+      "es": "En el año 1000",
+      "en": "In the year 1000"
+     },
+     {
+      "es": "Nunca, es casualidad",
+      "en": "Never, it's a coincidence"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "En 1957, la Costa de Oro, con Kwame Nkrumah al frente, se llamó Ghana al independizarse.",
+     "en": "In 1957, the Gold Coast, under Kwame Nkrumah, named itself Ghana upon independence."
+    }
+   },
+   "photo": "Ghana_empire_map.png"
+  },
+  {
+   "title": {
+    "es": "El León de Malí",
+    "en": "The Lion of Mali"
+   },
+   "year": 1235,
+   "camera": {
+    "center": [
+     -6,
+     13
+    ],
+    "zoom": 4.6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Hacia el 1235, Sundiata Keita, el «León de Malí», venció al rey Soumaoro en la batalla de Kirina y fundó el Imperio de Malí. Su vida se cuenta en la epopeya de Sundiata. En su apogeo, Malí fue el mayor imperio de África occidental.",
+    "en": "Around 1235, Sundiata Keita, the “Lion of Mali”, defeated King Soumaoro at the Battle of Kirina and founded the Mali Empire. His life is told in the Epic of Sundiata. At its peak, Mali was the largest empire in West Africa."
+   },
+   "photo": "Map_of_the_Mali_Empire.png"
+  },
+  {
+   "title": {
+    "es": "El viaje de Mansa Musa",
+    "en": "Mansa Musa's journey"
+   },
+   "year": 1324,
+   "camera": {
+    "center": [
+     15,
+     22
+    ],
+    "zoom": 2.8,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -8.0,
+       12.6
+      ],
+      [
+       -3.0,
+       16.8
+      ],
+      [
+       0.0,
+       16.3
+      ],
+      [
+       8.0,
+       18.0
+      ],
+      [
+       15.0,
+       22.0
+      ],
+      [
+       25.0,
+       26.0
+      ],
+      [
+       31.2,
+       30.0
+      ],
+      [
+       33.5,
+       28.0
+      ],
+      [
+       39.8,
+       21.4
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐫",
+     "ms": 7000
+    }
+   ],
+   "text": {
+    "es": "En 1324, Mansa Musa peregrinó a La Meca con un enorme séquito y muchísimo oro. Al pasar por El Cairo hizo regalos tan espléndidos que, según se cuenta, cambió el valor del oro en Egipto. Se calcula que dos tercios del oro del Mediterráneo medieval venía de África occidental.",
+    "en": "In 1324, Mansa Musa went on Hajj to Mecca with an enormous entourage and a vast supply of gold. In Cairo, his lavish gift-giving is said to have noticeably affected the value of gold in Egypt. It is estimated that two thirds of the gold circulating in the medieval Mediterranean came from West Africa."
+   },
+   "photo": "Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg"
+  },
+  {
+   "title": {
+    "es": "Tombuctú, ciudad del saber",
+    "en": "Timbuktu, city of learning"
+   },
+   "year": 1327,
+   "camera": {
+    "center": [
+     -3.0094,
+     16.7758
+    ],
+    "zoom": 8.8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Mezquita de Djinguereber",
+      "en": "Djinguereber Mosque"
+     },
+     "place": "en:Djinguereber Mosque",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Musa incorporó Gao y Tombuctú a su imperio y trajo sabios y artistas, como el poeta andalusí Abu Ishaq al-Sahili. Tombuctú se convirtió en un centro del saber islámico. En 1327 se construyó la mezquita de Djinguereber.",
+    "en": "Musa incorporated the cities of Gao and Timbuktu into his empire and brought scholars and artists, such as the Andalusian poet Abu Ishaq al-Sahili. He helped establish Timbuktu as a center of Islamic learning. In 1327 the Djinguereber Mosque was built."
+   },
+   "photo": "Djingareiber_cour.jpg"
+  },
+  {
+   "title": {
+    "es": "El rey del Atlas catalán",
+    "en": "The king of the Catalan Atlas"
+   },
+   "year": 1375,
+   "camera": {
+    "center": [
+     -3.0,
+     22.0
+    ],
+    "zoom": 3.4,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       2.65,
+       39.57
+      ],
+      [
+       0.0,
+       34.0
+      ],
+      [
+       -3.0,
+       25.0
+      ],
+      [
+       -3.0,
+       16.8
+      ]
+     ],
+     "color": "#fb923c",
+     "icon": "🗺️",
+     "ms": 4500,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "Hacia 1375, en Mallorca, el cartógrafo judío Cresques Abraham dibujó el Atlas catalán, el mapa más importante de la Edad Media. En él aparece Mansa Musa, con este texto: «este rey es el más rico y noble de todas estas tierras por la abundancia de oro».",
+    "en": "Around 1375, the Jewish cartographer Cresques Abraham, of the Majorcan school, produced the Catalan Atlas, the most important map of the Middle Ages. It shows Mansa Musa, with a caption: “This king is the richest and noblest of all these lands due to the abundance of gold”."
+   },
+   "photo": "Catalan_Atlas_BNF_Sheet_6_Western_Sahara.jpg"
+  },
+  {
+   "title": {
+    "es": "La mezquita de barro",
+    "en": "The mud mosque"
+   },
+   "year": 1400,
+   "camera": {
+    "center": [
+     -4.5556,
+     13.9053
+    ],
+    "zoom": 9.2,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Djenné",
+      "en": "Djenné"
+     },
+     "place": "en:Great Mosque of Djenné",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En Djenné, junto al río Bani, se alza la Gran Mezquita, el mayor edificio de adobe del mundo. La primera mezquita se construyó hacia el siglo XIII; la actual es de 1907. En 1988 entró en la lista del patrimonio mundial de la UNESCO.",
+    "en": "In Djenné, on the flood plain of the Bani River, stands the Great Mosque, the largest adobe brick building in the world. The first mosque on the site was built around the 13th century; the current structure dates from 1907. It became a UNESCO World Heritage Site in 1988."
+   },
+   "ask": {
+    "q": {
+     "es": "¿De qué está hecha la Gran Mezquita de Djenné?",
+     "en": "What is the Great Mosque of Djenné made of?"
+    },
+    "options": [
+     {
+      "es": "De adobe, ladrillos de barro",
+      "en": "Adobe, mud bricks"
+     },
+     {
+      "es": "De mármol",
+      "en": "Marble"
+     },
+     {
+      "es": "De madera",
+      "en": "Wood"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Es el mayor edificio de adobe del mundo.",
+     "en": "It is the largest adobe brick building in the world."
+    }
+   },
+   "photo": "Djenne_great_mud_mosque.jpg"
+  },
+  {
+   "title": {
+    "es": "Songhai",
+    "en": "Songhai"
+   },
+   "year": 1591,
+   "camera": {
+    "center": [
+     0,
+     16.3
+    ],
+    "zoom": 4.6,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -5.0,
+       31.0
+      ],
+      [
+       -4.0,
+       25.0
+      ],
+      [
+       -1.5,
+       18.0
+      ],
+      [
+       0.0,
+       16.3
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "Malí se debilitó y Songhai, con capital en Gao, ocupó su lugar. Con Sonni Ali y Askia el Grande fue uno de los mayores imperios de la historia de África. Pero en 1591 un ejército de Marruecos lo derrotó en la batalla de Tondibi y el imperio se derrumbó.",
+    "en": "Mali weakened and Songhai, with its capital at Gao, took its place. Under Sonni Ali and Askia the Great it became one of the largest African empires in history. But in 1591 it was defeated by a Moroccan army at the Battle of Tondibi and the empire collapsed."
+   },
+   "photo": "Map_of_the_Songhay_Empire.png"
   }
+ ],
+ "summary": {
+  "es": [
+   "Ghana controlaba el comercio de oro y sal por el Sáhara.",
+   "Sundiata Keita fundó el Imperio de Malí hacia el 1235.",
+   "Mansa Musa peregrinó a La Meca en 1324 con muchísimo oro.",
+   "Tombuctú fue un gran centro del saber islámico.",
+   "El Atlas catalán retrata a Mansa Musa como el rey más rico.",
+   "La Gran Mezquita de Djenné es el mayor edificio de adobe.",
+   "Songhai cayó ante Marruecos en 1591."
+  ],
+  "en": [
+   "Ghana controlled the gold and salt trade across the Sahara.",
+   "Sundiata Keita founded the Mali Empire around 1235.",
+   "Mansa Musa went to Mecca in 1324 with vast gold.",
+   "Timbuktu was a great center of Islamic learning.",
+   "The Catalan Atlas shows Mansa Musa as the richest king.",
+   "The Great Mosque of Djenné is the largest adobe building.",
+   "Songhai fell to Morocco in 1591."
+  ]
+ }
 }

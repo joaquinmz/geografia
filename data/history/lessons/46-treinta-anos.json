@@ -1,115 +1,466 @@
 {
-  "id": "46-treinta-anos",
-  "title": {
-    "es": "La guerra de los Treinta Años",
-    "en": "The Thirty Years' War"
-  },
-  "era": {
-    "year": [1618, 1648]
-  },
-  "style": "night",
-  "aliases": {
-    "Europa": "Europe",
-    "Central": "Central",
-    "Praga": "Prague",
-    "Bohemia": "Bohemia",
-    "Alemania": "Germany",
-    "Suecia": "Sweden",
-    "Gustavo": "Gustavus",
-    "Adolfo": "Adolphus",
-    "Westfalia": "Westphalia",
-    "Münster": "Münster",
-    "Osnabrück": "Osnabrück",
-    "España": "Spain",
-    "Paz": "Peace"
-  },
-  "sources": [
-    "es:Guerra de los Treinta Años",
-    "es:Paz de Westfalia",
-    "en:Thirty Years' War",
-    "en:Defenestrations of Prague",
-    "en:Prague",
-    "en:Gustavus Adolphus",
-    "en:Peace of Westphalia",
-    "en:Münster",
-    "en:Osnabrück"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "La chispa en Praga", "en": "The spark in Prague" },
-      "year": 1618,
-      "card": { "es": "1618–1648", "en": "1618–1648" },
-      "camera": { "center": [14.4214, 50.0875], "zoom": 5.6, "duration": 4200 },
-      "zones": [
-        { "ids": ["276", "203"], "color": "#ef4444", "label": { "es": "Europa central en guerra", "en": "Central Europe at war" } }
-      ],
-      "markers": [
-        { "label": { "es": "Praga", "en": "Prague" }, "place": "en:Prague", "kind": "battle" }
-      ],
-      "text": {
-        "es": "Entre 1618 y 1648 la guerra de los Treinta Años devastó Europa central. Tras las tensiones religiosas y políticas estalladas en Praga, intervinieron casi todas las grandes potencias europeas.",
-        "en": "From 1618 to 1648 the Thirty Years' War devastated Central Europe. Sparked by crisis in Prague, it drew in most major European powers in one of the most destructive conflicts in European history."
-      },
-      "photo": "Prager_Fenstersturz_Wahrhafftige_Zeitung_aus_Prag.JPG"
-    },
-    {
-      "title": { "es": "Suecia y una Europa arrasada", "en": "Sweden and a devastated continent" },
-      "year": 1632,
-      "camera": { "center": [11.5, 52], "zoom": 4.5, "duration": 4000 },
-      "arrows": [
-        { "path": [[18, 59.3], [13.4, 54], [11.6, 51.3]], "color": "#38bdf8", "icon": "⚔️", "ms": 3400 }
-      ],
-      "text": {
-        "es": "El rey Gustavo Adolfo de Suecia (1611–1632) convirtió a su país en gran potencia militar en la contienda. Entre combates, hambre y epidemias murieron entre 4,5 y 8 millones de personas, perdiendo zonas de Alemania más del 50 por ciento de su población.",
-        "en": "King Gustavus Adolphus of Sweden (1611–1632) made Sweden a primary military power in the war. Battle, famine and disease killed an estimated 4.5 to 8 million people, with parts of Germany losing over 50 percent of their population."
-      },
-      "stat": {
-        "value": 50,
-        "unit": { "es": "%", "en": "%" },
-        "label": { "es": "caída de población en las regiones alemanas más castigadas", "en": "population decline in the hardest-hit parts of Germany" }
-      },
-      "photo": "Attributed_to_Jacob_Hoefnagel_-_Gustavus_Adolphus,_King_of_Sweden_1611-1632_-_Google_Art_Project.jpg"
-    },
-    {
-      "title": { "es": "La Paz de Westfalia", "en": "The Peace of Westphalia" },
-      "year": 1648,
-      "card": { "es": "24 de octubre de 1648", "en": "24 October 1648" },
-      "clear": true,
-      "camera": { "center": [7.8, 52.1], "zoom": 6.4, "duration": 4000 },
-      "markers": [
-        { "label": { "es": "Münster", "en": "Münster" }, "place": "en:Münster", "kind": "star" },
-        { "label": { "es": "Osnabrück", "en": "Osnabrück" }, "place": "en:Osnabrück", "kind": "star" }
-      ],
-      "text": {
-        "es": "El 24 de octubre de 1648 se firmaron en Münster y Osnabrück los tratados de la Paz de Westfalia. Pusieron fin a la guerra de los Treinta Años y a la guerra de los Ochenta Años entre España y los Países Bajos.",
-        "en": "On 24 October 1648, two treaties signed in Münster and Osnabrück formed the Peace of Westphalia, ending the Thirty Years' War and bringing peace to the Holy Roman Empire."
-      },
-      "ask": {
-        "q": { "es": "¿Qué tratados firmados en 1648 en Münster y Osnabrück pusieron fin a la guerra de los Treinta Años?", "en": "Which 1648 treaties signed in Münster and Osnabrück ended the Thirty Years' War?" },
-        "options": [
-          { "es": "La Paz de Westfalia", "en": "The Peace of Westphalia" },
-          { "es": "La Paz de Praga", "en": "The Peace of Prague" },
-          { "es": "El Tratado de Suecia", "en": "The Treaty of Sweden" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "La Paz de Westfalia, firmada en octubre de 1648 en Münster y Osnabrück.",
-          "en": "The Peace of Westphalia, signed in October 1648 in Münster and Osnabrück."
-        }
-      },
-      "photo": "Westfaelischer_Friede_in_Muenster_(Gerard_Terborch_1648).jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "La guerra de los Treinta Años (1618–1648) asoló Europa central.",
-      "Causó entre 4,5 y 8 millones de muertes por batallas, hambre y enfermedades.",
-      "La Paz de Westfalia (1648) cerró el conflicto en Münster y Osnabrück."
+ "id": "46-treinta-anos",
+ "title": {
+  "es": "La guerra de los Treinta Años",
+  "en": "The Thirty Years' War"
+ },
+ "era": {
+  "year": [
+   1618,
+   1648
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "guerra de los Treinta Años": "Thirty Years' War",
+  "Treinta Años": "Thirty Years",
+  "Praga": "Prague",
+  "Bohemia": "Bohemia",
+  "Fernando II": "Ferdinand II",
+  "Fernando III": "Ferdinand III",
+  "Federico V": "Frederick V",
+  "Palatinado": "Palatinate",
+  "Hradčany": "Hradčany",
+  "Montaña Blanca": "White Mountain",
+  "Silesia": "Silesia",
+  "Sacro Imperio": "Holy Roman Empire",
+  "Gustavo Adolfo": "Gustavus Adolphus",
+  "Suecia": "Sweden",
+  "Estocolmo": "Stockholm",
+  "Pomerania": "Pomerania",
+  "Breitenfeld": "Breitenfeld",
+  "Leipzig": "Leipzig",
+  "Tilly": "Tilly",
+  "Lützen": "Lützen",
+  "Wallenstein": "Wallenstein",
+  "Francia": "France",
+  "España": "Spain",
+  "Habsburgo": "Habsburg",
+  "Rocroi": "Rocroi",
+  "Enghien": "Enghien",
+  "Gran Condé": "Great Condé",
+  "tercios": "tercios",
+  "Westfalia": "Westphalia",
+  "Paz de Westfalia": "Peace of Westphalia",
+  "Münster": "Münster",
+  "Osnabrück": "Osnabrück",
+  "Alemania": "Germany",
+  "Europa": "Europe",
+  "Europa central": "Central Europe",
+  "Báltico": "Baltic"
+ },
+ "sources": [
+  "es:Guerra de los Treinta Años",
+  "en:Thirty Years' War",
+  "en:Defenestrations of Prague",
+  "en:Battle of White Mountain",
+  "en:Gustavus Adolphus",
+  "en:Battle of Breitenfeld (1631)",
+  "en:Battle of Lützen (1632)",
+  "en:Battle of Rocroi",
+  "en:Peace of Westphalia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Por la ventana",
+    "en": "Out of the window"
+   },
+   "year": 1618,
+   "card": {
+    "es": "23 de mayo de 1618",
+    "en": "23 May 1618"
+   },
+   "camera": {
+    "center": [
+     14.42,
+     50.09
     ],
-    "en": [
-      "The Thirty Years' War (1618–1648) devastated Central Europe.",
-      "Battle, famine and disease killed between 4.5 and 8 million people.",
-      "The Peace of Westphalia (1648) ended the war in Münster and Osnabrück."
-    ]
+    "zoom": 10,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "highlight": [
+    "203"
+   ],
+   "text": {
+    "es": "El 23 de mayo de 1618, nobles protestantes de Bohemia arrojaron por una ventana del castillo de Praga a dos gobernadores católicos del emperador y a su secretario. Cayeron 21 metros y sobrevivieron. Aquella «defenestración» encendió una guerra que duraría treinta años.",
+    "en": "On 23 May 1618, Protestant nobles of Bohemia threw two Catholic royal governors and their secretary out of a window of Prague Castle. They survived the 21-metre fall. That “defenestration” sparked a war that would last thirty years."
+   },
+   "stat": {
+    "value": 21,
+    "unit": {
+     "es": "metros",
+     "en": "metres"
+    },
+    "label": {
+     "es": "de caída, y sobrevivieron",
+     "en": "fall, and they survived"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cómo dijeron después los protestantes que se salvaron los defenestrados?",
+     "en": "How did Protestants later claim the defenestrated men survived?"
+    },
+    "options": [
+     {
+      "es": "Cayendo sobre un montón de estiércol",
+      "en": "Falling onto a dung heap"
+     },
+     {
+      "es": "Agarrándose a una cornisa",
+      "en": "Grabbing a ledge"
+     },
+     {
+      "es": "Cayendo a un río",
+      "en": "Falling into a river"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Panfletistas protestantes dijeron que cayeron sobre estiércol, pero es una historia que nadie contó en su época y probablemente falsa.",
+     "en": "Later Protestant pamphleteers said they fell onto a dung heap, a story unknown to contemporaries and probably untrue."
+    }
+   },
+   "photo": "Prager_Fenstersturz_Wahrhafftige_Zeitung_aus_Prag.JPG"
+  },
+  {
+   "title": {
+    "es": "La Montaña Blanca",
+    "en": "White Mountain"
+   },
+   "year": 1620,
+   "card": {
+    "es": "8 de noviembre de 1620",
+    "en": "8 November 1620"
+   },
+   "camera": {
+    "center": [
+     14.32,
+     50.08
+    ],
+    "zoom": 9,
+    "pitch": 40,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       16.37,
+       48.21
+      ],
+      [
+       15.5,
+       49.2
+      ],
+      [
+       14.42,
+       50.09
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "⚔️",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       14.42,
+       50.09
+      ],
+      [
+       15.6,
+       50.6
+      ],
+      [
+       17.0,
+       51.1
+      ]
+     ],
+     "color": "#c084fc",
+     "icon": "🏃",
+     "delay": 3500,
+     "ms": 2500,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "Los rebeldes nombraron rey de Bohemia al protestante Federico V del Palatinado en lugar del católico Fernando II. Pero el 8 de noviembre de 1620, junto a Praga, el ejército de Federico fue derrotado en la Montaña Blanca. Federico huyó a Silesia.",
+    "en": "The rebels replaced the Catholic Ferdinand II as king of Bohemia with the Protestant Frederick V of the Palatinate. But on 8 November 1620, outside Prague, Frederick's army was defeated at White Mountain. Frederick fled into Silesia."
+   },
+   "photo": "The_Battle_of_White_Mountain_(by_Peter_Snayers).jpg"
+  },
+  {
+   "title": {
+    "es": "El rey de Suecia",
+    "en": "The king of Sweden"
+   },
+   "year": 1630,
+   "camera": {
+    "center": [
+     15.5,
+     55.5
+    ],
+    "zoom": 4.8,
+    "duration": 4500
+   },
+   "highlight": [
+    "752"
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       18.07,
+       59.33
+      ],
+      [
+       17.0,
+       56.5
+      ],
+      [
+       14.5,
+       54.8
+      ],
+      [
+       13.78,
+       54.14
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⛵",
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "En junio de 1630, el rey Gustavo Adolfo de Suecia desembarcó en Pomerania para apoyar a los protestantes. Lo llaman el «padre de la guerra moderna». Con él, Suecia pasó de ser una potencia del Báltico a una de las grandes potencias de Europa.",
+    "en": "In June 1630, King Gustavus Adolphus of Sweden launched an invasion of northern Germany and Pomerania, marking the Swedish intervention in the war. He is known as the “father of modern warfare”. He turned Sweden from a Baltic Sea regional power into one of the great powers of Europe."
+   },
+   "photo": "Attributed_to_Jacob_Hoefnagel_-_Gustavus_Adolphus,_King_of_Sweden_1611-1632_-_Google_Art_Project.jpg"
+  },
+  {
+   "title": {
+    "es": "Breitenfeld",
+    "en": "Breitenfeld"
+   },
+   "year": 1631,
+   "card": {
+    "es": "17 de septiembre de 1631",
+    "en": "17 September 1631"
+   },
+   "camera": {
+    "center": [
+     12.3778,
+     51.4178
+    ],
+    "zoom": 9.5,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Breitenfeld",
+      "en": "Breitenfeld"
+     },
+     "place": "en:Battle of Breitenfeld (1631)",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El 17 de septiembre de 1631, junto a Leipzig, suecos y sajones se enfrentaron al ejército imperial de Tilly. Los sajones huyeron al principio, pero Gustavo Adolfo contraatacó una y otra vez y obligó a Tilly a retirarse con grandes pérdidas.",
+    "en": "On 17 September 1631, outside Leipzig, a Swedish-Saxon force faced the Imperial troops of Tilly. The Saxon troops were routed at the start, but Gustavus launched a series of counterattacks, forcing Tilly to retreat with substantial losses."
+   },
+   "photo": "29a_Gustave_Adolphe_à_la_bataille_de_Breitenfeld,_1632.jpg"
+  },
+  {
+   "title": {
+    "es": "Muerte en Lützen",
+    "en": "Death at Lützen"
+   },
+   "year": 1632,
+   "card": {
+    "es": "16 de noviembre de 1632",
+    "en": "16 November 1632"
+   },
+   "camera": {
+    "center": [
+     12.14,
+     51.26
+    ],
+    "zoom": 9.5,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 16 de noviembre de 1632, en Lützen, los suecos vencieron por poco al ejército de Wallenstein. Pero Gustavo Adolfo murió en la batalla, atacado por la caballería imperial. Suecia había perdido a su rey.",
+    "en": "On 16 November 1632, at Lützen, the Swedes narrowly defeated an Imperial force under Albrecht von Wallenstein. But Gustavus was killed in the battle, attacked by Imperial cavalry. Sweden had lost its king."
+   },
+   "photo": "Death_of_King_Gustav_II_Adolf_of_Sweden_at_the_Battle_of_Lützen_(Carl_Wahlbom)_-_Nationalmuseum_-_18031.tif"
+  },
+  {
+   "title": {
+    "es": "Francia entra en guerra",
+    "en": "France joins the war"
+   },
+   "year": 1643,
+   "card": {
+    "es": "19 de mayo de 1643",
+    "en": "19 May 1643"
+   },
+   "camera": {
+    "center": [
+     4.5278,
+     49.9194
+    ],
+    "zoom": 8.5,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Rocroi",
+      "en": "Rocroi"
+     },
+     "place": "en:Battle of Rocroi",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       2.35,
+       48.86
+      ],
+      [
+       3.6,
+       49.4
+      ],
+      [
+       4.53,
+       49.92
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⚔️",
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "Francia, aliada de Suecia, entró en guerra contra los Habsburgo de Austria y España. El 19 de mayo de 1643, en Rocroi, el duque de Enghien, de 21 años, venció a los tercios españoles. Se suele ver como el fin de la grandeza militar de España y el comienzo del dominio francés.",
+    "en": "France entered the war in alliance with Sweden against their Habsburg rivals, the Emperor and Spain. On 19 May 1643, at Rocroi, the 21-year-old Duke of Enghien shattered the myth of the Spanish tercios. It is often considered to mark the end of Spanish military greatness and the beginning of French hegemony."
+   },
+   "photo": "La_Bataille_de_Rocroi.jpg"
+  },
+  {
+   "title": {
+    "es": "Una tierra arrasada",
+    "en": "A land laid waste"
+   },
+   "year": 1645,
+   "camera": {
+    "center": [
+     11.0,
+     50.5
+    ],
+    "zoom": 4.8,
+    "duration": 4500
+   },
+   "highlight": [
+    "276"
+   ],
+   "text": {
+    "es": "Fue una de las guerras más destructivas de la historia de Europa. Entre 4,5 y 8 millones de soldados y civiles murieron por las batallas, el hambre o las enfermedades. Algunas partes de Alemania perdieron más de la mitad de su población.",
+    "en": "It was one of the most destructive conflicts in European history. An estimated 4.5 to 8 million soldiers and civilians died from the effects of battle, famine, or disease, with parts of Germany reporting population declines of more than 50%."
+   },
+   "stat": {
+    "value": 8,
+    "unit": {
+     "es": "millones",
+     "en": "million"
+    },
+    "label": {
+     "es": "de muertos, en la estimación más alta",
+     "en": "dead, at the highest estimate"
+    }
+   },
+   "photo": "Carl_Friedrich_Lessing_-_The_Siege_(Defense_of_a_Church_Courtyard_During_the_Thirty_Years’_War)_-_Google_Art_Project.jpg"
+  },
+  {
+   "title": {
+    "es": "La Paz de Westfalia",
+    "en": "The Peace of Westphalia"
+   },
+   "year": 1648,
+   "card": {
+    "es": "Octubre de 1648",
+    "en": "October 1648"
+   },
+   "camera": {
+    "center": [
+     7.85,
+     52.1
+    ],
+    "zoom": 8.5,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       7.63,
+       51.96
+      ],
+      [
+       8.05,
+       52.28
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "🕊️",
+     "ms": 2500
+    }
+   ],
+   "text": {
+    "es": "En octubre de 1648 se firmaron dos tratados en las ciudades de Münster y Osnabrück, en Westfalia, con 109 delegaciones. Acabaron con la guerra. Muchos ven en ellos el origen de la idea moderna de Estados soberanos.",
+    "en": "In October 1648 two peace treaties were signed in the Westphalian cities of Osnabrück and Münster, with 109 delegations. They ended the Thirty Years' War. Many see in them the origin of modern international relations, known as Westphalian sovereignty."
+   },
+   "stat": {
+    "value": 109,
+    "unit": {
+     "es": "delegaciones",
+     "en": "delegations"
+    },
+    "label": {
+     "es": "en la paz",
+     "en": "at the peace talks"
+    }
+   },
+   "photo": "Münster,_Historisches_Rathaus_--_2014_--_6855.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "La defenestración de Praga de 1618 encendió la guerra.",
+   "En la Montaña Blanca, en 1620, los católicos vencieron.",
+   "Gustavo Adolfo de Suecia entró en la guerra en 1630.",
+   "Ganó en Breitenfeld y murió en Lützen.",
+   "En Rocroi, en 1643, Francia venció a los tercios.",
+   "Murieron entre 4,5 y 8 millones de personas.",
+   "La Paz de Westfalia terminó la guerra en 1648."
+  ],
+  "en": [
+   "The Defenestration of Prague in 1618 sparked the war.",
+   "At White Mountain, in 1620, the Catholics won.",
+   "Gustavus Adolphus of Sweden joined the war in 1630.",
+   "He won at Breitenfeld and died at Lützen.",
+   "At Rocroi, in 1643, France beat the tercios.",
+   "Between 4.5 and 8 million people died.",
+   "The Peace of Westphalia ended the war in 1648."
+  ]
+ }
 }

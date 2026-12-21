@@ -1,135 +1,517 @@
 {
-  "id": "39-reforma",
-  "title": {
-    "es": "La Reforma protestante",
-    "en": "The Protestant Reformation"
-  },
-  "era": {
-    "year": [1517, 1648]
-  },
-  "style": "parchment",
-  "aliases": {
-    "Martín": "Martin",
-    "Lutero": "Luther",
-    "Wittenberg": "Wittenberg",
-    "Alemania": "Germany",
-    "Europa": "Europe",
-    "Calvino": "Calvin",
-    "Ginebra": "Geneva",
-    "Suiza": "Switzerland",
-    "Trento": "Trent",
-    "Italia": "Italy",
-    "Contrarreforma": "Counter-Reformation",
-    "Iglesia": "Church",
-    "Reforma": "Reformation",
-    "Roma": "Rome",
-    "Tesis": "Theses",
-    "Concilio": "Council"
-  },
-  "sources": [
-    "es:Reforma protestante",
-    "es:Martín Lutero",
-    "es:Contrarreforma",
-    "en:Reformation",
-    "en:Martin Luther",
-    "en:Ninety-five Theses",
-    "en:Wittenberg",
-    "en:John Calvin",
-    "en:Geneva",
-    "en:Council of Trent",
-    "en:Counter-Reformation"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "Las 95 tesis de Wittenberg", "en": "The Ninety-five Theses at Wittenberg" },
-      "year": 1517,
-      "card": { "es": "1517", "en": "1517" },
-      "camera": { "center": [12.6484, 51.8671], "zoom": 5.8, "duration": 4200 },
-      "zones": [
-        { "ids": ["276"], "color": "#38bdf8", "label": { "es": "Inicio en Alemania", "en": "Begins in Germany" } }
-      ],
-      "markers": [
-        { "label": { "es": "Wittenberg", "en": "Wittenberg" }, "place": "en:Wittenberg", "kind": "star" }
-      ],
-      "text": {
-        "es": "En 1517, el teólogo y profesor alemán Martín Lutero redactó en Wittenberg sus 95 tesis criticando las indulgencias. Aquel desafío al papado inició la Reforma protestante y dividió el cristianismo occidental.",
-        "en": "In 1517, the German theologian Martin Luther wrote his Ninety-five Theses in Wittenberg questioning indulgences. That challenge to papal authority launched the Protestant Reformation across Europe."
-      },
-      "stat": {
-        "value": 95,
-        "unit": { "es": "tesis", "en": "theses" },
-        "label": { "es": "escritas por Martín Lutero en 1517", "en": "written by Martin Luther in 1517" }
-      },
-      "photo": "Lucas_Cranach_d.Ä._-_Martin_Luther,_1528_(Veste_Coburg).jpg"
-    },
-    {
-      "title": { "es": "Calvino y Ginebra", "en": "Calvin and Geneva" },
-      "year": 1540,
-      "camera": { "center": [6.1469, 46.2017], "zoom": 5.8, "duration": 4000 },
-      "arrows": [
-        { "path": [[12.64, 51.86], [8.5, 49.5], [6.14, 46.2]], "color": "#38bdf8", "ms": 3400 }
-      ],
-      "markers": [
-        { "label": { "es": "Ginebra", "en": "Geneva" }, "place": "en:Geneva", "kind": "star" }
-      ],
-      "text": {
-        "es": "La Reforma se extendió por el norte y centro de Europa. En Ginebra, el teólogo francés Juan Calvino (1509–1564) desarrolló una nueva rama protestante muy influyente: el calvinismo.",
-        "en": "The Reformation spread across northern and central Europe. In Geneva, the French reformer John Calvin (1509–1564) shaped an influential new Protestant tradition: Calvinism."
-      },
-      "ask": {
-        "q": { "es": "¿En qué ciudad alemana inició Martín Lutero la Reforma en 1517?", "en": "In which German town did Martin Luther launch the Reformation in 1517?" },
-        "options": [
-          { "es": "Wittenberg", "en": "Wittenberg" },
-          { "es": "Ginebra", "en": "Geneva" },
-          { "es": "Roma", "en": "Rome" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "En Wittenberg, donde era profesor de teología moral en la universidad.",
-          "en": "In Wittenberg, where he was professor of moral theology."
-        }
-      },
-      "photo": "Europe_religions_1560.jpg"
-    },
-    {
-      "title": { "es": "El Concilio de Trento y la Contrarreforma", "en": "The Council of Trent and the Counter-Reformation" },
-      "year": 1545,
-      "card": { "es": "1545–1563", "en": "1545–1563" },
-      "clear": true,
-      "camera": { "center": [11.12, 46.07], "zoom": 5.4, "duration": 4000 },
-      "zones": [
-        { "ids": ["380", "724"], "color": "#f59e0b", "label": { "es": "Reforma católica", "en": "Catholic Revival" } }
-      ],
-      "text": {
-        "es": "La Iglesia católica respondió con la Contrarreforma, cuyo eje fue el Concilio de Trento (1545–1563) en el norte de Italia. Allí reorganizó su doctrina y disciplina frente al avance protestante.",
-        "en": "The Catholic Church responded with the Counter-Reformation, centred on the Council of Trent (1545–1563) in northern Italy, which clarified Catholic doctrine and reshaped Church discipline."
-      },
-      "ask": {
-        "q": { "es": "¿Qué gran concilio entre 1545 y 1563 marcó la Contrarreforma católica?", "en": "Which council held between 1545 and 1563 embodied the Catholic Counter-Reformation?" },
-        "options": [
-          { "es": "El Concilio de Trento", "en": "The Council of Trent" },
-          { "es": "El Concilio de Wittenberg", "en": "The Council of Wittenberg" },
-          { "es": "El Concilio de Ginebra", "en": "The Council of Geneva" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "El Concilio de Trento, celebrado entre 1545 y 1563 en el norte de Italia.",
-          "en": "The Council of Trent, held in northern Italy from 1545 to 1563."
-        }
-      },
-      "photo": "Concilio_Trento_Museo_Buonconsiglio.jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "Martín Lutero inició la Reforma protestante en Wittenberg en 1517 con sus 95 tesis.",
-      "Juan Calvino impulsó el calvinismo desde Ginebra.",
-      "La Iglesia católica respondió con el Concilio de Trento (1545–1563) y la Contrarreforma."
+ "id": "39-reforma",
+ "title": {
+  "es": "La Reforma protestante",
+  "en": "The Protestant Reformation"
+ },
+ "era": {
+  "year": [
+   1515,
+   1563
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Reforma": "Reformation",
+  "Reforma protestante": "Protestant Reformation",
+  "protestantes": "Protestants",
+  "Lutero": "Luther",
+  "Martín Lutero": "Martin Luther",
+  "Wittenberg": "Wittenberg",
+  "Todos los Santos": "All Saints",
+  "León X": "Leo X",
+  "San Pedro": "St. Peter",
+  "Roma": "Rome",
+  "Alberto de Brandeburgo": "Albert of Brandenburg",
+  "Tetzel": "Tetzel",
+  "Gutenberg": "Gutenberg",
+  "Leipzig": "Leipzig",
+  "Núremberg": "Nuremberg",
+  "Basilea": "Basel",
+  "Worms": "Worms",
+  "Carlos V": "Charles V",
+  "Wartburg": "Wartburg",
+  "Nuevo Testamento": "New Testament",
+  "Biblia": "Bible",
+  "Espira": "Speyer",
+  "Calvino": "Calvin",
+  "Juan Calvino": "John Calvin",
+  "Ginebra": "Geneva",
+  "Enrique VIII": "Henry VIII",
+  "Catalina de Aragón": "Catherine of Aragon",
+  "Ana Bolena": "Anne Boleyn",
+  "Clemente VII": "Clement VII",
+  "Iglesia de Inglaterra": "Church of England",
+  "Inglaterra": "England",
+  "Trento": "Trent",
+  "Augsburgo": "Augsburg",
+  "Contrarreforma": "Counter-Reformation",
+  "Alemania": "Germany",
+  "Europa": "Europe",
+  "Dios": "God",
+  "Federico": "Frederick",
+  "Institución": "Institutes",
+  "Parlamento": "Parliament",
+  "Paz de Augsburgo": "Peace of Augsburg"
+ },
+ "sources": [
+  "es:Reforma protestante",
+  "en:Reformation",
+  "en:Martin Luther",
+  "en:Ninety-five Theses",
+  "en:Wittenberg",
+  "en:Diet of Worms",
+  "en:John Calvin",
+  "en:English Reformation",
+  "en:Council of Trent"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Perdones a la venta",
+    "en": "Pardons for sale"
+   },
+   "year": 1515,
+   "camera": {
+    "center": [
+     11.0,
+     47.0
     ],
-    "en": [
-      "Martin Luther launched the Protestant Reformation at Wittenberg in 1517.",
-      "John Calvin shaped Calvinism from Geneva.",
-      "The Catholic Church responded with the Council of Trent (1545–1563) and the Counter-Reformation."
-    ]
+    "zoom": 4.6,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       12.48,
+       41.9
+      ],
+      [
+       11.5,
+       45.5
+      ],
+      [
+       11.0,
+       49.0
+      ],
+      [
+       12.65,
+       51.87
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "📜",
+     "ms": 4500,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "Roma estaba construyendo la nueva basílica de San Pedro. Para pagarla, el papa León X anunció en 1515 una nueva indulgencia: certificados que, según se decía, reducían el castigo por los pecados. En Alemania la campaña de venta la dirigió Alberto de Brandeburgo, con el fraile Tetzel.",
+    "en": "Rome was building the new St. Peter's Basilica. To finance it, Pope Leo X announced a new plenary indulgence in 1515: certificates supposed to reduce the punishment for sins. In Germany the sale campaign was supervised by Albert of Brandenburg, with the friar Johann Tetzel."
+   }
+  },
+  {
+   "title": {
+    "es": "Las 95 tesis",
+    "en": "The Ninety-five Theses"
+   },
+   "year": 1517,
+   "card": {
+    "es": "31 de octubre de 1517",
+    "en": "31 October 1517"
+   },
+   "camera": {
+    "center": [
+     12.6484,
+     51.8671
+    ],
+    "zoom": 10.5,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Wittenberg",
+      "en": "Wittenberg"
+     },
+     "place": "en:Wittenberg",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Martín Lutero, profesor de teología en Wittenberg, pensaba que las indulgencias apartaban a los cristianos del verdadero arrepentimiento. El 31 de octubre de 1517 escribió al arzobispo Alberto con sus 95 tesis. Según un relato, las clavó en la puerta de la iglesia de Todos los Santos.",
+    "en": "Martin Luther, a professor of theology at Wittenberg, argued that indulgences led Christians to avoid true repentance. On 31 October 1517 he wrote to Archbishop Albert with his Ninety-five Theses. According to one account, he nailed them to the door of All Saints' Church."
+   },
+   "stat": {
+    "value": 95,
+    "unit": {
+     "es": "tesis",
+     "en": "theses"
+    },
+    "label": {
+     "es": "contra las indulgencias",
+     "en": "against indulgences"
+    }
+   },
+   "photo": "Stadtkirche_Marktplatz_Schlosskirche_Wittenberg_Luftbild_2024_Toni_Klemm.jpg"
+  },
+  {
+   "title": {
+    "es": "La imprenta lo cambia todo",
+    "en": "The press changes everything"
+   },
+   "year": 1517,
+   "camera": {
+    "center": [
+     10.5,
+     50.0
+    ],
+    "zoom": 5.4,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       12.65,
+       51.87
+      ],
+      [
+       12.37,
+       51.34
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "📄",
+     "ms": 2000
+    },
+    {
+     "path": [
+      [
+       12.65,
+       51.87
+      ],
+      [
+       11.5,
+       50.6
+      ],
+      [
+       11.08,
+       49.45
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "📄",
+     "delay": 800,
+     "ms": 2500
+    },
+    {
+     "path": [
+      [
+       12.65,
+       51.87
+      ],
+      [
+       10.0,
+       50.0
+      ],
+      [
+       7.59,
+       47.56
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "📄",
+     "delay": 1600,
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "Las tesis se imprimieron en Basilea, Leipzig y Núremberg: varios cientos de copias en Alemania en 1517, y pronto traducidas al alemán. La imprenta de Gutenberg permitía difundir las ideas religiosas más rápido que nunca.",
+    "en": "The Theses were printed in Basel, Leipzig and Nuremberg: several hundred copies in Germany in 1517, soon translated into German. The spread of Gutenberg's printing press provided the means for the rapid dissemination of religious materials."
+   },
+   "photo": "Luther_95_Thesen.png"
+  },
+  {
+   "title": {
+    "es": "Ante el emperador",
+    "en": "Before the emperor"
+   },
+   "year": 1521,
+   "camera": {
+    "center": [
+     8.36,
+     49.63
+    ],
+    "zoom": 7,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       12.65,
+       51.87
+      ],
+      [
+       10.5,
+       50.8
+      ],
+      [
+       8.36,
+       49.63
+      ]
+     ],
+     "color": "#e5e7eb",
+     "icon": "🐴",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "Excomulgado en enero de 1521, Lutero fue llamado a la dieta de Worms, ante el emperador Carlos V. Se negó a retractarse porque ir contra la conciencia no era ni seguro ni correcto. Al terminar, el edicto de Worms lo condenó como hereje.",
+    "en": "Excommunicated in January 1521, Luther was told to appear at the Diet of Worms, before Emperor Charles V. He refused to recant, since it is neither safe nor right to go against conscience. At the end, the Edict of Worms condemned him as a notorious heretic."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué hizo Lutero ante el emperador en Worms?",
+     "en": "What did Luther do before the emperor at Worms?"
+    },
+    "options": [
+     {
+      "es": "Se negó a retractarse",
+      "en": "He refused to recant"
+     },
+     {
+      "es": "Pidió perdón al papa",
+      "en": "He begged the pope for forgiveness"
+     },
+     {
+      "es": "Huyó antes de llegar",
+      "en": "He fled before arriving"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Se negó a retractarse. Se le atribuye la frase «Aquí estoy, no puedo hacer otra cosa», aunque hoy se duda de que la dijera.",
+     "en": "He refused to recant. He is sometimes quoted as saying “Here I stand. I can do no other”, though scholars doubt the evidence."
+    }
+   },
+   "photo": "Лютер_в_Вормсе.jpg"
+  },
+  {
+   "title": {
+    "es": "Escondido en Wartburg",
+    "en": "Hidden at the Wartburg"
+   },
+   "year": 1521,
+   "camera": {
+    "center": [
+     10.31,
+     50.97
+    ],
+    "zoom": 7,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       8.36,
+       49.63
+      ],
+      [
+       9.5,
+       50.4
+      ],
+      [
+       10.31,
+       50.97
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "🛡️",
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "Para protegerlo, fingieron un secuestro y lo escondieron diez meses en Wartburg, el castillo del príncipe Federico. Allí Lutero tradujo el Nuevo Testamento al alemán. Su Biblia completa, de 1534, acercó las Escrituras a la gente corriente.",
+    "en": "To protect him, a captivity was staged: for ten months Luther stayed at Frederick's castle of Wartburg, where he translated the New Testament into German. His translation of the whole Bible (1534) made it vastly more accessible to the laity."
+   },
+   "photo": "Lucas_Cranach_d.Ä._-_Martin_Luther,_1528_(Veste_Coburg).jpg"
+  },
+  {
+   "title": {
+    "es": "Los que protestan",
+    "en": "Those who protest"
+   },
+   "year": 1529,
+   "camera": {
+    "center": [
+     10.0,
+     50.5
+    ],
+    "zoom": 5.2,
+    "duration": 4500
+   },
+   "highlight": [
+    "276"
+   ],
+   "text": {
+    "es": "En 1529, la dieta de Espira volvió a prohibir las ideas de Lutero. Cinco príncipes y catorce ciudades presentaron una protesta formal. Por eso fueron los primeros en ser llamados «protestantes».",
+    "en": "In 1529, the Diet of Speyer reinforced the imperial ban against Luther. In response, five imperial princes and fourteen imperial cities presented a formal protest. They were the first individuals to be called Protestants."
+   }
+  },
+  {
+   "title": {
+    "es": "El rey quiere divorciarse",
+    "en": "The king wants a divorce"
+   },
+   "year": 1529,
+   "camera": {
+    "center": [
+     -1.5,
+     52.5
+    ],
+    "zoom": 5.2,
+    "duration": 4500
+   },
+   "text": {
+    "es": "En Inglaterra la ruptura fue más política que religiosa. En 1527 Enrique VIII pidió anular su matrimonio con Catalina de Aragón para casarse con Ana Bolena, y el papa Clemente VII se negó. Entre 1529 y 1536 el Parlamento abolió la autoridad del papa y declaró al rey cabeza de la Iglesia de Inglaterra.",
+    "en": "In England the break had more of a political than a theological nature. In 1527 Henry VIII sought an annulment of his marriage to Catherine of Aragon to marry Anne Boleyn, but Pope Clement VII refused. Between 1529 and 1536 Parliament abolished papal authority and declared Henry head of the Church of England."
+   },
+   "photo": "Henry_VIII_(1)_by_Hans_Holbein_the_Younger.jpg"
+  },
+  {
+   "title": {
+    "es": "Calvino en Ginebra",
+    "en": "Calvin in Geneva"
+   },
+   "year": 1536,
+   "camera": {
+    "center": [
+     6.9,
+     46.8
+    ],
+    "zoom": 6.6,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       7.59,
+       47.56
+      ],
+      [
+       6.9,
+       46.9
+      ],
+      [
+       6.14,
+       46.2
+      ]
+     ],
+     "color": "#c084fc",
+     "icon": "📖",
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "El francés Juan Calvino huyó a Basilea, donde en 1536 publicó la Institución de la religión cristiana. Ese mismo año llegó a Ginebra, que convirtió en el gran centro de una nueva corriente: el calvinismo, con su idea de la predestinación.",
+    "en": "The Frenchman John Calvin fled to Basel, where in 1536 he published the first edition of the Institutes of the Christian Religion. That same year he came to Geneva, which became the centre of Calvinism, with its doctrine of predestination."
+   },
+   "photo": "John_Calvin_Museum_Catharijneconvent_RMCC_s84_cropped.png"
+  },
+  {
+   "title": {
+    "es": "La respuesta católica",
+    "en": "The Catholic answer"
+   },
+   "year": 1545,
+   "card": {
+    "es": "De 1545 a 1563",
+    "en": "From 1545 to 1563"
+   },
+   "camera": {
+    "center": [
+     11.12,
+     46.07
+    ],
+    "zoom": 7,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       12.48,
+       41.9
+      ],
+      [
+       11.8,
+       44.0
+      ],
+      [
+       11.12,
+       46.07
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "⛪",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "La Iglesia católica respondió con el concilio de Trento, en el norte de Italia. Se reunió en veinticinco sesiones entre 1545 y 1563 y fue la gran expresión de la Contrarreforma.",
+    "en": "The Catholic Church answered with the Council of Trent, in Northern Italy. It met for twenty-five sessions between 1545 and 1563 and was the most characteristic embodiment of the ideals of the Counter-Reformation."
+   },
+   "photo": "Concilio_Trento_Museo_Buonconsiglio.jpg"
+  },
+  {
+   "title": {
+    "es": "Una Europa partida",
+    "en": "A divided Europe"
+   },
+   "year": 1555,
+   "card": {
+    "es": "25 de septiembre de 1555",
+    "en": "25 September 1555"
+   },
+   "camera": {
+    "center": [
+     10.9,
+     50.0
+    ],
+    "zoom": 4.2,
+    "duration": 4500
+   },
+   "text": {
+    "es": "En 1555 la Paz de Augsburgo aceptó una regla: cada príncipe decidía la religión de sus tierras. Europa quedó dividida entre católicos y protestantes, y esa división acabaría en guerras como la de los Treinta Años.",
+    "en": "In 1555 the Peace of Augsburg sanctioned the principle cuius regio, eius religio, “whose realm, their religion”. Europe was left divided between Catholics and Protestants, a division that would lead to wars such as the Thirty Years' War."
+   },
+   "photo": "Europe_religions_1560.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "La venta de indulgencias pagaba la basílica de San Pedro.",
+   "Lutero escribió sus 95 tesis en 1517.",
+   "La imprenta difundió sus ideas por Alemania.",
+   "En Worms se negó a retractarse ante Carlos V.",
+   "Tradujo la Biblia al alemán.",
+   "Calvino hizo de Ginebra un centro protestante.",
+   "Enrique VIII rompió con Roma; Trento fue la respuesta católica."
+  ],
+  "en": [
+   "Indulgence sales paid for St. Peter's Basilica.",
+   "Luther wrote his Ninety-five Theses in 1517.",
+   "The printing press spread his ideas across Germany.",
+   "At Worms he refused to recant before Charles V.",
+   "He translated the Bible into German.",
+   "Calvin made Geneva a Protestant centre.",
+   "Henry VIII broke with Rome; Trent was the Catholic answer."
+  ]
+ }
 }

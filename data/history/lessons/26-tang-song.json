@@ -1,125 +1,414 @@
 {
-  "id": "26-tang-song",
-  "title": {
-    "es": "La China de los Tang y los Song",
-    "en": "Tang and Song China"
-  },
-  "era": {
-    "year": [618, 1279]
-  },
-  "style": "parchment",
-  "aliases": {
-    "China": "China",
-    "Tang": "Tang",
-    "Song": "Song",
-    "Han": "Han",
-    "Chang'an": "Chang'an",
-    "Xi'an": "Xi'an",
-    "Wu": "Wu",
-    "Zetian": "Zetian",
-    "Zhou": "Zhou",
-    "Kaifeng": "Kaifeng",
-    "Hangzhou": "Hangzhou",
-    "Gran": "Grand",
-    "Canal": "Canal",
-    "Yuan": "Yuan"
-  },
-  "sources": [
-    "es:Dinastía Tang",
-    "es:Dinastía Song",
-    "en:Tang dynasty",
-    "en:Song dynasty",
-    "en:Chang'an",
-    "en:Kaifeng",
-    "en:Hangzhou",
-    "en:Wu Zetian",
-    "en:Grand Canal (China)",
-    "en:Paper money"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "La edad dorada Tang", "en": "The Tang golden age" },
-      "year": 661,
-      "card": { "es": "618–907", "en": "618–907" },
-      "camera": { "center": [108.8583, 34.3083], "zoom": 4.4, "duration": 4200 },
-      "zones": [
-        { "ids": ["156"], "color": "#f59e0b", "label": { "es": "China imperial", "en": "Imperial China" } }
-      ],
-      "markers": [
-        { "label": { "es": "Chang'an", "en": "Chang'an" }, "place": "en:Chang'an", "kind": "star" }
-      ],
-      "text": {
-        "es": "Entre 618 y 907 gobernó la dinastía Tang, considerada una edad dorada y cosmopolita de China. Su capital Chang'an, hoy Xi'an, fue en varios momentos la mayor ciudad del mundo.",
-        "en": "From 618 to 907, the Tang dynasty presided over a golden age of cosmopolitan Chinese culture. Its capital Chang'an, modern Xi'an, was at times the largest city in the world."
-      },
-      "photo": "Tang_Dynasty_circa_700_CE.png"
-    },
-    {
-      "title": { "es": "Wu Zetian, la única emperatriz", "en": "Wu Zetian, the sole female emperor" },
-      "year": 690,
-      "card": { "es": "690–705", "en": "690–705" },
-      "camera": { "center": [108.9, 34.3], "zoom": 5.8, "duration": 3800 },
-      "text": {
-        "es": "Entre 690 y 705 gobernó Wu Zetian (624–705), la única mujer soberana indiscutida en toda la historia de China. Tras ejercer el poder junto al trono Tang, proclamó su propia dinastía Zhou.",
-        "en": "From 690 to 705 ruled Wu Zetian (624–705), the only undisputed female sovereign in Chinese history. After holding power behind the Tang throne, she ruled as emperor of her own Zhou dynasty."
-      },
-      "photo": "唐后行從圖_(局部)_-_武則天.png"
-    },
-    {
-      "title": { "es": "El Gran Canal", "en": "The Grand Canal" },
-      "year": 960,
-      "camera": { "center": [117, 33], "zoom": 5, "duration": 4200 },
-      "arrows": [
-        { "path": [[120.15, 30.26], [118.8, 32.1], [116.5, 35.4], [116.4, 39.9]], "color": "#38bdf8", "icon": "⛵", "ms": 3800 }
-      ],
-      "markers": [
-        { "label": { "es": "Kaifeng", "en": "Kaifeng" }, "place": "en:Kaifeng", "kind": "city" },
-        { "label": { "es": "Hangzhou", "en": "Hangzhou" }, "place": "en:Hangzhou", "kind": "star" }
-      ],
-      "text": {
-        "es": "El Gran Canal, la vía fluvial artificial más larga del mundo, conectó el norte y el sur de China impulsando el comercio. Entre 960 y 1279 la dinastía Song floreció desde Kaifeng y luego Hangzhou.",
-        "en": "The Grand Canal, the longest artificial waterway in the world, linked northern and southern China. From 960 to 1279 the Song dynasty flourished from Kaifeng and later from Hangzhou."
-      },
-      "photo": "Wanning_Bridge_1.jpg"
-    },
-    {
-      "title": { "es": "El primer papel moneda del mundo", "en": "The world's first paper money" },
-      "year": 1138,
-      "clear": true,
-      "camera": { "center": [120.153, 30.267], "zoom": 6, "pitch": 40, "duration": 4000 },
-      "markers": [
-        { "label": { "es": "Hangzhou", "en": "Hangzhou" }, "place": "en:Hangzhou", "kind": "star" }
-      ],
-      "text": {
-        "es": "La dinastía Song fue el primer gobierno de la historia mundial en emitir papel moneda y el primero de China en crear una armada permanente, antes de ser sucedida por la dinastía Yuan en 1279.",
-        "en": "The Song government was the first in world history to issue paper money and the first in China to establish a permanent navy, before being succeeded by the Yuan dynasty in 1279."
-      },
-      "ask": {
-        "q": { "es": "¿Qué innovación económica introdujo por primera vez en el mundo la dinastía Song?", "en": "Which financial innovation was first issued by a government under the Song dynasty?" },
-        "options": [
-          { "es": "El papel moneda", "en": "Paper money" },
-          { "es": "Las monedas de oro romanas", "en": "Roman gold coins" },
-          { "es": "El trueque con sal", "en": "Barter with salt" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "El papel moneda: el gobierno Song fue el primero de la historia en emitir billetes.",
-          "en": "Paper money: the Song dynasty was the first government in history to issue banknotes."
-        }
-      },
-      "photo": "Jiao_zi.jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "La dinastía Tang (618–907) convirtió a Chang'an en una metrópoli cosmopolita.",
-      "Wu Zetian fue la única emperatriz soberana indiscutida de China.",
-      "La dinastía Song (960–1279) emitió el primer papel moneda de la historia."
+ "id": "26-tang-song",
+ "title": {
+  "es": "La China de los Tang y los Song",
+  "en": "Tang and Song China"
+ },
+ "era": {
+  "year": [
+   618,
+   1279
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Tang": "Tang",
+  "Song": "Song",
+  "Sui": "Sui",
+  "China": "China",
+  "Chang'an": "Chang'an",
+  "Xi'an": "Xi'an",
+  "Ruta de la Seda": "Silk Road",
+  "Wu Zetian": "Wu Zetian",
+  "Wu Zhao": "Wu Zhao",
+  "Zhou": "Zhou",
+  "Li Bai": "Li Bai",
+  "Du Fu": "Du Fu",
+  "An Lushan": "An Lushan",
+  "Xuanzong": "Xuanzong",
+  "Sutra del Diamante": "Diamond Sūtra",
+  "Dunhuang": "Dunhuang",
+  "Kaifeng": "Kaifeng",
+  "Bianjing": "Bianjing",
+  "Hangzhou": "Hangzhou",
+  "Lin'an": "Lin'an",
+  "Zhang Zeduan": "Zhang Zeduan",
+  "Qingming": "Qingming",
+  "Bi Sheng": "Bi Sheng",
+  "Jin": "Jin",
+  "yurchen": "Jurchen",
+  "mongoles": "Mongols",
+  "Kublai Kan": "Kublai Khan",
+  "Yuan": "Yuan",
+  "Yangtsé": "Yangtze",
+  "taoístas": "Taoists",
+  "Gaozong": "Gaozong"
+ },
+ "sources": [
+  "es:Dinastía Tang",
+  "es:Dinastía Song",
+  "en:Tang dynasty",
+  "en:Chang'an",
+  "en:Wu Zetian",
+  "en:Song dynasty",
+  "en:Kaifeng",
+  "en:Movable type",
+  "en:Gunpowder",
+  "en:Along the River During the Qingming Festival",
+  "en:Diamond Sutra"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "La edad de oro",
+    "en": "The golden age"
+   },
+   "year": 618,
+   "camera": {
+    "center": [
+     100,
+     37
     ],
-    "en": [
-      "The Tang dynasty (618–907) made Chang'an a cosmopolitan world metropolis.",
-      "Wu Zetian was the only undisputed female sovereign in Chinese history.",
-      "The Song dynasty (960–1279) issued the world's first government paper money."
-    ]
+    "zoom": 3.2,
+    "duration": 4500
+   },
+   "highlight": [
+    "156"
+   ],
+   "text": {
+    "es": "La dinastía Tang gobernó China del 618 al 907. Los historiadores la consideran una cumbre de la civilización china y una edad de oro de cultura abierta al mundo. Controlaba tramos de la Ruta de la Seda, y su población pasó de unos 50 a unos 80 millones de personas.",
+    "en": "The Tang dynasty ruled China from 618 to 907. Historians generally regard it as a high point of Chinese civilisation and a golden age of cosmopolitan culture. It fought for control of the Silk Road, and its population grew from about 50 million to an estimated 80 million people."
+   },
+   "photo": "Tang_Dynasty_circa_700_CE.png"
+  },
+  {
+   "title": {
+    "es": "La única emperatriz",
+    "en": "The only empress"
+   },
+   "year": 690,
+   "camera": {
+    "center": [
+     108.8583,
+     34.3083
+    ],
+    "zoom": 6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Wu Zetian fue primero esposa del emperador Gaozong y después tomó el poder ella misma. Del 690 al 705 gobernó como emperador de su propia dinastía Zhou: fue la única mujer soberana indiscutida de toda la historia de China.",
+    "en": "Wu Zetian first held power as the empress consort of Emperor Gaozong and then took the throne herself. From 690 to 705 she ruled as emperor of her self-styled Wu Zhou dynasty: the only undisputed female sovereign in the history of China."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué tiene de especial Wu Zetian?",
+     "en": "What is special about Wu Zetian?"
+    },
+    "options": [
+     {
+      "es": "Fue la única mujer emperador indiscutida de China",
+      "en": "She was China's only undisputed female emperor"
+     },
+     {
+      "es": "Inventó el papel",
+      "en": "She invented paper"
+     },
+     {
+      "es": "Construyó la Gran Muralla",
+      "en": "She built the Great Wall"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Fue la única mujer soberana indiscutida de la historia de China, del 690 al 705.",
+     "en": "She was the only undisputed female sovereign in the history of China, from 690 to 705."
+    }
+   },
+   "photo": "唐后行從圖_(局部)_-_武則天.png"
+  },
+  {
+   "title": {
+    "es": "La ciudad del millón",
+    "en": "The million-man city"
+   },
+   "year": 750,
+   "camera": {
+    "center": [
+     108.8583,
+     34.3083
+    ],
+    "zoom": 8.4,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Chang'an",
+      "en": "Chang'an"
+     },
+     "place": "en:Chang'an",
+     "kind": "city"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       108.86,
+       34.31
+      ],
+      [
+       103.8,
+       36.1
+      ],
+      [
+       94.7,
+       40.1
+      ],
+      [
+       87.6,
+       43.8
+      ],
+      [
+       75.9,
+       39.5
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐫",
+     "ms": 5000
+    }
+   ],
+   "text": {
+    "es": "Su capital, Chang'an, la actual Xi'an, era el final oriental de la Ruta de la Seda, una ciudad llena de gentes, culturas y religiones distintas. Hacia el año 750, los textos chinos la llamaban «la ciudad del millón de personas». En varias épocas fue la mayor ciudad del mundo.",
+    "en": "Its capital, Chang'an, today's Xi'an, was the cosmopolitan eastern terminus of the overland Silk Road, a mixing of different cultures and religions. Around 750 AD, Chinese records called it a “million-man city”. At various times it was the largest city in the world."
+   },
+   "photo": "Prince_Yide's_tomb,_towers.jpg"
+  },
+  {
+   "title": {
+    "es": "Poetas y rebeldes",
+    "en": "Poets and rebels"
+   },
+   "year": 755,
+   "camera": {
+    "center": [
+     112,
+     35.5
+    ],
+    "zoom": 5,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       116.4,
+       39.9
+      ],
+      [
+       114.3,
+       36.6
+      ],
+      [
+       113.6,
+       34.8
+      ],
+      [
+       112.4,
+       34.6
+      ],
+      [
+       108.9,
+       34.3
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "Los Tang vivieron la gran época de la poesía china, con Li Bai y Du Fu. Pero en el 755 el general An Lushan se rebeló: la corte huyó de Chang'an y la rebelión, que duró hasta el 763, destruyó la prosperidad de los Tang. La dinastía nunca recuperó del todo su poder.",
+    "en": "The Tang era is traditionally considered the greatest age for Chinese poetry, with Li Bai and Du Fu. But in 755 the commander An Lushan rebelled: the court fled Chang'an, and the rebellion, lasting until 763, destroyed the prosperity of the Tang and led to the decline of central authority."
+   },
+   "photo": "Tang_outline_map,_661.svg"
+  },
+  {
+   "title": {
+    "es": "El libro impreso más antiguo",
+    "en": "The oldest printed book"
+   },
+   "year": 868,
+   "card": {
+    "es": "11 de mayo de 868",
+    "en": "May 11, 868"
+   },
+   "camera": {
+    "center": [
+     94.66,
+     40.14
+    ],
+    "zoom": 6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "En una cueva de Dunhuang apareció el Sutra del Diamante, un texto budista impreso con planchas de madera. Está fechado el 11 de mayo del 868 y se considera el libro impreso más antiguo que se conserva. En esa época, los taoístas también descubrieron la pólvora buscando medicinas; hacia el 904 ya se usaba en la guerra.",
+    "en": "In a cave at Dunhuang, the Diamond Sūtra was found, a printed Buddhist text. It dates to May 11, 868 and is broadly considered the oldest extant printed book. Around then, gunpowder, originally developed by Taoists for medicinal purposes, was first used for warfare around AD 904."
+   },
+   "photo": "Jingangjing.jpg"
+  },
+  {
+   "title": {
+    "es": "Kaifeng y el primer papel moneda",
+    "en": "Kaifeng and the first paper money"
+   },
+   "year": 1100,
+   "camera": {
+    "center": [
+     114.345,
+     34.795
+    ],
+    "zoom": 8.2,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Kaifeng",
+      "en": "Kaifeng"
+     },
+     "place": "en:Kaifeng",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "La dinastía Song reinó del 960 al 1279, primero desde Kaifeng. Fue la primera del mundo en emitir billetes, el verdadero papel moneda. Hacia el 1040, Bi Sheng inventó los tipos móviles de porcelana para imprimir. Y el pintor Zhang Zeduan retrató la vida de Kaifeng en un rollo de 5,25 metros.",
+    "en": "The Song dynasty ruled from 960 to 1279, first from Kaifeng. It was the first in world history to issue banknotes, true paper money. Around 1040, Bi Sheng invented movable type made of porcelain. And the painter Zhang Zeduan captured the daily life of Kaifeng on a scroll 5.25 meters long."
+   },
+   "stat": {
+    "value": 5.25,
+    "unit": {
+     "es": "metros",
+     "en": "metres"
+    },
+    "label": {
+     "es": "mide el rollo de Zhang Zeduan",
+     "en": "long: Zhang Zeduan's scroll"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué fueron los Song los primeros del mundo en usar?",
+     "en": "What were the Song the first in the world to use?"
+    },
+    "options": [
+     {
+      "es": "Billetes de papel moneda",
+      "en": "Paper banknotes"
+     },
+     {
+      "es": "Monedas de oro",
+      "en": "Gold coins"
+     },
+     {
+      "es": "Tarjetas de crédito",
+      "en": "Credit cards"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La dinastía Song fue la primera de la historia en emitir billetes, el verdadero papel moneda.",
+     "en": "The Song dynasty was the first in world history to issue banknotes, true paper money."
+    }
+   },
+   "photo": "Bianjing_city_gate.JPG"
+  },
+  {
+   "title": {
+    "es": "Al sur del Yangtsé",
+    "en": "South of the Yangtze"
+   },
+   "year": 1279,
+   "camera": {
+    "center": [
+     117,
+     31
+    ],
+    "zoom": 4.6,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       114.3,
+       34.8
+      ],
+      [
+       117.0,
+       32.5
+      ],
+      [
+       120.16,
+       30.25
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "⛵",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       116.4,
+       40.0
+      ],
+      [
+       116.0,
+       34.0
+      ],
+      [
+       114.0,
+       28.0
+      ],
+      [
+       113.0,
+       22.3
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🐎",
+     "delay": 2000,
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "En el 1127, los yurchen de la dinastía Jin tomaron el norte y la corte Song huyó al sur del Yangtsé, a Hangzhou. Aun así, el sur siguió siendo rico. Al final, los mongoles de Kublai Kan conquistaron a los Song en el 1279 y reunieron China bajo la dinastía Yuan.",
+    "en": "In 1127, the Jurchen-led Jin dynasty took the north and the Song court retreated south of the Yangtze, to Hangzhou. Even so, the south sustained a robust economy. Finally, Kublai Khan's armies conquered the Song in 1279 and reunited China under the Yuan dynasty."
+   },
+   "photo": "China_-_Song_Dynasty-en.svg"
   }
+ ],
+ "summary": {
+  "es": [
+   "Los Tang (618-907) fueron una edad de oro de China.",
+   "Chang'an fue la «ciudad del millón de personas».",
+   "Wu Zetian fue la única mujer emperador de China.",
+   "La rebelión de An Lushan (755-763) hundió a los Tang.",
+   "El Sutra del Diamante (868) es el libro impreso más antiguo.",
+   "Los Song emitieron el primer papel moneda del mundo.",
+   "Los mongoles conquistaron a los Song en 1279."
+  ],
+  "en": [
+   "The Tang (618–907) were a golden age of China.",
+   "Chang'an was the “million-man city”.",
+   "Wu Zetian was China's only female emperor.",
+   "The An Lushan rebellion (755–763) ruined the Tang.",
+   "The Diamond Sūtra (868) is the oldest printed book.",
+   "The Song issued the world's first paper money.",
+   "The Mongols conquered the Song in 1279."
+  ]
+ }
 }

@@ -1,140 +1,525 @@
 {
-  "id": "40-imperio-espanol",
-  "title": {
-    "es": "El imperio donde no se ponía el sol",
-    "en": "The empire on which the sun never set"
-  },
-  "era": {
-    "year": [1492, 1815]
-  },
-  "style": "parchment",
-  "aliases": {
-    "España": "Spain",
-    "Carlos": "Charles",
-    "Felipe": "Philip",
-    "Madrid": "Madrid",
-    "Sevilla": "Seville",
-    "Escorial": "Escorial",
-    "Portugal": "Portugal",
-    "Potosí": "Potosí",
-    "Bolivia": "Bolivia",
-    "Cerro": "Cerro",
-    "Rico": "Rico",
-    "Manila": "Manila",
-    "Acapulco": "Acapulco",
-    "Filipinas": "Philippines",
-    "América": "Americas",
-    "Europa": "Europe",
-    "Asia": "Asia",
-    "Pacífico": "Pacific",
-    "Galeón": "Galleon"
-  },
-  "sources": [
-    "es:Imperio español",
-    "es:Carlos I de España",
-    "es:Felipe II de España",
-    "en:Spanish Empire",
-    "en:Charles V, Holy Roman Emperor",
-    "en:Philip II of Spain",
-    "en:El Escorial",
-    "en:Seville",
-    "en:Potosí",
-    "en:Manila galleon",
-    "en:Madrid"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "La herencia global de Carlos I", "en": "The global inheritance of Charles V" },
-      "year": 1519,
-      "card": { "es": "Siglo XVI", "en": "16th century" },
-      "camera": { "center": [-3.7, 40.4], "zoom": 4.2, "duration": 4200 },
-      "zones": [
-        { "ids": ["724"], "color": "#f59e0b", "label": { "es": "Monarquía Hispánica", "en": "Spanish Monarchy" } }
-      ],
-      "markers": [
-        { "label": { "es": "Sevilla", "en": "Seville" }, "place": "en:Seville", "kind": "city" },
-        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "star" }
-      ],
-      "text": {
-        "es": "Carlos I (1516–1556), también emperador Carlos V desde 1519, reunió bajo una sola corona reinos en Europa y vastos territorios en América. El Imperio español se convirtió en una potencia de escala mundial.",
-        "en": "Charles I of Spain (1516–1556), also Holy Roman Emperor Charles V from 1519, united European realms with vast American territories, creating an empire on a truly global scale."
-      },
-      "photo": "Mapa_diacrónico_del_Imperio_español.svg"
-    },
-    {
-      "title": { "es": "Felipe II y El Escorial", "en": "Philip II and El Escorial" },
-      "year": 1580,
-      "card": { "es": "1556–1598", "en": "1556–1598" },
-      "camera": { "center": [-4.15, 40.59], "zoom": 6.6, "pitch": 45, "duration": 4000 },
-      "markers": [
-        { "label": { "es": "El Escorial", "en": "El Escorial" }, "place": "en:El Escorial", "kind": "star" }
-      ],
-      "text": {
-        "es": "Su hijo Felipe II reinó en España desde 1556 hasta 1598 y desde 1580 también en Portugal durante sesenta años de unión dinástica. Gobernó sus dominios desde Madrid y el monasterio de El Escorial.",
-        "en": "His son Philip II ruled Spain from 1556 to 1598 and added Portugal in 1580 in a sixty-year union. He governed his worldwide dominions from Madrid and the royal site of El Escorial."
-      },
-      "photo": "Monasterio_de_El_Escorial_en_Madrid.jpg"
-    },
-    {
-      "title": { "es": "La plata de Potosí", "en": "The silver of Potosí" },
-      "year": 1545,
-      "clear": true,
-      "camera": { "center": [-65.7533, -19.5892], "zoom": 5.2, "duration": 4200 },
-      "arrows": [
-        { "path": [[-65.75, -19.58], [-77, -12], [-80, 9], [-66, 18], [-5.99, 37.38]], "color": "#fbbf24", "icon": "⛵", "ms": 4000 }
-      ],
-      "markers": [
-        { "label": { "es": "Potosí", "en": "Potosí" }, "place": "en:Potosí", "kind": "star" }
-      ],
-      "text": {
-        "es": "A 4067 metros de altitud en la actual Bolivia, el hallazgo del Cerro Rico de Potosí en 1545 impulsó una enorme extracción de plata que financió el imperio y circuló por todo el planeta.",
-        "en": "At 4,067 metres altitude in modern Bolivia, the discovery of Potosí's Cerro Rico in 1545 unleashed an extraordinary silver boom that financed the empire and flowed across global trade."
-      },
-      "stat": {
-        "value": 4067,
-        "unit": { "es": "metros", "en": "metres" },
-        "label": { "es": "de altitud de la ciudad minera de Potosí", "en": "elevation of the silver city of Potosí" }
-      },
-      "photo": "Vista_de_la_Villa_Imperial_de_Potosí.jpg"
-    },
-    {
-      "title": { "es": "El Galeón de Manila", "en": "The Manila galleon" },
-      "year": 1565,
-      "card": { "es": "1565–1815", "en": "1565–1815" },
-      "camera": { "center": [-170, 18], "zoom": 2.3, "duration": 4400 },
-      "arrows": [
-        { "path": [[121, 14.6], [145, 22], [175, 32], [-150, 34], [-115, 24], [-99.9, 16.8]], "color": "#38bdf8", "icon": "⛵", "ms": 4200 }
-      ],
-      "text": {
-        "es": "Entre 1565 y 1815, el Galeón de Manila cruzó cada año el océano Pacífico entre Manila, en Filipinas, y Acapulco, en América, uniendo por primera vez de forma regular Asia, América y Europa.",
-        "en": "From 1565 to 1815, the Manila galleons sailed annually across the Pacific between Manila in the Philippines and Acapulco in North America, linking Asia, the Americas and Europe."
-      },
-      "ask": {
-        "q": { "es": "¿Qué dos puertos unía la ruta del Galeón de Manila a través del océano Pacífico?", "en": "Which two ports did the Manila galleon route connect across the Pacific?" },
-        "options": [
-          { "es": "Manila y Acapulco", "en": "Manila and Acapulco" },
-          { "es": "Sevilla y Potosí", "en": "Seville and Potosí" },
-          { "es": "Madrid y Lisboa", "en": "Madrid and Lisbon" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "Manila (en Filipinas) y Acapulco (en Nueva España), funcionando durante 250 años de 1565 a 1815.",
-          "en": "Manila in the Philippines and Acapulco in New Spain, sailing from 1565 to 1815."
-        }
-      },
-      "photo": "Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "Con Carlos I y Felipe II, la Monarquía Hispánica abarcó Europa, América, África y Asia.",
-      "La plata de Potosí (1545) conectó la economía americana con el comercio mundial.",
-      "El Galeón de Manila enlazó Filipinas y Acapulco entre 1565 y 1815."
+ "id": "40-imperio-espanol",
+ "title": {
+  "es": "El imperio donde no se ponía el sol",
+  "en": "The empire on which the sun never set"
+ },
+ "era": {
+  "year": [
+   1516,
+   1598
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Carlos V": "Charles V",
+  "Carlos I": "Charles I",
+  "Felipe II": "Philip II",
+  "Flandes": "Flanders",
+  "Habsburgo": "Habsburg",
+  "Sacro Imperio Romano Germánico": "Holy Roman Empire",
+  "Países Bajos": "Netherlands",
+  "Nápoles": "Naples",
+  "Sicilia": "Sicily",
+  "Austria": "Austria",
+  "España": "Spain",
+  "Yuste": "Yuste",
+  "Extremadura": "Extremadura",
+  "Fernando": "Ferdinand",
+  "Potosí": "Potosí",
+  "Cerro Rico": "Cerro Rico",
+  "Panamá": "Panama",
+  "Portobelo": "Portobelo",
+  "El Escorial": "El Escorial",
+  "Madrid": "Madrid",
+  "Manila": "Manila",
+  "Acapulco": "Acapulco",
+  "Andrés de Urdaneta": "Andrés de Urdaneta",
+  "Urdaneta": "Urdaneta",
+  "Filipinas": "Philippines",
+  "Nueva España": "New Spain",
+  "Nao de China": "Nao de China",
+  "China": "China",
+  "Sevilla": "Seville",
+  "La Habana": "Havana",
+  "Flota de Indias": "Flota de Indias",
+  "Lepanto": "Lepanto",
+  "Liga Santa": "Holy League",
+  "Juan de Austria": "John of Austria",
+  "otomana": "Ottoman",
+  "Portugal": "Portugal",
+  "Unión Ibérica": "Iberian Union",
+  "Inglaterra": "England",
+  "Isabel I": "Elizabeth I",
+  "Armada": "Armada",
+  "Hamilton": "Hamilton",
+  "América": "America",
+  "Asia": "Asia",
+  "Europa": "Europe",
+  "Pacífico": "Pacific",
+  "Atlántico": "Atlantic",
+  "Sol": "sun",
+  "Patras": "Patras",
+  "Guanajuato": "Guanajuato",
+  "México": "Mexico",
+  "Venecia": "Venice",
+  "Pío V": "Pius V"
+ },
+ "sources": [
+  "es:Imperio español",
+  "en:Spanish Empire",
+  "en:Charles V, Holy Roman Emperor",
+  "en:Philip II of Spain",
+  "en:El Escorial",
+  "en:Manila galleon",
+  "en:Spanish treasure fleet",
+  "en:Potosí",
+  "en:Battle of Lepanto"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un rey para medio mundo",
+    "en": "One king for half the world"
+   },
+   "year": 1519,
+   "camera": {
+    "center": [
+     6.0,
+     46.0
     ],
-    "en": [
-      "Under Charles V and Philip II, the Spanish Empire spanned Europe, the Americas, Africa and Asia.",
-      "Silver from Potosí (1545) transformed global trade.",
-      "The Manila galleon linked the Philippines and Acapulco from 1565 to 1815."
-    ]
+    "zoom": 4.2,
+    "duration": 4500
+   },
+   "highlight": [
+    "724",
+    "276",
+    "040",
+    "528",
+    "056"
+   ],
+   "text": {
+    "es": "Carlos, nacido en Flandes y heredero de los Habsburgo, fue rey de España desde 1516 y emperador del Sacro Imperio desde 1519. Reunió España, los Países Bajos, Nápoles, Sicilia, Austria y las tierras de América. A sus dominios se los llamó por primera vez «el imperio donde nunca se pone el sol».",
+    "en": "Charles, born in Flanders and heir of the House of Habsburg, was King of Spain from 1516 and Holy Roman Emperor from 1519. He ruled Spain, the Netherlands, Naples, Sicily, Austria and lands in America. His realms were the first labelled “the empire on which the sun never sets”."
+   },
+   "photo": "Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500–1558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"
+  },
+  {
+   "title": {
+    "es": "La montaña de plata",
+    "en": "The mountain of silver"
+   },
+   "year": 1545,
+   "camera": {
+    "center": [
+     -65.7533,
+     -19.5892
+    ],
+    "zoom": 8.5,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Potosí",
+      "en": "Potosí"
+     },
+     "place": "en:Potosí",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En 1545 se descubrió en los Andes el Cerro Rico de Potosí, una montaña que parecía «hecha» de plata. Allí creció una gran ciudad, y durante siglos fue la principal fuente de plata del imperio, hasta que Guanajuato, en México, la superó.",
+    "en": "In 1545 the Cerro Rico of Potosí was discovered in the Andes, a mountain popularly conceived of as being “made of” silver ore. A city grew rapidly at its foot, and for centuries it was the major supply of silver for the Spanish Empire until Guanajuato in Mexico surpassed it."
+   },
+   "photo": "Vista_de_la_Villa_Imperial_de_Potosí.jpg"
+  },
+  {
+   "title": {
+    "es": "El hijo prudente",
+    "en": "The prudent son"
+   },
+   "year": 1556,
+   "camera": {
+    "center": [
+     -4.0,
+     40.0
+    ],
+    "zoom": 5.4,
+    "duration": 4500
+   },
+   "highlight": [
+    "724"
+   ],
+   "text": {
+    "es": "Carlos abdicó en 1556 y repartió sus dominios: el imperio alemán para su hermano Fernando, y España con sus posesiones para su hijo Felipe II. Carlos se retiró al monasterio de Yuste, en Extremadura, y murió allí un año después.",
+    "en": "Charles abdicated in 1556, dividing his domain: the imperial lands went to his brother Ferdinand, and the Spanish Empire to his son Philip II. In 1557 Charles retired to the Monastery of Yuste in Extremadura and died there a year later."
+   },
+   "photo": "Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"
+  },
+  {
+   "title": {
+    "es": "El Escorial",
+    "en": "El Escorial"
+   },
+   "year": 1563,
+   "card": {
+    "es": "De 1563 a 1584",
+    "en": "From 1563 to 1584"
+   },
+   "camera": {
+    "center": [
+     -4.15,
+     40.59
+    ],
+    "zoom": 11,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "El Escorial",
+      "en": "El Escorial"
+     },
+     "place": "en:El Escorial",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Felipe II gobernó desde Madrid y mandó levantar El Escorial entre 1563 y 1584. Es el mayor edificio renacentista del mundo: a la vez monasterio, basílica, palacio real, panteón y biblioteca.",
+    "en": "Philip II ruled from Madrid and ordered El Escorial built between 1563 and 1584. It is the largest Renaissance building in the world: a monastery, basilica, royal palace, pantheon and library all at once."
+   },
+   "photo": "Monasterio_de_El_Escorial_en_Madrid.jpg"
+  },
+  {
+   "title": {
+    "es": "El galeón de Manila",
+    "en": "The Manila galleon"
+   },
+   "year": 1565,
+   "card": {
+    "es": "De 1565 a 1815",
+    "en": "From 1565 to 1815"
+   },
+   "camera": {
+    "center": [
+     -170.0,
+     22.0
+    ],
+    "zoom": 1.6,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -99.9,
+       16.85
+      ],
+      [
+       -130.0,
+       13.0
+      ],
+      [
+       -170.0,
+       13.0
+      ],
+      [
+       150.0,
+       14.0
+      ],
+      [
+       120.98,
+       14.6
+      ]
+     ],
+     "color": "#e5e7eb",
+     "icon": "🪙",
+     "ms": 5000
+    },
+    {
+     "path": [
+      [
+       120.98,
+       14.6
+      ],
+      [
+       140.0,
+       35.0
+      ],
+      [
+       -170.0,
+       40.0
+      ],
+      [
+       -125.0,
+       35.0
+      ],
+      [
+       -99.9,
+       16.85
+      ]
+     ],
+     "color": "#fb923c",
+     "icon": "🏺",
+     "delay": 5000,
+     "ms": 5500,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "En 1565, el fraile y marino Andrés de Urdaneta encontró la ruta de vuelta desde Filipinas, islas que llevaban el nombre de Felipe II. Desde entonces, galeones unieron Manila y Acapulco hasta 1815: plata de América a cambio de seda y porcelana chinas. Los llamaban la Nao de China.",
+    "en": "In 1565 the friar and navigator Andrés de Urdaneta pioneered the return route from the Philippines, named in honour of Philip II. From then until 1815, galleons linked Manila and Acapulco: New World silver in exchange for Chinese silk and porcelain. They were known as La Nao de China."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué viajaba de Asia a América en el galeón de Manila?",
+     "en": "What travelled from Asia to America on the Manila galleon?"
+    },
+    "options": [
+     {
+      "es": "Seda y porcelana chinas",
+      "en": "Chinese silk and porcelain"
+     },
+     {
+      "es": "Plata de Potosí",
+      "en": "Silver from Potosí"
+     },
+     {
+      "es": "Caballos",
+      "en": "Horses"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Seda, porcelana y especias de Asia. En sentido contrario iba la plata de América, que en Asia valía mucho más.",
+     "en": "Silk, porcelain and spices from Asia. The other way went American silver, whose price in Asia was substantially higher."
+    }
+   },
+   "photo": "Mapa_diacrónico_del_Imperio_español.svg"
+  },
+  {
+   "title": {
+    "es": "El viaje de la plata",
+    "en": "The silver's journey"
+   },
+   "year": 1566,
+   "camera": {
+    "center": [
+     -50.0,
+     15.0
+    ],
+    "zoom": 2.2,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -65.75,
+       -19.59
+      ],
+      [
+       -70.3,
+       -18.5
+      ],
+      [
+       -79.5,
+       8.9
+      ]
+     ],
+     "color": "#e5e7eb",
+     "icon": "🦙",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       -79.5,
+       8.9
+      ],
+      [
+       -79.66,
+       9.55
+      ]
+     ],
+     "color": "#e5e7eb",
+     "icon": "🐴",
+     "delay": 3500,
+     "ms": 1200
+    },
+    {
+     "path": [
+      [
+       -79.66,
+       9.55
+      ],
+      [
+       -75.0,
+       15.0
+      ],
+      [
+       -82.35,
+       23.13
+      ],
+      [
+       -60.0,
+       30.0
+      ],
+      [
+       -20.0,
+       37.0
+      ],
+      [
+       -6.0,
+       37.39
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "⛵",
+     "delay": 4700,
+     "ms": 5500
+    }
+   ],
+   "text": {
+    "es": "La plata bajaba en llamas y mulas hasta el Pacífico, iba en barco a Panamá, cruzaba el istmo hasta Portobelo y de allí viajaba a España. Desde 1566, la Flota de Indias navegaba en convoyes con Sevilla, para protegerse de los corsarios que habían saqueado La Habana.",
+    "en": "The silver was taken by llama and mule train to the Pacific coast, shipped north to Panama, and carried across the isthmus to Portobelo, whence it went to Spain. From 1566 the Spanish treasure fleet sailed in convoys to and from Seville, created in response to the sacking of Havana by French privateers."
+   },
+   "stat": {
+    "value": 16900,
+    "unit": {
+     "es": "toneladas de plata",
+     "en": "tonnes of silver"
+    },
+    "label": {
+     "es": "llegaron de América en 160 años, según Hamilton",
+     "en": "arrived from America in 160 years, per Hamilton"
+    }
+   },
+   "photo": "16th_century_Portuguese_Spanish_trade_routes.png"
+  },
+  {
+   "title": {
+    "es": "Lepanto",
+    "en": "Lepanto"
+   },
+   "year": 1571,
+   "card": {
+    "es": "7 de octubre de 1571",
+    "en": "7 October 1571"
+   },
+   "camera": {
+    "center": [
+     21.25,
+     38.25
+    ],
+    "zoom": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Lepanto",
+      "en": "Lepanto"
+     },
+     "place": "en:Battle of Lepanto",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       15.55,
+       38.19
+      ],
+      [
+       19.0,
+       38.6
+      ],
+      [
+       21.0,
+       38.3
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚓",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       21.83,
+       38.39
+      ],
+      [
+       21.4,
+       38.3
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "⚓",
+     "delay": 2000,
+     "ms": 1800
+    }
+   ],
+   "text": {
+    "es": "El 7 de octubre de 1571, la flota de la Liga Santa, con España y Venecia y mandada por Juan de Austria, venció a la otomana en el golfo de Patras. Fue la mayor batalla naval de Occidente desde la antigüedad, y casi toda la flota otomana quedó destruida.",
+    "en": "On 7 October 1571, the fleet of the Holy League, with Spain and Venice and commanded by John of Austria, inflicted a major defeat on the Ottoman fleet in the Gulf of Patras. It was the largest naval battle in Western history since classical antiquity, with the Ottoman fleet almost completely destroyed."
+   },
+   "photo": "Laureys_a_Castro_-_The_Battle_of_Lepanto.jpeg"
+  },
+  {
+   "title": {
+    "es": "Donde no se ponía el sol",
+    "en": "Where the sun never set"
+   },
+   "year": 1580,
+   "camera": {
+    "center": [
+     -30.0,
+     10.0
+    ],
+    "zoom": 1.2,
+    "duration": 5000
+   },
+   "highlight": [
+    "724",
+    "620",
+    "484",
+    "604",
+    "068",
+    "608",
+    "170"
+   ],
+   "text": {
+    "es": "En 1580 Felipe II heredó también Portugal y su imperio: era la Unión Ibérica. Se decía que en sus dominios «el Sol no se ponía», porque siempre había alguno con luz. Pero en 1588 su Armada contra Inglaterra fracasó y las tormentas la destrozaron a la vuelta.",
+    "en": "In 1580 Philip II also succeeded to the Portuguese throne, forming the Iberian Union. His realms were “the empire on which the sun never sets”, always with some land in daylight. But in 1588 his armada against England was repulsed and wrecked by storms as it returned to Spain."
+   },
+   "photo": "Flag_of_Cross_of_Burgundy.svg"
   }
+ ],
+ "summary": {
+  "es": [
+   "Carlos V reunió España, el Imperio alemán y América.",
+   "El Cerro Rico de Potosí dio plata durante siglos.",
+   "La Flota de Indias llevaba la plata a Sevilla en convoyes.",
+   "Felipe II construyó El Escorial.",
+   "El galeón de Manila unió Asia y América de 1565 a 1815.",
+   "En Lepanto, en 1571, la Liga Santa venció a los otomanos.",
+   "En 1580 Felipe II heredó Portugal."
+  ],
+  "en": [
+   "Charles V united Spain, the Holy Roman Empire and America.",
+   "Potosí's Cerro Rico gave silver for centuries.",
+   "The treasure fleet carried silver to Seville in convoys.",
+   "Philip II built El Escorial.",
+   "The Manila galleon linked Asia and America from 1565 to 1815.",
+   "At Lepanto, in 1571, the Holy League defeated the Ottomans.",
+   "In 1580 Philip II inherited Portugal."
+  ]
+ }
 }

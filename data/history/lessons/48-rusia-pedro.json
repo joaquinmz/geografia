@@ -1,110 +1,454 @@
 {
-  "id": "48-rusia-pedro",
-  "title": {
-    "es": "La Rusia de Pedro el Grande",
-    "en": "Peter the Great's Russia"
-  },
-  "era": {
-    "year": [1682, 1796]
-  },
-  "style": "parchment",
-  "aliases": {
-    "Rusia": "Russia",
-    "Pedro": "Peter",
-    "Grande": "Great",
-    "Moscú": "Moscow",
-    "San": "Saint",
-    "Petersburgo": "Petersburg",
-    "Báltico": "Baltic",
-    "Suecia": "Sweden",
-    "Poltava": "Poltava",
-    "Catalina": "Catherine",
-    "Románov": "Románov",
-    "Eurasia": "Eurasia",
-    "Europa": "Europe"
-  },
-  "sources": [
-    "es:Pedro I de Rusia",
-    "es:Imperio ruso",
-    "en:Peter the Great",
-    "en:Russian Empire",
-    "en:Saint Petersburg",
-    "en:Moscow",
-    "en:Great Northern War",
-    "en:Battle of Poltava",
-    "en:Catherine the Great"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "Pedro el Grande y el mar Báltico", "en": "Peter the Great and the Baltic Sea" },
-      "year": 1703,
-      "card": { "es": "1682–1725", "en": "1682–1725" },
-      "camera": { "center": [34, 57], "zoom": 4.2, "duration": 4200 },
-      "zones": [
-        { "ids": ["643"], "color": "#38bdf8", "label": { "es": "Imperio ruso", "en": "Russian Empire" } }
-      ],
-      "markers": [
-        { "label": { "es": "Moscú", "en": "Moscow" }, "place": "en:Moscow", "kind": "city" },
-        { "label": { "es": "San Petersburgo", "en": "Saint Petersburg" }, "place": "en:Saint Petersburg", "kind": "star" }
-      ],
-      "text": {
-        "es": "Zar desde 1682 y primer emperador de Rusia en 1721, Pedro el Grande transformó el país. Fundó San Petersburgo junto al río Neva y el mar Báltico como nueva ventana hacia Europa.",
-        "en": "Tsar from 1682 and Russia's first emperor from 1721, Peter the Great reshaped the state, establishing Saint Petersburg on the Neva River at the Baltic Sea."
-      },
-      "photo": "Peter_de_Grote.jpg"
-    },
-    {
-      "title": { "es": "La batalla de Poltava", "en": "The Battle of Poltava" },
-      "year": 1709,
-      "card": { "es": "8 de julio de 1709", "en": "8 July 1709" },
-      "camera": { "center": [34.5528, 49.6314], "zoom": 5.6, "duration": 4000 },
-      "arrows": [
-        { "path": [[37.6, 55.75], [34.55, 49.63]], "color": "#38bdf8", "icon": "⚔️", "ms": 3400 }
-      ],
-      "markers": [
-        { "label": { "es": "Poltava", "en": "Poltava" }, "place": "en:Battle of Poltava", "kind": "battle" }
-      ],
-      "text": {
-        "es": "Durante la Gran Guerra del Norte (1700–1721) contra Suecia, Pedro venció de forma decisiva en la batalla de Poltava el 8 de julio de 1709, iniciando la supremacía rusa en Europa oriental.",
-        "en": "During the Great Northern War (1700–1721) against Sweden, Tsar Peter won a decisive victory at the Battle of Poltava on 8 July 1709, marking the rise of Russian supremacy in Eastern Europe."
-      },
-      "photo": "Marten's_Poltava.jpg"
-    },
-    {
-      "title": { "es": "Catalina la Grande y un imperio gigante", "en": "Catherine the Great and a vast empire" },
-      "year": 1762,
-      "clear": true,
-      "camera": { "center": [60, 58], "zoom": 2.6, "duration": 4200 },
-      "text": {
-        "es": "Más tarde, Catalina la Grande reinó más de 34 años (1762–1796). El Imperio ruso, en pie de 1721 a 1917, se extendió por inmensos territorios a través del norte de Eurasia.",
-        "en": "Later, Catherine the Great reigned for over 34 years (1762–1796). Lasting from 1721 to 1917, the Russian Empire spanned vast territories across northern Eurasia."
-      },
-      "ask": {
-        "q": { "es": "¿Qué batalla de 1709 aseguró la supremacía rusa frente a Suecia?", "en": "Which 1709 battle secured Russian supremacy over Sweden?" },
-        "options": [
-          { "es": "La batalla de Poltava", "en": "The Battle of Poltava" },
-          { "es": "La batalla de Moscú", "en": "The Battle of Moscow" },
-          { "es": "La batalla del Neva", "en": "The Battle of the Neva" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "La batalla de Poltava (8 de julio de 1709), gran punto de inflexión de la Gran Guerra del Norte.",
-          "en": "The Battle of Poltava (8 July 1709), the decisive battle of the Great Northern War."
-        }
-      },
-      "photo": "Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "Pedro el Grande modernizó Rusia, fundó San Petersburgo y proclamó el Imperio ruso en 1721.",
-      "La victoria en Poltava (1709) convirtió a Rusia en gran potencia frente a Suecia.",
-      "Catalina la Grande consolidó un imperio que duró hasta 1917."
+ "id": "48-rusia-pedro",
+ "title": {
+  "es": "La Rusia de Pedro el Grande",
+  "en": "Peter the Great's Russia"
+ },
+ "era": {
+  "year": [
+   1697,
+   1782
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Pedro el Grande": "Peter the Great",
+  "Pedro I": "Peter I",
+  "Pedro": "Peter",
+  "Rusia": "Russia",
+  "Gran Embajada": "Grand Embassy",
+  "Zaandam": "Zaandam",
+  "Ámsterdam": "Amsterdam",
+  "Compañía Neerlandesa de las Indias Orientales": "Dutch East India Company",
+  "Deptford": "Deptford",
+  "Londres": "London",
+  "Moscú": "Moscow",
+  "Europa": "Europe",
+  "Europa occidental": "Western Europe",
+  "boyardos": "Boyars",
+  "Viejos Creyentes": "Old Believers",
+  "Gran Guerra del Norte": "Great Northern War",
+  "Suecia": "Sweden",
+  "Carlos XII": "Charles XII",
+  "Narva": "Narva",
+  "San Petersburgo": "Saint Petersburg",
+  "Nevá": "Neva",
+  "isla de las Liebres": "Hare Island",
+  "Fortaleza de San Pedro y San Pablo": "Peter and Paul Fortress",
+  "Poltava": "Poltava",
+  "Báltico": "Baltic",
+  "Nystad": "Nystad",
+  "Imperio ruso": "Russian Empire",
+  "Senado": "Senate",
+  "Catalina la Grande": "Catherine the Great",
+  "Falconet": "Falconet",
+  "Jinete de Bronce": "Bronze Horseman",
+  "Piedra del Trueno": "Thunder Stone",
+  "Pushkin": "Pushkin",
+  "Goliat": "Goliath",
+  "Imperator": "Imperator",
+  "Padre de la Patria": "Father of the Fatherland"
+ },
+ "sources": [
+  "es:Pedro I de Rusia",
+  "en:Peter the Great",
+  "en:Grand Embassy",
+  "en:Saint Petersburg",
+  "en:Great Northern War",
+  "en:Battle of Poltava",
+  "en:Peter and Paul Fortress",
+  "en:Russian Empire",
+  "en:Bronze Horseman"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un zar de incógnito",
+    "en": "A tsar incognito"
+   },
+   "year": 1697,
+   "card": {
+    "es": "Marzo de 1697",
+    "en": "March 1697"
+   },
+   "camera": {
+    "center": [
+     18.0,
+     54.5
     ],
-    "en": [
-      "Peter the Great founded Saint Petersburg and established the Russian Empire in 1721.",
-      "Victory at Poltava (1709) established Russian power over Sweden.",
-      "Catherine the Great consolidated an empire lasting until 1917."
-    ]
+    "zoom": 3.8,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       37.62,
+       55.75
+      ],
+      [
+       24.1,
+       56.95
+      ],
+      [
+       20.5,
+       54.7
+      ],
+      [
+       13.4,
+       52.5
+      ],
+      [
+       4.82,
+       52.44
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐴",
+     "ms": 5000
+    },
+    {
+     "path": [
+      [
+       4.82,
+       52.44
+      ],
+      [
+       4.9,
+       52.37
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🔨",
+     "delay": 5000,
+     "ms": 1000
+    },
+    {
+     "path": [
+      [
+       4.9,
+       52.37
+      ],
+      [
+       2.0,
+       51.8
+      ],
+      [
+       -0.03,
+       51.48
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⛵",
+     "delay": 6000,
+     "ms": 2500
+    }
+   ],
+   "text": {
+    "es": "En marzo de 1697, el zar Pedro I viajó de incógnito por Europa occidental con una gran comitiva, la «Gran Embajada». Hacía más de cien años que un zar no salía de Rusia. En Ámsterdam trabajó cuatro meses en un astillero de la Compañía Neerlandesa de las Indias Orientales.",
+    "en": "In March 1697, Tsar Peter I traveled “incognito” to Western Europe on an 18-month journey, the so-called “Grand Embassy”. He was the first tsar to leave Russia for more than 100 years. In Amsterdam he gained practical experience in a shipyard of the Dutch East India Company for four months."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué hizo Pedro en Ámsterdam?",
+     "en": "What did Peter do in Amsterdam?"
+    },
+    "options": [
+     {
+      "es": "Trabajar en un astillero",
+      "en": "Work in a shipyard"
+     },
+     {
+      "es": "Estudiar pintura",
+      "en": "Study painting"
+     },
+     {
+      "es": "Casarse con una princesa",
+      "en": "Marry a princess"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Trabajó en un astillero y ayudó a construir un barco. Después usó lo aprendido para crear la marina rusa.",
+     "en": "He worked in a shipyard and helped build a ship. Later he used that knowledge to help build Russia's navy."
+    }
+   },
+   "photo": "Member_of_Grand_Embassy_of_Peter_the_Great_by_Flemish_anonim_(1687,_priv.coll).png"
+  },
+  {
+   "title": {
+    "es": "Fuera barbas",
+    "en": "Off with the beards"
+   },
+   "year": 1698,
+   "camera": {
+    "center": [
+     37.62,
+     55.75
+    ],
+    "zoom": 5.5,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Pedro medía unos 2,03 metros, un gigante para su época. De vuelta, obligó a nobles y funcionarios a vestir a la europea y a cortarse la barba. Los boyardos que querían conservarla pagaban un impuesto de cien rublos al año. En 1699 cambió también el calendario.",
+    "en": "Peter reportedly stood 2.03 m tall, a giant for the time. Back home, he required courtiers and officials to wear European clothing and cut off their long beards. Boyars who sought to retain their beards had to pay an annual beard tax of one hundred rubles. In 1699 he also introduced a new calendar."
+   },
+   "stat": {
+    "value": 2.03,
+    "unit": {
+     "es": "metros",
+     "en": "metres"
+    },
+    "label": {
+     "es": "de altura, según se cuenta",
+     "en": "tall, reportedly"
+    }
+   },
+   "photo": "Peter_de_Grote.jpg"
+  },
+  {
+   "title": {
+    "es": "Derrota en Narva",
+    "en": "Defeat at Narva"
+   },
+   "year": 1700,
+   "card": {
+    "es": "Noviembre de 1700",
+    "en": "November 1700"
+   },
+   "camera": {
+    "center": [
+     26.0,
+     59.0
+    ],
+    "zoom": 5.2,
+    "duration": 4500
+   },
+   "highlight": [
+    "752"
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       18.07,
+       59.33
+      ],
+      [
+       22.0,
+       59.3
+      ],
+      [
+       28.19,
+       59.38
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⚔️",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "En 1700 Rusia y sus aliados atacaron Suecia: empezaba la Gran Guerra del Norte. Pero el joven rey sueco Carlos XII aplastó a los rusos en Narva en noviembre de ese año.",
+    "en": "In 1700 Russia and its allies attacked Sweden: the Great Northern War began. But the young Swedish king Charles XII parried the Russians at Narva in November 1700."
+   },
+   "photo": "Great_Northern_War_Collage.jpg"
+  },
+  {
+   "title": {
+    "es": "Una ciudad en el Nevá",
+    "en": "A city on the Neva"
+   },
+   "year": 1703,
+   "card": {
+    "es": "27 de mayo de 1703",
+    "en": "27 May 1703"
+   },
+   "camera": {
+    "center": [
+     30.317,
+     59.95
+    ],
+    "zoom": 13,
+    "pitch": 50,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "San Pedro y San Pablo",
+      "en": "Peter and Paul"
+     },
+     "place": "en:Peter and Paul Fortress",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El 27 de mayo de 1703, en una pequeña isla del río Nevá, la isla de las Liebres, Pedro fundó una fortaleza, junto a un fuerte sueco conquistado. Allí nació San Petersburgo.",
+    "en": "On 27 May 1703, on small Hare Island by the north bank of the Neva River, Peter established a fortress, on the site of a captured Swedish fortress. So Saint Petersburg was founded."
+   },
+   "photo": "RUS-2016-Aerial-SPB-Peter_and_Paul_Fortress_02.jpg"
+  },
+  {
+   "title": {
+    "es": "Poltava",
+    "en": "Poltava"
+   },
+   "year": 1709,
+   "card": {
+    "es": "8 de julio de 1709",
+    "en": "8 July 1709"
+   },
+   "camera": {
+    "center": [
+     34.5528,
+     49.6314
+    ],
+    "zoom": 8.5,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Poltava",
+      "en": "Poltava"
+     },
+     "place": "en:Battle of Poltava",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       24.0,
+       52.0
+      ],
+      [
+       30.0,
+       50.5
+      ],
+      [
+       34.4,
+       49.6
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⚔️",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "El 8 de julio de 1709, en Poltava, Pedro derrotó por completo al ejército de Carlos XII. Fue la batalla decisiva de la guerra. Suecia dejó de ser una gran potencia europea y empezó el dominio ruso en el Báltico.",
+    "en": "On 8 July 1709, at Poltava, Peter won a decisive victory over Charles XII. It was the decisive and largest battle of the war. The Swedish Empire lost its status as a European great power, and Russian supremacy in the Baltic began."
+   },
+   "photo": "Marten's_Poltava.jpg"
+  },
+  {
+   "title": {
+    "es": "La nueva capital",
+    "en": "The new capital"
+   },
+   "year": 1712,
+   "camera": {
+    "center": [
+     30.3086,
+     59.9375
+    ],
+    "zoom": 10,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "San Petersburgo",
+      "en": "Saint Petersburg"
+     },
+     "place": "en:Saint Petersburg",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En 1712 San Petersburgo se convirtió en la capital de Rusia, y lo seguiría siendo hasta 1918. Fue la capital del Imperio ruso durante casi dos siglos.",
+    "en": "In 1712 Saint Petersburg became the capital of Russia, and it remained so until 1918. It was the capital of the Russian Empire for almost two centuries."
+   },
+   "photo": "Spb_06-2017_img20_StMichael_Castle_(cropped).jpg"
+  },
+  {
+   "title": {
+    "es": "Emperador",
+    "en": "Emperor"
+   },
+   "year": 1721,
+   "camera": {
+    "center": [
+     60.0,
+     60.0
+    ],
+    "zoom": 2,
+    "duration": 4500
+   },
+   "highlight": [
+    "643"
+   ],
+   "text": {
+    "es": "En 1721, Suecia, agotada, firmó la paz de Nystad. Ese día el Senado dio a Pedro los títulos de «el Grande», «Padre de la Patria» e Imperator de toda Rusia. Nacía el Imperio ruso, que llegaría a ser el tercer imperio más grande de la historia.",
+    "en": "In 1721 an exhausted Sweden asked for peace. On the day of the announcement of the Treaty of Nystad, the Senate invested the tsar with the titles of Peter the Great, Father of the Fatherland, and Imperator of all Russia. The Russian Empire would become the third-largest empire in history."
+   },
+   "photo": "Inconnu_d'après_J.-M._Nattier,_Portrait_de_Pierre_Ier_(musée_de_l’Ermitage).jpg"
+  },
+  {
+   "title": {
+    "es": "El Jinete de Bronce",
+    "en": "The Bronze Horseman"
+   },
+   "year": 1782,
+   "camera": {
+    "center": [
+     30.3022,
+     59.9364
+    ],
+    "zoom": 14.5,
+    "pitch": 55,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Jinete de Bronce",
+      "en": "Bronze Horseman"
+     },
+     "place": "en:Bronze Horseman",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Pedro murió en 1725. En 1782, Catalina la Grande inauguró su estatua ecuestre, obra del francés Falconet. Su pedestal, la Piedra del Trueno, es la roca más grande jamás movida por seres humanos. La estatua inspiró a Pushkin el poema El jinete de bronce.",
+    "en": "Peter died in 1725. In 1782 his equestrian statue, commissioned by Catherine the Great and created by the French sculptor Falconet, opened to the public. Its pedestal, the Thunder Stone, is the largest stone ever moved by humans. The statue influenced Pushkin's 1833 poem of the same name."
+   },
+   "photo": "Bronze_Horseman.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "Pedro viajó de incógnito por Europa en 1697.",
+   "Obligó a los nobles a cortarse la barba.",
+   "En 1700 empezó la Gran Guerra del Norte contra Suecia.",
+   "Fundó San Petersburgo en 1703.",
+   "En Poltava, en 1709, venció a Carlos XII.",
+   "En 1721 se proclamó emperador.",
+   "El Jinete de Bronce lo recuerda desde 1782."
+  ],
+  "en": [
+   "Peter travelled incognito around Europe in 1697.",
+   "He made nobles cut off their beards.",
+   "In 1700 the Great Northern War against Sweden began.",
+   "He founded Saint Petersburg in 1703.",
+   "At Poltava, in 1709, he defeated Charles XII.",
+   "In 1721 he became emperor.",
+   "The Bronze Horseman has honoured him since 1782."
+  ]
+ }
 }

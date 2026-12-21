@@ -1,115 +1,501 @@
 {
-  "id": "42-ming-qing",
-  "title": {
-    "es": "China: Ming y Qing",
-    "en": "China: Ming and Qing"
-  },
-  "era": {
-    "year": [1368, 1912]
-  },
-  "style": "parchment",
-  "aliases": {
-    "China": "China",
-    "Ming": "Ming",
-    "Qing": "Qing",
-    "Yuan": "Yuan",
-    "Pekín": "Beijing",
-    "Ciudad": "City",
-    "Prohibida": "Forbidden",
-    "Zheng": "Zheng",
-    "He": "He",
-    "Yongle": "Yongle",
-    "Índico": "Indian",
-    "Kangxi": "Kangxi",
-    "Qianlong": "Qianlong",
-    "Han": "Han"
-  },
-  "sources": [
-    "es:Dinastía Ming",
-    "es:Dinastía Qing",
-    "es:Zheng He",
-    "en:Ming dynasty",
-    "en:Qing dynasty",
-    "en:Forbidden City",
-    "en:Beijing",
-    "en:Zheng He",
-    "en:Ming treasure voyages",
-    "en:Kangxi Emperor",
-    "en:Qianlong Emperor"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "La Ciudad Prohibida de los Ming", "en": "The Ming Forbidden City" },
-      "year": 1420,
-      "card": { "es": "1368–1644", "en": "1368–1644" },
-      "camera": { "center": [116.3908, 39.9158], "zoom": 5.8, "pitch": 45, "duration": 4200 },
-      "zones": [
-        { "ids": ["156"], "color": "#f59e0b", "label": { "es": "China Ming y Qing", "en": "Ming and Qing China" } }
-      ],
-      "markers": [
-        { "label": { "es": "Ciudad Prohibida (Pekín)", "en": "Forbidden City (Beijing)" }, "place": "en:Forbidden City", "kind": "star" }
-      ],
-      "text": {
-        "es": "Tras caer la dinastía mongol Yuan, los Ming gobernaron China entre 1368 y 1644. Desde 1420 la Ciudad Prohibida de Pekín fue el centro del poder imperial, residencia de 24 emperadores Ming y Qing.",
-        "en": "Following the Yuan dynasty, the Ming ruled China from 1368 to 1644. From 1420, Beijing's Forbidden City served as the political heart of China, housing twenty-four Ming and Qing emperors."
-      },
-      "photo": "The_Forbidden_City_-_View_from_Coal_Hill.jpg"
-    },
-    {
-      "title": { "es": "Los viajes de Zheng He", "en": "The voyages of Zheng He" },
-      "year": 1415,
-      "card": { "es": "1405–1433", "en": "1405–1433" },
-      "camera": { "center": [85, 14], "zoom": 3, "duration": 4400 },
-      "arrows": [
-        { "path": [[118.8, 32], [103.8, 1.3], [80, 7], [55.13, 11.73], [40, -3]], "color": "#38bdf8", "icon": "⛵", "ms": 4200 }
-      ],
-      "text": {
-        "es": "Entre 1405 y 1433, por orden del emperador Yongle, el almirante Zheng He dirigió siete grandes expediciones marítimas por el mar de China Meridional y el océano Índico, ampliando el prestigio y el comercio chino.",
-        "en": "Between 1405 and 1433, under the Yongle Emperor, Admiral Zheng He led seven far-reaching ocean voyages across the South China Sea and Indian Ocean, expanding China's diplomatic and commercial reach."
-      },
-      "ask": {
-        "q": { "es": "¿Cuántas grandes expediciones marítimas dirigió el almirante Zheng He entre 1405 y 1433?", "en": "How many major maritime voyages did Admiral Zheng He lead between 1405 and 1433?" },
-        "options": [
-          { "es": "Siete expediciones", "en": "Seven voyages" },
-          { "es": "Dos expediciones", "en": "Two voyages" },
-          { "es": "Veinticuatro expediciones", "en": "Twenty-four voyages" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "Siete grandes viajes oceánicos por el océano Índico al mando de la flota del tesoro Ming.",
-          "en": "Seven great ocean voyages across the Indian Ocean commanding the Ming treasure fleet."
-        }
-      },
-      "photo": "Zheng_He_Malacca_3.jpg"
-    },
-    {
-      "title": { "es": "La última dinastía: los Qing", "en": "The final dynasty: the Qing" },
-      "year": 1700,
-      "card": { "es": "1644–1912", "en": "1644–1912" },
-      "clear": true,
-      "camera": { "center": [108, 37], "zoom": 3.8, "duration": 4200 },
-      "text": {
-        "es": "En 1644 la dinastía manchú Qing sustituyó a los Ming y gobernó hasta 1912. Emperadores como Kangxi (61 años de reinado) y Qianlong llevaron al imperio a una gran extensión y prosperidad.",
-        "en": "In 1644 the Manchu-led Qing dynasty replaced the Ming and ruled until 1912. Long-reigning rulers such as the Kangxi Emperor (61 years) and Qianlong presided over vast territorial reach."
-      },
-      "stat": {
-        "value": 61,
-        "unit": { "es": "años", "en": "years" },
-        "label": { "es": "de reinado del emperador Kangxi, el más largo de China", "en": "reign of the Kangxi Emperor, the longest in Chinese history" }
-      },
-      "photo": "清圣祖康熙皇帝朝服像.jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "La dinastía Ming (1368–1644) construyó la Ciudad Prohibida en Pekín.",
-      "El almirante Zheng He dirigió siete viajes marítimos por el océano Índico (1405–1433).",
-      "Los Qing (1644–1912) fueron la última dinastía imperial de China."
+ "id": "42-ming-qing",
+ "title": {
+  "es": "China: Ming y Qing",
+  "en": "China: Ming and Qing"
+ },
+ "era": {
+  "year": [
+   1368,
+   1912
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Ming": "Ming",
+  "Qing": "Qing",
+  "Yuan": "Yuan",
+  "mongoles": "Mongol",
+  "Hongwu": "Hongwu",
+  "Yongle": "Yongle",
+  "Yongzheng": "Yongzheng",
+  "Nankín": "Nanjing",
+  "Pekín": "Beijing",
+  "Ciudad Prohibida": "Forbidden City",
+  "Zheng He": "Zheng He",
+  "Gran Muralla": "Great Wall",
+  "Li Zicheng": "Li Zicheng",
+  "Wu Sangui": "Wu Sangui",
+  "paso de Shanhai": "Shanhai Pass",
+  "Shanhai": "Shanhai",
+  "manchúes": "Manchu",
+  "Shenyang": "Shenyang",
+  "Kangxi": "Kangxi",
+  "Taiwán": "Taiwan",
+  "Qianlong": "Qianlong",
+  "Xinjiang": "Xinjiang",
+  "Macartney": "Macartney",
+  "Jorge III": "George III",
+  "Chengde": "Chengde",
+  "Gran Bretaña": "Britain",
+  "Imperio Celeste": "Celestial Empire",
+  "China": "China",
+  "África": "Africa",
+  "Arabia": "Arabia",
+  "Asia": "Asia",
+  "Shun": "Shun",
+  "Xinhai": "Xinhai",
+  "UNESCO": "UNESCO",
+  "Tres Feudatarios": "Three Feudatories",
+  "Revolución de Xinhai": "Xinhai Revolution",
+  "Siku Quanshu": "Siku Quanshu"
+ },
+ "sources": [
+  "es:Dinastía Ming",
+  "es:Dinastía Qing",
+  "en:Ming dynasty",
+  "en:Forbidden City",
+  "en:Zheng He",
+  "en:Great Wall of China",
+  "en:Qing dynasty",
+  "en:Kangxi Emperor",
+  "en:Qianlong Emperor",
+  "en:Macartney Embassy"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Adiós a los mongoles",
+    "en": "Farewell to the Mongols"
+   },
+   "year": 1368,
+   "camera": {
+    "center": [
+     110.0,
+     33.0
     ],
-    "en": [
-      "The Ming dynasty (1368–1644) built Beijing's Forbidden City.",
-      "Admiral Zheng He led seven Indian Ocean voyages between 1405 and 1433.",
-      "The Qing (1644–1912) were China's final imperial dynasty."
-    ]
+    "zoom": 3.6,
+    "duration": 4500
+   },
+   "highlight": [
+    "156"
+   ],
+   "text": {
+    "es": "En 1368, tras el hundimiento de la dinastía Yuan de los mongoles, el emperador Hongwu fundó la dinastía Ming. Gobernaría China hasta 1644, y sería la última dinastía imperial dirigida por los propios chinos han.",
+    "en": "In 1368, following the collapse of the Mongol-led Yuan dynasty, the Hongwu Emperor founded the Ming dynasty. It ruled China until 1644, and was the last imperial dynasty of China ruled by the Han Chinese."
+   },
+   "photo": "Map_of_Ming_Chinese_empire_1415_(cropped_2).jpg"
+  },
+  {
+   "title": {
+    "es": "Las flotas del tesoro",
+    "en": "The treasure fleets"
+   },
+   "year": 1405,
+   "card": {
+    "es": "De 1405 a 1433",
+    "en": "From 1405 to 1433"
+   },
+   "camera": {
+    "center": [
+     90.0,
+     10.0
+    ],
+    "zoom": 2.4,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       118.8,
+       32.0
+      ],
+      [
+       110.0,
+       10.0
+      ],
+      [
+       100.0,
+       4.0
+      ],
+      [
+       80.0,
+       6.0
+      ],
+      [
+       72.0,
+       12.0
+      ],
+      [
+       56.0,
+       22.0
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🚢",
+     "ms": 5500
+    },
+    {
+     "path": [
+      [
+       80.0,
+       6.0
+      ],
+      [
+       60.0,
+       2.0
+      ],
+      [
+       40.12,
+       -3.22
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🚢",
+     "delay": 4000,
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "Entre 1405 y 1433, el almirante Zheng He dirigió siete grandes viajes de las flotas del tesoro por el océano Índico, hasta Arabia y la costa de África.",
+    "en": "Between 1405 and 1433, admiral Zheng He commanded seven treasure voyages across the Indian Ocean, reaching as far as Arabia and the eastern coasts of Africa."
+   },
+   "photo": "2016_Malakka,_Stadhuys_(09).jpg"
+  },
+  {
+   "title": {
+    "es": "La Ciudad Prohibida",
+    "en": "The Forbidden City"
+   },
+   "year": 1420,
+   "card": {
+    "es": "Capital desde 1420",
+    "en": "Capital from 1420"
+   },
+   "camera": {
+    "center": [
+     116.3908,
+     39.9158
+    ],
+    "zoom": 14,
+    "pitch": 55,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Ciudad Prohibida",
+      "en": "Forbidden City"
+     },
+     "place": "en:Forbidden City",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El emperador Yongle trasladó la capital de Nankín a Pekín y allí levantó la Ciudad Prohibida. Desde 1420 hasta 1924 fue el centro del poder en China. Hoy es el mayor complejo de palacios reales conservado del mundo.",
+    "en": "The Yongle Emperor moved the capital from Nanjing to Beijing and constructed the Forbidden City. From 1420 to 1924 it was the center of political power in China. It is the largest preserved royal palace complex still standing in the world."
+   },
+   "photo": "The_Forbidden_City_-_View_from_Coal_Hill.jpg"
+  },
+  {
+   "title": {
+    "es": "La muralla de los Ming",
+    "en": "The Ming wall"
+   },
+   "year": 1500,
+   "camera": {
+    "center": [
+     116.5644,
+     40.4314
+    ],
+    "zoom": 12,
+    "pitch": 60,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Gran Muralla",
+      "en": "Great Wall"
+     },
+     "place": "en:Great Wall of China",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Contra los pueblos de la estepa, los Ming reforzaron la Gran Muralla. Sus tramos más conocidos son de esta época. Sumando todos sus tramos de todas las épocas, mide 21.196 kilómetros.",
+    "en": "Against the peoples of the steppe, the Ming strengthened the Great Wall. Its best-known sections were built by the Ming dynasty. Counting all its sections from every era, it spans 21,196 km in total."
+   },
+   "stat": {
+    "value": 21196,
+    "unit": {
+     "es": "kilómetros",
+     "en": "kilometres"
+    },
+    "label": {
+     "es": "suman todos sus tramos",
+     "en": "of walls in total"
+    }
+   },
+   "photo": "The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+  },
+  {
+   "title": {
+    "es": "Se abre la puerta",
+    "en": "The gate opens"
+   },
+   "year": 1644,
+   "camera": {
+    "center": [
+     119.5,
+     40.5
+    ],
+    "zoom": 5.4,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       123.43,
+       41.8
+      ],
+      [
+       121.0,
+       40.8
+      ],
+      [
+       119.75,
+       40.0
+      ]
+     ],
+     "color": "#c084fc",
+     "icon": "🐎",
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       119.75,
+       40.0
+      ],
+      [
+       118.0,
+       40.0
+      ],
+      [
+       116.39,
+       39.92
+      ]
+     ],
+     "color": "#c084fc",
+     "icon": "🐎",
+     "delay": 3000,
+     "ms": 2500
+    }
+   ],
+   "text": {
+    "es": "En 1644, los rebeldes de Li Zicheng tomaron Pekín. Entonces el general Wu Sangui abrió el paso de Shanhai al ejército de los manchúes, que derrotó a los rebeldes y se quedó con la capital. Empezaba la dinastía Qing.",
+    "en": "In 1644, Beijing fell to a rebellion led by Li Zicheng. Then the Ming general Wu Sangui opened the Shanhai Pass to the Manchu Qing army, which defeated the rebels and seized the capital. So began the Qing dynasty."
+   }
+  },
+  {
+   "title": {
+    "es": "Kangxi",
+    "en": "Kangxi"
+   },
+   "year": 1661,
+   "card": {
+    "es": "De 1661 a 1722",
+    "en": "From 1661 to 1722"
+   },
+   "camera": {
+    "center": [
+     112.0,
+     33.0
+    ],
+    "zoom": 3.4,
+    "duration": 4500
+   },
+   "highlight": [
+    "156",
+    "158"
+   ],
+   "text": {
+    "es": "El emperador Kangxi reinó 61 años, más que ningún otro emperador chino. Aplastó la revuelta de los Tres Feudatarios y obligó a someterse a Taiwán y a los mongoles del norte.",
+    "en": "The Kangxi Emperor reigned for 61 years, the longest-reigning emperor in Chinese history. He suppressed the Revolt of the Three Feudatories and forced Taiwan and the Mongols in the north to submit."
+   },
+   "stat": {
+    "value": 61,
+    "unit": {
+     "es": "años",
+     "en": "years"
+    },
+    "label": {
+     "es": "de reinado",
+     "en": "of reign"
+    }
+   },
+   "photo": "清圣祖康熙皇帝朝服像.jpg"
+  },
+  {
+   "title": {
+    "es": "Qianlong",
+    "en": "Qianlong"
+   },
+   "year": 1735,
+   "card": {
+    "es": "De 1735 a 1796",
+    "en": "From 1735 to 1796"
+   },
+   "camera": {
+    "center": [
+     100.0,
+     38.0
+    ],
+    "zoom": 3,
+    "duration": 4500
+   },
+   "highlight": [
+    "156",
+    "496",
+    "158"
+   ],
+   "text": {
+    "es": "Qianlong, hijo de Yongzheng, reinó de 1735 a 1796. Sus campañas conquistaron Xinjiang, y mandó reunir la Siku Quanshu, la mayor colección de textos de la historia china. Los Qing reunieron el territorio que es la base de la China actual.",
+    "en": "Qianlong reigned from 1735 until 1796. His campaigns conquered Xinjiang, and he ordered the Siku Quanshu, the largest collection ever made of Chinese history. The Qing assembled the territorial base for modern China."
+   },
+   "photo": "乾隆皇帝朝服像轴.png"
+  },
+  {
+   "title": {
+    "es": "No necesitamos nada",
+    "en": "We need nothing"
+   },
+   "year": 1793,
+   "camera": {
+    "center": [
+     117.9,
+     40.97
+    ],
+    "zoom": 6.5,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       113.54,
+       22.2
+      ],
+      [
+       118.0,
+       30.0
+      ],
+      [
+       117.5,
+       38.5
+      ],
+      [
+       116.39,
+       39.92
+      ],
+      [
+       117.9,
+       40.97
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "⛵",
+     "ms": 4500,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "En 1793 llegó la embajada británica de Macartney, que se reunió con Qianlong en Chengde. Gran Bretaña quería comerciar. El emperador respondió a Jorge III que el Imperio Celeste lo tenía todo y no necesitaba las manufacturas de los bárbaros de fuera.",
+    "en": "In 1793 the British Macartney Embassy met the Qianlong Emperor at Chengde. Britain wanted trade. The emperor replied to George III that the Celestial Empire possesses all things and has no need to import the manufactures of outside barbarians."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué contestó Qianlong a los británicos?",
+     "en": "What did Qianlong answer the British?"
+    },
+    "options": [
+     {
+      "es": "Que China no necesitaba sus productos",
+      "en": "That China did not need their goods"
+     },
+     {
+      "es": "Que abría todos sus puertos",
+      "en": "That he opened all his ports"
+     },
+     {
+      "es": "Que le declaraba la guerra",
+      "en": "That he declared war"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Que el Imperio Celeste lo tenía todo. Aun así, se fijó en la superioridad militar de algunos regalos, como seis cañones de bronce.",
+     "en": "That the Celestial Empire had everything. Even so, he noted the military superiority implied by gifts such as six brass cannon."
+    }
+   },
+   "photo": "LordMacartneyEmbassyToChina1793.jpg"
+  },
+  {
+   "title": {
+    "es": "El último emperador",
+    "en": "The last emperor"
+   },
+   "year": 1912,
+   "card": {
+    "es": "Febrero de 1912",
+    "en": "February 1912"
+   },
+   "camera": {
+    "center": [
+     116.3908,
+     39.9158
+    ],
+    "zoom": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Ciudad Prohibida",
+      "en": "Forbidden City"
+     },
+     "place": "en:Forbidden City",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En el siglo diecinueve llegaron las derrotas ante los europeos y las rebeliones. La Revolución de Xinhai, en octubre de 1911, llevó a la abdicación del último emperador en febrero de 1912. Los Qing fueron la última dinastía imperial de China.",
+    "en": "In the 19th century came defeats and rebellions. The Xinhai Revolution of October 1911 led to the abdication of the last emperor in February 1912. The Qing was the last imperial dynasty in Chinese history."
+   }
   }
+ ],
+ "summary": {
+  "es": [
+   "Los Ming gobernaron China de 1368 a 1644.",
+   "Yongle levantó la Ciudad Prohibida en Pekín.",
+   "Zheng He dirigió siete viajes por el Índico.",
+   "Los tramos más conocidos de la Gran Muralla son Ming.",
+   "En 1644 los manchúes fundaron la dinastía Qing.",
+   "Kangxi y Qianlong llevaron el imperio a su apogeo.",
+   "El último emperador abdicó en 1912."
+  ],
+  "en": [
+   "The Ming ruled China from 1368 to 1644.",
+   "Yongle built the Forbidden City in Beijing.",
+   "Zheng He led seven voyages across the Indian Ocean.",
+   "The best-known Great Wall sections are Ming.",
+   "In 1644 the Manchu Qing took power.",
+   "Kangxi and Qianlong brought the empire to its height.",
+   "The last emperor abdicated in 1912."
+  ]
+ }
 }
