@@ -1,0 +1,409 @@
+{
+ "id": "05-egipto",
+ "title": {
+  "es": "El Egipto de los faraones",
+  "en": "The Egypt of the pharaohs"
+ },
+ "era": {
+  "year": [
+   -3150,
+   -30
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Egipto": "Egypt",
+  "Nilo": "Nile",
+  "Menes": "Menes",
+  "Narmer": "Narmer",
+  "Alto Egipto": "Upper Egypt",
+  "Bajo Egipto": "Lower Egypt",
+  "Guiza": "Giza",
+  "Keops": "Cheops",
+  "Jufu": "Khufu",
+  "Kefrén": "Khafre",
+  "Esfinge": "Sphinx",
+  "Imperio Antiguo": "Old Kingdom",
+  "Imperio Nuevo": "New Kingdom",
+  "Tebas": "Thebes",
+  "Menfis": "Memphis",
+  "Valle de los Reyes": "Valley of the Kings",
+  "Tutankamón": "Tutankhamun",
+  "Howard Carter": "Howard Carter",
+  "Ramsés": "Ramesses",
+  "Abu Simbel": "Abu Simbel",
+  "Nefertari": "Nefertari",
+  "Kadesh": "Kadesh",
+  "Asuán": "Aswan",
+  "Rosetta": "Rosetta",
+  "Champollion": "Champollion",
+  "Ptolomeo": "Ptolemy",
+  "Cleopatra": "Cleopatra",
+  "Roma": "Roman",
+  "Alejandro Magno": "Alexander the Great",
+  "Siete Maravillas": "Seven Wonders",
+  "África": "Africa",
+  "Hapy": "Hapy",
+  "Akhet": "Akhet",
+  "Karnak": "Karnak",
+  "Imperio romano": "Roman Empire",
+  "Sudán": "Sudan"
+ },
+ "sources": [
+  "en:Ancient Egypt",
+  "es:Antiguo Egipto",
+  "es:Nilo",
+  "en:Great Pyramid of Giza",
+  "en:Great Sphinx of Giza",
+  "es:Tutankamón",
+  "en:Tutankhamun",
+  "en:Ramesses II",
+  "en:Abu Simbel",
+  "es:Abu Simbel",
+  "en:Rosetta Stone",
+  "es:Piedra de Rosetta",
+  "en:Cleopatra"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "El regalo del Nilo",
+    "en": "The gift of the Nile"
+   },
+   "year": -3150,
+   "camera": {
+    "center": [
+     31.5,
+     26.5
+    ],
+    "zoom": 4.6,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       32.9,
+       24.0
+      ],
+      [
+       32.7,
+       25.7
+      ],
+      [
+       31.5,
+       27.5
+      ],
+      [
+       31.2,
+       30.0
+      ],
+      [
+       31.1,
+       31.3
+      ]
+     ],
+     "color": "#38bdf8",
+     "icon": "⛵",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "Egipto vivía gracias al Nilo, de 6853 km, considerado el río más largo del mundo. Cada año, de junio a septiembre, sus inundaciones dejaban un limo negro y fértil. Hacia el 3150 a. C., Menes unió el Alto y el Bajo Egipto: nacía una de las cunas de la civilización.",
+    "en": "Egypt lived thanks to the Nile, 6,853 km long and considered the world's longest river. Every year, from June to September, its floods left fertile black silt. Around 3150 BC, Menes united Upper and Lower Egypt: a cradle of civilization was born."
+   },
+   "photo": "River-Nile-near-Aswan.jpg"
+  },
+  {
+   "title": {
+    "es": "La Gran Pirámide",
+    "en": "The Great Pyramid"
+   },
+   "year": -2600,
+   "card": {
+    "es": "Hacia el 2600 a. C.",
+    "en": "Around 2600 BC"
+   },
+   "camera": {
+    "center": [
+     31.134,
+     29.979
+    ],
+    "zoom": 9,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Gran Pirámide",
+      "en": "Great Pyramid"
+     },
+     "place": "en:Great Pyramid of Giza",
+     "kind": "star"
+    },
+    {
+     "label": {
+      "es": "Esfinge",
+      "en": "Sphinx"
+     },
+     "place": "en:Great Sphinx of Giza",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La Gran Pirámide de Guiza fue la tumba del faraón Keops. Se construyó hacia el 2600 a. C. en unos 26 años y medía 146,6 metros: fue la construcción humana más alta del mundo durante más de 3700 años. Es la más antigua de las Siete Maravillas y la única que sigue en pie.",
+    "en": "The Great Pyramid of Giza was the tomb of Pharaoh Khufu ('Cheops'). It was built c. 2600 BC over a period of about 26 years and stood 146.6 metres tall: the world's tallest human-made structure for more than 3,700 years. It is the oldest of the Seven Wonders and the only one largely intact."
+   },
+   "stat": {
+    "value": 146.6,
+    "unit": {
+     "es": "metros",
+     "en": "metres"
+    },
+    "label": {
+     "es": "de altura original",
+     "en": "original height"
+    }
+   },
+   "photo": "All_Gizah_Pyramids-2.jpg"
+  },
+  {
+   "title": {
+    "es": "La Esfinge",
+    "en": "The Sphinx"
+   },
+   "year": -2550,
+   "camera": {
+    "center": [
+     31.1376,
+     29.9753
+    ],
+    "zoom": 9.6,
+    "pitch": 45,
+    "bearing": -30,
+    "duration": 3000
+   },
+   "text": {
+    "es": "A su lado, la Gran Esfinge: un león tumbado con cabeza humana, tallado en la roca caliza. Es la escultura monumental más antigua de Egipto, del reinado de Keops o de su hijo Kefrén, y mira hacia el este, hacia donde sale el sol.",
+    "en": "Beside it, the Great Sphinx: a resting lion with a human head, carved from limestone bedrock. It is the oldest known monumental sculpture in Egypt, from the reign of Khufu or Khafre, and it faces east."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Para qué servían las pirámides de Guiza?",
+     "en": "What were the Giza pyramids for?"
+    },
+    "options": [
+     {
+      "es": "Eran tumbas de faraones",
+      "en": "They were pharaohs' tombs"
+     },
+     {
+      "es": "Eran graneros",
+      "en": "They were granaries"
+     },
+     {
+      "es": "Eran observatorios",
+      "en": "They were observatories"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Eran tumbas: la Gran Pirámide sirvió de tumba al faraón Keops, de la cuarta dinastía del Imperio Antiguo.",
+     "en": "They were tombs: the Great Pyramid served as the tomb of Pharaoh Khufu, of the Fourth Dynasty of the Old Kingdom."
+    }
+   },
+   "photo": "Great_Sphinx_of_Giza_May_2015.JPG"
+  },
+  {
+   "title": {
+    "es": "El niño faraón",
+    "en": "The boy pharaoh"
+   },
+   "year": -1323,
+   "camera": {
+    "center": [
+     32.6,
+     25.74
+    ],
+    "zoom": 9,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Valle de los Reyes",
+      "en": "Valley of the Kings"
+     },
+     "place": "en:Valley of the Kings",
+     "kind": "star"
+    },
+    {
+     "label": {
+      "es": "Karnak",
+      "en": "Karnak"
+     },
+     "place": "en:Karnak",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Siglos después, los faraones se enterraban en el Valle de los Reyes, junto a Tebas. Allí, en 1922, Howard Carter descubrió casi intacta la tumba de Tutankamón, que murió hacia los 19 años. El hallazgo dio la vuelta al mundo.",
+    "en": "Centuries later, pharaohs were buried in the Valley of the Kings, near Thebes. There, in 1922, Howard Carter found the almost intact tomb of Tutankhamun, who died around the age of 19. The discovery caught the attention of the world's press."
+   },
+   "photo": "CairoEgMuseumTaaMaskMostlyPhotographed.jpg"
+  },
+  {
+   "title": {
+    "es": "Ramsés el Grande",
+    "en": "Ramesses the Great"
+   },
+   "year": -1250,
+   "camera": {
+    "center": [
+     31.6256,
+     22.3369
+    ],
+    "zoom": 9,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Abu Simbel",
+      "en": "Abu Simbel"
+     },
+     "place": "en:Abu Simbel",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Ramsés II reinó 66 años y es considerado el faraón más poderoso del Imperio Nuevo. Mandó tallar en la montaña los templos de Abu Simbel, con cuatro estatuas gigantes suyas y, a sus pies, su esposa Nefertari y sus hijos.",
+    "en": "Ramesses II reigned for 66 years and is regarded as the most powerful pharaoh of the New Kingdom. He had the temples of Abu Simbel carved out of the mountainside, with huge figures of himself and, by his feet, his wife Nefertari and children."
+   },
+   "ask": {
+    "q": {
+     "es": "En el siglo XX, los templos de Abu Simbel se cortaron en bloques y se movieron. ¿Por qué?",
+     "en": "In the 20th century, the Abu Simbel temples were cut into blocks and moved. Why?"
+    },
+    "options": [
+     {
+      "es": "Para que no los inundara una presa",
+      "en": "So a dam wouldn't flood them"
+     },
+     {
+      "es": "Para llevarlos a un museo",
+      "en": "To take them to a museum"
+     },
+     {
+      "es": "Por un terremoto",
+      "en": "Because of an earthquake"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El traslado fue necesario para que no quedaran sumergidos bajo el embalse de la presa de Asuán.",
+     "en": "The move was needed so they would not be submerged by the reservoir of the Aswan Dam."
+    }
+   },
+   "stat": {
+    "value": 66,
+    "unit": {
+     "es": "años",
+     "en": "years"
+    },
+    "label": {
+     "es": "de reinado de Ramsés II",
+     "en": "of Ramesses II's reign"
+    }
+   },
+   "photo": "Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg"
+  },
+  {
+   "title": {
+    "es": "La piedra que hablaba tres idiomas",
+    "en": "The stone that spoke three languages"
+   },
+   "year": -196,
+   "camera": {
+    "center": [
+     30.6,
+     31.2
+    ],
+    "zoom": 7,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Rosetta",
+      "en": "Rosetta"
+     },
+     "at": [
+      30.42,
+      31.4
+     ],
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Durante siglos nadie supo leer los jeroglíficos. La clave fue la piedra de Rosetta, con un decreto del 196 a. C. escrito tres veces: en jeroglíficos, en demótico y en griego antiguo. Comparándolos, Champollion logró descifrar la escritura egipcia.",
+    "en": "For centuries nobody could read hieroglyphs. The key was the Rosetta Stone, with a decree from 196 BC written three times: in hieroglyphic, Demotic and Ancient Greek. Comparing them, Champollion deciphered the Egyptian scripts."
+   },
+   "photo": "Rosetta_Stone.JPG"
+  },
+  {
+   "title": {
+    "es": "Cleopatra, la última faraona",
+    "en": "Cleopatra, the last pharaoh"
+   },
+   "year": -30,
+   "camera": {
+    "center": [
+     29.92,
+     31.2
+    ],
+    "zoom": 7,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Alejandría",
+      "en": "Alexandria"
+     },
+     "at": [
+      29.92,
+      31.2
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "La última gran reina fue Cleopatra VII, de la dinastía ptolemaica, descendiente de un general de Alejandro Magno. Fue la única de su familia que aprendió la lengua egipcia. Tras su muerte, en el 30 a. C., Egipto pasó a ser una provincia del Imperio romano.",
+    "en": "The last great queen was Cleopatra VII of the Ptolemaic dynasty, descendant of a general of Alexander the Great. She was the only Ptolemaic ruler known to have learned the Egyptian language. After her death in 30 BC, Egypt became a province of the Roman Empire."
+   },
+   "photo": "Kleopatra-VII.-Altes-Museum-Berlin1.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Egipto dependía de las crecidas del Nilo.",
+   "Hacia el 3150 a. C. Menes unió el Alto y el Bajo Egipto.",
+   "La Gran Pirámide, tumba de Keops, se construyó hacia el 2600 a. C.",
+   "En 1922 Howard Carter encontró la tumba de Tutankamón.",
+   "Ramsés II mandó tallar los templos de Abu Simbel.",
+   "La piedra de Rosetta permitió descifrar los jeroglíficos.",
+   "Tras Cleopatra (30 a. C.), Egipto pasó a ser provincia romana."
+  ],
+  "en": [
+   "Egypt depended on the Nile floods.",
+   "Around 3150 BC Menes united Upper and Lower Egypt.",
+   "The Great Pyramid, Khufu's tomb, was built c. 2600 BC.",
+   "In 1922 Howard Carter found Tutankhamun's tomb.",
+   "Ramesses II had the Abu Simbel temples carved.",
+   "The Rosetta Stone made it possible to decipher hieroglyphs.",
+   "After Cleopatra (30 BC), Egypt became a Roman province."
+  ]
+ }
+}
