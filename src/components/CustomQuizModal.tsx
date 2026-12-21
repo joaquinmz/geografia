@@ -1,7 +1,8 @@
 import React, { useMemo, useState } from 'react';
 import { Check, Search, Sparkles, X } from 'lucide-react';
 import { COUNTRIES } from '../data/countries';
-import { iso2ToFlag } from '../lib/geoUtils';
+import { getContinentLabel, iso2ToFlag } from '../lib/geoUtils';
+import { L, countryName } from '../lib/i18n';
 import { ContinentId, CustomQuiz, PlayableQuizMode } from '../types/geo';
 
 interface CustomQuizModalProps {
@@ -36,7 +37,7 @@ export const CustomQuizModal: React.FC<CustomQuizModalProps> = ({
       if (continentFilter !== 'all' && c.continent !== continentFilter) return false;
       if (q) {
         return (
-          c.name.toLowerCase().includes(q) || c.capital.toLowerCase().includes(q)
+          c.name.toLowerCase().includes(q) || countryName(c.name, c.iso2).toLowerCase().includes(q) || c.capital.toLowerCase().includes(q)
         );
       }
       return true;
@@ -65,7 +66,7 @@ export const CustomQuizModal: React.FC<CustomQuizModalProps> = ({
 
   const handleSubmit = () => {
     if (selectedIds.length < 2) return;
-    const cleanTitle = title.trim() || `Mi Quiz (${selectedIds.length} países)`;
+    const cleanTitle = title.trim() || L(`Mi Quiz (${selectedIds.length} países)`, `My quiz (${selectedIds.length} countries)`);
     onSaveAndPlay({
       title: cleanTitle,
       mode,
@@ -82,9 +83,9 @@ export const CustomQuizModal: React.FC<CustomQuizModalProps> = ({
           <div className="flex items-center gap-2.5">
             <Sparkles className="h-5 w-5 text-emerald-400" />
             <div>
-              <h2 className="text-base font-bold text-white">Crear Quiz Personalizado</h2>
+              <h2 className="text-base font-bold text-white">{L('Crear Quiz Personalizado', 'Create a custom quiz')}</h2>
               <p className="text-xs text-slate-400">
-                Elige exactamente los países que quieres practicar
+                {L('Elige exactamente los países que quieres practicar', 'Pick exactly the countries you want to practise')}
               </p>
             </div>
           </div>
@@ -102,7 +103,7 @@ export const CustomQuizModal: React.FC<CustomQuizModalProps> = ({
               type="text"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              placeholder="Nombre del quiz (ej. Examen de Asia)"
+              placeholder={L('Nombre del quiz (ej. Examen de Asia)', 'Quiz name (e.g. Asia exam)')}
               className="rounded-xl border border-white/15 bg-slate-950/60 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-emerald-400/60 focus:outline-none"
             />
             <div className="grid grid-cols-3 gap-1 rounded-xl bg-slate-950/60 p-1 border border-white/10">
@@ -116,7 +117,7 @@ export const CustomQuizModal: React.FC<CustomQuizModalProps> = ({
                       : 'text-slate-400 hover:text-white'
                   }`}
                 >
-                  {m === 'countries' ? 'Países' : m === 'capitals' ? 'Capitales' : 'Ciudades'}
+                  {m === 'countries' ? L('Países', 'Countries') : m === 'capitals' ? L('Capitales', 'Capitals') : L('Ciudades', 'Cities')}
                 </button>
               ))}
             </div>
@@ -134,7 +135,7 @@ export const CustomQuizModal: React.FC<CustomQuizModalProps> = ({
                       : 'bg-white/5 text-slate-300 hover:bg-white/10'
                   }`}
                 >
-                  {c.label}
+                  {c.id === 'all' ? L('Todos', 'All') : getContinentLabel(c.id)}
                 </button>
               ))}
             </div>
@@ -145,7 +146,7 @@ export const CustomQuizModal: React.FC<CustomQuizModalProps> = ({
                 type="text"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                placeholder="Filtrar país..."
+                placeholder={L('Filtrar país...', 'Filter countries...')}
                 className="w-full rounded-lg border border-white/10 bg-slate-950/60 py-1 pl-8 pr-2.5 text-xs text-white placeholder:text-slate-500 focus:border-sky-400/50 focus:outline-none"
               />
             </div>
@@ -160,11 +161,11 @@ export const CustomQuizModal: React.FC<CustomQuizModalProps> = ({
                 onClick={selectAllVisible}
                 className="text-sky-300 hover:underline"
               >
-                Seleccionar visibles
+                {L('Seleccionar visibles', 'Select visible')}
               </button>
               {selectedIds.length > 0 && (
                 <button onClick={clearSelection} className="text-slate-400 hover:text-white">
-                  Limpiar
+                  {L('Limpiar', 'Clear')}
                 </button>
               )}
             </div>
@@ -187,7 +188,7 @@ export const CustomQuizModal: React.FC<CustomQuizModalProps> = ({
                 >
                   <span className="flex min-w-0 items-center gap-1.5">
                     <span>{iso2ToFlag(country.iso2)}</span>
-                    <span className="truncate font-medium">{country.name}</span>
+                    <span className="truncate font-medium">{countryName(country.name, country.iso2)}</span>
                   </span>
                   {checked && <Check className="h-3.5 w-3.5 shrink-0 text-emerald-400" />}
                 </button>
@@ -201,14 +202,14 @@ export const CustomQuizModal: React.FC<CustomQuizModalProps> = ({
             onClick={onClose}
             className="rounded-xl px-4 py-2 text-xs font-semibold text-slate-300 hover:bg-white/10"
           >
-            Cancelar
+            {L('Cancelar', 'Cancel')}
           </button>
           <button
             disabled={selectedIds.length < 2}
             onClick={handleSubmit}
             className="rounded-xl bg-gradient-to-r from-emerald-500 to-sky-500 px-5 py-2 text-xs font-bold text-slate-950 shadow transition disabled:opacity-40"
           >
-            Guardar y jugar ({selectedIds.length})
+            {L('Guardar y jugar', 'Save and play')} ({selectedIds.length})
           </button>
         </div>
       </div>

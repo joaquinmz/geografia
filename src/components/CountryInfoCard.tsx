@@ -2,6 +2,7 @@ import React from 'react';
 import { Landmark, MapPin, Play, Users, Maximize2, X } from 'lucide-react';
 import { getContinentLabel, getSubregionLabel, iso2ToFlag } from '../lib/geoUtils';
 import { Country, SpainSubdivision } from '../types/geo';
+import { L, countryName } from '../lib/i18n';
 
 interface CountryInfoCardProps {
   country: Country | null;
@@ -21,17 +22,17 @@ export const CountryInfoCard: React.FC<CountryInfoCardProps> = ({
   if (!country && !subdivision) return null;
 
   const isSpainSub = Boolean(subdivision);
-  const title = subdivision ? subdivision.name : country!.name;
+  const title = subdivision ? subdivision.name : countryName(country!.name, country!.iso2);
   const subtitle = subdivision
     ? subdivision.kind === 'ccaa'
-      ? 'Comunidad / Ciudad Autónoma · España'
-      : `Provincia · ${subdivision.parentName}`
+      ? L('Comunidad / Ciudad Autónoma · España', 'Autonomous community / city · Spain')
+      : `${L('Provincia', 'Province')} · ${subdivision.parentName}`
     : `${getContinentLabel(country!.continent)} · ${getSubregionLabel(country!.subregion)}`;
   const flag = iso2ToFlag(subdivision ? 'ES' : country!.iso2);
   const capital = subdivision ? subdivision.capital : country!.capital;
   const populationM = subdivision ? subdivision.populationM : country!.populationM;
   const areaKm2 = subdivision ? subdivision.areaKm2 : country!.areaKm2;
-  const codeLabel = subdivision ? 'Código INE' : 'Código ISO';
+  const codeLabel = subdivision ? L('Código INE', 'INE code') : L('Código ISO', 'ISO code');
   const codeValue = subdivision ? subdivision.ineCode : country!.iso2;
 
   return (
@@ -46,7 +47,7 @@ export const CountryInfoCard: React.FC<CountryInfoCardProps> = ({
         </div>
         <button
           onClick={onClose}
-          aria-label="Cerrar tarjeta"
+          aria-label={L('Cerrar tarjeta', 'Close card')}
           className="rounded-xl p-1.5 text-slate-400 transition hover:bg-white/10 hover:text-white"
         >
           <X className="h-4 w-4" />
@@ -64,20 +65,20 @@ export const CountryInfoCard: React.FC<CountryInfoCardProps> = ({
         <div className="rounded-2xl bg-white/[0.05] p-2.5 border border-white/10">
           <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
             <Users className="h-3 w-3 text-sky-400" />
-            Población
+            {L('Población', 'Population')}
           </div>
           <div className="mt-0.5 font-bold text-white">
             {populationM
               ? populationM >= 1
                 ? `${populationM.toFixed(2)} M`
-                : `${Math.round(populationM * 1000)} mil`
+                : `${Math.round(populationM * 1000)} ${L('mil', 'k')}`
               : '—'}
           </div>
         </div>
         <div className="rounded-2xl bg-white/[0.05] p-2.5 border border-white/10">
           <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
             <Maximize2 className="h-3 w-3 text-emerald-400" />
-            Superficie
+            {L('Superficie', 'Area')}
           </div>
           <div className="mt-0.5 font-bold text-white">
             {areaKm2 ? `${areaKm2.toLocaleString('es-ES')} km²` : '—'}
@@ -101,8 +102,8 @@ export const CountryInfoCard: React.FC<CountryInfoCardProps> = ({
         >
           <Play className="h-3.5 w-3.5 fill-current" />
           {subdivision!.kind === 'ccaa'
-            ? 'Practicar Comunidades Autónomas'
-            : 'Practicar Provincias de España'}
+            ? L('Practicar Comunidades Autónomas', 'Practise the autonomous communities')
+            : L('Practicar Provincias de España', 'Practise the provinces of Spain')}
         </button>
       ) : (
         <button
@@ -110,7 +111,7 @@ export const CountryInfoCard: React.FC<CountryInfoCardProps> = ({
           className="mt-3.5 flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-sky-500 to-emerald-500 py-2.5 text-xs font-bold text-slate-950 shadow transition hover:brightness-110 active:scale-[0.98]"
         >
           <Play className="h-3.5 w-3.5 fill-current" />
-          Practicar quiz de {getSubregionLabel(country!.subregion)}
+          {L('Practicar quiz de', 'Practise quiz:')} {getSubregionLabel(country!.subregion)}
         </button>
       )}
     </div>

@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { formatDuration, iso2ToFlag } from '../lib/geoUtils';
 import { QuizMode, RegionScope } from '../types/geo';
+import { L } from '../lib/i18n';
 
 interface QuizHUDProps {
   regionName: string;
@@ -68,26 +69,26 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
   const modeBadgeLabel =
     mode === 'countries'
       ? regionScope === 'spain-ccaa'
-        ? 'CC. AA.'
+        ? L('CC. AA.', 'Regions')
         : regionScope === 'spain-provinces'
-        ? 'Provincias'
-        : 'Países'
+        ? L('Provincias', 'Provinces')
+        : L('Países', 'Countries')
       : mode === 'capitals'
-      ? 'Capitales'
+      ? L('Capitales', 'Capitals')
       : mode === 'cities'
-      ? 'Ciudades'
+      ? L('Ciudades', 'Cities')
       : 'Atlas 3D';
 
   const promptVerb =
     mode === 'countries'
       ? regionScope === 'spain-ccaa'
-        ? 'Encuentra la comunidad autónoma'
+        ? L('Encuentra la comunidad autónoma', 'Find the region')
         : regionScope === 'spain-provinces'
-        ? 'Encuentra la provincia'
-        : 'Encuentra el país'
+        ? L('Encuentra la provincia', 'Find the province')
+        : L('Encuentra el país', 'Find the country')
       : mode === 'capitals'
-      ? 'Encuentra la capital'
-      : 'Encuentra la ciudad';
+      ? L('Encuentra la capital', 'Find the capital')
+      : L('Encuentra la ciudad', 'Find the city');
 
   return (
     <header className="safe-top-hud pointer-events-none fixed inset-x-0 top-0 z-30 flex flex-col items-center gap-2 px-3 pb-3 sm:px-4">
@@ -97,11 +98,11 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
           {/* Botón claro para salir del mapa y volver al menú */}
           <button
             onClick={onOpenCatalog}
-            aria-label="Salir al menú de quizzes"
+            aria-label={L('Salir al menú de quizzes', 'Back to the quiz menu')}
             className="flex min-h-[38px] shrink-0 items-center gap-1.5 rounded-xl border border-rose-400/45 bg-rose-500/25 px-3.5 py-2 text-xs font-bold text-rose-100 transition hover:bg-rose-500/35 active:scale-95"
           >
             <ArrowLeft className="h-4 w-4 text-rose-300" />
-            <span>Salir</span>
+            <span>{L('Salir', 'Exit')}</span>
           </button>
 
           <button
@@ -137,7 +138,7 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
         ) : (
           <div className="hidden items-center gap-1.5 text-xs font-medium text-sky-200/80 md:flex">
             <Compass className="h-3.5 w-3.5 text-sky-400" />
-            <span>Toca cualquier territorio del globo para ver sus datos</span>
+            <span>{L('Toca cualquier territorio del globo para ver sus datos', 'Tap any territory on the globe to see its facts')}</span>
           </div>
         )}
 
@@ -146,25 +147,25 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
           {canInstallApp && onInstallApp && (
             <button
               onClick={onInstallApp}
-              title="Instalar app en el móvil"
+              title={L('Instalar app en el móvil', 'Install the app on your phone')}
               className="flex h-8 items-center gap-1 rounded-xl border border-emerald-400/40 bg-emerald-500/20 px-2.5 text-[11px] font-bold text-emerald-200 transition hover:bg-emerald-500/30 active:scale-95"
             >
               <Download className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">Instalar</span>
+              <span className="hidden sm:inline">{L('Instalar', 'Install')}</span>
             </button>
           )}
           {mode !== 'explore' && (
             <>
               <button
                 onClick={onToggleHintInfo}
-                title={showHintInfo ? 'Ocultar pistas (bandera/país)' : 'Mostrar pistas (bandera/país)'}
+                title={showHintInfo ? L('Ocultar pistas (bandera/país)', 'Hide hints (flag/country)') : L('Mostrar pistas (bandera/país)', 'Show hints (flag/country)')}
                 className="flex h-8 w-8 items-center justify-center rounded-xl bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
               >
                 {showHintInfo ? <Eye className="h-4 w-4" /> : <EyeOff className="h-4 w-4" />}
               </button>
               <button
                 onClick={onRestart}
-                title="Reiniciar quiz"
+                title={L('Reiniciar quiz', 'Restart quiz')}
                 className="flex h-8 w-8 items-center justify-center rounded-xl bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
               >
                 <RotateCcw className="h-4 w-4" />
@@ -173,14 +174,14 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
           )}
           <button
             onClick={onToggleSound}
-            title={soundEnabled ? 'Silenciar sonidos' : 'Activar sonidos'}
+            title={soundEnabled ? L('Silenciar sonidos', 'Mute sounds') : L('Activar sonidos', 'Turn on sounds')}
             className="flex h-8 w-8 items-center justify-center rounded-xl bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
           >
             {soundEnabled ? <Volume2 className="h-4 w-4" /> : <VolumeX className="h-4 w-4" />}
           </button>
           <button
             onClick={onOpenCloud}
-            title="Guardado local y conexión Supabase"
+            title={L('Guardado local y conexión Supabase', 'Local save and Supabase connection')}
             className={`flex h-8 w-8 items-center justify-center rounded-xl transition ${
               isSupabaseConnected
                 ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-400/30'
@@ -218,7 +219,7 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
             </div>
 
             <div className="flex shrink-0 items-center gap-2">
-              <div className="flex items-center gap-1" title="Intentos fallidos en este objetivo">
+              <div className="flex items-center gap-1" title={L('Intentos fallidos en este objetivo', 'Failed attempts on this target')}>
                 {[0, 1, 2].map((idx) => (
                   <span
                     key={idx}
@@ -230,7 +231,7 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
               </div>
               <button
                 onClick={onRevealHint}
-                title="Mostrar ubicación (pista)"
+                title={L('Mostrar ubicación (pista)', 'Show location (hint)')}
                 className="flex h-8 w-8 items-center justify-center rounded-xl border border-amber-400/30 bg-amber-500/15 text-amber-300 transition hover:bg-amber-500/25 active:scale-95"
               >
                 <HelpCircle className="h-4 w-4" />

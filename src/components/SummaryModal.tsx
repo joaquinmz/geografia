@@ -2,6 +2,7 @@ import React from 'react';
 import { Award, Clock, LayoutGrid, RefreshCw, RotateCcw, Target, Trophy } from 'lucide-react';
 import { formatDuration } from '../lib/geoUtils';
 import { ItemOutcome, PlayableQuizMode } from '../types/geo';
+import { L } from '../lib/i18n';
 
 interface SummaryModalProps {
   isOpen: boolean;
@@ -39,16 +40,16 @@ export const SummaryModal: React.FC<SummaryModalProps> = ({
   const failedCount = vals.filter((v) => v === 'failed').length;
 
   const modeLabel =
-    mode === 'countries' ? 'Países' : mode === 'capitals' ? 'Capitales' : 'Ciudades';
+    mode === 'countries' ? L('Países', 'Countries') : mode === 'capitals' ? L('Capitales', 'Capitals') : L('Ciudades', 'Cities');
 
   const medalText =
     scorePercent >= 95
-      ? '¡Maestro de la Geografía!'
+      ? L('¡Maestro de la Geografía!', 'Geography master!')
       : scorePercent >= 80
-      ? '¡Excelente resultado!'
+      ? L('¡Excelente resultado!', 'Excellent result!')
       : scorePercent >= 60
-      ? '¡Buen progreso!'
-      : '¡Sigue practicando!';
+      ? L('¡Buen progreso!', 'Good progress!')
+      : L('¡Sigue practicando!', 'Keep practising!');
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/75 p-4 backdrop-blur-sm">
@@ -61,7 +62,7 @@ export const SummaryModal: React.FC<SummaryModalProps> = ({
           {isNewBest && (
             <div className="mb-2 inline-flex items-center gap-1 rounded-full bg-amber-400/20 px-3 py-0.5 text-[11px] font-bold text-amber-300 border border-amber-400/40">
               <Award className="h-3.5 w-3.5" />
-              ¡Nuevo récord personal!
+              {L('¡Nuevo récord personal!', 'New personal best!')}
             </div>
           )}
           <h2 className="text-xl font-extrabold text-white">{medalText}</h2>
@@ -76,7 +77,7 @@ export const SummaryModal: React.FC<SummaryModalProps> = ({
             <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-3.5 text-center">
               <div className="flex items-center justify-center gap-1 text-xs text-slate-400">
                 <Target className="h-3.5 w-3.5 text-emerald-400" />
-                Precisión
+                {L('Precisión', 'Accuracy')}
               </div>
               <div className="mt-1 text-2xl font-extrabold text-emerald-400">
                 {Math.round(scorePercent)}%
@@ -85,7 +86,7 @@ export const SummaryModal: React.FC<SummaryModalProps> = ({
             <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-3.5 text-center">
               <div className="flex items-center justify-center gap-1 text-xs text-slate-400">
                 <Clock className="h-3.5 w-3.5 text-sky-400" />
-                Tiempo
+                {L('Tiempo', 'Time')}
               </div>
               <div className="mt-1 font-mono text-2xl font-extrabold text-sky-300">
                 {formatDuration(durationMs)}
@@ -97,19 +98,19 @@ export const SummaryModal: React.FC<SummaryModalProps> = ({
           <div className="mt-4 grid grid-cols-4 gap-2 text-center text-xs">
             <div className="rounded-xl bg-green-500/15 py-2 border border-green-500/25">
               <div className="font-extrabold text-green-400">{firstCount}</div>
-              <div className="text-[10px] text-slate-400">1º intento</div>
+              <div className="text-[10px] text-slate-400">{L('1º intento', '1st try')}</div>
             </div>
             <div className="rounded-xl bg-yellow-500/15 py-2 border border-yellow-500/25">
               <div className="font-extrabold text-yellow-300">{secondCount}</div>
-              <div className="text-[10px] text-slate-400">2º intento</div>
+              <div className="text-[10px] text-slate-400">{L('2º intento', '2nd try')}</div>
             </div>
             <div className="rounded-xl bg-orange-500/15 py-2 border border-orange-500/25">
               <div className="font-extrabold text-orange-300">{thirdCount}</div>
-              <div className="text-[10px] text-slate-400">3º intento</div>
+              <div className="text-[10px] text-slate-400">{L('3º intento', '3rd try')}</div>
             </div>
             <div className="rounded-xl bg-red-500/15 py-2 border border-red-500/25">
               <div className="font-extrabold text-red-400">{failedCount}</div>
-              <div className="text-[10px] text-slate-400">Fallos</div>
+              <div className="text-[10px] text-slate-400">{L('Fallos', 'Misses')}</div>
             </div>
           </div>
 
@@ -121,7 +122,7 @@ export const SummaryModal: React.FC<SummaryModalProps> = ({
                 className="flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-amber-500 to-orange-500 py-3 text-sm font-bold text-slate-950 shadow-lg transition hover:brightness-110 active:scale-[0.98]"
               >
                 <RefreshCw className="h-4 w-4" />
-                Repasar los {failedIds.length} fallos
+                {L(`Repasar los ${failedIds.length} fallos`, `Review the ${failedIds.length} misses`)}
               </button>
             )}
             <div className="grid grid-cols-2 gap-2.5">
@@ -130,14 +131,14 @@ export const SummaryModal: React.FC<SummaryModalProps> = ({
                 className="flex items-center justify-center gap-2 rounded-2xl border border-sky-400/40 bg-sky-500/20 py-2.5 text-sm font-bold text-sky-200 transition hover:bg-sky-500/30"
               >
                 <RotateCcw className="h-4 w-4" />
-                Repetir
+                {L('Repetir', 'Play again')}
               </button>
               <button
                 onClick={onOpenCatalog}
                 className="flex items-center justify-center gap-2 rounded-2xl border border-white/15 bg-white/5 py-2.5 text-sm font-bold text-slate-200 transition hover:bg-white/10"
               >
                 <LayoutGrid className="h-4 w-4" />
-                Más quizzes
+                {L('Más quizzes', 'More quizzes')}
               </button>
             </div>
           </div>

@@ -1,3 +1,4 @@
+import { getLang } from '../lib/i18n';
 import { RegionPreset } from '../types/geo';
 
 export const REGION_PRESETS: RegionPreset[] = [
@@ -352,3 +353,43 @@ export const CONTINENT_TABS: {
   { id: 'america', label: 'América' },
   { id: 'oceania', label: 'Oceanía' },
 ];
+
+// Nombres y descripciones en inglés (botón ES/EN de la app).
+const REGION_EN: Record<string, [string, string]> = {
+  'es-ccaa': ['Regions of Spain', 'The 17 autonomous communities + Ceuta and Melilla on the 3D globe.'],
+  'es-provinces': ['Provinces of Spain (all)', 'The 50 provinces of Spain + Ceuta and Melilla, with capitals and an interactive map.'],
+  'es-provinces-norte': ['Provinces of northern Spain', 'Galicia, Asturias, Cantabria, Basque Country, Navarre, La Rioja, Aragon and Catalonia.'],
+  'es-provinces-centro': ['Provinces of central Spain', 'Castile and León, Madrid, Castilla-La Mancha and Extremadura.'],
+  'es-provinces-sur-islas': ['Provinces of the south and islands', 'Andalusia, Valencia, Murcia, Balearic Islands, Canary Islands, Ceuta and Melilla.'],
+  world: ['The whole world', 'The ultimate challenge with every continent on the 3D globe.'],
+  asia: ['All of Asia', 'From the Middle East to Japan and Indonesia.'],
+  'asia-este': ['East Asia', 'China, Japan, both Koreas, Mongolia and Taiwan.'],
+  'asia-sureste': ['Southeast Asia', 'Thailand, Vietnam, Indonesia, the Philippines, Malaysia and more.'],
+  'asia-sur': ['South Asia', 'India, Pakistan, Bangladesh, Nepal, Sri Lanka and the Maldives.'],
+  'asia-central': ['Central Asia', 'Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan.'],
+  'medio-oriente': ['Middle East and Caucasus', 'Turkey, Iran, Saudi Arabia, the Emirates, eastern Egypt and the Caucasus.'],
+  europa: ['All of Europe', 'Every European country, capital and major city.'],
+  'europa-occidental': ['Western Europe', 'France, Germany, the United Kingdom, Benelux, Switzerland and Austria.'],
+  'europa-sur': ['Southern Europe', 'Spain, Portugal, Italy, Greece and the Balkans.'],
+  'europa-norte': ['Northern Europe', 'The Nordic countries (Norway, Sweden, Finland, Iceland) and the Baltics.'],
+  'europa-oriental': ['Eastern Europe', 'Poland, Czechia, Hungary, Romania, Ukraine and Russia.'],
+  africa: ['All of Africa', 'The 54 African countries, their capitals and big cities.'],
+  'africa-norte': ['North Africa', 'Morocco, Algeria, Tunisia, Libya, Egypt and Sudan.'],
+  'africa-occidental': ['West Africa', 'Nigeria, Ghana, Senegal, Ivory Coast, Mali and more.'],
+  'africa-oriental': ['East Africa', 'Ethiopia, Kenya, Tanzania, Uganda, Madagascar and the Indian Ocean.'],
+  'africa-central': ['Central Africa', 'DR Congo, Cameroon, Chad, Angola, Gabon and more.'],
+  'africa-sur': ['Southern Africa', 'South Africa, Namibia, Botswana, Zimbabwe, Zambia, Lesotho and Eswatini.'],
+  america: ['All of the Americas', 'From Canada to Patagonia, including the Caribbean.'],
+  'america-norte': ['North America', 'Canada, the United States and Mexico.'],
+  'america-central-caribe': ['Central America and the Caribbean', 'Central America and the sovereign islands of the Caribbean Sea.'],
+  'america-sur': ['South America', 'Brazil, Argentina, Colombia, Peru, Chile and all their neighbours.'],
+  oceania: ['Oceania', 'Australia, New Zealand, Papua New Guinea and the Pacific islands.'],
+};
+const TAB_EN: Record<string, string> = { todos: 'All', espana: '🇪🇸 Spain', mundo: 'World', europa: 'Europe', africa: 'Africa', america: 'Americas', oceania: 'Oceania' };
+
+/** Nombre de la región en el idioma actual. */
+export const regionName = (p: { id: string; name: string }) => (getLang() === 'en' ? REGION_EN[p.id]?.[0] ?? p.name : p.name);
+/** Descripción de la región en el idioma actual. */
+export const regionDesc = (p: { id: string; description: string }) => (getLang() === 'en' ? REGION_EN[p.id]?.[1] ?? p.description : p.description);
+/** Pestaña de continente en el idioma actual. */
+export const tabLabel = (t: { id: string; label: string }) => (getLang() === 'en' ? TAB_EN[t.id] ?? t.label : t.label);

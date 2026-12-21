@@ -6,7 +6,8 @@ import { SummaryModal } from './components/SummaryModal';
 import { CountryInfoCard } from './components/CountryInfoCard';
 import { CustomQuizModal } from './components/CustomQuizModal';
 import { CloudSyncModal } from './components/CloudSyncModal';
-import { REGION_PRESETS } from './data/regions';
+import { REGION_PRESETS, regionName } from './data/regions';
+import { L, countryName, useLang } from './lib/i18n';
 import { COUNTRIES_BY_ID } from './data/countries';
 import { CITIES_BY_ID } from './data/cities';
 import { SPAIN_CITIES_BY_ID, SPAIN_SUBDIVISIONS_BY_ID } from './data/spain';
@@ -60,6 +61,7 @@ const DEFAULT_REGION =
   REGION_PRESETS.find((r) => r.id === 'es-ccaa') || REGION_PRESETS[0];
 
 export function App() {
+  const lang = useLang();
   const [activeRegion, setActiveRegion] = useState<RegionPreset>(DEFAULT_REGION);
   const [activeCustomQuiz, setActiveCustomQuiz] = useState<CustomQuiz | null>(null);
   const [mode, setMode] = useState<QuizMode>('countries');
@@ -276,7 +278,7 @@ export function App() {
       return {
         id: city.id,
         title: city.name,
-        subtitle: city.countryName,
+        subtitle: countryName(city.countryName, city.iso2),
         iso2: city.iso2,
         coords: city.coords,
       };
@@ -309,19 +311,20 @@ export function App() {
       return {
         id: country.id,
         title: country.capital,
-        subtitle: country.name,
+        subtitle: countryName(country.name, country.iso2),
         iso2: country.iso2,
         coords: country.capitalCoords,
       };
     }
     return {
       id: country.id,
-      title: country.name,
+      title: countryName(country.name, country.iso2),
       subtitle: null as string | null,
       iso2: country.iso2,
       coords: country.center,
     };
-  }, [currentTargetId, mode, regionScope, activeCityMap]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentTargetId, mode, regionScope, activeCityMap, lang]);
 
   const finishQuiz = useCallback(
     async (
@@ -370,8 +373,8 @@ export function App() {
                 ?.name
             : regionScope !== 'world'
             ? SPAIN_SUBDIVISIONS_BY_ID[clickedId]?.name
-            : COUNTRIES_BY_ID[clickedId]?.name;
-        if (label) showToast(`Ya encontraste ${label}`, 'info');
+            : COUNTRIES_BY_ID[clickedId] && countryName(COUNTRIES_BY_ID[clickedId].name, COUNTRIES_BY_ID[clickedId].iso2);
+        if (label) showToast(L(`Ya encontraste ${label}`, `You already found ${label}`), 'info');
         return;
       }
 
@@ -430,7 +433,7 @@ export function App() {
           }, 420);
         }
 
-        let clickedLabel = 'otro lugar';
+        let clickedLabel = L('otro lugar', 'somewhere else');
         if (mode === 'cities') {
           const c =
             activeCityMap[clickedId] || SPAIN_CITIES_BY_ID[clickedId] || CITIES_BY_ID[clickedId];
@@ -443,11 +446,11 @@ export function App() {
         } else {
           const c = COUNTRIES_BY_ID[clickedId];
           if (c) {
-            clickedLabel = mode === 'capitals' ? `${c.capital} (${c.name})` : c.name;
+            clickedLabel = mode === 'capitals' ? `${c.capital} (${countryName(c.name, c.iso2)})` : countryName(c.name, c.iso2);
           }
         }
 
-        showToast(`✗ Eso es ${clickedLabel}`, 'wrong');
+        showToast(L(`✗ Eso es ${clickedLabel}`, `✗ That's ${clickedLabel}`), 'wrong');
 
         if (nextAttempts >= 3) {
           setRevealedTargetCoords(currentTargetInfo.coords);
@@ -546,7 +549,7 @@ export function App() {
     setAttemptsOnCurrent((prev) => Math.max(prev, 3));
     setRevealedTargetCoords(currentTargetInfo.coords);
     setRevealedTargetLabel(currentTargetInfo.title);
-    showToast(`Ubicación de ${currentTargetInfo.title}`, 'info');
+    showToast(L(`Ubicación de ${currentTargetInfo.title}`, `Location of ${currentTargetInfo.title}`), 'info');
   }, [currentTargetInfo, showToast]);
 
   const pinItems = useMemo<GlobePinItem[]>(() => {
@@ -621,7 +624,7 @@ export function App() {
     [outcomes]
   );
 
-  const activeRegionLabel = activeCustomQuiz ? activeCustomQuiz.title : activeRegion.shortName;
+  const activeRegionLabel = activeCustomQuiz ? activeCustomQuiz.title : lang === 'en' ? regionName(activeRegion) : activeRegion.shortName;
 
   const handlePlaySubregionFromAtlas = (subregionId: string) => {
     const preset = REGION_PRESETS.find((r) => r.subregion === subregionId) || REGION_PRESETS[0];
