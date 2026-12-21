@@ -38,6 +38,23 @@ export interface LessonScene {
   /** Pregunta para pensar: la escena se para hasta que eliges, y luego se explica. */
   ask?: { q: Text; options: Text[]; answer: number; reveal: Text };
   photo?: { thumb: string; author: string; license: string; licenseUrl?: string | null; pageUrl: string };
+  /** Fotos y vídeos extra de los artículos (Commons), repartidos por el script al construir: modo documental. */
+  media?: LessonMedia[];
+}
+
+export interface LessonMedia {
+  type: 'image' | 'video';
+  /** Imagen (o fotograma del vídeo) a 1280 px. */
+  thumb?: string | null;
+  /** Vídeo WebM. */
+  src?: string;
+  author: string;
+  license: string;
+  pageUrl: string;
+  /** Archivo de procedencia: Wikimedia Commons, NASA o Internet Archive. */
+  from?: string;
+  /** Pie de foto del artículo de Wikipedia, en el idioma de ese artículo. */
+  caption?: { es?: string; en?: string };
 }
 
 export interface Lesson {

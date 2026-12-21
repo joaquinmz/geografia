@@ -272,29 +272,42 @@ function itemWords(it) {
   const txt = [it.caption?.es, it.caption?.en, it.desc, it.file.replace(/\.[a-z0-9]+$/i, '').replace(/[_\-.,()]/g, ' ')].filter(Boolean).join(' ');
   return new Set([...txt.matchAll(/[\p{L}]{4,}/gu)].map((m) => norm(m[0])));
 }
+/** Pie de foto sin las llamadas a notas ([12], [note 3]) y sin pies larguísimos. */
+function cleanCaption(c) {
+  const out = {};
+  for (const [k, v] of Object.entries(c ?? {})) {
+    const t = v.replace(/\[[^\]]*\]/g, '').replace(/\s+/g, ' ').trim();
+    if (t && t.length <= 160) out[k] = t;
+  }
+  return Object.keys(out).length ? out : undefined;
+}
+
 /** Reparte los archivos entre escenas: cada uno va a la escena con la que más palabras comparte (mín. 3 puntos). */
 function assignMedia(lesson, media, raw) {
   const per = lesson.scenes.map(() => []);
   if (!media?.items?.length) return per;
   const own = new Set(lesson.scenes.map((s) => s.photo?.replace(/_/g, ' ')).filter(Boolean));
   const sw = lesson.scenes.map(sceneWords);
+  // Una palabra que sale en muchas escenas («Egipto») apenas distingue: su peso se divide entre esas escenas.
+  const df = new Map();
+  for (const w of sw) for (const k of w.keys()) df.set(k, (df.get(k) ?? 0) + 1);
   for (const it of media.items) {
     if (own.has(it.file)) continue;
     const words = itemWords(it);
     let best = -1, bestScore = 0;
     sw.forEach((w, i) => {
       let sc = 0;
-      for (const [k, v] of w) if (words.has(k)) sc += v;
+      for (const [k, v] of w) if (words.has(k)) sc += v / df.get(k);
       if (sc > bestScore) { bestScore = sc; best = i; }
     });
-    if (best >= 0 && bestScore >= 3) per[best].push({ it, sc: bestScore + (it.type === 'video' ? 2 : 0) });
+    if (best >= 0 && bestScore >= 2.5) per[best].push({ it, sc: bestScore + (it.type === 'video' ? 2 : 0) });
   }
   // Hasta 4 por escena, los que más encajan primero (los vídeos ganan en el empate).
   return per.map((list) =>
     list.sort((a, b) => b.sc - a.sc).slice(0, 4).map(({ it }) => ({
       type: it.type, thumb: it.thumb, src: it.src ?? undefined, author: it.author, license: it.license, pageUrl: it.pageUrl,
       from: it.source === 'nasa' ? 'NASA' : it.source === 'archive' ? 'Internet Archive' : 'Wikimedia Commons',
-      caption: Object.keys(it.caption ?? {}).length ? it.caption : undefined,
+      caption: cleanCaption(it.caption),
     })),
   );
 }
