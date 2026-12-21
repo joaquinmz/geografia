@@ -1,3 +1,4 @@
+import { getLang } from './i18n';
 import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import type { FeatureCollection, Feature, Geometry, LineString, Point, Position } from 'geojson';
@@ -489,6 +490,7 @@ export const OUTCOME_COLORS: Record<ItemOutcome, string> = {
 };
 
 export function getContinentLabel(continent: string): string {
+  if (getLang() === 'en') return ({ europa: 'Europe', asia: 'Asia', africa: 'Africa', america: 'Americas', oceania: 'Oceania' } as Record<string, string>)[continent] ?? 'World';
   switch (continent) {
     case 'europa':
       return 'Europa';
@@ -526,5 +528,14 @@ export function getSubregionLabel(subregion: string): string {
     'america-sur': 'América del Sur',
     oceania: 'Oceanía',
   };
+  if (getLang() === 'en') {
+    const en: Record<string, string> = {
+      'europa-occidental': 'Western Europe', 'europa-norte': 'Northern Europe', 'europa-sur': 'Southern Europe', 'europa-oriental': 'Eastern Europe',
+      'asia-este': 'East Asia', 'asia-sureste': 'Southeast Asia', 'asia-sur': 'South Asia', 'asia-central': 'Central Asia', 'medio-oriente': 'Middle East',
+      'africa-norte': 'North Africa', 'africa-occidental': 'West Africa', 'africa-oriental': 'East Africa', 'africa-central': 'Central Africa', 'africa-sur': 'Southern Africa',
+      'america-norte': 'North America', 'america-central-caribe': 'Central America and Caribbean', 'america-sur': 'South America', oceania: 'Oceania',
+    };
+    return en[subregion] || map[subregion] || subregion;
+  }
   return map[subregion] || subregion;
 }

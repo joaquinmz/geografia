@@ -13,6 +13,7 @@ import {
 } from '../lib/geoUtils';
 import { Country, ItemOutcome, QuizMode, RegionScope, SpainSubdivision } from '../types/geo';
 import { COUNTRIES_BY_ID } from '../data/countries';
+import { L } from '../lib/i18n';
 
 export interface GlobePinItem {
   id: string;
@@ -777,18 +778,18 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
       <div className="fixed bottom-5 right-3.5 z-20 flex flex-col gap-2 sm:bottom-6 sm:right-5">
         <button
           onClick={() => setIsGlobe((v) => !v)}
-          title={isGlobe ? 'Cambiar a Mapa 2D' : 'Cambiar a Globo 3D'}
+          title={isGlobe ? L('Cambiar a Mapa 2D', 'Switch to 2D map') : L('Cambiar a Globo 3D', 'Switch to 3D globe')}
           className="flex h-11 items-center justify-center gap-1.5 rounded-2xl bg-slate-900/90 px-3 text-xs font-semibold text-sky-200 shadow-lg backdrop-blur border border-sky-400/30 transition hover:bg-slate-800 active:scale-95"
         >
           {isGlobe ? (
             <>
               <MapIcon className="h-4 w-4 text-sky-400" />
-              <span className="hidden sm:inline">Mapa 2D</span>
+              <span className="hidden sm:inline">{L('Mapa 2D', '2D map')}</span>
             </>
           ) : (
             <>
               <Globe className="h-4 w-4 text-emerald-400" />
-              <span className="hidden sm:inline">Globo 3D</span>
+              <span className="hidden sm:inline">{L('Globo 3D', '3D globe')}</span>
             </>
           )}
         </button>
@@ -796,7 +797,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
         <div className="flex flex-col overflow-hidden rounded-2xl bg-slate-900/90 shadow-lg backdrop-blur border border-white/15">
           <button
             onClick={() => handleZoom(0.9)}
-            aria-label="Acercar"
+            aria-label={L('Acercar', 'Zoom in')}
             className="flex h-10 w-11 items-center justify-center text-slate-200 transition hover:bg-white/10 active:scale-95"
           >
             <Plus className="h-4 w-4" />
@@ -804,7 +805,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
           <div className="h-px bg-white/10" />
           <button
             onClick={() => handleZoom(-0.9)}
-            aria-label="Alejar"
+            aria-label={L('Alejar', 'Zoom out')}
             className="flex h-10 w-11 items-center justify-center text-slate-200 transition hover:bg-white/10 active:scale-95"
           >
             <Minus className="h-4 w-4" />
@@ -812,8 +813,8 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
           <div className="h-px bg-white/10" />
           <button
             onClick={handleRecenter}
-            aria-label="Centrar región"
-            title="Centrar región"
+            aria-label={L('Centrar región', 'Centre region')}
+            title={L('Centrar región', 'Centre region')}
             className="flex h-10 w-11 items-center justify-center text-sky-300 transition hover:bg-white/10 active:scale-95"
           >
             <Compass className="h-4 w-4" />

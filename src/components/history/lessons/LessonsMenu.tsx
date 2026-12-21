@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Atom, CheckCircle2, ChevronDown, Globe2, Lock, PlayCircle, Swords, X } from 'lucide-react';
 import { tr, useLang } from '../../../lib/i18n';
 import { COURSES } from './curriculum';
+import { lessonCover } from './data';
 
 interface Props {
   ready: string[];
@@ -61,6 +62,35 @@ export const LessonsMenu: React.FC<Props> = ({ ready, done, onOpen, onClose }) =
             </button>
           ))}
         </div>
+
+        {/* Carrusel con las clases de este curso que ya se pueden ver, con su foto. */}
+        {(() => {
+          const avail = CURRICULUM.flatMap((u) => u.lessons).filter((l) => ready.includes(l.id));
+          if (!avail.length) return null;
+          return (
+            <div className="mt-5">
+              <p className="mb-2 text-[11px] font-bold uppercase tracking-widest text-slate-400">{lang === 'es' ? 'Listas para ver' : 'Ready to watch'}</p>
+              <div className="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2">
+                {avail.map((l) => {
+                  const cover = lessonCover(l.id);
+                  const isDone = done.includes(l.id);
+                  return (
+                    <button key={l.id} onClick={() => onOpen(l.id)} className="lesson-cover relative h-40 w-36 shrink-0 snap-start overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-amber-800/60 via-slate-800 to-sky-900/60 text-left">
+                      {cover && <img src={cover} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover" onError={(e) => ((e.target as HTMLImageElement).style.display = 'none')} />}
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
+                      {isDone && <CheckCircle2 size={18} className="absolute right-2 top-2 text-emerald-400 drop-shadow" />}
+                      <PlayCircle size={26} className="absolute left-2 top-2 text-amber-300 drop-shadow" />
+                      <div className="absolute inset-x-0 bottom-0 p-2.5">
+                        <p className="text-[10px] font-semibold uppercase tracking-wide text-amber-300">{tr(l.region, lang)}</p>
+                        <p className="text-sm font-bold leading-tight text-white">{tr(l.title, lang)}</p>
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          );
+        })()}
 
         <div className="mt-4 space-y-3">
           {CURRICULUM.map((u, ui) => {

@@ -12,7 +12,8 @@ import {
   Trophy,
   X,
 } from 'lucide-react';
-import { CONTINENT_TABS, REGION_PRESETS } from '../data/regions';
+import { CONTINENT_TABS, REGION_PRESETS, regionDesc, regionName, tabLabel } from '../data/regions';
+import { L } from '../lib/i18n';
 import {
   formatDuration,
   getCitiesForRegion,
@@ -39,13 +40,15 @@ interface QuizCatalogProps {
 const MODE_OPTIONS: {
   id: QuizMode;
   label: string;
+  labelEn: string;
   desc: string;
+  descEn: string;
   icon: React.ComponentType<{ className?: string }>;
 }[] = [
-  { id: 'countries', label: 'Territorios', desc: 'Países, CC. AA. o provincias', icon: Flag },
-  { id: 'capitals', label: 'Capitales', desc: 'Ubica cada capital', icon: Landmark },
-  { id: 'cities', label: 'Ciudades', desc: 'Grandes ciudades y pines', icon: Building2 },
-  { id: 'explore', label: 'Atlas 3D', desc: 'Explora libremente (StudyGe)', icon: Compass },
+  { id: 'countries', label: 'Territorios', labelEn: 'Territories', desc: 'Países, CC. AA. o provincias', descEn: 'Countries, regions or provinces', icon: Flag },
+  { id: 'capitals', label: 'Capitales', labelEn: 'Capitals', desc: 'Ubica cada capital', descEn: 'Place every capital', icon: Landmark },
+  { id: 'cities', label: 'Ciudades', labelEn: 'Cities', desc: 'Grandes ciudades y pines', descEn: 'Big cities and pins', icon: Building2 },
+  { id: 'explore', label: 'Atlas 3D', labelEn: '3D Atlas', desc: 'Explora libremente (StudyGe)', descEn: 'Explore freely (StudyGe)', icon: Compass },
 ];
 
 export const QuizCatalog: React.FC<QuizCatalogProps> = ({
@@ -71,6 +74,7 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
       if (q) {
         return (
           preset.name.toLowerCase().includes(q) ||
+          regionName(preset).toLowerCase().includes(q) ||
           preset.description.toLowerCase().includes(q)
         );
       }
@@ -91,16 +95,16 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
             </div>
             <div>
               <h2 className="text-lg font-bold tracking-tight text-white">
-                Catálogo de Quizzes — Geografía
+                {L('Catálogo de Quizzes — Geografía', 'Quiz catalogue — Geography')}
               </h2>
               <p className="text-xs text-slate-400">
-                Elige modo y continente o subregión (estilo Seterra sobre globo 3D)
+                {L('Elige modo y continente o subregión (estilo Seterra sobre globo 3D)', 'Pick a mode and a continent or subregion (Seterra-style on a 3D globe)')}
               </p>
             </div>
           </div>
           <button
             onClick={onClose}
-            aria-label="Cerrar catálogo"
+            aria-label={L('Cerrar catálogo', 'Close catalogue')}
             className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
           >
             <X className="h-5 w-5" />
@@ -129,8 +133,8 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
                     }`}
                   />
                   <div className="min-w-0">
-                    <div className="truncate text-xs font-bold">{opt.label}</div>
-                    <div className="truncate text-[10px] text-slate-400">{opt.desc}</div>
+                    <div className="truncate text-xs font-bold">{L(opt.label, opt.labelEn)}</div>
+                    <div className="truncate text-[10px] text-slate-400">{L(opt.desc, opt.descEn)}</div>
                   </div>
                 </button>
               );
@@ -153,7 +157,7 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
                       : 'bg-white/5 text-slate-300 hover:bg-white/10'
                   }`}
                 >
-                  {tab.label}
+                  {tabLabel(tab)}
                 </button>
               );
             })}
@@ -166,7 +170,7 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
                 type="text"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                placeholder="Buscar región (ej. Asia del Este)"
+                placeholder={L('Buscar región (ej. Asia del Este)', 'Search region (e.g. East Asia)')}
                 className="w-full rounded-xl border border-white/10 bg-slate-950/60 py-1.5 pl-8 pr-3 text-xs text-white placeholder:text-slate-500 focus:border-sky-400/60 focus:outline-none"
               />
             </div>
@@ -175,7 +179,7 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
               className="flex shrink-0 items-center gap-1 rounded-xl border border-emerald-400/40 bg-emerald-500/15 px-3 py-1.5 text-xs font-semibold text-emerald-300 transition hover:bg-emerald-500/25"
             >
               <Plus className="h-3.5 w-3.5" />
-              <span>Crear</span>
+              <span>{L('Crear', 'Create')}</span>
             </button>
           </div>
         </div>
@@ -187,7 +191,7 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
             <div className="mb-5">
               <div className="mb-2.5 flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-300">
                 <Sparkles className="h-3.5 w-3.5" />
-                Tus Quizzes Personalizados
+                {L('Tus Quizzes Personalizados', 'Your custom quizzes')}
               </div>
               <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                 {customQuizzes.map((cq) => {
@@ -204,17 +208,17 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
                         <div className="flex items-center gap-2">
                           <span className="text-sm font-bold text-white">{cq.title}</span>
                           <span className="rounded-md bg-emerald-500/20 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-300">
-                            {cq.countryIds.length} países
+                            {cq.countryIds.length} {L('países', 'countries')}
                           </span>
                         </div>
                         <div className="mt-1 flex items-center gap-2 text-[11px] text-slate-400">
                           <span className="capitalize">
-                            Modo:{' '}
+                            {L('Modo', 'Mode')}:{' '}
                             {cq.mode === 'countries'
-                              ? 'Países'
+                              ? L('Países', 'Countries')
                               : cq.mode === 'capitals'
-                              ? 'Capitales'
-                              : 'Ciudades'}
+                              ? L('Capitales', 'Capitals')
+                              : L('Ciudades', 'Cities')}
                           </span>
                           {best && (
                             <span className="flex items-center gap-1 text-amber-300">
@@ -226,7 +230,7 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
                       </button>
                       <button
                         onClick={() => onDeleteCustomQuiz(cq.id)}
-                        title="Eliminar quiz"
+                        title={L('Eliminar quiz', 'Delete quiz')}
                         className="ml-2 rounded-lg p-1.5 text-slate-500 transition hover:bg-red-500/20 hover:text-red-300"
                       >
                         <Trash2 className="h-4 w-4" />
@@ -252,14 +256,14 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
 
               const unitLabel =
                 selectedMode === 'cities'
-                  ? 'ciudades'
+                  ? L('ciudades', 'cities')
                   : selectedMode === 'capitals'
-                  ? 'capitales'
+                  ? L('capitales', 'capitals')
                   : isSpainCCAA
-                  ? 'CC. AA.'
+                  ? L('CC. AA.', 'regions')
                   : isSpainProv
-                  ? 'provincias'
-                  : 'países';
+                  ? L('provincias', 'provinces')
+                  : L('países', 'countries');
 
               const best =
                 selectedMode !== 'explore'
@@ -285,14 +289,14 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
                   <div>
                     <div className="flex items-start justify-between gap-2">
                       <h3 className="text-sm font-bold text-white group-hover:text-sky-200">
-                        {preset.name}
+                        {regionName(preset)}
                       </h3>
                       <span className="shrink-0 rounded-full bg-slate-950/70 px-2 py-0.5 text-[11px] font-semibold text-sky-300 border border-white/10">
                         {count} {unitLabel}
                       </span>
                     </div>
                     <p className="mt-1.5 text-xs leading-relaxed text-slate-400">
-                      {preset.description}
+                      {regionDesc(preset)}
                     </p>
                   </div>
 
@@ -304,11 +308,11 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
                       </span>
                     ) : (
                       <span className="text-slate-500">
-                        {selectedMode === 'explore' ? 'Modo libre' : 'Sin récord aún'}
+                        {selectedMode === 'explore' ? L('Modo libre', 'Free mode') : L('Sin récord aún', 'No record yet')}
                       </span>
                     )}
                     <span className="font-semibold text-sky-300 group-hover:translate-x-0.5 transition">
-                      {selectedMode === 'explore' ? 'Explorar →' : 'Jugar →'}
+                      {selectedMode === 'explore' ? L('Explorar →', 'Explore →') : L('Jugar →', 'Play →')}
                     </span>
                   </div>
                 </button>
@@ -318,7 +322,7 @@ export const QuizCatalog: React.FC<QuizCatalogProps> = ({
 
           {filteredPresets.length === 0 && (
             <div className="py-12 text-center text-sm text-slate-400">
-              No se encontraron regiones para "{search}".
+              {L('No se encontraron regiones para', 'No regions found for')} "{search}".
             </div>
           )}
         </div>
