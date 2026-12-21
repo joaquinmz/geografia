@@ -1,0 +1,134 @@
+{
+  "id": "32-zimbabue-swahili",
+  "title": {
+    "es": "Gran Zimbabue y la costa suajili",
+    "en": "Great Zimbabwe and the Swahili coast"
+  },
+  "era": {
+    "year": [900, 1600]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Gran": "Great",
+    "Zimbabue": "Zimbabwe",
+    "Shona": "Shona",
+    "África": "Africa",
+    "Índico": "Indian",
+    "Suajili": "Swahili",
+    "Kilwa": "Kilwa",
+    "Tanzania": "Tanzania",
+    "Zanzíbar": "Zanzibar",
+    "Mombasa": "Mombasa",
+    "Kenia": "Kenya",
+    "Mozambique": "Mozambique",
+    "Sofala": "Sofala",
+    "Somalia": "Somalia"
+  },
+  "sources": [
+    "es:Gran Zimbabue",
+    "es:Cultura suajili",
+    "en:Great Zimbabwe",
+    "en:Swahili coast",
+    "en:Kilwa Kisiwani",
+    "en:Zanzibar",
+    "en:Mombasa",
+    "en:Indian Ocean trade"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "La ciudad de piedra de Gran Zimbabue", "en": "The stone city of Great Zimbabwe" },
+      "year": 1300,
+      "card": { "es": "Siglos XI al XV", "en": "11th to 15th centuries" },
+      "camera": { "center": [30.9333, -20.2667], "zoom": 5.8, "pitch": 40, "duration": 4200 },
+      "zones": [
+        { "ids": ["716"], "color": "#f59e0b", "label": { "es": "Reino de Zimbabue", "en": "Kingdom of Zimbabwe" } }
+      ],
+      "markers": [
+        { "label": { "es": "Gran Zimbabue", "en": "Great Zimbabwe" }, "place": "en:Great Zimbabwe", "kind": "star" }
+      ],
+      "text": {
+        "es": "Desde el año 1000 el pueblo Shona construyó en las colinas de Zimbabue la ciudad de piedra de Gran Zimbabue, de 7,22 kilómetros cuadrados. En el siglo XIV alcanzó unos 20 000 habitantes.",
+        "en": "From around 1000 AD, ancestral Shona people built the stone city of Great Zimbabwe across 7.22 square kilometres. As the kingdom's capital, its population grew to around 20,000 in the 14th century."
+      },
+      "stat": {
+        "value": 20000,
+        "unit": { "es": "habitantes", "en": "inhabitants" },
+        "label": { "es": "en Gran Zimbabue en el siglo XIV", "en": "in Great Zimbabwe in the 14th century" }
+      },
+      "photo": "Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg"
+    },
+    {
+      "title": { "es": "Puertos de la costa suajili", "en": "Ports of the Swahili coast" },
+      "year": 1350,
+      "camera": { "center": [39.5, -7.5], "zoom": 5, "duration": 4200 },
+      "zones": [
+        { "ids": ["834", "404", "508"], "color": "#38bdf8", "label": { "es": "Costa suajili", "en": "Swahili coast" } }
+      ],
+      "arrows": [
+        { "path": [[30.93, -20.26], [34.8, -20.1], [39.51, -8.96], [39.3, -5.9], [39.66, -4.05]], "color": "#38bdf8", "icon": "⛵", "ms": 3800 }
+      ],
+      "markers": [
+        { "label": { "es": "Kilwa Kisiwani", "en": "Kilwa Kisiwani" }, "place": "en:Kilwa Kisiwani", "kind": "star" },
+        { "label": { "es": "Zanzíbar", "en": "Zanzibar" }, "place": "en:Zanzibar", "kind": "city" },
+        { "label": { "es": "Mombasa", "en": "Mombasa" }, "place": "en:Mombasa", "kind": "city" }
+      ],
+      "text": {
+        "es": "A lo largo del océano Índico, desde Somalia hasta Mozambique, florecieron ciudades portuarias suajili como Kilwa Kisiwani en Tanzania, Zanzíbar y Mombasa en Kenia, fundada hacia el año 900.",
+        "en": "Along the Indian Ocean from Somalia to Mozambique flourished Swahili port cities including Kilwa Kisiwani in Tanzania, Zanzibar and Mombasa in Kenya, dating back to around 900 AD."
+      },
+      "ask": {
+        "q": { "es": "¿Con qué océano conectaban los puertos comerciales de la costa suajili?", "en": "Which ocean connected the Swahili coast ports to Asia and the Middle East?" },
+        "options": [
+          { "es": "El océano Índico", "en": "The Indian Ocean" },
+          { "es": "Un mar interior cerrado", "en": "A closed inland sea" },
+          { "es": "Un lago de montaña", "en": "A mountain lake" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El océano Índico, gran red marítima que enlazaba África oriental con Oriente Medio y Asia.",
+          "en": "The Indian Ocean, linking East Africa with the Middle East and South and Southeast Asia."
+        }
+      },
+      "photo": "Great_Mosque_Kilwa_Interior.jpg"
+    },
+    {
+      "title": { "es": "El comercio del océano Índico", "en": "Indian Ocean trade" },
+      "year": 1450,
+      "clear": true,
+      "camera": { "center": [52, -2], "zoom": 3.4, "duration": 4200 },
+      "arrows": [
+        { "path": [[39.51, -8.96], [56, 15], [73, 18]], "color": "#fbbf24", "icon": "⛵", "ms": 3600 }
+      ],
+      "text": {
+        "es": "Los barcos del océano Índico unieron África oriental con Arabia, la India y el Sudeste asiático, creando una red vibrante de intercambio cultural y comercial durante siglos.",
+        "en": "Long-distance ships across the Indian Ocean linked East Africa with the Middle East, South Asia and Southeast Asia, forming a vibrant zone of trade and cultural exchange."
+      },
+      "ask": {
+        "q": { "es": "¿Qué pueblo ancestral levantó los recintos de piedra de Gran Zimbabue?", "en": "Which ancestral people built the stone enclosures of Great Zimbabwe?" },
+        "options": [
+          { "es": "El pueblo Shona", "en": "The Shona people" },
+          { "es": "Marinos del norte", "en": "Northern sailors" },
+          { "es": "Comerciantes de la selva", "en": "Rainforest traders" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El pueblo Shona, que hizo de Gran Zimbabue su capital desde el siglo XIII.",
+          "en": "The ancestral Shona people, who made Great Zimbabwe their capital from the 13th century."
+        }
+      },
+      "photo": "Swahili_coast.png"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Gran Zimbabue fue una gran capital de piedra construida por el pueblo Shona.",
+      "Kilwa, Zanzíbar y Mombasa destacaron en la costa suajili de África oriental.",
+      "El comercio del océano Índico enlazó África con Arabia y Asia."
+    ],
+    "en": [
+      "Great Zimbabwe was a major stone capital built by ancestral Shona people.",
+      "Kilwa, Zanzibar and Mombasa thrived along the Swahili coast of East Africa.",
+      "Indian Ocean maritime trade linked East Africa with Arabia and Asia."
+    ]
+  }
+}

@@ -1,8 +1,9 @@
 import React, { useEffect } from 'react';
-import { Award, Clock, LayoutGrid, RefreshCw, RotateCcw, Target, Trophy } from 'lucide-react';
+import { Award, Clock, LayoutGrid, RefreshCw, RotateCcw, Target } from 'lucide-react';
 import { formatDuration } from '../lib/geoUtils';
 import { ItemOutcome, PlayableQuizMode } from '../types/geo';
 import { L } from '../lib/i18n';
+import { Mascot } from './history/lessons/Mascot';
 
 interface SummaryModalProps {
   isOpen: boolean;
@@ -68,10 +69,14 @@ export const SummaryModal: React.FC<SummaryModalProps> = ({
         aria-labelledby="summary-modal-title"
         className="w-full max-w-md overflow-hidden rounded-2xl border border-white/15 bg-surface-raised shadow-2xl"
       >
-        {/* Cabecera */}
-        <div className="border-b border-white/10 bg-surface-base/55 px-6 py-6 text-center">
-          <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-xl border border-amber-400/30 bg-amber-500/15 text-amber-300">
-            <Trophy className="h-6 w-6" aria-hidden="true" />
+        {/* Cabecera con mascota reactiva */}
+        <div className="border-b border-white/10 bg-surface-base/55 px-6 py-5 text-center">
+          <div className="mx-auto mb-1 flex justify-center">
+            <Mascot
+              species="lemur"
+              state={scorePercent >= 95 ? 'streak' : scorePercent >= 70 ? 'cheer' : 'encourage'}
+              size={92}
+            />
           </div>
           {isNewBest && (
             <div className="mb-2 inline-flex items-center gap-1 rounded-full border border-amber-400/35 bg-amber-500/15 px-3 py-0.5 text-xs font-semibold text-amber-300">

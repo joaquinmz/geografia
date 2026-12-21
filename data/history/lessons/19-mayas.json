@@ -1,0 +1,157 @@
+{
+  "id": "19-mayas",
+  "title": {
+    "es": "Mayas y Teotihuacán",
+    "en": "The Maya and Teotihuacan"
+  },
+  "era": {
+    "year": [-300, 1200]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Teotihuacán": "Teotihuacan",
+    "México": "Mexico",
+    "Pirámide": "Pyramid",
+    "Sol": "Sun",
+    "Luna": "Moon",
+    "Calzada": "Avenue",
+    "Muertos": "Dead",
+    "Tikal": "Tikal",
+    "Guatemala": "Guatemala",
+    "Petén": "Petén",
+    "Palenque": "Palenque",
+    "Chichén": "Chichen",
+    "Itzá": "Itza",
+    "Yucatán": "Yucatán",
+    "Mesoamérica": "Mesoamerica",
+    "Belice": "Belice",
+    "Honduras": "Honduras",
+    "Maya": "Maya"
+  },
+  "sources": [
+    "es:Cultura maya",
+    "en:Maya civilization",
+    "en:Tikal",
+    "en:Teotihuacan",
+    "en:Pyramid of the Sun",
+    "en:Palenque",
+    "en:Chichen Itza",
+    "en:Maya script",
+    "en:Maya calendar"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "La gran metrópoli de Teotihuacán", "en": "The metropolis of Teotihuacan" },
+      "year": 200,
+      "card": { "es": "Hacia el 200 d. C.", "en": "Around AD 200" },
+      "camera": { "center": [-98.8439, 19.6925], "zoom": 6.4, "pitch": 45, "duration": 4200 },
+      "zones": [
+        { "ids": ["484", "320"], "color": "#34d399", "label": { "es": "Mesoamérica", "en": "Mesoamerica" } }
+      ],
+      "markers": [
+        { "label": { "es": "Teotihuacán", "en": "Teotihuacan" }, "place": "en:Teotihuacan", "kind": "star" }
+      ],
+      "text": {
+        "es": "A 40 kilómetros al noreste de la actual Ciudad de México se alzó Teotihuacán. Hacia el 200 d. C. se levantó allí la Pirámide del Sol, una de las mayores construcciones de toda Mesoamérica.",
+        "en": "Located 40 kilometres northeast of modern Mexico City, Teotihuacan became a monumental urban centre. Around 200 AD its Pyramid of the Sun was built, one of the largest structures in Mesoamerica."
+      },
+      "photo": "2020-02-11_Teotihuacan_la_Avenida_de_los_Muertos_y_la_Pirámide_del_Sol.jpg"
+    },
+    {
+      "title": { "es": "Las ciudades mayas de la selva", "en": "Maya cities of the rainforest" },
+      "year": 500,
+      "camera": { "center": [-89.6236, 17.2219], "zoom": 5.8, "duration": 4200 },
+      "arrows": [
+        { "path": [[-98.84, 19.69], [-92.04, 17.48], [-89.62, 17.22]], "color": "#fbbf24", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Tikal", "en": "Tikal" }, "place": "en:Tikal", "kind": "star" },
+        { "label": { "es": "Palenque", "en": "Palenque" }, "place": "en:Palenque", "kind": "city" }
+      ],
+      "text": {
+        "es": "En más de 300 000 kilómetros cuadrados entre México, Guatemala, Belice y Honduras floreció la civilización maya. En la selva del Petén destacó Tikal, uno de los mayores centros urbanos mayas.",
+        "en": "Across southeastern Mexico, Guatemala and neighbouring lands flourished the Maya civilization. Deep in the Petén rainforest stood Tikal, one of the largest urban centres of the pre-Columbian Maya."
+      },
+      "photo": "Tikal_3.jpg"
+    },
+    {
+      "title": { "es": "Palenque y la escritura maya", "en": "Palenque and Maya script" },
+      "year": 650,
+      "clear": true,
+      "camera": { "center": [-92.0464, 17.4842], "zoom": 6.8, "pitch": 40, "duration": 4000 },
+      "markers": [
+        { "label": { "es": "Palenque", "en": "Palenque" }, "place": "en:Palenque", "kind": "star" }
+      ],
+      "text": {
+        "es": "Los mayas crearon la escritura más sofisticada de la América precolombina, documentada desde el siglo III a. C. y la única de Mesoamérica descifrada en gran parte. En Palenque dejaron inscripciones detalladas.",
+        "en": "The Maya created the most sophisticated writing system of the pre-Columbian Americas, attested from the 3rd century BCE and the only Mesoamerican script substantially deciphered, richly preserved at Palenque."
+      },
+      "ask": {
+        "q": { "es": "¿Qué distingue a la escritura maya frente a otras escrituras mesoamericanas?", "en": "What distinguishes Maya script among Mesoamerican writing systems?" },
+        "options": [
+          { "es": "Es la única que se ha descifrado en gran medida", "en": "It is the only one that has been substantially deciphered" },
+          { "es": "Usaba el alfabeto latino", "en": "It used the Latin alphabet" },
+          { "es": "Solo servía para contar ganado", "en": "It was only used to count cattle" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Es la escritura más compleja de la América precolombina y la única mesoamericana descifrada sustancialmente.",
+          "en": "It is the most sophisticated pre-Columbian American script and the only Mesoamerican one substantially deciphered."
+        }
+      },
+      "photo": "Palenque_glyphs-edit1.jpg"
+    },
+    {
+      "title": { "es": "Astronomía y calendario", "en": "Astronomy and calendar" },
+      "year": 800,
+      "camera": { "center": [-89.5, 19], "zoom": 5.6, "duration": 3800 },
+      "text": {
+        "es": "Además de sus templos y glifos, los mayas sobresalieron en matemáticas, astronomía y calendario, basado en un sistema mesoamericano que se remonta al menos al siglo V a. C.",
+        "en": "Alongside their temples and glyphs, the Maya excelled in mathematics, astronomy and their calendar system, rooted in Mesoamerican traditions dating back at least to the 5th century BC."
+      },
+      "photo": "Palenque_Collage.jpg"
+    },
+    {
+      "title": { "es": "Chichén Itzá en Yucatán", "en": "Chichen Itza in Yucatán" },
+      "year": 950,
+      "card": { "es": "600–1200 d. C.", "en": "AD 600–1200" },
+      "camera": { "center": [-88.5686, 20.6831], "zoom": 7, "pitch": 45, "duration": 4200 },
+      "arrows": [
+        { "path": [[-89.62, 17.22], [-88.56, 20.68]], "color": "#34d399", "ms": 3200 }
+      ],
+      "markers": [
+        { "label": { "es": "Chichén Itzá", "en": "Chichen Itza" }, "place": "en:Chichen Itza", "kind": "star" }
+      ],
+      "text": {
+        "es": "Tras el declive de ciudades del sur como Palenque en el siglo VIII, el centro del mundo maya brilló al norte en Yucatán con Chichén Itzá, gran foco cultural hasta alrededor del año 1200.",
+        "en": "After southern cities like Palenque declined in the 8th century, the northern lowlands flourished at Chichen Itza in Yucatán, a major Maya centre through around 1200 AD."
+      },
+      "ask": {
+        "q": { "es": "¿En qué península se encuentra la gran ciudad maya de Chichén Itzá?", "en": "On which peninsula is the Maya city of Chichen Itza located?" },
+        "options": [
+          { "es": "Yucatán", "en": "Yucatán" },
+          { "es": "Veracruz", "en": "Veracruz" },
+          { "es": "Oaxaca", "en": "Oaxaca" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En la península de Yucatán, en el sureste de México.",
+          "en": "On the Yucatán Peninsula in southeastern Mexico."
+        }
+      },
+      "photo": "Chichen_Itza_3.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Teotihuacán levantó la Pirámide del Sol hacia el año 200 d. C.",
+      "Tikal, Palenque y Chichén Itzá fueron grandes ciudades de la civilización maya.",
+      "Los mayas desarrollaron una avanzada escritura glífica, matemáticas y calendarios."
+    ],
+    "en": [
+      "Teotihuacan built the Pyramid of the Sun around 200 AD.",
+      "Tikal, Palenque and Chichen Itza were major Maya urban centres.",
+      "The Maya developed sophisticated glyphic writing, mathematics and calendars."
+    ]
+  }
+}

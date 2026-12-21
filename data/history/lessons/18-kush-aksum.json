@@ -1,0 +1,161 @@
+{
+  "id": "18-kush-aksum",
+  "title": {
+    "es": "Kush y Aksum: reinos de África",
+    "en": "Kush and Aksum: kingdoms of Africa"
+  },
+  "era": {
+    "year": [-2500, 400]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Kush": "Kush",
+    "Nubia": "Nubia",
+    "Nilo": "Nile",
+    "Sudán": "Sudan",
+    "Egipto": "Egypt",
+    "Kerma": "Kerma",
+    "Napata": "Napata",
+    "Meroe": "Meroë",
+    "Aksum": "Aksum",
+    "Axum": "Axum",
+    "Etiopía": "Ethiopia",
+    "Eritrea": "Eritrea",
+    "Ezana": "Ezana",
+    "Cuerno": "Horn",
+    "África": "Africa",
+    "Arabia": "Arabia",
+    "Obelisco": "Obelisk"
+  },
+  "sources": [
+    "es:Reino de Kush",
+    "en:Kingdom of Kush",
+    "en:Meroë",
+    "en:Nubian pyramids",
+    "en:Kerma",
+    "en:Twenty-fifth Dynasty of Egypt",
+    "en:Kingdom of Aksum",
+    "en:Obelisk of Axum",
+    "en:Ezana of Axum"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Kerma y el corazón de Nubia", "en": "Kerma and the heart of Nubia" },
+      "year": -2450,
+      "card": { "es": "Nubia · Valle del Nilo", "en": "Nubia · Nile Valley" },
+      "camera": { "center": [31.5, 19], "zoom": 5.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["729"], "color": "#f59e0b", "label": { "es": "Reino de Kush (Sudán)", "en": "Kingdom of Kush (Sudan)" } }
+      ],
+      "markers": [
+        { "label": { "es": "Kerma", "en": "Kerma" }, "place": "en:Kerma", "kind": "star" }
+      ],
+      "text": {
+        "es": "Al sur de Egipto, en el valle del Nilo del actual Sudán, floreció Nubia. Entre el 2450 y el 1450 a. C., Kerma se convirtió en un poderoso reino comercial con grandes tumbas y arquitectura de adobe.",
+        "en": "South of Egypt, along the Nile Valley in modern Sudan, Nubia flourished. Between 2450 and 1450 BC, Kerma grew into a dominant kingdom controlling trade and leaving vast archaeological ruins."
+      },
+      "photo": "Kerma_city.JPG"
+    },
+    {
+      "title": { "es": "Los faraones de Kush", "en": "The Kushite pharaohs" },
+      "year": -700,
+      "card": { "es": "Dinastía 25", "en": "25th Dynasty" },
+      "camera": { "center": [32, 23], "zoom": 4.6, "duration": 4000 },
+      "arrows": [
+        { "path": [[31.8, 18.5], [32.6, 25.7], [31.2, 30]], "color": "#fbbf24", "icon": "⚔️", "ms": 3600 }
+      ],
+      "text": {
+        "es": "Desde su capital en Napata, los reyes de Kush invadieron Egipto y formaron la Dinastía 25, conocidos como los faraones nubios. Gobernaron un gran territorio desde el norte de Sudán hasta Egipto.",
+        "en": "From their capital at Napata, rulers of the Kingdom of Kush conquered Egypt and founded the 25th Dynasty, known as the Nubian Dynasty. They ruled across northern Sudan and Egypt."
+      },
+      "photo": "Kushite_heartland_and_Kushite_Empire_of_the_25th_dynasty_circa_700_BCE.jpg"
+    },
+    {
+      "title": { "es": "Las pirámides de Meroe", "en": "The pyramids of Meroë" },
+      "year": -300,
+      "clear": true,
+      "camera": { "center": [33.7264, 16.9333], "zoom": 6.6, "pitch": 45, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Meroe", "en": "Meroë" }, "place": "en:Meroë", "kind": "star" }
+      ],
+      "text": {
+        "es": "Hacia el 590 a. C. la capital kushita se trasladó a Meroe, a orillas del Nilo, donde perduró hasta el siglo IV d. C. Sus reyes levantaron decenas de pirámides nubias más empinadas que las egipcias.",
+        "en": "Around 590 BC the Kushite capital moved to Meroë on the east bank of the Nile, flourishing until the 4th century AD. Its rulers built striking steep-sided Nubian pyramids as royal tombs."
+      },
+      "photo": "NubianMeroePyramids30sep2005(2).jpg"
+    },
+    {
+      "title": { "es": "El auge del Reino de Aksum", "en": "The rise of Aksum" },
+      "year": 250,
+      "card": { "es": "Siglo III d. C.", "en": "3rd century AD" },
+      "camera": { "center": [38.7197, 14.1322], "zoom": 5.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["231", "232"], "color": "#38bdf8", "label": { "es": "Reino de Aksum", "en": "Kingdom of Aksum" } }
+      ],
+      "markers": [
+        { "label": { "es": "Axum", "en": "Axum" }, "place": "en:Obelisk of Axum", "kind": "star" }
+      ],
+      "text": {
+        "es": "En el Cuerno de África, en las actuales Eritrea y norte de Etiopía, nació en el siglo I el Reino de Aksum. En el siglo III era considerado una de las cuatro grandes potencias del mundo antiguo.",
+        "en": "In the Horn of Africa, centred in modern Eritrea and northern Ethiopia, the Kingdom of Aksum arose in the 1st century. By the 3rd century it was ranked among the four great powers of its time."
+      },
+      "ask": {
+        "q": { "es": "¿En qué país actual se encuentran las pirámides de Meroe del Reino de Kush?", "en": "In which modern country are the Meroë pyramids of Kush located?" },
+        "options": [
+          { "es": "Sudán", "en": "Sudan" },
+          { "es": "Marruecos", "en": "Morocco" },
+          { "es": "Sudáfrica", "en": "South Africa" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En el norte de Sudán, a orillas del río Nilo.",
+          "en": "In northern Sudan, along the Nile Valley."
+        }
+      },
+      "photo": "KingEndybisEthiopia227-235CE.jpg"
+    },
+    {
+      "title": { "es": "Ezana y el Obelisco de Axum", "en": "Ezana and the Obelisk of Axum" },
+      "year": 350,
+      "camera": { "center": [38.7197, 14.1322], "zoom": 7.2, "pitch": 45, "duration": 4000 },
+      "arrows": [
+        { "path": [[38.72, 14.13], [33.72, 16.93]], "color": "#38bdf8", "icon": "⚔️", "ms": 3400 }
+      ],
+      "text": {
+        "es": "En el siglo IV se alzó el Obelisco de Axum, una estela de 24 metros y 160 toneladas. Bajo el rey Ezana (320–360 d. C.), Aksum adoptó el cristianismo y conquistó el antiguo Reino de Kush.",
+        "en": "In the 4th century AD rose the Obelisk of Axum, a 24-metre stele weighing 160 tonnes. Under King Ezana (320s–360 AD), Aksum adopted Christianity and conquered the Kingdom of Kush."
+      },
+      "stat": {
+        "value": 160,
+        "unit": { "es": "toneladas", "en": "tonnes" },
+        "label": { "es": "de peso del Obelisco de Axum (24 m)", "en": "weight of the 24 m Obelisk of Axum" }
+      },
+      "ask": {
+        "q": { "es": "¿Qué gobernante de Aksum adoptó el cristianismo en el siglo IV?", "en": "Which ruler of Aksum adopted Christianity in the 4th century?" },
+        "options": [
+          { "es": "Ezana", "en": "Ezana" },
+          { "es": "Ashoka", "en": "Ashoka" },
+          { "es": "Alarico", "en": "Alaric" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El rey Ezana, uno de los monarcas mejor documentados de Aksum.",
+          "en": "King Ezana, one of the best-documented rulers of Aksum."
+        }
+      },
+      "photo": "Rome_Stele.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Kush floreció en Nubia (Sudán) desde Kerma hasta Napata y Meroe.",
+      "Los reyes kushitas llegaron a gobernar Egipto como la Dinastía 25.",
+      "Aksum, en Etiopía y Eritrea, fue gran potencia comercial y adoptó el cristianismo con Ezana."
+    ],
+    "en": [
+      "Kush flourished in Nubia (Sudan) from Kerma to Napata and Meroë.",
+      "Kushite kings ruled Egypt as its 25th Dynasty.",
+      "Aksum in Ethiopia and Eritrea became a great power and adopted Christianity under Ezana."
+    ]
+  }
+}

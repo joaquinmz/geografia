@@ -124,11 +124,25 @@ export const sfx = {
   },
   scene: () => whoosh(),
   pop: () => tone(660, 0, 0.12, 0.08, 'sine', 990),
+  /** Saludo amistoso al tocar a la mascota. */
+  chirp() {
+    tone(523, 0, 0.09, 0.07, 'sine', 784);
+    tone(784, 0.08, 0.12, 0.07, 'triangle', 1047);
+  },
   right() {
     tone(784, 0, 0.18, 0.1, 'triangle');
     tone(1175, 0.1, 0.35, 0.1, 'triangle');
   },
-  wrong: () => tone(196, 0, 0.35, 0.1, 'sawtooth', 147),
+  /** Acorde ascendente alegre al encadenar racha de aciertos. */
+  streak() {
+    [587, 740, 880, 1175].forEach((f, i) => tone(f, i * 0.06, 0.26, 0.09, 'triangle'));
+  },
+  wrong: () => tone(196, 0, 0.35, 0.08, 'triangle', 155),
+  /** Campanita al aparecer cada estrella final. */
+  star(idx: number) {
+    const notes = [659, 784, 1047];
+    tone(notes[idx % notes.length], 0, 0.28, 0.08, 'triangle');
+  },
   fanfare() {
     [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.13, 0.5, 0.08, 'triangle'));
     tone(1047, 0.6, 0.9, 0.06, 'sine');

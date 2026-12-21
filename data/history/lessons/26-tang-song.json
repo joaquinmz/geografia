@@ -1,0 +1,125 @@
+{
+  "id": "26-tang-song",
+  "title": {
+    "es": "La China de los Tang y los Song",
+    "en": "Tang and Song China"
+  },
+  "era": {
+    "year": [618, 1279]
+  },
+  "style": "parchment",
+  "aliases": {
+    "China": "China",
+    "Tang": "Tang",
+    "Song": "Song",
+    "Han": "Han",
+    "Chang'an": "Chang'an",
+    "Xi'an": "Xi'an",
+    "Wu": "Wu",
+    "Zetian": "Zetian",
+    "Zhou": "Zhou",
+    "Kaifeng": "Kaifeng",
+    "Hangzhou": "Hangzhou",
+    "Gran": "Grand",
+    "Canal": "Canal",
+    "Yuan": "Yuan"
+  },
+  "sources": [
+    "es:Dinastía Tang",
+    "es:Dinastía Song",
+    "en:Tang dynasty",
+    "en:Song dynasty",
+    "en:Chang'an",
+    "en:Kaifeng",
+    "en:Hangzhou",
+    "en:Wu Zetian",
+    "en:Grand Canal (China)",
+    "en:Paper money"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "La edad dorada Tang", "en": "The Tang golden age" },
+      "year": 661,
+      "card": { "es": "618–907", "en": "618–907" },
+      "camera": { "center": [108.8583, 34.3083], "zoom": 4.4, "duration": 4200 },
+      "zones": [
+        { "ids": ["156"], "color": "#f59e0b", "label": { "es": "China imperial", "en": "Imperial China" } }
+      ],
+      "markers": [
+        { "label": { "es": "Chang'an", "en": "Chang'an" }, "place": "en:Chang'an", "kind": "star" }
+      ],
+      "text": {
+        "es": "Entre 618 y 907 gobernó la dinastía Tang, considerada una edad dorada y cosmopolita de China. Su capital Chang'an, hoy Xi'an, fue en varios momentos la mayor ciudad del mundo.",
+        "en": "From 618 to 907, the Tang dynasty presided over a golden age of cosmopolitan Chinese culture. Its capital Chang'an, modern Xi'an, was at times the largest city in the world."
+      },
+      "photo": "Tang_Dynasty_circa_700_CE.png"
+    },
+    {
+      "title": { "es": "Wu Zetian, la única emperatriz", "en": "Wu Zetian, the sole female emperor" },
+      "year": 690,
+      "card": { "es": "690–705", "en": "690–705" },
+      "camera": { "center": [108.9, 34.3], "zoom": 5.8, "duration": 3800 },
+      "text": {
+        "es": "Entre 690 y 705 gobernó Wu Zetian (624–705), la única mujer soberana indiscutida en toda la historia de China. Tras ejercer el poder junto al trono Tang, proclamó su propia dinastía Zhou.",
+        "en": "From 690 to 705 ruled Wu Zetian (624–705), the only undisputed female sovereign in Chinese history. After holding power behind the Tang throne, she ruled as emperor of her own Zhou dynasty."
+      },
+      "photo": "唐后行從圖_(局部)_-_武則天.png"
+    },
+    {
+      "title": { "es": "El Gran Canal", "en": "The Grand Canal" },
+      "year": 960,
+      "camera": { "center": [117, 33], "zoom": 5, "duration": 4200 },
+      "arrows": [
+        { "path": [[120.15, 30.26], [118.8, 32.1], [116.5, 35.4], [116.4, 39.9]], "color": "#38bdf8", "icon": "⛵", "ms": 3800 }
+      ],
+      "markers": [
+        { "label": { "es": "Kaifeng", "en": "Kaifeng" }, "place": "en:Kaifeng", "kind": "city" },
+        { "label": { "es": "Hangzhou", "en": "Hangzhou" }, "place": "en:Hangzhou", "kind": "star" }
+      ],
+      "text": {
+        "es": "El Gran Canal, la vía fluvial artificial más larga del mundo, conectó el norte y el sur de China impulsando el comercio. Entre 960 y 1279 la dinastía Song floreció desde Kaifeng y luego Hangzhou.",
+        "en": "The Grand Canal, the longest artificial waterway in the world, linked northern and southern China. From 960 to 1279 the Song dynasty flourished from Kaifeng and later from Hangzhou."
+      },
+      "photo": "Wanning_Bridge_1.jpg"
+    },
+    {
+      "title": { "es": "El primer papel moneda del mundo", "en": "The world's first paper money" },
+      "year": 1138,
+      "clear": true,
+      "camera": { "center": [120.153, 30.267], "zoom": 6, "pitch": 40, "duration": 4000 },
+      "markers": [
+        { "label": { "es": "Hangzhou", "en": "Hangzhou" }, "place": "en:Hangzhou", "kind": "star" }
+      ],
+      "text": {
+        "es": "La dinastía Song fue el primer gobierno de la historia mundial en emitir papel moneda y el primero de China en crear una armada permanente, antes de ser sucedida por la dinastía Yuan en 1279.",
+        "en": "The Song government was the first in world history to issue paper money and the first in China to establish a permanent navy, before being succeeded by the Yuan dynasty in 1279."
+      },
+      "ask": {
+        "q": { "es": "¿Qué innovación económica introdujo por primera vez en el mundo la dinastía Song?", "en": "Which financial innovation was first issued by a government under the Song dynasty?" },
+        "options": [
+          { "es": "El papel moneda", "en": "Paper money" },
+          { "es": "Las monedas de oro romanas", "en": "Roman gold coins" },
+          { "es": "El trueque con sal", "en": "Barter with salt" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El papel moneda: el gobierno Song fue el primero de la historia en emitir billetes.",
+          "en": "Paper money: the Song dynasty was the first government in history to issue banknotes."
+        }
+      },
+      "photo": "Jiao_zi.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La dinastía Tang (618–907) convirtió a Chang'an en una metrópoli cosmopolita.",
+      "Wu Zetian fue la única emperatriz soberana indiscutida de China.",
+      "La dinastía Song (960–1279) emitió el primer papel moneda de la historia."
+    ],
+    "en": [
+      "The Tang dynasty (618–907) made Chang'an a cosmopolitan world metropolis.",
+      "Wu Zetian was the only undisputed female sovereign in Chinese history.",
+      "The Song dynasty (960–1279) issued the world's first government paper money."
+    ]
+  }
+}

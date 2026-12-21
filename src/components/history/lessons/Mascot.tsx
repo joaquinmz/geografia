@@ -7,7 +7,7 @@ import './mascot.css';
  * rinoceronte (guerras) y lémur (geografía); los demás se pueden elegir.
  */
 export type MascotSpecies = 'guacamayo' | 'pinguino' | 'rinoceronte' | 'lemur' | 'panda_rojo' | 'camaleon' | 'mono' | 'rana';
-export type MascotState = 'idle' | 'talk' | 'point' | 'surprised' | 'sad' | 'cheer' | 'think';
+export type MascotState = 'idle' | 'talk' | 'point' | 'surprised' | 'sad' | 'cheer' | 'think' | 'wave' | 'streak' | 'encourage';
 
 export const MASCOTS: { id: MascotSpecies; name: string }[] = [
   { id: 'guacamayo', name: 'Roco' },
@@ -183,7 +183,10 @@ export function Mascot({
   const isPoint = state === 'point';
   const isSurprised = state === 'surprised';
   const isSad = state === 'sad';
-  const isCheer = state === 'cheer';
+  const isCheer = state === 'cheer' || state === 'streak';
+  const isStreak = state === 'streak';
+  const isWave = state === 'wave';
+  const isEncourage = state === 'encourage';
   const isThink = state === 'think';
 
   const lx = 110 - cfg.eyeDx;
@@ -783,6 +786,14 @@ export function Mascot({
           </clipPath>
         </defs>
 
+        {/* Aura dorada detrás en estado de racha */}
+        {isStreak && (
+          <g className="plush-streak-aura" aria-hidden="true">
+            <circle cx="110" cy="118" r="78" fill="#F59E0B" opacity="0.22" />
+            <circle cx="110" cy="118" r="62" fill="#FBBF24" opacity="0.24" />
+          </g>
+        )}
+
         {/* Sombra en el suelo */}
         <ellipse
           cx="110"
@@ -885,26 +896,36 @@ export function Mascot({
                   <circle cx={lx} cy={ey} r="15.5" fill="none" stroke={cfg.stroke} strokeWidth="1.8" />
                 </g>
 
-                {/* OJO DERECHO */}
-                <g>
-                  <circle cx={rx} cy={ey} r="15.5" fill="#0F172A" />
-                  <g clipPath={`url(#${uid}-eye-r)`}>
-                    <circle cx={rx + pupilOffset.x * 0.4} cy={ey + pupilOffset.y * 0.4} r="13.8" fill={cfg.iris} />
-                    <circle cx={rx + pupilOffset.x} cy={ey + pupilOffset.y} r={pupilR} fill="#090D16" />
-                    <circle cx={rx - 4.2 + pupilOffset.x * 0.5} cy={ey - 4.8 + pupilOffset.y * 0.5} r="4.2" fill="#FFFFFF" />
-                    <circle cx={rx + 4.4 + pupilOffset.x * 0.5} cy={ey + 4.2 + pupilOffset.y * 0.5} r="2.0" fill="#FFFFFF" />
-                    <rect
-                      x={rx - 18}
-                      y={ey - 18}
-                      width="36"
-                      height="36"
-                      fill={cfg.eyelid}
-                      className={isSad ? '' : 'plush-eyelid plush-eyelid-blink'}
-                      style={isSad ? { transform: 'translateY(-24px)' } : undefined}
-                    />
+                {/* OJO DERECHO (guiño cálido en encourage) */}
+                {isEncourage ? (
+                  <path
+                    d={`M${rx - 11} ${ey + 2} Q${rx} ${ey - 10} ${rx + 11} ${ey + 2}`}
+                    stroke={species === 'lemur' ? '#F8FAFC' : cfg.stroke}
+                    strokeWidth="4.2"
+                    strokeLinecap="round"
+                    fill="none"
+                  />
+                ) : (
+                  <g>
+                    <circle cx={rx} cy={ey} r="15.5" fill="#0F172A" />
+                    <g clipPath={`url(#${uid}-eye-r)`}>
+                      <circle cx={rx + pupilOffset.x * 0.4} cy={ey + pupilOffset.y * 0.4} r="13.8" fill={cfg.iris} />
+                      <circle cx={rx + pupilOffset.x} cy={ey + pupilOffset.y} r={pupilR} fill="#090D16" />
+                      <circle cx={rx - 4.2 + pupilOffset.x * 0.5} cy={ey - 4.8 + pupilOffset.y * 0.5} r="4.2" fill="#FFFFFF" />
+                      <circle cx={rx + 4.4 + pupilOffset.x * 0.5} cy={ey + 4.2 + pupilOffset.y * 0.5} r="2.0" fill="#FFFFFF" />
+                      <rect
+                        x={rx - 18}
+                        y={ey - 18}
+                        width="36"
+                        height="36"
+                        fill={cfg.eyelid}
+                        className={isSad ? '' : 'plush-eyelid plush-eyelid-blink'}
+                        style={isSad ? { transform: 'translateY(-24px)' } : undefined}
+                      />
+                    </g>
+                    <circle cx={rx} cy={ey} r="15.5" fill="none" stroke={cfg.stroke} strokeWidth="1.8" />
                   </g>
-                  <circle cx={rx} cy={ey} r="15.5" fill="none" stroke={cfg.stroke} strokeWidth="1.8" />
-                </g>
+                )}
               </>
             )}
 
@@ -991,6 +1012,35 @@ export function Mascot({
                 className="plush-star-3"
                 d="M176 94 L178.5 100.5 L185 103 L178.5 105.5 L176 112 L173.5 105.5 L167 103 L173.5 100.5 Z"
                 fill="#F472B6"
+              />
+            </g>
+          )}
+
+          {isWave && (
+            <g className="plush-spark">
+              <path d="M180 96 C192 98, 198 108, 194 120" stroke="#FBBF24" strokeWidth="3.5" strokeLinecap="round" fill="none" />
+              <path d="M190 88 C204 92, 210 106, 206 122" stroke="#38BDF8" strokeWidth="3" strokeLinecap="round" fill="none" />
+            </g>
+          )}
+
+          {isEncourage && (
+            <g className="plush-star-1">
+              <path
+                d="M178 44 C178 36, 190 36, 190 44 C190 52, 178 58, 178 58 C178 58, 166 52, 166 44 C166 36, 178 36, 178 44 Z"
+                fill="#34D399"
+              />
+            </g>
+          )}
+
+          {isStreak && (
+            <g className="plush-streak-flame">
+              <path
+                d="M110 10 C118 22, 126 26, 122 38 C119 46, 101 46, 98 38 C94 26, 102 22, 110 10 Z"
+                fill="#F97316"
+              />
+              <path
+                d="M110 20 C114 27, 118 30, 116 37 C114 42, 106 42, 104 37 C102 30, 106 27, 110 20 Z"
+                fill="#FDE047"
               />
             </g>
           )}

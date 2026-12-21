@@ -1,0 +1,165 @@
+{
+  "id": "15-qin-han",
+  "title": {
+    "es": "China unificada: Qin, Han y la Ruta de la Seda",
+    "en": "China unified: Qin, Han and the Silk Road"
+  },
+  "era": {
+    "year": [-221, 220]
+  },
+  "style": "parchment",
+  "aliases": {
+    "China": "China",
+    "Qin": "Qin",
+    "Shi": "Shi",
+    "Huang": "Huang",
+    "Ying": "Ying",
+    "Zheng": "Zheng",
+    "Gran": "Great",
+    "Muralla": "Wall",
+    "Han": "Han",
+    "Liu": "Liu",
+    "Bang": "Bang",
+    "Chang'an": "Chang'an",
+    "Xi'an": "Xi'an",
+    "Ruta": "Road",
+    "Seda": "Silk",
+    "Zhang": "Zhang",
+    "Qian": "Qian",
+    "Asia": "Asia",
+    "Central": "Central",
+    "Ming": "Ming",
+    "Wu": "Wu",
+    "Ejército": "Army",
+    "Terracota": "Terracotta",
+    "Oriente": "Eastern",
+    "Occidente": "Western"
+  },
+  "sources": [
+    "es:Dinastía Qin",
+    "en:Qin dynasty",
+    "en:Qin Shi Huang",
+    "en:Terracotta Army",
+    "en:Great Wall of China",
+    "en:Han dynasty",
+    "en:Silk Road",
+    "en:Zhang Qian",
+    "en:Chang'an"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "El primer emperador", "en": "The first emperor" },
+      "year": -221,
+      "card": { "es": "221 a. C.", "en": "221 BC" },
+      "camera": { "center": [109, 34.5], "zoom": 4.4, "duration": 4200 },
+      "zones": [
+        { "ids": ["156"], "color": "#f59e0b", "label": { "es": "Imperio Qin", "en": "Qin Empire" } }
+      ],
+      "text": {
+        "es": "En el 221 a. C., tras derrotar a los reinos rivales, Ying Zheng unificó China y creó la dinastía Qin. Se proclamó Qin Shi Huang, el primer emperador, inaugurando un título usado durante dos milenios.",
+        "en": "In 221 BC, after conquering all rival states, Ying Zheng unified China under the Qin dynasty. Taking the title Qin Shi Huang, he became China's first emperor, creating a title used for two millennia."
+      },
+      "photo": "Qin_empire_210_BCE.png"
+    },
+    {
+      "title": { "es": "El ejército de terracota", "en": "The Terracotta Army" },
+      "year": -210,
+      "camera": { "center": [109.2731, 34.385], "zoom": 6.8, "pitch": 45, "duration": 4000 },
+      "markers": [
+        { "label": { "es": "Ejército de terracota", "en": "Terracotta Army" }, "place": "en:Terracotta Army", "kind": "star" }
+      ],
+      "text": {
+        "es": "Al morir Qin Shi Huang en el 210 a. C., fue enterrado junto a su mausoleo cerca de Xi'an con el Ejército de Terracota para protegerlo en el más allá. Agricultores locales lo descubrieron en 1974.",
+        "en": "When Qin Shi Huang died in 210 BC, the Terracotta Army was buried near his mausoleum outside Xi'an to guard him in the afterlife. Local farmers discovered the sculptures in 1974."
+      },
+      "photo": "51714-Terracota-Army.jpg"
+    },
+    {
+      "title": { "es": "La Gran Muralla", "en": "The Great Wall" },
+      "year": -215,
+      "camera": { "center": [116.5644, 40.4314], "zoom": 5.2, "duration": 4000 },
+      "arrows": [
+        { "path": [[104, 36.5], [110, 40.2], [116.56, 40.43], [119.5, 40]], "color": "#f87171", "ms": 3600 }
+      ],
+      "markers": [
+        { "label": { "es": "Gran Muralla", "en": "Great Wall" }, "place": "en:Great Wall of China", "kind": "star" }
+      ],
+      "text": {
+        "es": "Para proteger la frontera norte frente a los pueblos nómadas de la estepa, la dinastía Qin unió antiguas murallas del siglo VII a. C. Dinastías posteriores, sobre todo la Ming, ampliaron la Gran Muralla.",
+        "en": "To guard the northern frontier against nomadic groups of the Eurasian steppe, the Qin dynasty joined earlier walls dating to the 7th century BC. Later dynasties, notably the Ming, expanded the Great Wall."
+      },
+      "photo": "The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+    },
+    {
+      "title": { "es": "La dinastía Han y Chang'an", "en": "The Han dynasty and Chang'an" },
+      "year": -202,
+      "card": { "es": "202 a. C. – 220 d. C.", "en": "202 BC to 220 AD" },
+      "clear": true,
+      "camera": { "center": [108.8583, 34.3083], "zoom": 5.5, "duration": 4000 },
+      "markers": [
+        { "label": { "es": "Chang'an", "en": "Chang'an" }, "place": "en:Chang'an", "kind": "star" }
+      ],
+      "text": {
+        "es": "La dinastía Qin duró apenas 15 años, hasta el 206 a. C. En el 202 a. C., Liu Bang fundó la dinastía Han, que gobernó cuatro siglos hasta el 220 d. C. desde capitales como Chang'an.",
+        "en": "The Qin dynasty lasted only fifteen years, until 206 BC. In 202 BC, Liu Bang founded the Han dynasty, which ruled China until 220 AD from capitals such as Chang'an, modern Xi'an."
+      },
+      "ask": {
+        "q": { "es": "¿Cuántos años duró la dinastía Qin que unificó China?", "en": "How many years did the Qin dynasty last after unifying China?" },
+        "options": [
+          { "es": "Unos 15 años", "en": "About 15 years" },
+          { "es": "Unos 400 años", "en": "About 400 years" },
+          { "es": "Más de 800 años", "en": "Over 800 years" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Solo 15 años (221–206 a. C.), pero sus reformas y la unificación marcaron para siempre a China.",
+          "en": "Only 15 years (221–206 BC), yet its unification reshaped China permanently."
+        }
+      },
+      "photo": "Han_Dynasty_2_BC_(cropped).svg"
+    },
+    {
+      "title": { "es": "La Ruta de la Seda", "en": "The Silk Road" },
+      "year": -120,
+      "camera": { "center": [78, 40], "zoom": 3.4, "duration": 4400 },
+      "arrows": [
+        { "path": [[108.85, 34.3], [94.6, 40.1], [76, 39.5], [66.9, 39.6], [51.4, 35.7], [36.2, 36.2]], "color": "#fbbf24", "icon": "🐪", "ms": 4200 }
+      ],
+      "text": {
+        "es": "Bajo el emperador Wu de Han, el enviado Zhang Qian viajó a Asia Central y trajo valiosa información del oeste. Así floreció la Ruta de la Seda: más de 6400 kilómetros de rutas terrestres que conectaron Oriente y Occidente.",
+        "en": "Under Emperor Wu of Han, the envoy Zhang Qian travelled to Central Asia and opened ties westward. The Silk Road grew into a network spanning over 6,400 km on land, linking Eastern and Western worlds."
+      },
+      "stat": {
+        "value": 6400,
+        "unit": { "es": "kilómetros", "en": "kilometres" },
+        "label": { "es": "de rutas terrestres de la Ruta de la Seda", "en": "of overland routes along the Silk Road" }
+      },
+      "ask": {
+        "q": { "es": "¿Qué diplomático de la dinastía Han exploró Asia Central abriendo el paso a la Ruta de la Seda?", "en": "Which Han diplomat explored Central Asia and helped open the Silk Road?" },
+        "options": [
+          { "es": "Zhang Qian", "en": "Zhang Qian" },
+          { "es": "Confucio", "en": "Confucius" },
+          { "es": "Ciro", "en": "Cyrus" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Zhang Qian llevó a la corte Han los primeros relatos oficiales sobre Asia Central.",
+          "en": "Zhang Qian brought back vital knowledge of Central Asia to the Han imperial court."
+        }
+      },
+      "photo": "Silk_road_Kazakhstan.svg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Qin Shi Huang unificó China en el 221 a. C. y construyó su Ejército de Terracota.",
+      "La dinastía Qin enlazó las primeras murallas del norte frente a los nómadas.",
+      "Los Han gobernaron desde Chang'an y abrieron la Ruta de la Seda hacia Occidente."
+    ],
+    "en": [
+      "Qin Shi Huang unified China in 221 BC and built the Terracotta Army.",
+      "The Qin linked earlier northern walls into the first Great Wall.",
+      "The Han ruled from Chang'an and opened the Silk Road westward."
+    ]
+  }
+}

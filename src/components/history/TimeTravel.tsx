@@ -2,13 +2,9 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Pause, Play, X } from 'lucide-react';
 import { useLang } from '../../lib/i18n';
 
-// «Viaje en el tiempo»: una barra para elegir un año. El mapa muestra los monumentos que ya existían
-// y los hechos de esa época. Con ▶ el tiempo avanza solo, de las pirámides a hoy.
-
 export const NOW_YEAR = new Date().getFullYear();
 const MIN = -3000;
 
-// Escala por tramos: la Antigüedad comprimida, los últimos siglos con más detalle.
 const STOPS: [number, number][] = [[MIN, 0], [0, 0.25], [1000, 0.45], [1500, 0.62], [1800, 0.8], [NOW_YEAR, 1]];
 export function yearToPos(y: number) {
   for (let i = 1; i < STOPS.length; i++) {
@@ -27,7 +23,6 @@ export function posToYear(x: number) {
   return NOW_YEAR;
 }
 
-/** Ventana de «misma época» para los hechos (batallas, hitos): más ancha en la Antigüedad. */
 export const eventWindow = (y: number) => (y < 0 ? 400 : y < 1500 ? 100 : y < 1900 ? 25 : 8);
 
 interface Props {
@@ -39,6 +34,7 @@ interface Props {
 
 export const TimeTravel: React.FC<Props> = ({ year, onChange, onClose, shown }) => {
   const lang = useLang();
+  const es = lang === 'es';
   const [playing, setPlaying] = useState(false);
   const yearRef = useRef(year);
   yearRef.current = year;
@@ -50,7 +46,6 @@ export const TimeTravel: React.FC<Props> = ({ year, onChange, onClose, shown }) 
     const step = (t: number) => {
       const dt = t - last;
       last = t;
-      // Toda la historia en unos 40 segundos.
       const x = Math.min(1, yearToPos(yearRef.current) + dt / 40000);
       onChange(posToYear(x));
       if (x >= 1) setPlaying(false);
@@ -60,28 +55,35 @@ export const TimeTravel: React.FC<Props> = ({ year, onChange, onClose, shown }) 
     return () => cancelAnimationFrame(raf);
   }, [playing, onChange]);
 
-  const label = year < 0 ? (lang === 'es' ? `${-year} a. C.` : `${-year} BC`) : String(year);
+  const label = year < 0 ? (es ? `${-year} a. C.` : `${-year} BC`) : String(year);
   return (
-    <div className="absolute inset-x-0 bottom-0 z-30 px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 10px)' }}>
-      <div className="story-fade-up mx-auto max-w-xl rounded-2xl border border-white/10 bg-slate-950/85 px-4 pb-3 pt-2 shadow-2xl backdrop-blur-md">
+    <div
+      className="absolute inset-x-0 bottom-0 z-30 px-3"
+      style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 12px)' }}
+    >
+      <div className="story-fade-up mx-auto max-w-xl rounded-2xl border border-white/15 bg-surface-raised/95 px-4 pb-3.5 pt-3 shadow-2xl backdrop-blur-md">
         <div className="flex items-center gap-3">
           <button
             onClick={() => {
               if (!playing && year >= NOW_YEAR) onChange(MIN);
               setPlaying((p) => !p);
             }}
-            className="rounded-full bg-amber-400 p-2.5 text-slate-950"
-            aria-label={playing ? 'Pausa' : 'Play'}
+            className="rounded-full bg-amber-500 p-2.5 text-slate-950 transition hover:bg-amber-400"
+            aria-label={playing ? (es ? 'Pausar línea temporal' : 'Pause timeline') : es ? 'Reproducir línea temporal' : 'Play timeline'}
           >
             {playing ? <Pause size={18} /> : <Play size={18} />}
           </button>
           <div className="min-w-0 flex-1">
-            <p className="text-2xl font-black tabular-nums text-amber-300">{label}</p>
-            <p className="text-[11px] text-slate-400">
-              {lang === 'es' ? `${shown} lugares de esta época` : `${shown} places from this era`}
+            <p className="font-serif text-2xl font-bold tabular-nums text-amber-300">{label}</p>
+            <p className="text-xs text-slate-300 tabular-nums">
+              {es ? `${shown} lugares de esta época` : `${shown} places from this era`}
             </p>
           </div>
-          <button onClick={onClose} className="rounded-full border border-white/15 p-2 text-slate-200" aria-label={lang === 'es' ? 'Cerrar' : 'Close'}>
+          <button
+            onClick={onClose}
+            className="rounded-xl border border-white/15 bg-surface-base p-2 text-slate-200 transition hover:bg-surface-subtle"
+            aria-label={es ? 'Cerrar máquina del tiempo' : 'Close time machine'}
+          >
             <X size={16} />
           </button>
         </div>
@@ -94,13 +96,17 @@ export const TimeTravel: React.FC<Props> = ({ year, onChange, onClose, shown }) 
             setPlaying(false);
             onChange(posToYear(Number(e.target.value) / 1000));
           }}
-          className="time-range mt-2 w-full"
-          aria-label={lang === 'es' ? 'Año' : 'Year'}
+          className="time-range mt-3 w-full"
+          aria-label={es ? 'Selector de año' : 'Year selector'}
         />
-        <div className="relative h-3 text-[9px] text-slate-500">
+        <div className="relative mt-1 h-4 text-xs text-slate-400 tabular-nums">
           {[MIN, 0, 1000, 1500, 1800, NOW_YEAR].map((y) => (
-            <span key={y} className="absolute -translate-x-1/2 whitespace-nowrap first:translate-x-0 last:-translate-x-full" style={{ left: `${yearToPos(y) * 100}%` }}>
-              {y < 0 ? (lang === 'es' ? `${-y} a. C.` : `${-y} BC`) : y}
+            <span
+              key={y}
+              className="absolute -translate-x-1/2 whitespace-nowrap first:translate-x-0 last:-translate-x-full"
+              style={{ left: `${yearToPos(y) * 100}%` }}
+            >
+              {y < 0 ? (es ? `${-y} a. C.` : `${-y} BC`) : y}
             </span>
           ))}
         </div>

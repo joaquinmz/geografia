@@ -179,10 +179,33 @@ export const WARS: Unit[] = [
   },
 ];
 
+/** Curso de historia de España: de los íberos a la España actual. */
+export const SPAIN: Unit[] = [
+  {
+    id: 'e-u1', title: { es: 'De la Antigüedad a la Edad Media', en: 'From Antiquity to the Middle Ages' }, period: { es: 'hasta 1492', en: 'to 1492' },
+    lessons: [
+      L('e01-tartessos-iberos', 'Íberos, celtas y Tartessos', 'Iberians, Celts and Tartessos', 'Península ibérica', 'Iberian Peninsula'),
+      L('e02-hispania-romana', 'Hispania romana', 'Roman Hispania', 'Hispania', 'Hispania'),
+      find('23-al-andalus'),
+      L('e03-reinos-cristianos', 'Los reinos cristianos y la Reconquista', 'Christian kingdoms and the Reconquista', 'Península ibérica', 'Iberian Peninsula'),
+    ],
+  },
+  {
+    id: 'e-u2', title: { es: 'Del Siglo de Oro a la democracia', en: 'From the Golden Age to democracy' }, period: { es: 'desde 1500', en: 'since 1500' },
+    lessons: [
+      find('40-imperio-espanol'),
+      L('e04-siglo-de-oro', 'El Siglo de Oro español', 'The Spanish Golden Age', 'España', 'Spain'),
+      L('e05-constitucion-1812', '1808 y la Pepa: la Constitución de Cádiz', '1808 and the Constitution of Cadiz', 'España', 'Spain'),
+      L('e06-transicion-espana', 'La Transición y la España actual', 'The Spanish Transition and modern Spain', 'España', 'Spain'),
+    ],
+  },
+];
+
 export interface Course { id: string; title: Text; blurb: Text; units: Unit[] }
 
 export const COURSES: Course[] = [
   { id: 'mundo', title: { es: 'Historia del mundo', en: 'World history' }, blurb: { es: 'De los primeros humanos a hoy, por todo el planeta.', en: 'From the first humans to today, all around the planet.' }, units: CURRICULUM },
+  { id: 'espana', title: { es: 'Historia de España', en: 'History of Spain' }, blurb: { es: 'De Tartessos e Hispania al Siglo de Oro y la democracia.', en: 'From Tartessos and Hispania to the Golden Age and democracy.' }, units: SPAIN },
   { id: 'ciencia', title: { es: 'Historia de la ciencia', en: 'History of science' }, blurb: { es: 'Las ideas que cambiaron cómo entendemos el mundo.', en: 'The ideas that changed how we understand the world.' }, units: SCIENCE },
   { id: 'guerras', title: { es: 'Grandes guerras', en: 'Great wars' }, blurb: { es: 'Batallas y campañas, con los ejércitos moviéndose sobre el mapa.', en: 'Battles and campaigns, with armies moving across the map.' }, units: WARS },
 ];

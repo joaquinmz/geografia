@@ -1,0 +1,145 @@
+{
+  "id": "31-jemeres",
+  "title": {
+    "es": "Los jemeres y el Sudeste asiático",
+    "en": "The Khmer and Southeast Asia"
+  },
+  "era": {
+    "year": [700, 1431]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Camboya": "Cambodia",
+    "Angkor": "Angkor",
+    "Wat": "Wat",
+    "Thom": "Thom",
+    "Suryavarman": "Suryavarman",
+    "Jayavarman": "Jayavarman",
+    "Vishnu": "Vishnu",
+    "Bayon": "Bayon",
+    "Srivijaya": "Srivijaya",
+    "Sumatra": "Sumatra",
+    "Indonesia": "Indonesia",
+    "Java": "Java",
+    "Borobudur": "Borobudur",
+    "Sudeste": "Southeast",
+    "Asiático": "Asia"
+  },
+  "sources": [
+    "es:Imperio jemer",
+    "es:Angkor Wat",
+    "en:Khmer Empire",
+    "en:Angkor Wat",
+    "en:Angkor Thom",
+    "en:Suryavarman II",
+    "en:Jayavarman VII",
+    "en:Srivijaya",
+    "en:Borobudur"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "El imperio hidráulico de Angkor", "en": "The hydraulic empire of Angkor" },
+      "year": 802,
+      "card": { "es": "802–1431", "en": "802–1431" },
+      "camera": { "center": [103.8333, 13.4333], "zoom": 5.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["116"], "color": "#f59e0b", "label": { "es": "Imperio jemer (Camboya)", "en": "Khmer Empire (Cambodia)" } }
+      ],
+      "markers": [
+        { "label": { "es": "Angkor", "en": "Angkor" }, "place": "es:Imperio jemer", "kind": "star" }
+      ],
+      "text": {
+        "es": "Entre 802 y 1431 prosperó en el norte de la actual Camboya el Imperio jemer, apoyado en complejas ciudades hidráulicas. Su gran capital dio nombre a toda la época: Angkor.",
+        "en": "From 802 to 1431, the Khmer Empire flourished in northern Cambodia around intricate hydraulic cities. Historians call this era the Angkor period, after its great capital."
+      },
+      "photo": "Map-of-southeast-asia_900_CE.svg"
+    },
+    {
+      "title": { "es": "Angkor Wat", "en": "Angkor Wat" },
+      "year": 1130,
+      "card": { "es": "1113–1150", "en": "1113–1150" },
+      "camera": { "center": [103.8667, 13.4125], "zoom": 7.2, "pitch": 45, "duration": 4000 },
+      "markers": [
+        { "label": { "es": "Angkor Wat", "en": "Angkor Wat" }, "place": "en:Angkor Wat", "kind": "star" }
+      ],
+      "text": {
+        "es": "Bajo el rey Suryavarman II (1113–1150) se levantó Angkor Wat sobre 162,6 hectáreas: el mayor complejo religioso del mundo. Nació como templo hinduista dedicado a Vishnu y luego pasó a ser budista.",
+        "en": "Under King Suryavarman II (1113–1150), Angkor Wat was built across 162.6 hectares as the world's largest religious complex. Dedicated first to Vishnu, it later became a Buddhist temple."
+      },
+      "stat": {
+        "value": 162.6,
+        "unit": { "es": "hectáreas", "en": "hectares" },
+        "label": { "es": "de superficie del complejo de Angkor Wat", "en": "covered by the Angkor Wat temple complex" }
+      },
+      "photo": "Angkor_Wat.jpg"
+    },
+    {
+      "title": { "es": "Angkor Thom y Jayavarman VII", "en": "Angkor Thom and Jayavarman VII" },
+      "year": 1190,
+      "camera": { "center": [103.85, 13.44], "zoom": 6.8, "duration": 3800 },
+      "text": {
+        "es": "A finales del siglo XII, el rey budista Jayavarman VII fundó la gran ciudad amurallada de Angkor Thom, de 9 kilómetros cuadrados, y levantó el templo del Bayon, llevando al imperio a su cima.",
+        "en": "In the late twelfth century, the Buddhist king Jayavarman VII established the 9 km² walled capital of Angkor Thom and built the Bayon, marking the height of Khmer power."
+      },
+      "ask": {
+        "q": { "es": "¿En qué país actual se alza el gran templo de Angkor Wat?", "en": "In which modern country does the great temple of Angkor Wat stand?" },
+        "options": [
+          { "es": "Camboya", "en": "Cambodia" },
+          { "es": "Japón", "en": "Japan" },
+          { "es": "Etiopía", "en": "Ethiopia" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En Camboya, cerca de Siem Riep, corazón del antiguo Imperio jemer.",
+          "en": "In Cambodia, near Siem Reap, heartland of the medieval Khmer Empire."
+        }
+      },
+      "photo": "Angkor_Thom_(II).jpg"
+    },
+    {
+      "title": { "es": "Srivijaya y Borobudur", "en": "Srivijaya and Borobudur" },
+      "year": 850,
+      "clear": true,
+      "camera": { "center": [110.204, -7.608], "zoom": 5.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["360"], "color": "#38bdf8", "label": { "es": "Archipiélago indonesio", "en": "Indonesian archipelago" } }
+      ],
+      "arrows": [
+        { "path": [[104.7, -2.9], [110.2, -7.6]], "color": "#38bdf8", "icon": "⛵", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Borobudur", "en": "Borobudur" }, "place": "en:Borobudur", "kind": "star" }
+      ],
+      "text": {
+        "es": "En las islas de Indonesia, el imperio marítimo de Srivijaya en Sumatra dominó el comercio entre los siglos VII y XI. En Java se construyó en el siglo IX el monumental templo budista de Borobudur, con nueve plataformas.",
+        "en": "Across Indonesia's islands, the maritime empire of Srivijaya in Sumatra dominated trade from the 7th to 11th centuries. In Java rose the 9th-century Buddhist temple of Borobudur, built of nine stacked platforms."
+      },
+      "ask": {
+        "q": { "es": "¿Qué rey jemer mandó construir Angkor Wat entre 1113 y 1150?", "en": "Which Khmer king built Angkor Wat between 1113 and 1150?" },
+        "options": [
+          { "es": "Suryavarman II", "en": "Suryavarman II" },
+          { "es": "Jayavarman VII", "en": "Jayavarman VII" },
+          { "es": "Un rey de Sumatra", "en": "A king of Sumatra" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Suryavarman II, quien dedicó originalmente Angkor Wat al dios Vishnu.",
+          "en": "Suryavarman II, who originally dedicated Angkor Wat to Vishnu."
+        }
+      },
+      "photo": "Pradaksina.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "El Imperio jemer floreció en Camboya entre 802 y 1431 en torno a Angkor.",
+      "Suryavarman II levantó Angkor Wat y Jayavarman VII fundó Angkor Thom.",
+      "Srivijaya y el templo de Borobudur reflejan el esplendor marítimo de Indonesia."
+    ],
+    "en": [
+      "The Khmer Empire flourished in Cambodia from 802 to 1431 around Angkor.",
+      "Suryavarman II built Angkor Wat and Jayavarman VII founded Angkor Thom.",
+      "Srivijaya and Borobudur highlight the maritime splendour of medieval Indonesia."
+    ]
+  }
+}

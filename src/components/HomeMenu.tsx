@@ -1,8 +1,9 @@
 import React, { useMemo, useState } from 'react';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Flame } from 'lucide-react';
 import { setLang, tr, useLang, type Text } from '../lib/i18n';
 import { loadLocalScores } from '../lib/storage';
 import { loadDone } from './history/lessons/data';
+import { loadFavoriteMascot, loadHistoryProgress } from './history/lessons/progress';
 import { Mascot, type MascotSpecies } from './history/lessons/Mascot';
 
 export type Screen = 'menu' | 'history' | 'quiz' | 'globe';
@@ -66,6 +67,8 @@ const UI: Record<string, Text> = {
 export const HomeMenu: React.FC<{ onPick: (s: Exclude<Screen, 'menu'>) => void }> = ({ onPick }) => {
   const lang = useLang();
   const [chosen, setChosen] = useState<Screen | null>(null);
+  const favMascot = useMemo(() => loadFavoriteMascot('guacamayo'), []);
+  const progress = useMemo(() => loadHistoryProgress(), []);
   const stats = useMemo(() => ({ lessons: loadDone().length, quizzes: loadLocalScores().length }), []);
   const extra = (id: Option['id']) =>
     id === 'history' && stats.lessons > 0
@@ -102,11 +105,19 @@ export const HomeMenu: React.FC<{ onPick: (s: Exclude<Screen, 'menu'>) => void }
           </button>
         </header>
 
-        <div className="home-rise mt-7 px-5">
-          <h1 className="font-serif text-3xl font-bold leading-tight text-white sm:text-4xl">
-            {tr(UI.hello, lang)}
-          </h1>
-          <p className="mt-2 text-sm text-slate-300">{tr(UI.subtitle, lang)}</p>
+        <div className="home-rise mt-7 flex items-end justify-between gap-3 px-5">
+          <div>
+            <h1 className="font-serif text-3xl font-bold leading-tight text-white sm:text-4xl">
+              {tr(UI.hello, lang)}
+            </h1>
+            <p className="mt-2 text-sm text-slate-300">{tr(UI.subtitle, lang)}</p>
+          </div>
+          {progress.streakDays > 0 && (
+            <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-amber-400/35 bg-amber-500/15 px-3 py-1 text-xs font-semibold text-amber-200 tabular-nums">
+              <Flame className="h-3.5 w-3.5 text-amber-400" aria-hidden="true" />
+              {progress.streakDays} {lang === 'es' ? 'd' : 'd'}
+            </span>
+          )}
         </div>
 
         <nav
@@ -141,7 +152,12 @@ export const HomeMenu: React.FC<{ onPick: (s: Exclude<Screen, 'menu'>) => void }
                 </div>
               </div>
               <div className="-my-3 shrink-0">
-                <Mascot species={o.mascot} state={chosen === o.id ? 'cheer' : 'idle'} size={108} flip />
+                <Mascot
+                  species={o.id === 'history' ? favMascot : o.mascot}
+                  state={chosen === o.id ? 'cheer' : o.id === 'history' && progress.streakDays >= 2 ? 'streak' : 'idle'}
+                  size={108}
+                  flip
+                />
               </div>
             </button>
           ))}

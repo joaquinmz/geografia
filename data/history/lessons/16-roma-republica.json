@@ -1,0 +1,161 @@
+{
+  "id": "16-roma-republica",
+  "title": {
+    "es": "La República romana",
+    "en": "The Roman Republic"
+  },
+  "era": {
+    "year": [-509, -27]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Roma": "Rome",
+    "República": "Republic",
+    "Senado": "Senate",
+    "Italia": "Italy",
+    "Mediterráneo": "Mediterranean",
+    "Cartago": "Carthage",
+    "Sicilia": "Sicily",
+    "Apia": "Appia",
+    "Brindisi": "Brindisi",
+    "Julio": "Julius",
+    "César": "Caesar",
+    "Rubicón": "Rubicon",
+    "Pompeyo": "Pompey",
+    "Bruto": "Brutus",
+    "Octaviano": "Octavian",
+    "Augusto": "Augustus",
+    "Púnicas": "Punic",
+    "Galia": "Gallic",
+    "Idus": "Ides"
+  },
+  "sources": [
+    "es:República romana",
+    "en:Roman Republic",
+    "en:Roman Senate",
+    "en:Punic Wars",
+    "en:Julius Caesar",
+    "en:Crossing the Rubicon",
+    "en:Assassination of Julius Caesar",
+    "en:Appian Way"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Sin reyes: nace la República", "en": "No kings: birth of the Republic" },
+      "year": -509,
+      "card": { "es": "509–27 a. C.", "en": "509–27 BC" },
+      "camera": { "center": [12.5, 41.9], "zoom": 5.5, "duration": 4200 },
+      "zones": [
+        { "ids": ["380"], "color": "#ef4444", "label": { "es": "Italia romana", "en": "Roman Italy" } }
+      ],
+      "markers": [
+        { "label": { "es": "Roma", "en": "Rome" }, "place": "es:República romana", "kind": "star" }
+      ],
+      "text": {
+        "es": "En el 509 a. C. los romanos expulsaron a su último rey y fundaron la República romana, donde el Senado era la asamblea principal. En los siglos siguientes pasaron de controlar su entorno a dominar todo el Mediterráneo.",
+        "en": "In 509 BC, Romans overthrew their last king and established the Roman Republic, with the Senate as its highest assembly. Over the following centuries Rome expanded to dominate the entire Mediterranean."
+      },
+      "photo": "Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png"
+    },
+    {
+      "title": { "es": "La reina de las calzadas", "en": "The queen of the long roads" },
+      "year": -312,
+      "camera": { "center": [14.5, 41.2], "zoom": 6.2, "duration": 3800 },
+      "arrows": [
+        { "path": [[12.53, 41.84], [14.25, 40.9], [17.94, 40.63]], "color": "#fbbf24", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Vía Apia", "en": "Appian Way" }, "place": "en:Appian Way", "kind": "star" }
+      ],
+      "text": {
+        "es": "Para mover legiones y comercio por Italia, Roma construyó calzadas empedradas. La Vía Apia conectó Roma con Brindisi, en el sureste, y fue llamada «la reina de las calzadas».",
+        "en": "To move armies and trade across Italy, Rome built paved highways. The Appian Way connected Rome to Brindisi in the southeast and became famous as the queen of the long roads."
+      },
+      "photo": "Appian_Way.jpg"
+    },
+    {
+      "title": { "es": "Las guerras púnicas", "en": "The Punic Wars" },
+      "year": -264,
+      "card": { "es": "264–146 a. C.", "en": "264–146 BC" },
+      "clear": true,
+      "camera": { "center": [10, 38], "zoom": 4.8, "duration": 4200 },
+      "arrows": [
+        { "path": [[12.5, 41.9], [13.5, 37.8], [10.3, 36.8]], "color": "#ef4444", "icon": "⛵", "ms": 3600 }
+      ],
+      "text": {
+        "es": "Entre el 264 y el 146 a. C., Roma y Cartago libraron tres guerras púnicas por el Mediterráneo occidental, empezando en Sicilia. Tras 43 años de combates en tierra y mar, Roma quedó sin rival.",
+        "en": "From 264 to 146 BC, Rome and Carthage fought three Punic Wars across the western Mediterranean, starting in Sicily. After forty-three years of warfare on land and sea, Rome stood unrivalled."
+      },
+      "photo": "Domain_changes_during_the_Punic_Wars_BC.gif"
+    },
+    {
+      "title": { "es": "Cruzar el Rubicón", "en": "Crossing the Rubicon" },
+      "year": -49,
+      "card": { "es": "Enero del 49 a. C.", "en": "January 49 BC" },
+      "camera": { "center": [12.396, 44.093], "zoom": 6.4, "pitch": 40, "duration": 4000 },
+      "arrows": [
+        { "path": [[4.8, 45.7], [11.3, 44.5], [12.39, 44.09], [12.5, 41.9]], "color": "#ef4444", "icon": "⚔️", "ms": 3600 }
+      ],
+      "markers": [
+        { "label": { "es": "Río Rubicón", "en": "Rubicon River" }, "place": "en:Crossing the Rubicon", "kind": "battle" }
+      ],
+      "text": {
+        "es": "En enero del 49 a. C., Julio César desafió la ley al cruzar el río Rubicón con la legión 13 entrando en Italia. Aquel gesto sin retorno desató una guerra civil contra Pompeyo y lo llevó a ser dictador.",
+        "en": "In January 49 BC, Julius Caesar defied the law by crossing the Rubicon with the 13th Legion into Italy. That point of no return sparked a civil war against Pompey and made Caesar dictator."
+      },
+      "ask": {
+        "q": { "es": "¿Qué significa hoy la expresión «cruzar el Rubicón»?", "en": "What does the idiom \"crossing the Rubicon\" mean today?" },
+        "options": [
+          { "es": "Firmar un acuerdo de paz", "en": "Signing a peace treaty" },
+          { "es": "Dar un paso sin vuelta atrás", "en": "Passing a point of no return" },
+          { "es": "Navegar en invierno", "en": "Sailing in winter" }
+        ],
+        "answer": 1,
+        "reveal": {
+          "es": "Al cruzar el Rubicón con su ejército, César cometía un acto irreversible que desencadenó la guerra civil.",
+          "en": "Crossing the Rubicon with an army was an irreversible step that triggered civil war."
+        }
+      },
+      "photo": "Crossing_the_Rubicon.jpg"
+    },
+    {
+      "title": { "es": "Los idus de marzo", "en": "The Ides of March" },
+      "year": -44,
+      "card": { "es": "15 de marzo del 44 a. C.", "en": "15 March 44 BC" },
+      "camera": { "center": [12.4769, 41.8953], "zoom": 7.5, "pitch": 45, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Curia de Pompeyo", "en": "Curia of Pompey" }, "place": "en:Assassination of Julius Caesar", "kind": "battle" }
+      ],
+      "text": {
+        "es": "El 15 de marzo del 44 a. C., unos 60 senadores liderados por Bruto y Casio apuñalaron 23 veces a Julio César para salvar la República. Sin embargo, el conflicto acabó en el 27 a. C. con Augusto y el nacimiento del Imperio.",
+        "en": "On 15 March 44 BC, about 60 senators led by Brutus and Cassius stabbed Julius Caesar 23 times to defend the Republic. Instead, civil war ended in 27 BC with the birth of the Roman Empire."
+      },
+      "ask": {
+        "q": { "es": "¿En qué fecha fue asesinado Julio César en el Senado?", "en": "On what date was Julius Caesar assassinated?" },
+        "options": [
+          { "es": "El 15 de marzo del 44 a. C.", "en": "15 March 44 BC" },
+          { "es": "El 1 de enero del 509 a. C.", "en": "1 January 509 BC" },
+          { "es": "El 24 de agosto del 264 a. C.", "en": "24 August 264 BC" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En los idus de marzo, el 15 de marzo del 44 a. C., en la Curia de Pompeyo en Roma.",
+          "en": "On the Ides of March, 15 March 44 BC, at the Curia of Pompey in Rome."
+        }
+      },
+      "photo": "Vincenzo_Camuccini_-_La_morte_di_Cesare_(cropped_3-2).jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La República romana nació en el 509 a. C. con el Senado como institución clave.",
+      "Roma venció a Cartago en las tres guerras púnicas y dominó el Mediterráneo.",
+      "El cruce del Rubicón y el asesinato de Julio César abrieron paso al Imperio en el 27 a. C."
+    ],
+    "en": [
+      "The Roman Republic began in 509 BC with the Senate as its central institution.",
+      "Rome defeated Carthage in three Punic Wars to dominate the Mediterranean.",
+      "Caesar's crossing of the Rubicon and assassination led to the Empire in 27 BC."
+    ]
+  }
+}

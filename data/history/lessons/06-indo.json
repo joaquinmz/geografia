@@ -1,0 +1,160 @@
+{
+  "id": "06-indo",
+  "title": {
+    "es": "La civilización del valle del Indo",
+    "en": "The Indus Valley Civilization"
+  },
+  "era": {
+    "year": [-3300, -1300]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Indo": "Indus",
+    "Egipto": "Egypt",
+    "Mesopotamia": "Mesopotamia",
+    "Pakistán": "Pakistan",
+    "India": "India",
+    "Afganistán": "Afghanistan",
+    "Harappa": "Harappa",
+    "Mohenjo": "Mohenjo",
+    "Mohenjo-daro": "Mohenjo-daro",
+    "Lothal": "Lothal",
+    "Dholavira": "Dholavira",
+    "Gujarat": "Gujarat",
+    "Sindh": "Sindh",
+    "Punjab": "Punjab",
+    "Ravi": "Ravi",
+    "Bronce": "Bronze",
+    "Gran": "Great",
+    "Baño": "Bath"
+  },
+  "sources": [
+    "es:Cultura del valle del Indo",
+    "en:Indus Valley Civilisation",
+    "en:Mohenjo-daro",
+    "en:Harappa",
+    "en:Indus script",
+    "en:Lothal",
+    "en:Dholavira",
+    "en:Great Bath, Mohenjo-daro"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Un gigante olvidado", "en": "A forgotten giant" },
+      "year": -3300,
+      "card": { "es": "3300–1300 a. C.", "en": "3300–1300 BC" },
+      "camera": { "center": [70, 27.5], "zoom": 4.4, "duration": 4200 },
+      "zones": [
+        { "ids": ["586", "356", "004"], "color": "#f59e0b", "label": { "es": "Valle del Indo", "en": "Indus region" } }
+      ],
+      "text": {
+        "es": "Entre el 3300 y el 1300 a. C. floreció la civilización del valle del Indo, en los actuales Pakistán, noroeste de India y noreste de Afganistán. Fue contemporánea de Egipto y Mesopotamia, pero más extensa que ambas.",
+        "en": "From 3300 to 1300 BCE, the Indus Valley Civilisation flourished across modern Pakistan, northwestern India and northeast Afghanistan. It was contemporaneous with Egypt and Mesopotamia, and the most widespread of the three."
+      },
+      "photo": "Indus_Valley_Civilization,_Mature_Phase_(2600-1900_BCE).png"
+    },
+    {
+      "title": { "es": "Harappa", "en": "Harappa" },
+      "year": -2600,
+      "camera": { "center": [72.8639, 30.6289], "zoom": 6.2, "duration": 4000 },
+      "markers": [
+        { "label": { "es": "Harappa", "en": "Harappa" }, "place": "en:Harappa", "kind": "star" }
+      ],
+      "text": {
+        "es": "Su época de máximo esplendor se dio entre el 2600 y el 1900 a. C. Harappa, junto a un antiguo cauce del río Ravi en el Punjab, fue una de sus mayores ciudades y dio nombre a toda esta cultura.",
+        "en": "Its mature phase lasted from 2600 to 1900 BCE. Harappa, beside an old course of the Ravi River in Punjab, was one of its largest cities and gave this Bronze Age culture its name."
+      },
+      "photo": "View_of_Granary_and_Great_Hall_on_Mound_F_-_Archaeological_site_of_Harappa.jpg"
+    },
+    {
+      "title": { "es": "Mohenjo-daro y el Gran Baño", "en": "Mohenjo-daro and the Great Bath" },
+      "year": -2500,
+      "card": { "es": "Hacia el 2500 a. C.", "en": "Around 2500 BC" },
+      "camera": { "center": [68.1389, 27.3292], "zoom": 6.6, "pitch": 40, "duration": 4200 },
+      "arrows": [
+        { "path": [[72.86, 30.62], [68.13, 27.32]], "color": "#38bdf8", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Mohenjo-daro", "en": "Mohenjo-daro" }, "place": "en:Mohenjo-daro", "kind": "star" }
+      ],
+      "text": {
+        "es": "Construida hacia el 2500 a. C. en Sindh, Mohenjo-daro llegó a reunir al menos 40 000 habitantes. En su ciudadela destaca el Gran Baño, considerado el estanque público más antiguo del mundo antiguo, de unos 12 metros.",
+        "en": "Built around 2500 BCE in Sindh, Mohenjo-daro had an estimated population of at least 40,000 people. Its citadel holds the Great Bath, around 12 metres long and called the earliest public water tank of the ancient world."
+      },
+      "stat": {
+        "value": 40000,
+        "unit": { "es": "habitantes", "en": "people" },
+        "label": { "es": "en Mohenjo-daro hace 4500 años", "en": "in Mohenjo-daro in its heyday" }
+      },
+      "photo": "Mohenjodaro_-_view_of_the_stupa_mound.JPG"
+    },
+    {
+      "title": { "es": "Una escritura sin descifrar", "en": "An undeciphered script" },
+      "year": -2300,
+      "camera": { "center": [70.2136, 23.8886], "zoom": 6, "duration": 3800 },
+      "markers": [
+        { "label": { "es": "Dholavira", "en": "Dholavira" }, "place": "en:Dholavira", "kind": "city" },
+        { "label": { "es": "Lothal", "en": "Lothal" }, "place": "en:Lothal", "kind": "city" }
+      ],
+      "text": {
+        "es": "En sellos y piezas aparecen símbolos propios de la escritura del Indo. Las inscripciones son muy breves y no se ha encontrado ningún texto bilingüe, por lo que sigue sin descifrarse.",
+        "en": "Distinctive symbols appear across seals and artefacts in the Indus script. Because most inscriptions are extremely short and no bilingual text is known, the script has not yet been deciphered."
+      },
+      "ask": {
+        "q": { "es": "¿Por qué no se ha podido descifrar todavía la escritura del Indo?", "en": "Why has the Indus script not yet been deciphered?" },
+        "options": [
+          { "es": "Solo se conserva un único sello", "en": "Only a single seal survives" },
+          { "es": "Las inscripciones son muy cortas y no hay texto bilingüe", "en": "Inscriptions are very short and there is no bilingual text" },
+          { "es": "Se escribía sobre hielo", "en": "It was written on ice" }
+        ],
+        "answer": 1,
+        "reveal": {
+          "es": "Las inscripciones son extremadamente cortas y falta una piedra bilingüe que ayude a leerlas.",
+          "en": "Most inscriptions are extremely short and no bilingual inscription has been found."
+        }
+      },
+      "photo": "Indus_seal_impression.jpg"
+    },
+    {
+      "title": { "es": "Puertos y drenajes de Lothal", "en": "Drains and ports of Lothal" },
+      "year": -2200,
+      "camera": { "center": [72.2494, 22.5214], "zoom": 6.5, "pitch": 40, "duration": 4000 },
+      "arrows": [
+        { "path": [[68.13, 27.32], [70.21, 23.88], [72.24, 22.52]], "color": "#fbbf24", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Lothal", "en": "Lothal" }, "place": "en:Lothal", "kind": "star" }
+      ],
+      "text": {
+        "es": "Hacia el sur, en Gujarat, se levantaron ciudades como Dholavira y Lothal, iniciada hacia el 2300 a. C. Sus excavaciones, comenzadas en 1955 tras descubrirse en 1954, revelaron avanzados sistemas de drenaje.",
+        "en": "Further south in Gujarat stood cities like Dholavira and Lothal, begun around 2300 BCE. Discovered in 1954 with excavations starting in 1955, Lothal revealed sophisticated urban drainage."
+      },
+      "ask": {
+        "q": { "es": "¿En qué periodo se alcanzó el apogeo maduro del valle del Indo?", "en": "When did the mature phase of the Indus Valley Civilisation take place?" },
+        "options": [
+          { "es": "Entre 2600 y 1900 a. C.", "en": "Between 2600 and 1900 BCE" },
+          { "es": "Entre 500 y 100 a. C.", "en": "Between 500 and 100 BCE" },
+          { "es": "En el siglo X d. C.", "en": "In the 10th century AD" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Su fase madura se desarrolló entre 2600 y 1900 a. C., antes de decaer hacia el 1300 a. C.",
+          "en": "Its mature phase ran from 2600 to 1900 BCE before declining by 1300 BCE."
+        }
+      },
+      "photo": "The_drainage_system_at_Lothal_2.JPG"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La civilización del Indo prosperó entre 3300 y 1300 a. C. en el sur de Asia.",
+      "Mohenjo-daro y Harappa tuvieron urbanismo avanzado y sistemas de agua.",
+      "Su escritura en sellos sigue siendo un misterio sin descifrar."
+    ],
+    "en": [
+      "The Indus Civilisation flourished from 3300 to 1300 BCE in South Asia.",
+      "Mohenjo-daro and Harappa featured advanced urban planning and water systems.",
+      "Its seal script remains undeciphered."
+    ]
+  }
+}

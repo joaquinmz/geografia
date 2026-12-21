@@ -1,0 +1,161 @@
+{
+  "id": "09-caral-olmecas",
+  "title": {
+    "es": "Caral y los olmecas: las primeras ciudades de América",
+    "en": "Caral and the Olmecs: the first cities of the Americas"
+  },
+  "era": {
+    "year": [-3500, -400]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Caral": "Caral",
+    "Supe": "Supe",
+    "Perú": "Peru",
+    "Lima": "Lima",
+    "América": "Americas",
+    "Chavín": "Chavín",
+    "Huántar": "Huántar",
+    "Ancash": "Ancash",
+    "Olmecas": "Olmecs",
+    "Veracruz": "Veracruz",
+    "Tabasco": "Tabasco",
+    "Mesoamérica": "Mesoamerica",
+    "San": "San",
+    "Lorenzo": "Lorenzo",
+    "Tenochtitlán": "Tenochtitlán",
+    "Venta": "Venta",
+    "México": "Mexico",
+    "Andes": "Cordillera"
+  },
+  "sources": [
+    "es:Caral",
+    "en:Caral",
+    "en:Norte Chico civilization",
+    "en:Olmecs",
+    "en:Olmec colossal heads",
+    "en:San Lorenzo Tenochtitlán",
+    "en:La Venta",
+    "en:Chavín de Huantar"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "La ciudad más antigua de América", "en": "The oldest city in the Americas" },
+      "year": -3100,
+      "card": { "es": "Hace 5000 años", "en": "5,000 years ago" },
+      "camera": { "center": [-77.5203, -10.8936], "zoom": 5.8, "duration": 4200 },
+      "zones": [
+        { "ids": ["604"], "color": "#f59e0b", "label": { "es": "Perú antiguo", "en": "Ancient Peru" } }
+      ],
+      "markers": [
+        { "label": { "es": "Caral", "en": "Caral" }, "place": "en:Caral", "kind": "star" }
+      ],
+      "text": {
+        "es": "En el valle de Supe, a 182 kilómetros al norte de Lima en Perú, se levantó Caral hace unos 5000 años. Con pirámides y plazas circulares, está considerada la ciudad más antigua de América.",
+        "en": "In Peru's Supe valley, 182 kilometres north of Lima, Caral rose around 5,000 years ago. With pyramids and circular plazas, it is considered the oldest city in the Americas."
+      },
+      "stat": {
+        "value": 5000,
+        "unit": { "es": "años", "en": "years" },
+        "label": { "es": "de antigüedad de la Ciudad Sagrada de Caral", "en": "age attributed to the Sacred City of Caral" }
+      },
+      "photo": "Mayor_Pyramid_and_circular_enclosure._Caral,_Peru.jpg"
+    },
+    {
+      "title": { "es": "El santuario de Chavín", "en": "The sanctuary of Chavín" },
+      "year": -1200,
+      "camera": { "center": [-77.1785, -9.5928], "zoom": 6.4, "pitch": 40, "duration": 4000 },
+      "arrows": [
+        { "path": [[-77.52, -10.89], [-77.17, -9.59]], "color": "#fbbf24", "ms": 3000 }
+      ],
+      "markers": [
+        { "label": { "es": "Chavín de Huántar", "en": "Chavín de Huántar" }, "place": "en:Chavín de Huantar", "kind": "star" }
+      ],
+      "text": {
+        "es": "Más tarde, hacia el 1200 a. C., surgió en la sierra de Perú Chavín de Huántar, a 3180 metros de altitud. Fue un gran centro religioso y cultural ocupado hasta el 400 a. C.",
+        "en": "Later, as early as 1200 BC, Chavín de Huántar rose in highland Peru at 3,180 metres elevation. Occupied until around 400 BC, it became a major pre-Inca cultural centre."
+      },
+      "photo": "Chavín_de_Huántar_-_51149086708.jpg"
+    },
+    {
+      "title": { "es": "Los olmecas del Golfo", "en": "The Olmecs of the Gulf" },
+      "year": -1200,
+      "card": { "es": "1200–400 a. C.", "en": "1200–400 BC" },
+      "clear": true,
+      "camera": { "center": [-94.4, 17.9], "zoom": 6.2, "duration": 4400 },
+      "zones": [
+        { "ids": ["484"], "color": "#34d399", "label": { "es": "Mesoamérica", "en": "Mesoamerica" } }
+      ],
+      "markers": [
+        { "label": { "es": "San Lorenzo", "en": "San Lorenzo" }, "place": "en:San Lorenzo Tenochtitlán", "kind": "star" },
+        { "label": { "es": "La Venta", "en": "La Venta" }, "place": "en:La Venta", "kind": "city" }
+      ],
+      "text": {
+        "es": "En los actuales Veracruz y Tabasco, en México, florecieron los olmecas entre el 1200 y el 400 a. C. Sus grandes centros fueron primero San Lorenzo Tenochtitlán y después La Venta.",
+        "en": "In modern Veracruz and Tabasco, Mexico, the Olmecs flourished from roughly 1200 to 400 BC. Their major centres began at San Lorenzo Tenochtitlán and later shifted to La Venta."
+      },
+      "photo": "La_Venta_Pirámide_cara_norte.jpg"
+    },
+    {
+      "title": { "es": "Las cabezas colosales", "en": "The colossal heads" },
+      "year": -900,
+      "camera": { "center": [-94.76, 17.7536], "zoom": 7.5, "pitch": 40, "duration": 3800 },
+      "text": {
+        "es": "El rasgo más célebre de los olmecas son sus cabezas colosales esculpidas en enormes bloques de basalto desde al menos el 900 a. C. Miden entre 1,17 y 3,4 metros de altura.",
+        "en": "The most iconic Olmec works are colossal heads carved from huge basalt boulders from at least 900 BCE, ranging from 1.17 to 3.4 metres tall."
+      },
+      "ask": {
+        "q": { "es": "¿En qué tipo de piedra tallaron los olmecas sus cabezas colosales?", "en": "What kind of stone did the Olmecs carve their colossal heads from?" },
+        "options": [
+          { "es": "Mármol blanco", "en": "White marble" },
+          { "es": "Bloques de basalto", "en": "Basalt boulders" },
+          { "es": "Ladrillo de barro", "en": "Mudbrick" }
+        ],
+        "answer": 1,
+        "reveal": {
+          "es": "Fueron esculpidas en enormes bloques de basalto de hasta 3,4 metros de altura.",
+          "en": "They were sculpted from massive basalt boulders up to 3.4 metres tall."
+        }
+      },
+      "photo": "CabezaColosal1_MuseoXalapa_v1.1.jpg"
+    },
+    {
+      "title": { "es": "Cunas paralelas", "en": "Parallel cradles" },
+      "year": -500,
+      "camera": { "center": [-86, 4], "zoom": 3.1, "duration": 4200 },
+      "arrows": [
+        { "path": [[-77.52, -10.89], [-85, 3], [-94.76, 17.75]], "color": "#34d399", "dashed": true, "ms": 3600 }
+      ],
+      "text": {
+        "es": "Desde los 30 grandes centros de Caral en Perú hasta las ciudades olmecas de Veracruz y Tabasco, América desarrolló sus propias civilizaciones urbanas de manera independiente al resto del planeta.",
+        "en": "From the thirty major centres of Caral in Peru to the Olmec cities of Veracruz and Tabasco, the Americas developed complex urban civilizations independently."
+      },
+      "ask": {
+        "q": { "es": "¿En qué país actual se encuentra Caral, la ciudad más antigua de América?", "en": "In which modern country is Caral, the oldest city in the Americas?" },
+        "options": [
+          { "es": "Perú", "en": "Peru" },
+          { "es": "Brasil", "en": "Brazil" },
+          { "es": "Argentina", "en": "Argentina" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En Perú, en el valle de Supe, a 182 kilómetros al norte de Lima.",
+          "en": "In Peru, in the Supe valley, 182 kilometres north of Lima."
+        }
+      },
+      "photo": "Caral-15.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Caral, en Perú, surgió hace 5000 años y es la ciudad más antigua de América.",
+      "Chavín de Huántar fue un gran centro andino entre 1200 y 400 a. C.",
+      "Los olmecas florecieron en México y esculpieron cabezas colosales de basalto."
+    ],
+    "en": [
+      "Caral in Peru arose 5,000 years ago as the oldest city in the Americas.",
+      "Chavín de Huántar was a major Andean centre from 1200 to 400 BC.",
+      "The Olmecs flourished in Mexico and carved colossal basalt heads."
+    ]
+  }
+}

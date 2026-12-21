@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import maplibregl from 'maplibre-gl';
 import { ChevronLeft, ChevronRight, Pause, Play, Volume2, VolumeX, X } from 'lucide-react';
 import { SATELLITE_ENABLED } from '../../lib/satellite';
+import { useLang } from '../../lib/i18n';
 import { CATEGORY_META } from './icons';
 import { PointQuiz } from './PointQuiz';
 import { COUNTRY_BY_ID, distanceKm } from './quiz';
@@ -55,6 +56,8 @@ interface StoryPlayerProps {
 }
 
 export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, points, onClose, onOpen }) => {
+  const lang = useLang();
+  const es = lang === 'es';
   const meta = CATEGORY_META[point.c];
   const sentences = useMemo(() => sentencesOf(detail.summary), [detail.summary]);
   const near = useMemo(
@@ -188,15 +191,17 @@ export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, po
           ))}
         </div>
         <div className="mt-2 flex items-center gap-2">
-          <span className="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase" style={{ background: meta?.color }}>{meta?.label}</span>
-          <span className="flex-1 truncate text-sm font-semibold">{detail.name}</span>
-          <button onClick={toggleSound} aria-label={sound ? 'Quitar voz' : 'Poner voz'} className="rounded-full bg-white/10 p-1.5">
+          <span className="rounded-full px-2.5 py-0.5 text-xs font-semibold" style={{ background: meta?.color }}>
+            {es ? meta?.label : meta?.labelEn}
+          </span>
+          <span className="flex-1 truncate font-serif text-sm font-bold">{detail.name}</span>
+          <button onClick={toggleSound} aria-label={sound ? (es ? 'Silenciar voz' : 'Mute voice') : es ? 'Activar voz' : 'Enable voice'} className="rounded-full bg-white/10 p-1.5">
             {sound ? <Volume2 size={16} /> : <VolumeX size={16} />}
           </button>
-          <button onClick={() => setPlaying((p) => !p)} aria-label={playing ? 'Pausa' : 'Reanudar'} className="rounded-full bg-white/10 p-1.5">
+          <button onClick={() => setPlaying((p) => !p)} aria-label={playing ? (es ? 'Pausa' : 'Pause') : es ? 'Reanudar' : 'Resume'} className="rounded-full bg-white/10 p-1.5">
             {playing ? <Pause size={16} /> : <Play size={16} />}
           </button>
-          <button onClick={onClose} aria-label="Cerrar historia" className="rounded-full bg-white/10 p-1.5">
+          <button onClick={onClose} aria-label={es ? 'Cerrar historia' : 'Close story'} className="rounded-full bg-white/10 p-1.5">
             <X size={16} />
           </button>
         </div>
@@ -265,18 +270,18 @@ export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, po
 
         {scene.id === 'near' && (
           <div key="near" className="story-fade-up">
-            <p className="text-lg font-bold">Cerca de aquí</p>
+            <p className="font-serif text-lg font-bold">{es ? 'Cerca de aquí' : 'Nearby places'}</p>
             <div className="mt-2 space-y-1.5">
               {near.map(({ p, d }) => (
-                <button key={p.id} onClick={() => onOpen(p)} className="flex w-full items-center gap-2 rounded-2xl bg-white/10 px-3 py-2 text-left active:bg-white/20">
+                <button key={p.id} onClick={() => onOpen(p)} className="flex w-full items-center gap-2 rounded-xl bg-white/10 px-3 py-2 text-left transition hover:bg-white/15">
                   <span className="h-2.5 w-2.5 rounded-full" style={{ background: CATEGORY_META[p.c]?.color }} />
                   <span className="flex-1 text-sm">{p.n}</span>
-                  <span className="text-xs text-slate-400">{Math.round(d)} km</span>
+                  <span className="text-xs text-slate-300 tabular-nums">{Math.round(d)} km</span>
                 </button>
               ))}
             </div>
-            <button onClick={() => go(1)} className="mt-3 flex w-full items-center justify-center gap-1 rounded-2xl border border-white/20 py-2 text-sm">
-              Al quiz <ChevronRight size={16} />
+            <button onClick={() => go(1)} className="mt-3 flex w-full items-center justify-center gap-1 rounded-xl border border-white/20 py-2 text-sm font-semibold">
+              {es ? 'Ir a la pregunta' : 'Go to quiz'} <ChevronRight size={16} />
             </button>
           </div>
         )}
@@ -285,10 +290,12 @@ export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, po
           <div key="quiz" className="story-fade-up space-y-3">
             <PointQuiz point={point} compact />
             <div className="flex gap-2">
-              <button onClick={() => { setElapsed(0); setIdx(0); }} className="flex flex-1 items-center justify-center gap-1 rounded-2xl border border-white/20 py-2.5 text-sm">
-                <ChevronLeft size={16} /> Ver otra vez
+              <button onClick={() => { setElapsed(0); setIdx(0); }} className="flex flex-1 items-center justify-center gap-1 rounded-xl border border-white/20 py-2.5 text-sm font-semibold">
+                <ChevronLeft size={16} /> {es ? 'Ver otra vez' : 'Watch again'}
               </button>
-              <button onClick={onClose} className="flex-1 rounded-2xl bg-sky-600 py-2.5 text-sm font-bold">Volver al mapa</button>
+              <button onClick={onClose} className="flex-1 rounded-xl bg-amber-500 py-2.5 text-sm font-bold text-slate-950">
+                {es ? 'Volver al mapa' : 'Back to map'}
+              </button>
             </div>
           </div>
         )}
