@@ -1,0 +1,1376 @@
+{
+ "id": "62-segunda-guerra-europa",
+ "title": {
+  "es": "La Segunda Guerra Mundial en Europa",
+  "en": "The Second World War in Europe"
+ },
+ "era": {
+  "year": [
+   1939,
+   1945
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "Túnez": "Tunisia",
+  "Shoá": "Shoah",
+  "Bielorrusia": "Byelorussia",
+  "Ardenas": "Ardennes"
+ },
+ "sources": [
+  "en:World War II",
+  "es:Segunda Guerra Mundial",
+  "en:European theatre of World War II",
+  "en:Casualties of World War II"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Empieza la guerra",
+    "en": "The war begins"
+   },
+   "year": 1939,
+   "card": {
+    "es": "1 de septiembre de 1939",
+    "en": "1 September 1939"
+   },
+   "camera": {
+    "center": [
+     20,
+     52
+    ],
+    "zoom": 4,
+    "duration": 3500
+   },
+   "zones": [
+    {
+     "ids": [
+      "276"
+     ],
+     "color": "#dc2626",
+     "label": {
+      "es": "Alemania nazi",
+      "en": "Nazi Germany"
+     }
+    }
+   ],
+   "highlight": [
+    "616"
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       13.4,
+       52.5
+      ],
+      [
+       17,
+       52.3
+      ],
+      [
+       21,
+       52.2
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "🪖"
+    },
+    {
+     "path": [
+      [
+       20.5,
+       54.7
+      ],
+      [
+       21,
+       53.3
+      ],
+      [
+       21,
+       52.4
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "🪖",
+     "delay": 600
+    },
+    {
+     "path": [
+      [
+       28.5,
+       53
+      ],
+      [
+       26,
+       52.6
+      ],
+      [
+       23.8,
+       52.3
+      ]
+     ],
+     "color": "#f97316",
+     "icon": "🪖",
+     "delay": 2200,
+     "dashed": true
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Varsovia",
+      "en": "Warsaw"
+     },
+     "at": [
+      21.01,
+      52.23
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "El 1 de septiembre de 1939, la Alemania nazi invadió Polonia: así empezó la Segunda Guerra Mundial. Una semana antes, Alemania y la Unión Soviética habían firmado un pacto, y el 17 de septiembre los soviéticos invadieron Polonia por el este. El 6 de octubre se rindieron las últimas unidades polacas.",
+    "en": "On 1 September 1939, Nazi Germany invaded Poland, and World War II began. A week earlier, Germany and the Soviet Union had signed a pact, and on 17 September the Soviets invaded from the east. The last Polish units surrendered on 6 October."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué crees que hicieron Francia y el Reino Unido?",
+     "en": "What do you think France and Britain did?"
+    },
+    "options": [
+     {
+      "es": "Nada, se quedaron mirando",
+      "en": "Nothing, they just watched"
+     },
+     {
+      "es": "Declararon la guerra a Alemania",
+      "en": "They declared war on Germany"
+     },
+     {
+      "es": "Se aliaron con Alemania",
+      "en": "They allied with Germany"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "El 3 de septiembre de 1939, Francia y el Reino Unido declararon la guerra a la Alemania nazi.",
+     "en": "On 3 September 1939, France and Britain declared war on Nazi Germany."
+    }
+   },
+   "photo": "Battle_of_Poland.png"
+  },
+  {
+   "title": {
+    "es": "La caída de Francia",
+    "en": "The fall of France"
+   },
+   "year": 1940,
+   "card": {
+    "es": "Mayo de 1940",
+    "en": "May 1940"
+   },
+   "camera": {
+    "center": [
+     3,
+     50
+    ],
+    "zoom": 5,
+    "duration": 3500
+   },
+   "zones": [
+    {
+     "ids": [
+      "276"
+     ],
+     "color": "#dc2626",
+     "label": {
+      "es": "Alemania",
+      "en": "Germany"
+     }
+    },
+    {
+     "ids": [
+      "250",
+      "826"
+     ],
+     "color": "#2563eb",
+     "label": {
+      "es": "Aliados",
+      "en": "Allies"
+     }
+    }
+   ],
+   "highlight": [
+    "056",
+    "528",
+    "442"
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       7,
+       50.3
+      ],
+      [
+       5.5,
+       49.8
+      ],
+      [
+       3.5,
+       50.1
+      ],
+      [
+       1.9,
+       50.9
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "🪖",
+     "ms": 3600
+    },
+    {
+     "path": [
+      [
+       6.5,
+       49.4
+      ],
+      [
+       4.5,
+       49.2
+      ],
+      [
+       2.35,
+       48.85
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "🪖",
+     "delay": 1400,
+     "ms": 3600
+    },
+    {
+     "path": [
+      [
+       2.36,
+       51.06
+      ],
+      [
+       1.7,
+       51.1
+      ],
+      [
+       1.31,
+       51.12
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "⛵",
+     "delay": 3800,
+     "ms": 2400
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Dunkerque",
+      "en": "Dunkirk"
+     },
+     "place": "en:Dunkirk evacuation"
+    }
+   ],
+   "text": {
+    "es": "El 10 de mayo de 1940, Alemania atacó Bélgica, Luxemburgo, los Países Bajos y Francia. Sus tanques avanzaron por las Ardenas hasta el canal de la Mancha y dejaron rodeados en Dunkerque a miles de soldados aliados, que fueron evacuados por mar a Inglaterra. El 25 de junio la batalla había terminado: Francia, derrotada, quedó ocupada.",
+    "en": "On 10 May 1940, Germany attacked Belgium, Luxembourg, the Netherlands and France. Its tanks pushed through the Ardennes to the English Channel, trapping Allied troops at Dunkirk, who were evacuated by sea to England. By 25 June the battle was over: France was defeated and occupied."
+   },
+   "stat": {
+    "value": 338000,
+    "unit": {
+     "es": "soldados",
+     "en": "soldiers"
+    },
+    "label": {
+     "es": "aliados evacuados desde Dunkerque",
+     "en": "Allied troops evacuated from Dunkirk"
+    }
+   },
+   "photo": "Dunkirk_26-29_May_1940_NYP68075.jpg"
+  },
+  {
+   "title": {
+    "es": "Batalla de Inglaterra",
+    "en": "Battle of Britain"
+   },
+   "year": 1940,
+   "camera": {
+    "center": [
+     0,
+     51.5
+    ],
+    "zoom": 5.2,
+    "duration": 3000
+   },
+   "zones": [
+    {
+     "ids": [
+      "276",
+      "380"
+     ],
+     "color": "#dc2626",
+     "label": {
+      "es": "Eje",
+      "en": "Axis"
+     }
+    },
+    {
+     "ids": [
+      "250",
+      "056",
+      "528",
+      "442"
+     ],
+     "color": "#7f1d1d",
+     "label": {
+      "es": "Ocupado por Alemania",
+      "en": "Occupied by Germany"
+     }
+    },
+    {
+     "ids": [
+      "826"
+     ],
+     "color": "#2563eb",
+     "label": {
+      "es": "Reino Unido",
+      "en": "United Kingdom"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       2.3,
+       49.5
+      ],
+      [
+       1,
+       50.5
+      ],
+      [
+       -0.12,
+       51.5
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "✈️",
+     "ms": 2600
+    },
+    {
+     "path": [
+      [
+       4.4,
+       50.8
+      ],
+      [
+       2,
+       51.3
+      ],
+      [
+       -0.4,
+       51.7
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "✈️",
+     "delay": 700,
+     "ms": 2600
+    },
+    {
+     "path": [
+      [
+       5,
+       52.3
+      ],
+      [
+       2,
+       52.4
+      ],
+      [
+       -1.5,
+       52.5
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "✈️",
+     "delay": 1400,
+     "ms": 2600
+    }
+   ],
+   "text": {
+    "es": "Para invadir Gran Bretaña, Alemania necesitaba dominar el cielo. Entre julio y octubre de 1940, la Luftwaffe atacó el país y la RAF lo defendió en la batalla de Inglaterra, la primera gran campaña librada solo por fuerzas aéreas. Alemania no logró vencer y la invasión nunca llegó.",
+    "en": "To invade Britain, Germany first had to control the skies. In 1940 the Luftwaffe attacked and the RAF defended the country in the Battle of Britain, the first major military campaign fought entirely by air forces. Germany failed, and the invasion never came."
+   },
+   "photo": "Spitfire_and_He_111_during_Battle_of_Britain_1940.jpg"
+  },
+  {
+   "title": {
+    "es": "Operación Barbarroja",
+    "en": "Operation Barbarossa"
+   },
+   "year": 1941,
+   "card": {
+    "es": "22 de junio de 1941",
+    "en": "22 June 1941"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     30,
+     53
+    ],
+    "zoom": 3.6,
+    "duration": 4000
+   },
+   "zones": [
+    {
+     "ids": [
+      "276",
+      "380",
+      "642",
+      "348",
+      "246"
+     ],
+     "color": "#dc2626",
+     "label": {
+      "es": "Eje",
+      "en": "Axis"
+     }
+    },
+    {
+     "ids": [
+      "643",
+      "804",
+      "112",
+      "440",
+      "428",
+      "233",
+      "498"
+     ],
+     "color": "#1d4ed8",
+     "label": {
+      "es": "Unión Soviética",
+      "en": "Soviet Union"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       21,
+       54.7
+      ],
+      [
+       24.5,
+       56.6
+      ],
+      [
+       28,
+       58.4
+      ],
+      [
+       30.3,
+       59.9
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "🪖",
+     "ms": 4500
+    },
+    {
+     "path": [
+      [
+       23.7,
+       52.1
+      ],
+      [
+       27.5,
+       53.9
+      ],
+      [
+       32,
+       54.8
+      ],
+      [
+       37.6,
+       55.75
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "🪖",
+     "delay": 500,
+     "ms": 4500
+    },
+    {
+     "path": [
+      [
+       23.5,
+       50.2
+      ],
+      [
+       30.5,
+       50.45
+      ],
+      [
+       36.2,
+       49.99
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "🪖",
+     "delay": 1000,
+     "ms": 4500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Leningrado",
+      "en": "Leningrad"
+     },
+     "place": "en:Siege of Leningrad"
+    },
+    {
+     "label": {
+      "es": "Moscú",
+      "en": "Moscow"
+     },
+     "place": "en:Battle of Moscow"
+    }
+   ],
+   "text": {
+    "es": "El 22 de junio de 1941, Alemania y sus aliados invadieron la Unión Soviética a lo largo de un frente de 2900 kilómetros. Fue la mayor ofensiva militar de la historia. Avanzaron hacia Leningrado, Moscú y el sur, pero la defensa soviética los frenó a las puertas de Moscú entre octubre de 1941 y enero de 1942.",
+    "en": "On 22 June 1941, Germany and its allies invaded the Soviet Union along a 2,900-kilometre front. It was the largest military offensive in human history. They drove towards Leningrad, Moscow and the south, but the Soviet defence stopped them outside Moscow between October 1941 and January 1942."
+   },
+   "stat": {
+    "value": 3.8,
+    "unit": {
+     "es": "millones",
+     "en": "million"
+    },
+    "label": {
+     "es": "de soldados del Eje en la invasión",
+     "en": "Axis troops in the invasion"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "Leningrado quedó cercada. ¿Cuánto crees que duró el sitio?",
+     "en": "Leningrad was surrounded. How long do you think the siege lasted?"
+    },
+    "options": [
+     {
+      "es": "Unas semanas",
+      "en": "A few weeks"
+     },
+     {
+      "es": "872 días",
+      "en": "872 days"
+     },
+     {
+      "es": "Dos meses",
+      "en": "Two months"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Duró 872 días. La ciudad nunca fue tomada, pero el sitio causó en torno a 1,5 millones de muertes.",
+     "en": "It lasted 872 days. The city was never captured, but the siege caused an estimated 1.5 million deaths."
+    }
+   },
+   "photo": "Operation_Barbarossa_collage.jpg"
+  },
+  {
+   "title": {
+    "es": "Stalingrado",
+    "en": "Stalingrad"
+   },
+   "year": 1942,
+   "card": {
+    "es": "Stalingrado",
+    "en": "Stalingrad"
+   },
+   "camera": {
+    "center": [
+     44,
+     48.9
+    ],
+    "zoom": 5.6,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       38.5,
+       49.6
+      ],
+      [
+       41.5,
+       49.1
+      ],
+      [
+       44,
+       48.8
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "🪖",
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       43.8,
+       50.6
+      ],
+      [
+       43.3,
+       49.5
+      ],
+      [
+       43.1,
+       48.7
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "🪖",
+     "delay": 2600,
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       45.6,
+       47.7
+      ],
+      [
+       44.1,
+       48.0
+      ],
+      [
+       43.2,
+       48.6
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "🪖",
+     "delay": 2900,
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Stalingrado",
+      "en": "Stalingrad"
+     },
+     "place": "en:Battle of Stalingrad",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Entre el 23 de agosto de 1942 y el 2 de febrero de 1943 se libró la batalla de Stalingrado, la más mortífera de toda la guerra, con más de dos millones de bajas estimadas. Los soviéticos rodearon al 6.º Ejército alemán, que fue destruido. Desde entonces, la iniciativa en el frente oriental pasó a la Unión Soviética.",
+    "en": "From 23 August 1942 to 2 February 1943, the Battle of Stalingrad raged: the deadliest battle of World War II. The Soviets encircled the German 6th Army, which was destroyed. From then on, the initiative on the Eastern Front passed to the Soviet Union."
+   },
+   "photo": "The_Battle_of_Stalingrad_second_collage.jpg"
+  },
+  {
+   "title": {
+    "es": "El Alamein",
+    "en": "El Alamein"
+   },
+   "year": 1942,
+   "camera": {
+    "center": [
+     22,
+     31.5
+    ],
+    "zoom": 4.2,
+    "duration": 3500
+   },
+   "zones": [
+    {
+     "ids": [
+      "380",
+      "434"
+     ],
+     "color": "#dc2626",
+     "label": {
+      "es": "Italia y su colonia de Libia",
+      "en": "Italy and its colony of Libya"
+     }
+    },
+    {
+     "ids": [
+      "818"
+     ],
+     "color": "#2563eb",
+     "label": {
+      "es": "Egipto (con los británicos)",
+      "en": "Egypt (held by the British)"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       28.9,
+       30.85
+      ],
+      [
+       25,
+       31.6
+      ],
+      [
+       20,
+       31
+      ],
+      [
+       15,
+       32.3
+      ],
+      [
+       10.6,
+       35.8
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "🪖",
+     "delay": 2200,
+     "ms": 4500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "El Alamein",
+      "en": "El Alamein"
+     },
+     "place": "en:Second Battle of El Alamein",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En el norte de África, el Eje intentaba llegar a Egipto. Entre el 23 de octubre y el 4 de noviembre de 1942, las tropas británicas de Montgomery derrotaron en El Alamein al Panzerarmee Afrika y lo obligaron a retroceder hasta Túnez.",
+    "en": "In North Africa, the Axis was trying to reach Egypt. From 23 October to 4 November 1942, Montgomery's Eighth Army crushed the Panzerarmee Afrika at El Alamein and forced it to retreat to the borders of Tunisia."
+   },
+   "photo": "El_Alamein_1942_-_British_infantry.jpg"
+  },
+  {
+   "title": {
+    "es": "Kursk",
+    "en": "Kursk"
+   },
+   "year": 1943,
+   "camera": {
+    "center": [
+     36.2,
+     51.6
+    ],
+    "zoom": 5.6,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       36.3,
+       53.0
+      ],
+      [
+       36.2,
+       52.3
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "🪖",
+     "ms": 2000
+    },
+    {
+     "path": [
+      [
+       36.7,
+       50.5
+      ],
+      [
+       36.5,
+       51.15
+      ]
+     ],
+     "color": "#dc2626",
+     "icon": "🪖",
+     "delay": 300,
+     "ms": 2000
+    },
+    {
+     "path": [
+      [
+       37.5,
+       51.8
+      ],
+      [
+       35.5,
+       52.5
+      ],
+      [
+       33,
+       53.2
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "🪖",
+     "delay": 2600,
+     "ms": 3200
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Kursk",
+      "en": "Kursk"
+     },
+     "place": "en:Battle of Kursk",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En el verano de 1943, Alemania lanzó su última gran ofensiva en el este, cerca de Kursk. Fue la batalla de tanques más grande de la guerra. Los soviéticos habían preparado defensas de casi 300 kilómetros de profundidad, resistieron y contraatacaron: desde entonces no dejaron de avanzar hacia el oeste.",
+    "en": "In the summer of 1943, Germany launched its last great offensive in the east, near Kursk: the single largest battle in the history of warfare and the deadliest armoured battle ever. The Soviets held, counter-attacked and from then on kept advancing west."
+   },
+   "photo": "Battle_of_Kursk_(map).jpg"
+  },
+  {
+   "title": {
+    "es": "Italia",
+    "en": "Italy"
+   },
+   "year": 1943,
+   "camera": {
+    "center": [
+     13,
+     39.5
+    ],
+    "zoom": 4.8,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       10.5,
+       37.2
+      ],
+      [
+       12.5,
+       37.0
+      ],
+      [
+       14.2,
+       37.1
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "⛵",
+     "ms": 2600
+    },
+    {
+     "path": [
+      [
+       15.6,
+       38.1
+      ],
+      [
+       15.9,
+       38.6
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "⛵",
+     "delay": 2300,
+     "ms": 1600
+    },
+    {
+     "path": [
+      [
+       14.5,
+       38.3
+      ],
+      [
+       14.4,
+       39.6
+      ],
+      [
+       14.75,
+       40.6
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "⛵",
+     "delay": 3200,
+     "ms": 2400
+    }
+   ],
+   "text": {
+    "es": "Desde África, los aliados desembarcaron en Sicilia en julio de 1943. El 3 de septiembre pusieron pie en la Italia continental, en Calabria, y el 9 de septiembre en Salerno. Italia firmó la paz con los aliados, pero las tropas alemanas siguieron luchando en la península.",
+    "en": "From Africa, the Allies invaded Sicily in July 1943. On 3 September they landed on mainland Italy in Calabria, and on 9 September at Salerno. Italy made peace with the Allies, but German troops kept fighting on the peninsula."
+   },
+   "photo": "ItalySalernoInvasion1943.jpg"
+  },
+  {
+   "title": {
+    "es": "Día D",
+    "en": "D-Day"
+   },
+   "year": 1944,
+   "card": {
+    "es": "6 de junio de 1944",
+    "en": "6 June 1944"
+   },
+   "camera": {
+    "center": [
+     -0.9,
+     50.1
+    ],
+    "zoom": 6.4,
+    "duration": 4000
+   },
+   "zones": [
+    {
+     "ids": [
+      "826"
+     ],
+     "color": "#2563eb",
+     "label": {
+      "es": "Aliados",
+      "en": "Allies"
+     }
+    },
+    {
+     "ids": [
+      "250"
+     ],
+     "color": "#7f1d1d",
+     "label": {
+      "es": "Francia ocupada",
+      "en": "Occupied France"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       -1.1,
+       50.75
+      ],
+      [
+       -1.0,
+       50.1
+      ],
+      [
+       -0.85,
+       49.38
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "⛵",
+     "ms": 3200
+    },
+    {
+     "path": [
+      [
+       -1.5,
+       50.68
+      ],
+      [
+       -1.4,
+       50.0
+      ],
+      [
+       -1.2,
+       49.42
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "⛵",
+     "delay": 400,
+     "ms": 3200
+    },
+    {
+     "path": [
+      [
+       -0.4,
+       50.8
+      ],
+      [
+       -0.35,
+       50.0
+      ],
+      [
+       -0.35,
+       49.33
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "⛵",
+     "delay": 800,
+     "ms": 3200
+    },
+    {
+     "path": [
+      [
+       -2.2,
+       50.6
+      ],
+      [
+       -1.7,
+       49.9
+      ],
+      [
+       -1.4,
+       49.45
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "✈️",
+     "delay": 200,
+     "ms": 2400
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Normandía",
+      "en": "Normandy"
+     },
+     "place": "en:Normandy landings",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El 6 de junio de 1944, el Día D, los aliados desembarcaron en las playas de Normandía. Fue la mayor invasión por mar de la historia y el comienzo de la liberación de Francia y de toda Europa occidental.",
+    "en": "On 6 June 1944, D-Day, the Allies landed on the beaches of Normandy. It was the largest seaborne invasion in history and the start of the liberation of France and the rest of Western Europe."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Por qué crees que los alemanes no esperaban el ataque allí?",
+     "en": "Why do you think the Germans were not expecting the attack there?"
+    },
+    "options": [
+     {
+      "es": "Porque hacía buen tiempo",
+      "en": "Because the weather was good"
+     },
+     {
+      "es": "Por un gran engaño de los aliados",
+      "en": "Because of a huge Allied deception"
+     },
+     {
+      "es": "Porque no tenían soldados en Francia",
+      "en": "Because they had no troops in France"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Los aliados montaron la operación Bodyguard, un enorme engaño para confundir a los alemanes sobre el lugar del desembarco.",
+     "en": "The Allies ran Operation Bodyguard, a massive deception to mislead the Germans about where they would land."
+    }
+   },
+   "photo": "Into_the_Jaws_of_Death_23-0455M_edit.jpg"
+  },
+  {
+   "title": {
+    "es": "Dos frentes",
+    "en": "Two fronts"
+   },
+   "year": 1944,
+   "camera": {
+    "center": [
+     14,
+     51
+    ],
+    "zoom": 3.6,
+    "duration": 3500
+   },
+   "zones": [
+    {
+     "ids": [
+      "276"
+     ],
+     "color": "#dc2626",
+     "label": {
+      "es": "Alemania",
+      "en": "Germany"
+     }
+    },
+    {
+     "ids": [
+      "643",
+      "804",
+      "112",
+      "440",
+      "428",
+      "233",
+      "498",
+      "826"
+     ],
+     "color": "#2563eb",
+     "label": {
+      "es": "Aliados",
+      "en": "Allies"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       30.3,
+       54.5
+      ],
+      [
+       27.5,
+       53.9
+      ],
+      [
+       24,
+       53.3
+      ],
+      [
+       21.2,
+       52.3
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "🪖",
+     "ms": 4000
+    },
+    {
+     "path": [
+      [
+       -0.5,
+       49.2
+      ],
+      [
+       2.35,
+       48.85
+      ],
+      [
+       4.4,
+       50.8
+      ],
+      [
+       6.2,
+       50.8
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "🪖",
+     "delay": 600,
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "Dos semanas después del Día D, el 22 de junio de 1944, la Unión Soviética lanzó la operación Bagration en Bielorrusia. Por primera vez, Alemania tenía que luchar a la vez en dos grandes frentes: por el oeste avanzaban los aliados y por el este el Ejército Rojo, que llegó hasta Polonia.",
+    "en": "Just over two weeks after D-Day, on 22 June 1944, the Soviet Union launched Operation Bagration in Byelorussia. For the first time, Germany had to fight simultaneously on two major fronts: the Allies advanced from the west and the Red Army from the east, reaching Poland."
+   },
+   "photo": "BagrationMap2.jpg"
+  },
+  {
+   "title": {
+    "es": "El Holocausto",
+    "en": "The Holocaust"
+   },
+   "year": 1944,
+   "clear": true,
+   "camera": {
+    "center": [
+     19.2,
+     50.5
+    ],
+    "zoom": 5,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Auschwitz-Birkenau",
+      "en": "Auschwitz-Birkenau"
+     },
+     "place": "en:Auschwitz concentration camp",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Mientras tanto, la Alemania nazi y sus colaboradores asesinaron sistemáticamente a unos seis millones de judíos, dos tercios de los judíos de Europa: el Holocausto o Shoá. Lo hicieron con fusilamientos masivos y en campos de exterminio como Auschwitz-Birkenau, Treblinka o Sobibor, en la Polonia ocupada. Millones de personas más fueron perseguidas y asesinadas.",
+    "en": "Meanwhile, Nazi Germany and its collaborators systematically murdered around six million Jews, two-thirds of Europe's Jewish population: the Holocaust, or Shoah. They did it through mass shootings and in extermination camps such as Auschwitz-Birkenau, Treblinka and Sobibor in occupied Poland. Millions of others were also persecuted and killed."
+   },
+   "stat": {
+    "value": 6,
+    "unit": {
+     "es": "millones",
+     "en": "million"
+    },
+    "label": {
+     "es": "de judíos asesinados",
+     "en": "Jews murdered"
+    }
+   },
+   "photo": "Auschwitz_I_(22_May_2010)_b.jpg"
+  },
+  {
+   "title": {
+    "es": "La caída de Berlín",
+    "en": "The fall of Berlin"
+   },
+   "year": 1945,
+   "card": {
+    "es": "8 de mayo de 1945",
+    "en": "8 May 1945"
+   },
+   "camera": {
+    "center": [
+     13.4,
+     52.5
+    ],
+    "zoom": 5.4,
+    "duration": 3500
+   },
+   "zones": [
+    {
+     "ids": [
+      "276"
+     ],
+     "color": "#dc2626",
+     "label": {
+      "es": "Alemania",
+      "en": "Germany"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       21,
+       52.2
+      ],
+      [
+       17,
+       52.4
+      ],
+      [
+       14.6,
+       52.4
+      ],
+      [
+       13.5,
+       52.5
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "🪖",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       6.5,
+       51.2
+      ],
+      [
+       9.5,
+       52.2
+      ],
+      [
+       12,
+       52.3
+      ]
+     ],
+     "color": "#2563eb",
+     "icon": "🪖",
+     "delay": 500,
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Berlín",
+      "en": "Berlin"
+     },
+     "place": "es:Batalla de Berlín",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El 16 de abril de 1945, el Ejército Rojo lanzó su ofensiva sobre Berlín. Hitler se suicidó el 30 de abril y la ciudad se rindió el 2 de mayo. Alemania firmó la rendición incondicional el 8 de mayo de 1945: el Día de la Victoria en Europa.",
+    "en": "On 16 April 1945, the Red Army began its offensive on Berlin. Hitler killed himself on 30 April and the city surrendered on 2 May. Germany signed its unconditional surrender on 8 May 1945: Victory in Europe Day."
+   },
+   "photo": "Raising_a_flag_over_the_Reichstag_-_Restoration.jpg"
+  },
+  {
+   "title": {
+    "es": "El precio",
+    "en": "The cost"
+   },
+   "year": 1945,
+   "camera": {
+    "center": [
+     30,
+     40
+    ],
+    "zoom": 1.3,
+    "duration": 4500
+   },
+   "text": {
+    "es": "La guerra en Europa causó al menos 39 millones de muertes. En todo el mundo murieron entre 60 y 75 millones de personas, la mayoría civiles: el conflicto más mortífero de la historia. En la próxima clase de este curso, la otra mitad de la guerra: el Pacífico.",
+    "en": "The war in Europe caused at least 39 million deaths. Worldwide, 60 to 75 million people died, most of them civilians: the deadliest conflict in history. Next in this course: the other half of the war, in the Pacific."
+   },
+   "stat": {
+    "value": 39,
+    "unit": {
+     "es": "millones",
+     "en": "million"
+    },
+    "label": {
+     "es": "de muertes, solo en Europa",
+     "en": "deaths in Europe alone"
+    }
+   },
+   "photo": "World_War_II_Casualties.svg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Empezó el 1 de septiembre de 1939 con la invasión alemana de Polonia.",
+   "En 1940 Alemania conquistó Francia, pero perdió la batalla de Inglaterra.",
+   "En 1941 invadió la Unión Soviética: Stalingrado (1942–1943) y Kursk (1943) cambiaron la guerra.",
+   "El 6 de junio de 1944 los aliados desembarcaron en Normandía; Alemania luchaba en dos frentes.",
+   "Los nazis asesinaron a unos seis millones de judíos en el Holocausto.",
+   "Alemania se rindió el 8 de mayo de 1945."
+  ],
+  "en": [
+   "It began on 1 September 1939 with the German invasion of Poland.",
+   "In 1940 Germany conquered France but lost the Battle of Britain.",
+   "In 1941 it invaded the Soviet Union: Stalingrad (1942–1943) and Kursk (1943) turned the war.",
+   "On 6 June 1944 the Allies landed in Normandy; Germany was fighting on two fronts.",
+   "The Nazis murdered around six million Jews in the Holocaust.",
+   "Germany surrendered on 8 May 1945."
+  ]
+ }
+}

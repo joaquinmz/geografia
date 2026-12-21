@@ -140,8 +140,8 @@ body.lesson-open .app-top-switch { display: none; }
 .lesson-marker-star .lesson-marker-dot { width: 20px; height: 20px; background: #38bdf8; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 12px; }
 .lesson-marker-city .lesson-marker-dot { width: 11px; height: 11px; background: #f8fafc; animation: none; }
 @keyframes lesson-burst { 0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.8); } 80% { box-shadow: 0 0 0 18px rgba(239, 68, 68, 0); } 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); } }
-.lesson-card { animation: lesson-card 2.4s ease-in-out both; background: radial-gradient(ellipse at center, rgba(2, 6, 23, 0.7), transparent 70%); }
-@keyframes lesson-card { 0% { opacity: 0; transform: scale(1.15); letter-spacing: 0.3em; } 20% { opacity: 1; transform: scale(1); letter-spacing: 0.04em; } 75% { opacity: 1; } 100% { opacity: 0; transform: scale(0.97); } }
+.lesson-card { animation: lesson-card 2.6s ease-out both; }
+@keyframes lesson-card { 0% { opacity: 0; transform: scale(1.12); } 12% { opacity: 1; transform: scale(1); } 80% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(0.97); } }
 @media (prefers-reduced-motion: reduce) { .lesson-card { animation: lesson-card-fade 2.4s both; } .lesson-marker-battle .lesson-marker-dot { animation: none; } }
 @keyframes lesson-card-fade { 0%, 100% { opacity: 0; } 20%, 75% { opacity: 1; } }
 
@@ -157,3 +157,5 @@ body.lesson-open .app-top-switch { display: none; }
 .time-range { -webkit-appearance: none; appearance: none; height: 6px; border-radius: 9999px; background: linear-gradient(90deg, #b45309, #fbbf24 60%, #38bdf8); outline: none; }
 .time-range::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 9999px; background: #fff; border: 3px solid #f59e0b; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5); }
 .time-range::-moz-range-thumb { width: 18px; height: 18px; border-radius: 9999px; background: #fff; border: 3px solid #f59e0b; }
+.lesson-sentence { animation: lesson-sentence 0.7s ease-out both; }
+@keyframes lesson-sentence { from { opacity: 0; } to { opacity: 1; } }

@@ -21,6 +21,7 @@ const UI: Record<string, Text> = {
   pause: { es: 'Pausa', en: 'Pause' },
   play: { es: 'Seguir', en: 'Play' },
   approx: { es: 'Rutas aproximadas', en: 'Approximate routes' },
+  borders: { es: 'Fronteras actuales', en: 'Present-day borders' },
   done: { es: 'Clase terminada', en: 'Lesson complete' },
   keys: { es: 'Lo esencial', en: 'Key points' },
   sources: { es: 'Fuentes (Wikipedia)', en: 'Sources (Wikipedia)' },
@@ -92,8 +93,8 @@ const Stat: React.FC<{ value: number; unit: string; label: string; lang: Lang }>
   }, [value]);
   const shown = Number.isInteger(value) ? fmtNum(v, lang) : v.toFixed(1).replace('.', lang === 'es' ? ',' : '.');
   return (
-    <div className="mt-3 flex items-baseline gap-2 rounded-xl bg-white/5 px-3 py-2">
-      <span className="text-3xl font-black tabular-nums text-amber-300">{shown}</span>
+    <div className="mt-2 flex items-baseline gap-2 rounded-xl bg-white/5 px-3 py-1.5">
+      <span className="text-2xl font-black tabular-nums text-amber-300">{shown}</span>
       {unit && <span className="text-sm font-bold text-amber-200">{unit}</span>}
       <span className="ml-1 text-xs leading-tight text-slate-300">{label}</span>
     </div>
@@ -235,14 +236,15 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
   useEffect(() => {
     if (ended) return;
     const s = lesson.scenes[idx];
-    const bottom = Math.min((cardRef.current?.offsetHeight ?? 260) + 40, window.innerHeight * 0.55);
+    // Hueco fijo para el panel de abajo (crece al aparecer las frases).
+    const bottom = Math.round(window.innerHeight * 0.42);
     map.flyTo({
       center: s.camera.center,
       zoom: s.camera.zoom,
       bearing: s.camera.bearing ?? 0,
       pitch: s.camera.pitch ?? 0,
       duration: s.camera.duration ?? 3200,
-      padding: { top: 80, bottom, left: 10, right: 10 },
+      padding: { top: 140, bottom, left: 20, right: 20 },
       essential: true,
     });
     map.setFilter('lesson-highlight', ['in', ['get', 'countryId'], ['literal', s.highlight ?? []]]);
@@ -491,58 +493,46 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       <div className="flex-1" />
 
       {/* Rótulo de cine al empezar la escena */}
-      {!ended && scene.card && (
-        <div key={`card-${idx}-${lang}`} className="lesson-card pointer-events-none absolute inset-0 z-10 flex items-center justify-center px-6">
-          <p className="text-center text-4xl font-black uppercase tracking-wide text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.9)]">{tr(scene.card, lang)}</p>
-        </div>
-      )}
-
       {!ended && (
-        <div ref={cardRef} className="pointer-events-auto mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 10px)' }}>
-          {/* Línea del tiempo */}
+        <div ref={cardRef} className="pointer-events-auto mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 8px)' }}>
+          {/* Línea del tiempo, en una sola fila */}
           {target != null && shown != null && (
-            <div className="mb-2 rounded-2xl border border-white/10 bg-slate-950/75 px-3 pb-2 pt-1.5 backdrop-blur-md">
-              <div className="flex items-baseline justify-between">
-                <span className="text-lg font-black tabular-nums text-amber-300">{dateText(roundShown(shown))}</span>
-                {scene.arrows?.length ? <span className="text-[10px] text-slate-400">{tr(UI.approx, lang)}</span> : null}
-              </div>
-              <div className="relative mt-1 h-1.5 rounded-full bg-white/15">
+            <div className="mb-1.5 flex items-center gap-3 rounded-2xl border border-white/10 bg-slate-950/80 px-3 py-1.5 backdrop-blur-md">
+              <span className="shrink-0 text-base font-black tabular-nums text-amber-300">{dateText(useAgo ? roundShown(shown) : Math.round(shown))}</span>
+              <div className="relative h-1.5 flex-1 rounded-full bg-white/15">
                 <div className="absolute inset-y-0 left-0 rounded-full bg-gradient-to-r from-amber-600 to-amber-300" style={{ width: `${pos(shown) * 100}%` }} />
                 {lesson.scenes.map((s, i) => {
                   const d = dateOf(s);
                   return d == null ? null : (
-                    <span key={i} className={`absolute top-1/2 h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-slate-950 ${i <= idx ? 'bg-amber-300' : 'bg-slate-500'}`} style={{ left: `${pos(d) * 100}%` }} />
+                    <span key={i} className={`absolute top-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-slate-950 ${i <= idx ? 'bg-amber-300' : 'bg-slate-500'}`} style={{ left: `${pos(d) * 100}%` }} />
                   );
                 })}
-              </div>
-              <div className="mt-1 flex justify-between text-[9px] text-slate-500">
-                <span>{dateText(useAgo ? eMax : eMin)}</span>
-                <span>{dateText(useAgo ? eMin : eMax)}</span>
               </div>
             </div>
           )}
 
           {/* Texto de la escena */}
-          <div key={`${idx}-${lang}`} className="story-fade-up overflow-hidden rounded-2xl border border-white/10 bg-slate-950/85 shadow-2xl backdrop-blur-md">
-            {scene.photo && (
-              <figure className="relative h-28 overflow-hidden bg-slate-900">
-                <img src={scene.photo.thumb} alt="" className="story-kenburns-0 h-full w-full object-cover" />
-                <figcaption className="absolute bottom-0 right-0 max-w-full truncate bg-black/60 px-1.5 text-[9px] text-slate-300">
-                  <a href={scene.photo.pageUrl} target="_blank" rel="noreferrer">{tr(UI.photo, lang)}: {scene.photo.author} · {scene.photo.license}</a>
-                </figcaption>
-              </figure>
-            )}
-            <div className="px-4 pb-3 pt-3">
-              {scene.title && <p className="mb-1 text-[11px] font-bold uppercase tracking-wider text-amber-300">{tr(scene.title, lang)}</p>}
-              <p className="text-[15px] leading-relaxed text-slate-100">
-                {parts.map((p, i) => (
-                  <span key={i} className={`transition-opacity duration-700 ${i < visible ? 'opacity-100' : 'opacity-0'}`}>{p} </span>
-                ))}
-              </p>
+          <div key={`${idx}-${lang}`} className="story-fade-up overflow-hidden rounded-2xl border border-white/10 bg-slate-950/88 shadow-2xl backdrop-blur-md">
+            <div className="max-h-[38vh] overflow-y-auto px-4 pb-2 pt-3">
+              <div className="flex items-start gap-3">
+                {scene.photo && (
+                  <a href={scene.photo.pageUrl} target="_blank" rel="noreferrer" className="relative h-14 w-14 shrink-0 overflow-hidden rounded-xl bg-slate-800 ring-1 ring-white/15">
+                    <img src={scene.photo.thumb} alt="" className="story-kenburns-0 h-full w-full object-cover" onError={(e) => ((e.target as HTMLImageElement).style.display = 'none')} />
+                  </a>
+                )}
+                <div className="min-w-0 flex-1">
+                  {scene.title && <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">{tr(scene.title, lang)}</p>}
+                  <p className="text-[15px] leading-relaxed text-slate-100">
+                    {parts.slice(0, visible).map((p, i) => (
+                      <span key={i} className="lesson-sentence">{p} </span>
+                    ))}
+                  </p>
+                </div>
+              </div>
               {scene.stat && <Stat value={scene.stat.value} unit={tr(scene.stat.unit, lang)} label={tr(scene.stat.label, lang)} lang={lang} />}
-              {scene.ask && (
-                <div className="mt-3 rounded-xl border border-amber-300/30 bg-amber-400/10 p-3">
-                  <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">{tr(UI.think, lang)}</p>
+              {scene.ask && (visible >= parts.length || picked != null) && (
+                <div className="story-fade-up mt-2.5 rounded-xl border border-amber-300/30 bg-amber-400/10 p-2.5">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-amber-300">{tr(UI.think, lang)}</p>
                   <p className="mt-0.5 text-sm font-semibold text-white">{tr(scene.ask.q, lang)}</p>
                   <div className="mt-2 grid gap-1.5">
                     {scene.ask.options.map((o, k) => {
@@ -552,7 +542,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
                           key={k}
                           disabled={picked != null}
                           onClick={() => setPicked(k)}
-                          className={`rounded-lg border px-3 py-2 text-left text-[13px] transition-colors ${
+                          className={`rounded-lg border px-3 py-1.5 text-left text-[13px] transition-colors ${
                             st === 'ok' ? 'border-emerald-400 bg-emerald-500/25 text-white' : st === 'bad' ? 'border-rose-400 bg-rose-500/20 text-white' : st === 'dim' ? 'border-white/5 text-slate-500' : 'border-white/15 bg-slate-900/70 text-slate-100 active:bg-white/10'
                           }`}
                         >
@@ -568,25 +558,35 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
                   )}
                 </div>
               )}
-              <div className="mt-3 flex items-center justify-between">
-                <button onClick={() => go(-1)} disabled={idx === 0} className="rounded-full p-2 text-slate-300 disabled:opacity-30" aria-label={tr(UI.prev, lang)}>
-                  <ChevronLeft size={22} />
-                </button>
-                <span className="text-[11px] tabular-nums text-slate-500">{idx + 1} / {total}</span>
-                <button onClick={() => setPlaying((p) => !p)} className="rounded-full bg-amber-400 p-2.5 text-slate-950" aria-label={tr(playing ? UI.pause : UI.play, lang)}>
-                  {playing ? <Pause size={18} /> : <Play size={18} />}
-                </button>
-                <span className="w-10" />
-                <button
-                  onClick={() => (idx + 1 < total ? go(1) : (setEnded(true), onDone?.()))}
-                  className="rounded-full p-2 text-slate-300"
-                  aria-label={tr(UI.next, lang)}
-                >
-                  <ChevronRight size={22} />
-                </button>
-              </div>
+              <p className="mt-2 truncate text-[9px] text-slate-500">
+                {[scene.arrows?.length ? tr(UI.approx, lang) : '', scene.zones?.length || scene.highlight?.length ? tr(UI.borders, lang) : '', scene.photo ? `${tr(UI.photo, lang)}: ${scene.photo.author} · ${scene.photo.license}` : ''].filter(Boolean).join(' · ')}
+              </p>
+            </div>
+            <div className="flex items-center justify-between border-t border-white/5 px-3 py-1">
+              <button onClick={() => go(-1)} disabled={idx === 0} className="rounded-full p-2 text-slate-300 disabled:opacity-30" aria-label={tr(UI.prev, lang)}>
+                <ChevronLeft size={22} />
+              </button>
+              <span className="text-[11px] tabular-nums text-slate-500">{idx + 1} / {total}</span>
+              <button onClick={() => setPlaying((p) => !p)} className="rounded-full bg-amber-400 p-2 text-slate-950" aria-label={tr(playing ? UI.pause : UI.play, lang)}>
+                {playing ? <Pause size={18} /> : <Play size={18} />}
+              </button>
+              <span className="w-10" />
+              <button
+                onClick={() => (idx + 1 < total ? go(1) : (setEnded(true), onDone?.()))}
+                className="rounded-full p-2 text-slate-300"
+                aria-label={tr(UI.next, lang)}
+              >
+                <ChevronRight size={22} />
+              </button>
             </div>
           </div>
+        </div>
+      )}
+
+      {/* Rótulo de cine al empezar la escena (encima de todo, en la parte del mapa) */}
+      {!ended && scene.card && (
+        <div key={`card-${idx}-${lang}`} className="lesson-card pointer-events-none absolute inset-x-0 top-[22%] z-50 flex justify-center px-6">
+          <p className="rounded-2xl bg-slate-950/70 px-5 py-3 text-center text-3xl font-black uppercase tracking-wide text-white shadow-2xl backdrop-blur-sm">{tr(scene.card, lang)}</p>
         </div>
       )}
 

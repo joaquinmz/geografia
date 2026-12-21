@@ -1,0 +1,528 @@
+{
+ "id": "c03-darwin",
+ "title": {
+  "es": "Darwin y el viaje del Beagle",
+  "en": "Darwin and the voyage of the Beagle"
+ },
+ "era": {
+  "year": [
+   1831,
+   1882
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Galápagos": "Galápagos",
+  "Río": "Rio",
+  "Janeiro": "Janeiro",
+  "Tahití": "Tahiti",
+  "Australia": "Australia",
+  "Tierra": "Tierra",
+  "Fuego": "Fuego",
+  "Megaterio": "Megatherium",
+  "Wallace": "Wallace",
+  "Principios": "Principles",
+  "Geología": "Geology",
+  "Índico": "Indian Ocean"
+ },
+ "sources": [
+  "en:Charles Darwin",
+  "es:Charles Darwin",
+  "en:Second voyage of HMS Beagle",
+  "es:Segundo viaje del HMS Beagle",
+  "es:HMS Beagle"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Una invitación",
+    "en": "An invitation"
+   },
+   "year": 1831,
+   "card": {
+    "es": "27 de diciembre de 1831",
+    "en": "27 December 1831"
+   },
+   "camera": {
+    "center": [
+     -4.1,
+     50.4
+    ],
+    "zoom": 5.5,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Plymouth",
+      "en": "Plymouth"
+     },
+     "place": "en:Plymouth",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "El capitán Robert FitzRoy quería llevar a bordo del Beagle a alguien que estudiara la geología de los lugares que iban a cartografiar. Aceptó un joven de 22 años recién graduado, que soñaba con ver los trópicos antes de hacerse pastor: Charles Darwin. Zarparon el 27 de diciembre de 1831.",
+    "en": "Captain Robert FitzRoy wanted someone aboard Beagle who could investigate geology on the survey voyage. At the age of 22, the graduate Charles Darwin, who hoped to see the tropics before becoming a parson, accepted. They sailed on 27 December 1831."
+   },
+   "photo": "HMS_Beagle_by_Conrad_Martens.jpg"
+  },
+  {
+   "title": {
+    "es": "Los trópicos",
+    "en": "The tropics"
+   },
+   "year": 1832,
+   "camera": {
+    "center": [
+     -28,
+     10
+    ],
+    "zoom": 2.4,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -4.14,
+       50.37
+      ],
+      [
+       -12,
+       35
+      ],
+      [
+       -23.5,
+       15
+      ],
+      [
+       -32,
+       -3
+      ],
+      [
+       -38.5,
+       -13
+      ],
+      [
+       -43.2,
+       -22.9
+      ]
+     ],
+     "color": "#38bdf8",
+     "icon": "⛵",
+     "delay": 1500,
+     "ms": 6000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Río de Janeiro",
+      "en": "Rio de Janeiro"
+     },
+     "at": [
+      -43.2,
+      -22.9
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Durante el viaje, Darwin leyó los Principios de Geología de Charles Lyell, que le marcaron muchísimo. Tras cruzar el Atlántico, se maravilló en Bahía con la selva tropical, pero también vio de cerca la esclavitud, de la que siempre fue un firme detractor. En abril llegaron a Río de Janeiro.",
+    "en": "During the voyage Darwin read Charles Lyell's Principles of Geology, which influenced him greatly. After crossing the Atlantic he was thrilled by the tropical forest at Bahia, but he also saw slavery up close, which he always opposed. On 4 April they reached Rio de Janeiro."
+   },
+   "photo": "PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan.png"
+  },
+  {
+   "title": {
+    "es": "Gigantes extinguidos",
+    "en": "Extinct giants"
+   },
+   "year": 1832,
+   "camera": {
+    "center": [
+     -62.1,
+     -38.9
+    ],
+    "zoom": 6,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -43.2,
+       -22.9
+      ],
+      [
+       -50,
+       -31
+      ],
+      [
+       -56.2,
+       -34.9
+      ],
+      [
+       -62.07,
+       -38.88
+      ]
+     ],
+     "color": "#38bdf8",
+     "icon": "⛵",
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Punta Alta",
+      "en": "Punta Alta"
+     },
+     "place": "en:Punta Alta",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En los acantilados de Punta Alta, cerca de Bahía Blanca, Darwin hizo un gran hallazgo: huesos fósiles de enormes mamíferos extinguidos, junto a conchas marinas modernas. Por una mandíbula y un diente identificó al gigantesco megaterio, un perezoso del tamaño de un elefante.",
+    "en": "In cliffs near Punta Alta, close to Bahía Blanca, Darwin made a significant find: fossil bones of huge extinct mammals beside modern seashells. From a jaw and tooth he identified the gigantic Megatherium, an elephant-sized ground sloth."
+   },
+   "stat": {
+    "value": 4,
+    "unit": {
+     "es": "toneladas",
+     "en": "tonnes"
+    },
+    "label": {
+     "es": "podía pesar un megaterio",
+     "en": "a Megatherium could weigh"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "Huesos gigantes junto a conchas modernas. ¿Qué le hizo pensar?",
+     "en": "Giant bones next to modern seashells. What did that suggest to him?"
+    },
+    "options": [
+     {
+      "es": "Que esos animales se habían extinguido hacía relativamente poco",
+      "en": "That those animals had died out fairly recently"
+     },
+     {
+      "es": "Que eran falsificaciones",
+      "en": "That they were fakes"
+     },
+     {
+      "es": "Que aún vivían por allí",
+      "en": "That they still lived nearby"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Indicaba una extinción reciente, sin señales de un cambio de clima ni de una catástrofe. ¿Por qué desaparecen unas especies y aparecen otras?",
+     "en": "It pointed to a recent extinction with no sign of climate change or catastrophe. Why do some species disappear and others appear?"
+    }
+   },
+   "photo": "Megatherium_americanum_Skeleton_NHM.JPG"
+  },
+  {
+   "title": {
+    "es": "El fin del mundo",
+    "en": "The end of the world"
+   },
+   "year": 1833,
+   "camera": {
+    "center": [
+     -68,
+     -50
+    ],
+    "zoom": 4.2,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -62.07,
+       -38.88
+      ],
+      [
+       -65,
+       -45
+      ],
+      [
+       -66,
+       -52
+      ],
+      [
+       -67,
+       -55.3
+      ],
+      [
+       -71,
+       -54
+      ],
+      [
+       -75,
+       -48
+      ],
+      [
+       -73.5,
+       -40
+      ],
+      [
+       -71.6,
+       -33
+      ]
+     ],
+     "color": "#38bdf8",
+     "icon": "⛵",
+     "ms": 6000
+    }
+   ],
+   "text": {
+    "es": "La misión del Beagle era cartografiar las costas del sur de Sudamérica, de la Patagonia y Tierra del Fuego hasta Chile y Perú. Durante años, mientras el barco trabajaba, Darwin recorría el interior a caballo, recogía fósiles, rocas, plantas y animales, y lo anotaba todo en su diario.",
+    "en": "Beagle's task was to survey the coasts of southern South America, from Patagonia and Tierra del Fuego to Chile and Peru. For years, while the ship worked, Darwin explored inland, collecting fossils, rocks, plants and animals, and writing everything down in his journal."
+   },
+   "photo": "PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan.png"
+  },
+  {
+   "title": {
+    "es": "Las islas Galápagos",
+    "en": "The Galápagos Islands"
+   },
+   "year": 1835,
+   "card": {
+    "es": "15 de septiembre de 1835",
+    "en": "15 September 1835"
+   },
+   "camera": {
+    "center": [
+     -90.5,
+     -0.6
+    ],
+    "zoom": 6.3,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -77.1,
+       -12.05
+      ],
+      [
+       -84,
+       -6
+      ],
+      [
+       -89.5,
+       -1
+      ]
+     ],
+     "color": "#38bdf8",
+     "icon": "⛵",
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Galápagos",
+      "en": "Galápagos"
+     },
+     "place": "en:Galápagos Islands",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El 15 de septiembre de 1835, el Beagle llegó a las islas Galápagos, un archipiélago volcánico del Pacífico, a unos 900 kilómetros de Sudamérica. Allí recogió pinzones y otras especies que solo existen en esas islas, y que cambiaban de una isla a otra.",
+    "en": "On 15 September 1835, Beagle reached the Galápagos Islands, a volcanic archipelago in the Pacific, 898 km from South America. There Darwin collected finches and other species found nowhere else, which varied from one island to the next."
+   },
+   "ask": {
+    "q": {
+     "es": "Los pinzones de las Galápagos tienen picos muy distintos. ¿Por qué?",
+     "en": "The Galápagos finches have very different beaks. Why?"
+    },
+    "options": [
+     {
+      "es": "Porque cada uno se adaptó a su alimento",
+      "en": "Because each adapted to its food"
+     },
+     {
+      "es": "Por casualidad, no significa nada",
+      "en": "By chance, it means nothing"
+     },
+     {
+      "es": "Porque eran de continentes distintos",
+      "en": "Because they came from different continents"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Son unas 18 especies con picos adaptados a comidas diferentes: un ejemplo clásico de radiación adaptativa, una especie que se diversifica en muchas.",
+     "en": "They are about 18 species with beaks suited to different foods: a classic example of adaptive radiation, one ancestor diversifying into many species."
+    }
+   },
+   "photo": "Darwin's_finches_by_Gould.jpg"
+  },
+  {
+   "title": {
+    "es": "La vuelta al mundo",
+    "en": "Around the world"
+   },
+   "year": 1836,
+   "card": {
+    "es": "2 de octubre de 1836",
+    "en": "2 October 1836"
+   },
+   "camera": {
+    "center": [
+     60,
+     -15
+    ],
+    "zoom": 0.9,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -90.5,
+       -0.6
+      ],
+      [
+       -120,
+       -10
+      ],
+      [
+       -149.6,
+       -17.5
+      ],
+      [
+       174,
+       -36
+      ],
+      [
+       151.2,
+       -33.9
+      ],
+      [
+       130,
+       -28
+      ],
+      [
+       96.8,
+       -12.2
+      ],
+      [
+       57.5,
+       -20.2
+      ],
+      [
+       18.4,
+       -33.9
+      ],
+      [
+       -14,
+       -8
+      ],
+      [
+       -38.5,
+       -13
+      ],
+      [
+       -27,
+       38.7
+      ],
+      [
+       -5.07,
+       50.15
+      ]
+     ],
+     "color": "#38bdf8",
+     "icon": "⛵",
+     "delay": 800,
+     "ms": 9000
+    }
+   ],
+   "text": {
+    "es": "Desde las Galápagos, el Beagle cruzó el Pacífico hasta Tahití y Nueva Zelanda, siguió por Australia y el océano Índico, y volvió por el Atlántico. Llegó a Falmouth el 2 de octubre de 1836, tras casi cinco años dando la vuelta al mundo. Darwin volvió convertido en un geólogo famoso.",
+    "en": "From the Galápagos, Beagle crossed the Pacific to Tahiti and New Zealand, continued via Australia and the Indian Ocean, and came back across the Atlantic. It reached Falmouth on 2 October 1836, almost five years later, having circumnavigated the Earth. Darwin had made his name as a geologist."
+   },
+   "photo": "The_Voyage_of_the_Beagle.png"
+  },
+  {
+   "title": {
+    "es": "Veinte años pensando",
+    "en": "Twenty years of thinking"
+   },
+   "year": 1859,
+   "card": {
+    "es": "24 de noviembre de 1859",
+    "en": "24 November 1859"
+   },
+   "camera": {
+    "center": [
+     0.05,
+     51.33
+    ],
+    "zoom": 6,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Down House",
+      "en": "Down House"
+     },
+     "place": "en:Down House",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En su casa de Down, Darwin pasó años trabajando en silencio en su teoría. En 1858, Alfred Russel Wallace llegó por su cuenta a la misma idea, y eso le empujó a publicar. El 24 de noviembre de 1859 apareció «El origen de las especies».",
+    "en": "At Down House, Darwin spent years quietly working on his theory. In 1858, Alfred Russel Wallace independently reached the same idea, which spurred Darwin to publish. On 24 November 1859, 'On the Origin of Species' came out."
+   },
+   "photo": "Origin_of_Species_title_page.jpg"
+  },
+  {
+   "title": {
+    "es": "La selección natural",
+    "en": "Natural selection"
+   },
+   "year": 1882,
+   "camera": {
+    "center": [
+     -30,
+     10
+    ],
+    "zoom": 1.1,
+    "duration": 4500
+   },
+   "text": {
+    "es": "La idea de Darwin: todas las especies descienden de antepasados comunes, y cambian a lo largo de generaciones por selección natural, porque sobreviven y se reproducen más los individuos mejor adaptados. Darwin murió el 19 de abril de 1882. Su idea es hoy la base de la biología.",
+    "en": "Darwin's idea: all species have descended from common ancestors, and they change over generations through natural selection, as the individuals best suited to their environment survive and reproduce more. Darwin died on 19 April 1882. His idea is now a fundamental scientific concept."
+   },
+   "photo": "Tree_of_Living_Organisms_2.png"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Darwin tenía 22 años cuando zarpó en el Beagle (1831–1836).",
+   "En Punta Alta encontró fósiles de mamíferos gigantes extinguidos, como el megaterio.",
+   "En las Galápagos (1835) vio especies que cambiaban de isla en isla, como los pinzones.",
+   "El Beagle dio la vuelta al mundo y volvió en 1836.",
+   "En 1859 publicó «El origen de las especies», empujado por las ideas de Wallace.",
+   "Selección natural: sobreviven y se reproducen más los mejor adaptados."
+  ],
+  "en": [
+   "Darwin was 22 when he sailed on Beagle (1831–1836).",
+   "At Punta Alta he found fossils of giant extinct mammals such as Megatherium.",
+   "In the Galápagos (1835) he saw species that varied from island to island, like the finches.",
+   "Beagle sailed around the world and returned in 1836.",
+   "In 1859 he published 'On the Origin of Species', spurred by Wallace's ideas.",
+   "Natural selection: the best-adapted survive and reproduce more."
+  ]
+ }
+}

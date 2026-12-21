@@ -1,0 +1,753 @@
+{
+ "id": "g01-anibal",
+ "title": {
+  "es": "Aníbal contra Roma",
+  "en": "Hannibal against Rome"
+ },
+ "era": {
+  "year": [
+   -264,
+   -146
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Cartago": "Carthage",
+  "Sagunto": "Sagunto",
+  "Cannas": "Cannae",
+  "Escipión": "Scipio",
+  "Ródano": "Rhône",
+  "Alpes": "Alps",
+  "Hispania": "Hispania",
+  "Trasimeno": "Trasimene",
+  "Metauro": "Metaurus",
+  "Asdrúbal": "Hasdrubal",
+  "Túnez": "Tunisia",
+  "Fabio": "Fabius",
+  "Livio": "Livy",
+  "Pirineos": "Pyrenees",
+  "Ebro": "Ebro",
+  "Sicilia": "Sicily",
+  "Polibio": "Polybius",
+  "Flaminio": "Flaminius",
+  "Africano": "Africanus"
+ },
+ "sources": [
+  "en:Hannibal",
+  "es:Aníbal",
+  "en:Second Punic War",
+  "es:Segunda guerra púnica",
+  "en:Punic Wars",
+  "es:Guerras púnicas"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Dos potencias",
+    "en": "Two powers"
+   },
+   "year": -264,
+   "card": {
+    "es": "Roma contra Cartago",
+    "en": "Rome against Carthage"
+   },
+   "camera": {
+    "center": [
+     11,
+     39
+    ],
+    "zoom": 4,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Cartago",
+      "en": "Carthage"
+     },
+     "place": "en:Carthage",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Roma y Cartago eran las dos grandes potencias del Mediterráneo occidental. Cartago, en el actual Túnez, era una antigua colonia fenicia convertida en una rica capital comercial. Entre el 264 y el 146 a. C. se enfrentaron en tres guerras púnicas. La primera estalló en Sicilia, y Cartago la perdió.",
+    "en": "Rome and Carthage were the two great powers of the western Mediterranean. Carthage, in modern Tunisia, was a former Phoenician colony that had become one of the richest trading hubs of the ancient world. Between 264 and 146 BC they fought three Punic Wars. The first broke out in Sicily, and Carthage lost it."
+   },
+   "photo": "Tunisie_Carthage_Ruines_08.JPG"
+  },
+  {
+   "title": {
+    "es": "Sagunto",
+    "en": "Saguntum"
+   },
+   "year": -219,
+   "camera": {
+    "center": [
+     -0.5,
+     39.2
+    ],
+    "zoom": 5.4,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Cartago Nova",
+      "en": "Carthago Nova"
+     },
+     "place": "es:Cartago Nova",
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "Sagunto",
+      "en": "Saguntum"
+     },
+     "place": "en:Siege of Saguntum",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       -0.98,
+       37.6
+      ],
+      [
+       -0.6,
+       38.7
+      ],
+      [
+       -0.3,
+       39.6
+      ]
+     ],
+     "color": "#b91c1c",
+     "icon": "⚔️",
+     "delay": 1800,
+     "ms": 2600
+    }
+   ],
+   "text": {
+    "es": "Aníbal había prometido a su padre no ser nunca amigo de Roma. Con 26 años lo nombraron jefe del ejército cartaginés en Hispania, donde Cartago Nova, la actual Cartagena, era su gran base. En el 219 a. C. puso sitio a Sagunto, aliada de Roma. Aquel asedio desencadenó la segunda guerra púnica.",
+    "en": "Hannibal had pledged to his father never to be a friend of Rome. At 26 he became supreme commander of Iberia, where Carthago Nova, modern Cartagena, was the main Carthaginian base. In 219 BC he laid siege to Saguntum, an ally of Rome. That siege triggered the Second Punic War."
+   },
+   "ask": {
+    "q": {
+     "es": "Roma y Cartago se habían repartido Hispania. ¿Qué río hacía de frontera?",
+     "en": "Rome and Carthage had split Iberia between them. Which river was the border?"
+    },
+    "options": [
+     {
+      "es": "El Ródano",
+      "en": "The Rhône"
+     },
+     {
+      "es": "El Ebro",
+      "en": "The Ebro"
+     },
+     {
+      "es": "El Trebia",
+      "en": "The Trebia"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "El Ebro. Cartago no debía pasar al norte del río, pero Sagunto, al sur, era aliada de Roma: de ahí el conflicto.",
+     "en": "The Ebro. Carthage was not to expand north of it, but Saguntum, south of the river, was allied with Rome: hence the conflict."
+    }
+   },
+   "photo": "Castillo02_Sagunto.JPG"
+  },
+  {
+   "title": {
+    "es": "La gran marcha",
+    "en": "The great march"
+   },
+   "year": -218,
+   "card": {
+    "es": "218 a. C.",
+    "en": "218 BC"
+   },
+   "camera": {
+    "center": [
+     3.5,
+     42
+    ],
+    "zoom": 4.6,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -0.98,
+       37.6
+      ],
+      [
+       -0.28,
+       39.68
+      ],
+      [
+       0.8,
+       40.8
+      ],
+      [
+       2.0,
+       42.4
+      ],
+      [
+       3.0,
+       42.6
+      ],
+      [
+       4.6,
+       43.8
+      ],
+      [
+       5.0,
+       45.0
+      ],
+      [
+       6.0,
+       45.4
+      ],
+      [
+       6.88,
+       45.68
+      ],
+      [
+       7.7,
+       45.07
+      ]
+     ],
+     "color": "#b91c1c",
+     "icon": "🐘",
+     "delay": 1500,
+     "ms": 8000
+    }
+   ],
+   "text": {
+    "es": "En el 218 a. C., en lugar de atacar por mar, Aníbal llevó la guerra a Italia por tierra. Según Tito Livio, cruzó el Ebro con 90 000 soldados de a pie y 12 000 jinetes. Su ejército, con 38 elefantes de guerra, atravesó los Pirineos y llegó hasta el Ródano.",
+    "en": "In 218 BC, instead of attacking by sea, Hannibal took the war to Italy overland, bypassing Roman naval dominance. According to Livy, he crossed the Ebro with 90,000 infantry and 12,000 cavalry. His army, with its war elephants, crossed the Pyrenees and reached the Rhône."
+   },
+   "stat": {
+    "value": 38,
+    "unit": {
+     "es": "elefantes",
+     "en": "elephants"
+    },
+    "label": {
+     "es": "de guerra en el ejército de Aníbal",
+     "en": "of war in Hannibal's army"
+    }
+   },
+   "photo": "Hannibal_traverse_le_Rhône_Henri_Motte_1878.jpg"
+  },
+  {
+   "title": {
+    "es": "Los Alpes",
+    "en": "The Alps"
+   },
+   "year": -218,
+   "camera": {
+    "center": [
+     6.9,
+     45.4
+    ],
+    "zoom": 6.5,
+    "pitch": 40,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Paso de los Alpes",
+      "en": "Alpine crossing"
+     },
+     "place": "en:Hannibal's crossing of the Alps",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Después vino lo más difícil: cruzar los Alpes con elefantes, caballos y miles de hombres. Es una de las hazañas más célebres de la historia militar. Aníbal se plantó en Italia esquivando las guarniciones romanas.",
+    "en": "Then came the hardest part: crossing the Alps with elephants, horses and thousands of men. It is one of the most celebrated achievements of any army in ancient warfare. Hannibal arrived in Italy, bypassing the Roman garrisons."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Sabemos por qué paso exacto cruzó los Alpes?",
+     "en": "Do we know exactly which pass he used to cross the Alps?"
+    },
+    "options": [
+     {
+      "es": "Sí, está señalizado",
+      "en": "Yes, it is clearly marked"
+     },
+     {
+      "es": "No, sigue siendo un misterio",
+      "en": "No, it is still a mystery"
+     },
+     {
+      "es": "Sí, por sus restos de elefantes",
+      "en": "Yes, from elephant remains"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "No. Las fuentes, Polibio y Tito Livio, se escribieron mucho después y no hay pruebas arqueológicas, así que el lugar exacto se sigue discutiendo.",
+     "en": "No. The two main sources, Polybius and Livy, were written long after the event and there is no archaeological evidence, so the exact route is still debated."
+    }
+   },
+   "photo": "Colonna_Romana_Via_Annibale_Cartaginese.png"
+  },
+  {
+   "title": {
+    "es": "Trebia y Trasimeno",
+    "en": "Trebia and Trasimene"
+   },
+   "year": -217,
+   "camera": {
+    "center": [
+     10.5,
+     44
+    ],
+    "zoom": 5.6,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       7.7,
+       45.07
+      ],
+      [
+       8.7,
+       45.0
+      ],
+      [
+       9.55,
+       44.98
+      ]
+     ],
+     "color": "#b91c1c",
+     "icon": "🐘",
+     "ms": 2400
+    },
+    {
+     "path": [
+      [
+       9.6,
+       44.9
+      ],
+      [
+       10.6,
+       44.2
+      ],
+      [
+       11.3,
+       43.6
+      ],
+      [
+       12.08,
+       43.2
+      ]
+     ],
+     "color": "#b91c1c",
+     "icon": "🐘",
+     "delay": 2600,
+     "ms": 3200
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Trebia",
+      "en": "Trebia"
+     },
+     "place": "en:Battle of the Trebia",
+     "kind": "battle"
+    },
+    {
+     "label": {
+      "es": "Trasimeno",
+      "en": "Trasimene"
+     },
+     "place": "en:Battle of Lake Trasimene",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En diciembre del 218 a. C., junto al río Trebia, Aníbal infligió a Roma una dura derrota. Y el 21 de junio del 217 a. C. tendió una emboscada a otro ejército romano a orillas del lago Trasimeno, donde murió el cónsul Flaminio.",
+    "en": "In December 218 BC, by the Trebia River, Hannibal inflicted a heavy defeat on Rome. And on 21 June 217 BC he ambushed another Roman army on the shore of Lake Trasimene, led by Gaius Flaminius."
+   },
+   "photo": "Battle_of_Trebbia_(M._Merian)_(cropped).png"
+  },
+  {
+   "title": {
+    "es": "Cannas",
+    "en": "Cannae"
+   },
+   "year": -216,
+   "card": {
+    "es": "2 de agosto de 216 a. C.",
+    "en": "2 August 216 BC"
+   },
+   "camera": {
+    "center": [
+     16.13,
+     41.31
+    ],
+    "zoom": 8.5,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       16.05,
+       41.38
+      ],
+      [
+       16.13,
+       41.32
+      ]
+     ],
+     "color": "#1d4ed8",
+     "icon": "🛡️",
+     "ms": 2400
+    },
+    {
+     "path": [
+      [
+       16.02,
+       41.27
+      ],
+      [
+       16.1,
+       41.25
+      ],
+      [
+       16.19,
+       41.29
+      ],
+      [
+       16.18,
+       41.34
+      ]
+     ],
+     "color": "#b91c1c",
+     "icon": "🐎",
+     "delay": 1800,
+     "ms": 2800
+    },
+    {
+     "path": [
+      [
+       16.0,
+       41.34
+      ],
+      [
+       16.04,
+       41.4
+      ],
+      [
+       16.12,
+       41.41
+      ],
+      [
+       16.18,
+       41.36
+      ]
+     ],
+     "color": "#b91c1c",
+     "icon": "🐎",
+     "delay": 2100,
+     "ms": 2800
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Cannas",
+      "en": "Cannae"
+     },
+     "place": "en:Battle of Cannae",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Roma reunió un ejército enorme, de unos 90 000 soldados. En Cannas, Aníbal lo esperó con menos hombres, lo rodeó por completo y prácticamente lo aniquiló. Las pérdidas romanas se estiman entre 25 000 y 70 000 hombres. Es una de las mayores hazañas tácticas de la historia.",
+    "en": "Rome raised a huge army. At Cannae, Hannibal faced it with fewer men, surrounded it and practically annihilated it. It is regarded as one of the greatest tactical feats in military history and one of the worst defeats in Roman history."
+   },
+   "ask": {
+    "q": {
+     "es": "Con menos soldados, ¿cómo crees que ganó Aníbal?",
+     "en": "With fewer soldiers, how do you think Hannibal won?"
+    },
+    "options": [
+     {
+      "es": "Con más elefantes",
+      "en": "With more elephants"
+     },
+     {
+      "es": "Rodeando a los romanos por los lados",
+      "en": "By surrounding the Romans from the sides"
+     },
+     {
+      "es": "Atacando de noche",
+      "en": "By attacking at night"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Dejó que los romanos empujaran su centro y lo envolvió con la caballería por los lados y por detrás: el ejército romano quedó rodeado.",
+     "en": "He let the Romans push into his centre while his cavalry swept around the sides and rear: the Roman army was surrounded."
+    }
+   },
+   "photo": "The_Death_of_Paulus_Aemilius_at_the_Battle_of_Cannae_(Yale_University_Art_Gallery_scan).jpg"
+  },
+  {
+   "title": {
+    "es": "El que espera",
+    "en": "The delayer"
+   },
+   "year": -215,
+   "clear": true,
+   "camera": {
+    "center": [
+     13.5,
+     41.5
+    ],
+    "zoom": 5,
+    "duration": 3500
+   },
+   "text": {
+    "es": "Roma no se rindió. Siguió la estrategia de Quinto Fabio Máximo, apodado Cunctator, «el que retrasa»: evitar las grandes batallas, atacar los suministros del enemigo y desgastarlo poco a poco. Aníbal pasó años en Italia sin poder tomar Roma.",
+    "en": "Rome did not give in. It followed the strategy of Quintus Fabius Maximus, nicknamed Cunctator, 'the delayer': avoid pitched battles, target the enemy's supply lines and wear him down. Hannibal spent years in Italy without being able to take Rome."
+   },
+   "photo": "N26FabiusCunctator.jpg"
+  },
+  {
+   "title": {
+    "es": "Roma contraataca",
+    "en": "Rome strikes back"
+   },
+   "year": -207,
+   "camera": {
+    "center": [
+     6,
+     41
+    ],
+    "zoom": 4.2,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       2.5,
+       41.3
+      ],
+      [
+       0.5,
+       39.5
+      ],
+      [
+       -0.95,
+       37.65
+      ]
+     ],
+     "color": "#1d4ed8",
+     "icon": "⛵",
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       4.6,
+       43.8
+      ],
+      [
+       6.9,
+       45.4
+      ],
+      [
+       9,
+       44.8
+      ],
+      [
+       11.5,
+       44.2
+      ],
+      [
+       13.0,
+       43.78
+      ]
+     ],
+     "color": "#b91c1c",
+     "icon": "🐘",
+     "delay": 2600,
+     "ms": 4000,
+     "dashed": true
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Cartago Nova",
+      "en": "Carthago Nova"
+     },
+     "place": "es:Cartago Nova",
+     "kind": "battle"
+    },
+    {
+     "label": {
+      "es": "Metauro",
+      "en": "Metaurus"
+     },
+     "place": "en:Battle of the Metaurus",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Mientras, Roma atacaba Hispania. En el 209 a. C., el general Escipión tomó Cartago Nova, la gran base cartaginesa. Asdrúbal, hermano de Aníbal, cruzó también los Alpes con refuerzos, pero en el 207 a. C. fue derrotado junto al río Metauro antes de poder reunirse con él.",
+    "en": "Meanwhile, Rome struck in Iberia. In 209 BC, Scipio captured Carthago Nova, the main Carthaginian base. Hasdrubal, Hannibal's brother, also marched over the Alps with reinforcements, but in 207 BC he was defeated by the Metaurus River before he could join him."
+   },
+   "photo": "Teatro_romano_cartagena.jpg"
+  },
+  {
+   "title": {
+    "es": "Zama",
+    "en": "Zama"
+   },
+   "year": -202,
+   "card": {
+    "es": "202 a. C.",
+    "en": "202 BC"
+   },
+   "camera": {
+    "center": [
+     11.5,
+     37
+    ],
+    "zoom": 5.2,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       12.4,
+       37.8
+      ],
+      [
+       11.2,
+       37.4
+      ],
+      [
+       10.2,
+       36.95
+      ]
+     ],
+     "color": "#1d4ed8",
+     "icon": "⛵",
+     "ms": 2600
+    },
+    {
+     "path": [
+      [
+       16.6,
+       39.0
+      ],
+      [
+       13.5,
+       37.0
+      ],
+      [
+       10.7,
+       35.8
+      ]
+     ],
+     "color": "#b91c1c",
+     "icon": "⛵",
+     "delay": 900,
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Zama",
+      "en": "Zama"
+     },
+     "place": "en:Battle of Zama",
+     "kind": "battle"
+    },
+    {
+     "label": {
+      "es": "Cartago",
+      "en": "Carthage"
+     },
+     "place": "en:Carthage",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Escipión llevó la guerra a África, y Cartago tuvo que llamar a Aníbal. En el 202 a. C., en Zama, el ejército de Escipión venció a Aníbal, que llevaba 80 elefantes. Cartago capituló y Aníbal tuvo que marchar al exilio. Escipión recibió el apodo de «el Africano».",
+    "en": "Scipio took the war to Africa, and Carthage had to recall Hannibal. In 202 BC, at Zama, Scipio's army defeated Hannibal, who had 80 war elephants. Carthage capitulated and Hannibal was forced into exile. Scipio earned the name 'Africanus'."
+   },
+   "stat": {
+    "value": 80,
+    "unit": {
+     "es": "elefantes",
+     "en": "elephants"
+    },
+    "label": {
+     "es": "de Aníbal en Zama",
+     "en": "with Hannibal at Zama"
+    }
+   },
+   "photo": "Slaget_ved_Zama_-_Cornelis_Cort,_1567.jpg"
+  },
+  {
+   "title": {
+    "es": "El final de Cartago",
+    "en": "The end of Carthage"
+   },
+   "year": -146,
+   "camera": {
+    "center": [
+     11,
+     40
+    ],
+    "zoom": 3.8,
+    "duration": 4000
+   },
+   "text": {
+    "es": "Roma quedó como dueña del Mediterráneo occidental. Aníbal murió en el exilio, y en el 146 a. C., al final de la tercera guerra púnica, Roma acabó con Cartago. Aun así, Cannas consagró a Aníbal como uno de los mayores generales de la Antigüedad.",
+    "en": "Rome became master of the western Mediterranean. Hannibal died in exile, and in 146 BC, at the end of the Third Punic War, Rome destroyed Carthage. Even so, Cannae cemented his reputation as one of the greatest generals of antiquity."
+   },
+   "photo": "Hannibal_Barca_bust_from_Capua_photo.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Roma y Cartago lucharon en tres guerras púnicas (264–146 a. C.).",
+   "El asedio de Sagunto (219 a. C.) desencadenó la segunda guerra púnica.",
+   "En el 218 a. C., Aníbal cruzó los Pirineos y los Alpes con elefantes para atacar Italia.",
+   "Venció en Trebia, Trasimeno y Cannas (216 a. C.), su obra maestra.",
+   "Roma resistió con la estrategia de Fabio y contraatacó con Escipión.",
+   "Escipión venció a Aníbal en Zama (202 a. C.)."
+  ],
+  "en": [
+   "Rome and Carthage fought three Punic Wars (264–146 BC).",
+   "The siege of Saguntum (219 BC) triggered the Second Punic War.",
+   "In 218 BC Hannibal crossed the Pyrenees and the Alps with elephants to attack Italy.",
+   "He won at the Trebia, Lake Trasimene and Cannae (216 BC), his masterpiece.",
+   "Rome held on with Fabius's strategy and struck back with Scipio.",
+   "Scipio defeated Hannibal at Zama (202 BC)."
+  ]
+ }
+}
