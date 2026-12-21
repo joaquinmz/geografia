@@ -10,15 +10,15 @@ import { PointSheet } from './PointSheet';
 import { StoryPlayer } from './StoryPlayer';
 import { WhereGame } from './WhereGame';
 import { saveProgress } from './quiz';
-import { Gamepad2, GraduationCap, Hourglass } from 'lucide-react';
+import { Gamepad2, GraduationCap, Hourglass, PlayCircle, X } from 'lucide-react';
 import { PhotoPins } from './PhotoPins';
 import { TimeTravel, eventWindow } from './TimeTravel';
 import { LessonsMenu } from './lessons/LessonsMenu';
 import { LessonPlayer } from './lessons/LessonPlayer';
-import { lessonPlace } from './lessons/curriculum';
-import { loadDone, loadLesson, loadReady, markDone } from './lessons/data';
+import { COURSES, lessonPlace } from './lessons/curriculum';
+import { lessonCover, loadDone, loadLesson, loadReady, markDone } from './lessons/data';
 import type { Lesson } from './lessons/types';
-import { useLang } from '../../lib/i18n';
+import { tr, useLang } from '../../lib/i18n';
 import type { HistoryDetail, HistoryPoint } from './types';
 
 // Zoom mínimo según la importancia: lejos, pocos puntos; cerca, todos.
@@ -79,6 +79,7 @@ const HistoryMap: React.FC = () => {
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [ready, setReady] = useState<string[]>([]);
   const [done, setDone] = useState<string[]>(loadDone);
+  const [hideNext, setHideNext] = useState(false);
   const openLesson = useCallback(async (id: string) => {
     const l = await loadLesson(id);
     if (!l) return;
@@ -330,6 +331,31 @@ const HistoryMap: React.FC = () => {
       {mapReady && mapRef.current && !game && !story && !lesson && !menu && (
         <PhotoPins map={mapRef.current} points={points} visible={pinVisible} onSelect={setSelected} />
       )}
+      {/* Tarjeta «Sigue aprendiendo»: la próxima clase lista que aún no has visto. */}
+      {!game && !story && !lesson && !menu && !selected && !panelOpen && timeYear == null && !hideNext && (() => {
+        const all = COURSES.flatMap((c) => c.units.flatMap((u) => u.lessons.map((l) => ({ l, c }))));
+        const pick = all.find(({ l }) => ready.includes(l.id) && !done.includes(l.id));
+        if (!pick) return null;
+        const cover = lessonCover(pick.l.id);
+        return (
+          <div className="story-fade-up absolute inset-x-3 z-20 mx-auto flex max-w-md items-center gap-3 rounded-2xl border border-amber-300/30 bg-slate-950/90 p-2.5 shadow-2xl backdrop-blur-md" style={{ bottom: 'calc(env(safe-area-inset-bottom, 0px) + 16px)' }}>
+            <button onClick={() => openLesson(pick.l.id)} className="flex min-w-0 flex-1 items-center gap-3 text-left">
+              <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-xl bg-gradient-to-br from-amber-700 to-slate-800">
+                {cover && <img src={cover} alt="" className="h-full w-full object-cover" onError={(e) => ((e.target as HTMLImageElement).style.display = 'none')} />}
+                <PlayCircle size={22} className="absolute inset-0 m-auto text-white drop-shadow" />
+              </div>
+              <div className="min-w-0">
+                <p className="truncate text-[10px] font-bold uppercase tracking-widest text-amber-300">{lang === 'es' ? 'Sigue aprendiendo' : 'Keep learning'} · {tr(pick.c.title, lang)}</p>
+                <p className="truncate text-sm font-bold text-white">{tr(pick.l.title, lang)}</p>
+                <p className="truncate text-xs text-slate-400">{tr(pick.l.region, lang)}</p>
+              </div>
+            </button>
+            <button onClick={() => setHideNext(true)} className="shrink-0 rounded-full p-1.5 text-slate-400" aria-label={lang === 'es' ? 'Ocultar' : 'Hide'}>
+              <X size={16} />
+            </button>
+          </div>
+        );
+      })()}
       {menu && <LessonsMenu ready={ready} done={done} onOpen={openLesson} onClose={() => setMenu(false)} />}
       {lesson && mapRef.current && (() => {
         const nxt = lessonPlace(lesson.id)?.next;

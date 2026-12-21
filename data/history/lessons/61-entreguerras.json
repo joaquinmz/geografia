@@ -1,0 +1,688 @@
+{
+ "id": "61-entreguerras",
+ "title": {
+  "es": "Entreguerras y la Guerra Civil española",
+  "en": "The interwar years and the Spanish Civil War"
+ },
+ "era": {
+  "year": [
+   1919,
+   1939
+  ]
+ },
+ "style": "slate",
+ "aliases": {
+  "Primera Guerra Mundial": "First World War",
+  "Segunda Guerra Mundial": "Second World War",
+  "París": "Paris",
+  "Versalles": "Versailles",
+  "Conferencia de Paz de París": "Paris Peace Conference",
+  "Polonia": "Poland",
+  "Lituania": "Lithuania",
+  "Letonia": "Latvia",
+  "Alemania": "Germany",
+  "República de Weimar": "Weimar Republic",
+  "Weimar": "Weimar",
+  "Italia": "Italy",
+  "Mussolini": "Mussolini",
+  "Benito Mussolini": "Benito Mussolini",
+  "Marcha sobre Roma": "March on Rome",
+  "Roma": "Rome",
+  "Nápoles": "Naples",
+  "Partido Nacional Fascista": "National Fascist Party",
+  "Nueva York": "New York",
+  "Wall Street": "Wall Street",
+  "Martes Negro": "Black Tuesday",
+  "Gran Depresión": "Great Depression",
+  "Estados Unidos": "United States",
+  "Hitler": "Hitler",
+  "Adolf Hitler": "Adolf Hitler",
+  "Partido Nazi": "Nazi Party",
+  "Sociedad de Naciones": "League of Nations",
+  "España": "Spain",
+  "Segunda República": "Second Spanish Republic",
+  "Alfonso XIII": "Alfonso XIII",
+  "Franco": "Franco",
+  "Francisco Franco": "Francisco Franco",
+  "Marruecos": "Morocco",
+  "Canarias": "Canary Islands",
+  "Madrid": "Madrid",
+  "Brigadas Internacionales": "International Brigades",
+  "Guernica": "Guernica",
+  "Legión Cóndor": "Condor Legion",
+  "Picasso": "Picasso",
+  "Pablo Picasso": "Pablo Picasso",
+  "Museo Reina Sofía": "Museo Reina Sofía",
+  "Ebro": "Ebro",
+  "Francia": "France",
+  "Unión Soviética": "Soviet Union",
+  "Sevilla": "Sevilla",
+  "Gibraltar": "Gibraltar",
+  "Europa": "Europe",
+  "Papiermark": "Papiermark",
+  "Frente Popular": "Popular Front",
+  "Retirada": "Retirada"
+ },
+ "sources": [
+  "en:Interwar period",
+  "es:Período de entreguerras",
+  "en:Weimar Republic",
+  "en:Hyperinflation in the Weimar Republic",
+  "en:March on Rome",
+  "en:Benito Mussolini",
+  "en:Wall Street crash of 1929",
+  "es:Crac del 29",
+  "en:Great Depression",
+  "en:Adolf Hitler",
+  "en:Second Spanish Republic",
+  "en:Spanish Civil War",
+  "es:Guerra civil española",
+  "en:Siege of Madrid",
+  "en:International Brigades",
+  "en:Bombing of Guernica",
+  "en:Guernica (Picasso)",
+  "en:Battle of the Ebro"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un mapa nuevo",
+    "en": "A new map"
+   },
+   "year": 1919,
+   "card": {
+    "es": "1919",
+    "en": "1919"
+   },
+   "camera": {
+    "center": [
+     18,
+     50
+    ],
+    "zoom": 3.6,
+    "duration": 4500
+   },
+   "zones": [
+    {
+     "ids": [
+      "616",
+      "440",
+      "428"
+     ],
+     "color": "#fb923c",
+     "label": {
+      "es": "Países nuevos o restaurados (fronteras actuales)",
+      "en": "New or restored countries (modern borders)"
+     }
+    },
+    {
+     "ids": [
+      "276"
+     ],
+     "color": "#a78bfa",
+     "label": {
+      "es": "Alemania",
+      "en": "Germany"
+     }
+    }
+   ],
+   "text": {
+    "es": "La Primera Guerra Mundial terminó el 11 de noviembre de 1918. En la Conferencia de Paz de París de 1919 los vencedores redibujaron Europa: aparecieron países nuevos o restaurados, como Polonia, Lituania y Letonia. Hasta la siguiente guerra solo pasarían 20 años.",
+    "en": "The First World War ended on 11 November 1918. At the Paris Peace Conference in 1919 the victors redrew Europe: there were new or restored countries, such as Poland, Lithuania and Latvia. The interwar period lasted just 20 years."
+   },
+   "photo": "Treaty_of_Versailles_Signing,_Hall_of_Mirrors.jpg"
+  },
+  {
+   "title": {
+    "es": "Billetes que no valían nada",
+    "en": "Money worth nothing"
+   },
+   "year": 1923,
+   "card": {
+    "es": "1923",
+    "en": "1923"
+   },
+   "camera": {
+    "center": [
+     11,
+     51.5
+    ],
+    "zoom": 5,
+    "duration": 4000
+   },
+   "zones": [
+    {
+     "ids": [
+      "276"
+     ],
+     "color": "#a78bfa",
+     "label": {
+      "es": "República de Weimar",
+      "en": "Weimar Republic"
+     }
+    }
+   ],
+   "text": {
+    "es": "Alemania, derrotada, se convirtió en la República de Weimar, su primera república constitucional. Cargada de enormes deudas de guerra que no podía pagar, en 1923 sufrió la hiperinflación: el valor del papiermark se hundió de forma catastrófica.",
+    "en": "Defeated Germany became the Weimar Republic, a constitutional republic for the first time in its history. Saddled with massive war debts it could not afford, in 1923 it suffered hyperinflation: the value of the Papiermark fell catastrophically."
+   },
+   "photo": "Bundesarchiv_Bild_183-R1215-506,_Berlin,_Reichsbank,_Geldauflieferungsstelle.jpg"
+  },
+  {
+   "title": {
+    "es": "Los camisas negras",
+    "en": "The Blackshirts"
+   },
+   "year": 1922,
+   "card": {
+    "es": "Octubre de 1922",
+    "en": "October 1922"
+   },
+   "camera": {
+    "center": [
+     13.3,
+     41.4
+    ],
+    "zoom": 6.3,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       14.25,
+       40.85
+      ],
+      [
+       13.9,
+       41.3
+      ],
+      [
+       12.5,
+       41.9
+      ]
+     ],
+     "color": "#f1f5f9",
+     "icon": "⚫",
+     "ms": 4000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Roma",
+      "en": "Rome"
+     },
+     "at": [
+      12.4964,
+      41.9028
+     ],
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "Nápoles",
+      "en": "Naples"
+     },
+     "at": [
+      14.25,
+      40.85
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En Italia, Benito Mussolini fundó el fascismo. Tras un gran mitin en Nápoles, en octubre de 1922 sus camisas negras marcharon sobre Roma y el rey le dio el poder. Mussolini montó una dictadura totalitaria: era el Duce.",
+    "en": "In Italy, Benito Mussolini led the National Fascist Party. After a rally in Naples, in October 1922 the Blackshirts marched on Rome and Mussolini ascended to power. He established a totalitarian dictatorship: he was Il Duce."
+   },
+   "photo": "March_on_Rome_1922_-_Alle_porte_di_Roma.png"
+  },
+  {
+   "title": {
+    "es": "El crac del 29",
+    "en": "The crash of 1929"
+   },
+   "year": 1929,
+   "card": {
+    "es": "29 de octubre de 1929",
+    "en": "29 October 1929"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -74.0091,
+     40.7062
+    ],
+    "zoom": 10,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Wall Street",
+      "en": "Wall Street"
+     },
+     "place": "es:Crac del 29",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El 29 de octubre de 1929, el Martes Negro, la bolsa de Nueva York se hundió: se vendieron unos 16 millones de acciones en un solo día. Empezó la Gran Depresión, que se extendió por todo el mundo. En Estados Unidos el paro llegó al 25%.",
+    "en": "On 29 October 1929, Black Tuesday, the New York Stock Exchange crashed: some 16 million shares were traded in a single day. The Great Depression began and spread worldwide. Unemployment in the United States rose to 25%."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cuánto cayó el comercio internacional en la Gran Depresión?",
+     "en": "How much did international trade fall in the Great Depression?"
+    },
+    "options": [
+     {
+      "es": "Un 5%",
+      "en": "5%"
+     },
+     {
+      "es": "Un 20%",
+      "en": "20%"
+     },
+     {
+      "es": "Más de un 50%",
+      "en": "More than 50%"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Más de un 50%. Y en algunos países el paro llegó al 33%.",
+     "en": "More than 50%. And unemployment in some countries rose as high as 33%."
+    }
+   },
+   "stat": {
+    "value": 25,
+    "unit": {
+     "es": "%",
+     "en": "%"
+    },
+    "label": {
+     "es": "de paro en Estados Unidos",
+     "en": "unemployment in the United States"
+    }
+   },
+   "photo": "Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927.jpg"
+  },
+  {
+   "title": {
+    "es": "Hitler llega al poder",
+    "en": "Hitler comes to power"
+   },
+   "year": 1933,
+   "card": {
+    "es": "1933",
+    "en": "1933"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     11,
+     51.5
+    ],
+    "zoom": 4.6,
+    "duration": 4500
+   },
+   "zones": [
+    {
+     "ids": [
+      "276"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "Alemania nazi",
+      "en": "Nazi Germany"
+     }
+    }
+   ],
+   "text": {
+    "es": "En Alemania la crisis disparó el paro a casi el 30% y alimentó el extremismo. En 1933 Adolf Hitler, líder del Partido Nazi, fue nombrado canciller y pronto se hizo dictador. Alemania abandonó la Sociedad de Naciones, rechazó el Tratado de Versalles y se rearmó.",
+    "en": "In Germany the crisis caused unemployment to rise to nearly 30% and fueled political extremism. In 1933 Adolf Hitler, leader of the Nazi Party, became chancellor and soon dictator. Germany pulled out of the League of Nations, rejected the Versailles Treaty, and began to rearm."
+   }
+  },
+  {
+   "title": {
+    "es": "España: de la República a la guerra",
+    "en": "Spain: from Republic to war"
+   },
+   "year": 1936,
+   "card": {
+    "es": "17-18 de julio de 1936",
+    "en": "17-18 July 1936"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -4.5,
+     38.5
+    ],
+    "zoom": 5,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -15.4,
+       28.1
+      ],
+      [
+       -11,
+       31.5
+      ],
+      [
+       -5.37,
+       35.57
+      ]
+     ],
+     "color": "#f1f5f9",
+     "icon": "✈️",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       -5.37,
+       35.57
+      ],
+      [
+       -5.6,
+       36.4
+      ],
+      [
+       -5.98,
+       37.39
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "✈️",
+     "delay": 3800,
+     "ms": 3000
+    }
+   ],
+   "zones": [
+    {
+     "ids": [
+      "724"
+     ],
+     "color": "#a78bfa",
+     "label": {
+      "es": "España",
+      "en": "Spain"
+     }
+    }
+   ],
+   "text": {
+    "es": "En España, la Segunda República se proclamó el 14 de abril de 1931. El 17 de julio de 1936 parte del ejército dio un golpe de Estado contra el gobierno del Frente Popular. El golpe fracasó en parte y empezó una guerra civil. Franco voló de Canarias a Marruecos, y aviones de Alemania e Italia cruzaron sus tropas a la península.",
+    "en": "In Spain, the Second Spanish Republic was proclaimed on 14 April 1931. On 17 July 1936 part of the army rose against the Popular Front government. The coup partly failed and civil war began. Franco flew from the Canary Islands to Morocco, and German and Italian aircraft carried rebel troops to the peninsula."
+   },
+   "photo": "Flag_of_Spain_(1931–1939).svg"
+  },
+  {
+   "title": {
+    "es": "Madrid resiste",
+    "en": "Madrid holds out"
+   },
+   "year": 1936,
+   "card": {
+    "es": "1936-1939",
+    "en": "1936-1939"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -3.7038,
+     40.4168
+    ],
+    "zoom": 9,
+    "pitch": 35,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Madrid",
+      "en": "Madrid"
+     },
+     "place": "en:Siege of Madrid",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Desde octubre de 1936 Madrid estuvo sitiada por el ejército de Franco, y resistió dos años y medio. Para defender la República llegaron voluntarios de todo el mundo, las Brigadas Internacionales: unos 32 000. La Unión Soviética envió armas; Alemania e Italia ayudaron a Franco.",
+    "en": "From October 1936 Madrid was besieged by Franco's armies, and held out for two and a half years. Volunteers came from around the world to defend the Republic, the International Brigades: some 32,000. The Soviet Union provided armaments; Germany and Italy helped Franco."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cuánto resistió Madrid el asedio?",
+     "en": "How long did Madrid hold out under siege?"
+    },
+    "options": [
+     {
+      "es": "Dos semanas",
+      "en": "Two weeks"
+     },
+     {
+      "es": "Seis meses",
+      "en": "Six months"
+     },
+     {
+      "es": "Dos años y medio",
+      "en": "Two and a half years"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Dos años y medio: cayó el 28 de marzo de 1939.",
+     "en": "Two and a half years: it fell on 28 March 1939."
+    }
+   },
+   "photo": "Nationalist_soldiers_raiding_Madrid,_March_1937.jpg"
+  },
+  {
+   "title": {
+    "es": "Guernica",
+    "en": "Guernica"
+   },
+   "year": 1937,
+   "card": {
+    "es": "26 de abril de 1937",
+    "en": "26 April 1937"
+   },
+   "camera": {
+    "center": [
+     -2.6783,
+     43.3139
+    ],
+    "zoom": 9,
+    "pitch": 40,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -3.6,
+       42.6
+      ],
+      [
+       -3.1,
+       43.0
+      ],
+      [
+       -2.6783,
+       43.3139
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "✈️",
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Guernica",
+      "en": "Guernica"
+     },
+     "place": "en:Bombing of Guernica",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El 26 de abril de 1937, aviones alemanes de la Legión Cóndor e italianos bombardearon Guernica, un pueblo vasco, a favor de Franco. Pablo Picasso pintó ese mismo año el Guernica, de 7,76 metros de ancho, considerado el cuadro antibelicista más poderoso de la historia. Está en el Museo Reina Sofía.",
+    "en": "On 26 April 1937, the Basque town of Guernica was bombed by the German Condor Legion and the Italian Aviazione Legionaria, for Franco. That year Pablo Picasso painted Guernica, 7.76 meters across, regarded as the most powerful anti-war painting in history. It is in the Museo Reina Sofía."
+   },
+   "photo": "Bundesarchiv_Bild_183-H25224,_Guernica,_Ruinen.jpg"
+  },
+  {
+   "title": {
+    "es": "La batalla del Ebro",
+    "en": "The Battle of the Ebro"
+   },
+   "year": 1938,
+   "card": {
+    "es": "Julio-noviembre de 1938",
+    "en": "July-November 1938"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     0.475,
+     41.1639
+    ],
+    "zoom": 8.5,
+    "pitch": 40,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       0.75,
+       41.35
+      ],
+      [
+       0.6,
+       41.2
+      ],
+      [
+       0.45,
+       41.1
+      ]
+     ],
+     "color": "#a78bfa",
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Ebro",
+      "en": "Ebro"
+     },
+     "place": "en:Battle of the Ebro",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En julio de 1938 el ejército republicano cruzó el río Ebro en una última gran ofensiva. Fue la batalla más larga y grande de la guerra, la mayor jamás librada en suelo español. Duró hasta noviembre y terminó en derrota republicana.",
+    "en": "In July 1938 the Republican army crossed the Ebro River in a last great offensive. It was the longest and largest battle of the Spanish Civil War, the greatest ever fought on Spanish soil. It lasted until November."
+   },
+   "photo": "Forces_of_the_Spanish_Government_Crossing_the_Ebro_-_Google_Art_Project.jpg"
+  },
+  {
+   "title": {
+    "es": "La victoria de Franco",
+    "en": "Franco's victory"
+   },
+   "year": 1939,
+   "card": {
+    "es": "1 de abril de 1939",
+    "en": "1 April 1939"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     0.5,
+     41.5
+    ],
+    "zoom": 5.2,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       2.17,
+       41.39
+      ],
+      [
+       2.6,
+       42.0
+      ],
+      [
+       2.9,
+       42.7
+      ]
+     ],
+     "color": "#f1f5f9",
+     "icon": "🚶",
+     "ms": 3500,
+     "dashed": true
+    }
+   ],
+   "zones": [
+    {
+     "ids": [
+      "724"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "España",
+      "en": "Spain"
+     }
+    }
+   ],
+   "text": {
+    "es": "El 1 de abril de 1939 Franco declaró la victoria. Unos 500 000 republicanos huyeron a Francia en la Retirada. Franco gobernó España como dictador hasta su muerte en noviembre de 1975. Cinco meses después de acabar la guerra en España, el 1 de septiembre de 1939, empezaba la Segunda Guerra Mundial.",
+    "en": "On 1 April 1939 Franco declared victory. Some 500,000 Republicans fled to France in La Retirada. Franco ruled Spain until his death in November 1975. On 1 September 1939 the Second World War began."
+   },
+   "stat": {
+    "value": 500000,
+    "unit": {
+     "es": "refugiados",
+     "en": "refugees"
+    },
+    "label": {
+     "es": "huyeron a Francia",
+     "en": "fled to France"
+    }
+   },
+   "photo": "Collage_guerra_civile_spagnola.png"
+  }
+ ],
+ "summary": [
+  {
+   "es": "1919: Europa se redibuja en París.",
+   "en": "1919: Europe is redrawn in Paris."
+  },
+  {
+   "es": "Hiperinflación, el crac del 29 y la Gran Depresión hundieron la confianza en la democracia.",
+   "en": "Hyperinflation, the 1929 crash and the Great Depression shattered trust in democracy."
+  },
+  {
+   "es": "Mussolini (1922) y Hitler (1933) montaron dictaduras.",
+   "en": "Mussolini (1922) and Hitler (1933) built dictatorships."
+  },
+  {
+   "es": "España: guerra civil de 1936 a 1939 y dictadura de Franco hasta 1975.",
+   "en": "Spain: civil war from 1936 to 1939 and Franco's dictatorship until 1975."
+  }
+ ]
+}
