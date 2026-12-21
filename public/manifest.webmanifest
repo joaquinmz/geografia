@@ -1,12 +1,12 @@
 {
-  "name": "Geografía — Globo 3D y Quizzes",
-  "short_name": "Geografía",
-  "description": "Globo terráqueo 3D interactivo y quizzes de países, capitales y ciudades por continentes y subregiones.",
+  "name": "Geografía e Historia — Atlas 3D",
+  "short_name": "Geografía e Historia",
+  "description": "Atlas 3D interactivo con retos de geografía, clases documentales de historia y miles de lugares históricos.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#060f1d",
-  "theme_color": "#071222",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
   "lang": "es",
   "categories": ["education", "games"],
   "icons": [

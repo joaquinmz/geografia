@@ -12,13 +12,13 @@ export const SectionSwitch: React.FC<{ onHome: () => void }> = ({ onHome }) => {
     >
       <button
         onClick={onHome}
-        className="pointer-events-auto flex items-center gap-1.5 rounded-full border border-white/15 bg-slate-950/80 px-4 py-1.5 text-xs font-bold text-slate-100 shadow-lg backdrop-blur-md"
+        className="pointer-events-auto flex items-center gap-1.5 rounded-full border border-white/15 bg-surface-base/90 px-4 py-1.5 text-xs font-semibold text-slate-100 shadow-lg backdrop-blur-md transition hover:border-white/30 hover:bg-surface-raised"
       >
-        <Home size={14} /> {lang === 'es' ? 'Inicio' : 'Home'}
+        <Home size={14} aria-hidden="true" /> {lang === 'es' ? 'Inicio' : 'Home'}
       </button>
       <button
         onClick={() => setLang(lang === 'es' ? 'en' : 'es')}
-        className="pointer-events-auto rounded-full border border-white/15 bg-slate-950/80 px-2.5 text-[11px] font-black text-slate-100 shadow-lg backdrop-blur-md"
+        className="pointer-events-auto rounded-full border border-white/15 bg-surface-base/90 px-3 py-1.5 text-xs font-semibold text-slate-100 shadow-lg backdrop-blur-md transition hover:border-white/30 hover:bg-surface-raised"
         aria-label={lang === 'es' ? 'Cambiar a inglés' : 'Switch to Spanish'}
         title={lang === 'es' ? 'Cambiar a inglés' : 'Switch to Spanish'}
       >

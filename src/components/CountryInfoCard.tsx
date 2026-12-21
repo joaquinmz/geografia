@@ -1,8 +1,9 @@
 import React from 'react';
 import { Landmark, MapPin, Play, Users, Maximize2, X } from 'lucide-react';
-import { getContinentLabel, getSubregionLabel, iso2ToFlag } from '../lib/geoUtils';
+import { getContinentLabel, getSubregionLabel } from '../lib/geoUtils';
 import { Country, SpainSubdivision } from '../types/geo';
-import { L, countryName } from '../lib/i18n';
+import { L, countryName, useLang } from '../lib/i18n';
+import { FlagIcon } from './FlagIcon';
 
 interface CountryInfoCardProps {
   country: Country | null;
@@ -19,6 +20,7 @@ export const CountryInfoCard: React.FC<CountryInfoCardProps> = ({
   onPlaySubregion,
   onPlaySpainPreset,
 }) => {
+  const lang = useLang();
   if (!country && !subdivision) return null;
 
   const isSpainSub = Boolean(subdivision);
@@ -28,46 +30,50 @@ export const CountryInfoCard: React.FC<CountryInfoCardProps> = ({
       ? L('Comunidad / Ciudad Autónoma · España', 'Autonomous community / city · Spain')
       : `${L('Provincia', 'Province')} · ${subdivision.parentName}`
     : `${getContinentLabel(country!.continent)} · ${getSubregionLabel(country!.subregion)}`;
-  const flag = iso2ToFlag(subdivision ? 'ES' : country!.iso2);
+  const flagIso = subdivision ? 'ES' : country!.iso2;
   const capital = subdivision ? subdivision.capital : country!.capital;
   const populationM = subdivision ? subdivision.populationM : country!.populationM;
   const areaKm2 = subdivision ? subdivision.areaKm2 : country!.areaKm2;
   const codeLabel = subdivision ? L('Código INE', 'INE code') : L('Código ISO', 'ISO code');
   const codeValue = subdivision ? subdivision.ineCode : country!.iso2;
+  const locale = lang === 'es' ? 'es-ES' : 'en-US';
 
   return (
-    <div className="fixed bottom-20 left-3.5 right-16 z-30 mx-auto max-w-sm rounded-3xl border border-white/15 bg-slate-950/90 p-4 shadow-2xl backdrop-blur-md sm:bottom-20 sm:left-5 sm:right-auto sm:mx-0 sm:w-80">
+    <aside
+      aria-label={title}
+      className="fixed bottom-20 left-3.5 right-16 z-30 mx-auto max-w-sm rounded-2xl border border-white/15 bg-surface-raised/95 p-4 shadow-2xl backdrop-blur-md sm:bottom-20 sm:left-5 sm:right-auto sm:mx-0 sm:w-80"
+    >
       <div className="flex items-start justify-between gap-2">
         <div className="flex items-center gap-3">
-          <span className="text-4xl leading-none">{flag}</span>
-          <div>
-            <h3 className="text-base font-extrabold text-white">{title}</h3>
+          <FlagIcon iso2={flagIso} size="lg" />
+          <div className="min-w-0">
+            <h3 className="font-serif text-base font-bold text-white">{title}</h3>
             <p className="text-xs text-sky-300">{subtitle}</p>
           </div>
         </div>
         <button
           onClick={onClose}
-          aria-label={L('Cerrar tarjeta', 'Close card')}
-          className="rounded-xl p-1.5 text-slate-400 transition hover:bg-white/10 hover:text-white"
+          aria-label={L('Cerrar ficha', 'Close card')}
+          className="rounded-lg p-1.5 text-slate-300 transition hover:bg-white/10 hover:text-white"
         >
           <X className="h-4 w-4" />
         </button>
       </div>
 
-      <div className="mt-3.5 grid grid-cols-2 gap-2 text-xs">
-        <div className="rounded-2xl bg-white/[0.05] p-2.5 border border-white/10">
-          <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
-            <Landmark className="h-3 w-3 text-amber-400" />
+      <div className="mt-3.5 grid grid-cols-2 gap-2 text-xs tabular-nums">
+        <div className="rounded-xl border border-white/10 bg-surface-base/65 p-2.5">
+          <div className="flex items-center gap-1 text-xs font-medium text-slate-400">
+            <Landmark className="h-3.5 w-3.5 text-amber-400" aria-hidden="true" />
             Capital
           </div>
-          <div className="mt-0.5 font-bold text-white">{capital}</div>
+          <div className="mt-0.5 font-semibold text-white">{capital}</div>
         </div>
-        <div className="rounded-2xl bg-white/[0.05] p-2.5 border border-white/10">
-          <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
-            <Users className="h-3 w-3 text-sky-400" />
+        <div className="rounded-xl border border-white/10 bg-surface-base/65 p-2.5">
+          <div className="flex items-center gap-1 text-xs font-medium text-slate-400">
+            <Users className="h-3.5 w-3.5 text-sky-400" aria-hidden="true" />
             {L('Población', 'Population')}
           </div>
-          <div className="mt-0.5 font-bold text-white">
+          <div className="mt-0.5 font-semibold text-white">
             {populationM
               ? populationM >= 1
                 ? `${populationM.toFixed(2)} M`
@@ -75,21 +81,21 @@ export const CountryInfoCard: React.FC<CountryInfoCardProps> = ({
               : '—'}
           </div>
         </div>
-        <div className="rounded-2xl bg-white/[0.05] p-2.5 border border-white/10">
-          <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
-            <Maximize2 className="h-3 w-3 text-emerald-400" />
+        <div className="rounded-xl border border-white/10 bg-surface-base/65 p-2.5">
+          <div className="flex items-center gap-1 text-xs font-medium text-slate-400">
+            <Maximize2 className="h-3.5 w-3.5 text-emerald-400" aria-hidden="true" />
             {L('Superficie', 'Area')}
           </div>
-          <div className="mt-0.5 font-bold text-white">
-            {areaKm2 ? `${areaKm2.toLocaleString('es-ES')} km²` : '—'}
+          <div className="mt-0.5 font-semibold text-white">
+            {areaKm2 ? `${areaKm2.toLocaleString(locale)} km²` : '—'}
           </div>
         </div>
-        <div className="rounded-2xl bg-white/[0.05] p-2.5 border border-white/10">
-          <div className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
-            <MapPin className="h-3 w-3 text-rose-400" />
+        <div className="rounded-xl border border-white/10 bg-surface-base/65 p-2.5">
+          <div className="flex items-center gap-1 text-xs font-medium text-slate-400">
+            <MapPin className="h-3.5 w-3.5 text-rose-400" aria-hidden="true" />
             {codeLabel}
           </div>
-          <div className="mt-0.5 font-mono font-bold text-white">{codeValue}</div>
+          <div className="mt-0.5 font-mono font-semibold text-white">{codeValue}</div>
         </div>
       </div>
 
@@ -98,22 +104,22 @@ export const CountryInfoCard: React.FC<CountryInfoCardProps> = ({
           onClick={() =>
             onPlaySpainPreset(subdivision!.kind === 'ccaa' ? 'es-ccaa' : 'es-provinces')
           }
-          className="mt-3.5 flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-amber-400 to-rose-500 py-2.5 text-xs font-bold text-slate-950 shadow transition hover:brightness-110 active:scale-[0.98]"
+          className="mt-3.5 flex w-full items-center justify-center gap-2 rounded-xl bg-amber-500 py-2.5 text-xs font-semibold text-slate-950 transition hover:bg-amber-400"
         >
-          <Play className="h-3.5 w-3.5 fill-current" />
+          <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
           {subdivision!.kind === 'ccaa'
-            ? L('Practicar Comunidades Autónomas', 'Practise the autonomous communities')
-            : L('Practicar Provincias de España', 'Practise the provinces of Spain')}
+            ? L('Practicar comunidades autónomas', 'Practise autonomous communities')
+            : L('Practicar provincias de España', 'Practise provinces of Spain')}
         </button>
       ) : (
         <button
           onClick={() => onPlaySubregion(country!.subregion)}
-          className="mt-3.5 flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-sky-500 to-emerald-500 py-2.5 text-xs font-bold text-slate-950 shadow transition hover:brightness-110 active:scale-[0.98]"
+          className="mt-3.5 flex w-full items-center justify-center gap-2 rounded-xl bg-sky-600 py-2.5 text-xs font-semibold text-white transition hover:bg-sky-500"
         >
-          <Play className="h-3.5 w-3.5 fill-current" />
-          {L('Practicar quiz de', 'Practise quiz:')} {getSubregionLabel(country!.subregion)}
+          <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
+          {L('Practicar', 'Practise')} {getSubregionLabel(country!.subregion)}
         </button>
       )}
-    </div>
+    </aside>
   );
 };

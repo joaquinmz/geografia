@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { ArrowRight } from 'lucide-react';
 import { setLang, tr, useLang, type Text } from '../lib/i18n';
 import { loadLocalScores } from '../lib/storage';
 import { loadDone } from './history/lessons/data';
@@ -11,46 +12,57 @@ interface Option {
   mascot: MascotSpecies;
   title: Text;
   blurb: Text;
-  /** Degradado de la tarjeta (de → a). */
-  from: string;
-  to: string;
+  eyebrow: Text;
+  accentBar: string;
+  eyebrowColor: string;
+  hoverBorder: string;
 }
 
 const OPTIONS: Option[] = [
   {
     id: 'history',
     mascot: 'guacamayo',
+    eyebrow: { es: 'Documental y línea temporal', en: 'Documentary & timeline' },
     title: { es: 'Historia', en: 'History' },
-    blurb: { es: 'Clases como una peli, 5000 lugares y la máquina del tiempo.', en: 'Lessons like a movie, 5,000 places and a time machine.' },
-    from: '#7c2d12',
-    to: '#b45309',
+    blurb: { es: 'Clases narradas, 5.000 lugares históricos y viaje en el tiempo.', en: 'Narrated lessons, 5,000 historical places and time travel.' },
+    accentBar: 'bg-amber-500',
+    eyebrowColor: 'text-amber-300',
+    hoverBorder: 'hover:border-amber-400/50',
   },
   {
     id: 'quiz',
     mascot: 'lemur',
-    title: { es: 'Tests de geografía', en: 'Geography quizzes' },
+    eyebrow: { es: 'Práctica interactiva', en: 'Interactive practice' },
+    title: { es: 'Retos de geografía', en: 'Geography quizzes' },
     blurb: { es: 'Países, capitales y ciudades, del mundo entero a las provincias de España.', en: 'Countries, capitals and cities, from the whole world to Spain’s provinces.' },
-    from: '#064e3b',
-    to: '#0f766e',
+    accentBar: 'bg-emerald-500',
+    eyebrowColor: 'text-emerald-300',
+    hoverBorder: 'hover:border-emerald-400/50',
   },
   {
     id: 'globe',
     mascot: 'pinguino',
-    title: { es: 'Globo terráqueo', en: 'Globe' },
-    blurb: { es: 'Gira el planeta a tu aire y toca cualquier país para ver su ficha.', en: 'Spin the planet freely and tap any country to see its card.' },
-    from: '#1e3a8a',
-    to: '#0369a1',
+    eyebrow: { es: 'Exploración libre', en: 'Free exploration' },
+    title: { es: 'Atlas 3D', en: '3D Atlas' },
+    blurb: { es: 'Gira el globo a tu ritmo y toca cualquier territorio para consultar su ficha.', en: 'Spin the globe at your own pace and tap any territory to read its facts.' },
+    accentBar: 'bg-sky-500',
+    eyebrowColor: 'text-sky-300',
+    hoverBorder: 'hover:border-sky-400/50',
   },
 ];
 
 const UI: Record<string, Text> = {
-  hello: { es: '¿Qué te apetece hoy?', en: 'What do you feel like today?' },
+  hello: { es: 'Elige por dónde empezar', en: 'Choose where to begin' },
+  subtitle: {
+    es: 'Un atlas interactivo para recorrer el mundo y su historia.',
+    en: 'An interactive atlas to explore the world and its history.',
+  },
   app: { es: 'Geografía e Historia', en: 'Geography & History' },
-  lessons: { es: 'clases vistas', en: 'lessons watched' },
-  quizzes: { es: 'tests jugados', en: 'quizzes played' },
+  lessons: { es: 'clases completadas', en: 'lessons completed' },
+  quizzes: { es: 'partidas jugadas', en: 'sessions played' },
 };
 
-/** Pantalla de inicio: tres caminos grandes, cada uno con su mascota. */
+/** Pantalla de inicio: tres rutas principales con sus mascotas. */
 export const HomeMenu: React.FC<{ onPick: (s: Exclude<Screen, 'menu'>) => void }> = ({ onPick }) => {
   const lang = useLang();
   const [chosen, setChosen] = useState<Screen | null>(null);
@@ -65,49 +77,75 @@ export const HomeMenu: React.FC<{ onPick: (s: Exclude<Screen, 'menu'>) => void }
   const pick = (id: Option['id']) => {
     if (chosen) return;
     setChosen(id);
-    // Un instante para ver a la mascota celebrar antes de entrar.
-    setTimeout(() => onPick(id), 450);
+    setTimeout(() => onPick(id), 180);
   };
 
   return (
     <div className="home-menu absolute inset-0 z-[80] flex flex-col overflow-y-auto">
-      <div className="home-stars pointer-events-none absolute inset-0" aria-hidden />
-      <div className="home-planet pointer-events-none absolute" aria-hidden />
+      <div className="home-stars pointer-events-none absolute inset-0" aria-hidden="true" />
+      <div className="home-planet pointer-events-none absolute" aria-hidden="true" />
 
-      <header className="relative flex items-center justify-between px-5" style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 18px)' }}>
-        <p className="text-[11px] font-black uppercase tracking-[0.3em] text-sky-300/90">{tr(UI.app, lang)}</p>
-        <button
-          onClick={() => setLang(lang === 'es' ? 'en' : 'es')}
-          className="rounded-full border border-white/15 bg-slate-950/60 px-3 py-1 text-[11px] font-black text-slate-100 backdrop-blur-md"
-          aria-label={lang === 'es' ? 'Cambiar a inglés' : 'Switch to Spanish'}
+      <div className="relative mx-auto flex w-full max-w-2xl flex-1 flex-col">
+        <header
+          className="flex items-center justify-between px-5"
+          style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 20px)' }}
         >
-          {lang === 'es' ? 'ES → EN' : 'EN → ES'}
-        </button>
-      </header>
-
-      <h1 className="home-rise relative mt-6 px-5 text-[32px] font-black leading-tight text-white">{tr(UI.hello, lang)}</h1>
-
-      <div className="relative mt-6 flex flex-1 flex-col gap-4 px-4" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 20px)' }}>
-        {OPTIONS.map((o, i) => (
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-slate-300">
+            {tr(UI.app, lang)}
+          </p>
           <button
-            key={o.id}
-            onClick={() => pick(o.id)}
-            className={`home-card relative flex min-h-[150px] items-center overflow-hidden rounded-[28px] border border-white/10 p-5 pr-2 text-left shadow-[0_18px_40px_rgba(0,0,0,0.45)] transition-transform active:scale-[0.97] ${chosen === o.id ? 'scale-[1.03]' : ''}`}
-            style={{ background: `linear-gradient(135deg, ${o.from}, ${o.to})`, animationDelay: `${0.15 + i * 0.12}s` }}
+            onClick={() => setLang(lang === 'es' ? 'en' : 'es')}
+            className="rounded-full border border-white/15 bg-surface-raised/90 px-3 py-1.5 text-xs font-semibold text-slate-100 transition hover:border-white/30 hover:bg-surface-subtle"
+            aria-label={lang === 'es' ? 'Cambiar a inglés' : 'Switch to Spanish'}
           >
-            <span className="home-shine pointer-events-none absolute inset-0" aria-hidden />
-            <div className="relative min-w-0 flex-1">
-              <h2 className="text-2xl font-black text-white">{tr(o.title, lang)}</h2>
-              <p className="mt-1 text-[13px] leading-snug text-white/85">{tr(o.blurb, lang)}</p>
-              {extra(o.id) && (
-                <span className="mt-2 inline-block rounded-full bg-black/25 px-2.5 py-0.5 text-[11px] font-bold text-white/90">{extra(o.id)}</span>
-              )}
-            </div>
-            <div className="relative -my-4 shrink-0">
-              <Mascot species={o.mascot} state={chosen === o.id ? 'cheer' : 'idle'} size={118} flip />
-            </div>
+            {lang === 'es' ? 'ES' : 'EN'}
           </button>
-        ))}
+        </header>
+
+        <div className="home-rise mt-7 px-5">
+          <h1 className="font-serif text-3xl font-bold leading-tight text-white sm:text-4xl">
+            {tr(UI.hello, lang)}
+          </h1>
+          <p className="mt-2 text-sm text-slate-300">{tr(UI.subtitle, lang)}</p>
+        </div>
+
+        <nav
+          aria-label={lang === 'es' ? 'Secciones principales' : 'Main sections'}
+          className="mt-6 flex flex-1 flex-col gap-3.5 px-5"
+          style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 24px)' }}
+        >
+          {OPTIONS.map((o, i) => (
+            <button
+              key={o.id}
+              onClick={() => pick(o.id)}
+              className={`home-card group relative flex min-h-[136px] items-center overflow-hidden rounded-2xl border border-white/12 bg-surface-raised/90 p-5 pr-3 text-left shadow-lg transition hover:bg-surface-subtle/90 ${o.hoverBorder} ${chosen === o.id ? 'border-white/35 bg-surface-subtle' : ''}`}
+              style={{ animationDelay: `${0.08 + i * 0.08}s` }}
+            >
+              <span className={`absolute inset-y-0 left-0 w-1.5 ${o.accentBar}`} aria-hidden="true" />
+              <div className="min-w-0 flex-1 pl-2">
+                <p className={`text-xs font-semibold uppercase tracking-wider ${o.eyebrowColor}`}>
+                  {tr(o.eyebrow, lang)}
+                </p>
+                <h2 className="mt-1 font-serif text-2xl font-bold text-white">{tr(o.title, lang)}</h2>
+                <p className="mt-1 text-sm leading-snug text-slate-300">{tr(o.blurb, lang)}</p>
+                <div className="mt-3 flex items-center gap-3">
+                  {extra(o.id) && (
+                    <span className="inline-block rounded-full border border-white/10 bg-surface-base/80 px-2.5 py-0.5 text-xs font-medium text-slate-200 tabular-nums">
+                      {extra(o.id)}
+                    </span>
+                  )}
+                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-white">
+                    {lang === 'es' ? 'Entrar' : 'Open'}
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </span>
+                </div>
+              </div>
+              <div className="-my-3 shrink-0">
+                <Mascot species={o.mascot} state={chosen === o.id ? 'cheer' : 'idle'} size={108} flip />
+              </div>
+            </button>
+          ))}
+        </nav>
       </div>
     </div>
   );

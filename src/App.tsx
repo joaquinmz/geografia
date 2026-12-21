@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Check, X } from 'lucide-react';
 import { GlobePinItem, GlobeView } from './components/GlobeView';
 import { QuizCatalog } from './components/QuizCatalog';
 import { QuizHUD } from './components/QuizHUD';
@@ -424,7 +425,7 @@ export function App({ launch }: AppProps = {}) {
         ]);
 
         playCorrectSound(soundEnabled);
-        showToast(`✓ ${currentTargetInfo.title}`, 'ok');
+        showToast(currentTargetInfo.title, 'ok');
 
         const nextIdx = currentIndex + 1;
         if (nextIdx >= queueIds.length) {
@@ -462,7 +463,7 @@ export function App({ launch }: AppProps = {}) {
           }
         }
 
-        showToast(L(`✗ Eso es ${clickedLabel}`, `✗ That's ${clickedLabel}`), 'wrong');
+        showToast(L(`Eso es ${clickedLabel}`, `That's ${clickedLabel}`), 'wrong');
 
         if (nextAttempts >= 3) {
           setRevealedTargetCoords(currentTargetInfo.coords);
@@ -697,15 +698,19 @@ export function App({ launch }: AppProps = {}) {
       {toast && (
         <div
           key={toast.id}
-          className={`feedback-pill pointer-events-none fixed left-1/2 top-48 z-30 rounded-full px-4 py-1.5 text-xs font-bold shadow-xl backdrop-blur-md border ${
+          role="status"
+          aria-live="polite"
+          className={`feedback-pill pointer-events-none fixed left-1/2 top-48 z-30 flex items-center gap-1.5 rounded-full border px-4 py-1.5 text-xs font-semibold shadow-xl backdrop-blur-md ${
             toast.kind === 'ok'
-              ? 'border-emerald-400/50 bg-emerald-950/90 text-emerald-200'
+              ? 'border-emerald-400/50 bg-emerald-950/95 text-emerald-200'
               : toast.kind === 'wrong'
-              ? 'border-rose-400/50 bg-rose-950/90 text-rose-200'
-              : 'border-sky-400/50 bg-slate-900/90 text-sky-200'
+              ? 'border-rose-400/50 bg-rose-950/95 text-rose-200'
+              : 'border-sky-400/50 bg-surface-raised/95 text-sky-200'
           }`}
         >
-          {toast.text}
+          {toast.kind === 'ok' && <Check className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />}
+          {toast.kind === 'wrong' && <X className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />}
+          <span>{toast.text}</span>
         </div>
       )}
 

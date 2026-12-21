@@ -1,19 +1,20 @@
 import React from 'react';
 import {
   ArrowLeft,
-  Cloud,
   Compass,
   Download,
   Eye,
   EyeOff,
   HelpCircle,
   RotateCcw,
+  Trophy,
   Volume2,
   VolumeX,
 } from 'lucide-react';
-import { formatDuration, iso2ToFlag } from '../lib/geoUtils';
+import { formatDuration } from '../lib/geoUtils';
 import { QuizMode, RegionScope } from '../types/geo';
 import { L } from '../lib/i18n';
+import { FlagIcon } from './FlagIcon';
 
 interface QuizHUDProps {
   regionName: string;
@@ -93,41 +94,41 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
   return (
     <header className="safe-top-hud pointer-events-none fixed inset-x-0 top-0 z-30 flex flex-col items-center gap-2 px-3 pb-3 sm:px-4">
       {/* Barra superior */}
-      <div className="pointer-events-auto flex w-full max-w-4xl items-center justify-between gap-2 rounded-2xl border border-white/15 bg-slate-950/85 px-2.5 py-2 shadow-xl backdrop-blur-md sm:px-3">
+      <div className="pointer-events-auto flex w-full max-w-4xl items-center justify-between gap-2 rounded-2xl border border-white/15 bg-surface-base/90 px-2.5 py-2 shadow-xl backdrop-blur-md sm:px-3">
         <div className="flex min-w-0 items-center gap-2">
-          {/* Botón claro para salir del mapa y volver al menú */}
+          {/* Botón claro para abrir el catálogo de regiones */}
           <button
             onClick={onOpenCatalog}
-            aria-label={L('Salir al menú de quizzes', 'Back to the quiz menu')}
-            className="flex min-h-[38px] shrink-0 items-center gap-1.5 rounded-xl border border-rose-400/45 bg-rose-500/25 px-3.5 py-2 text-xs font-bold text-rose-100 transition hover:bg-rose-500/35 active:scale-95"
+            aria-label={L('Volver al catálogo de geografía', 'Back to geography catalogue')}
+            className="flex min-h-[36px] shrink-0 items-center gap-1.5 rounded-xl border border-white/15 bg-surface-raised px-3 py-1.5 text-xs font-semibold text-slate-100 transition hover:border-white/30 hover:bg-surface-subtle"
           >
-            <ArrowLeft className="h-4 w-4 text-rose-300" />
-            <span>{L('Salir', 'Exit')}</span>
+            <ArrowLeft className="h-4 w-4 text-slate-300" aria-hidden="true" />
+            <span>{L('Catálogo', 'Catalogue')}</span>
           </button>
 
           <button
             onClick={onOpenCatalog}
-            className="hidden min-w-0 items-center gap-1.5 rounded-xl border border-sky-400/30 bg-sky-500/15 px-2.5 py-1.5 text-xs font-semibold text-sky-200 transition hover:bg-sky-500/25 sm:flex"
+            className="hidden min-w-0 items-center gap-1.5 rounded-xl border border-sky-400/25 bg-sky-500/10 px-2.5 py-1.5 text-xs font-semibold text-sky-200 transition hover:bg-sky-500/20 sm:flex"
           >
             <span className="max-w-[160px] truncate">{regionName}</span>
-            <span className="rounded-md bg-white/10 px-1.5 py-0.5 text-[10px] font-bold text-slate-200">
+            <span className="rounded-md bg-white/10 px-1.5 py-0.5 text-xs font-medium text-slate-200">
               {modeBadgeLabel}
             </span>
           </button>
 
           {mode === 'explore' && (
-            <span className="truncate text-xs font-bold text-sky-200 sm:hidden">
+            <span className="truncate text-xs font-semibold text-sky-200 sm:hidden">
               {regionName}
             </span>
           )}
         </div>
 
-        {/* Estadísticas en vivo (solo en modo quiz) */}
+        {/* Estadísticas en vivo (solo en modo reto) */}
         {mode !== 'explore' ? (
-          <div className="flex items-center gap-2.5 text-xs font-semibold sm:gap-4">
+          <div className="flex items-center gap-2.5 text-xs font-semibold tabular-nums sm:gap-4">
             <div className="flex items-center gap-1 text-slate-200">
-              <span className="text-sky-400">{completedCount}</span>
-              <span className="text-slate-500">/</span>
+              <span className="text-sky-300">{completedCount}</span>
+              <span className="text-slate-400">/</span>
               <span>{totalCount}</span>
             </div>
             <div className="hidden items-center gap-1 text-emerald-300 sm:flex">
@@ -136,9 +137,9 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
             <div className="font-mono text-amber-200">{formatDuration(elapsedMs)}</div>
           </div>
         ) : (
-          <div className="hidden items-center gap-1.5 text-xs font-medium text-sky-200/80 md:flex">
-            <Compass className="h-3.5 w-3.5 text-sky-400" />
-            <span>{L('Toca cualquier territorio del globo para ver sus datos', 'Tap any territory on the globe to see its facts')}</span>
+          <div className="hidden items-center gap-1.5 text-xs font-medium text-slate-300 md:flex">
+            <Compass className="h-3.5 w-3.5 text-sky-400" aria-hidden="true" />
+            <span>{L('Toca cualquier territorio del globo para ver su ficha', 'Tap any territory on the globe to see its facts')}</span>
           </div>
         )}
 
@@ -147,10 +148,11 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
           {canInstallApp && onInstallApp && (
             <button
               onClick={onInstallApp}
-              title={L('Instalar app en el móvil', 'Install the app on your phone')}
-              className="flex h-8 items-center gap-1 rounded-xl border border-emerald-400/40 bg-emerald-500/20 px-2.5 text-[11px] font-bold text-emerald-200 transition hover:bg-emerald-500/30 active:scale-95"
+              aria-label={L('Instalar aplicación', 'Install app')}
+              title={L('Instalar aplicación', 'Install app')}
+              className="flex h-8 items-center gap-1 rounded-lg border border-emerald-400/35 bg-emerald-500/15 px-2.5 text-xs font-semibold text-emerald-200 transition hover:bg-emerald-500/25"
             >
-              <Download className="h-3.5 w-3.5" />
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
               <span className="hidden sm:inline">{L('Instalar', 'Install')}</span>
             </button>
           )}
@@ -158,15 +160,17 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
             <>
               <button
                 onClick={onToggleHintInfo}
+                aria-label={showHintInfo ? L('Ocultar pistas', 'Hide hints') : L('Mostrar pistas', 'Show hints')}
                 title={showHintInfo ? L('Ocultar pistas (bandera/país)', 'Hide hints (flag/country)') : L('Mostrar pistas (bandera/país)', 'Show hints (flag/country)')}
-                className="flex h-8 w-8 items-center justify-center rounded-xl bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
+                className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
               >
                 {showHintInfo ? <Eye className="h-4 w-4" /> : <EyeOff className="h-4 w-4" />}
               </button>
               <button
                 onClick={onRestart}
-                title={L('Reiniciar quiz', 'Restart quiz')}
-                className="flex h-8 w-8 items-center justify-center rounded-xl bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
+                aria-label={L('Reiniciar partida', 'Restart session')}
+                title={L('Reiniciar partida', 'Restart session')}
+                className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
               >
                 <RotateCcw className="h-4 w-4" />
               </button>
@@ -174,44 +178,42 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
           )}
           <button
             onClick={onToggleSound}
+            aria-label={soundEnabled ? L('Silenciar sonidos', 'Mute sounds') : L('Activar sonidos', 'Turn on sounds')}
             title={soundEnabled ? L('Silenciar sonidos', 'Mute sounds') : L('Activar sonidos', 'Turn on sounds')}
-            className="flex h-8 w-8 items-center justify-center rounded-xl bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
+            className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/5 text-slate-300 transition hover:bg-white/15 hover:text-white"
           >
             {soundEnabled ? <Volume2 className="h-4 w-4" /> : <VolumeX className="h-4 w-4" />}
           </button>
           <button
             onClick={onOpenCloud}
-            title={L('Guardado local y conexión Supabase', 'Local save and Supabase connection')}
-            className={`flex h-8 w-8 items-center justify-center rounded-xl transition ${
+            aria-label={L('Ver tu progreso y récords', 'View progress and records')}
+            title={L('Tu progreso y récords', 'Your progress and records')}
+            className={`flex h-8 w-8 items-center justify-center rounded-lg transition ${
               isSupabaseConnected
-                ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-400/30'
+                ? 'border border-emerald-400/30 bg-emerald-500/15 text-emerald-300'
                 : 'bg-white/5 text-slate-300 hover:bg-white/15 hover:text-white'
             }`}
           >
-            <Cloud className="h-4 w-4" />
+            <Trophy className="h-4 w-4" />
           </button>
         </div>
       </div>
 
-      {/* Tarjeta de pregunta activa (estilo Seterra flotante sobre el globo) */}
+      {/* Tarjeta de pregunta activa flotante sobre el globo */}
       {mode !== 'explore' && targetTitle && (
-        <div className="pointer-events-auto relative flex w-full max-w-md flex-col overflow-hidden rounded-2xl border border-sky-400/35 bg-slate-950/88 px-4 py-2.5 shadow-2xl backdrop-blur-md">
+        <div className="pointer-events-auto relative flex w-full max-w-md flex-col overflow-hidden rounded-2xl border border-sky-400/30 bg-surface-base/92 px-4 py-2.5 shadow-xl backdrop-blur-md">
           <div className="flex items-center justify-between gap-3">
-            <div className="flex min-w-0 items-center gap-2.5">
-              {showHintInfo && targetIso2 && (
-                <span className="text-2xl leading-none select-none" aria-hidden="true">
-                  {iso2ToFlag(targetIso2)}
-                </span>
-              )}
+            <div className="flex min-w-0 items-center gap-3">
+              {showHintInfo && targetIso2 && <FlagIcon iso2={targetIso2} size="md" />}
               <div className="min-w-0">
-                <div className="truncate text-[10px] font-bold uppercase tracking-wider text-sky-400">
+                <div className="truncate text-xs font-semibold text-sky-300">
                   {promptVerb} · {regionName}
                 </div>
-                <div className="truncate text-base font-extrabold text-white sm:text-lg">
+                <div className="truncate text-base font-bold text-white sm:text-lg">
                   {targetTitle}
                 </div>
                 {showHintInfo && targetSubtitle && (
-                  <div className="truncate text-[11px] font-medium text-slate-400">
+                  <div className="truncate text-xs text-slate-400">
                     {targetSubtitle}
                   </div>
                 )}
@@ -219,20 +221,25 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
             </div>
 
             <div className="flex shrink-0 items-center gap-2">
-              <div className="flex items-center gap-1" title={L('Intentos fallidos en este objetivo', 'Failed attempts on this target')}>
+              <div
+                className="flex items-center gap-1"
+                aria-label={L(`${attemptsOnCurrent} de 3 intentos fallidos`, `${attemptsOnCurrent} of 3 failed attempts`)}
+                title={L('Intentos fallidos en este objetivo', 'Failed attempts on this target')}
+              >
                 {[0, 1, 2].map((idx) => (
                   <span
                     key={idx}
                     className={`h-2 w-2 rounded-full transition ${
-                      idx < attemptsOnCurrent ? 'bg-red-500' : 'bg-white/20'
+                      idx < attemptsOnCurrent ? 'bg-rose-500' : 'bg-white/20'
                     }`}
                   />
                 ))}
               </div>
               <button
                 onClick={onRevealHint}
+                aria-label={L('Mostrar ubicación en el mapa', 'Show location on map')}
                 title={L('Mostrar ubicación (pista)', 'Show location (hint)')}
-                className="flex h-8 w-8 items-center justify-center rounded-xl border border-amber-400/30 bg-amber-500/15 text-amber-300 transition hover:bg-amber-500/25 active:scale-95"
+                className="flex h-8 w-8 items-center justify-center rounded-lg border border-amber-400/35 bg-amber-500/15 text-amber-300 transition hover:bg-amber-500/25"
               >
                 <HelpCircle className="h-4 w-4" />
               </button>
@@ -241,7 +248,7 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
 
           <div className="mt-2 h-1 w-full overflow-hidden rounded-full bg-white/10">
             <div
-              className="h-full rounded-full bg-gradient-to-r from-sky-400 to-emerald-400 transition-all duration-300"
+              className="h-full rounded-full bg-sky-400 transition-all duration-300"
               style={{ width: `${progressPct}%` }}
             />
           </div>

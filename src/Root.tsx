@@ -1,15 +1,33 @@
 import React, { Suspense, lazy, useState } from 'react';
+import { Loader2 } from 'lucide-react';
 import App from './App';
 import { HomeMenu, type Screen } from './components/HomeMenu';
 import { SectionSwitch } from './components/SectionSwitch';
+import { useLang } from './lib/i18n';
 
 // Historia se descarga solo la primera vez que se abre, para no pesar en Geografía.
 const HistoryMap = lazy(() => import('./components/history/HistoryMap'));
 
+function HistoryLoadingFallback() {
+  const lang = useLang();
+  return (
+    <div
+      role="status"
+      aria-live="polite"
+      className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-surface-base text-slate-200"
+    >
+      <Loader2 className="h-7 w-7 animate-spin text-amber-400" aria-hidden="true" />
+      <p className="text-sm font-medium text-slate-300">
+        {lang === 'es' ? 'Cargando atlas de Historia…' : 'Loading History atlas…'}
+      </p>
+    </div>
+  );
+}
+
 export function Root() {
-  // Al entrar, el menú con los tres caminos: Historia, tests de geografía y globo libre.
+  // Al entrar, el menú con los tres caminos: Historia, retos de geografía y globo libre.
   const [screen, setScreen] = useState<Screen>('menu');
-  // Cada vez que se entra en tests o en el globo, la parte de geografía arranca en ese modo.
+  // Cada vez que se entra en retos o en el globo, la parte de geografía arranca en ese modo.
   const [launch, setLaunch] = useState<{ kind: 'quiz' | 'globe'; seq: number } | null>(null);
   const geo = screen === 'quiz' || screen === 'globe';
 
@@ -25,7 +43,7 @@ export function Root() {
         <App launch={launch} />
       </div>
       {screen === 'history' && (
-        <Suspense fallback={null}>
+        <Suspense fallback={<HistoryLoadingFallback />}>
           <HistoryMap />
         </Suspense>
       )}

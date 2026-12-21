@@ -4,10 +4,15 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
+        sans: ['"IBM Plex Sans"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
+        serif: ['Fraunces', 'Georgia', 'Cambria', '"Times New Roman"', 'serif'],
       },
-      boxShadow: {
-        glow: '0 0 28px -6px rgba(56, 189, 248, 0.35)',
+      colors: {
+        surface: {
+          base: '#07111f',
+          raised: '#0d1b2e',
+          subtle: '#12243d',
+        },
       },
     },
   },

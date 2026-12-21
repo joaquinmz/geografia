@@ -2,6 +2,23 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  :root {
+    --font-sans: 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-serif: 'Fraunces', Georgia, serif;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 2px;
+  }
+}
+
 html,
 body,
 #root {
@@ -10,7 +27,8 @@ body,
   margin: 0;
   padding: 0;
   overflow: hidden;
-  background: radial-gradient(circle at 50% 35%, #0c2240 0%, #061020 55%, #030711 100%);
+  background-color: #07111f;
+  font-family: var(--font-sans);
 }
 
 /* Fondo espacial sutil detrás del globo 3D */
@@ -119,8 +137,8 @@ body,
 .story-kenburns-0 { animation: story-kenburns-0 9s ease-in-out both; }
 .story-kenburns-1 { animation: story-kenburns-1 9s ease-in-out both; }
 .story-near-marker {
-  padding: 4px 10px; border-radius: 999px; background: rgba(2, 6, 23, 0.85); color: #fff;
-  font: 600 12px system-ui, sans-serif; border: 1.5px solid #fbbf24; box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.7);
+  padding: 4px 10px; border-radius: 999px; background: rgba(7, 17, 31, 0.9); color: #fff;
+  font: 600 12px var(--font-sans); border: 1.5px solid #fbbf24; box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.7);
   animation: story-pulse 1.6s infinite; white-space: nowrap; max-width: 180px; overflow: hidden; text-overflow: ellipsis;
 }
 @keyframes story-pulse { 70% { box-shadow: 0 0 0 12px rgba(251, 191, 36, 0); } 100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0); } }
@@ -132,7 +150,7 @@ body,
 body.lesson-open .app-top-switch { display: none; }
 .lesson-marker { display: flex; align-items: center; gap: 6px; animation: story-fade-up 0.6s ease-out both; pointer-events: none; }
 .lesson-marker-dot { width: 14px; height: 14px; border-radius: 9999px; background: #fbbf24; border: 2px solid #0f172a; animation: story-pulse 1.6s infinite; box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.7); flex-shrink: 0; }
-.lesson-marker-label { background: rgba(2, 6, 23, 0.85); color: #f8fafc; font: 700 11px/1.2 system-ui, sans-serif; padding: 3px 7px; border-radius: 9999px; border: 1px solid rgba(255, 255, 255, 0.15); white-space: nowrap; }
+.lesson-marker-label { background: rgba(7, 17, 31, 0.9); color: #f8fafc; font: 600 12px/1.2 var(--font-sans); padding: 3px 8px; border-radius: 9999px; border: 1px solid rgba(255, 255, 255, 0.15); white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) { .lesson-marker, .lesson-marker-dot { animation: none; } }
 .lesson-vignette { background: radial-gradient(ellipse at center, transparent 55%, rgba(2, 6, 23, 0.55) 100%); }
 .lesson-rider { font-size: 26px; line-height: 1; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.7)); transition: opacity 0.3s; pointer-events: none; }
@@ -169,8 +187,8 @@ body.lesson-open .app-top-switch { display: none; }
 .photo-pin-wrap { background: none; border: 0; padding: 0; cursor: pointer; }
 .photo-pin { display: flex; flex-direction: column; align-items: center; gap: 2px; background: none; border: 0; padding: 0; cursor: pointer; animation: photo-pin-pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
 .photo-pin img, .photo-pin-fallback { width: 44px; height: 44px; border-radius: 9999px; object-fit: cover; border: 3px solid var(--pin-color); box-shadow: 0 0 0 2px #fff, 0 6px 16px rgba(0, 0, 0, 0.55); background: #0f172a; }
-.photo-pin-fallback { display: flex; align-items: center; justify-content: center; color: #fff; font: 900 18px system-ui, sans-serif; background: var(--pin-color); }
-.photo-pin-label { max-width: 96px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: rgba(2, 6, 23, 0.82); color: #f8fafc; font: 700 10px/1.25 system-ui, sans-serif; padding: 2px 6px; border-radius: 9999px; border: 1px solid rgba(255, 255, 255, 0.15); }
+.photo-pin-fallback { display: flex; align-items: center; justify-content: center; color: #fff; font: 700 18px var(--font-sans); background: var(--pin-color); }
+.photo-pin-label { max-width: 112px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: rgba(7, 17, 31, 0.88); color: #f8fafc; font: 600 11px/1.25 var(--font-sans); padding: 2px 7px; border-radius: 9999px; border: 1px solid rgba(255, 255, 255, 0.15); }
 .photo-pin:active img { transform: scale(0.94); }
 @keyframes photo-pin-pop { from { opacity: 0; transform: translateY(8px) scale(0.6); } to { opacity: 1; transform: none; } }
 .photo-pin-top img { animation: photo-pin-glow 3s ease-in-out var(--glow-delay, 0s) infinite; }
@@ -205,33 +223,28 @@ body.lesson-open .app-top-switch { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .lesson-polaroid, .lesson-confetti { display: none; } .lesson-star { animation: none; } }
 
-/* Menú de inicio */
-.home-menu { background: radial-gradient(ellipse at 50% -10%, #1e3a8a 0%, #0b1226 45%, #020617 100%); }
+/* Menú de inicio — atmósfera de atlas nocturno sobrio */
+.home-menu { background: radial-gradient(ellipse at 50% -15%, #122847 0%, #091527 48%, #07111f 100%); }
 .home-stars {
   background-image:
-    radial-gradient(1.5px 1.5px at 12% 18%, #fff8, transparent), radial-gradient(1px 1px at 78% 12%, #fff9, transparent),
-    radial-gradient(1px 1px at 33% 64%, #fff6, transparent), radial-gradient(1.5px 1.5px at 88% 46%, #fffa, transparent),
-    radial-gradient(1px 1px at 56% 30%, #fff7, transparent), radial-gradient(1px 1px at 22% 86%, #fff6, transparent),
-    radial-gradient(1.5px 1.5px at 66% 78%, #fff8, transparent), radial-gradient(1px 1px at 6% 52%, #fff7, transparent),
-    radial-gradient(1px 1px at 94% 90%, #fff6, transparent), radial-gradient(1px 1px at 44% 8%, #fff8, transparent);
-  animation: home-twinkle 5s ease-in-out infinite alternate;
+    radial-gradient(1.2px 1.2px at 12% 18%, rgba(241, 245, 249, 0.4), transparent),
+    radial-gradient(1px 1px at 78% 12%, rgba(241, 245, 249, 0.45), transparent),
+    radial-gradient(1px 1px at 33% 64%, rgba(241, 245, 249, 0.3), transparent),
+    radial-gradient(1.2px 1.2px at 88% 46%, rgba(241, 245, 249, 0.35), transparent),
+    radial-gradient(1px 1px at 56% 30%, rgba(241, 245, 249, 0.3), transparent),
+    radial-gradient(1px 1px at 22% 86%, rgba(241, 245, 249, 0.25), transparent);
 }
-@keyframes home-twinkle { from { opacity: 0.55; } to { opacity: 1; } }
-/* Planeta que asoma por abajo, con su atmósfera. */
+/* Horizonte cartográfico discreto */
 .home-planet {
-  left: 50%; bottom: -70vw; width: 130vw; height: 130vw; max-width: 900px; max-height: 900px; transform: translateX(-50%);
+  left: 50%; bottom: -74vw; width: 130vw; height: 130vw; max-width: 920px; max-height: 920px; transform: translateX(-50%);
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 8%, rgba(125, 211, 252, 0.45), transparent 30%), radial-gradient(circle at 50% 50%, #0c4a6e, #082f49 70%);
-  box-shadow: 0 0 90px 14px rgba(56, 189, 248, 0.28), inset 0 30px 60px rgba(186, 230, 253, 0.15);
-  animation: home-glow 6s ease-in-out infinite alternate;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: radial-gradient(circle at 50% 10%, rgba(56, 189, 248, 0.16), transparent 36%), radial-gradient(circle at 50% 50%, #0d223d, #071324 72%);
 }
-@keyframes home-glow { from { box-shadow: 0 0 70px 8px rgba(56, 189, 248, 0.2), inset 0 30px 60px rgba(186, 230, 253, 0.12); } to { box-shadow: 0 0 110px 18px rgba(56, 189, 248, 0.35), inset 0 30px 60px rgba(186, 230, 253, 0.2); } }
-.home-rise { animation: film-line 0.7s ease-out both; }
-.home-card { animation: home-card 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
-@keyframes home-card { from { opacity: 0; transform: translateY(30px) scale(0.96); } to { opacity: 1; transform: none; } }
-.home-shine { background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.14) 45%, transparent 60%); background-size: 250% 100%; animation: home-shine 6s ease-in-out infinite; }
-@keyframes home-shine { 0%, 60% { background-position: 120% 0; } 100% { background-position: -120% 0; } }
-@media (prefers-reduced-motion: reduce) { .home-stars, .home-planet, .home-card, .home-shine, .home-rise { animation: none; } }
+.home-rise { animation: film-line 0.45s ease-out both; }
+.home-card { animation: home-card 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes home-card { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .home-card, .home-rise { animation: none; } }
 
 /* Modo peli durante toda la clase: bandas negras fijas, subtítulos, capítulos, grano y cortes */
 .film-top::after, .film-bottom::before { content: ""; position: absolute; left: 0; right: 0; height: 28px; pointer-events: none; }

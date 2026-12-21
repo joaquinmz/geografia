@@ -10,7 +10,7 @@ import { PointSheet } from './PointSheet';
 import { StoryPlayer } from './StoryPlayer';
 import { WhereGame } from './WhereGame';
 import { saveProgress } from './quiz';
-import { Gamepad2, GraduationCap, Hourglass, PlayCircle, X } from 'lucide-react';
+import { Gamepad2, GraduationCap, Hourglass, Loader2, PlayCircle, X } from 'lucide-react';
 import { PhotoPins } from './PhotoPins';
 import { TimeTravel, eventWindow } from './TimeTravel';
 import { LessonsMenu } from './lessons/LessonsMenu';
@@ -64,6 +64,7 @@ const HistoryMap: React.FC = () => {
   const graticule = useMemo(() => getGraticuleGeoJSON(), []);
 
   const [points, setPoints] = useState<HistoryPoint[]>([]);
+  const [loadingPoints, setLoadingPoints] = useState(true);
   const [active, setActive] = useState<string[]>(loadActive);
   const [panelOpen, setPanelOpen] = useState(false);
   const [selected, setSelected] = useState<HistoryPoint | null>(null);
@@ -109,7 +110,18 @@ const HistoryMap: React.FC = () => {
   }, [points]);
 
   useEffect(() => {
-    loadIndex().then(setPoints);
+    let cancelled = false;
+    setLoadingPoints(true);
+    loadIndex()
+      .then((list) => {
+        if (!cancelled) setPoints(list);
+      })
+      .finally(() => {
+        if (!cancelled) setLoadingPoints(false);
+      });
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   useEffect(() => {
@@ -324,13 +336,26 @@ const HistoryMap: React.FC = () => {
         counts={counts}
         onToggle={toggleCategory}
       />}
-      {mapReady && points.length === 0 && (
+      {mapReady && loadingPoints && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="pointer-events-none absolute inset-x-0 flex justify-center px-4"
+          style={{ top: 'calc(env(safe-area-inset-top, 0px) + 100px)' }}
+        >
+          <p className="flex items-center gap-2 rounded-full border border-white/15 bg-surface-base/90 px-3.5 py-1.5 text-xs text-slate-200 backdrop-blur-md">
+            <Loader2 className="h-3.5 w-3.5 animate-spin text-amber-400" aria-hidden="true" />
+            {lang === 'es' ? 'Cargando lugares históricos…' : 'Loading historical places…'}
+          </p>
+        </div>
+      )}
+      {mapReady && !loadingPoints && points.length === 0 && (
         <div
           className="pointer-events-none absolute inset-x-0 flex justify-center px-4"
           style={{ top: 'calc(env(safe-area-inset-top, 0px) + 100px)' }}
         >
-          <p className="rounded-full border border-white/10 bg-slate-950/70 px-3 py-1 text-[11px] text-slate-300 backdrop-blur-md">
-            {lang === 'es' ? 'Todavía no hay puntos cargados' : 'No places loaded yet'}
+          <p className="rounded-full border border-white/15 bg-surface-base/90 px-3.5 py-1.5 text-xs text-slate-300 backdrop-blur-md">
+            {lang === 'es' ? 'No se encontraron lugares históricos' : 'No historical places found'}
           </p>
         </div>
       )}

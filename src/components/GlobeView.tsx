@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { Compass, Globe, Map as MapIcon, Plus, Minus } from 'lucide-react';
+import { Compass, Globe, Map as MapIcon, MapPin, Plus, Minus } from 'lucide-react';
 import {
   buildPinGeoJSON,
   EMPTY_GEOJSON,
@@ -761,15 +761,17 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
               if (!map) return;
               map.flyTo({ center: [-15.7, 28.3], zoom: 6.2, duration: 850 });
             }}
-            className="rounded-2xl border border-amber-400/40 bg-slate-900/90 px-3 py-2 text-xs font-bold text-amber-200 shadow-lg backdrop-blur transition hover:bg-slate-800 active:scale-95"
+            className="flex items-center gap-1.5 rounded-xl border border-amber-400/35 bg-surface-raised/90 px-3 py-2 text-xs font-semibold text-amber-200 shadow-lg backdrop-blur-md transition hover:bg-surface-subtle"
           >
-            🏝️ Ir a Canarias
+            <MapPin className="h-3.5 w-3.5 text-amber-300" aria-hidden="true" />
+            {L('Canarias', 'Canary Islands')}
           </button>
           <button
             onClick={handleRecenter}
-            className="rounded-2xl border border-sky-400/30 bg-slate-900/90 px-3 py-2 text-xs font-bold text-sky-200 shadow-lg backdrop-blur transition hover:bg-slate-800 active:scale-95"
+            className="flex items-center gap-1.5 rounded-xl border border-sky-400/30 bg-surface-raised/90 px-3 py-2 text-xs font-semibold text-sky-200 shadow-lg backdrop-blur-md transition hover:bg-surface-subtle"
           >
-            🇪🇸 Península
+            <Compass className="h-3.5 w-3.5 text-sky-300" aria-hidden="true" />
+            {L('Península', 'Mainland')}
           </button>
         </div>
       )}
@@ -822,20 +824,20 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
         </div>
       </div>
 
-      {/* Leyenda rápida de intentos en modo quiz (ocultada en móvil o si está el botón de Canarias en móvil) */}
+      {/* Leyenda rápida de intentos en modo reto */}
       {mode !== 'explore' && regionScope === 'world' && (
-        <div className="pointer-events-none fixed bottom-5 left-3.5 z-20 hidden items-center gap-2.5 rounded-2xl bg-slate-950/75 px-3 py-1.5 text-[11px] font-medium text-slate-300 backdrop-blur border border-white/10 sm:flex">
-          <span className="flex items-center gap-1">
-            <span className="h-2.5 w-2.5 rounded-full bg-green-500" /> 1º intento
+        <div className="pointer-events-none fixed bottom-5 left-3.5 z-20 hidden items-center gap-3 rounded-xl border border-white/10 bg-surface-base/85 px-3 py-1.5 text-xs font-medium text-slate-300 backdrop-blur-md sm:flex">
+          <span className="flex items-center gap-1.5">
+            <span className="h-2.5 w-2.5 rounded-full bg-green-500" /> {L('1º intento', '1st try')}
           </span>
-          <span className="flex items-center gap-1">
-            <span className="h-2.5 w-2.5 rounded-full bg-yellow-400" /> 2º
+          <span className="flex items-center gap-1.5">
+            <span className="h-2.5 w-2.5 rounded-full bg-yellow-400" /> {L('2º', '2nd')}
           </span>
-          <span className="flex items-center gap-1">
-            <span className="h-2.5 w-2.5 rounded-full bg-orange-400" /> 3º
+          <span className="flex items-center gap-1.5">
+            <span className="h-2.5 w-2.5 rounded-full bg-orange-400" /> {L('3º', '3rd')}
           </span>
-          <span className="flex items-center gap-1">
-            <span className="h-2.5 w-2.5 rounded-full bg-red-500" /> Revelado
+          <span className="flex items-center gap-1.5">
+            <span className="h-2.5 w-2.5 rounded-full bg-red-500" /> {L('Revelado', 'Revealed')}
           </span>
         </div>
       )}

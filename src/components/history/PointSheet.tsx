@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { BookOpen, ExternalLink, Film, Play, X } from 'lucide-react';
 import { PointQuiz } from './PointQuiz';
 import { CATEGORY_META } from './icons';
@@ -17,17 +17,39 @@ export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose, 
   const meta = CATEGORY_META[point.c];
   const lang = useLang();
   const es = lang === 'es';
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [onClose]);
+
   return (
     <div
-      className="absolute inset-x-0 bottom-0 z-30 max-h-[70%] overflow-y-auto rounded-t-3xl border-t border-white/10 bg-slate-950/95 text-slate-100 shadow-2xl backdrop-blur-md md:inset-x-auto md:bottom-4 md:left-4 md:w-96 md:rounded-3xl md:border"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="point-sheet-title"
+      className="absolute inset-x-0 bottom-0 z-30 max-h-[72%] overflow-y-auto rounded-t-2xl border-t border-white/15 bg-surface-raised/95 text-slate-100 shadow-2xl backdrop-blur-md md:inset-x-auto md:bottom-4 md:left-4 md:w-96 md:rounded-2xl md:border"
       style={{ paddingBottom: 'env(safe-area-inset-bottom, 0px)' }}
     >
       {detail?.photo && (
         <figure className="relative">
-          <img src={detail.photo.thumb} alt={detail.name} loading="lazy" className="h-48 w-full object-cover md:rounded-t-3xl" />
-          <figcaption className="absolute inset-x-0 bottom-0 bg-black/55 px-3 py-1 text-[10px] text-slate-200">
+          <img
+            src={detail.photo.thumb}
+            alt={detail.name}
+            loading="lazy"
+            className="h-48 w-full object-cover md:rounded-t-2xl"
+          />
+          <figcaption className="absolute inset-x-0 bottom-0 bg-slate-950/75 px-3 py-1 text-xs text-slate-200">
             {es ? 'Foto' : 'Photo'}: {detail.photo.author} ·{' '}
-            <a href={detail.photo.licenseUrl ?? detail.photo.pageUrl} target="_blank" rel="noreferrer" className="underline">
+            <a
+              href={detail.photo.licenseUrl ?? detail.photo.pageUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="underline"
+            >
               {detail.photo.license}
             </a>{' '}
             ·{' '}
@@ -40,31 +62,44 @@ export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose, 
       <button
         onClick={onClose}
         aria-label={es ? 'Cerrar ficha' : 'Close'}
-        className="absolute right-3 top-3 rounded-full bg-black/60 p-1.5 text-white"
+        className="absolute right-3 top-3 rounded-full bg-slate-950/80 p-1.5 text-white transition hover:bg-slate-900"
       >
         <X size={16} />
       </button>
       <div className="space-y-3 p-4">
         <div>
           <span
-            className="inline-block rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white"
+            className="inline-block rounded-full px-2.5 py-0.5 text-xs font-semibold text-white"
             style={{ background: meta?.color }}
           >
             {es ? meta?.label : meta?.labelEn}
           </span>
-          <h2 className="mt-1.5 text-lg font-bold leading-tight">{detail?.name ?? point.n}</h2>
-          {detail?.date && <p className="text-xs text-slate-400">{detail.date}</p>}
+          <h2 id="point-sheet-title" className="mt-1.5 font-serif text-xl font-bold leading-tight">
+            {detail?.name ?? point.n}
+          </h2>
+          {detail?.date && <p className="mt-0.5 text-xs text-slate-400 tabular-nums">{detail.date}</p>}
         </div>
-        {detail === undefined && <p className="text-sm text-slate-400">{es ? 'Cargando…' : 'Loading…'}</p>}
-        {detail === null && <p className="text-sm text-slate-400">{es ? 'No se ha podido cargar la ficha.' : 'Could not load this place.'}</p>}
+        {detail === undefined && (
+          <p className="text-sm text-slate-400">{es ? 'Cargando…' : 'Loading…'}</p>
+        )}
+        {detail === null && (
+          <p className="text-sm text-slate-400">
+            {es ? 'No se ha podido cargar la ficha.' : 'Could not load this place.'}
+          </p>
+        )}
         {detail && (
           <>
             {detail.quote ? (
-              <blockquote className="border-l-2 border-sky-500/60 pl-3 text-sm leading-relaxed text-slate-200">
+              <blockquote className="border-l-2 border-amber-400/60 pl-3 text-sm leading-relaxed text-slate-200">
                 {detail.summary}
-                <footer className="mt-1 text-[10px] text-slate-500">
+                <footer className="mt-1 text-xs text-slate-400">
                   {es ? 'Wikipedia en español' : 'Spanish Wikipedia (text in Spanish)'} ·{' '}
-                  <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noreferrer" className="underline">
+                  <a
+                    href="https://creativecommons.org/licenses/by-sa/4.0/deed.es"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="underline"
+                  >
                     CC BY-SA 4.0
                   </a>
                 </footer>
@@ -74,9 +109,10 @@ export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose, 
             )}
             <button
               onClick={onPlayStory}
-              className="flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-sky-600 to-indigo-600 px-3 py-2.5 text-sm font-bold text-white shadow-lg active:scale-[0.99]"
+              className="flex w-full items-center justify-center gap-2 rounded-xl bg-amber-500 px-3 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-amber-400"
             >
-              <Play size={16} fill="currentColor" /> {es ? 'Ver la historia animada' : 'Watch the animated story'}
+              <Play size={16} fill="currentColor" aria-hidden="true" />{' '}
+              {es ? 'Ver historia animada' : 'Watch animated story'}
             </button>
             <PointQuiz key={point.id} point={point} />
             <div className="flex flex-wrap gap-2">
@@ -84,25 +120,31 @@ export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose, 
                 href={detail.wikipedia}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-1 rounded-full bg-sky-600 px-3 py-1.5 text-xs font-bold text-white"
+                className="flex items-center gap-1 rounded-full border border-white/15 bg-surface-subtle px-3 py-1.5 text-xs font-semibold text-slate-100 transition hover:bg-white/15"
               >
-                <ExternalLink size={13} /> Wikipedia
+                <ExternalLink size={13} aria-hidden="true" /> Wikipedia
               </a>
               {detail.further && (
                 <a
                   href={detail.further.url}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center gap-1 rounded-full border border-white/15 px-3 py-1.5 text-xs text-slate-200"
+                  className="flex items-center gap-1 rounded-full border border-white/15 px-3 py-1.5 text-xs text-slate-200 transition hover:bg-white/10"
                 >
-                  {detail.further.kind !== 'libro' ? <Film size={13} /> : <BookOpen size={13} />}
+                  {detail.further.kind !== 'libro' ? (
+                    <Film size={13} aria-hidden="true" />
+                  ) : (
+                    <BookOpen size={13} aria-hidden="true" />
+                  )}
                   {detail.further.title}
                   {detail.further.author ? `, ${detail.further.author}` : ''}
                 </a>
               )}
             </div>
-            <details className="text-[11px] text-slate-500">
-              <summary className="cursor-pointer">{es ? 'Fuentes' : 'Sources'}</summary>
+            <details className="text-xs text-slate-400">
+              <summary className="cursor-pointer font-medium text-slate-300">
+                {es ? 'Fuentes' : 'Sources'}
+              </summary>
               <ul className="mt-1 space-y-0.5">
                 {detail.sources.map((s) => (
                   <li key={s.url}>
@@ -115,8 +157,12 @@ export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose, 
               </ul>
               <p className="mt-1">
                 {detail.quote
-                  ? es ? 'El texto es el inicio del artículo de Wikipedia, citado tal cual.' : 'The text is the opening of the Spanish Wikipedia article, quoted as is.'
-                  : es ? 'El texto lo ha redactado una IA a partir de estas fuentes y se ha comprobado contra ellas.' : 'The text (in Spanish) was written by an AI from these sources and checked against them.'}
+                  ? es
+                    ? 'El texto es el inicio del artículo de Wikipedia, citado tal cual.'
+                    : 'The text is the opening of the Spanish Wikipedia article, quoted as is.'
+                  : es
+                  ? 'Resumen elaborado a partir de estas fuentes y contrastado con ellas.'
+                  : 'Summary prepared from and checked against these sources.'}
               </p>
             </details>
           </>
