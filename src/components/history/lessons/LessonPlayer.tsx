@@ -6,6 +6,7 @@ import { agoLabel, fmtNum, sentences, yearLabel } from './format';
 import { arrowHeadImage, cumulative, easeInOut, partial, smoothPath } from './arrows';
 import type { Lesson, LessonScene, LngLat } from './types';
 import { lessonPlace } from './curriculum';
+import { Mascot, MASCOTS, type MascotSpecies, type MascotState } from './Mascot';
 
 // Reproductor de una clase: el mapa es la pizarra. En cada escena la cámara vuela, se iluminan
 // países, crecen flechas de movimiento, aparecen lugares y una línea del tiempo viaja a la fecha,
@@ -130,6 +131,15 @@ interface Props {
 
 
 /** ¿El punto está en la cara visible del globo? (a menos de ~85° del centro de la vista). */
+/** Mascota de cada curso (se puede cambiar tocándola; se guarda en el móvil). */
+const COURSE_MASCOT: Record<string, MascotSpecies> = { mundo: 'guacamayo', ciencia: 'pinguino', guerras: 'rinoceronte' };
+const mascotKey = (course: string) => `historia-mascota-${course}`;
+function savedMascot(course: string): MascotSpecies {
+  const v = localStorage.getItem(mascotKey(course));
+  return MASCOTS.some((m) => m.id === v) ? (v as MascotSpecies) : COURSE_MASCOT[course] ?? 'guacamayo';
+}
+const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 function onNearSide(map: maplibregl.Map, [lon, lat]: [number, number]) {
   const c = map.getCenter();
   const r = Math.PI / 180;
@@ -160,6 +170,22 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
   // Con pregunta, la escena espera a que elijas.
   const holding = !!scene.ask && picked == null;
   const place = useMemo(() => lessonPlace(lesson.id), [lesson.id]);
+  const courseId = place?.course.id ?? 'mundo';
+  const [species, setSpecies] = useState<MascotSpecies>(() => savedMascot(courseId));
+  const [mascotName, setMascotName] = useState(false);
+  const calm = useMemo(reducedMotion, []);
+  const nextMascot = () => {
+    const i = MASCOTS.findIndex((m) => m.id === species);
+    const n = MASCOTS[(i + 1) % MASCOTS.length].id;
+    localStorage.setItem(mascotKey(courseId), n);
+    setSpecies(n);
+    setMascotName(true);
+  };
+  useEffect(() => {
+    if (!mascotName) return;
+    const t = setTimeout(() => setMascotName(false), 1600);
+    return () => clearTimeout(t);
+  }, [mascotName, species]);
 
   // ---------- Capas del mapa (se crean al abrir la clase y se borran al cerrarla) ----------
   useEffect(() => {
@@ -479,6 +505,31 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
   const parts = sentences(tr(scene.text, lang));
   const visible = Math.min(parts.length, 1 + Math.floor((elapsed / ms) * parts.length * 1.15));
 
+  // La mascota reacciona a lo que pasa en la escena (no dice nada propio: el texto es el de la clase).
+  const mood: MascotState = ended
+    ? asked > 0 && okCount * 2 < asked ? 'sad' : 'cheer'
+    : picked != null
+      ? picked === scene.ask!.answer ? 'cheer' : 'sad'
+      : scene.ask && visible >= parts.length
+        ? 'think'
+        : scene.stat && elapsed > 600 && elapsed < 3200
+          ? 'surprised'
+          : (scene.arrows?.length || scene.markers?.length) && elapsed < 2400
+            ? 'point'
+            : playing && visible < parts.length
+              ? 'talk'
+              : 'idle';
+  const mascot = (
+    <button onClick={nextMascot} className="pointer-events-auto absolute bottom-full right-1 z-10 -mb-3" aria-label={MASCOTS.find((m) => m.id === species)?.name}>
+      {mascotName && (
+        <span className="story-fade-up absolute -top-5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-slate-950/90 px-2 py-0.5 text-[11px] font-bold text-white">
+          {MASCOTS.find((m) => m.id === species)?.name}
+        </span>
+      )}
+      <Mascot species={species} state={mood} size={76} flip reducedMotion={calm} />
+    </button>
+  );
+
   return (
     <div className="pointer-events-none absolute inset-0 z-40 flex flex-col">
       <div className="lesson-vignette pointer-events-none absolute inset-0 -z-10" />
@@ -528,7 +579,8 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
 
       {/* Rótulo de cine al empezar la escena */}
       {!ended && (
-        <div ref={cardRef} className="pointer-events-auto mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 8px)' }}>
+        <div ref={cardRef} className="pointer-events-auto relative mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 8px)' }}>
+          {mascot}
           {/* Línea del tiempo, en una sola fila */}
           {target != null && shown != null && (
             <div className="mb-1.5 flex items-center gap-3 rounded-2xl border border-white/10 bg-slate-950/80 px-3 py-1.5 backdrop-blur-md">
@@ -658,7 +710,9 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       )}
 
       {ended && (
-        <div className="pointer-events-auto mx-auto max-h-[75vh] w-full max-w-xl overflow-y-auto px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 10px)' }}>
+        <div className="pointer-events-auto relative mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 10px)' }}>
+          {mascot}
+          <div className="max-h-[75vh] overflow-y-auto">
           <div className="story-fade-up rounded-2xl border border-white/10 bg-slate-950/90 p-4 shadow-2xl backdrop-blur-md">
             <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">{tr(UI.done, lang)}</p>
             <h3 className="mt-0.5 text-lg font-black text-white">{tr(lesson.title, lang)}</h3>
@@ -711,6 +765,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
               </ul>
               <p className="mt-1">CC BY-SA 4.0 · {fmtNum(lesson.scenes.length, lang)} {lang === 'es' ? 'escenas' : 'scenes'}</p>
             </details>
+          </div>
           </div>
         </div>
       )}
