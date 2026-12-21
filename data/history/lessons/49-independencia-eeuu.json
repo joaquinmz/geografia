@@ -1,0 +1,466 @@
+{
+ "id": "49-independencia-eeuu",
+ "title": {
+  "es": "La independencia de Estados Unidos",
+  "en": "American independence"
+ },
+ "era": {
+  "year": [
+   1765,
+   1789
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Trece Colonias": "Thirteen Colonies",
+  "Gran Bretaña": "Great Britain",
+  "británicos": "British",
+  "Estados Unidos": "United States",
+  "Nueva York": "New York",
+  "guerra franco-india": "French and Indian War",
+  "Ley del Timbre": "Stamp Act",
+  "Boston": "Boston",
+  "Motín del té": "Boston Tea Party",
+  "Ley del Té": "Tea Act",
+  "Compañía de las Indias Orientales": "East India Company",
+  "Hijos de la Libertad": "Sons of Liberty",
+  "Lexington": "Lexington",
+  "Concord": "Concord",
+  "Paul Revere": "Paul Revere",
+  "George Washington": "George Washington",
+  "Washington": "Washington",
+  "Ejército Continental": "Continental Army",
+  "Congreso Continental": "Continental Congress",
+  "Thomas Jefferson": "Thomas Jefferson",
+  "Jefferson": "Jefferson",
+  "Benjamin Franklin": "Benjamin Franklin",
+  "Franklin": "Franklin",
+  "John Adams": "John Adams",
+  "John Jay": "John Jay",
+  "Filadelfia": "Philadelphia",
+  "Independence Hall": "Independence Hall",
+  "Declaración de Independencia": "Declaration of Independence",
+  "Creador": "Creator",
+  "Yorktown": "Yorktown",
+  "Cornwallis": "Cornwallis",
+  "Lafayette": "Lafayette",
+  "Rochambeau": "Rochambeau",
+  "De Grasse": "de Grasse",
+  "Francia": "France",
+  "España": "Spain",
+  "Virginia": "Virginia",
+  "París": "Paris",
+  "Tratado de París": "Treaty of Paris",
+  "Constitución": "Constitution",
+  "Carta de Derechos": "Bill of Rights",
+  "Parlamento": "Parliament",
+  "ingleses": "Englishmen",
+  "Ilustración": "Enlightenment"
+ },
+ "sources": [
+  "es:Independencia de los Estados Unidos",
+  "en:American Revolution",
+  "en:Boston Tea Party",
+  "en:Battles of Lexington and Concord",
+  "en:United States Declaration of Independence",
+  "en:George Washington",
+  "en:Siege of Yorktown",
+  "en:Treaty of Paris (1783)",
+  "en:Constitution of the United States",
+  "en:Independence Hall"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Las Trece Colonias",
+    "en": "The Thirteen Colonies"
+   },
+   "year": 1765,
+   "camera": {
+    "center": [
+     -76.0,
+     39.0
+    ],
+    "zoom": 4.4,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Tras la guerra franco-india, que acabó en 1763, Gran Bretaña quiso controlar más sus Trece Colonias de América y cobrarles impuestos. En 1765, representantes de varias colonias se reunieron en Nueva York contra la Ley del Timbre: decían que violaba sus derechos como ingleses.",
+    "en": "After the French and Indian War ended in 1763, Great Britain pursued greater control over its Thirteen Colonies. In 1765 representatives from several colonies held the Stamp Act Congress in New York City: the policies, they said, violated their rights as Englishmen."
+   }
+  },
+  {
+   "title": {
+    "es": "Té al mar",
+    "en": "Tea into the sea"
+   },
+   "year": 1773,
+   "card": {
+    "es": "16 de diciembre de 1773",
+    "en": "16 December 1773"
+   },
+   "camera": {
+    "center": [
+     -71.0524,
+     42.3536
+    ],
+    "zoom": 13,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Boston",
+      "en": "Boston"
+     },
+     "place": "en:Boston Tea Party",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La Ley del Té de 1773 permitía a la Compañía de las Indias Orientales vender té chino en las colonias. El 16 de diciembre, los Hijos de la Libertad subieron a los barcos en el puerto de Boston y tiraron al agua 340 o 342 cajas de té.",
+    "en": "The Tea Act of 1773 allowed the East India Company to sell Chinese tea in the colonies. On 16 December, the Sons of Liberty boarded the ships in Boston Harbor and threw 340 or 342 chests of tea into the water."
+   },
+   "stat": {
+    "value": 342,
+    "unit": {
+     "es": "cajas de té",
+     "en": "chests of tea"
+    },
+    "label": {
+     "es": "al agua del puerto",
+     "en": "into the harbour"
+    }
+   },
+   "photo": "Boston_Tea_Party_w.jpg"
+  },
+  {
+   "title": {
+    "es": "Los primeros disparos",
+    "en": "The first shots"
+   },
+   "year": 1775,
+   "card": {
+    "es": "19 de abril de 1775",
+    "en": "19 April 1775"
+   },
+   "camera": {
+    "center": [
+     -71.2308,
+     42.4494
+    ],
+    "zoom": 10.5,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Lexington",
+      "en": "Lexington"
+     },
+     "place": "en:Battles of Lexington and Concord",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       -71.06,
+       42.36
+      ],
+      [
+       -71.15,
+       42.42
+      ],
+      [
+       -71.23,
+       42.45
+      ],
+      [
+       -71.35,
+       42.46
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🪖",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "El 19 de abril de 1775, soldados británicos salieron de Boston hacia Lexington y Concord. Jinetes como Paul Revere habían avisado a las milicias. Al amanecer sonaron los primeros disparos: fue el primer combate de la guerra.",
+    "en": "On 19 April 1775, British troops marched from Boston towards Lexington and Concord. Riders, including Paul Revere, had warned area militias. The first shots were fired at sunrise: the first major military actions of the war."
+   },
+   "photo": "Stand_your_ground_-_Don_Troiani_-_1985_(cropped).jpg"
+  },
+  {
+   "title": {
+    "es": "El general",
+    "en": "The general"
+   },
+   "year": 1775,
+   "camera": {
+    "center": [
+     -75.15,
+     39.9489
+    ],
+    "zoom": 6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Ese mismo año, George Washington fue nombrado comandante en jefe del Ejército Continental. Tenía que dirigir a unas tropas mal organizadas contra los británicos.",
+    "en": "That same year, George Washington was appointed commander-in-chief of the Continental Army. He directed a poorly organized army against the British."
+   },
+   "photo": "Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
+  },
+  {
+   "title": {
+    "es": "Todos los hombres son iguales",
+    "en": "All men are created equal"
+   },
+   "year": 1776,
+   "card": {
+    "es": "4 de julio de 1776",
+    "en": "4 July 1776"
+   },
+   "camera": {
+    "center": [
+     -75.15,
+     39.9489
+    ],
+    "zoom": 14,
+    "pitch": 50,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Independence Hall",
+      "en": "Independence Hall"
+     },
+     "place": "en:Independence Hall",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El 4 de julio de 1776, en Filadelfia, el Congreso Continental aprobó por unanimidad la Declaración de Independencia, escrita sobre todo por Thomas Jefferson. Dice que todos los hombres son creados iguales y tienen derecho a la vida, la libertad y la búsqueda de la felicidad.",
+    "en": "On 4 July 1776, in Philadelphia, the Continental Congress unanimously adopted the Declaration of Independence, largely written by Thomas Jefferson. It holds that all men are created equal, with unalienable rights to Life, Liberty and the pursuit of Happiness."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Quién escribió casi toda la Declaración de Independencia?",
+     "en": "Who largely wrote the Declaration of Independence?"
+    },
+    "options": [
+     {
+      "es": "Thomas Jefferson",
+      "en": "Thomas Jefferson"
+     },
+     {
+      "es": "George Washington",
+      "en": "George Washington"
+     },
+     {
+      "es": "Paul Revere",
+      "en": "Paul Revere"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Thomas Jefferson redactó el borrador, y el Congreso lo corrigió. Benjamin Franklin y John Adams también formaban parte del comité.",
+     "en": "Thomas Jefferson wrote the original draft, which the Congress then edited. Benjamin Franklin and John Adams were also on the committee."
+    }
+   },
+   "photo": "Declaration_of_Independence_(1819),_by_John_Trumbull.jpg"
+  },
+  {
+   "title": {
+    "es": "Yorktown",
+    "en": "Yorktown"
+   },
+   "year": 1781,
+   "card": {
+    "es": "19 de octubre de 1781",
+    "en": "19 October 1781"
+   },
+   "camera": {
+    "center": [
+     -76.5025,
+     37.2308
+    ],
+    "zoom": 8.5,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Yorktown",
+      "en": "Yorktown"
+     },
+     "place": "en:Siege of Yorktown",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       -74.0,
+       40.9
+      ],
+      [
+       -75.5,
+       39.5
+      ],
+      [
+       -76.5,
+       37.25
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "🪖",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       -70.0,
+       30.0
+      ],
+      [
+       -75.5,
+       36.0
+      ],
+      [
+       -76.1,
+       37.0
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⚓",
+     "delay": 1000,
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "Francia y España entraron en la guerra a favor de los rebeldes. En 1781, Washington, con tropas francesas de Rochambeau y la flota del conde De Grasse, rodeó al ejército británico de Cornwallis en Yorktown. El 19 de octubre, Cornwallis se rindió.",
+    "en": "France and Spain eventually entered the war. In 1781, Washington, with French Army troops led by Rochambeau and a French Navy force commanded by the Comte de Grasse, trapped the British Army of Charles Cornwallis at Yorktown. On 19 October Cornwallis surrendered."
+   },
+   "photo": "Surrender_of_Lord_Cornwallis.jpg"
+  },
+  {
+   "title": {
+    "es": "La paz de París",
+    "en": "The Peace of Paris"
+   },
+   "year": 1783,
+   "card": {
+    "es": "3 de septiembre de 1783",
+    "en": "3 September 1783"
+   },
+   "camera": {
+    "center": [
+     -30.0,
+     45.0
+    ],
+    "zoom": 2.2,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -75.15,
+       39.95
+      ],
+      [
+       -40.0,
+       47.0
+      ],
+      [
+       2.35,
+       48.86
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "🕊️",
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "El 3 de septiembre de 1783, Benjamin Franklin, John Adams y John Jay firmaron en París el tratado que acabó con la guerra. Gran Bretaña reconoció la independencia de Estados Unidos.",
+    "en": "On 3 September 1783, Benjamin Franklin, John Adams and John Jay signed in Paris the treaty that officially ended the war. Great Britain recognized the United States."
+   },
+   "photo": "Treaty_of_Paris_(1783).jpg"
+  },
+  {
+   "title": {
+    "es": "La Constitución",
+    "en": "The Constitution"
+   },
+   "year": 1787,
+   "card": {
+    "es": "17 de septiembre de 1787",
+    "en": "17 September 1787"
+   },
+   "camera": {
+    "center": [
+     -75.15,
+     39.9489
+    ],
+    "zoom": 13,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Independence Hall",
+      "en": "Independence Hall"
+     },
+     "place": "en:Independence Hall",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En 1787, en el mismo edificio de Filadelfia, se redactó la Constitución, influida por la Ilustración. Entró en vigor en 1789, y Washington fue el primer presidente. Desde entonces se ha enmendado 27 veces; las diez primeras enmiendas son la Carta de Derechos.",
+    "en": "In 1787, in the same Philadelphia building, the Constitution was drafted, influenced by the Enlightenment. It became operational in 1789, with Washington as the first president. It has been amended 27 times; the first ten amendments are known as the Bill of Rights."
+   },
+   "stat": {
+    "value": 27,
+    "unit": {
+     "es": "enmiendas",
+     "en": "amendments"
+    },
+    "label": {
+     "es": "desde 1789",
+     "en": "since 1789"
+    }
+   },
+   "photo": "Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_(page_1).jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Gran Bretaña quiso cobrar más impuestos a las Trece Colonias.",
+   "En 1773 tiraron el té al puerto de Boston.",
+   "La guerra empezó en Lexington en 1775.",
+   "El 4 de julio de 1776 se declaró la independencia.",
+   "En Yorktown, en 1781, se rindió Cornwallis.",
+   "La paz de París de 1783 reconoció a Estados Unidos.",
+   "La Constitución de 1787 sigue vigente."
+  ],
+  "en": [
+   "Britain sought more control and taxes over the Thirteen Colonies.",
+   "In 1773 tea was thrown into Boston Harbor.",
+   "The war began at Lexington in 1775.",
+   "Independence was declared on 4 July 1776.",
+   "At Yorktown, in 1781, Cornwallis surrendered.",
+   "The 1783 Treaty of Paris recognized the United States.",
+   "The 1787 Constitution is still in force."
+  ]
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "id": "47-ilustracion",
+ "title": {
+  "es": "La Ilustración",
+  "en": "The Enlightenment"
+ },
+ "era": {
+  "year": [
+   1687,
+   1789
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Ilustración": "Enlightenment",
+  "Siglo de las Luces": "Enlightenment",
+  "Newton": "Newton",
+  "Isaac Newton": "Isaac Newton",
+  "Principia": "Principia",
+  "Locke": "Locke",
+  "John Locke": "John Locke",
+  "Dos tratados sobre el gobierno civil": "Two Treatises of Government",
+  "Carta sobre la tolerancia": "A Letter Concerning Toleration",
+  "Luis XIV": "Louis XIV",
+  "Francia": "France",
+  "Montesquieu": "Montesquieu",
+  "Del espíritu de las leyes": "The Spirit of Law",
+  "Voltaire": "Voltaire",
+  "Cándido": "Candide",
+  "Bastilla": "Bastille",
+  "Inglaterra": "England",
+  "Enciclopedia": "Encyclopédie",
+  "Diderot": "Diderot",
+  "Denis Diderot": "Denis Diderot",
+  "d’Alembert": "d'Alembert",
+  "D’Alembert": "D'Alembert",
+  "Rousseau": "Rousseau",
+  "Jean-Jacques Rousseau": "Jean-Jacques Rousseau",
+  "Ginebra": "Geneva",
+  "El contrato social": "The Social Contract",
+  "Emilio": "Émile",
+  "Kant": "Kant",
+  "Immanuel Kant": "Immanuel Kant",
+  "Königsberg": "Königsberg",
+  "Prusia": "Prussia",
+  "Crítica de la razón pura": "Critique of Pure Reason",
+  "Catalina II": "Catherine II",
+  "Rusia": "Russia",
+  "José II": "Joseph II",
+  "Austria": "Austria",
+  "Federico II": "Frederick II",
+  "Revolución francesa": "French Revolution",
+  "Revolución americana": "American Revolution",
+  "Benjamin Franklin": "Benjamin Franklin",
+  "Europa": "Europe",
+  "París": "Paris",
+  "Londres": "London",
+  "Revolución científica": "Scientific Revolution",
+  "Dios": "God"
+ },
+ "sources": [
+  "es:Ilustración",
+  "en:Age of Enlightenment",
+  "en:John Locke",
+  "en:Montesquieu",
+  "en:Voltaire",
+  "en:Jean-Jacques Rousseau",
+  "en:Encyclopédie",
+  "en:Denis Diderot",
+  "en:Immanuel Kant"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "La edad de la razón",
+    "en": "The Age of Reason"
+   },
+   "year": 1687,
+   "camera": {
+    "center": [
+     5.0,
+     49.0
+    ],
+    "zoom": 4.2,
+    "duration": 4500
+   },
+   "text": {
+    "es": "La Ilustración, también llamada la edad de la razón, fue un movimiento intelectual que confiaba en la razón, en las pruebas y en el método científico. Algunos ven en los Principia de Isaac Newton, de 1687, la culminación de la revolución científica que le abrió el camino.",
+    "en": "The Enlightenment, also known as the Age of Reason, was an intellectual movement characterized by an emphasis on reason, empirical evidence, and the scientific method. Some cite the publication of Newton's Principia Mathematica (1687) as the culmination of the Scientific Revolution that paved its way."
+   },
+   "photo": "Les_salons_au_XVIIIe_siècle_-_Histoire_Image.jpg"
+  },
+  {
+   "title": {
+    "es": "El padre del liberalismo",
+    "en": "The father of liberalism"
+   },
+   "year": 1689,
+   "camera": {
+    "center": [
+     -0.12,
+     51.5
+    ],
+    "zoom": 6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "En 1689, el inglés John Locke publicó, sin firmarlos, la Carta sobre la tolerancia y los Dos tratados sobre el gobierno civil. Sus ideas sobre la razón y los derechos naturales de las personas fueron la base de la Ilustración. Lo llaman el «padre del liberalismo».",
+    "en": "In 1689 the Englishman John Locke published, anonymously, A Letter Concerning Toleration and Two Treatises of Government. His ideas about reason, natural rights, and empirical knowledge became central to the Enlightenment. He is known as the “father of liberalism”."
+   },
+   "photo": "Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg"
+  },
+  {
+   "title": {
+    "es": "Salones y cafés",
+    "en": "Salons and coffeehouses"
+   },
+   "year": 1715,
+   "camera": {
+    "center": [
+     2.35,
+     48.86
+    ],
+    "zoom": 6.5,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       2.35,
+       48.86
+      ],
+      [
+       -0.12,
+       51.5
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "☕",
+     "ms": 2500,
+     "dashed": true
+    },
+    {
+     "path": [
+      [
+       2.35,
+       48.86
+      ],
+      [
+       6.14,
+       46.2
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "📚",
+     "delay": 800,
+     "ms": 2500,
+     "dashed": true
+    },
+    {
+     "path": [
+      [
+       2.35,
+       48.86
+      ],
+      [
+       13.4,
+       52.52
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "✉️",
+     "delay": 1600,
+     "ms": 3000,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "Tradicionalmente se dice que empezó en 1715, con la muerte de Luis XIV de Francia. Las ideas corrían por academias científicas, salones literarios, cafés, logias masónicas y un mundo cada vez mayor de libros y periódicos.",
+    "en": "Traditionally it began with the death of Louis XIV of France in 1715. Ideas spread through new institutions: scientific academies, literary salons, coffeehouses, Masonic lodges, and an expanding print culture of books and journals."
+   },
+   "photo": "Salon_de_Madame_Geoffrin.jpg"
+  },
+  {
+   "title": {
+    "es": "Separar los poderes",
+    "en": "Separating the powers"
+   },
+   "year": 1748,
+   "camera": {
+    "center": [
+     -0.58,
+     44.84
+    ],
+    "zoom": 6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "En 1748 Montesquieu publicó, sin firmarla, Del espíritu de las leyes. Es la principal fuente de la separación de poderes: que quien hace las leyes, quien gobierna y quien juzga no sean la misma persona. Hoy está en muchas constituciones.",
+    "en": "In 1748 Montesquieu anonymously published The Spirit of Law. He is the principal source of the theory of separation of powers, which is implemented in many constitutions throughout the world."
+   },
+   "photo": "Charles_Montesquieu.jpg"
+  },
+  {
+   "title": {
+    "es": "La pluma de Voltaire",
+    "en": "Voltaire's pen"
+   },
+   "year": 1759,
+   "camera": {
+    "center": [
+     2.35,
+     48.86
+    ],
+    "zoom": 6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Voltaire defendió la libertad de expresión, la libertad religiosa y la separación entre Iglesia y Estado. Pasó once meses en la Bastilla y fue desterrado a Inglaterra. Escribió más de 20.000 cartas y 2000 libros y folletos. Su obra más conocida es Cándido.",
+    "en": "Voltaire was an advocate of freedom of speech, freedom of religion, and separation of church and state. He spent eleven months in the Bastille and was exiled to England. He wrote more than 20,000 letters and 2,000 books and pamphlets. His best-known work is Candide."
+   },
+   "stat": {
+    "value": 20000,
+    "unit": {
+     "es": "cartas",
+     "en": "letters"
+    },
+    "label": {
+     "es": "escribió Voltaire",
+     "en": "written by Voltaire"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué defendía Voltaire?",
+     "en": "What did Voltaire advocate?"
+    },
+    "options": [
+     {
+      "es": "La libertad de expresión y de religión",
+      "en": "Freedom of speech and religion"
+     },
+     {
+      "es": "El poder absoluto del rey",
+      "en": "The absolute power of the king"
+     },
+     {
+      "es": "Prohibir los libros",
+      "en": "Banning books"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La libertad de expresión, la libertad religiosa y la separación entre Iglesia y Estado. Por sus escritos acabó en prisión.",
+     "en": "Freedom of speech, freedom of religion and separation of church and state. His writings landed him in prison."
+    }
+   },
+   "photo": "Nicolas_de_Largillière_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_musée_Carnavalet_-_5_(cropped).jpg"
+  },
+  {
+   "title": {
+    "es": "Todo el saber en un libro",
+    "en": "All knowledge in one work"
+   },
+   "year": 1751,
+   "card": {
+    "es": "De 1751 a 1772",
+    "en": "From 1751 to 1772"
+   },
+   "camera": {
+    "center": [
+     2.35,
+     48.86
+    ],
+    "zoom": 7,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Entre 1751 y 1772 se publicó en Francia la Enciclopedia, dirigida por Denis Diderot y, al principio, por d’Alembert. Tenía 28 volúmenes, unos 71.818 artículos y 2784 láminas. Es la obra que mejor representa el pensamiento de la Ilustración.",
+    "en": "Between 1751 and 1772 the Encyclopédie was published in France, edited by Denis Diderot and, until 1759, co-edited by Jean le Rond d'Alembert. The work consisted of 28 volumes, with approximately 71,818 articles and 2,784 plates of illustrations."
+   },
+   "stat": {
+    "value": 71818,
+    "unit": {
+     "es": "artículos",
+     "en": "articles"
+    },
+    "label": {
+     "es": "en 28 volúmenes",
+     "en": "in 28 volumes"
+    }
+   },
+   "photo": "Encyclopedie_de_D'Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg"
+  },
+  {
+   "title": {
+    "es": "El contrato social",
+    "en": "The social contract"
+   },
+   "year": 1762,
+   "camera": {
+    "center": [
+     6.14,
+     46.2
+    ],
+    "zoom": 7,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Jean-Jacques Rousseau, nacido en Ginebra, escribió que la propiedad es el origen de la desigualdad, y en El contrato social explicó qué hace legítimo a un gobierno. En 1762 publicó también Emilio, sobre la educación. Sus ideas influyeron mucho en la Revolución francesa.",
+    "en": "Jean-Jacques Rousseau, born in Geneva, argued that private property is the source of social inequality, and The Social Contract outlines what makes a legitimate political order. In 1762 he also published Émile, or On Education. He was influential during the French Revolution."
+   },
+   "photo": "Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg"
+  },
+  {
+   "title": {
+    "es": "Atrévete a saber",
+    "en": "Dare to know"
+   },
+   "year": 1781,
+   "camera": {
+    "center": [
+     20.5,
+     54.7
+    ],
+    "zoom": 6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "En Königsberg, en Prusia, Immanuel Kant publicó en 1781 la Crítica de la razón pura. En un ensayo sobre qué es la Ilustración resumió su espíritu con una frase latina: sapere aude, «atrévete a saber».",
+    "en": "In Königsberg, in Prussia, Immanuel Kant published the Critique of Pure Reason in 1781. His essay Answering the Question: What Is Enlightenment? captured its spirit with the phrase sapere aude, “dare to know”."
+   },
+   "photo": "Immanuel_Kant_-_Gemaelde_1.jpg"
+  },
+  {
+   "title": {
+    "es": "De las ideas a las revoluciones",
+    "en": "From ideas to revolutions"
+   },
+   "year": 1789,
+   "camera": {
+    "center": [
+     -25.0,
+     45.0
+    ],
+    "zoom": 2.2,
+    "duration": 4500
+   },
+   "highlight": [
+    "250",
+    "840"
+   ],
+   "text": {
+    "es": "Reyes como Catalina II de Rusia, José II de Austria y Federico II de Prusia intentaron aplicar algunas ideas ilustradas: fue el despotismo ilustrado. Los líderes de la Revolución americana se sentían parte de la Ilustración, y su final suele ponerse en 1789, con la Revolución francesa.",
+    "en": "Rulers such as Catherine II of Russia, Joseph II of Austria, and Frederick II of Prussia tried to apply Enlightenment ideas: enlightened absolutism. Many figures behind the American Revolution associated themselves with the Enlightenment, and its end is traditionally placed at the outbreak of the French Revolution in 1789."
+   }
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Ilustración confiaba en la razón y la ciencia.",
+   "Locke defendió los derechos naturales.",
+   "Las ideas corrían por salones y cafés.",
+   "Montesquieu propuso separar los poderes.",
+   "Voltaire defendió la libertad de expresión.",
+   "Diderot dirigió la Enciclopedia.",
+   "Rousseau y Kant influyeron en las revoluciones."
+  ],
+  "en": [
+   "The Enlightenment trusted reason and science.",
+   "Locke defended natural rights.",
+   "Ideas spread through salons and coffeehouses.",
+   "Montesquieu proposed separation of powers.",
+   "Voltaire defended freedom of speech.",
+   "Diderot edited the Encyclopédie.",
+   "Rousseau and Kant influenced the revolutions."
+  ]
+ }
+}
