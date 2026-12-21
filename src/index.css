@@ -159,3 +159,7 @@ body.lesson-open .app-top-switch { display: none; }
 .time-range::-moz-range-thumb { width: 18px; height: 18px; border-radius: 9999px; background: #fff; border: 3px solid #f59e0b; }
 .lesson-sentence { animation: lesson-sentence 0.7s ease-out both; }
 @keyframes lesson-sentence { from { opacity: 0; } to { opacity: 1; } }
+
+/* Portadas del carrusel de clases: se acercan un poco al tocarlas. */
+.lesson-cover img { transition: transform 0.5s ease; }
+.lesson-cover:active img, .lesson-cover:hover img { transform: scale(1.06); }

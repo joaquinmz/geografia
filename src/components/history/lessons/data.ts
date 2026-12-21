@@ -2,10 +2,17 @@ import type { Lesson } from './types';
 
 const DONE_KEY = 'historia-clases-hechas';
 
+let covers: Record<string, string> = {};
+/** Portada (foto) de cada clase lista, para el menú. */
+export const lessonCover = (id: string): string | undefined => covers[id];
+
 export async function loadReady(): Promise<string[]> {
   try {
     const res = await fetch('/history/lessons/index.json');
-    return res.ok ? (await res.json()).ready : [];
+    if (!res.ok) return [];
+    const data = await res.json();
+    covers = data.covers ?? {};
+    return data.ready;
   } catch {
     return [];
   }

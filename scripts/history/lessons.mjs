@@ -116,6 +116,7 @@ function validateAll() {
 function buildAll() {
   mkdirSync(OUT, { recursive: true });
   const ready = [];
+  const covers = {};
   for (const id of ids('')) {
     const lesson = readJson(join(DIR, `${id}.json`));
     const raw = readJson(join(DIR, 'raw', `${id}.json`));
@@ -135,9 +136,12 @@ function buildAll() {
     const sources = [...usedSources.values()].map(({ lang, title, url, rev }) => ({ lang, title, url, rev }));
     writeFileSync(join(OUT, `${id}.json`), JSON.stringify({ id, title: lesson.title, era: lesson.era, style: lesson.style, scenes, sources, summary: lesson.summary }));
     ready.push(id);
+    // Portada para el menú: la primera foto de la clase.
+    const cover = scenes.find((x) => x.photo)?.photo?.thumb;
+    if (cover) covers[id] = cover;
     console.log(`✓ ${id}: ${scenes.length} escenas`);
   }
-  writeFileSync(join(OUT, 'index.json'), JSON.stringify({ ready }));
+  writeFileSync(join(OUT, 'index.json'), JSON.stringify({ ready, covers }));
 }
 
 const cmd = process.argv[2];
