@@ -1,0 +1,570 @@
+{
+ "id": "23-al-andalus",
+ "title": {
+  "es": "Al-Ándalus",
+  "en": "Al-Andalus"
+ },
+ "era": {
+  "year": [
+   711,
+   1492
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Al-Ándalus": "Al-Andalus",
+  "Península ibérica": "Iberian Peninsula",
+  "Tariq": "Tariq",
+  "Gibraltar": "Gibraltar",
+  "Guadalete": "Guadalete",
+  "Rodrigo": "Roderic",
+  "Visigodos": "Visigoth",
+  "Musa": "Musa",
+  "Covadonga": "Covadonga",
+  "Pelayo": "Pelagius",
+  "Asturias": "Asturias",
+  "Reino de Asturias": "Kingdom of Asturias",
+  "Reconquista": "Reconquista",
+  "Abderramán I": "Abd al-Rahman I",
+  "Abderramán III": "Abd al-Rahman III",
+  "Córdoba": "Córdoba",
+  "Mezquita de Córdoba": "Mosque of Córdoba",
+  "Damasco": "Damascus",
+  "Abasíes": "Abbasids",
+  "Omeyas": "Umayyads",
+  "Califato de Córdoba": "Caliphate of Córdoba",
+  "Constantinopla": "Constantinople",
+  "Medina Azahara": "Medina Azahara",
+  "Averroes": "Averroes",
+  "Aristóteles": "Aristotle",
+  "Maimónides": "Maimonides",
+  "Taifas": "taifa",
+  "Toledo": "Toledo",
+  "Alfonso VI": "Alfonso VI",
+  "Castilla": "Castile",
+  "Navas de Tolosa": "Las Navas de Tolosa",
+  "Alfonso VIII": "Alfonso VIII",
+  "Almohades": "Almohads",
+  "Granada": "Granada",
+  "Nazaríes": "Nasrid",
+  "Alhambra": "Alhambra",
+  "Isabel": "Isabella",
+  "Fernando": "Ferdinand",
+  "Reyes Católicos": "Catholic Monarchs",
+  "UNESCO": "UNESCO",
+  "Sierra Nevada": "Sierra Nevada",
+  "Sevilla": "Seville",
+  "España": "Spain",
+  "Aragón": "Aragon",
+  "Portugal": "Portugal",
+  "Bereberes": "Berbers",
+  "Occidente": "Western"
+ },
+ "sources": [
+  "en:Al-Andalus",
+  "es:Al-Ándalus",
+  "en:Umayyad conquest of Hispania",
+  "en:Battle of Guadalete",
+  "en:Battle of Covadonga",
+  "en:Mosque–Cathedral of Córdoba",
+  "en:Caliphate of Córdoba",
+  "en:Abd al-Rahman III",
+  "en:Medina Azahara",
+  "en:Averroes",
+  "en:Maimonides",
+  "en:Battle of Las Navas de Tolosa",
+  "en:Alhambra",
+  "en:Emirate of Granada",
+  "en:Fall of Granada",
+  "en:Reconquista"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "El estrecho",
+    "en": "The strait"
+   },
+   "year": 711,
+   "card": {
+    "es": "711",
+    "en": "711"
+   },
+   "camera": {
+    "center": [
+     -5.5,
+     37
+    ],
+    "zoom": 5.6,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -5.35,
+       35.5
+      ],
+      [
+       -5.4,
+       36.0
+      ],
+      [
+       -6.2167,
+       36.6
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "⛵",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       -6.2167,
+       36.6
+      ],
+      [
+       -5.5,
+       38.5
+      ],
+      [
+       -4.03,
+       39.86
+      ],
+      [
+       -4.5,
+       41.6
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "🐎",
+     "delay": 3600,
+     "ms": 4500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Guadalete",
+      "en": "Guadalete"
+     },
+     "place": "en:Battle of Guadalete",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En el 711, un ejército de bereberes dirigido por Tariq cruzó el estrecho desde África. El 19 de julio venció al rey visigodo Rodrigo en Guadalete, y en pocos años casi toda la península ibérica quedó bajo dominio musulmán: nacía al-Ándalus.",
+    "en": "In 711, a mostly Berber army led by Tariq crossed the strait from Africa. On 19 July he defeated the Visigothic King Roderic at Guadalete, and soon most of the Iberian Peninsula was under Muslim rule: al-Andalus was born."
+   },
+   "photo": "The_battle_of_Guadelete.jpg"
+  },
+  {
+   "title": {
+    "es": "Covadonga",
+    "en": "Covadonga"
+   },
+   "year": 722,
+   "card": {
+    "es": "722",
+    "en": "722"
+   },
+   "camera": {
+    "center": [
+     -5.0556,
+     43.3089
+    ],
+    "zoom": 7.5,
+    "pitch": 45,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Covadonga",
+      "en": "Covadonga"
+     },
+     "place": "en:Battle of Covadonga",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Algunos visigodos se refugiaron en las montañas del norte. En el 722, en Covadonga, en los Picos de Europa, Pelayo venció a un ejército omeya. Fundó el Reino de Asturias, y la batalla se considera el inicio tradicional de la Reconquista.",
+    "en": "Resistant Visigoths took refuge in the northern highlands. In 722, at Covadonga, in the Picos de Europa, Pelagius defeated an Umayyad army. He founded the Kingdom of Asturias, and the battle is traditionally regarded as the initial point of the Reconquista."
+   },
+   "photo": "El_rey_Don_Pelayo_en_Covadonga_(Museo_del_Prado).jpg"
+  },
+  {
+   "title": {
+    "es": "Un príncipe huido",
+    "en": "A prince on the run"
+   },
+   "year": 756,
+   "card": {
+    "es": "756",
+    "en": "756"
+   },
+   "camera": {
+    "center": [
+     15,
+     35
+    ],
+    "zoom": 2.9,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       36.3,
+       33.5
+      ],
+      [
+       30,
+       31.5
+      ],
+      [
+       20,
+       32
+      ],
+      [
+       10,
+       35
+      ],
+      [
+       0,
+       35.5
+      ],
+      [
+       -4.7797,
+       37.8792
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐎",
+     "ms": 6000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Córdoba",
+      "en": "Córdoba"
+     },
+     "at": [
+      -4.7797,
+      37.8792
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En Damasco, los Abasíes derrocaron a los Omeyas y mataron a casi toda la familia. Un superviviente, Abderramán I, huyó por el norte de África, llegó a al-Ándalus y en el 756 se proclamó emir en Córdoba.",
+    "en": "In Damascus, the Abbasids overthrew the Umayyads and slaughtered members of the family. A survivor, Abd al-Rahman I, fled through North Africa, reached al-Andalus and proclaimed himself emir in Córdoba in 756."
+   },
+   "photo": "Historia_de_Al_Ándalus.png"
+  },
+  {
+   "title": {
+    "es": "La Mezquita de Córdoba",
+    "en": "The Mosque of Córdoba"
+   },
+   "year": 785,
+   "card": {
+    "es": "785",
+    "en": "785"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -4.7797,
+     37.8792
+    ],
+    "zoom": 9,
+    "pitch": 50,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Mezquita",
+      "en": "Mosque"
+     },
+     "place": "en:Mosque–Cathedral of Córdoba",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En el 785 Abderramán I empezó la Gran Mezquita de Córdoba. Su sala está llena de columnas que sostienen arcos de dos pisos, y se amplió varias veces. En 1236, cuando Castilla conquistó Córdoba, se convirtió en catedral. Es Patrimonio de la Humanidad desde 1984.",
+    "en": "In 785 Abd al-Rahman I began the Great Mosque of Córdoba. Its hall has rows of two-tiered arches resting on columns, and it was extended several times. In 1236, when Castile captured Córdoba, it was converted to a cathedral. It has been a UNESCO World Heritage Site since 1984."
+   },
+   "photo": "Mosque_Cordoba_edited.jpg"
+  },
+  {
+   "title": {
+    "es": "La mayor ciudad del mundo",
+    "en": "The largest city in the world"
+   },
+   "year": 929,
+   "card": {
+    "es": "929",
+    "en": "929"
+   },
+   "camera": {
+    "center": [
+     -4.82,
+     37.88
+    ],
+    "zoom": 8.5,
+    "pitch": 40,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Medina Azahara",
+      "en": "Medina Azahara"
+     },
+     "place": "en:Medina Azahara",
+     "kind": "star"
+    },
+    {
+     "label": {
+      "es": "Córdoba",
+      "en": "Córdoba"
+     },
+     "at": [
+      -4.7797,
+      37.8792
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En el 929 Abderramán III se proclamó califa y construyó Medina Azahara, una ciudad-palacio junto a Córdoba, símbolo de su poder. Córdoba superó el medio millón de habitantes y adelantó a Constantinopla como la ciudad más grande y próspera del mundo.",
+    "en": "In 929 Abd al-Rahman III declared himself caliph and built Medina Azahara, a palace-city outside Córdoba, a symbol of his power. Córdoba, with more than half a million people, overtook Constantinople as the largest and most prosperous city in the world."
+   },
+   "photo": "Salon_Rico_1.jpg"
+  },
+  {
+   "title": {
+    "es": "Sabios de al-Ándalus",
+    "en": "Scholars of al-Andalus"
+   },
+   "year": 1170,
+   "camera": {
+    "center": [
+     -4.7797,
+     37.8792
+    ],
+    "zoom": 6.5,
+    "duration": 3500
+   },
+   "text": {
+    "es": "Al-Ándalus fue un gran centro de saber. Averroes, cordobés, escribió más de 100 libros de filosofía, medicina y astronomía. Sus comentarios a Aristóteles lo hicieron famoso en Occidente como «el Comentador». También era de Córdoba el sabio judío Maimónides.",
+    "en": "Al-Andalus was a great centre of learning. Averroes, from Córdoba, wrote more than 100 books on philosophy, medicine and astronomy. His commentaries on Aristotle made him known in the Western world as “The Commentator”. The Jewish scholar Maimonides was also from Córdoba."
+   },
+   "photo": "Statue_of_Averroes_in_Córdoba,_Spain.jpg"
+  },
+  {
+   "title": {
+    "es": "Los reinos cristianos avanzan",
+    "en": "The Christian kingdoms advance"
+   },
+   "year": 1212,
+   "card": {
+    "es": "1212",
+    "en": "1212"
+   },
+   "camera": {
+    "center": [
+     -4,
+     40
+    ],
+    "zoom": 5,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -4.03,
+       40.5
+      ],
+      [
+       -4.03,
+       39.86
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🛡️",
+     "ms": 2500
+    },
+    {
+     "path": [
+      [
+       -3.6,
+       39.2
+      ],
+      [
+       -3.6,
+       38.35
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🛡️",
+     "delay": 2700,
+     "ms": 2500
+    },
+    {
+     "path": [
+      [
+       -3.6,
+       38.35
+      ],
+      [
+       -4.78,
+       37.88
+      ],
+      [
+       -5.98,
+       37.39
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🛡️",
+     "delay": 5400,
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Toledo",
+      "en": "Toledo"
+     },
+     "at": [
+      -4.03,
+      39.86
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En 1031 el califato se rompió en pequeños reinos, las taifas. Los reinos cristianos avanzaron: Alfonso VI tomó Toledo en 1085, y en 1212 Alfonso VIII derrotó a los almohades en las Navas de Tolosa. Córdoba cayó en 1236 y Sevilla en 1248.",
+    "en": "By 1031 the caliphate had fragmented into taifa states. The Christian kingdoms advanced: Alfonso VI annexed Toledo in 1085, and in 1212 Alfonso VIII defeated the Almohads at Las Navas de Tolosa. Córdoba was conquered in 1236 and Seville in 1248."
+   },
+   "photo": "Batalla_de_las_Navas_de_Tolosa,_por_Francisco_van_Halen.jpg"
+  },
+  {
+   "title": {
+    "es": "La Alhambra",
+    "en": "The Alhambra"
+   },
+   "year": 1238,
+   "card": {
+    "es": "1238",
+    "en": "1238"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -3.59,
+     37.1775
+    ],
+    "zoom": 9.5,
+    "pitch": 55,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Alhambra",
+      "en": "Alhambra"
+     },
+     "place": "en:Alhambra",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Solo resistió el reino nazarí de Granada, protegido por Sierra Nevada. En 1238 Muhammad I empezó la Alhambra, su palacio-fortaleza: es el único palacio del mundo islámico medieval que se conserva bien.",
+    "en": "Only the Nasrid Emirate of Granada survived, protected by the Sierra Nevada. In 1238 Muhammad I began the Alhambra, its palace and fortress: the only well-preserved palace from the medieval Islamic world."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cuántos años duró al-Ándalus, del 711 a 1492?",
+     "en": "How long did al-Andalus last, from 711 to 1492?"
+    },
+    "options": [
+     {
+      "es": "Unos 200 años",
+      "en": "About 200 years"
+     },
+     {
+      "es": "Unos 500 años",
+      "en": "About 500 years"
+     },
+     {
+      "es": "Casi 800 años",
+      "en": "Nearly 800 years"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Casi 800 años: 781, del 711 a 1492.",
+     "en": "Nearly 800 years: 781, from 711 to 1492."
+    }
+   },
+   "photo": "Granada_-_View_from_Mirador_de_San_Nicolás_-_02.jpg"
+  },
+  {
+   "title": {
+    "es": "1492: cae Granada",
+    "en": "1492: Granada falls"
+   },
+   "year": 1492,
+   "card": {
+    "es": "1492",
+    "en": "1492"
+   },
+   "camera": {
+    "center": [
+     -3.59,
+     37.1775
+    ],
+    "zoom": 7,
+    "duration": 4000
+   },
+   "zones": [
+    {
+     "ids": [
+      "724"
+     ],
+     "color": "#a78bfa",
+     "label": {
+      "es": "España",
+      "en": "Spain"
+     }
+    }
+   ],
+   "text": {
+    "es": "Tras una guerra de diez años, en 1492 los Reyes Católicos, Isabel de Castilla y Fernando de Aragón, conquistaron Granada. Terminaba el último reino musulmán de la península ibérica, y con él al-Ándalus.",
+    "en": "After a ten-year war, in 1492 the Catholic Monarchs, Isabella I of Castile and Ferdinand II of Aragon, defeated Granada. It ended the last remnant of Islamic rule on the Iberian peninsula, and with it al-Andalus."
+   },
+   "photo": "La_Rendición_de_Granada_-_Pradilla.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "En el 711 los musulmanes cruzaron el estrecho y nació al-Ándalus.",
+   "Córdoba, con su Mezquita, fue la mayor ciudad del mundo.",
+   "Averroes y Maimónides hicieron de al-Ándalus un centro de saber.",
+   "Los reinos cristianos avanzaron hasta tomar Granada en 1492."
+  ],
+  "en": [
+   "In 711 Muslims crossed the strait and al-Andalus was born.",
+   "Córdoba, with its Mosque, became the largest city in the world.",
+   "Averroes and Maimonides made al-Andalus a centre of learning.",
+   "The Christian kingdoms advanced until taking Granada in 1492."
+  ]
+ }
+}
