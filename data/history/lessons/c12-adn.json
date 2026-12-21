@@ -1,0 +1,342 @@
+{
+ "id": "c12-adn",
+ "title": {
+  "es": "La doble hélice del ADN",
+  "en": "The DNA double helix"
+ },
+ "era": {
+  "year": [
+   1856,
+   2003
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "ADN": "ADN",
+  "Gregor Mendel": "Gregor Mendel",
+  "Mendel": "Mendel",
+  "Brno": "Brno",
+  "Friedrich Miescher": "Friedrich Miescher",
+  "Rosalind Franklin": "Rosalind Franklin",
+  "Franklin": "Franklin",
+  "Raymond Gosling": "Raymond Gosling",
+  "Foto 51": "Photo 51",
+  "King's College": "King's College",
+  "Londres": "London",
+  "James Watson": "James Watson",
+  "Watson": "Watson",
+  "Francis Crick": "Francis Crick",
+  "Crick": "Crick",
+  "Maurice Wilkins": "Maurice Wilkins",
+  "Wilkins": "Wilkins",
+  "Cambridge": "Cambridge",
+  "The Eagle": "The Eagle",
+  "Nature": "Nature",
+  "Premio Nobel": "Premio Nobel",
+  "Proyecto Genoma Humano": "Proyecto Genoma Humano",
+  "Laboratorio Cavendish": "Cavendish Laboratory"
+ },
+ "sources": [
+  "en:DNA",
+  "es:Ácido desoxirribonucleico",
+  "en:Gregor Mendel",
+  "en:Friedrich Miescher",
+  "en:Rosalind Franklin",
+  "es:Rosalind Franklin",
+  "en:Photo 51",
+  "en:James Watson",
+  "en:Francis Crick",
+  "en:Maurice Wilkins",
+  "en:Cavendish Laboratory",
+  "en:Human Genome Project",
+  "es:Proyecto Genoma Humano"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un monje y sus guisantes",
+    "en": "A friar and his peas"
+   },
+   "year": 1856,
+   "card": {
+    "es": "1856 – 1866",
+    "en": "1856 – 1866"
+   },
+   "camera": {
+    "center": [
+     16.6083,
+     49.1925
+    ],
+    "zoom": 6.5,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Brno",
+      "en": "Brno"
+     },
+     "place": "en:Brno",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En la abadía de Brno, el fraile Gregor Mendel cultivó unas 28.000 plantas, casi todas guisantes, entre 1856 y 1863. Descubrió que los rasgos se heredan por unos «factores» invisibles: hoy los llamamos genes. Lo publicó en 1866… y casi nadie lo leyó.",
+    "en": "At the abbey in Brno, the friar Gregor Mendel cultivated some 28,000 plants, mostly pea plants, between 1856 and 1863. He showed that invisible 'factors', now called genes, determine traits. He published his work in 1866, but it had little impact."
+   },
+   "stat": {
+    "value": 28000,
+    "unit": {
+     "es": "plantas",
+     "en": "plants"
+    },
+    "label": {
+     "es": "cultivó Mendel",
+     "en": "grown by Mendel"
+    }
+   },
+   "photo": "Gregor_Mendel_2.jpg"
+  },
+  {
+   "title": {
+    "es": "La sustancia del núcleo",
+    "en": "The substance in the nucleus"
+   },
+   "year": 1869,
+   "card": {
+    "es": "1869",
+    "en": "1869"
+   },
+   "camera": {
+    "center": [
+     9.5,
+     48.5
+    ],
+    "zoom": 5.2,
+    "duration": 4000
+   },
+   "text": {
+    "es": "En 1869 el médico suizo Friedrich Miescher aisló una sustancia rica en fósforo dentro del núcleo de los glóbulos blancos. La llamó «nucleína». Era el ácido nucleico, el ADN, aunque nadie sabía aún para qué servía.",
+    "en": "In 1869 the Swiss physician Friedrich Miescher was the first to isolate nucleic acid. He isolated phosphate-rich chemicals, which he called nuclein, from the nuclei of white blood cells. The significance of the discovery was not at first apparent."
+   },
+   "photo": "Friedrich_Miescher.jpg"
+  },
+  {
+   "title": {
+    "es": "La Foto 51",
+    "en": "Photo 51"
+   },
+   "year": 1952,
+   "card": {
+    "es": "2 de mayo de 1952",
+    "en": "2 May 1952"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -0.1161,
+     51.5119
+    ],
+    "zoom": 9,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "King's College",
+      "en": "King's College London"
+     },
+     "place": "en:King's College London",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En el King's College de Londres, Rosalind Franklin y su alumno Raymond Gosling disparaban rayos X contra fibras de ADN. El 2 de mayo de 1952 tomaron la Foto 51, la fotografía número 51. Maurice Wilkins se la enseñó a James Watson sin su permiso.",
+    "en": "At King's College London, Rosalind Franklin and her PhD student Raymond Gosling took X-ray diffraction images of DNA. Photo 51 was taken on 2 May 1952; it was the 51st photograph Gosling had taken. Maurice Wilkins later shared the image with James Watson without their permission."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cómo vio Watson la Foto 51?",
+     "en": "How did Watson see Photo 51?"
+    },
+    "options": [
+     {
+      "es": "Franklin se la regaló",
+      "en": "Franklin gave it to him"
+     },
+     {
+      "es": "Wilkins se la enseñó sin permiso",
+      "en": "Wilkins showed it without permission"
+     },
+     {
+      "es": "Salió en un periódico",
+      "en": "It was in a newspaper"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Wilkins la compartió con Watson sin permiso de Franklin y Gosling.",
+     "en": "Wilkins shared the image with Watson without their permission."
+    }
+   },
+   "photo": "Rosalind_Franklin_(retouched).jpg"
+  },
+  {
+   "title": {
+    "es": "«El secreto de la vida»",
+    "en": "'The secret of life'"
+   },
+   "year": 1953,
+   "card": {
+    "es": "28 de febrero de 1953",
+    "en": "28 February 1953"
+   },
+   "camera": {
+    "center": [
+     0.0,
+     51.85
+    ],
+    "zoom": 6.8,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -0.1161,
+       51.5119
+      ],
+      [
+       0.05,
+       51.85
+      ],
+      [
+       0.0925,
+       52.2092
+      ]
+     ],
+     "color": "#f472b6",
+     "icon": "📷",
+     "ms": 3000,
+     "dashed": true
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Laboratorio Cavendish",
+      "en": "Cavendish Laboratory"
+     },
+     "place": "en:Cavendish Laboratory",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En Cambridge, Watson y Francis Crick construyeron el modelo: dos cadenas enrolladas, una doble hélice. El 28 de febrero de 1953 Crick interrumpió la comida en el pub The Eagle para anunciar que habían «descubierto el secreto de la vida». Nature lo publicó el 25 de abril.",
+    "en": "In Cambridge, Watson and Francis Crick proposed the double helix: two chains coiled around each other. On 28 February 1953 Crick interrupted lunchtime at The Eagle pub to announce that they had 'discovered the secret of life'. Nature published it on 25 April 1953."
+   },
+   "photo": "DNA_Structure+Key+Labelled.pn_NoBB.png"
+  },
+  {
+   "title": {
+    "es": "Un Nobel con una ausencia",
+    "en": "A Nobel with an absence"
+   },
+   "year": 1962,
+   "card": {
+    "es": "1962",
+    "en": "1962"
+   },
+   "camera": {
+    "center": [
+     0.1225,
+     52.205
+    ],
+    "zoom": 6,
+    "duration": 4000
+   },
+   "text": {
+    "es": "En 1962 Watson, Crick y Wilkins recibieron el Premio Nobel de Medicina. Rosalind Franklin había muerto en 1958. Su papel pasó inadvertido durante mucho tiempo, y hoy la llaman «la heroína olvidada».",
+    "en": "In 1962 the Nobel Prize in Physiology or Medicine was awarded to Watson, Crick and Maurice Wilkins. Rosalind Franklin had died in 1958. Her contributions were largely unrecognised during her life, and she has been called the 'forgotten heroine'."
+   },
+   "photo": "Maurice_H_F_Wilkins.jpg"
+  },
+  {
+   "title": {
+    "es": "Leer el libro entero",
+    "en": "Reading the whole book"
+   },
+   "year": 2003,
+   "card": {
+    "es": "1990 – 2003",
+    "en": "1990 – 2003"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -30,
+     40
+    ],
+    "zoom": 1.8,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1990 empezó el Proyecto Genoma Humano, un esfuerzo internacional para leer todo nuestro ADN: unos 3.000 millones de pares de bases en 46 cromosomas. Se declaró completo el 14 de abril de 2003. Watson lo dirigió al principio.",
+    "en": "The Human Genome Project started in 1990 to determine the base pairs that make up human DNA: approximately 3 billion base pairs in 46 chromosomes. It was declared complete on 14 April 2003. James Watson was its first director."
+   },
+   "stat": {
+    "value": 46,
+    "unit": {
+     "es": "cromosomas",
+     "en": "chromosomes"
+    },
+    "label": {
+     "es": "en cada célula humana",
+     "en": "in each human cell"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cuándo se declaró completo el Proyecto Genoma Humano?",
+     "en": "When was the Human Genome Project declared complete?"
+    },
+    "options": [
+     {
+      "es": "1953",
+      "en": "1953"
+     },
+     {
+      "es": "1962",
+      "en": "1962"
+     },
+     {
+      "es": "2003",
+      "en": "2003"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "El 14 de abril de 2003, medio siglo después de la doble hélice.",
+     "en": "On 14 April 2003, half a century after the double helix."
+    }
+   },
+   "photo": "Human_karyotype_with_bands_and_sub-bands.png"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Mendel descubrió las leyes de la herencia con guisantes.",
+   "La Foto 51 de Franklin fue clave para la doble hélice.",
+   "Watson y Crick publicaron el modelo en 1953.",
+   "El genoma humano se leyó entero en 2003."
+  ],
+  "en": [
+   "Mendel found the rules of heredity with peas.",
+   "Franklin's Photo 51 was key to the double helix.",
+   "Watson and Crick published the model in 1953.",
+   "The human genome was read in full by 2003."
+  ]
+ }
+}
