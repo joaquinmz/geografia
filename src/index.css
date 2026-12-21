@@ -153,7 +153,11 @@ body.lesson-open .app-top-switch { display: none; }
 .photo-pin-label { max-width: 96px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: rgba(2, 6, 23, 0.82); color: #f8fafc; font: 700 10px/1.25 system-ui, sans-serif; padding: 2px 6px; border-radius: 9999px; border: 1px solid rgba(255, 255, 255, 0.15); }
 .photo-pin:active img { transform: scale(0.94); }
 @keyframes photo-pin-pop { from { opacity: 0; transform: translateY(8px) scale(0.6); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce) { .photo-pin { animation: none; } }
+.photo-pin-top img { animation: photo-pin-glow 3s ease-in-out var(--glow-delay, 0s) infinite; }
+.photo-pin-top::after { content: ''; width: 0; height: 0; margin-top: -1px; border-left: 6px solid transparent; border-right: 6px solid transparent; border-top: 7px solid #fff; order: 2; filter: drop-shadow(0 2px 2px rgba(0,0,0,.5)); }
+.photo-pin-top .photo-pin-label { order: 1; }
+@keyframes photo-pin-glow { 0%, 100% { box-shadow: 0 0 0 2px #fff, 0 6px 16px rgba(0, 0, 0, 0.55); } 50% { box-shadow: 0 0 0 2px #fff, 0 0 0 7px color-mix(in srgb, var(--pin-color) 45%, transparent), 0 6px 22px rgba(0, 0, 0, 0.55); } }
+@media (prefers-reduced-motion: reduce) { .photo-pin, .photo-pin-top img { animation: none; } }
 .time-range { -webkit-appearance: none; appearance: none; height: 6px; border-radius: 9999px; background: linear-gradient(90deg, #b45309, #fbbf24 60%, #38bdf8); outline: none; }
 .time-range::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 9999px; background: #fff; border: 3px solid #f59e0b; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5); }
 .time-range::-moz-range-thumb { width: 18px; height: 18px; border-radius: 9999px; background: #fff; border: 3px solid #f59e0b; }

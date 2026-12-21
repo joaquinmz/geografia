@@ -1,0 +1,362 @@
+{
+ "id": "36-renacimiento",
+ "title": {
+  "es": "El Renacimiento",
+  "en": "The Renaissance"
+ },
+ "era": {
+  "year": [
+   1296,
+   1519
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Renacimiento": "Renacimiento",
+  "Florencia": "Florence",
+  "Giorgio Vasari": "Giorgio Vasari",
+  "Vasari": "Vasari",
+  "Roma": "Roma",
+  "Toscana": "Toscana",
+  "Santa María del Fiore": "Santa Maria del Fiore",
+  "Brunelleschi": "Brunelleschi",
+  "Filippo Brunelleschi": "Filippo Brunelleschi",
+  "Arnolfo di Cambio": "Arnolfo di Cambio",
+  "Médici": "Medici",
+  "Cosme de Médici": "Cosimo de' Medici",
+  "Lorenzo el Magnífico": "Lorenzo el Magnífico",
+  "Europa": "Europe",
+  "Leonardo da Vinci": "Leonardo da Vinci",
+  "Leonardo": "Leonardo",
+  "Gioconda": "Mona Lisa",
+  "Mona Lisa": "Mona Lisa",
+  "Lisa del Giocondo": "Lisa del Giocondo",
+  "Francisco I": "Francis I",
+  "Francia": "France",
+  "Miguel Ángel": "Michelangelo",
+  "David": "David",
+  "Piazza della Signoria": "Piazza della Signoria",
+  "Capilla Sixtina": "Sistine Chapel",
+  "Julio II": "Julius II",
+  "Vaticano": "Vatican",
+  "Rafael": "Raphael",
+  "Italia": "Italy",
+  "Gutenberg": "Gutenberg",
+  "Antigüedad": "antiquity"
+ },
+ "sources": [
+  "en:Renaissance",
+  "es:Renacimiento",
+  "es:Leonardo da Vinci",
+  "en:Florence",
+  "en:Florence Cathedral",
+  "en:Filippo Brunelleschi",
+  "en:House of Medici",
+  "en:Leonardo da Vinci",
+  "en:Mona Lisa",
+  "en:Michelangelo",
+  "en:Sistine Chapel ceiling",
+  "en:David (Michelangelo)",
+  "en:Raphael",
+  "en:Venice"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Volver a nacer",
+    "en": "Born again"
+   },
+   "year": 1400,
+   "card": {
+    "es": "Florencia, siglo XV",
+    "en": "Florence, 15th century"
+   },
+   "camera": {
+    "center": [
+     11.2542,
+     43.7714
+    ],
+    "zoom": 5.5,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Florencia",
+      "en": "Florence"
+     },
+     "place": "en:Florence",
+     "kind": "star"
+    }
+   ],
+   "zones": [
+    {
+     "ids": [
+      "380"
+     ],
+     "color": "#d97706",
+     "label": {
+      "es": "Italia",
+      "en": "Italy"
+     }
+    }
+   ],
+   "text": {
+    "es": "Giorgio Vasari fue el primero en usar la palabra rinascita, «renacimiento». Pensaba que las artes habían decaído al hundirse el Imperio romano y que los artistas de la Toscana las habían rescatado. El centro de todo fue Florencia.",
+    "en": "Giorgio Vasari was the first to use the word rinascita, 'rebirth'. He believed the arts had declined with the fall of the Roman Empire and were rescued by the artists of Tuscany. Florence was the birthplace of the Renaissance."
+   },
+   "photo": "Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg"
+  },
+  {
+   "title": {
+    "es": "La cúpula imposible",
+    "en": "The impossible dome"
+   },
+   "year": 1436,
+   "card": {
+    "es": "1296 – 1436",
+    "en": "1296 – 1436"
+   },
+   "camera": {
+    "center": [
+     11.2569,
+     43.7731
+    ],
+    "zoom": 9,
+    "pitch": 50,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Santa María del Fiore",
+      "en": "Florence Cathedral"
+     },
+     "place": "en:Florence Cathedral",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La catedral de Florencia se empezó en 1296, pero le faltaba la cúpula. Filippo Brunelleschi la diseñó y se terminó en 1436. Brunelleschi también inventó la perspectiva lineal, la técnica matemática para pintar el espacio como lo ven nuestros ojos.",
+    "en": "Florence Cathedral was commenced in 1296 and completed by 1436 with a dome engineered by Filippo Brunelleschi. Brunelleschi is also famous for the mathematical technique of linear perspective in art, which governed pictorial depictions of space."
+   },
+   "ask": {
+    "q": {
+     "es": "Además de la cúpula, ¿qué técnica se atribuye a Brunelleschi?",
+     "en": "Besides the dome, what technique is Brunelleschi famous for?"
+    },
+    "options": [
+     {
+      "es": "La pintura al óleo",
+      "en": "Oil painting"
+     },
+     {
+      "es": "La perspectiva lineal",
+      "en": "Linear perspective"
+     },
+     {
+      "es": "La imprenta",
+      "en": "The printing press"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "La perspectiva lineal: pintar con matemáticas la profundidad.",
+     "en": "Linear perspective: depicting space with mathematics."
+    }
+   },
+   "photo": "Cattedrale_di_Santa_Maria_del_Fiore_–_Il_Duomo_di_Firenze.jpg"
+  },
+  {
+   "title": {
+    "es": "Los banqueros mecenas",
+    "en": "The banker patrons"
+   },
+   "year": 1450,
+   "card": {
+    "es": "Los Médici",
+    "en": "The Medici"
+   },
+   "camera": {
+    "center": [
+     11.2542,
+     43.7714
+    ],
+    "zoom": 7,
+    "duration": 4000
+   },
+   "text": {
+    "es": "¿Quién pagaba todo esto? Los Médici, una familia de banqueros. Su banco era el más grande de Europa en el siglo XV. Cosme de Médici y su nieto Lorenzo el Magnífico gobernaron Florencia y encargaban obras a los artistas.",
+    "en": "Who paid for all this? The Medici, an Italian banking family. The Medici Bank was the largest in Europe in the 15th century. Cosimo de' Medici and his grandson Lorenzo “the Magnificent” consolidated power in Florence."
+   },
+   "photo": "Augmented_Arms_of_Medici.svg"
+  },
+  {
+   "title": {
+    "es": "El genio curioso",
+    "en": "The curious genius"
+   },
+   "year": 1503,
+   "card": {
+    "es": "1503 – 1519",
+    "en": "1503 – 1519"
+   },
+   "camera": {
+    "center": [
+     11.2542,
+     43.7714
+    ],
+    "zoom": 6.5,
+    "pitch": 30,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Leonardo da Vinci fue pintor, anatomista, ingeniero, inventor y músico. Llenó cuadernos de máquinas voladoras y disecciones. Hacia 1503 empezó la Gioconda, quizá Lisa del Giocondo. Tras su muerte en 1519, la compró el rey Francisco I de Francia.",
+    "en": "Leonardo da Vinci was a painter, anatomist, engineer, inventor and musician. His notebooks are full of flying machines and dissections. The Mona Lisa was believed to have been painted from 1503 and is traditionally said to depict Lisa del Giocondo. King Francis I of France acquired it after Leonardo's death in 1519."
+   },
+   "photo": "Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+  },
+  {
+   "title": {
+    "es": "Un gigante de mármol",
+    "en": "A marble giant"
+   },
+   "year": 1504,
+   "card": {
+    "es": "8 de septiembre de 1504",
+    "en": "8 September 1504"
+   },
+   "camera": {
+    "center": [
+     11.2595,
+     43.7767
+    ],
+    "zoom": 9,
+    "pitch": 55,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "David",
+      "en": "David"
+     },
+     "place": "en:David (Michelangelo)",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Miguel Ángel talló el David entre 1501 y 1504. Mide 5,17 metros: la primera estatua colosal de mármol desde la Antigüedad. Iba a ir en lo alto de la catedral, pero se colocó en la Piazza della Signoria. Miguel Ángel no había cumplido 30 años.",
+    "en": "Michelangelo created David from 1501 to 1504. With a height of 5.17 metres, it was the first colossal marble statue since classical antiquity. It was commissioned for the roofline of Florence Cathedral but placed in the Piazza della Signoria. He sculpted it before the age of 30."
+   },
+   "stat": {
+    "value": 5.17,
+    "unit": {
+     "es": "metros",
+     "en": "metres"
+    },
+    "label": {
+     "es": "de altura del David",
+     "en": "tall: the David"
+    }
+   },
+   "photo": "'David'_by_Michelangelo_Fir_JBU004.jpg"
+  },
+  {
+   "title": {
+    "es": "Un techo en el cielo",
+    "en": "A ceiling in the heavens"
+   },
+   "year": 1512,
+   "card": {
+    "es": "1508 – 1512",
+    "en": "1508 – 1512"
+   },
+   "camera": {
+    "center": [
+     12.4544,
+     41.9031
+    ],
+    "zoom": 8.5,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       11.2595,
+       43.7767
+      ],
+      [
+       11.9,
+       42.9
+      ],
+      [
+       12.4544,
+       41.9031
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🎨",
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Capilla Sixtina",
+      "en": "Sistine Chapel"
+     },
+     "place": "en:Sistine Chapel ceiling",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En Roma, el papa Julio II le encargó pintar el techo de la Capilla Sixtina, en el Vaticano. Miguel Ángel, que no se consideraba pintor, trabajó al fresco entre 1508 y 1512. Leonardo, Miguel Ángel y Rafael son los tres grandes maestros del Renacimiento.",
+    "en": "In Rome, Pope Julius II commissioned the Sistine Chapel ceiling in the Vatican. Michelangelo, who did not consider himself a painter, painted it in fresco between 1508 and 1512. Together with Leonardo da Vinci and Michelangelo, Raphael forms the trinity of great masters."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cuántos años tardó Miguel Ángel en pintar el techo de la Sixtina?",
+     "en": "How long did Michelangelo take to paint the Sistine ceiling?"
+    },
+    "options": [
+     {
+      "es": "Unos 4 años",
+      "en": "About 4 years"
+     },
+     {
+      "es": "Un mes",
+      "en": "One month"
+     },
+     {
+      "es": "40 años",
+      "en": "40 years"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "De 1508 a 1512: unos cuatro años.",
+     "en": "From 1508 to 1512: about four years."
+    }
+   },
+   "photo": "Sistine_Chapel_ceiling_02_(brightened).jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Renacimiento significa volver a nacer el arte de la Antigüedad.",
+   "Empezó en Florencia, pagado por banqueros como los Médici.",
+   "Brunelleschi, Leonardo, Miguel Ángel y Rafael son sus grandes nombres.",
+   "La perspectiva cambió para siempre cómo se pinta."
+  ],
+  "en": [
+   "Renaissance means the rebirth of the art of antiquity.",
+   "It began in Florence, paid for by bankers like the Medici.",
+   "Brunelleschi, Leonardo, Michelangelo and Raphael are its great names.",
+   "Perspective changed painting for ever."
+  ]
+ }
+}

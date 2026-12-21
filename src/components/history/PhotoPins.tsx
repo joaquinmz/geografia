@@ -33,7 +33,8 @@ export function PhotoPins({ map, points, visible, onSelect }: Props) {
       const el = document.createElement('button');
       el.className = 'photo-pin-wrap';
       const inner = document.createElement('span');
-      inner.className = 'photo-pin';
+      inner.className = p.r === 1 ? 'photo-pin photo-pin-top' : 'photo-pin';
+      inner.style.setProperty('--glow-delay', `${(Math.random() * 3).toFixed(2)}s`);
       inner.style.setProperty('--pin-color', CATEGORY_META[p.c]?.color ?? '#0ea5e9');
       el.setAttribute('aria-label', p.n);
       const img = document.createElement('img');
