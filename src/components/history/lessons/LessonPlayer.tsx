@@ -253,6 +253,7 @@ export const LessonPlayer: React.FC<Props> = ({
   const [sound, setSound] = useState(() => localStorage.getItem('historia-voz') !== 'no');
   const [elapsed, setElapsed] = useState(0);
   const speakingRef = useRef(false);
+  const [speaking, setSpeaking] = useState(false);
   const scene = lesson.scenes[idx];
   const total = lesson.scenes.length;
 
@@ -689,6 +690,7 @@ export const LessonPlayer: React.FC<Props> = ({
     if (!synth) return;
     synth.cancel();
     speakingRef.current = false;
+    setSpeaking(false);
     if (!sound || !playing || ended || intro) return;
     const said =
       picked != null && scene.ask
@@ -699,14 +701,20 @@ export const LessonPlayer: React.FC<Props> = ({
     const v = pickVoice(lang);
     if (v) u.voice = v;
     u.rate = (lang === 'en' ? 0.95 : 1) * speed;
-    u.onend = u.onerror = () => (speakingRef.current = false);
+    u.onend = u.onerror = () => {
+      speakingRef.current = false;
+      setSpeaking(false);
+    };
     const t = window.setTimeout(() => {
       speakingRef.current = true;
+      setSpeaking(true);
       synth.speak(u);
     }, picked != null ? 120 : scene.card ? 1500 : 500);
     return () => {
       clearTimeout(t);
       synth.cancel();
+      speakingRef.current = false;
+      setSpeaking(false);
     };
   }, [scene, lang, sound, playing, ended, picked, intro, speed]);
 
@@ -829,6 +837,16 @@ export const LessonPlayer: React.FC<Props> = ({
       {mascotBubble && (
         <span className="story-fade-up absolute -top-9 right-0 max-w-[220px] truncate rounded-xl border border-white/15 bg-surface-base/95 px-3 py-1 text-xs font-semibold text-white shadow-xl">
           {mascotBubble}
+        </span>
+      )}
+      {speaking && sound && !mascotBubble && (
+        <span
+          aria-hidden="true"
+          className="voice-eq absolute -left-4 bottom-8 flex h-4 items-end gap-[2px] rounded-full border border-amber-400/30 bg-surface-base/85 px-1.5 py-0.5"
+        >
+          <span />
+          <span />
+          <span />
         </span>
       )}
       <Mascot species={species} state={mood} size={74} flip reducedMotion={calm} />
@@ -989,6 +1007,11 @@ export const LessonPlayer: React.FC<Props> = ({
           <div className="mt-1.5 h-[3px] w-32 overflow-hidden rounded-full bg-white/20">
             <div className="h-full bg-amber-400" style={{ width: `${Math.max(4, pos(shown) * 100)}%` }} />
           </div>
+          {!inPhoto && scene.title && (
+            <p key={`ch-${idx}`} className="story-fade-up mt-1.5 max-w-[65vw] truncate text-xs font-semibold text-slate-200/90 drop-shadow">
+              {idx + 1}/{total} · {tr(scene.title, lang)}
+            </p>
+          )}
           {!inPhoto && scene.zones?.some((z) => z.label) && (
             <div key={`zones-${idx}`} className="story-fade-up mt-2 flex max-w-[70vw] flex-wrap gap-1.5">
               {scene.zones
@@ -1041,7 +1064,15 @@ export const LessonPlayer: React.FC<Props> = ({
         >
           <div className="mx-auto w-full max-w-md rounded-3xl border border-white/15 bg-surface-raised p-5 shadow-2xl">
             <div className="flex items-center gap-3">
-              <div className="shrink-0">
+              <div className="relative shrink-0">
+                {picked != null && picked === scene.ask.answer && (
+                  <span
+                    key={`xp-${idx}-${picked}`}
+                    className="doc-xp-float pointer-events-none absolute -top-1 left-1/2 z-10 inline-flex items-center gap-0.5 whitespace-nowrap rounded-full bg-amber-500 px-2 py-0.5 text-xs font-extrabold text-slate-950 shadow-lg"
+                  >
+                    <Zap size={11} aria-hidden="true" /> +20 XP
+                  </span>
+                )}
                 <Mascot
                   species={species}
                   state={

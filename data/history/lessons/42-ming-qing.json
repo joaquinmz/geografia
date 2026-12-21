@@ -1,0 +1,115 @@
+{
+  "id": "42-ming-qing",
+  "title": {
+    "es": "China: Ming y Qing",
+    "en": "China: Ming and Qing"
+  },
+  "era": {
+    "year": [1368, 1912]
+  },
+  "style": "parchment",
+  "aliases": {
+    "China": "China",
+    "Ming": "Ming",
+    "Qing": "Qing",
+    "Yuan": "Yuan",
+    "Pekín": "Beijing",
+    "Ciudad": "City",
+    "Prohibida": "Forbidden",
+    "Zheng": "Zheng",
+    "He": "He",
+    "Yongle": "Yongle",
+    "Índico": "Indian",
+    "Kangxi": "Kangxi",
+    "Qianlong": "Qianlong",
+    "Han": "Han"
+  },
+  "sources": [
+    "es:Dinastía Ming",
+    "es:Dinastía Qing",
+    "es:Zheng He",
+    "en:Ming dynasty",
+    "en:Qing dynasty",
+    "en:Forbidden City",
+    "en:Beijing",
+    "en:Zheng He",
+    "en:Ming treasure voyages",
+    "en:Kangxi Emperor",
+    "en:Qianlong Emperor"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "La Ciudad Prohibida de los Ming", "en": "The Ming Forbidden City" },
+      "year": 1420,
+      "card": { "es": "1368–1644", "en": "1368–1644" },
+      "camera": { "center": [116.3908, 39.9158], "zoom": 5.8, "pitch": 45, "duration": 4200 },
+      "zones": [
+        { "ids": ["156"], "color": "#f59e0b", "label": { "es": "China Ming y Qing", "en": "Ming and Qing China" } }
+      ],
+      "markers": [
+        { "label": { "es": "Ciudad Prohibida (Pekín)", "en": "Forbidden City (Beijing)" }, "place": "en:Forbidden City", "kind": "star" }
+      ],
+      "text": {
+        "es": "Tras caer la dinastía mongol Yuan, los Ming gobernaron China entre 1368 y 1644. Desde 1420 la Ciudad Prohibida de Pekín fue el centro del poder imperial, residencia de 24 emperadores Ming y Qing.",
+        "en": "Following the Yuan dynasty, the Ming ruled China from 1368 to 1644. From 1420, Beijing's Forbidden City served as the political heart of China, housing twenty-four Ming and Qing emperors."
+      },
+      "photo": "The_Forbidden_City_-_View_from_Coal_Hill.jpg"
+    },
+    {
+      "title": { "es": "Los viajes de Zheng He", "en": "The voyages of Zheng He" },
+      "year": 1415,
+      "card": { "es": "1405–1433", "en": "1405–1433" },
+      "camera": { "center": [85, 14], "zoom": 3, "duration": 4400 },
+      "arrows": [
+        { "path": [[118.8, 32], [103.8, 1.3], [80, 7], [55.13, 11.73], [40, -3]], "color": "#38bdf8", "icon": "⛵", "ms": 4200 }
+      ],
+      "text": {
+        "es": "Entre 1405 y 1433, por orden del emperador Yongle, el almirante Zheng He dirigió siete grandes expediciones marítimas por el mar de China Meridional y el océano Índico, ampliando el prestigio y el comercio chino.",
+        "en": "Between 1405 and 1433, under the Yongle Emperor, Admiral Zheng He led seven far-reaching ocean voyages across the South China Sea and Indian Ocean, expanding China's diplomatic and commercial reach."
+      },
+      "ask": {
+        "q": { "es": "¿Cuántas grandes expediciones marítimas dirigió el almirante Zheng He entre 1405 y 1433?", "en": "How many major maritime voyages did Admiral Zheng He lead between 1405 and 1433?" },
+        "options": [
+          { "es": "Siete expediciones", "en": "Seven voyages" },
+          { "es": "Dos expediciones", "en": "Two voyages" },
+          { "es": "Veinticuatro expediciones", "en": "Twenty-four voyages" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Siete grandes viajes oceánicos por el océano Índico al mando de la flota del tesoro Ming.",
+          "en": "Seven great ocean voyages across the Indian Ocean commanding the Ming treasure fleet."
+        }
+      },
+      "photo": "Zheng_He_Malacca_3.jpg"
+    },
+    {
+      "title": { "es": "La última dinastía: los Qing", "en": "The final dynasty: the Qing" },
+      "year": 1700,
+      "card": { "es": "1644–1912", "en": "1644–1912" },
+      "clear": true,
+      "camera": { "center": [108, 37], "zoom": 3.8, "duration": 4200 },
+      "text": {
+        "es": "En 1644 la dinastía manchú Qing sustituyó a los Ming y gobernó hasta 1912. Emperadores como Kangxi (61 años de reinado) y Qianlong llevaron al imperio a una gran extensión y prosperidad.",
+        "en": "In 1644 the Manchu-led Qing dynasty replaced the Ming and ruled until 1912. Long-reigning rulers such as the Kangxi Emperor (61 years) and Qianlong presided over vast territorial reach."
+      },
+      "stat": {
+        "value": 61,
+        "unit": { "es": "años", "en": "years" },
+        "label": { "es": "de reinado del emperador Kangxi, el más largo de China", "en": "reign of the Kangxi Emperor, the longest in Chinese history" }
+      },
+      "photo": "清圣祖康熙皇帝朝服像.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La dinastía Ming (1368–1644) construyó la Ciudad Prohibida en Pekín.",
+      "El almirante Zheng He dirigió siete viajes marítimos por el océano Índico (1405–1433).",
+      "Los Qing (1644–1912) fueron la última dinastía imperial de China."
+    ],
+    "en": [
+      "The Ming dynasty (1368–1644) built Beijing's Forbidden City.",
+      "Admiral Zheng He led seven Indian Ocean voyages between 1405 and 1433.",
+      "The Qing (1644–1912) were China's final imperial dynasty."
+    ]
+  }
+}

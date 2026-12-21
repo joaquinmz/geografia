@@ -1,0 +1,126 @@
+{
+  "id": "69-oriente-proximo",
+  "title": {
+    "es": "Oriente Próximo en el siglo XX",
+    "en": "The Middle East in the 20th century"
+  },
+  "era": {
+    "year": [1916, 1979]
+  },
+  "style": "night",
+  "aliases": {
+    "Oriente": "Middle",
+    "Próximo": "East",
+    "Reino": "United",
+    "Unido": "Kingdom",
+    "Francia": "France",
+    "Otomano": "Ottoman",
+    "Imperio": "Empire",
+    "Sykes-Picot": "Sykes–Picot",
+    "Sykes": "Sykes",
+    "Picot": "Picot",
+    "Jerusalén": "Jerusalem",
+    "Israel": "Israel",
+    "Palestina": "Palestine",
+    "Egipto": "Egypt",
+    "Suez": "Suez",
+    "Siria": "Syria",
+    "Jordania": "Jordan",
+    "Sinaí": "Sinai",
+    "Irán": "Iran",
+    "Teherán": "Tehran",
+    "Pahlavi": "Pahlavi",
+    "Jomeini": "Khomeini",
+    "Sadat": "Sadat",
+    "Begin": "Begin",
+    "Carter": "Carter",
+    "Camp": "Camp",
+    "David": "David"
+  },
+  "sources": [
+    "es:Conflicto árabe-israelí",
+    "es:Canal de Suez",
+    "en:History of the Middle East",
+    "en:Sykes–Picot Agreement",
+    "en:Jerusalem",
+    "en:Suez Crisis",
+    "en:Six-Day War",
+    "en:Iranian Revolution",
+    "en:Tehran",
+    "en:Camp David Accords"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Fronteras tras el Imperio otomano", "en": "Borders after the Ottoman Empire" },
+      "year": 1916,
+      "card": { "es": "1916 · Sykes-Picot", "en": "1916 · Sykes–Picot" },
+      "camera": { "center": [37, 32], "zoom": 4.6, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Jerusalén", "en": "Jerusalem" }, "place": "en:Jerusalem", "kind": "star" }
+      ],
+      "text": {
+        "es": "En 1916 el acuerdo secreto Sykes-Picot entre Reino Unido y Francia proyectó el reparto del Imperio otomano. En el centro de la región, Jerusalén siguió siendo ciudad sagrada para el judaísmo, el cristianismo y el islam.",
+        "en": "In 1916, the secret Sykes–Picot Agreement between the United Kingdom and France mapped spheres of influence in a partitioned Ottoman Empire. At the region's heart, Jerusalem remained sacred to Judaism, Christianity and Islam."
+      },
+      "photo": "MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg"
+    },
+    {
+      "title": { "es": "Suez y las guerras árabe-israelíes", "en": "Suez and the Arab–Israeli wars" },
+      "year": 1967,
+      "card": { "es": "1956 y 1967", "en": "1956 and 1967" },
+      "camera": { "center": [33.5, 31], "zoom": 5.5, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Canal de Suez", "en": "Suez Canal" }, "place": "es:Canal de Suez", "kind": "star" },
+        { "label": { "es": "Jerusalén", "en": "Jerusalem" }, "place": "en:Jerusalem", "kind": "city" }
+      ],
+      "text": {
+        "es": "El conflicto árabe-israelí marcó la región: en 1956 estalló la crisis del Canal de Suez en Egipto, y en junio de 1967 una guerra de seis días enfrentó a Israel con Egipto, Siria y Jordania, alterando el mapa de Oriente Próximo.",
+        "en": "The Arab–Israeli conflict reshaped regional politics: in 1956 the Suez Crisis erupted over Egypt, and in June 1967 the Six-Day War pitted Israel against Egypt, Syria and Jordan, transforming the Middle East map."
+      },
+      "photo": "Suez_Canal_Bridge.jpg"
+    },
+    {
+      "title": { "es": "Camp David y la revolución en Irán", "en": "Camp David and revolution in Iran" },
+      "year": 1979,
+      "card": { "es": "1978–1979", "en": "1978–1979" },
+      "clear": true,
+      "camera": { "center": [46, 33], "zoom": 4.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["364"], "color": "#f59e0b", "label": { "es": "Irán", "en": "Iran" } }
+      ],
+      "markers": [
+        { "label": { "es": "Teherán", "en": "Tehran" }, "place": "en:Tehran", "kind": "star" }
+      ],
+      "text": {
+        "es": "En septiembre de 1978, Anwar Sadat y Menachem Begin firmaron los acuerdos de Camp David con Jimmy Carter para la paz entre Egipto e Israel. En 1979, en Irán, el derrocamiento de la dinastía Pahlavi instauró una república islámica liderada por Jomeini.",
+        "en": "In September 1978, Anwar Sadat and Menachem Begin signed the Camp David Accords witnessed by Jimmy Carter, paving the way for peace between Egypt and Israel. In 1979, the Iranian Revolution overthrew the Pahlavi monarchy under Khomeini."
+      },
+      "ask": {
+        "q": { "es": "¿Qué dos países abrieron el camino a un tratado de paz con los acuerdos de Camp David en 1978?", "en": "Which two countries paved the way for a peace treaty with the 1978 Camp David Accords?" },
+        "options": [
+          { "es": "Egipto e Israel", "en": "Egypt and Israel" },
+          { "es": "Irán y Siria", "en": "Iran and Syria" },
+          { "es": "Francia y Reino Unido", "en": "France and the United Kingdom" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Egipto e Israel, mediante el acuerdo entre Anwar Sadat y Menachem Begin con la mediación de Jimmy Carter.",
+          "en": "Egypt and Israel, through the framework signed by Anwar Sadat and Menachem Begin with Jimmy Carter."
+        }
+      },
+      "photo": "Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "El acuerdo Sykes-Picot (1916) marcó el reparto de zonas de influencia tras el Imperio otomano.",
+      "La crisis de Suez (1956) y la guerra de junio de 1967 redefinieron la geopolítica regional.",
+      "Los acuerdos de Camp David (1978) y el cambio político en Irán (1979) abrieron una nueva etapa."
+    ],
+    "en": [
+      "The 1916 Sykes–Picot Agreement shaped post-Ottoman spheres of influence.",
+      "The 1956 Suez Crisis and the 1967 Six-Day War transformed the region's strategic map.",
+      "The 1978 Camp David Accords and the 1979 Iranian Revolution opened a new regional era."
+    ]
+  }
+}

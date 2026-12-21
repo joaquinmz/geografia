@@ -1,10 +1,11 @@
 import React, { useMemo, useState } from 'react';
-import { ArrowRight, Flame } from 'lucide-react';
+import { ArrowRight, Flame, Zap } from 'lucide-react';
 import { setLang, tr, useLang, type Text } from '../lib/i18n';
 import { loadLocalScores } from '../lib/storage';
 import { loadDone } from './history/lessons/data';
 import { loadFavoriteMascot, loadHistoryProgress } from './history/lessons/progress';
 import { Mascot, type MascotSpecies } from './history/lessons/Mascot';
+import { profileOf } from './history/lessons/mascotVoice';
 
 export type Screen = 'menu' | 'history' | 'quiz' | 'globe';
 
@@ -25,7 +26,10 @@ const OPTIONS: Option[] = [
     mascot: 'guacamayo',
     eyebrow: { es: 'Documental y línea temporal', en: 'Documentary & timeline' },
     title: { es: 'Historia', en: 'History' },
-    blurb: { es: 'Clases narradas, 5.000 lugares históricos y viaje en el tiempo.', en: 'Narrated lessons, 5,000 historical places and time travel.' },
+    blurb: {
+      es: '95 clases narradas en 4 cursos, 5.000 lugares históricos y viaje en el tiempo.',
+      en: '95 narrated lessons across 4 courses, 5,000 historical places and time travel.',
+    },
     accentBar: 'bg-amber-500',
     eyebrowColor: 'text-amber-300',
     hoverBorder: 'hover:border-amber-400/50',
@@ -105,18 +109,32 @@ export const HomeMenu: React.FC<{ onPick: (s: Exclude<Screen, 'menu'>) => void }
           </button>
         </header>
 
-        <div className="home-rise mt-7 flex items-end justify-between gap-3 px-5">
+        <div className="home-rise mt-7 flex flex-wrap items-end justify-between gap-3 px-5">
           <div>
             <h1 className="font-serif text-3xl font-bold leading-tight text-white sm:text-4xl">
               {tr(UI.hello, lang)}
             </h1>
-            <p className="mt-2 text-sm text-slate-300">{tr(UI.subtitle, lang)}</p>
+            <p className="mt-2 text-sm text-slate-300">
+              {progress.xp > 0
+                ? `${profileOf(favMascot).name}: ${tr(profileOf(favMascot).greeting, lang)}`
+                : tr(UI.subtitle, lang)}
+            </p>
           </div>
-          {progress.streakDays > 0 && (
-            <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-amber-400/35 bg-amber-500/15 px-3 py-1 text-xs font-semibold text-amber-200 tabular-nums">
-              <Flame className="h-3.5 w-3.5 text-amber-400" aria-hidden="true" />
-              {progress.streakDays} {lang === 'es' ? 'd' : 'd'}
-            </span>
+          {(progress.streakDays > 0 || progress.xp > 0) && (
+            <div className="flex shrink-0 items-center gap-2">
+              {progress.streakDays > 0 && (
+                <span className="inline-flex items-center gap-1 rounded-full border border-amber-400/35 bg-amber-500/15 px-3 py-1 text-xs font-semibold text-amber-200 tabular-nums">
+                  <Flame className="h-3.5 w-3.5 text-amber-400" aria-hidden="true" />
+                  {progress.streakDays}d
+                </span>
+              )}
+              {progress.xp > 0 && (
+                <span className="inline-flex items-center gap-1 rounded-full border border-sky-400/35 bg-sky-500/15 px-3 py-1 text-xs font-semibold text-sky-200 tabular-nums">
+                  <Zap className="h-3.5 w-3.5 text-sky-400" aria-hidden="true" />
+                  {progress.xp} XP
+                </span>
+              )}
+            </div>
           )}
         </div>
 

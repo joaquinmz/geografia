@@ -1,0 +1,113 @@
+{
+  "id": "c07-medicina",
+  "title": {
+    "es": "De Vesalio a Pasteur: la medicina moderna",
+    "en": "From Vesalius to Pasteur: modern medicine"
+  },
+  "era": {
+    "year": [1514, 1910]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Vesalio": "Vesalius",
+    "Andrés": "Andreas",
+    "Bruselas": "Brussels",
+    "Padua": "Padua",
+    "Galeno": "Galen",
+    "William": "William",
+    "Harvey": "Harvey",
+    "Edward": "Edward",
+    "Jenner": "Jenner",
+    "Louis": "Louis",
+    "Pasteur": "Pasteur",
+    "París": "Paris",
+    "Robert": "Robert",
+    "Koch": "Koch",
+    "Nobel": "Nobel",
+    "Francia": "France",
+    "Italia": "Italy"
+  },
+  "sources": [
+    "es:Andrés Vesalio",
+    "es:Edward Jenner",
+    "es:Louis Pasteur",
+    "en:Andreas Vesalius",
+    "en:William Harvey",
+    "en:Edward Jenner",
+    "en:Smallpox vaccine",
+    "en:Louis Pasteur",
+    "en:Robert Koch",
+    "en:Padua",
+    "en:Paris"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Anatomía y circulación sanguínea", "en": "Anatomy and blood circulation" },
+      "year": 1543,
+      "card": { "es": "Vesalio y Harvey", "en": "Vesalius and Harvey" },
+      "camera": { "center": [11.8733, 45.4078], "zoom": 5.5, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Padua", "en": "Padua" }, "place": "en:Padua", "kind": "star" }
+      ],
+      "text": {
+        "es": "La medicina moderna nació al observar el cuerpo con rigor. Andrés Vesalio (1514–1564) renovó la anatomía humana superando a Galeno, y más tarde el médico inglés William Harvey (1578–1657) describió cómo el corazón bombea la circulación de la sangre.",
+        "en": "Modern medicine grew from direct observation. Andreas Vesalius (1514–1564) founded modern human anatomy beyond Galen, and English physician William Harvey (1578–1657) completely described how the heart pumps blood circulation."
+      },
+      "photo": "Vesalius_Fabrica_portrait.jpg"
+    },
+    {
+      "title": { "es": "Edward Jenner y la primera vacuna", "en": "Edward Jenner and the first vaccine" },
+      "year": 1796,
+      "card": { "es": "1796–1798", "en": "1796–1798" },
+      "camera": { "center": [-2, 52], "zoom": 5.2, "duration": 4000 },
+      "zones": [
+        { "ids": ["826"], "color": "#34d399", "label": { "es": "Origen de la primera vacuna", "en": "Birthplace of vaccination" } }
+      ],
+      "text": {
+        "es": "En 1796 el médico inglés Edward Jenner (1749–1823) demostró que la viruela bovina confería inmunidad frente a la mortal viruela humana, publicando su hallazgo en 1798 y creando la primera vacuna del mundo.",
+        "en": "In 1796 English physician Edward Jenner (1749–1823) showed that mild cowpox protected against deadly smallpox, publishing his work in 1798 and pioneering the world's first vaccine."
+      },
+      "photo": "Edward_Jenner.jpg"
+    },
+    {
+      "title": { "es": "Pasteur, Koch y los microbios", "en": "Pasteur, Koch and microbes" },
+      "year": 1885,
+      "card": { "es": "Microbiología moderna", "en": "Modern microbiology" },
+      "clear": true,
+      "camera": { "center": [5, 49.5], "zoom": 5.0, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "París", "en": "Paris" }, "place": "en:Paris", "kind": "star" }
+      ],
+      "text": {
+        "es": "En Francia, Louis Pasteur (1822–1895) demostró el papel de los microbios en enfermedades y fermentaciones, creando vacunas como la de la rabia. Robert Koch (1843–1910) identificó los agentes de la tuberculosis y el cólera, ganando el Nobel en 1905.",
+        "en": "In France, Louis Pasteur (1822–1895) uncovered microbial causes of disease and developed pasteurization and vaccines. German physician Robert Koch (1843–1910) identified the causes of tuberculosis and cholera, winning the 1905 Nobel Prize."
+      },
+      "ask": {
+        "q": { "es": "¿Qué médico inglés creó en 1796 la primera vacuna del mundo contra la viruela?", "en": "Which English physician pioneered the world's first vaccine against smallpox in 1796?" },
+        "options": [
+          { "es": "Edward Jenner", "en": "Edward Jenner" },
+          { "es": "William Harvey", "en": "William Harvey" },
+          { "es": "Robert Koch", "en": "Robert Koch" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Edward Jenner, cuyo término vacuna procede de variolae vaccinae (viruela bovina).",
+          "en": "Edward Jenner, whose term vaccine comes from Variolae vaccinae (cowpox)."
+        }
+      },
+      "photo": "Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Andrés Vesalio fundó la anatomía moderna y William Harvey describió la circulación sanguínea.",
+      "Edward Jenner demostró en 1796 la primera vacuna contra la viruela.",
+      "Louis Pasteur y Robert Koch sentaron las bases científicas de la microbiología y la higiene."
+    ],
+    "en": [
+      "Andreas Vesalius transformed human anatomy and William Harvey described blood circulation.",
+      "Edward Jenner pioneered the world's first smallpox vaccine in 1796.",
+      "Louis Pasteur and Robert Koch established modern microbiology and bacteriology."
+    ]
+  }
+}

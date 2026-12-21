@@ -162,6 +162,14 @@ export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, po
     if (scene.id === 'quiz') speak('¿Te acuerdas?', sound);
   }, [scene, map, point, detail, sentences, near]);
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
   useEffect(() => () => {
     markers.current.forEach((m) => m.remove());
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
@@ -211,8 +219,8 @@ export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, po
       <div className="relative flex-1">
         {scene.id !== 'quiz' && scene.id !== 'near' && (
           <>
-            <button aria-label="Anterior" onClick={() => go(-1)} className="absolute inset-y-0 left-0 w-1/4" />
-            <button aria-label="Siguiente" onClick={() => go(1)} className="absolute inset-y-0 right-0 w-1/4" />
+            <button aria-label={es ? 'Anterior' : 'Previous'} onClick={() => go(-1)} className="absolute inset-y-0 left-0 w-1/4" />
+            <button aria-label={es ? 'Siguiente' : 'Next'} onClick={() => go(1)} className="absolute inset-y-0 right-0 w-1/4" />
           </>
         )}
       </div>
@@ -221,29 +229,35 @@ export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, po
         {scene.id === 'intro' && (
           <div key="intro" className="story-fade-up">
             <p className="text-xs uppercase tracking-[0.2em] text-slate-300">{point.k ? COUNTRY_BY_ID.get(point.k)?.name : ''}</p>
-            <h2 className="text-3xl font-black leading-tight drop-shadow">{detail.name}</h2>
+            <h2 className="font-serif text-3xl font-bold leading-tight drop-shadow">{detail.name}</h2>
             {detail.date && <p className="mt-1 text-lg text-amber-300">{detail.date}</p>}
           </div>
         )}
 
         {scene.id === 'time' && point.y0 != null && (
           <div key="time" className="story-fade-up">
-            <p className="text-5xl font-black tabular-nums text-amber-300">{yearLabel(shownYear)}</p>
+            <p className="font-serif text-5xl font-bold tabular-nums text-amber-300">{yearLabel(shownYear)}</p>
             <p className="text-sm text-slate-200">
-              {point.y0 < NOW - 1 ? `Hace ${(NOW - point.y0).toLocaleString('es-ES')} años` : 'Este mismo año'}
+              {point.y0 < NOW - 1
+                ? es
+                  ? `Hace ${(NOW - point.y0).toLocaleString('es-ES')} años`
+                  : `${(NOW - point.y0).toLocaleString('en-US')} years ago`
+                : es
+                  ? 'Este mismo año'
+                  : 'This very year'}
             </p>
-            <div className="relative mt-4 h-10">
+            <div className="relative mt-4 h-11">
               <div className="absolute inset-x-0 top-3 h-1 rounded-full bg-white/25" />
               {[-3000, 0, 1000, 1500, 1800, NOW].map((y) => (
-                <span key={y} className="absolute top-6 -translate-x-1/2 text-[9px] text-slate-400" style={{ left: `${timeX(y) * 100}%` }}>
-                  {y === NOW ? 'hoy' : yearLabel(y || 1)}
+                <span key={y} className="absolute top-6 -translate-x-1/2 text-xs text-slate-400 tabular-nums" style={{ left: `${timeX(y) * 100}%` }}>
+                  {y === NOW ? (es ? 'hoy' : 'today') : yearLabel(y || 1)}
                 </span>
               ))}
               <span className="absolute top-1.5 h-4 w-4 -translate-x-1/2 rounded-full border-2 border-white shadow-lg" style={{ left: `${timeX(shownYear) * 100}%`, background: meta?.color }} />
             </div>
             {sameEra.length > 0 && timeP >= 1 && (
-              <div className="story-fade-up mt-2">
-                <p className="text-[11px] uppercase tracking-wide text-slate-400">En la misma época</p>
+              <div className="story-fade-up mt-3">
+                <p className="text-xs uppercase tracking-wide text-slate-400">{es ? 'En la misma época' : 'In the same era'}</p>
                 <div className="mt-1 flex flex-wrap gap-1.5">
                   {sameEra.map((p) => (
                     <button key={p.id} onClick={() => onOpen(p)} className="rounded-full bg-white/10 px-2.5 py-1 text-xs active:bg-white/20">
@@ -264,7 +278,7 @@ export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, po
               </div>
             )}
             <p className="story-fade-up text-[17px] font-medium leading-snug drop-shadow">{sentences[scene.index ?? 0]}</p>
-            {detail.photo && <p className="mt-2 truncate text-[9px] text-slate-400">Foto: {detail.photo.author} · {detail.photo.license} · Wikimedia Commons</p>}
+            {detail.photo && <p className="mt-2 truncate text-xs text-slate-400">{es ? 'Foto' : 'Photo'}: {detail.photo.author} · {detail.photo.license} · Wikimedia Commons</p>}
           </div>
         )}
 

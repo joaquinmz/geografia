@@ -1,0 +1,113 @@
+{
+  "id": "49-independencia-eeuu",
+  "title": {
+    "es": "La independencia de Estados Unidos",
+    "en": "American independence"
+  },
+  "era": {
+    "year": [1773, 1797]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Estados": "States",
+    "Unidos": "United",
+    "Trece": "Thirteen",
+    "Colonias": "Colonies",
+    "Boston": "Boston",
+    "Filadelfia": "Philadelphia",
+    "George": "George",
+    "Washington": "Washington",
+    "Yorktown": "Yorktown",
+    "Lafayette": "Lafayette",
+    "Francia": "French",
+    "Gran": "Great",
+    "Bretaña": "Britain",
+    "Declaración": "Declaration",
+    "Independencia": "Independence",
+    "Pensilvania": "Pennsylvania"
+  },
+  "sources": [
+    "es:Guerra de Independencia de los Estados Unidos",
+    "en:American Revolutionary War",
+    "en:Boston Tea Party",
+    "en:Boston",
+    "en:United States Declaration of Independence",
+    "en:Philadelphia",
+    "en:George Washington",
+    "en:Siege of Yorktown"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "El motín del té en Boston", "en": "The Boston Tea Party" },
+      "year": 1773,
+      "card": { "es": "16 de diciembre de 1773", "en": "16 December 1773" },
+      "camera": { "center": [-71.0578, 42.3603], "zoom": 6, "duration": 4200 },
+      "zones": [
+        { "ids": ["840"], "color": "#38bdf8", "label": { "es": "Trece Colonias", "en": "Thirteen Colonies" } }
+      ],
+      "markers": [
+        { "label": { "es": "Boston", "en": "Boston" }, "place": "en:Boston", "kind": "star" }
+      ],
+      "text": {
+        "es": "El 16 de diciembre de 1773, colonos de Boston protagonizaron una célebre protesta contra la política fiscal británica que disparó la tensión entre las Trece Colonias y Gran Bretaña. En 1775 estalló la guerra.",
+        "en": "On 16 December 1773, protesters in Boston staged the Boston Tea Party against British policy, escalating tensions between Great Britain and the Thirteen Colonies into war in 1775."
+      },
+      "photo": "Boston_Tea_Party_w.jpg"
+    },
+    {
+      "title": { "es": "4 de julio de 1776", "en": "4 July 1776" },
+      "year": 1776,
+      "card": { "es": "4 de julio de 1776", "en": "4 July 1776" },
+      "camera": { "center": [-75.1636, 39.9528], "zoom": 6.2, "duration": 4000 },
+      "markers": [
+        { "label": { "es": "Filadelfia", "en": "Philadelphia" }, "place": "en:Philadelphia", "kind": "star" }
+      ],
+      "text": {
+        "es": "El 4 de julio de 1776, reunidos en Filadelfia, los representantes de las colonias aprobaron por unanimidad la Declaración de Independencia, el documento fundacional de los Estados Unidos.",
+        "en": "On 4 July 1776, convened in Philadelphia, the Second Continental Congress unanimously adopted the Declaration of Independence, the founding document of the United States."
+      },
+      "photo": "United_States_Declaration_of_Independence.jpg"
+    },
+    {
+      "title": { "es": "Washington y la victoria de Yorktown", "en": "Washington and victory at Yorktown" },
+      "year": 1781,
+      "camera": { "center": [-76.5025, 37.2308], "zoom": 5.8, "duration": 4200 },
+      "arrows": [
+        { "path": [[-71.05, 42.36], [-75.16, 39.95], [-76.5, 37.23]], "color": "#38bdf8", "icon": "⚔️", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Yorktown", "en": "Yorktown" }, "place": "en:Siege of Yorktown", "kind": "battle" }
+      ],
+      "text": {
+        "es": "Al mando del Ejército Continental y con el decisivo apoyo de tropas francesas y de Lafayette, George Washington venció en Yorktown en 1781. Tras la paz de 1783, fue el primer presidente (1789–1797).",
+        "en": "Leading the Continental Army with crucial French and Lafayette support, George Washington won decisively at Yorktown in 1781. After peace in 1783, he became the first US president (1789–1797)."
+      },
+      "ask": {
+        "q": { "es": "¿En qué ciudad se aprobó la Declaración de Independencia el 4 de julio de 1776?", "en": "In which city was the Declaration of Independence adopted on 4 July 1776?" },
+        "options": [
+          { "es": "Filadelfia", "en": "Philadelphia" },
+          { "es": "Boston", "en": "Boston" },
+          { "es": "Yorktown", "en": "Yorktown" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En Filadelfia, Pensilvania, por el Segundo Congreso Continental.",
+          "en": "In Philadelphia, Pennsylvania, by the Second Continental Congress."
+        }
+      },
+      "photo": "Surrender_of_Lord_Cornwallis.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Las tensiones de Boston (1773) desembocaron en la guerra de Independencia en 1775.",
+      "El 4 de julio de 1776 se proclamó en Filadelfia la Declaración de Independencia.",
+      "George Washington venció en Yorktown (1781) y fue el primer presidente de Estados Unidos."
+    ],
+    "en": [
+      "Tensions from Boston (1773) erupted into the Revolutionary War in 1775.",
+      "The Declaration of Independence was adopted in Philadelphia on 4 July 1776.",
+      "George Washington won at Yorktown (1781) and became the first US president."
+    ]
+  }
+}

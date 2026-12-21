@@ -1,0 +1,110 @@
+{
+  "id": "c05-casa-sabiduria",
+  "title": {
+    "es": "La Casa de la Sabiduría de Bagdad",
+    "en": "The House of Wisdom in Baghdad"
+  },
+  "era": {
+    "year": [762, 1040]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Bagdad": "Baghdad",
+    "Irak": "Iraq",
+    "Tigris": "Tigris",
+    "Casa": "House",
+    "Sabiduría": "Wisdom",
+    "Califato": "Caliphate",
+    "Islam": "Islam",
+    "Al-Juarismi": "Al-Khwarizmi",
+    "Juarismi": "Khwarizmi",
+    "Avicena": "Avicenna",
+    "Alhazen": "Alhazen",
+    "Europa": "Europe",
+    "Edad": "Age",
+    "Oro": "Golden"
+  },
+  "sources": [
+    "es:Casa de la sabiduría",
+    "es:Al-Juarismi",
+    "en:House of Wisdom",
+    "en:Baghdad",
+    "en:Islamic Golden Age",
+    "en:Al-Khwarizmi",
+    "en:Ibn al-Haytham",
+    "en:Avicenna",
+    "en:Algebra"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "La biblioteca del mundo en Bagdad", "en": "The world's library in Baghdad" },
+      "year": 800,
+      "card": { "es": "762 · Bagdad", "en": "762 · Baghdad" },
+      "camera": { "center": [44.3661, 33.3153], "zoom": 5.5, "duration": 4200 },
+      "zones": [
+        { "ids": ["368"], "color": "#f59e0b", "label": { "es": "Califato abasí (Irak)", "en": "Abbasid Iraq" } }
+      ],
+      "markers": [
+        { "label": { "es": "Bagdad · Casa de la Sabiduría", "en": "Baghdad · House of Wisdom" }, "place": "en:Baghdad", "kind": "star" }
+      ],
+      "text": {
+        "es": "Fundada en 762 a orillas del río Tigris, Bagdad se convirtió en capital del Califato abasí. Allí floreció la Casa de la Sabiduría, gran biblioteca y centro de traducción que reunió sabios de todo el mundo islámico durante la Edad de Oro del Islam.",
+        "en": "Founded in 762 AD on the banks of the Tigris, Baghdad became the Abbasid capital. Its House of Wisdom flourished as a renowned academy and translation center attracting scholars across the Islamic Golden Age."
+      },
+      "photo": "Maqamat_hariri.jpg"
+    },
+    {
+      "title": { "es": "Al-Juarismi y el nacimiento del álgebra", "en": "Al-Khwarizmi and algebra" },
+      "year": 820,
+      "card": { "es": "c. 820 · Álgebra", "en": "c. 820 · Algebra" },
+      "camera": { "center": [48, 34], "zoom": 4.4, "duration": 4000 },
+      "arrows": [
+        { "path": [[44.36, 33.31], [35, 34], [15, 38], [-4, 40]], "color": "#fbbf24", "ms": 3600 }
+      ],
+      "text": {
+        "es": "Hacia 820 trabajó en la Casa de la Sabiduría el matemático y astrónomo Al-Juarismi (c. 780–850). Sus tratados sistemáticos sobre ecuaciones dieron origen al álgebra y su nombre latinizado inspiró el término algoritmo.",
+        "en": "Around 820, mathematician and astronomer al-Khwarizmi (c. 780–850) worked at the House of Wisdom in Baghdad. His influential mathematical treatises shaped algebra and profoundly influenced both the Islamic world and Europe."
+      },
+      "photo": "Madrid_-_Ciudad_Universitaria,_Monumento_a_Muhammad_al-Juarismi_(cropped).jpg"
+    },
+    {
+      "title": { "es": "Óptica y medicina: Ibn al-Haytham y Avicena", "en": "Optics and medicine: Ibn al-Haytham and Avicenna" },
+      "year": 1020,
+      "clear": true,
+      "camera": { "center": [44.3836, 33.3423], "zoom": 4.6, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Casa de la Sabiduría", "en": "House of Wisdom" }, "place": "es:Casa de la sabiduría", "kind": "star" }
+      ],
+      "text": {
+        "es": "Aquel impulso científico dio frutos durante siglos: Ibn al-Haytham (Alhazen, c. 965–1040) sentó las bases de la óptica moderna en su obra escrita entre 1011 y 1021, mientras Avicena (c. 980–1037) revolucionó la medicina medieval.",
+        "en": "This scholarly tradition flourished for centuries: Ibn al-Haytham (Alhazen, c. 965–1040) pioneered modern optics in his Book of Optics (1011–1021), while Avicenna (Ibn Sina, c. 980–1037) transformed medieval medicine."
+      },
+      "ask": {
+        "q": { "es": "¿Qué sabio de la Casa de la Sabiduría es célebre por sus tratados fundacionales de matemáticas hacia 820?", "en": "Which scholar at the House of Wisdom around 820 wrote foundational works that shaped algebra?" },
+        "options": [
+          { "es": "Al-Juarismi", "en": "Al-Khwarizmi" },
+          { "es": "Avicena", "en": "Avicenna" },
+          { "es": "Ibn al-Haytham", "en": "Ibn al-Haytham" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Al-Juarismi (c. 780–850), astrónomo y matemático jefe de la biblioteca de Bagdad.",
+          "en": "Al-Khwarizmi (c. 780–850), prominent mathematician and astronomer at Baghdad's House of Wisdom."
+        }
+      },
+      "photo": "Ibn_al-Haytham_crop.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La Casa de la Sabiduría de Bagdad fue el gran centro intelectual del Califato abasí.",
+      "Al-Juarismi sistematizó la resolución de ecuaciones y dejó huella en el álgebra.",
+      "Ibn al-Haytham en óptica y Avicena en medicina influyeron decisivamente en la ciencia posterior."
+    ],
+    "en": [
+      "Baghdad's House of Wisdom was a premier intellectual center of the Islamic Golden Age.",
+      "Al-Khwarizmi produced landmark mathematical works that shaped algebra.",
+      "Ibn al-Haytham in optics and Avicenna in medicine deeply influenced later science."
+    ]
+  }
+}

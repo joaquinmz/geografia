@@ -1,0 +1,114 @@
+{
+  "id": "66-descolonizacion-asia",
+  "title": {
+    "es": "La independencia de la India y la descolonización de Asia",
+    "en": "Indian independence and the decolonization of Asia"
+  },
+  "era": {
+    "year": [1885, 1955]
+  },
+  "style": "parchment",
+  "aliases": {
+    "India": "India",
+    "Pakistán": "Pakistan",
+    "Bangladés": "Bangladesh",
+    "Gandhi": "Gandhi",
+    "Mahatma": "Mahatma",
+    "Nueva": "New",
+    "Delhi": "Delhi",
+    "Indonesia": "Indonesia",
+    "Yakarta": "Jakarta",
+    "Bandung": "Bandung",
+    "Java": "Java",
+    "Asia": "Asia",
+    "África": "Africa"
+  },
+  "sources": [
+    "es:Independencia de la India",
+    "es:Mahatma Gandhi",
+    "en:Indian independence movement",
+    "en:Mahatma Gandhi",
+    "en:Partition of India",
+    "en:New Delhi",
+    "en:Indonesian National Revolution",
+    "en:Jakarta",
+    "en:Bandung Conference"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Gandhi y la resistencia no violenta", "en": "Gandhi and nonviolent resistance" },
+      "year": 1931,
+      "card": { "es": "Camino a la independencia", "en": "Road to independence" },
+      "camera": { "center": [77.2089, 28.6139], "zoom": 4.4, "duration": 4200 },
+      "zones": [
+        { "ids": ["356"], "color": "#f59e0b", "label": { "es": "India independiente", "en": "Independent India" } }
+      ],
+      "markers": [
+        { "label": { "es": "Nueva Delhi", "en": "New Delhi" }, "place": "en:New Delhi", "kind": "star" }
+      ],
+      "text": {
+        "es": "Desde la fundación del Congreso Nacional Indio en 1885 creció el movimiento contra el dominio británico. Mahatma Gandhi (1869–1948) lideró la lucha mediante la desobediencia civil no violenta, inspirando movimientos por los derechos civiles en todo el mundo.",
+        "en": "From the founding of the Indian National Congress in 1885, resistance to British rule grew. Mahatma Gandhi (1869–1948) led the campaign through nonviolent civil disobedience, inspiring movements worldwide."
+      },
+      "photo": "Mahatma-Gandhi,_studio,_1931.jpg"
+    },
+    {
+      "title": { "es": "1947: independencia y partición", "en": "1947: independence and partition" },
+      "year": 1947,
+      "card": { "es": "1947", "en": "1947" },
+      "camera": { "center": [76, 26], "zoom": 4.2, "duration": 4000 },
+      "zones": [
+        { "ids": ["356"], "color": "#f59e0b", "label": { "es": "India", "en": "India" } },
+        { "ids": ["586", "050"], "color": "#34d399", "label": { "es": "Pakistán (y luego Bangladés)", "en": "Pakistan (and later Bangladesh)" } }
+      ],
+      "text": {
+        "es": "En 1947 terminó el dominio británico con la partición de la India británica en dos estados independientes: India y Pakistán, de cuya parte oriental surgiría más tarde Bangladés.",
+        "en": "In 1947 British rule ended with the partition of British India into two independent states: India and Pakistan, whose eastern region later became Bangladesh."
+      },
+      "photo": "Brit_IndianEmpireReligions3.jpg"
+    },
+    {
+      "title": { "es": "Indonesia y la Conferencia de Bandung", "en": "Indonesia and the Bandung Conference" },
+      "year": 1955,
+      "card": { "es": "Abril de 1955", "en": "April 1955" },
+      "clear": true,
+      "camera": { "center": [106.83, -6.18], "zoom": 4.8, "duration": 4200 },
+      "zones": [
+        { "ids": ["360"], "color": "#38bdf8", "label": { "es": "Indonesia independiente", "en": "Independent Indonesia" } }
+      ],
+      "markers": [
+        { "label": { "es": "Yakarta", "en": "Jakarta" }, "place": "en:Jakarta", "kind": "star" }
+      ],
+      "text": {
+        "es": "Tras la Segunda Guerra Mundial también luchó por su independencia Indonesia frente al imperio neerlandés. Del 18 al 24 de abril de 1955, veintinueve países de Asia y África se reunieron en la Conferencia de Bandung en Java.",
+        "en": "After World War II, Indonesia also won independence from the Dutch Empire. From 18 to 24 April 1955, twenty-nine Asian and African nations gathered at the Bandung Conference in Java."
+      },
+      "ask": {
+        "q": { "es": "¿Qué método de lucha caracterizó el liderazgo de Mahatma Gandhi en la India?", "en": "Which method defined Mahatma Gandhi's leadership in the Indian independence movement?" },
+        "options": [
+          { "es": "La resistencia no violenta", "en": "Nonviolent resistance" },
+          { "es": "Una invasión naval", "en": "A naval invasion" },
+          { "es": "El aislamiento comercial total", "en": "Total trade isolation" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "La desobediencia civil no violenta, que llevó a la independencia en 1947.",
+          "en": "Nonviolent civil disobedience, guiding India to independence in 1947."
+        }
+      },
+      "photo": "Plenary_session_during_the_Bandung_Conference.png"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Mahatma Gandhi lideró la lucha no violenta por la independencia de la India.",
+      "En 1947 la partición dio origen a India y Pakistán.",
+      "En 1955 veintinueve países recién independizados se reunieron en la Conferencia de Bandung."
+    ],
+    "en": [
+      "Mahatma Gandhi led India's nonviolent struggle for independence.",
+      "In 1947 partition created independent India and Pakistan.",
+      "In 1955 twenty-nine Asian and African states met at the Bandung Conference."
+    ]
+  }
+}

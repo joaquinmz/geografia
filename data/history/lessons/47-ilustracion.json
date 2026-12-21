@@ -1,0 +1,104 @@
+{
+  "id": "47-ilustracion",
+  "title": {
+    "es": "La Ilustración",
+    "en": "The Enlightenment"
+  },
+  "era": {
+    "year": [1680, 1789]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Europa": "Europe",
+    "Francia": "France",
+    "París": "Paris",
+    "Edimburgo": "Edinburgh",
+    "Escocia": "Scotland",
+    "Voltaire": "Voltaire",
+    "Montesquieu": "Montesquieu",
+    "Rousseau": "Rousseau",
+    "Diderot": "Diderot",
+    "Alembert": "Alembert",
+    "Encyclopédie": "Encyclopédie",
+    "Revolución": "Revolution",
+    "Ilustración": "Enlightenment"
+  },
+  "sources": [
+    "es:Ilustración",
+    "es:Encyclopédie",
+    "en:Age of Enlightenment",
+    "en:Voltaire",
+    "en:Montesquieu",
+    "en:Jean-Jacques Rousseau",
+    "en:Encyclopédie",
+    "en:Denis Diderot",
+    "en:Paris",
+    "en:Edinburgh"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "El Siglo de las Luces", "en": "The Age of Reason" },
+      "year": 1720,
+      "card": { "es": "Siglo XVIII", "en": "18th century" },
+      "camera": { "center": [1, 51], "zoom": 4.6, "duration": 4200 },
+      "zones": [
+        { "ids": ["250", "826"], "color": "#38bdf8", "label": { "es": "Focos de la Ilustración", "en": "Enlightenment hubs" } }
+      ],
+      "markers": [
+        { "label": { "es": "París", "en": "Paris" }, "place": "en:Paris", "kind": "star" },
+        { "label": { "es": "Edimburgo", "en": "Edinburgh" }, "place": "en:Edinburgh", "kind": "star" }
+      ],
+      "text": {
+        "es": "La Ilustración fue un gran movimiento intelectual europeo que alcanzó su apogeo en el siglo XVIII en centros como París y Edimburgo. Sus ideas de razón y reforma se extendieron por Europa y América.",
+        "en": "The Age of Enlightenment was an intellectual movement peaking in 18th-century Europe in centres like Paris and Edinburgh, spreading ideas of reason and reform across Europe and the Americas."
+      },
+      "photo": "Salon_de_Madame_Geoffrin.jpg"
+    },
+    {
+      "title": { "es": "Voltaire, Montesquieu y Rousseau", "en": "Voltaire, Montesquieu and Rousseau" },
+      "year": 1750,
+      "camera": { "center": [2.3522, 48.8567], "zoom": 6, "duration": 4000 },
+      "text": {
+        "es": "Pensadores como Voltaire defendieron la libertad de expresión y de religión; Montesquieu formuló la teoría de la separación de poderes presente en muchas constituciones, y Rousseau escribió sobre el contrato social y la desigualdad.",
+        "en": "Thinkers like Voltaire championed freedom of speech and religion; Montesquieu articulated the separation of powers adopted in constitutions worldwide; and Rousseau explored inequality and the social contract."
+      },
+      "ask": {
+        "q": { "es": "¿Qué pensador ilustrado formuló la teoría de la separación de poderes?", "en": "Which Enlightenment philosopher is the main source of the theory of separation of powers?" },
+        "options": [
+          { "es": "Montesquieu", "en": "Montesquieu" },
+          { "es": "Diderot", "en": "Diderot" },
+          { "es": "Voltaire", "en": "Voltaire" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Montesquieu (1689–1755), cuya separación de poderes inspira constituciones en todo el mundo.",
+          "en": "Montesquieu (1689–1755), whose separation of powers shapes modern constitutions."
+        }
+      },
+      "photo": "Charles_Montesquieu.jpg"
+    },
+    {
+      "title": { "es": "La Encyclopédie", "en": "The Encyclopédie" },
+      "year": 1751,
+      "card": { "es": "1751–1772", "en": "1751–1772" },
+      "camera": { "center": [2.35, 48.86], "zoom": 6.4, "duration": 4000 },
+      "text": {
+        "es": "Entre 1751 y 1772, Denis Diderot y Jean le Rond d'Alembert dirigieron en Francia la Encyclopédie, una obra ambiciosa para reunir y difundir el saber de las ciencias, las artes y los oficios.",
+        "en": "Between 1751 and 1772, Denis Diderot and Jean le Rond d'Alembert edited the Encyclopédie in France, a systematic dictionary aiming to gather and spread knowledge of sciences, arts and crafts."
+      },
+      "photo": "Encyclopedie_de_D'Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La Ilustración situó la razón en el centro del pensamiento europeo del siglo XVIII.",
+      "Voltaire, Montesquieu y Rousseau impulsaron derechos, separación de poderes y soberanía.",
+      "Diderot y d'Alembert difundieron el conocimiento en la Encyclopédie (1751–1772)."
+    ],
+    "en": [
+      "The Enlightenment placed reason at the heart of 18th-century European thought.",
+      "Voltaire, Montesquieu and Rousseau shaped liberty, separation of powers and political theory.",
+      "Diderot and d'Alembert spread knowledge through the Encyclopédie (1751–1772)."
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "e01-tartessos-iberos",
+  "title": {
+    "es": "Tartessos, íberos y celtíberos",
+    "en": "Tartessos, Iberians and Celtiberians"
+  },
+  "era": {
+    "year": [-900, -133]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Tartessos": "Tartessos",
+    "Huelva": "Huelva",
+    "Sevilla": "Sevilla",
+    "Cádiz": "Cádiz",
+    "Badajoz": "Badajoz",
+    "Iberia": "Iberia",
+    "Íberos": "Iberians",
+    "Dama": "Dama",
+    "Elche": "Elche",
+    "Madrid": "Madrid",
+    "Numancia": "Numantia",
+    "Soria": "Soria",
+    "Roma": "Rome",
+    "Escipión": "Scipio",
+    "Celtiberia": "Celtiberia",
+    "España": "Spain"
+  },
+  "sources": [
+    "es:Tartessos",
+    "es:Íberos",
+    "es:Celtíberos",
+    "es:Dama de Elche",
+    "en:Tartessos",
+    "en:Iberians",
+    "en:Celtiberians",
+    "en:Lady of Elche",
+    "en:Cádiz",
+    "en:Numantia",
+    "en:Ampurias"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Tartessos y las ciudades fenicias", "en": "Tartessos and Phoenician ports" },
+      "year": -600,
+      "card": { "es": "Suroeste ibérico", "en": "Southwestern Iberia" },
+      "camera": { "center": [-6.2, 37], "zoom": 6.0, "duration": 4200 },
+      "zones": [
+        { "ids": ["724"], "color": "#f59e0b", "label": { "es": "Península ibérica prerromana", "en": "Pre-Roman Iberian Peninsula" } }
+      ],
+      "markers": [
+        { "label": { "es": "Tartessos", "en": "Tartessos" }, "place": "en:Tartessos", "kind": "star" },
+        { "label": { "es": "Cádiz", "en": "Cádiz" }, "place": "en:Cádiz", "kind": "city" }
+      ],
+      "text": {
+        "es": "En el suroeste de la península ibérica (Huelva, Sevilla, Cádiz y Badajoz) floreció Tartessos, una de las civilizaciones antiguas más célebres conocidas por los griegos, junto a puertos como Cádiz, fundada por los fenicios.",
+        "en": "In southwestern Iberia flourished Tartessos, a celebrated ancient civilization from the late Bronze Age to the 5th century BC, alongside Cádiz, one of Western Europe's oldest cities, founded by the Phoenicians."
+      },
+      "photo": "Tartessos_500_BCE.jpg"
+    },
+    {
+      "title": { "es": "Los íberos y la Dama de Elche", "en": "The Iberians and the Lady of Elche" },
+      "year": -400,
+      "card": { "es": "Arte íbero", "en": "Iberian art" },
+      "camera": { "center": [-1.5, 39], "zoom": 5.7, "duration": 4000 },
+      "text": {
+        "es": "A lo largo de la costa este y sur habitaron los íberos, descritos por autores griegos y romanos. De su arte sobresale la Dama de Elche, busto de piedra caliza de 56 centímetros tallado entre los siglos V y IV a. C. y hallado en 1895.",
+        "en": "Along the eastern and southern coasts lived the Iberians, recorded by Greek and Roman writers. Their finest surviving sculpture is the Lady of Elche, a limestone bust from the 4th century BC discovered near Elche in 1895."
+      },
+      "photo": "Dama_de_Elche.jpg"
+    },
+    {
+      "title": { "es": "Celtíberos y la resistencia de Numancia", "en": "Celtiberians and Numantia's resistance" },
+      "year": -133,
+      "card": { "es": "153–133 a. C.", "en": "153–133 BC" },
+      "camera": { "center": [-2.4443, 41.8096], "zoom": 6.4, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Numancia (Soria)", "en": "Numantia (Soria)" }, "place": "en:Numantia", "kind": "battle" }
+      ],
+      "text": {
+        "es": "En el interior y noreste vivían los celtíberos, pueblos de raíz celta que adaptaron la escritura íbera. Su ciudad de Numancia, en Soria, resistió veinte años frente a Roma desde el 153 a. C. hasta su destrucción en el 133 a. C. por Escipión.",
+        "en": "In central and northeastern Iberia lived the Celtiberians, Celtic peoples who adapted the Iberian script. Their stronghold of Numantia in Soria resisted Rome for twenty years from 153 BC until Scipio destroyed it in 133 BC."
+      },
+      "ask": {
+        "q": { "es": "¿Qué ciudad celtíbera resistió veinte años frente a Roma hasta el 133 a. C.?", "en": "Which Celtiberian city resisted Rome for twenty years until 133 BC?" },
+        "options": [
+          { "es": "Numancia", "en": "Numantia" },
+          { "es": "Cádiz", "en": "Cádiz" },
+          { "es": "Elche", "en": "Elche" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Numancia, en la actual Soria, convertida en símbolo de resistencia ante Roma.",
+          "en": "Numantia, in present-day Soria, famed for its twenty-year resistance against Rome."
+        }
+      },
+      "photo": "Numancia_(2).jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Tartessos floreció en el suroeste ibérico junto a enclaves fenicios como Cádiz.",
+      "Los íberos desarrollaron una rica cultura en el este y sur, plasmada en la Dama de Elche.",
+      "Los celtíberos del interior protagonizaron la célebre resistencia de Numancia hasta el 133 a. C."
+    ],
+    "en": [
+      "Tartessos flourished in southwestern Iberia alongside Phoenician trading posts like Cádiz.",
+      "The Iberians thrived along the eastern and southern coasts, crafting works like the Lady of Elche.",
+      "The Celtiberians of the interior staged the famous twenty-year defense of Numantia until 133 BC."
+    ]
+  }
+}

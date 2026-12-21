@@ -1,0 +1,123 @@
+{
+  "id": "g08-corea",
+  "title": {
+    "es": "La guerra de Corea",
+    "en": "The Korean War"
+  },
+  "era": {
+    "year": [1945, 1953]
+  },
+  "style": "night",
+  "aliases": {
+    "Corea": "Korea",
+    "Norte": "North",
+    "Sur": "South",
+    "Seúl": "Seoul",
+    "Pionyang": "Pyongyang",
+    "Inchon": "Incheon",
+    "Incheon": "Incheon",
+    "China": "China",
+    "Unión": "Union",
+    "Soviética": "Soviet",
+    "Estados": "United",
+    "Unidos": "States",
+    "Naciones": "United",
+    "Unidas": "Nations",
+    "Zona": "Zone",
+    "Desmilitarizada": "Demilitarized",
+    "DMZ": "DMZ"
+  },
+  "sources": [
+    "es:Guerra de Corea",
+    "en:Korean War",
+    "en:Seoul",
+    "en:Pyongyang",
+    "en:Battle of Inchon",
+    "en:Incheon",
+    "en:Korean Demilitarized Zone",
+    "en:38th parallel north"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Estalla la guerra en el paralelo 38", "en": "War erupts at the 38th parallel" },
+      "year": 1950,
+      "card": { "es": "25 de junio de 1950", "en": "25 June 1950" },
+      "camera": { "center": [127.0, 38.0], "zoom": 5.8, "duration": 4200 },
+      "zones": [
+        { "ids": ["408"], "color": "#ef4444", "label": { "es": "Corea del Norte", "en": "North Korea" } },
+        { "ids": ["410"], "color": "#38bdf8", "label": { "es": "Corea del Sur", "en": "South Korea" } }
+      ],
+      "markers": [
+        { "label": { "es": "Pionyang", "en": "Pyongyang" }, "place": "en:Pyongyang", "kind": "city" },
+        { "label": { "es": "Seúl", "en": "Seoul" }, "place": "en:Seoul", "kind": "star" }
+      ],
+      "text": {
+        "es": "Dividida tras 1945, la península de Corea entró en guerra el 25 de junio de 1950 entre Corea del Norte, apoyada por China y la Unión Soviética, y Corea del Sur, respaldada por el mando de las Naciones Unidas liderado por Estados Unidos.",
+        "en": "Divided after 1945, the Korean Peninsula erupted into war on 25 June 1950 between North Korea, backed by China and the Soviet Union, and South Korea, supported by the United Nations Command led by the United States."
+      },
+      "photo": "Korean_War_Montage_2.png"
+    },
+    {
+      "title": { "es": "El desembarco de Incheon", "en": "The Incheon landings" },
+      "year": 1950,
+      "card": { "es": "15 de septiembre de 1950", "en": "15 September 1950" },
+      "camera": { "center": [126.75, 37.52], "zoom": 7.0, "duration": 4200 },
+      "arrows": [
+        { "path": [[125.0, 36.8], [126.6, 37.48], [126.99, 37.56]], "color": "#38bdf8", "icon": "⚔️", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Batalla de Incheon", "en": "Battle of Incheon" }, "place": "en:Battle of Inchon", "kind": "battle" }
+      ],
+      "text": {
+        "es": "El 15 de septiembre de 1950 comenzó el desembarco anfibio de Incheon, con unas 75 000 tropas y 261 buques navales. La operación cambió el rumbo del conflicto y permitió recuperar Seúl dos semanas después.",
+        "en": "On 15 September 1950, the amphibious Incheon landings deployed some 75,000 troops and 261 naval vessels, achieving a decisive strategic reversal that led to the recapture of Seoul two weeks later."
+      },
+      "stat": {
+        "value": 75000,
+        "unit": { "es": "tropas", "en": "troops" },
+        "label": { "es": "y 261 buques participaron en Incheon", "en": "and 261 ships joined the Incheon landings" }
+      },
+      "photo": "Battle_of_Inchon.png"
+    },
+    {
+      "title": { "es": "El armisticio de 1953 y la DMZ", "en": "The 1953 armistice and the DMZ" },
+      "year": 1953,
+      "card": { "es": "27 de julio de 1953", "en": "27 July 1953" },
+      "clear": true,
+      "camera": { "center": [127.2, 38.32], "zoom": 6.4, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Zona Desmilitarizada (DMZ)", "en": "Korean DMZ" }, "place": "en:Korean Demilitarized Zone", "kind": "star" }
+      ],
+      "text": {
+        "es": "Tras duros combates y un frente estancado, el conflicto cesó con el armisticio del 27 de julio de 1953. Se estableció la Zona Desmilitarizada (DMZ) en torno al paralelo 38 norte, que todavía hoy divide la península en dos países.",
+        "en": "After fierce fighting and a stalemated front, fighting ended with the armistice on 27 July 1953, creating the Korean Demilitarized Zone (DMZ) intersecting the 38th parallel north, dividing North Korea and South Korea to this day."
+      },
+      "ask": {
+        "q": { "es": "¿Qué desembarco anfibio de septiembre de 1950 permitió recuperar Seúl?", "en": "Which September 1950 amphibious landing led to the recapture of Seoul?" },
+        "options": [
+          { "es": "La batalla de Incheon", "en": "The Battle of Incheon" },
+          { "es": "El armisticio de Pionyang", "en": "The armistice of Pyongyang" },
+          { "es": "El cruce de la DMZ", "en": "The crossing of the DMZ" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El desembarco de Incheon (15 de septiembre de 1950), con 75 000 tropas y 261 buques.",
+          "en": "The Battle of Incheon (15 September 1950), involving 75,000 troops and 261 naval vessels."
+        }
+      },
+      "photo": "070401_Panmunjeom3.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La guerra de Corea (1950–1953) enfrentó a Corea del Norte y Corea del Sur con apoyo de grandes potencias.",
+      "El desembarco anfibio de Incheon (1950) cambió la situación militar y recuperó Seúl.",
+      "El armisticio de 1953 fijó la Zona Desmilitarizada cerca del paralelo 38 norte."
+    ],
+    "en": [
+      "The Korean War (1950–1953) pitted North and South Korea with backing from major allied powers.",
+      "The September 1950 Incheon landings reversed the front and led to Seoul's recapture.",
+      "The 1953 armistice established the DMZ along the 38th parallel north."
+    ]
+  }
+}

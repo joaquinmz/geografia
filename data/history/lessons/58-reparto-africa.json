@@ -1,0 +1,117 @@
+{
+  "id": "58-reparto-africa",
+  "title": {
+    "es": "El reparto de África",
+    "en": "The Scramble for Africa"
+  },
+  "era": {
+    "year": [1869, 1914]
+  },
+  "style": "night",
+  "aliases": {
+    "África": "Africa",
+    "Berlín": "Berlin",
+    "Bismarck": "Bismarck",
+    "Congo": "Congo",
+    "Leopoldo": "Leopold",
+    "Bélgica": "Belgium",
+    "Suez": "Suez",
+    "Egipto": "Egypt",
+    "Etiopía": "Ethiopia",
+    "Menelik": "Menelik",
+    "Adua": "Adwa",
+    "Italia": "Italy",
+    "Francia": "France",
+    "Alemania": "Germany",
+    "España": "Spain",
+    "Portugal": "Portugal",
+    "Reino": "United",
+    "Unido": "Kingdom",
+    "Europa": "Europe",
+    "Estado": "State",
+    "Libre": "Free"
+  },
+  "sources": [
+    "es:Reparto de África",
+    "es:Conferencia de Berlín",
+    "en:Scramble for Africa",
+    "en:Berlin Conference",
+    "en:Berlin",
+    "en:Congo Free State",
+    "en:Suez Canal",
+    "en:Battle of Adwa",
+    "en:Ethiopia"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "La Conferencia de Berlín", "en": "The Berlin Conference" },
+      "year": 1884,
+      "card": { "es": "1884–1885", "en": "1884–1885" },
+      "camera": { "center": [13.405, 52.52], "zoom": 4.4, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Berlín", "en": "Berlin" }, "place": "en:Berlin", "kind": "star" }
+      ],
+      "text": {
+        "es": "Entre 1881 y 1914 siete potencias europeas (Bélgica, Francia, Alemania, Italia, Portugal, España y Reino Unido) colonizaron casi toda África. En la Conferencia de Berlín (1884–1885), organizada por Bismarck, catorce países pactaron las reglas del reparto.",
+        "en": "Between 1881 and 1914, seven European powers colonized nearly all of Africa. At the Berlin Conference (1884–1885), organized by Otto von Bismarck, fourteen nations set rules for the partition of the continent."
+      },
+      "photo": "Kongokonferenz.jpg"
+    },
+    {
+      "title": { "es": "El Canal de Suez y el Congo", "en": "The Suez Canal and the Congo" },
+      "year": 1885,
+      "camera": { "center": [22, 10], "zoom": 2.9, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Canal de Suez", "en": "Suez Canal" }, "place": "en:Suez Canal", "kind": "star" },
+        { "label": { "es": "Estado Libre del Congo", "en": "Congo Free State" }, "place": "en:Congo Free State", "kind": "city" }
+      ],
+      "text": {
+        "es": "Inaugurado en 1869 con 193,3 kilómetros en Egipto, el Canal de Suez acortó el acceso a Asia. En África central, el rey Leopoldo II de Bélgica controló personalmente el Estado Libre del Congo entre 1885 y 1908.",
+        "en": "Opened in 1869 across 193.3 kilometres in Egypt, the Suez Canal transformed maritime strategy. In Central Africa, King Leopold II of Belgium privately controlled the Congo Free State from 1885 to 1908."
+      },
+      "photo": "Colonial_Africa_1913_map.svg"
+    },
+    {
+      "title": { "es": "Etiopía resiste en Adua", "en": "Ethiopia resists at Adwa" },
+      "year": 1896,
+      "card": { "es": "1 de marzo de 1896", "en": "1 March 1896" },
+      "camera": { "center": [38.9733, 14.0189], "zoom": 5.5, "duration": 4000 },
+      "zones": [
+        { "ids": ["231"], "color": "#34d399", "label": { "es": "Etiopía independiente", "en": "Independent Ethiopia" } }
+      ],
+      "markers": [
+        { "label": { "es": "Batalla de Adua", "en": "Battle of Adwa" }, "place": "en:Battle of Adwa", "kind": "battle" }
+      ],
+      "text": {
+        "es": "El 1 de marzo de 1896, el Imperio etíope liderado por el emperador Menelik II derrotó al ejército colonial italiano en la batalla de Adua, logrando preservar la independencia de Etiopía.",
+        "en": "On 1 March 1896, Ethiopian forces led by Emperor Menelik II defeated an Italian colonial army at the Battle of Adwa, preserving Ethiopian independence."
+      },
+      "ask": {
+        "q": { "es": "¿Qué país africano venció a Italia en la batalla de Adua en 1896?", "en": "Which African nation defeated Italy at the Battle of Adwa in 1896?" },
+        "options": [
+          { "es": "Etiopía", "en": "Ethiopia" },
+          { "es": "Egipto", "en": "Egypt" },
+          { "es": "Congo", "en": "Congo" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Etiopía, bajo el mando del emperador Menelik II, defendió su independencia en Adua.",
+          "en": "Ethiopia, under Emperor Menelik II, secured its independence at Adwa."
+        }
+      },
+      "photo": "Adoua_1.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Entre 1881 y 1914 siete potencias europeas colonizaron casi toda África.",
+      "La Conferencia de Berlín (1884–1885) reguló el reparto colonial del continente.",
+      "Etiopía venció en Adua (1896) y logró mantener su independencia."
+    ],
+    "en": [
+      "Between 1881 and 1914 seven European powers colonized most of Africa.",
+      "The Berlin Conference (1884–1885) regulated the colonial partition.",
+      "Ethiopia defeated Italy at Adwa (1896) and defended its independence."
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "54-nacionalismos",
+  "title": {
+    "es": "Revoluciones y nacionalismos: Italia y Alemania",
+    "en": "Revolutions and nationalism: Italy and Germany"
+  },
+  "era": {
+    "year": [1848, 1890]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Europa": "Europe",
+    "Italia": "Italy",
+    "Roma": "Rome",
+    "Garibaldi": "Garibaldi",
+    "Giuseppe": "Giuseppe",
+    "Cavour": "Cavour",
+    "Alemania": "Germany",
+    "Prusia": "Prusia",
+    "Bismarck": "Bismarck",
+    "Otto": "Otto",
+    "Berlín": "Berlin",
+    "Versalles": "Versailles",
+    "Francia": "France",
+    "Risorgimento": "Risorgimento",
+    "Canciller": "Chancellor",
+    "Hierro": "Iron"
+  },
+  "sources": [
+    "es:Unificación de Italia",
+    "es:Unificación de Alemania",
+    "en:Revolutions of 1848",
+    "en:Unification of Italy",
+    "en:Giuseppe Garibaldi",
+    "en:Unification of Germany",
+    "en:Otto von Bismarck",
+    "en:Berlin",
+    "en:Rome",
+    "en:Palace of Versailles"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "La primavera de los pueblos", "en": "The springtime of the peoples" },
+      "year": 1848,
+      "card": { "es": "1848–1849", "en": "1848–1849" },
+      "camera": { "center": [10, 48], "zoom": 4.2, "duration": 4200 },
+      "text": {
+        "es": "Entre enero de 1848 y octubre de 1849 estalló la mayor oleada revolucionaria de la historia europea, conocida como la primavera de los pueblos, desafiando a los regímenes conservadores e impulsando los nacionalismos.",
+        "en": "Between January 1848 and October 1849, the most widespread revolutionary wave in European history swept the continent as the springtime of the peoples, challenging conservative regimes."
+      },
+      "photo": "Horace_Vernet-Barricade_rue_Soufflot.jpg"
+    },
+    {
+      "title": { "es": "La unificación de Italia", "en": "The unification of Italy" },
+      "year": 1861,
+      "card": { "es": "1861 · Risorgimento", "en": "1861 · Risorgimento" },
+      "camera": { "center": [12.4828, 41.8933], "zoom": 5.3, "duration": 4200 },
+      "zones": [
+        { "ids": ["380"], "color": "#34d399", "label": { "es": "Reino de Italia", "en": "Kingdom of Italy" } }
+      ],
+      "markers": [
+        { "label": { "es": "Roma", "en": "Rome" }, "place": "en:Rome", "kind": "star" }
+      ],
+      "text": {
+        "es": "Durante el Risorgimento, figuras como Giuseppe Garibaldi y Cavour unieron los estados divididos de la península itálica, culminando en la creación del Reino de Italia en 1861.",
+        "en": "Through the Risorgimento, leaders including Giuseppe Garibaldi and Cavour unified the divided states of the Italian peninsula, forming the Kingdom of Italy in 1861."
+      },
+      "photo": "Garibaldi_(1866).jpg"
+    },
+    {
+      "title": { "es": "Bismarck y el Imperio alemán", "en": "Bismarck and the German Empire" },
+      "year": 1871,
+      "card": { "es": "18 de enero de 1871", "en": "18 January 1871" },
+      "camera": { "center": [10.5, 51.5], "zoom": 4.8, "duration": 4200 },
+      "zones": [
+        { "ids": ["276"], "color": "#38bdf8", "label": { "es": "Imperio alemán", "en": "German Empire" } }
+      ],
+      "markers": [
+        { "label": { "es": "Berlín", "en": "Berlin" }, "place": "en:Berlin", "kind": "star" },
+        { "label": { "es": "Versalles", "en": "Versailles" }, "place": "en:Palace of Versailles", "kind": "city" }
+      ],
+      "text": {
+        "es": "Bajo la dirección diplomática de Otto von Bismarck, primer canciller de 1871 a 1890, los estados alemanes como Prusia, Baviera y Sajonia se unieron proclamando el Imperio alemán el 18 de enero de 1871.",
+        "en": "Guided by Otto von Bismarck, Germany's first chancellor from 1871 to 1890, German states united into the German Empire on 18 January 1871, transforming European power."
+      },
+      "ask": {
+        "q": { "es": "¿Qué estadista dirigió la unificación alemana y fue su primer canciller de 1871 a 1890?", "en": "Which statesman oversaw German unification and served as its first chancellor from 1871 to 1890?" },
+        "options": [
+          { "es": "Otto von Bismarck", "en": "Otto von Bismarck" },
+          { "es": "Giuseppe Garibaldi", "en": "Giuseppe Garibaldi" },
+          { "es": "Camillo Benso di Cavour", "en": "Camillo Benso di Cavour" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Otto von Bismarck, conocido como el Canciller de Hierro.",
+          "en": "Otto von Bismarck, nicknamed the Iron Chancellor."
+        }
+      },
+      "photo": "A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Las revoluciones de 1848 sacudieron Europa y dieron fuerza a los movimientos nacionales.",
+      "El Risorgimento unificó Italia en 1861 con figuras como Garibaldi y Cavour.",
+      "Otto von Bismarck impulsó el nacimiento del Imperio alemán en 1871."
+    ],
+    "en": [
+      "The 1848 revolutions swept Europe and propelled nationalist movements.",
+      "The Risorgimento unified Italy in 1861 with leaders like Garibaldi and Cavour.",
+      "Otto von Bismarck oversaw the founding of the German Empire in 1871."
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "65-revolucion-china",
+  "title": {
+    "es": "La revolución china",
+    "en": "The Chinese Revolution"
+  },
+  "era": {
+    "year": [1911, 1989]
+  },
+  "style": "night",
+  "aliases": {
+    "China": "China",
+    "República": "Republic",
+    "Popular": "People's",
+    "Kuomintang": "Kuomintang",
+    "Mao": "Mao",
+    "Zedong": "Zedong",
+    "Larga": "Long",
+    "Marcha": "March",
+    "Pekín": "Beijing",
+    "Shanghái": "Shanghai",
+    "Taiwán": "Taiwan",
+    "Deng": "Deng",
+    "Xiaoping": "Xiaoping",
+    "Jiangxi": "Jiangxi",
+    "Rojo": "Red"
+  },
+  "sources": [
+    "es:Revolución china",
+    "es:Guerra civil china",
+    "es:Mao Zedong",
+    "en:Chinese Civil War",
+    "en:Chinese Communist Revolution",
+    "en:Mao Zedong",
+    "en:Long March",
+    "en:Beijing",
+    "en:Shanghai",
+    "en:Deng Xiaoping"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Del fin del imperio a la guerra civil", "en": "From empire's end to civil war" },
+      "year": 1927,
+      "card": { "es": "1911–1949", "en": "1911–1949" },
+      "camera": { "center": [116, 31], "zoom": 4.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["156"], "color": "#ef4444", "label": { "es": "China en revolución", "en": "Revolutionary China" } }
+      ],
+      "markers": [
+        { "label": { "es": "Shanghái", "en": "Shanghai" }, "place": "en:Shanghai", "kind": "battle" }
+      ],
+      "text": {
+        "es": "Tras la revolución de 1911 que derrocó al emperador y creó la República en 1912, China entró en una larga guerra civil desde 1927 entre los nacionalistas del Kuomintang y el Partido Comunista Chino.",
+        "en": "After the 1911 revolution ended imperial rule and founded the Republic in 1912, civil war erupted in 1927 between the Nationalist Kuomintang and the Chinese Communist Party."
+      },
+      "photo": "Communists_Being_Arrested_in_the_Shanghai_Massacre.jpg"
+    },
+    {
+      "title": { "es": "La Larga Marcha", "en": "The Long March" },
+      "year": 1934,
+      "card": { "es": "1934–1935", "en": "1934–1935" },
+      "camera": { "center": [108, 30], "zoom": 4.2, "duration": 4200 },
+      "arrows": [
+        { "path": [[116, 26], [107, 27.5], [103, 30], [109.5, 36.6]], "color": "#ef4444", "icon": "⚔️", "ms": 3800 }
+      ],
+      "text": {
+        "es": "Entre octubre de 1934 y octubre de 1935, unos 100 000 combatientes del Ejército Rojo emprendieron la Larga Marcha desde Jiangxi para escapar del cerco del Kuomintang, consolidando el liderazgo de Mao Zedong.",
+        "en": "Between October 1934 and October 1935, about 100,000 Red Army troops embarked on the Long March retreating from Jiangxi to escape the Kuomintang, cementing Mao Zedong's leadership."
+      },
+      "stat": {
+        "value": 100000,
+        "unit": { "es": "tropas", "en": "troops" },
+        "label": { "es": "iniciaron la Larga Marcha en 1934", "en": "began the Long March in 1934" }
+      },
+      "photo": "Map_of_the_Long_March_1934-1935-en.svg"
+    },
+    {
+      "title": { "es": "1949 y las reformas de Deng Xiaoping", "en": "1949 and Deng Xiaoping's era" },
+      "year": 1949,
+      "card": { "es": "1949", "en": "1949" },
+      "clear": true,
+      "camera": { "center": [116.3975, 39.9067], "zoom": 5.2, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Pekín", "en": "Beijing" }, "place": "en:Beijing", "kind": "star" }
+      ],
+      "text": {
+        "es": "En 1949 Mao Zedong proclamó la República Popular China desde Pekín y el Kuomintang se retiró a Taiwán. Tras la muerte de Mao en 1976, Deng Xiaoping (1978–1989) guió la profunda transformación del país.",
+        "en": "In 1949 Mao Zedong proclaimed the People's Republic of China in Beijing as the Kuomintang retreated to Taiwan. After Mao's death in 1976, Deng Xiaoping (1978–1989) guided China's new direction."
+      },
+      "ask": {
+        "q": { "es": "¿En qué año proclamó Mao Zedong la República Popular China?", "en": "In which year did Mao Zedong proclaim the People's Republic of China?" },
+        "options": [
+          { "es": "1949", "en": "1949" },
+          { "es": "1911", "en": "1911" },
+          { "es": "1976", "en": "1976" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En 1949, tras vencer el Partido Comunista en la guerra civil china.",
+          "en": "In 1949, following the Chinese Communist Party's victory in the civil war."
+        }
+      },
+      "photo": "Mao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La guerra civil china (1927–1949) enfrentó al Kuomintang y al Partido Comunista.",
+      "La Larga Marcha (1934–1935) consolidó a Mao Zedong al frente de los comunistas.",
+      "En 1949 nació la República Popular China y tras 1978 Deng Xiaoping abrió una nueva etapa."
+    ],
+    "en": [
+      "The Chinese Civil War (1927–1949) pitted the Kuomintang against the Communist Party.",
+      "The Long March (1934–1935) cemented Mao Zedong's leadership.",
+      "The People's Republic of China was proclaimed in 1949, followed later by Deng Xiaoping's reforms."
+    ]
+  }
+}

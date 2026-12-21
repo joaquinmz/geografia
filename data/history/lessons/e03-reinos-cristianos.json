@@ -1,0 +1,125 @@
+{
+  "id": "e03-reinos-cristianos",
+  "title": {
+    "es": "Reinos cristianos, Camino de Santiago y 1492",
+    "en": "Christian kingdoms, Way of St. James and 1492"
+  },
+  "era": {
+    "year": [711, 1516]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Asturias": "Asturias",
+    "Covadonga": "Covadonga",
+    "Pelayo": "Pelagius",
+    "Santiago": "Santiago",
+    "Compostela": "Compostela",
+    "Galicia": "Galicia",
+    "Pirineos": "Pirineos",
+    "Navas": "Navas",
+    "Tolosa": "Tolosa",
+    "Alfonso": "Alfonso",
+    "Castilla": "Castile",
+    "Aragón": "Aragon",
+    "Navarra": "Navarre",
+    "Isabel": "Isabella",
+    "Fernando": "Ferdinand",
+    "Reyes": "Monarchs",
+    "Católicos": "Catholic",
+    "Granada": "Granada",
+    "España": "Spain",
+    "Reconquista": "Reconquista",
+    "Camino": "Camino",
+    "Europa": "Europe"
+  },
+  "sources": [
+    "es:Reconquista",
+    "es:Camino de Santiago",
+    "es:Reyes Católicos",
+    "en:Reconquista",
+    "en:Kingdom of Asturias",
+    "en:Covadonga",
+    "en:Way of St. James",
+    "en:Santiago de Compostela",
+    "en:Battle of Las Navas de Tolosa",
+    "en:Catholic Monarchs",
+    "en:Granada"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Covadonga y los reinos del norte", "en": "Covadonga and the northern kingdoms" },
+      "year": 722,
+      "card": { "es": "722 · Asturias", "en": "722 · Asturias" },
+      "camera": { "center": [-5.2, 43.2], "zoom": 6.4, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Covadonga", "en": "Covadonga" }, "place": "en:Covadonga", "kind": "battle" },
+        { "label": { "es": "Reino de Asturias", "en": "Kingdom of Asturias" }, "place": "en:Kingdom of Asturias", "kind": "star" }
+      ],
+      "text": {
+        "es": "Tras la conquista musulmana de 711, surgieron en el norte núcleos cristianos de resistencia. En el verano de 722 la batalla de Covadonga dio origen al Reino de Asturias con Pelayo, inicio tradicional de la Reconquista.",
+        "en": "Following the Muslim conquest of 711, northern Christian polities emerged. In summer 722, Pelagius won the Battle of Covadonga, establishing the Kingdom of Asturias in what is traditionally seen as the start of the Reconquista."
+      },
+      "photo": "Covandoga01.jpg"
+    },
+    {
+      "title": { "es": "El Camino de Santiago", "en": "The Way of St. James" },
+      "year": 1100,
+      "card": { "es": "Ruta europea", "en": "European pilgrimage" },
+      "camera": { "center": [-4.5, 42.6], "zoom": 5.8, "duration": 4200 },
+      "arrows": [
+        { "path": [[-1.3, 43], [-3.7, 42.3], [-5.5, 42.6], [-8.54, 42.88]], "color": "#fbbf24", "ms": 3600 }
+      ],
+      "markers": [
+        { "label": { "es": "Santiago de Compostela", "en": "Santiago de Compostela" }, "place": "en:Santiago de Compostela", "kind": "star" }
+      ],
+      "text": {
+        "es": "Desde el siglo IX el Camino de Santiago unió los reinos hispanos con toda Europa: peregrinos cruzaban los Pirineos rumbo a la catedral de Santiago de Compostela en Galicia, impulsando ciudades, comercio y arte románico.",
+        "en": "Since the 9th century, the Camino de Santiago connected northern Spain with Europe as pilgrims traveled across the peninsula to the cathedral of Santiago de Compostela in Galicia."
+      },
+      "photo": "Santiago_Cathedral_2021_-_west_panorama.jpg"
+    },
+    {
+      "title": { "es": "Las Navas de Tolosa y 1492", "en": "Las Navas de Tolosa and 1492" },
+      "year": 1492,
+      "card": { "es": "1212 y 1492", "en": "1212 and 1492" },
+      "clear": true,
+      "camera": { "center": [-3.6, 38.5], "zoom": 5.5, "duration": 4200 },
+      "zones": [
+        { "ids": ["724"], "color": "#f59e0b", "label": { "es": "Monarquía de los Reyes Católicos", "en": "Spain of the Catholic Monarchs" } }
+      ],
+      "markers": [
+        { "label": { "es": "Granada", "en": "Granada" }, "place": "en:Granada", "kind": "star" }
+      ],
+      "text": {
+        "es": "El 16 de julio de 1212 la coalición de Castilla, Aragón y Navarra venció en Las Navas de Tolosa. Siglos después, el matrimonio de los Reyes Católicos, Isabel I de Castilla y Fernando II de Aragón, unió ambas coronas y culminó con la toma de Granada en 1492.",
+        "en": "On 16 July 1212, allied armies of Castile, Aragon and Navarre won at Las Navas de Tolosa. Later, the marriage of Isabella I of Castile and Ferdinand II of Aragon, the Catholic Monarchs, united their crowns and ended the Reconquista with Granada in 1492."
+      },
+      "ask": {
+        "q": { "es": "¿En qué año culminó la Reconquista con la toma de Granada por los Reyes Católicos?", "en": "In which year did the Reconquista conclude with the capture of Granada by the Catholic Monarchs?" },
+        "options": [
+          { "es": "1492", "en": "1492" },
+          { "es": "1212", "en": "1212" },
+          { "es": "722", "en": "722" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En 1492, tras la unión dinástica de Isabel I de Castilla y Fernando II de Aragón.",
+          "en": "In 1492, under Queen Isabella I of Castile and King Ferdinand II of Aragon."
+        }
+      },
+      "photo": "Ferdinand_of_Aragon,_Isabella_of_Castile.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "El Reino de Asturias tras Covadonga (722) inició la expansión de los reinos cristianos del norte.",
+      "El Camino de Santiago conectó la península ibérica con Europa desde la Edad Media.",
+      "Tras Las Navas de Tolosa (1212), los Reyes Católicos unieron Castilla y Aragón y tomaron Granada en 1492."
+    ],
+    "en": [
+      "The Kingdom of Asturias after Covadonga (722) launched the northern Christian realms.",
+      "The Camino de Santiago linked northern Spain to wider European pilgrimage and culture.",
+      "After Las Navas de Tolosa (1212), the Catholic Monarchs united Castile and Aragon and took Granada in 1492."
+    ]
+  }
+}

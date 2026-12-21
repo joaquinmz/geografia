@@ -1,0 +1,122 @@
+{
+  "id": "56-meiji",
+  "title": {
+    "es": "La Restauración Meiji",
+    "en": "The Meiji Restoration"
+  },
+  "era": {
+    "year": [1854, 1912]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Japón": "Japan",
+    "Meiji": "Meiji",
+    "Mutsuhito": "Mutsuhito",
+    "Perry": "Perry",
+    "Matthew": "Matthew",
+    "Kanagawa": "Kanagawa",
+    "Estados": "United",
+    "Unidos": "States",
+    "Tokio": "Tokyo",
+    "Kioto": "Kyoto",
+    "Tokugawa": "Tokugawa",
+    "Rusia": "Russian",
+    "Manchuria": "Manchuria",
+    "Corea": "Korean",
+    "Convención": "Convention",
+    "Imperio": "Empire"
+  },
+  "sources": [
+    "es:Restauración Meiji",
+    "es:Era Meiji",
+    "en:Meiji Restoration",
+    "en:Meiji (era)",
+    "en:Emperor Meiji",
+    "en:Matthew C. Perry",
+    "en:Tokyo",
+    "en:Kyoto",
+    "en:Russo-Japanese War"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "El fin del aislamiento", "en": "The end of isolation" },
+      "year": 1854,
+      "card": { "es": "1854", "en": "1854" },
+      "camera": { "center": [139.6922, 35.6897], "zoom": 5.5, "duration": 4200 },
+      "arrows": [
+        { "path": [[148, 30], [142, 34], [139.7, 35.4]], "color": "#38bdf8", "icon": "⛵", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Tokio", "en": "Tokyo" }, "place": "en:Tokyo", "kind": "star" }
+      ],
+      "text": {
+        "es": "En 1854 la expedición naval estadounidense de Matthew Perry puso fin al aislamiento de Japón con la Convención de Kanagawa. El país feudal comprendió que debía modernizarse para evitar ser colonizado.",
+        "en": "In 1854, US naval officer Matthew Perry ended Japan's isolationism with the Convention of Kanagawa, confronting feudal Japan with the risk of Western domination."
+      },
+      "photo": "Commodore_Matthew_Calbraith_Perry.png"
+    },
+    {
+      "title": { "es": "1868: comienza la era Meiji", "en": "1868: the Meiji era begins" },
+      "year": 1868,
+      "card": { "es": "1868–1912", "en": "1868–1912" },
+      "clear": true,
+      "camera": { "center": [137.5, 35.3], "zoom": 5.8, "duration": 4000 },
+      "zones": [
+        { "ids": ["392"], "color": "#f59e0b", "label": { "es": "Imperio de Japón", "en": "Empire of Japan" } }
+      ],
+      "markers": [
+        { "label": { "es": "Kioto", "en": "Kyoto" }, "place": "en:Kyoto", "kind": "city" },
+        { "label": { "es": "Tokio", "en": "Tokyo" }, "place": "en:Tokyo", "kind": "star" }
+      ],
+      "text": {
+        "es": "En 1868 la Restauración Meiji devolvió el poder al emperador Meiji (Mutsuhito), poniendo fin al shogunato Tokugawa. En 45 años (1868–1912), Japón pasó de sociedad feudal aislada a potencia industrial moderna.",
+        "en": "In 1868 the Meiji Restoration restored imperial power under Emperor Meiji, ending the Tokugawa shogunate. Over 45 years (1868–1912), Japan transformed from an isolated feudal society into a modern industrial power."
+      },
+      "stat": {
+        "value": 45,
+        "unit": { "es": "años", "en": "years" },
+        "label": { "es": "de transformación acelerada en la era Meiji", "en": "of rapid modernization during the Meiji era" }
+      },
+      "photo": "Mutsuhito-Emperor-Meiji-1873.png"
+    },
+    {
+      "title": { "es": "Nueva potencia en Asia", "en": "A new power in Asia" },
+      "year": 1905,
+      "card": { "es": "1904–1905", "en": "1904–1905" },
+      "camera": { "center": [128, 39], "zoom": 4.5, "duration": 4200 },
+      "arrows": [
+        { "path": [[135.7, 35], [129, 35.1], [123.4, 41.8]], "color": "#ef4444", "icon": "⚔️", "ms": 3400 }
+      ],
+      "text": {
+        "es": "El nuevo poderío japonés quedó demostrado en la guerra ruso-japonesa (1904–1905), disputada en Manchuria y Corea frente al Imperio ruso, consolidando a Japón entre las grandes potencias mundiales.",
+        "en": "Japan's new strength was shown in the Russo-Japanese War (1904–1905) against the Russian Empire over Manchuria and Korea, establishing Japan as a major world power."
+      },
+      "ask": {
+        "q": { "es": "¿En qué año comenzó la Restauración Meiji que modernizó e industrializó Japón?", "en": "In which year did the Meiji Restoration begin Japan's rapid modernization?" },
+        "options": [
+          { "es": "1868", "en": "1868" },
+          { "es": "1854", "en": "1854" },
+          { "es": "1912", "en": "1912" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En 1868, iniciando los 45 años de la era Meiji hasta 1912.",
+          "en": "In 1868, inaugurating the 45-year Meiji era through 1912."
+        }
+      },
+      "photo": "RUSSOJAPANESEWARIMAGE.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La llegada de Matthew Perry en 1854 puso fin al aislamiento japonés.",
+      "La Restauración Meiji de 1868 industrializó y modernizó Japón en pocas décadas.",
+      "Tras la guerra ruso-japonesa (1904–1905), Japón emergió como gran potencia."
+    ],
+    "en": [
+      "Matthew Perry's 1854 expedition ended Japan's long isolation.",
+      "The 1868 Meiji Restoration rapidly modernized and industrialized Japan.",
+      "By the Russo-Japanese War (1904–1905), Japan stood as a major world power."
+    ]
+  }
+}

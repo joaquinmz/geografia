@@ -1,0 +1,110 @@
+{
+  "id": "48-rusia-pedro",
+  "title": {
+    "es": "La Rusia de Pedro el Grande",
+    "en": "Peter the Great's Russia"
+  },
+  "era": {
+    "year": [1682, 1796]
+  },
+  "style": "parchment",
+  "aliases": {
+    "Rusia": "Russia",
+    "Pedro": "Peter",
+    "Grande": "Great",
+    "Moscú": "Moscow",
+    "San": "Saint",
+    "Petersburgo": "Petersburg",
+    "Báltico": "Baltic",
+    "Suecia": "Sweden",
+    "Poltava": "Poltava",
+    "Catalina": "Catherine",
+    "Románov": "Románov",
+    "Eurasia": "Eurasia",
+    "Europa": "Europe"
+  },
+  "sources": [
+    "es:Pedro I de Rusia",
+    "es:Imperio ruso",
+    "en:Peter the Great",
+    "en:Russian Empire",
+    "en:Saint Petersburg",
+    "en:Moscow",
+    "en:Great Northern War",
+    "en:Battle of Poltava",
+    "en:Catherine the Great"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Pedro el Grande y el mar Báltico", "en": "Peter the Great and the Baltic Sea" },
+      "year": 1703,
+      "card": { "es": "1682–1725", "en": "1682–1725" },
+      "camera": { "center": [34, 57], "zoom": 4.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["643"], "color": "#38bdf8", "label": { "es": "Imperio ruso", "en": "Russian Empire" } }
+      ],
+      "markers": [
+        { "label": { "es": "Moscú", "en": "Moscow" }, "place": "en:Moscow", "kind": "city" },
+        { "label": { "es": "San Petersburgo", "en": "Saint Petersburg" }, "place": "en:Saint Petersburg", "kind": "star" }
+      ],
+      "text": {
+        "es": "Zar desde 1682 y primer emperador de Rusia en 1721, Pedro el Grande transformó el país. Fundó San Petersburgo junto al río Neva y el mar Báltico como nueva ventana hacia Europa.",
+        "en": "Tsar from 1682 and Russia's first emperor from 1721, Peter the Great reshaped the state, establishing Saint Petersburg on the Neva River at the Baltic Sea."
+      },
+      "photo": "Peter_de_Grote.jpg"
+    },
+    {
+      "title": { "es": "La batalla de Poltava", "en": "The Battle of Poltava" },
+      "year": 1709,
+      "card": { "es": "8 de julio de 1709", "en": "8 July 1709" },
+      "camera": { "center": [34.5528, 49.6314], "zoom": 5.6, "duration": 4000 },
+      "arrows": [
+        { "path": [[37.6, 55.75], [34.55, 49.63]], "color": "#38bdf8", "icon": "⚔️", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Poltava", "en": "Poltava" }, "place": "en:Battle of Poltava", "kind": "battle" }
+      ],
+      "text": {
+        "es": "Durante la Gran Guerra del Norte (1700–1721) contra Suecia, Pedro venció de forma decisiva en la batalla de Poltava el 8 de julio de 1709, iniciando la supremacía rusa en Europa oriental.",
+        "en": "During the Great Northern War (1700–1721) against Sweden, Tsar Peter won a decisive victory at the Battle of Poltava on 8 July 1709, marking the rise of Russian supremacy in Eastern Europe."
+      },
+      "photo": "Marten's_Poltava.jpg"
+    },
+    {
+      "title": { "es": "Catalina la Grande y un imperio gigante", "en": "Catherine the Great and a vast empire" },
+      "year": 1762,
+      "clear": true,
+      "camera": { "center": [60, 58], "zoom": 2.6, "duration": 4200 },
+      "text": {
+        "es": "Más tarde, Catalina la Grande reinó más de 34 años (1762–1796). El Imperio ruso, en pie de 1721 a 1917, se extendió por inmensos territorios a través del norte de Eurasia.",
+        "en": "Later, Catherine the Great reigned for over 34 years (1762–1796). Lasting from 1721 to 1917, the Russian Empire spanned vast territories across northern Eurasia."
+      },
+      "ask": {
+        "q": { "es": "¿Qué batalla de 1709 aseguró la supremacía rusa frente a Suecia?", "en": "Which 1709 battle secured Russian supremacy over Sweden?" },
+        "options": [
+          { "es": "La batalla de Poltava", "en": "The Battle of Poltava" },
+          { "es": "La batalla de Moscú", "en": "The Battle of Moscow" },
+          { "es": "La batalla del Neva", "en": "The Battle of the Neva" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "La batalla de Poltava (8 de julio de 1709), gran punto de inflexión de la Gran Guerra del Norte.",
+          "en": "The Battle of Poltava (8 July 1709), the decisive battle of the Great Northern War."
+        }
+      },
+      "photo": "Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Pedro el Grande modernizó Rusia, fundó San Petersburgo y proclamó el Imperio ruso en 1721.",
+      "La victoria en Poltava (1709) convirtió a Rusia en gran potencia frente a Suecia.",
+      "Catalina la Grande consolidó un imperio que duró hasta 1917."
+    ],
+    "en": [
+      "Peter the Great founded Saint Petersburg and established the Russian Empire in 1721.",
+      "Victory at Poltava (1709) established Russian power over Sweden.",
+      "Catherine the Great consolidated an empire lasting until 1917."
+    ]
+  }
+}

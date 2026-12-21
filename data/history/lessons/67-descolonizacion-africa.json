@@ -1,0 +1,121 @@
+{
+  "id": "67-descolonizacion-africa",
+  "title": {
+    "es": "Descolonización de África y fin del apartheid",
+    "en": "African decolonization and the end of apartheid"
+  },
+  "era": {
+    "year": [1948, 1999]
+  },
+  "style": "parchment",
+  "aliases": {
+    "África": "Africa",
+    "Ghana": "Ghana",
+    "Acra": "Accra",
+    "Reino": "United",
+    "Unido": "Kingdom",
+    "Kwame": "Kwame",
+    "Nkrumah": "Nkrumah",
+    "Argelia": "Algeria",
+    "Argel": "Algiers",
+    "Francia": "France",
+    "Sudáfrica": "South Africa",
+    "Namibia": "Namibia",
+    "Johannesburgo": "Johannesburg",
+    "Nelson": "Nelson",
+    "Mandela": "Mandela",
+    "Apartheid": "Apartheid"
+  },
+  "sources": [
+    "es:Descolonización de África",
+    "es:Apartheid",
+    "es:Nelson Mandela",
+    "en:Decolonisation of Africa",
+    "en:Kwame Nkrumah",
+    "en:Accra",
+    "en:Algerian War",
+    "en:Algiers",
+    "en:Apartheid",
+    "en:Nelson Mandela",
+    "en:Johannesburg"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Ghana abre el camino", "en": "Ghana leads the way" },
+      "year": 1957,
+      "card": { "es": "1957 · Accra", "en": "1957 · Accra" },
+      "camera": { "center": [-0.2, 7.5], "zoom": 5.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["288"], "color": "#34d399", "label": { "es": "Ghana independiente", "en": "Independent Ghana" } }
+      ],
+      "markers": [
+        { "label": { "es": "Acra", "en": "Accra" }, "place": "en:Accra", "kind": "star" }
+      ],
+      "text": {
+        "es": "Entre mediados de la década de 1950 y 1975 se desplomaron los gobiernos coloniales en África. En 1957, Ghana logró la independencia del Reino Unido con Kwame Nkrumah como primer ministro en Acra.",
+        "en": "From the mid-1950s to 1976, colonial governments across Africa collapsed into sovereign states. In 1957, Ghana gained independence from the United Kingdom with Kwame Nkrumah as its first prime minister."
+      },
+      "photo": "Acca.jpg"
+    },
+    {
+      "title": { "es": "La guerra de Argelia", "en": "The Algerian War" },
+      "year": 1962,
+      "card": { "es": "1954–1962", "en": "1954–1962" },
+      "camera": { "center": [3.0872, 34.5], "zoom": 4.7, "duration": 4200 },
+      "zones": [
+        { "ids": ["012"], "color": "#f59e0b", "label": { "es": "Argelia", "en": "Algeria" } }
+      ],
+      "markers": [
+        { "label": { "es": "Argel", "en": "Algiers" }, "place": "en:Algiers", "kind": "star" }
+      ],
+      "text": {
+        "es": "En el norte del continente, la guerra de Argelia (1954–1962) enfrentó a Francia con el movimiento independentista argelino en un duro conflicto armado que desembocó en la independencia de Argelia.",
+        "en": "In North Africa, the Algerian War (1954–1962) pitted France against the Algerian National Liberation Front in a bitter decolonization conflict that culminated in Algerian independence."
+      },
+      "photo": "La_baie_d'Alger_(cropped).jpg"
+    },
+    {
+      "title": { "es": "Nelson Mandela y el fin del apartheid", "en": "Nelson Mandela and the end of apartheid" },
+      "year": 1994,
+      "card": { "es": "1994 · Sudáfrica", "en": "1994 · South Africa" },
+      "clear": true,
+      "camera": { "center": [25, -28], "zoom": 4.4, "duration": 4200 },
+      "zones": [
+        { "ids": ["710"], "color": "#38bdf8", "label": { "es": "Sudáfrica democrática", "en": "Democratic South Africa" } }
+      ],
+      "markers": [
+        { "label": { "es": "Johannesburgo", "en": "Johannesburg" }, "place": "en:Johannesburg", "kind": "star" }
+      ],
+      "text": {
+        "es": "En Sudáfrica y Namibia el sistema de segregación racial del apartheid rigió desde 1948. Tras su desmantelamiento, Nelson Mandela fue elegido por sufragio universal y presidió Sudáfrica de 1994 a 1999.",
+        "en": "In South Africa and Namibia, institutionalized racial segregation under apartheid lasted from 1948 to 1994. Dismantling its legacy, Nelson Mandela became South Africa's first democratically elected president from 1994 to 1999."
+      },
+      "ask": {
+        "q": { "es": "¿Quién presidió Sudáfrica de 1994 a 1999 tras el fin del apartheid?", "en": "Who served as president of South Africa from 1994 to 1999 after the end of apartheid?" },
+        "options": [
+          { "es": "Nelson Mandela", "en": "Nelson Mandela" },
+          { "es": "Kwame Nkrumah", "en": "Kwame Nkrumah" },
+          { "es": "El primer ministro de Argelia", "en": "The prime minister of Algeria" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Nelson Mandela (1918–2013), activista contra el apartheid y primer presidente elegido por sufragio universal en Sudáfrica.",
+          "en": "Nelson Mandela (1918–2013), anti-apartheid leader and South Africa's first democratically elected president."
+        }
+      },
+      "photo": "Nelson_Mandela_1994.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Entre 1950 y 1975 la mayoría de las colonias africanas pasaron a ser estados soberanos.",
+      "Ghana se independizó en 1957 con Kwame Nkrumah y Argelia obtuvo su independencia en 1962.",
+      "Nelson Mandela presidió Sudáfrica (1994–1999) tras el desmantelamiento del apartheid."
+    ],
+    "en": [
+      "Between the mid-1950s and 1976 most African colonies became independent states.",
+      "Ghana gained independence in 1957 under Kwame Nkrumah, and Algeria in 1962.",
+      "Nelson Mandela became president of South Africa (1994–1999) as apartheid ended."
+    ]
+  }
+}

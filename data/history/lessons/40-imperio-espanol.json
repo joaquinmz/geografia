@@ -1,0 +1,140 @@
+{
+  "id": "40-imperio-espanol",
+  "title": {
+    "es": "El imperio donde no se ponía el sol",
+    "en": "The empire on which the sun never set"
+  },
+  "era": {
+    "year": [1492, 1815]
+  },
+  "style": "parchment",
+  "aliases": {
+    "España": "Spain",
+    "Carlos": "Charles",
+    "Felipe": "Philip",
+    "Madrid": "Madrid",
+    "Sevilla": "Seville",
+    "Escorial": "Escorial",
+    "Portugal": "Portugal",
+    "Potosí": "Potosí",
+    "Bolivia": "Bolivia",
+    "Cerro": "Cerro",
+    "Rico": "Rico",
+    "Manila": "Manila",
+    "Acapulco": "Acapulco",
+    "Filipinas": "Philippines",
+    "América": "Americas",
+    "Europa": "Europe",
+    "Asia": "Asia",
+    "Pacífico": "Pacific",
+    "Galeón": "Galleon"
+  },
+  "sources": [
+    "es:Imperio español",
+    "es:Carlos I de España",
+    "es:Felipe II de España",
+    "en:Spanish Empire",
+    "en:Charles V, Holy Roman Emperor",
+    "en:Philip II of Spain",
+    "en:El Escorial",
+    "en:Seville",
+    "en:Potosí",
+    "en:Manila galleon",
+    "en:Madrid"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "La herencia global de Carlos I", "en": "The global inheritance of Charles V" },
+      "year": 1519,
+      "card": { "es": "Siglo XVI", "en": "16th century" },
+      "camera": { "center": [-3.7, 40.4], "zoom": 4.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["724"], "color": "#f59e0b", "label": { "es": "Monarquía Hispánica", "en": "Spanish Monarchy" } }
+      ],
+      "markers": [
+        { "label": { "es": "Sevilla", "en": "Seville" }, "place": "en:Seville", "kind": "city" },
+        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "star" }
+      ],
+      "text": {
+        "es": "Carlos I (1516–1556), también emperador Carlos V desde 1519, reunió bajo una sola corona reinos en Europa y vastos territorios en América. El Imperio español se convirtió en una potencia de escala mundial.",
+        "en": "Charles I of Spain (1516–1556), also Holy Roman Emperor Charles V from 1519, united European realms with vast American territories, creating an empire on a truly global scale."
+      },
+      "photo": "Mapa_diacrónico_del_Imperio_español.svg"
+    },
+    {
+      "title": { "es": "Felipe II y El Escorial", "en": "Philip II and El Escorial" },
+      "year": 1580,
+      "card": { "es": "1556–1598", "en": "1556–1598" },
+      "camera": { "center": [-4.15, 40.59], "zoom": 6.6, "pitch": 45, "duration": 4000 },
+      "markers": [
+        { "label": { "es": "El Escorial", "en": "El Escorial" }, "place": "en:El Escorial", "kind": "star" }
+      ],
+      "text": {
+        "es": "Su hijo Felipe II reinó en España desde 1556 hasta 1598 y desde 1580 también en Portugal durante sesenta años de unión dinástica. Gobernó sus dominios desde Madrid y el monasterio de El Escorial.",
+        "en": "His son Philip II ruled Spain from 1556 to 1598 and added Portugal in 1580 in a sixty-year union. He governed his worldwide dominions from Madrid and the royal site of El Escorial."
+      },
+      "photo": "Monasterio_de_El_Escorial_en_Madrid.jpg"
+    },
+    {
+      "title": { "es": "La plata de Potosí", "en": "The silver of Potosí" },
+      "year": 1545,
+      "clear": true,
+      "camera": { "center": [-65.7533, -19.5892], "zoom": 5.2, "duration": 4200 },
+      "arrows": [
+        { "path": [[-65.75, -19.58], [-77, -12], [-80, 9], [-66, 18], [-5.99, 37.38]], "color": "#fbbf24", "icon": "⛵", "ms": 4000 }
+      ],
+      "markers": [
+        { "label": { "es": "Potosí", "en": "Potosí" }, "place": "en:Potosí", "kind": "star" }
+      ],
+      "text": {
+        "es": "A 4067 metros de altitud en la actual Bolivia, el hallazgo del Cerro Rico de Potosí en 1545 impulsó una enorme extracción de plata que financió el imperio y circuló por todo el planeta.",
+        "en": "At 4,067 metres altitude in modern Bolivia, the discovery of Potosí's Cerro Rico in 1545 unleashed an extraordinary silver boom that financed the empire and flowed across global trade."
+      },
+      "stat": {
+        "value": 4067,
+        "unit": { "es": "metros", "en": "metres" },
+        "label": { "es": "de altitud de la ciudad minera de Potosí", "en": "elevation of the silver city of Potosí" }
+      },
+      "photo": "Vista_de_la_Villa_Imperial_de_Potosí.jpg"
+    },
+    {
+      "title": { "es": "El Galeón de Manila", "en": "The Manila galleon" },
+      "year": 1565,
+      "card": { "es": "1565–1815", "en": "1565–1815" },
+      "camera": { "center": [-170, 18], "zoom": 2.3, "duration": 4400 },
+      "arrows": [
+        { "path": [[121, 14.6], [145, 22], [175, 32], [-150, 34], [-115, 24], [-99.9, 16.8]], "color": "#38bdf8", "icon": "⛵", "ms": 4200 }
+      ],
+      "text": {
+        "es": "Entre 1565 y 1815, el Galeón de Manila cruzó cada año el océano Pacífico entre Manila, en Filipinas, y Acapulco, en América, uniendo por primera vez de forma regular Asia, América y Europa.",
+        "en": "From 1565 to 1815, the Manila galleons sailed annually across the Pacific between Manila in the Philippines and Acapulco in North America, linking Asia, the Americas and Europe."
+      },
+      "ask": {
+        "q": { "es": "¿Qué dos puertos unía la ruta del Galeón de Manila a través del océano Pacífico?", "en": "Which two ports did the Manila galleon route connect across the Pacific?" },
+        "options": [
+          { "es": "Manila y Acapulco", "en": "Manila and Acapulco" },
+          { "es": "Sevilla y Potosí", "en": "Seville and Potosí" },
+          { "es": "Madrid y Lisboa", "en": "Madrid and Lisbon" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Manila (en Filipinas) y Acapulco (en Nueva España), funcionando durante 250 años de 1565 a 1815.",
+          "en": "Manila in the Philippines and Acapulco in New Spain, sailing from 1565 to 1815."
+        }
+      },
+      "photo": "Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Con Carlos I y Felipe II, la Monarquía Hispánica abarcó Europa, América, África y Asia.",
+      "La plata de Potosí (1545) conectó la economía americana con el comercio mundial.",
+      "El Galeón de Manila enlazó Filipinas y Acapulco entre 1565 y 1815."
+    ],
+    "en": [
+      "Under Charles V and Philip II, the Spanish Empire spanned Europe, the Americas, Africa and Asia.",
+      "Silver from Potosí (1545) transformed global trade.",
+      "The Manila galleon linked the Philippines and Acapulco from 1565 to 1815."
+    ]
+  }
+}

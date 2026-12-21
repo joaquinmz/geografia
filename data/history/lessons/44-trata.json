@@ -1,0 +1,111 @@
+{
+  "id": "44-trata",
+  "title": {
+    "es": "La trata atlántica de esclavos",
+    "en": "The Atlantic slave trade"
+  },
+  "era": {
+    "year": [1482, 1888]
+  },
+  "style": "night",
+  "aliases": {
+    "África": "Africa",
+    "América": "Americas",
+    "Europa": "Europe",
+    "Atlántico": "Atlantic",
+    "Elmina": "Elmina",
+    "Ghana": "Ghana",
+    "Guinea": "Guinea",
+    "Gorée": "Gorée",
+    "Dakar": "Dakar",
+    "Senegal": "Senegal",
+    "Haití": "Haiti",
+    "Francia": "France",
+    "Paso": "Passage",
+    "Medio": "Middle",
+    "Castillo": "Castle",
+    "Revolución": "Revolution"
+  },
+  "sources": [
+    "es:Comercio atlántico de esclavos",
+    "en:Atlantic slave trade",
+    "en:Triangular trade",
+    "en:Middle Passage",
+    "en:Gorée",
+    "en:Elmina Castle",
+    "en:Haitian Revolution",
+    "en:Abolitionism"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "El comercio triangular", "en": "The triangular trade" },
+      "year": 1600,
+      "card": { "es": "El comercio triangular", "en": "Triangular trade" },
+      "camera": { "center": [-28, 18], "zoom": 2.6, "duration": 4400 },
+      "arrows": [
+        { "path": [[-5, 45], [-17.4, 14.6], [-1.35, 5.08]], "color": "#94a3b8", "icon": "⛵", "ms": 3400 },
+        { "path": [[-1.35, 5.08], [-35, 8], [-72, 18.5]], "color": "#ef4444", "delay": 800, "ms": 4000 },
+        { "path": [[-72, 18.5], [-40, 38], [-5, 45]], "color": "#fbbf24", "delay": 1600, "dashed": true, "ms": 3600 }
+      ],
+      "text": {
+        "es": "Durante siglos, barcos europeos recorrieron la ruta triangular: llevaban mercancías de Europa a África, capturaban y trasladaban a millones de personas africanas esclavizadas hacia América en el terrible Paso Medio, y regresaban con productos americanos.",
+        "en": "For centuries, ships sailed the triangular trade: carrying European goods to Africa, forcibly transporting millions of enslaved Africans across the brutal Middle Passage to the Americas, and returning to Europe with colonial goods."
+      },
+      "photo": "Triangle_trade2.png"
+    },
+    {
+      "title": { "es": "Elmina y la isla de Gorée", "en": "Elmina and Gorée Island" },
+      "year": 1550,
+      "clear": true,
+      "camera": { "center": [-9, 10], "zoom": 4.2, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Castillo de Elmina", "en": "Elmina Castle" }, "place": "en:Elmina Castle", "kind": "star" },
+        { "label": { "es": "Isla de Gorée", "en": "Gorée Island" }, "place": "en:Gorée", "kind": "star" }
+      ],
+      "text": {
+        "es": "En la costa africana se levantaron fuertes ligados a este tráfico, como el Castillo de Elmina en Ghana, construido por los portugueses en 1482, y la isla de Gorée frente a Dakar en Senegal.",
+        "en": "Along Africa's coast stood forts tied to this trade, including Elmina Castle in Ghana, built by the Portuguese in 1482 on the Gulf of Guinea, and Gorée Island off Dakar in Senegal."
+      },
+      "photo": "Elmina_Castle_-_Ghana.jpg"
+    },
+    {
+      "title": { "es": "Haití y el abolicionismo", "en": "Haiti and abolitionism" },
+      "year": 1804,
+      "card": { "es": "Resistencia y abolición", "en": "Resistance and abolition" },
+      "camera": { "center": [-72.3, 19], "zoom": 5.5, "duration": 4200 },
+      "zones": [
+        { "ids": ["332"], "color": "#34d399", "label": { "es": "Haití independiente", "en": "Independent Haiti" } }
+      ],
+      "text": {
+        "es": "La Revolución haitiana, rebelión de personas africanas esclavizadas contra el dominio colonial francés, fundó el estado libre de Haití. Desde entonces el movimiento abolicionista cobró fuerza hasta prohibir la esclavitud.",
+        "en": "The Haitian Revolution, an insurrection by enslaved Africans against French colonial rule, founded the free state of Haiti. Across the 18th and 19th centuries, abolitionism gained momentum to end slavery."
+      },
+      "ask": {
+        "q": { "es": "¿Qué país nació de una rebelión triunfante de personas esclavizadas contra el dominio colonial?", "en": "Which nation was founded by a successful rebellion of enslaved people against colonial rule?" },
+        "options": [
+          { "es": "Haití", "en": "Haiti" },
+          { "es": "Francia", "en": "France" },
+          { "es": "Ghana", "en": "Ghana" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Haití, surgido de la Revolución haitiana en la antigua colonia francesa de Saint-Domingue.",
+          "en": "Haiti, born from the Haitian Revolution in the former colony of Saint-Domingue."
+        }
+      },
+      "photo": "Ile-de-goree.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La trata atlántica trasladó forzosamente a millones de africanos hacia América.",
+      "Fuertes como Elmina (1482) y Gorée fueron enclaves clave de aquel tráfico.",
+      "La Revolución haitiana y el abolicionismo impulsaron el fin legal de la esclavitud."
+    ],
+    "en": [
+      "The Atlantic slave trade forcibly transported millions of Africans across the Middle Passage.",
+      "Sites such as Elmina Castle (1482) and Gorée Island were linked to the trade.",
+      "The Haitian Revolution and abolitionism drove the movement to end slavery."
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "41-mogoles",
+  "title": {
+    "es": "El Imperio mogol",
+    "en": "The Mughal Empire"
+  },
+  "era": {
+    "year": [1526, 1707]
+  },
+  "style": "parchment",
+  "aliases": {
+    "India": "India",
+    "Babur": "Babur",
+    "Akbar": "Akbar",
+    "Shah": "Shah",
+    "Jahan": "Jahan",
+    "Taj": "Taj",
+    "Mahal": "Mahal",
+    "Mumtaz": "Mumtaz",
+    "Agra": "Agra",
+    "Delhi": "Delhi",
+    "Yamuna": "Yamuna",
+    "Fatehpur": "Fatehpur",
+    "Sikri": "Sikri",
+    "Fuerte": "Fort",
+    "Rojo": "Red",
+    "Indo": "Indus",
+    "Afganistán": "Afghanistan",
+    "Bangladés": "Bangladesh"
+  },
+  "sources": [
+    "es:Imperio mogol",
+    "es:Taj Mahal",
+    "en:Mughal Empire",
+    "en:Babur",
+    "en:Akbar",
+    "en:Shah Jahan",
+    "en:Taj Mahal",
+    "en:Agra",
+    "en:Delhi",
+    "en:Red Fort",
+    "en:Fatehpur Sikri"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Babur y el nacimiento del imperio", "en": "Babur and the birth of the empire" },
+      "year": 1526,
+      "card": { "es": "1526", "en": "1526" },
+      "camera": { "center": [77.5, 27.5], "zoom": 4.5, "duration": 4200 },
+      "zones": [
+        { "ids": ["356", "586", "050"], "color": "#f59e0b", "label": { "es": "Imperio mogol", "en": "Mughal Empire" } }
+      ],
+      "arrows": [
+        { "path": [[69.2, 34.5], [74.3, 31.5], [77.23, 28.61]], "color": "#ef4444", "icon": "⚔️", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Delhi", "en": "Delhi" }, "place": "en:Delhi", "kind": "star" }
+      ],
+      "text": {
+        "es": "En 1526, Babur fundó en el sur de Asia el Imperio mogol. En su apogeo dominó casi todo el subcontinente indio, desde el valle del Indo y Afganistán hasta Bangladés y el Decán.",
+        "en": "In 1526, Babur founded the Mughal Empire in South Asia. At its height it stretched from Afghanistan and the Indus basin across almost the entire Indian subcontinent to Bangladesh."
+      },
+      "photo": "Joppen1907India1700a.jpg"
+    },
+    {
+      "title": { "es": "Akbar y Fatehpur Sikri", "en": "Akbar and Fatehpur Sikri" },
+      "year": 1571,
+      "card": { "es": "1556–1605", "en": "1556–1605" },
+      "clear": true,
+      "camera": { "center": [77.661, 27.091], "zoom": 6.4, "duration": 4000 },
+      "markers": [
+        { "label": { "es": "Fatehpur Sikri", "en": "Fatehpur Sikri" }, "place": "en:Fatehpur Sikri", "kind": "star" }
+      ],
+      "text": {
+        "es": "El tercer emperador, Akbar el Grande (1556–1605), expandió y consolidó el poder mogol por la India. En 1571 fundó una capital monumental de arenisca roja en Fatehpur Sikri, cerca de Agra.",
+        "en": "The third emperor, Akbar the Great (1556–1605), expanded and consolidated Mughal rule across India. In 1571 he founded a monumental new capital at Fatehpur Sikri near Agra."
+      },
+      "photo": "Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg"
+    },
+    {
+      "title": { "es": "El Taj Mahal y el Fuerte Rojo", "en": "The Taj Mahal and the Red Fort" },
+      "year": 1632,
+      "card": { "es": "Shah Jahan", "en": "Shah Jahan" },
+      "camera": { "center": [78.0419, 27.175], "zoom": 7, "pitch": 45, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Taj Mahal (Agra)", "en": "Taj Mahal (Agra)" }, "place": "en:Taj Mahal", "kind": "star" },
+        { "label": { "es": "Fuerte Rojo (Delhi)", "en": "Red Fort (Delhi)" }, "place": "en:Red Fort", "kind": "city" }
+      ],
+      "text": {
+        "es": "Bajo Shah Jahan (1628–1658) la arquitectura mogol alcanzó su cima. En Agra levantó el Taj Mahal de mármol blanco en honor a su esposa Mumtaz Mahal, y en 1639 mandó construir el Fuerte Rojo en Delhi.",
+        "en": "Under Shah Jahan (1628–1658), Mughal architecture reached its zenith. At Agra he commissioned the white marble Taj Mahal for his wife Mumtaz Mahal, and in 1639 ordered the Red Fort built in Delhi."
+      },
+      "ask": {
+        "q": { "es": "¿Qué emperador mogol mandó construir el Taj Mahal en Agra y el Fuerte Rojo en Delhi?", "en": "Which Mughal emperor commissioned both the Taj Mahal in Agra and the Red Fort in Delhi?" },
+        "options": [
+          { "es": "Shah Jahan", "en": "Shah Jahan" },
+          { "es": "Babur", "en": "Babur" },
+          { "es": "Akbar", "en": "Akbar" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Shah Jahan, quinto emperador mogol, cuyo reinado (1628–1658) marcó la cima arquitectónica del imperio.",
+          "en": "Shah Jahan, fifth Mughal emperor (1628–1658), whose reign marked the peak of Mughal architecture."
+        }
+      },
+      "photo": "Taj_Mahal,_Agra,_India.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Babur fundó el Imperio mogol en la India en 1526.",
+      "Akbar el Grande consolidó el imperio y fundó Fatehpur Sikri en 1571.",
+      "Shah Jahan impulsó el Taj Mahal en Agra y el Fuerte Rojo en Delhi."
+    ],
+    "en": [
+      "Babur founded the Mughal Empire in India in 1526.",
+      "Akbar the Great consolidated Mughal rule and founded Fatehpur Sikri in 1571.",
+      "Shah Jahan built the Taj Mahal in Agra and the Red Fort in Delhi."
+    ]
+  }
+}

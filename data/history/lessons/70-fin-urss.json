@@ -1,0 +1,118 @@
+{
+  "id": "70-fin-urss",
+  "title": {
+    "es": "Caída del Muro y fin de la URSS",
+    "en": "Fall of the Berlin Wall and end of the USSR"
+  },
+  "era": {
+    "year": [1961, 1991]
+  },
+  "style": "night",
+  "aliases": {
+    "Berlín": "Berlin",
+    "Muro": "Wall",
+    "Alemania": "Germany",
+    "Polonia": "Poland",
+    "Gdansk": "Gdańsk",
+    "Solidaridad": "Solidarity",
+    "Moscú": "Moscow",
+    "Gorbachov": "Gorbachev",
+    "Mijaíl": "Mikhail",
+    "Perestroika": "Perestroika",
+    "URSS": "URSS",
+    "Unión": "Union",
+    "Soviética": "Soviet",
+    "Rusia": "Russia"
+  },
+  "sources": [
+    "es:Caída del Muro de Berlín",
+    "es:Disolución de la Unión Soviética",
+    "en:Fall of the Berlin Wall",
+    "en:Berlin Wall",
+    "en:Dissolution of the Soviet Union",
+    "en:Mikhail Gorbachev",
+    "en:Perestroika",
+    "en:Solidarity (Polish trade union)",
+    "en:Gdańsk",
+    "en:Moscow"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Solidaridad y las reformas de Gorbachov", "en": "Solidarity and Gorbachev's reforms" },
+      "year": 1985,
+      "card": { "es": "1980–1989", "en": "1980–1989" },
+      "camera": { "center": [26, 55], "zoom": 4.2, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Gdańsk", "en": "Gdańsk" }, "place": "en:Gdańsk", "kind": "star" },
+        { "label": { "es": "Moscú", "en": "Moscow" }, "place": "en:Moscow", "kind": "city" }
+      ],
+      "text": {
+        "es": "En agosto de 1980 nació en los astilleros de Gdańsk (Polonia) el sindicato independiente Solidaridad. En Moscú, Mijaíl Gorbachov asumió el liderazgo en 1985 e impulsó las reformas de la perestroika y la transparencia para superar el estancamiento.",
+        "en": "In August 1980, the independent trade union Solidarity was founded in Gdańsk, Poland. In Moscow, Mikhail Gorbachev took office in 1985 and launched perestroika and glasnost to reform the stagnating Soviet system."
+      },
+      "photo": "RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_(crop).jpg"
+    },
+    {
+      "title": { "es": "9 de noviembre de 1989: cae el Muro", "en": "9 November 1989: the Wall falls" },
+      "year": 1989,
+      "card": { "es": "9 de noviembre de 1989", "en": "9 November 1989" },
+      "camera": { "center": [13.4411, 52.5044], "zoom": 6.4, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Muro de Berlín", "en": "Berlin Wall" }, "place": "en:Berlin Wall", "kind": "star" }
+      ],
+      "text": {
+        "es": "Levantado desde el 13 de agosto de 1961, el Muro de Berlín dividió la ciudad durante décadas. La noche del 9 de noviembre de 1989 una oleada popular abrió los pasos fronterizos entre Berlín Oriental y Berlín Occidental.",
+        "en": "Built beginning on 13 August 1961, the Berlin Wall separated East and West Berlin for decades. On 9 November 1989, crowds surged to the crossings as border guards opened the barrier."
+      },
+      "photo": "West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+    },
+    {
+      "title": { "es": "26 de diciembre de 1991: fin de la URSS", "en": "26 December 1991: dissolution of the USSR" },
+      "year": 1991,
+      "card": { "es": "1991 · 15 repúblicas", "en": "1991 · 15 republics" },
+      "clear": true,
+      "camera": { "center": [50, 56], "zoom": 3.0, "duration": 4200 },
+      "zones": [
+        { "ids": ["643", "804", "112", "398"], "color": "#38bdf8", "label": { "es": "Nuevas repúblicas independientes", "en": "Newly independent republics" } }
+      ],
+      "markers": [
+        { "label": { "es": "Moscú", "en": "Moscow" }, "place": "en:Moscow", "kind": "star" }
+      ],
+      "text": {
+        "es": "Entre 1990 y el 26 de diciembre de 1991 se disolvió la Unión Soviética y sus 15 repúblicas pasaron a ser estados independientes, poniendo punto final a la época de los bloques.",
+        "en": "Between 1990 and 26 December 1991, the Soviet Union formally dissolved into independent republics, ending the federal Soviet state and reshaping global politics."
+      },
+      "stat": {
+        "value": 15,
+        "unit": { "es": "repúblicas", "en": "republics" },
+        "label": { "es": "nacieron independientes tras disolverse la URSS", "en": "became sovereign states as the USSR dissolved" }
+      },
+      "ask": {
+        "q": { "es": "¿En qué fecha histórica cayó el Muro de Berlín?", "en": "On what historic date did the Berlin Wall fall?" },
+        "options": [
+          { "es": "9 de noviembre de 1989", "en": "9 November 1989" },
+          { "es": "13 de agosto de 1961", "en": "13 August 1961" },
+          { "es": "26 de diciembre de 1991", "en": "26 December 1991" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El 9 de noviembre de 1989, tras décadas de división desde 1961.",
+          "en": "On 9 November 1989, after decades of division since 1961."
+        }
+      },
+      "photo": "Saint_Basil's_Cathedral_and_the_Red_Square.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Solidaridad en Polonia (1980) y la perestroika de Gorbachov (1985) anunciaron cambios profundos.",
+      "El Muro de Berlín cayó el 9 de noviembre de 1989.",
+      "La Unión Soviética se disolvió oficialmente el 26 de diciembre de 1991."
+    ],
+    "en": [
+      "Poland's Solidarity (1980) and Gorbachev's perestroika (1985) signaled major political change.",
+      "The Berlin Wall fell on 9 November 1989.",
+      "The Soviet Union formally dissolved on 26 December 1991."
+    ]
+  }
+}
