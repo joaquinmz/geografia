@@ -1,0 +1,566 @@
+{
+ "id": "25-vikingos",
+ "title": {
+  "es": "Los vikingos",
+  "en": "The Vikings"
+ },
+ "era": {
+  "year": [
+   793,
+   1066
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "Escandinavia": "Escandinavia",
+  "Dinamarca": "Denmark",
+  "Noruega": "Norway",
+  "Suecia": "Sweden",
+  "Lindisfarne": "Lindisfarne",
+  "Inglaterra": "England",
+  "Sevilla": "Sevilla",
+  "Guadalquivir": "Guadalquivir",
+  "Lisboa": "Lisboa",
+  "Cádiz": "Cádiz",
+  "Gijón": "Gijón",
+  "Abderramán II": "Abd Rahman II",
+  "Al-Ándalus": "andalusí",
+  "Normandía": "Normandy",
+  "Rollón": "Rollón",
+  "Carlos el Simple": "Carlos el Simple",
+  "Francia": "Francia",
+  "Sena": "Sena",
+  "Islandia": "Iceland",
+  "Groenlandia": "Greenland",
+  "Leif Erikson": "Leif Erikson",
+  "Vinland": "Vinland",
+  "Terranova": "Newfoundland",
+  "Canadá": "Canada",
+  "L'Anse aux Meadows": "L'Anse aux Meadows",
+  "Colón": "Columbus",
+  "Rus de Kiev": "Rus de Kiev",
+  "Kiev": "Kiev",
+  "Nóvgorod": "Nóvgorod",
+  "Volga": "Volga",
+  "Constantinopla": "Constantinopla",
+  "Guardia varega": "Varangian Guard",
+  "Rurik": "Rurik",
+  "Harald": "Harald",
+  "Stamford": "Stamford",
+  "Europa": "Europe",
+  "América": "America",
+  "Bizancio": "Byzantine"
+ },
+ "sources": [
+  "en:Vikings",
+  "es:Vikingo",
+  "es:Era vikinga",
+  "en:Viking Age",
+  "en:Lindisfarne",
+  "en:Viking ship",
+  "en:Leif Erikson",
+  "en:L'Anse aux Meadows",
+  "en:Kievan Rus'",
+  "en:Rurik",
+  "en:Normandy",
+  "en:Iceland",
+  "en:Greenland",
+  "en:Varangian Guard"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Hombres del norte",
+    "en": "Northmen"
+   },
+   "year": 793,
+   "card": {
+    "es": "793",
+    "en": "793"
+   },
+   "camera": {
+    "center": [
+     6,
+     58
+    ],
+    "zoom": 3.6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "208",
+      "578",
+      "752"
+     ],
+     "color": "#a78bfa",
+     "label": {
+      "es": "Escandinavia",
+      "en": "Scandinavia"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       5.3,
+       60.4
+      ],
+      [
+       2,
+       57.5
+      ],
+      [
+       -1.8025,
+       55.68
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "delay": 1500,
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Lindisfarne",
+      "en": "Lindisfarne"
+     },
+     "place": "en:Lindisfarne",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Los vikingos venían de Escandinavia: Dinamarca, Noruega y Suecia. Eran grandes navegantes, comerciantes y saqueadores. Su era empezó en 793 con el saqueo del monasterio de Lindisfarne, una isla de la costa de Inglaterra.",
+    "en": "Vikings were a seafaring people from Scandinavia (present-day Denmark, Norway, and Sweden), who raided, traded, and settled throughout Europe. Their raids began with the sack of the monastery of Lindisfarne, a tidal island off the coast of England, in 793."
+   },
+   "photo": "Holy_Island_Sunrise_(again)_(15064111624).jpg"
+  },
+  {
+   "title": {
+    "es": "Barcos para mar y río",
+    "en": "Ships for sea and river"
+   },
+   "year": 800,
+   "card": {
+    "es": "El drakkar",
+    "en": "The longship"
+   },
+   "camera": {
+    "center": [
+     6,
+     58
+    ],
+    "zoom": 4.5,
+    "pitch": 45,
+    "duration": 4000
+   },
+   "text": {
+    "es": "Su secreto eran los drakkares: barcos largos, estrechos y flexibles, de tablas superpuestas, a veces con una cabeza de dragón en la proa. Tenían poco calado, así que podían remontar ríos poco profundos y atacar muy tierra adentro.",
+    "en": "Viking ships were slender and flexible boats, clinker built with overlapping planks, and some had a dragon's head protruding from the bow. Their shallow draught let them sail up shallow rivers and travel far inland."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Por qué los barcos vikingos podían atacar ciudades del interior?",
+     "en": "Why could Viking ships attack inland cities?"
+    },
+    "options": [
+     {
+      "es": "Porque volaban con el viento",
+      "en": "They flew with the wind"
+     },
+     {
+      "es": "Porque tenían poco calado y remontaban ríos",
+      "en": "Their shallow draught let them sail up rivers"
+     },
+     {
+      "es": "Porque los llevaban en carros",
+      "en": "They were carried on carts"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Con poco calado, navegaban por ríos poco profundos.",
+     "en": "Their shallow draught let them use shallow rivers."
+    }
+   },
+   "photo": "Moragsoorm.jpg"
+  },
+  {
+   "title": {
+    "es": "Vikingos en Sevilla",
+    "en": "Vikings in Seville"
+   },
+   "year": 844,
+   "card": {
+    "es": "844",
+    "en": "844"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -5,
+     44
+    ],
+    "zoom": 3.6,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -2,
+       50
+      ],
+      [
+       -6,
+       45
+      ],
+      [
+       -9.8,
+       41
+      ],
+      [
+       -9.3,
+       38.6
+      ],
+      [
+       -7.5,
+       36.6
+      ],
+      [
+       -6.0,
+       37.4
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 5000
+    }
+   ],
+   "zones": [
+    {
+     "ids": [
+      "724",
+      "620"
+     ],
+     "color": "#fbbf24",
+     "label": {
+      "es": "Al-Ándalus y la costa atlántica",
+      "en": "Al-Andalus and the Atlantic coast"
+     }
+    }
+   ],
+   "text": {
+    "es": "En 844, unos 4.000 vikingos en 54 naves atacaron Gijón y Lisboa, tomaron Cádiz y remontaron el Guadalquivir. Saquearon Sevilla durante siete días. Abderramán II salió con su ejército y los vikingos huyeron.",
+    "en": "In 844, a Viking expedition attacked Gijón and Lisbon, took Cádiz and sailed up the Guadalquivir: 4000 Vikings in 54 ships. They sacked Sevilla for seven days. When Abd Rahman II came out with his men, the Vikings fled."
+   },
+   "stat": {
+    "value": 54,
+    "unit": {
+     "es": "naves",
+     "en": "ships"
+    },
+    "label": {
+     "es": "remontaron el Guadalquivir",
+     "en": "sailed up the Guadalquivir"
+    }
+   },
+   "photo": "Viking_attack_on_Guérande,_from_a_Saint-Aubin_MS.jpg"
+  },
+  {
+   "title": {
+    "es": "Ríos hasta Constantinopla",
+    "en": "Rivers to Constantinople"
+   },
+   "year": 862,
+   "card": {
+    "es": "862",
+    "en": "862"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     28,
+     52
+    ],
+    "zoom": 3.2,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       18,
+       59.3
+      ],
+      [
+       27,
+       60
+      ],
+      [
+       31.3,
+       58.5
+      ],
+      [
+       30.525,
+       50.45
+      ],
+      [
+       31,
+       46.5
+      ],
+      [
+       29,
+       41
+      ]
+     ],
+     "color": "#67e8f9",
+     "icon": "⛵",
+     "ms": 5500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Rus de Kiev",
+      "en": "Kievan Rus'"
+     },
+     "place": "en:Kievan Rus'",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Hacia el este, los vikingos remontaron los ríos de Rusia. Según la tradición, el jefe varego Rurik fue invitado a gobernar Nóvgorod en 862. De ahí nació la Rus de Kiev. Algunos llegaron a Constantinopla y fueron la guardia del emperador.",
+    "en": "To the east, Vikings travelled the rivers of Russia. According to tradition, the Varangian chieftain Rurik was invited to reign in Novgorod in 862, founding the dynasty of Kievan Rus'. Others reached Constantinople, where the Varangian Guard were bodyguards to the Byzantine emperors."
+   },
+   "photo": "Location_of_Kyivan_Rus.png"
+  },
+  {
+   "title": {
+    "es": "Normandía, tierra de normandos",
+    "en": "Normandy, land of the Northmen"
+   },
+   "year": 911,
+   "card": {
+    "es": "911",
+    "en": "911"
+   },
+   "camera": {
+    "center": [
+     0.17,
+     48.88
+    ],
+    "zoom": 5.5,
+    "pitch": 30,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Normandía",
+      "en": "Normandy"
+     },
+     "place": "en:Normandy",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En Francia remontaban el Sena. En 911 el rey Carlos el Simple llegó a un trato con el jefe vikingo Rollón: le dio el Ducado de Normandía. Sus habitantes se llamaron normandos, «hombres del norte».",
+    "en": "In France the Vikings sailed up the Seine. In 911 the Viking leader Rollón obtained the Duchy of Normandy from King Carlos el Simple. The inhabitants of Normandy are known as Normans, the historic homeland of the Normans."
+   },
+   "photo": "Flag_of_Normandie.svg"
+  },
+  {
+   "title": {
+    "es": "Hasta América",
+    "en": "All the way to America"
+   },
+   "year": 1000,
+   "card": {
+    "es": "Hacia el año 1000",
+    "en": "Around the year 1000"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -30,
+     58
+    ],
+    "zoom": 1.8,
+    "duration": 6000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       5.3,
+       60.4
+      ],
+      [
+       -7,
+       62
+      ],
+      [
+       -18,
+       65
+      ]
+     ],
+     "color": "#67e8f9",
+     "icon": "⛵",
+     "ms": 2500
+    },
+    {
+     "path": [
+      [
+       -18,
+       65
+      ],
+      [
+       -30,
+       66
+      ],
+      [
+       -40,
+       72
+      ]
+     ],
+     "color": "#67e8f9",
+     "icon": "⛵",
+     "delay": 2600,
+     "ms": 2500
+    },
+    {
+     "path": [
+      [
+       -40,
+       72
+      ],
+      [
+       -50,
+       62
+      ],
+      [
+       -55.5333,
+       51.5964
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "⛵",
+     "delay": 5200,
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Islandia",
+      "en": "Iceland"
+     },
+     "place": "en:Iceland",
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "Groenlandia",
+      "en": "Greenland"
+     },
+     "place": "en:Greenland",
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "L'Anse aux Meadows",
+      "en": "L'Anse aux Meadows"
+     },
+     "place": "en:L'Anse aux Meadows",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "De Islandia saltaron a Groenlandia en 982. Y Leif Erikson llegó a una tierra que llamaron Vinland: América, unos 500 años antes que Colón. En L'Anse aux Meadows, en Terranova (Canadá), hay restos de un poblado vikingo de hacia el año 1000.",
+    "en": "From Iceland the Vikings first reached Greenland in 982. Leif Erikson is thought to have been the first European to set foot on continental America, at Vinland, half a millennium before Columbus. L'Anse aux Meadows, in Newfoundland, Canada, is a Norse settlement dating to approximately 1000 CE."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Dónde está el único poblado vikingo seguro de América?",
+     "en": "Where is the only certain Viking settlement in America?"
+    },
+    "options": [
+     {
+      "es": "En Normandía",
+      "en": "In Normandy"
+     },
+     {
+      "es": "En Terranova, Canadá",
+      "en": "In Newfoundland, Canada"
+     },
+     {
+      "es": "En Islandia",
+      "en": "In Iceland"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "L'Anse aux Meadows, en el norte de Terranova.",
+     "en": "L'Anse aux Meadows, on the northern tip of Newfoundland."
+    }
+   },
+   "photo": "Authentic_Viking_recreation.jpg"
+  },
+  {
+   "title": {
+    "es": "El último vikingo",
+    "en": "The last Viking"
+   },
+   "year": 1066,
+   "card": {
+    "es": "1066",
+    "en": "1066"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -1,
+     54
+    ],
+    "zoom": 4.5,
+    "duration": 4500
+   },
+   "zones": [
+    {
+     "ids": [
+      "826"
+     ],
+     "color": "#a78bfa",
+     "label": {
+      "es": "Inglaterra",
+      "en": "England"
+     }
+    }
+   ],
+   "text": {
+    "es": "La era vikinga terminó en 1066, cuando el rey noruego Harald el Despiadado murió en la batalla del puente de Stamford intentando conquistar Inglaterra.",
+    "en": "The Viking Age is usually dated to end in 1066, when King Harald died at the Battle of Stamford Bridge, trying to take England."
+   },
+   "photo": "Bildsten_från_Smiss,_Gotland.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Los vikingos eran navegantes de Escandinavia.",
+   "Saquearon desde Lindisfarne (793) hasta Sevilla (844).",
+   "Fundaron Normandía y la Rus de Kiev.",
+   "Llegaron a América hacia el año 1000."
+  ],
+  "en": [
+   "The Vikings were seafarers from Scandinavia.",
+   "They raided from Lindisfarne (793) to Seville (844).",
+   "They founded Normandy and Kievan Rus'.",
+   "They reached America around the year 1000."
+  ]
+ }
+}

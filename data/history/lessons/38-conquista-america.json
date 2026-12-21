@@ -1,0 +1,470 @@
+{
+ "id": "38-conquista-america",
+ "title": {
+  "es": "La conquista de América",
+  "en": "The conquest of the Americas"
+ },
+ "era": {
+  "year": [
+   1519,
+   1545
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Hernán Cortés": "Hernán Cortés",
+  "Cortés": "Cortés",
+  "Tenochtitlan": "Tenochtitlan",
+  "Tenochtitlán": "Tenochtitlán",
+  "Moctezuma": "Moctezuma",
+  "Malinche": "Malinche",
+  "Tabasco": "Tabasco",
+  "Tlaxcala": "Tlaxcala",
+  "tlaxcaltecas": "Tlaxcalan",
+  "Veracruz": "Veracruz",
+  "Noche Triste": "Noche Triste",
+  "México": "Mexico",
+  "Texcoco": "Texcoco",
+  "Francisco Pizarro": "Francisco Pizarro",
+  "Pizarro": "Pizarro",
+  "Atahualpa": "Atahualpa",
+  "Huáscar": "Huáscar",
+  "Cajamarca": "Cajamarca",
+  "Cuzco": "Cuzco",
+  "Cusco": "Cusco",
+  "Cuarto del Rescate": "Cuarto del Rescate",
+  "Potosí": "Potosí",
+  "Cerro Rico": "Cerro Rico",
+  "Diego Huallpa": "Diego Huallpa",
+  "Bolivia": "Bolivia",
+  "España": "Spain",
+  "Imperio azteca": "Aztec Empire",
+  "Imperio inca": "Inca Empire",
+  "Colón": "Columbus",
+  "América": "Americas",
+  "Viejo Mundo": "Old World",
+  "Nuevo Mundo": "New World",
+  "Intercambio colombino": "Columbian exchange"
+ },
+ "sources": [
+  "en:Spanish conquest of the Aztec Empire",
+  "es:Conquista de México",
+  "en:Hernán Cortés",
+  "en:Tenochtitlan",
+  "en:Moctezuma II",
+  "en:La Malinche",
+  "en:Spanish conquest of the Inca Empire",
+  "es:Conquista del Perú",
+  "en:Francisco Pizarro",
+  "en:Atahualpa",
+  "en:Cajamarca",
+  "en:Cusco",
+  "en:Potosí",
+  "en:Columbian exchange"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Una ciudad sobre un lago",
+    "en": "A city on a lake"
+   },
+   "year": 1519,
+   "card": {
+    "es": "8 de noviembre de 1519",
+    "en": "8 November 1519"
+   },
+   "camera": {
+    "center": [
+     -97.5,
+     19.4
+    ],
+    "zoom": 6.2,
+    "pitch": 35,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -96.13,
+       19.2
+      ],
+      [
+       -97.8,
+       19.5
+      ],
+      [
+       -99.1333,
+       19.4333
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐎",
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Tenochtitlan",
+      "en": "Tenochtitlan"
+     },
+     "place": "en:Tenochtitlan",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Tenochtitlan, la capital del Imperio azteca, estaba construida sobre una isla del lago Texcoco. El 8 de noviembre de 1519 llegó Hernán Cortés con su pequeño ejército y un gran ejército de aliados indígenas. El emperador Moctezuma lo recibió.",
+    "en": "Tenochtitlan, capital of the Aztec Empire, was built on an island in Lake Texcoco. Cortés arrived in Tenochtitlan on 8 November 1519 with his small army of European soldiers and the large allied army of Indigenous peoples. It was the meeting of Cortés and Moctezuma."
+   },
+   "photo": "Vista_completa_de_Tenochtitlán.jpg"
+  },
+  {
+   "title": {
+    "es": "La intérprete",
+    "en": "The interpreter"
+   },
+   "year": 1519,
+   "card": {
+    "es": "La Malinche",
+    "en": "La Malinche"
+   },
+   "camera": {
+    "center": [
+     -99.1333,
+     19.4333
+    ],
+    "zoom": 7,
+    "duration": 3500
+   },
+   "text": {
+    "es": "Cortés contó con una mujer nahua clave: Malintzin, la Malinche. Era una de las 20 esclavas que los indígenas de Tabasco regalaron a los españoles en 1519. Fue su intérprete, consejera e intermediaria.",
+    "en": "Cortés relied on Malintzin, known as La Malinche, a Nahua woman. She was one of 20 enslaved women given to the Spaniards in 1519 by the Amerindians of Tabasco. She acted as an interpreter, advisor, and intermediary for Cortés."
+   },
+   "photo": "MOM_D093_Donna_Marina_(La_Malinche).jpg"
+  },
+  {
+   "title": {
+    "es": "La viruela y la caída",
+    "en": "Smallpox and the fall"
+   },
+   "year": 1521,
+   "card": {
+    "es": "13 de agosto de 1521",
+    "en": "13 August 1521"
+   },
+   "camera": {
+    "center": [
+     -99.1333,
+     19.4333
+    ],
+    "zoom": 8,
+    "pitch": 45,
+    "duration": 4500
+   },
+   "zones": [
+    {
+     "ids": [
+      "484"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "México",
+      "en": "Mexico"
+     }
+    }
+   ],
+   "text": {
+    "es": "En la Noche Triste murieron unos 400 españoles y 4.000 aliados al huir. Pero en 1520 llegó la viruela: una primera ola mató entre 5 y 8 millones de personas. El 13 de agosto de 1521 españoles y tlaxcaltecas tomaron una ciudad hambrienta y enferma.",
+    "en": "During the Noche Triste about 400 Spaniards and 4000 native allies were killed. In 1520, the first wave of smallpox killed 5–8 million people. On 13 August 1521 the Spanish and Tlaxcalan warriors took a city weakened by famine and smallpox."
+   },
+   "stat": {
+    "value": 8,
+    "unit": {
+     "es": "millones",
+     "en": "million"
+    },
+    "label": {
+     "es": "muertos por la viruela en la 1.ª ola (5-8)",
+     "en": "killed by the first smallpox wave (5–8)"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué debilitó más a Tenochtitlan antes del asalto final?",
+     "en": "What weakened Tenochtitlan most before the final assault?"
+    },
+    "options": [
+     {
+      "es": "Un terremoto",
+      "en": "An earthquake"
+     },
+     {
+      "es": "El hambre y la viruela",
+      "en": "Famine and smallpox"
+     },
+     {
+      "es": "Una inundación",
+      "en": "A flood"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "La ciudad estaba debilitada por el hambre y la viruela, una enfermedad nueva en América.",
+     "en": "The city was weakened by famine and smallpox."
+    }
+   },
+   "photo": "Conquista-de-México-por-Cortés-Tenochtitlan-Painting.png"
+  },
+  {
+   "title": {
+    "es": "168 hombres en Cajamarca",
+    "en": "168 men at Cajamarca"
+   },
+   "year": 1532,
+   "card": {
+    "es": "16 de noviembre de 1532",
+    "en": "16 November 1532"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -78,
+     -8
+    ],
+    "zoom": 4.5,
+    "pitch": 30,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -79.5,
+       9
+      ],
+      [
+       -81,
+       0
+      ],
+      [
+       -80.5,
+       -4
+      ],
+      [
+       -78.5175,
+       -7.1575
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "⛵",
+     "ms": 4000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Cajamarca",
+      "en": "Cajamarca"
+     },
+     "place": "en:Cajamarca",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El Imperio inca salía de una guerra civil entre dos hermanos, Huáscar y Atahualpa. Francisco Pizarro, con solo 168 soldados españoles y aliados indígenas, capturó a Atahualpa en Cajamarca el 16 de noviembre de 1532.",
+    "en": "The Inca Empire was in crisis after the conflict between Huáscar and Atahualpa. 168 Spanish soldiers under Francisco Pizarro, with their Indigenous auxiliaries, captured the last Sapa Inca, Atahualpa, at Cajamarca on 16 November 1532."
+   },
+   "stat": {
+    "value": 168,
+    "unit": {
+     "es": "soldados",
+     "en": "soldiers"
+    },
+    "label": {
+     "es": "con Pizarro en Cajamarca",
+     "en": "with Pizarro at Cajamarca"
+    }
+   },
+   "photo": "La_Captura_de_Atahualpa_-_Juan_Lepiani_1920s.png"
+  },
+  {
+   "title": {
+    "es": "El cuarto del rescate",
+    "en": "The ransom room"
+   },
+   "year": 1533,
+   "card": {
+    "es": "1533",
+    "en": "1533"
+   },
+   "camera": {
+    "center": [
+     -75,
+     -10.5
+    ],
+    "zoom": 4.6,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -78.5175,
+       -7.1575
+      ],
+      [
+       -76.5,
+       -10
+      ],
+      [
+       -71.9786,
+       -13.5169
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🐎",
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Cuzco",
+      "en": "Cusco"
+     },
+     "place": "en:Cusco",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Atahualpa ofreció llenar de oro y plata una sala para comprar su libertad: el Cuarto del Rescate, de 22 por 17 pies. Aun así, lo ejecutaron en 1533. Después los conquistadores marcharon hacia Cuzco, la capital inca.",
+    "en": "Atahualpa offered a ransom: the room, now known as the Cuarto del Rescate, measured 22 by 17 feet. He was captured and executed in July-August of the following year, 1533. The conquerors then marched towards Cusco."
+   },
+   "photo": "Atahuallpa,_Inca_XIIII_From_Berlin_Ethnologisches_Museum,_Staatliche_Museen,_Berlin,_Germany.png"
+  },
+  {
+   "title": {
+    "es": "Una montaña de plata",
+    "en": "A mountain of silver"
+   },
+   "year": 1545,
+   "card": {
+    "es": "1545",
+    "en": "1545"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -40,
+     5
+    ],
+    "zoom": 1.6,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -65.7533,
+       -19.5892
+      ],
+      [
+       -50,
+       -15
+      ],
+      [
+       -30,
+       15
+      ],
+      [
+       -6,
+       37
+      ]
+     ],
+     "color": "#e5e7eb",
+     "icon": "🪙",
+     "ms": 4500
+    },
+    {
+     "path": [
+      [
+       -6,
+       37
+      ],
+      [
+       -30,
+       25
+      ],
+      [
+       -60,
+       15
+      ],
+      [
+       -99.1333,
+       19.4333
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "🐄",
+     "delay": 4600,
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Potosí",
+      "en": "Potosí"
+     },
+     "place": "en:Potosí",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En 1545 un buscador indígena, Diego Huallpa, descubrió el Cerro Rico de Potosí, en la actual Bolivia: una montaña de plata. Y empezó el intercambio colombino: plantas, animales y enfermedades cruzaban el océano entre el Viejo y el Nuevo Mundo.",
+    "en": "Diego Huallpa, an indigenous prospector, is credited with the discovery of the Cerro Rico in 1545 at Potosí, in Bolivia, with its extraordinary silver wealth. The Columbian exchange was the transfer of plants, animals, and diseases between the New World and the Old World."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué se encontró en el Cerro Rico de Potosí?",
+     "en": "What was found at the Cerro Rico of Potosí?"
+    },
+    "options": [
+     {
+      "es": "Oro",
+      "en": "Gold"
+     },
+     {
+      "es": "Plata",
+      "en": "Silver"
+     },
+     {
+      "es": "Esmeraldas",
+      "en": "Emeralds"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Una riqueza extraordinaria en plata.",
+     "en": "Extraordinary silver wealth."
+    }
+   },
+   "photo": "Vista_de_la_Villa_Imperial_de_Potosí.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Cortés y sus aliados indígenas tomaron Tenochtitlan en 1521.",
+   "La viruela mató a millones y debilitó a los imperios.",
+   "Pizarro capturó a Atahualpa en Cajamarca en 1532.",
+   "El intercambio colombino unió para siempre dos mundos."
+  ],
+  "en": [
+   "Cortés and his Indigenous allies took Tenochtitlan in 1521.",
+   "Smallpox killed millions and weakened the empires.",
+   "Pizarro captured Atahualpa at Cajamarca in 1532.",
+   "The Columbian exchange joined two worlds for ever."
+  ]
+ }
+}
