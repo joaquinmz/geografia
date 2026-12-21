@@ -1,0 +1,527 @@
+{
+ "id": "29-cruzadas",
+ "title": {
+  "es": "Las Cruzadas",
+  "en": "The Crusades"
+ },
+ "era": {
+  "year": [
+   1095,
+   1291
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Cruzadas": "Cruzadas",
+  "Urbano II": "Urban II",
+  "Clermont": "Clermont",
+  "Jerusalén": "Jerusalem",
+  "Tierra Santa": "Tierra Santa",
+  "Oriente Próximo": "Oriente Próximo",
+  "Saladino": "Saladin",
+  "Hattin": "Hattin",
+  "Cuernos de Hattin": "Cuernos de Hattin",
+  "Egipto": "Egypt",
+  "Siria": "Syria",
+  "Ricardo Corazón de León": "Richard the Lionheart",
+  "Ricardo I": "Richard I",
+  "Inglaterra": "England",
+  "Felipe II": "Philip II",
+  "Francia": "France",
+  "Federico Barbarroja": "Frederick Barbarossa",
+  "Acre": "Acre",
+  "Jaffa": "Jaffa",
+  "Krak des Chevaliers": "Krak des Chevaliers",
+  "Hospitalarios": "Hospitallers",
+  "Templarios": "Templarios",
+  "Constantinopla": "Constantinople",
+  "Inocencio III": "Innocent III",
+  "Zara": "Zara",
+  "mamelucos": "Mamluks",
+  "Mamelucos": "Mamluks",
+  "Europa": "Europe",
+  "Iglesia": "Iglesia",
+  "Speyer": "Speyer",
+  "Alemania": "Germany",
+  "Deus vult": "Deus vult",
+  "Kurdo": "Kurdish"
+ },
+ "sources": [
+  "en:Crusades",
+  "es:Cruzadas",
+  "en:First Crusade",
+  "en:Council of Clermont",
+  "en:Siege of Jerusalem (1099)",
+  "en:Jerusalem",
+  "en:Saladin",
+  "en:Battle of Hattin",
+  "en:Third Crusade",
+  "en:Richard I of England",
+  "en:Krak des Chevaliers",
+  "en:Fourth Crusade",
+  "en:Acre, Israel"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "«¡Dios lo quiere!»",
+    "en": "'God wills it!'"
+   },
+   "year": 1095,
+   "card": {
+    "es": "Noviembre de 1095",
+    "en": "November 1095"
+   },
+   "camera": {
+    "center": [
+     3.08,
+     45.78
+    ],
+    "zoom": 5,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "250"
+     ],
+     "color": "#d97706",
+     "label": {
+      "es": "Francia",
+      "en": "France"
+     }
+    }
+   ],
+   "text": {
+    "es": "En noviembre de 1095, el papa Urbano II reunió un concilio en Clermont, en Francia. En su discurso llamó a los cristianos a conquistar Jerusalén, en manos musulmanas, prometiendo una recompensa espiritual. La multitud gritó: «¡Deus vult!», ¡Dios lo quiere!",
+    "en": "In November 1095 Pope Urban II held the Council of Clermont. He proclaimed a call to arms for Christians to reconquer Jerusalem from the Muslims, with promises of spiritual reward. Urban's appeal reportedly prompted the crowd to cry Deus vult! ('God wills it!')."
+   },
+   "photo": "Passages_d'outremer_Fr5594,_fol._19r,_Concile_de_Clermont.jpg"
+  },
+  {
+   "title": {
+    "es": "La toma de Jerusalén",
+    "en": "The taking of Jerusalem"
+   },
+   "year": 1099,
+   "card": {
+    "es": "15 de julio de 1099",
+    "en": "15 July 1099"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     22,
+     40
+    ],
+    "zoom": 3.1,
+    "duration": 6000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       3.08,
+       45.78
+      ],
+      [
+       10,
+       46
+      ],
+      [
+       20,
+       44
+      ],
+      [
+       28.97,
+       41.01
+      ],
+      [
+       32,
+       38
+      ],
+      [
+       36,
+       34
+      ],
+      [
+       35.2256,
+       31.7789
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 5500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Jerusalén",
+      "en": "Jerusalem"
+     },
+     "place": "en:Siege of Jerusalem (1099)",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "La Primera Cruzada cruzó media Europa y Asia Menor. A la vez, otro grupo armado masacró a judíos en Alemania. El 15 de julio de 1099 tomaron Jerusalén tras un asedio y masacraron a sus habitantes musulmanes y a algunos cristianos del lugar.",
+    "en": "The First Crusade set out for the Holy Land. A parallel rising launched the anti-Jewish Rhineland massacres in western Germany. The siege of Jerusalem ended on 15 July 1099, and the crusaders massacred the Muslim inhabitants and some of the native Christians."
+   },
+   "photo": "Taking_of_Jerusalem_by_the_Crusaders,_15th_July_1099.jpg"
+  },
+  {
+   "title": {
+    "es": "Castillos de piedra",
+    "en": "Castles of stone"
+   },
+   "year": 1142,
+   "card": {
+    "es": "Los Estados cruzados",
+    "en": "The Crusader states"
+   },
+   "camera": {
+    "center": [
+     36.2947,
+     34.757
+    ],
+    "zoom": 8.5,
+    "pitch": 55,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Krak des Chevaliers",
+      "en": "Krak des Chevaliers"
+     },
+     "place": "en:Krak des Chevaliers",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Para defender lo conquistado nacieron órdenes de monjes guerreros, como los Templarios y los Hospitalarios. Los Hospitalarios, que empezaron cuidando enfermos, levantaron el Krak des Chevaliers, en Siria: uno de los castillos medievales mejor conservados del mundo.",
+    "en": "To protect pilgrims, knightly orders such as the Templars were founded, and the Hospitallers evolved from a nursing confraternity into a military order. Krak des Chevaliers, in Syria, is one of the most important preserved medieval castles in the world."
+   },
+   "ask": {
+    "q": {
+     "es": "¿A qué se dedicaban los Hospitalarios antes de ser una orden militar?",
+     "en": "What did the Hospitallers do before becoming a military order?"
+    },
+    "options": [
+     {
+      "es": "A cuidar enfermos",
+      "en": "Nursing the sick"
+     },
+     {
+      "es": "A comerciar seda",
+      "en": "Trading silk"
+     },
+     {
+      "es": "A construir barcos",
+      "en": "Building ships"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Empezaron como una cofradía que cuidaba enfermos.",
+     "en": "They began as a nursing confraternity."
+    }
+   },
+   "photo": "KRAK_DES_CHEVALIERS_-_GAR_-_6-00.jpg"
+  },
+  {
+   "title": {
+    "es": "Saladino",
+    "en": "Saladin"
+   },
+   "year": 1187,
+   "card": {
+    "es": "4 de julio de 1187",
+    "en": "4 July 1187"
+   },
+   "camera": {
+    "center": [
+     35.3,
+     32.4
+    ],
+    "zoom": 7.2,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       35.4444,
+       32.8036
+      ],
+      [
+       35.4,
+       32.3
+      ],
+      [
+       35.2256,
+       31.7789
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "🏇",
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Hattin",
+      "en": "Hattin"
+     },
+     "place": "en:Battle of Hattin",
+     "kind": "battle"
+    },
+    {
+     "label": {
+      "es": "Jerusalén",
+      "en": "Jerusalem"
+     },
+     "place": "en:Jerusalem",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Saladino, un sultán de origen kurdo, unió Egipto y Siria. El 4 de julio de 1187 aplastó a los cruzados en los Cuernos de Hattin, junto a un volcán apagado. Ese mismo año recuperó Jerusalén.",
+    "en": "Saladin, a Sunni Muslim ruler of Kurdish origin, united Egypt and Muslim Syria. On 4 July 1187, at the Battle of Hattin, named after a nearby extinct volcano, he captured or killed the vast majority of the Crusader forces. Saladin captured Jerusalem in 1187."
+   },
+   "photo": "Saladin_Guy.jpg"
+  },
+  {
+   "title": {
+    "es": "La cruzada de los reyes",
+    "en": "The Kings' Crusade"
+   },
+   "year": 1191,
+   "card": {
+    "es": "1189 – 1192",
+    "en": "1189 – 1192"
+   },
+   "camera": {
+    "center": [
+     24,
+     37
+    ],
+    "zoom": 3.0,
+    "duration": 6000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -1,
+       51.5
+      ],
+      [
+       -1,
+       46
+      ],
+      [
+       5,
+       43.3
+      ],
+      [
+       15,
+       38
+      ],
+      [
+       25,
+       35
+      ],
+      [
+       35.0817,
+       32.9278
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🦁",
+     "ms": 5500
+    },
+    {
+     "path": [
+      [
+       11,
+       49
+      ],
+      [
+       20,
+       45
+      ],
+      [
+       28.97,
+       41.01
+      ],
+      [
+       33,
+       37.5
+      ],
+      [
+       35.0817,
+       32.9278
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "👑",
+     "delay": 500,
+     "ms": 5500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Acre",
+      "en": "Acre"
+     },
+     "place": "en:Acre, Israel",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Tres reyes respondieron: Ricardo Corazón de León de Inglaterra, Felipe II de Francia y el emperador Federico Barbarroja. La Tercera Cruzada recuperó Acre y Jaffa, pero Jerusalén siguió en manos musulmanas.",
+    "en": "The Third Crusade was led by King Philip II of France, King Richard I of England, and Emperor Frederick Barbarossa. It recaptured the important cities of Acre and Jaffa, though Jerusalem remained under Muslim control."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Consiguió la Tercera Cruzada recuperar Jerusalén?",
+     "en": "Did the Third Crusade recover Jerusalem?"
+    },
+    "options": [
+     {
+      "es": "Sí, en 1192",
+      "en": "Yes, in 1192"
+     },
+     {
+      "es": "No, solo Acre y Jaffa",
+      "en": "No, only Acre and Jaffa"
+     },
+     {
+      "es": "Sí, y también El Cairo",
+      "en": "Yes, and Cairo too"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Recuperó Acre y Jaffa, pero Jerusalén siguió en manos de Saladino.",
+     "en": "It recaptured Acre and Jaffa, but Jerusalem remained under Muslim control."
+    }
+   },
+   "photo": "Church_of_Fontevraud_Abbey_Richard_I_effigy.jpg"
+  },
+  {
+   "title": {
+    "es": "Cristianos contra cristianos",
+    "en": "Christians against Christians"
+   },
+   "year": 1204,
+   "card": {
+    "es": "1204",
+    "en": "1204"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     21,
+     42
+    ],
+    "zoom": 4,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       12.34,
+       45.44
+      ],
+      [
+       15,
+       43
+      ],
+      [
+       19,
+       39
+      ],
+      [
+       24,
+       37.5
+      ],
+      [
+       26.5,
+       40
+      ],
+      [
+       28.97,
+       41.01
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "La Cuarta Cruzada, convocada por Inocencio III, debía ir a Jerusalén. Pero por problemas de dinero y política acabó asediando Zara y, en 1204, saqueando Constantinopla.",
+    "en": "The Fourth Crusade, called by Pope Innocent III, was meant to recapture Jerusalem. However, a sequence of economic and political events culminated in the 1202 siege of Zara and the 1204 sack of Constantinople."
+   },
+   "photo": "ConquestOfConstantinopleByTheCrusadersIn1204.jpg"
+  },
+  {
+   "title": {
+    "es": "El final en Acre",
+    "en": "The end at Acre"
+   },
+   "year": 1291,
+   "card": {
+    "es": "1291",
+    "en": "1291"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     35.0817,
+     32.9278
+    ],
+    "zoom": 7.5,
+    "pitch": 40,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Acre",
+      "en": "Acre"
+     },
+     "place": "en:Acre, Israel",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Los mamelucos de Egipto reunificaron Egipto y Siria y atacaron los Estados cruzados. En 1291 tomaron sus últimas fortalezas, entre ellas Acre. Los cruzados abandonaron sus últimas posesiones: casi dos siglos de guerras, entre 1096 y 1291.",
+    "en": "Having reunited Egypt and Muslim Syria by 1260, the Mamluks attacked the Crusader states, capturing the Crusaders' last mainland strongholds in 1291. The Crusades lasted almost two centuries, between 1096 and 1291."
+   },
+   "photo": "Acre_-_Akko_6_-_the_fishing_port_(6658890981).jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "El papa Urbano II llamó a la cruzada en 1095.",
+   "Los cruzados tomaron Jerusalén en 1099 y Saladino la recuperó en 1187.",
+   "La Cuarta Cruzada saqueó Constantinopla en 1204.",
+   "Acabaron con la caída de Acre en 1291."
+  ],
+  "en": [
+   "Pope Urban II called the crusade in 1095.",
+   "Crusaders took Jerusalem in 1099; Saladin retook it in 1187.",
+   "The Fourth Crusade sacked Constantinople in 1204.",
+   "They ended with the fall of Acre in 1291."
+  ]
+ }
+}
