@@ -1,0 +1,416 @@
+{
+ "id": "16-roma-republica",
+ "title": {
+  "es": "La República romana",
+  "en": "The Roman Republic"
+ },
+ "era": {
+  "year": [
+   -509,
+   -27
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Roma": "Rome",
+  "República romana": "Roman Republic",
+  "Tarquinio el Soberbio": "Tarquin the Proud",
+  "Tarquinio": "Tarquin",
+  "Lucrecia": "Lucretia",
+  "Senado": "Senate",
+  "Imperio romano": "Roman Empire",
+  "Mediterráneo": "Mediterranean",
+  "galos": "Gauls",
+  "Galia": "Gaul",
+  "Italia": "Italy",
+  "Cartago": "Carthage",
+  "Túnez": "Tunisia",
+  "Sicilia": "Sicily",
+  "Aníbal": "Hannibal",
+  "Vía Apia": "Appian Way",
+  "Apio Claudio": "Appius Claudius",
+  "Apio Claudio el Ciego": "Appius Claudius Caecus",
+  "Brindisi": "Brindisi",
+  "UNESCO": "UNESCO",
+  "Julio César": "Julius Caesar",
+  "César": "Caesar",
+  "Pompeyo": "Pompey",
+  "Rubicón": "Rubicon",
+  "Bruto": "Brutus",
+  "Casio": "Cassius",
+  "Octaviano": "Octavian",
+  "Augusto": "Augustus",
+  "Marco Antonio": "Mark Antony",
+  "Cleopatra": "Cleopatra",
+  "Accio": "Actium",
+  "Europa occidental": "western Europe",
+  "Idus de marzo": "Ides of March",
+  "samnitas": "Samnite"
+ },
+ "sources": [
+  "es:República romana",
+  "en:Roman Republic",
+  "en:Roman Senate",
+  "en:Punic Wars",
+  "en:Julius Caesar",
+  "en:Crossing the Rubicon",
+  "en:Assassination of Julius Caesar",
+  "en:Appian Way"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Adiós al rey",
+    "en": "Goodbye to the king"
+   },
+   "year": -509,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 7.5,
+    "duration": 4500
+   },
+   "highlight": [
+    "380"
+   ],
+   "text": {
+    "es": "Según la tradición, en el 509 a. C. los romanos expulsaron a su último rey, Tarquinio el Soberbio. El poder del rey pasó a dos cónsules elegidos para un año, que podían vetarse el uno al otro. Así empezó la República, que duraría hasta el 27 a. C.",
+    "en": "According to tradition, in 509 BC the Romans expelled their last king, Tarquin the Proud. The king's powers were transferred to two separate consuls elected for a term of one year, each capable of checking his colleague by veto. So began the Republic, which lasted until 27 BC."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Por qué había dos cónsules y no uno?",
+     "en": "Why were there two consuls instead of one?"
+    },
+    "options": [
+     {
+      "es": "Para que cada uno pudiera frenar al otro",
+      "en": "So that each could check the other"
+     },
+     {
+      "es": "Uno para la paz y otro para la guerra",
+      "en": "One for peace and one for war"
+     },
+     {
+      "es": "Porque Roma tenía dos ciudades",
+      "en": "Because Rome had two cities"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Cada cónsul podía vetar al otro: así nadie volvería a tener todo el poder, como el rey.",
+     "en": "Each consul was capable of checking his colleague by veto, so no one would hold all the power, like the king."
+    }
+   },
+   "photo": "Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png"
+  },
+  {
+   "title": {
+    "es": "El Senado",
+    "en": "The Senate"
+   },
+   "year": -312,
+   "camera": {
+    "center": [
+     12.48,
+     41.89
+    ],
+    "zoom": 9,
+    "pitch": 40,
+    "duration": 4000
+   },
+   "text": {
+    "es": "El Senado, la asamblea de los aristócratas, fue convirtiéndose en el centro del gobierno. Los plebeyos lucharon durante generaciones contra los patricios hasta lograr, por ejemplo, poder ser cónsules. Tras ser saqueada por los galos hacia el 387 a. C., Roma conquistó casi toda Italia.",
+    "en": "The Senate, the assembly of the aristocracy, became the central organ of government. The plebeians struggled for generations against the patricians until they won, for example, access to the consulship. After the Gauls sacked Rome around 387 BC, Rome conquered most of the Italian peninsula."
+   },
+   "photo": "Roman_republic,_territory_44_BC.svg"
+  },
+  {
+   "title": {
+    "es": "La reina de las calzadas",
+    "en": "The queen of roads"
+   },
+   "year": -312,
+   "camera": {
+    "center": [
+     15.2,
+     41.3
+    ],
+    "zoom": 6.2,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Vía Apia",
+      "en": "Appian Way"
+     },
+     "place": "en:Appian Way",
+     "kind": "star"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       12.5,
+       41.9
+      ],
+      [
+       13.0,
+       41.5
+      ],
+      [
+       13.6,
+       41.25
+      ],
+      [
+       14.3,
+       41.08
+      ],
+      [
+       14.78,
+       41.13
+      ],
+      [
+       15.8,
+       40.9
+      ],
+      [
+       16.6,
+       40.67
+      ],
+      [
+       17.94,
+       40.64
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🏛️",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "En el 312 a. C., durante las guerras samnitas, el censor Apio Claudio empezó la Vía Apia como camino militar hacia el sur. Llegó hasta Brindisi y la llamaron «la reina de las largas calzadas». En 2024 entró en la lista del patrimonio mundial de la UNESCO.",
+    "en": "In 312 BC, during the Samnite Wars, the censor Appius Claudius Caecus began the Appian Way as a military road to the south. It connected Rome to Brindisi and was called “the queen of the long roads”. In 2024 it entered the UNESCO World Heritage List."
+   },
+   "photo": "Appian_Way.jpg"
+  },
+  {
+   "title": {
+    "es": "Roma contra Cartago",
+    "en": "Rome against Carthage"
+   },
+   "year": -146,
+   "camera": {
+    "center": [
+     11.5,
+     39
+    ],
+    "zoom": 4.6,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       12.5,
+       41.9
+      ],
+      [
+       12.5,
+       39.0
+      ],
+      [
+       10.32,
+       36.85
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "Del 264 al 146 a. C., Roma y Cartago lucharon en tres guerras púnicas: 43 años de guerra por tierra y mar. Roma sobrevivió incluso a Aníbal y, en el 146 a. C., asaltó Cartago y la saqueó. Ya dominaba el Mediterráneo occidental.",
+    "en": "From 264 to 146 BC, Rome and Carthage fought three Punic Wars: forty-three years of warfare on land and sea. Rome survived even Hannibal and, in 146 BC, stormed Carthage and sacked it. It now dominated the western Mediterranean."
+   },
+   "stat": {
+    "value": 43,
+    "unit": {
+     "es": "años",
+     "en": "years"
+    },
+    "label": {
+     "es": "de guerra entre Roma y Cartago",
+     "en": "of war between Rome and Carthage"
+    }
+   },
+   "photo": "Domain_changes_during_the_Punic_Wars_BC.gif"
+  },
+  {
+   "title": {
+    "es": "La suerte está echada",
+    "en": "The die is cast"
+   },
+   "year": -49,
+   "camera": {
+    "center": [
+     12.396,
+     44.093
+    ],
+    "zoom": 8,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Rubicón",
+      "en": "Rubicon"
+     },
+     "place": "en:Crossing the Rubicon",
+     "kind": "star"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       5.0,
+       46.5
+      ],
+      [
+       9.2,
+       45.5
+      ],
+      [
+       12.0,
+       44.3
+      ],
+      [
+       12.4,
+       44.09
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🦅",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "Julio César conquistó la Galia y se hizo enormemente poderoso. El Senado le ordenó dejar su ejército, pero en enero del 49 a. C. cruzó el río Rubicón con su legión. Ningún general podía entrar armado en Italia: empezaba una guerra civil contra Pompeyo, que César ganó.",
+    "en": "Julius Caesar conquered Gaul and became enormously powerful. The Senate ordered him to relinquish his command, but in January 49 BC he crossed the Rubicon river with the 13th Legion. He was not allowed to command an army within Italy: a civil war against Pompey began, which Caesar won."
+   },
+   "ask": {
+    "q": {
+     "es": "Hoy decimos «cruzar el Rubicón». ¿Qué significa?",
+     "en": "Today we say “crossing the Rubicon”. What does it mean?"
+    },
+    "options": [
+     {
+      "es": "Pasar el punto sin retorno",
+      "en": "Passing the point of no return"
+     },
+     {
+      "es": "Hacer un viaje largo",
+      "en": "Making a long journey"
+     },
+     {
+      "es": "Rendirse",
+      "en": "Giving up"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Significa pasar el punto sin retorno, como hizo César al desafiar la ley.",
+     "en": "It means passing the point of no return, as Caesar did by defying the law."
+    }
+   },
+   "photo": "Crossing_the_Rubicon.jpg"
+  },
+  {
+   "title": {
+    "es": "Los idus de marzo",
+    "en": "The Ides of March"
+   },
+   "year": -44,
+   "camera": {
+    "center": [
+     12.4769,
+     41.8953
+    ],
+    "zoom": 9.4,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Curia de Pompeyo",
+      "en": "Curia of Pompey"
+     },
+     "place": "en:Assassination of Julius Caesar",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "César fue nombrado dictador perpetuo. El 15 de marzo del 44 a. C., los idus de marzo, unos 60 senadores encabezados por Bruto y Casio lo apuñalaron unas 23 veces en plena sesión del Senado. Decían defender la República.",
+    "en": "Caesar was titled dictator perpetuo. On 15 March 44 BC, the Ides of March, 60 senators led by Brutus and Cassius stabbed him approximately 23 times during a Senate session. They justified the act as a defense of the Roman Republic."
+   },
+   "stat": {
+    "value": 23,
+    "unit": {
+     "es": "puñaladas",
+     "en": "stab wounds"
+    },
+    "label": {
+     "es": "aproximadamente",
+     "en": "approximately"
+    }
+   },
+   "photo": "Vincenzo_Camuccini_-_La_morte_di_Cesare_(cropped_3-2).jpg"
+  },
+  {
+   "title": {
+    "es": "Nace el imperio",
+    "en": "An empire is born"
+   },
+   "year": -27,
+   "camera": {
+    "center": [
+     16,
+     38
+    ],
+    "zoom": 3.6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Octaviano, heredero de César, venció a Marco Antonio y a Cleopatra en Accio en el 31 a. C. En el 27 a. C. el Senado le dio el título de Augusto. Se suele tomar como el fin de la República y el comienzo del Imperio romano.",
+    "en": "Octavian, Caesar's heir, defeated Mark Antony and Cleopatra at Actium in 31 BC. In 27 BC he received the title Augustus from the Senate. This is often seen to mark the end of the Republic and the beginning of the Roman Empire."
+   },
+   "photo": "Roman_Republic_44_bC.svg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "En el 509 a. C. Roma expulsó a su rey y se hizo república.",
+   "La gobernaban dos cónsules anuales y el Senado.",
+   "La Vía Apia se empezó en el 312 a. C.",
+   "Roma venció a Cartago en las guerras púnicas (264-146 a. C.).",
+   "César cruzó el Rubicón en el 49 a. C.",
+   "Fue asesinado en los idus de marzo del 44 a. C.",
+   "En el 27 a. C. Octaviano fue Augusto y empezó el Imperio."
+  ],
+  "en": [
+   "In 509 BC Rome expelled its king and became a republic.",
+   "Two annual consuls and the Senate governed it.",
+   "The Appian Way was begun in 312 BC.",
+   "Rome defeated Carthage in the Punic Wars (264–146 BC).",
+   "Caesar crossed the Rubicon in 49 BC.",
+   "He was assassinated on the Ides of March, 44 BC.",
+   "In 27 BC Octavian became Augustus and the Empire began."
+  ]
+ }
+}
