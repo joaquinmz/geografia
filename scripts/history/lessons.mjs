@@ -90,6 +90,10 @@ export function validateLesson(lesson, raw) {
       if (!m.place && !m.at) problems.push(`escena ${i + 1}: marcador sin lugar`);
     }
     if (s.photo && !raw.photos[s.photo]?.allowed) problems.push(`escena ${i + 1}: foto sin licencia libre o no descargada: ${s.photo}`);
+    // Un año fuera de la era se dibuja fuera de la línea del tiempo (encima del rótulo).
+    const era = lesson.era?.year;
+    if (era && typeof s.year === 'number' && (s.year < era[0] || s.year > era[1]))
+      problems.push(`escena ${i + 1}: año ${s.year} fuera de la era [${era.join(', ')}]`);
   });
   if (lesson.summary && (Array.isArray(lesson.summary) || !Array.isArray(lesson.summary.es) || !Array.isArray(lesson.summary.en)))
     problems.push('resumen: debe ser { es: [...], en: [...] }');
