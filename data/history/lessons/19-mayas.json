@@ -1,0 +1,358 @@
+{
+ "id": "19-mayas",
+ "title": {
+  "es": "Mayas y Teotihuacán",
+  "en": "The Maya and Teotihuacan"
+ },
+ "era": {
+  "year": [
+   1,
+   1100
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Teotihuacán": "Teotihuacan",
+  "México": "Mexico",
+  "Ciudad de México": "Mexico City",
+  "Pirámide del Sol": "Pyramid of the Sun",
+  "Pirámide de la Luna": "Pyramid of the Moon",
+  "Calzada de los Muertos": "Avenue of the Dead",
+  "aztecas": "Aztec",
+  "América": "Americas",
+  "mayas": "Maya",
+  "maya": "Maya",
+  "Guatemala": "Guatemala",
+  "Belice": "Belize",
+  "Honduras": "Honduras",
+  "El Salvador": "El Salvador",
+  "Yucatán": "Yucatán",
+  "Chiapas": "Chiapas",
+  "Tabasco": "Tabasco",
+  "Mesoamérica": "Mesoamerica",
+  "Tikal": "Tikal",
+  "Petén": "Petén",
+  "Siyaj K'ak'": "Siyaj Kʼakʼ",
+  "Chak Tok Ich'aak": "Chak Tok Ichʼaak",
+  "Palenque": "Palenque",
+  "Pakal": "Pakal",
+  "Templo de las Inscripciones": "Temple of the Inscriptions",
+  "Chichén Itzá": "Chichen Itza",
+  "El Castillo": "El Castillo",
+  "Kukulcán": "Kukulcán",
+  "Diego de Landa": "Diego de Landa",
+  "Toniná": "Toniná",
+  "UNESCO": "UNESCO",
+  "Iglesia católica": "Catholic Church",
+  "Cuenta Larga": "Long Count"
+ },
+ "sources": [
+  "es:Cultura maya",
+  "en:Maya civilization",
+  "en:Tikal",
+  "en:Teotihuacan",
+  "en:Pyramid of the Sun",
+  "en:Palenque",
+  "en:Chichen Itza",
+  "en:Maya script",
+  "en:Maya calendar"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "La ciudad de los dioses",
+    "en": "The city of the gods"
+   },
+   "year": 200,
+   "camera": {
+    "center": [
+     -98.8439,
+     19.6925
+    ],
+    "zoom": 8.6,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Pirámide del Sol",
+      "en": "Pyramid of the Sun"
+     },
+     "place": "en:Pyramid of the Sun",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Cerca de la actual Ciudad de México está Teotihuacán. Entre los años 1 y 500 fue la mayor ciudad de América: quizá unos 100 000 habitantes, tal vez la sexta ciudad más grande del mundo. Su Pirámide del Sol, de hacia el año 200, está junto a la Calzada de los Muertos.",
+    "en": "Near modern-day Mexico City lies Teotihuacan. Between 1 CE and 500 CE it was the largest city in the Americas: likely around 100,000 people, potentially the sixth-largest city in the world. Its Pyramid of the Sun, from about 200 AD, stands along the Avenue of the Dead."
+   },
+   "stat": {
+    "value": 100000,
+    "unit": {
+     "es": "habitantes",
+     "en": "people"
+    },
+    "label": {
+     "es": "probablemente, en su apogeo",
+     "en": "likely, at its height"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Construyeron los aztecas Teotihuacán?",
+     "en": "Did the Aztecs build Teotihuacan?"
+    },
+    "options": [
+     {
+      "es": "No: es muchos siglos anterior a ellos",
+      "en": "No: it predates them by many centuries"
+     },
+     {
+      "es": "Sí, era su capital",
+      "en": "Yes, it was their capital"
+     },
+     {
+      "es": "Sí, en el siglo XVI",
+      "en": "Yes, in the 16th century"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "No era una ciudad azteca: es muchos siglos anterior al Imperio azteca.",
+     "en": "It was not an Aztec city: it predates the Aztec Empire by many centuries."
+    }
+   },
+   "photo": "2020-02-11_Teotihuacan_la_Avenida_de_los_Muertos_y_la_Pirámide_del_Sol.jpg"
+  },
+  {
+   "title": {
+    "es": "El mundo maya",
+    "en": "The Maya world"
+   },
+   "year": 250,
+   "camera": {
+    "center": [
+     -89.5,
+     17.5
+    ],
+    "zoom": 5.4,
+    "duration": 4500
+   },
+   "highlight": [
+    "484",
+    "320",
+    "084",
+    "340",
+    "222"
+   ],
+   "text": {
+    "es": "Al sureste, en Guatemala, Yucatán, Chiapas, Belice y Honduras, vivían los mayas. Su escritura es el sistema más avanzado de la América antigua, y sus matemáticas usaban uno de los primeros ceros explícitos de la historia. Del 250 al 900, su época clásica, levantaron muchas ciudades-estado.",
+    "en": "To the southeast, in Guatemala, Yucatán, Chiapas, Belize and Honduras, lived the Maya. Their script is the most sophisticated writing system in the pre-Columbian Americas, and their mathematics included one of the earliest instances of the explicit zero in human history. From 250 to 900, their Classic period, they built many city-states."
+   },
+   "photo": "Mayamap.png"
+  },
+  {
+   "title": {
+    "es": "Llegan los de Teotihuacán",
+    "en": "Teotihuacan arrives"
+   },
+   "year": 378,
+   "camera": {
+    "center": [
+     -94,
+     18.5
+    ],
+    "zoom": 4.8,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Tikal",
+      "en": "Tikal"
+     },
+     "place": "en:Tikal",
+     "kind": "city"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       -98.8439,
+       19.6925
+      ],
+      [
+       -96.5,
+       18.6
+      ],
+      [
+       -93.0,
+       17.8
+      ],
+      [
+       -89.6236,
+       17.2219
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "Tikal, en la selva de Guatemala, fue uno de los reinos más poderosos. En el año 378 llegó desde Teotihuacán Siyaj K'ak', «Nacido del Fuego». Ese mismo día murió el rey de Tikal, Chak Tok Ich'aak: todo indica que fue una toma violenta del poder.",
+    "en": "Tikal, in the rainforest of Guatemala, became one of the most powerful kingdoms. In early 378, Siyaj Kʼakʼ (“Born of Fire”) arrived from Teotihuacan. The king of Tikal, Chak Tok Ichʼaak I, died on the same day, suggesting a violent takeover."
+   },
+   "photo": "Tikal_3.jpg"
+  },
+  {
+   "title": {
+    "es": "Pakal el Grande",
+    "en": "Pakal the Great"
+   },
+   "year": 683,
+   "camera": {
+    "center": [
+     -92.0464,
+     17.4842
+    ],
+    "zoom": 9,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Palenque",
+      "en": "Palenque"
+     },
+     "place": "en:Palenque",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En Palenque reinó K'inich Janaab' Pakal, Pakal el Grande, del 615 al 683. Su tumba se encontró dentro del Templo de las Inscripciones, llamado así por el largo texto que guarda. Su rostro se cubrió con una máscara funeraria de jade.",
+    "en": "In Palenque ruled Kʼinich Janaabʼ Pakal, Pacal the Great, from 615 to 683. His tomb was found inside the Temple of the Inscriptions, named after the lengthy text preserved there. His face was covered with a mosaic funerary mask of jade."
+   },
+   "photo": "Palenque_Collage.jpg"
+  },
+  {
+   "title": {
+    "es": "El gran colapso",
+    "en": "The great collapse"
+   },
+   "year": 900,
+   "camera": {
+    "center": [
+     -89.8,
+     17.2
+    ],
+    "zoom": 5.8,
+    "duration": 4500
+   },
+   "text": {
+    "es": "En el siglo IX, las ciudades mayas del centro se hundieron: se abandonaron, las dinastías acabaron y la vida se desplazó al norte. No hay una explicación aceptada por todos, pero probablemente se juntaron guerras, superpoblación, destrucción del medio y sequía. La última fecha de Cuenta Larga se grabó en Toniná en el año 909.",
+    "en": "In the 9th century, the central Maya region collapsed: cities were abandoned, dynasties ended and activity shifted north. No universally accepted theory explains it, but it likely had a combination of causes, including warfare, overpopulation, environmental degradation and drought. The last Long Count date was inscribed at Toniná in 909."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué causó el colapso maya?",
+     "en": "What caused the Maya collapse?"
+    },
+    "options": [
+     {
+      "es": "Seguramente varias causas a la vez",
+      "en": "Probably several causes at once"
+     },
+     {
+      "es": "Una invasión europea",
+      "en": "A European invasion"
+     },
+     {
+      "es": "Un volcán",
+      "en": "A volcano"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "No hay una teoría aceptada por todos; probablemente fue una mezcla de guerras, superpoblación, daño al medio ambiente y sequía.",
+     "en": "No universally accepted theory explains it; it was likely a combination of warfare, overpopulation, environmental degradation and drought."
+    }
+   },
+   "photo": "Palenque_glyphs-edit1.jpg"
+  },
+  {
+   "title": {
+    "es": "Chichén Itzá",
+    "en": "Chichen Itza"
+   },
+   "year": 1000,
+   "camera": {
+    "center": [
+     -88.5686,
+     20.6831
+    ],
+    "zoom": 9.2,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Chichén Itzá",
+      "en": "Chichen Itza"
+     },
+     "place": "en:Chichen Itza",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En el norte, en Yucatán, Chichén Itzá se convirtió en la gran ciudad maya. Su pirámide, El Castillo o Templo de Kukulcán, proyecta en los equinoccios una sombra en forma de triángulos. Hoy es uno de los yacimientos más visitados de México: más de 2,6 millones de turistas en 2017.",
+    "en": "In the north, in Yucatán, Chichen Itza became the great Maya city. Its pyramid, El Castillo or Temple of Kukulcán, casts a series of triangular shadows around the equinoxes. Today it is one of the most visited archaeological sites in Mexico, with over 2.6 million tourists in 2017."
+   },
+   "photo": "Chichen_Itza_3.jpg"
+  },
+  {
+   "title": {
+    "es": "Libros quemados, glifos leídos",
+    "en": "Burned books, glyphs read"
+   },
+   "year": 1050,
+   "camera": {
+    "center": [
+     -89.5,
+     18.5
+    ],
+    "zoom": 5.2,
+    "duration": 4000
+   },
+   "text": {
+    "es": "Siglos después, la Iglesia católica y los funcionarios españoles, sobre todo el obispo Diego de Landa, destruyeron los libros mayas que encontraron. Se perdió el saber de su escritura, pero a finales del siglo XX se logró descifrar en gran parte: hoy podemos leer lo que los mayas dejaron escrito en piedra.",
+    "en": "Centuries later, the Catholic Church and colonial officials, notably Bishop Diego de Landa, destroyed Maya texts wherever they found them. Knowledge of the script was lost, but major advances in its decipherment came in the late 20th century: today it is the only Mesoamerican writing system substantially deciphered."
+   },
+   "photo": "Chichen_Itza_CB.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Teotihuacán fue la mayor ciudad de América entre los años 1 y 500.",
+   "No la construyeron los aztecas: es muy anterior.",
+   "Los mayas tenían la escritura más avanzada de la América antigua y el cero.",
+   "En el 378 Teotihuacán intervino en Tikal.",
+   "Pakal el Grande reinó en Palenque del 615 al 683.",
+   "En el siglo IX las ciudades mayas del centro colapsaron.",
+   "La escritura maya se descifró en gran parte a finales del siglo XX."
+  ],
+  "en": [
+   "Teotihuacan was the largest city in the Americas between 1 and 500 CE.",
+   "The Aztecs did not build it: it is much older.",
+   "The Maya had the most sophisticated writing in the ancient Americas and the zero.",
+   "In 378 Teotihuacan intervened at Tikal.",
+   "Pakal the Great ruled Palenque from 615 to 683.",
+   "In the 9th century the central Maya cities collapsed.",
+   "Maya script was largely deciphered in the late 20th century."
+  ]
+ }
+}
