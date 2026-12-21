@@ -1,0 +1,462 @@
+{
+ "id": "g05-armada",
+ "title": {
+  "es": "Felipe II y la Armada Invencible",
+  "en": "Philip II and the Spanish Armada"
+ },
+ "era": {
+  "year": [
+   1571,
+   1589
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Felipe II": "Felipe II",
+  "Isabel I": "Isabel I",
+  "Inglaterra": "Inglaterra",
+  "España": "España",
+  "Portugal": "Portugal",
+  "Lepanto": "Lepanto",
+  "Armada Invencible": "Armada Invencible",
+  "Grande y Felicísima Armada": "Grande y Felicísima Armada",
+  "Lisboa": "Lisbon",
+  "Cádiz": "Cádiz",
+  "Francis Drake": "Francis Drake",
+  "Drake": "Drake",
+  "Medina Sidonia": "Medina Sidonia",
+  "Duque de Parma": "Duke of Parma",
+  "Flandes": "Flandes",
+  "Países Bajos": "Países Bajos",
+  "Tercios de Flandes": "Tercios de Flandes",
+  "Canal de la Mancha": "Channel",
+  "Calais": "Calais",
+  "Gravelinas": "Gravelines",
+  "Hawkins": "Hawkins",
+  "Escocia": "Escocia",
+  "Irlanda": "Irlanda",
+  "Plymouth": "Plymouth",
+  "Invencible Inglesa": "Invencible Inglesa",
+  "Contraarmada": "Contraarmada",
+  "Lope de Vega": "Lope de Vega",
+  "Wight": "Wight",
+  "Prudente": "Prudent",
+  "Mar del Norte": "mar del Norte"
+ },
+ "sources": [
+  "en:Spanish Armada",
+  "es:Grande y Felicísima Armada",
+  "es:Felipe II de España",
+  "en:Philip II of Spain",
+  "en:Elizabeth I",
+  "en:Francis Drake",
+  "en:Lisbon",
+  "en:Gravelines",
+  "en:Battle of Gravelines",
+  "en:Fire ship",
+  "en:Alexander Farnese, Duke of Parma",
+  "en:Anglo-Spanish War (1585–1604)",
+  "en:English Armada",
+  "en:Plymouth"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "El rey prudente",
+    "en": "The Prudent King"
+   },
+   "year": 1580,
+   "card": {
+    "es": "1556 – 1598",
+    "en": "1556 – 1598"
+   },
+   "camera": {
+    "center": [
+     -4,
+     42
+    ],
+    "zoom": 4,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "724",
+      "620"
+     ],
+     "color": "#ef4444",
+     "label": {
+      "es": "España y Portugal desde 1580",
+      "en": "Spain and Portugal from 1580"
+     }
+    }
+   ],
+   "text": {
+    "es": "Felipe II, «el Prudente», fue rey de España desde 1556 y también de Portugal desde 1580. Venía de vencer a los otomanos en Lepanto en 1571. Su gran rival era Isabel I de Inglaterra, que ayudaba a los rebeldes protestantes de los Países Bajos.",
+    "en": "Philip II, known as Philip the Prudent, was King of Spain from 1556 and King of Portugal from 1580. Spain had taken part in great victories against the Ottomans, including Lepanto in 1571. His rival was Elizabeth I, Queen of England."
+   },
+   "photo": "Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"
+  },
+  {
+   "title": {
+    "es": "El corsario de la reina",
+    "en": "The queen's privateer"
+   },
+   "year": 1587,
+   "card": {
+    "es": "1587",
+    "en": "1587"
+   },
+   "camera": {
+    "center": [
+     -7,
+     42
+    ],
+    "zoom": 3.8,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -4.1422,
+       50.3714
+      ],
+      [
+       -8,
+       47
+      ],
+      [
+       -10,
+       40
+      ],
+      [
+       -6.3,
+       36.5
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🏴‍☠️",
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "Francis Drake era un corsario inglés que había dado la vuelta al mundo entre 1577 y 1580. Para ganar tiempo, Isabel le ordenó atacar la bahía de Cádiz, donde se construían los barcos de la Armada española.",
+    "en": "Sir Francis Drake was an English privateer who made the second circumnavigation of the world between 1577 and 1580. To gain time, Elizabeth ordered Drake to attack the bay of Cádiz, where the Spanish Armada's ships were being built."
+   },
+   "photo": "Gheeraerts_Francis_Drake_1591.jpg"
+  },
+  {
+   "title": {
+    "es": "Zarpa la Armada",
+    "en": "The Armada sets sail"
+   },
+   "year": 1588,
+   "card": {
+    "es": "Mayo de 1588",
+    "en": "May 1588"
+   },
+   "camera": {
+    "center": [
+     -6,
+     45
+    ],
+    "zoom": 3.6,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -9.15,
+       38.7253
+      ],
+      [
+       -11,
+       42
+      ],
+      [
+       -9,
+       46
+      ],
+      [
+       -4.2617,
+       50.1667
+      ]
+     ],
+     "color": "#ef4444",
+     "icon": "⛵",
+     "ms": 4500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Lisboa",
+      "en": "Lisbon"
+     },
+     "place": "en:Lisbon",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "A finales de mayo de 1588 la Grande y Felicísima Armada zarpó de Lisboa al mando del duque de Medina Sidonia, que no tenía experiencia naval. El plan: llegar a Flandes y cruzar a Inglaterra con los Tercios del duque de Parma.",
+    "en": "The Spanish fleet sailed from Lisbon in late May 1588, commanded by the Duke of Medina Sidonia, who lacked naval experience. The plan was to join the Duke of Parma's army in the Spanish Netherlands and invade England."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué tenía que hacer la Armada en Flandes?",
+     "en": "What was the Armada supposed to do in Flanders?"
+    },
+    "options": [
+     {
+      "es": "Recoger al ejército del duque de Parma",
+      "en": "Pick up the Duke of Parma's army"
+     },
+     {
+      "es": "Comprar barcos",
+      "en": "Buy ships"
+     },
+     {
+      "es": "Esperar al invierno",
+      "en": "Wait for winter"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Debía escoltar a los Tercios de Flandes del duque de Parma hasta Inglaterra.",
+     "en": "It had to escort Parma's army across to England."
+    }
+   },
+   "photo": "Armadaroute.jpg"
+  },
+  {
+   "title": {
+    "es": "Barcos en llamas",
+    "en": "Ships on fire"
+   },
+   "year": 1588,
+   "card": {
+    "es": "7 y 8 de agosto de 1588",
+    "en": "7–8 August 1588"
+   },
+   "camera": {
+    "center": [
+     1.2,
+     50.8
+    ],
+    "zoom": 6.5,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -1,
+       50.5
+      ],
+      [
+       0.5,
+       50.7
+      ],
+      [
+       1.85,
+       50.96
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🔥",
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Gravelinas",
+      "en": "Gravelines"
+     },
+     "place": "en:Gravelines",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Los ingleses, con barcos más rápidos y manejables, atacaron a la Armada en el Canal de la Mancha. La Armada fondeó frente a Calais a esperar a Parma. De noche, Hawkins lanzó ocho brulotes: barcos en llamas contra la flota. Al día siguiente se luchó en Gravelinas.",
+    "en": "Faster and more manoeuvrable than the Spanish galleons, the English ships attacked the armada as it sailed up the Channel. The Armada anchored at Calais. At night Hawkins launched eight fireships. In 1588 an English fleet defeated a Spanish fleet at Gravelines."
+   },
+   "photo": "Burning_of_the_Royal_James_at_the_Battle_of_Solebay.jpg"
+  },
+  {
+   "title": {
+    "es": "La vuelta por Escocia",
+    "en": "The long way round Scotland"
+   },
+   "year": 1588,
+   "card": {
+    "es": "Otoño de 1588",
+    "en": "Autumn 1588"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -4,
+     51.5
+    ],
+    "zoom": 3.0,
+    "duration": 6000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       2.1283,
+       50.9858
+      ],
+      [
+       3,
+       55
+      ],
+      [
+       0,
+       59.5
+      ],
+      [
+       -6,
+       59
+      ],
+      [
+       -11,
+       55
+      ],
+      [
+       -11,
+       50
+      ],
+      [
+       -9,
+       44
+      ]
+     ],
+     "color": "#ef4444",
+     "icon": "🌊",
+     "ms": 6000
+    }
+   ],
+   "text": {
+    "es": "Por los vientos, la flota tuvo que rodear las islas británicas por Escocia y bajar bordeando Irlanda, con tormentas y naufragios. Al final, 87 barcos, unas dos terceras partes de la flota, regresaron a España sin cumplir su misión.",
+    "en": "Because of the winds, the Spanish fleet had to sail around the British Isles by Scotland and down past Ireland. In the end, 87 ships, about two thirds of the fleet, returned to Spain without completing their mission."
+   },
+   "stat": {
+    "value": 87,
+    "unit": {
+     "es": "barcos",
+     "en": "ships"
+    },
+    "label": {
+     "es": "volvieron a España",
+     "en": "returned to Spain"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Por dónde volvió a España la Armada?",
+     "en": "How did the Armada get back to Spain?"
+    },
+    "options": [
+     {
+      "es": "Por el Canal de la Mancha",
+      "en": "Through the Channel"
+     },
+     {
+      "es": "Rodeando Escocia e Irlanda",
+      "en": "Around Scotland and Ireland"
+     },
+     {
+      "es": "Por el Mediterráneo",
+      "en": "Through the Mediterranean"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Los vientos la obligaron a dar la vuelta a las islas británicas.",
+     "en": "The winds forced it around the British Isles."
+    }
+   },
+   "photo": "English_Ships_and_the_Spanish_Armada,_August_1588_RMG_BHC0262.jpg"
+  },
+  {
+   "title": {
+    "es": "La Invencible Inglesa",
+    "en": "The English Armada"
+   },
+   "year": 1589,
+   "card": {
+    "es": "28 de abril de 1589",
+    "en": "28 April 1589"
+   },
+   "camera": {
+    "center": [
+     -7,
+     44
+    ],
+    "zoom": 3.8,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -4.1422,
+       50.3714
+      ],
+      [
+       -8,
+       47
+      ],
+      [
+       -10.5,
+       41
+      ],
+      [
+       -9.15,
+       38.7253
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 4000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Plymouth",
+      "en": "Plymouth"
+     },
+     "place": "en:Plymouth",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Al año siguiente, el 28 de abril de 1589, Isabel envió su propia flota contra España, mandada por Drake: la Invencible Inglesa o Contraarmada. También fracasó. La guerra entre los dos países no se declaró nunca y duró hasta 1604.",
+    "en": "The English Armada, led by Sir Francis Drake, was an attack fleet sent against Spain by Elizabeth I that sailed on 28 April 1589. It also failed. The Anglo-Spanish War (1585–1604) was never formally declared."
+   },
+   "photo": "Mapa_contraarmada.svg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Felipe II quiso invadir la Inglaterra de Isabel I en 1588.",
+   "Los brulotes ingleses y Gravelinas rompieron la formación.",
+   "Los vientos obligaron a la Armada a rodear Escocia e Irlanda.",
+   "La Contraarmada inglesa de 1589 también fracasó."
+  ],
+  "en": [
+   "Philip II tried to invade Elizabeth I's England in 1588.",
+   "English fireships and Gravelines broke the formation.",
+   "The winds forced the Armada around Scotland and Ireland.",
+   "The English Counter Armada of 1589 also failed."
+  ]
+ }
+}
