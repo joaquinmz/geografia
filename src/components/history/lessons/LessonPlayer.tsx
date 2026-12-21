@@ -84,6 +84,31 @@ function useTween(target: number | undefined, log: boolean, ms = 1600) {
   return v;
 }
 
+/** Cuánto dura el plano de foto al empezar la escena (menos si hay flechas: el mapa es el protagonista). */
+const photoMsOf = (s: LessonScene) => (s.photo ? (closeUp(s) ? 1e9 : s.arrows?.length ? 3200 : 4400) : 0);
+/** Escena muy cerca de un sitio concreto y sin flechas ni zonas: el mapa no aporta, se queda la foto toda la escena. */
+const closeUp = (s: LessonScene) => s.camera.zoom >= 8 && !s.arrows?.length && !s.zones?.length && !s.highlight?.length;
+
+/** Cifra grande del documental, que cuenta desde cero. */
+const DocStat: React.FC<{ value: number; lang: Lang }> = ({ value, lang }) => {
+  const [v, setV] = useState(0);
+  useEffect(() => {
+    const t0 = performance.now() + 300;
+    let raf = 0;
+    const step = (t: number) => {
+      const k = Math.max(0, Math.min(1, (t - t0) / 1800));
+      setV(value * (1 - (1 - k) ** 3));
+      if (k < 1) raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(raf);
+  }, [value]);
+  // Con los mismos decimales que el dato (5,17 se ve 5,17, no 5,2).
+  const dec = Number.isInteger(value) ? 0 : String(value).split('.')[1]?.length ?? 1;
+  const shown = dec === 0 ? fmtNum(v, lang) : v.toFixed(dec).replace('.', lang === 'es' ? ',' : '.');
+  return <p className="doc-stat-num text-[64px] font-black tabular-nums leading-none text-amber-300">{shown}</p>;
+};
+
 /** Cifra grande que cuenta desde cero. */
 /** Lluvia de confeti (CSS) para un pleno en las preguntas. */
 const CONFETTI = ['#fbbf24', '#f87171', '#34d399', '#60a5fa', '#a78bfa', '#f472b6'];
@@ -184,7 +209,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
   }, [intro, calm]);
   const soundRef = useRef(sound);
   soundRef.current = sound;
-  const play = (k: keyof typeof sfx) => soundRef.current && sfx[k]();
+  const play = (k: 'intro' | 'scene' | 'pop' | 'right' | 'wrong' | 'fanfare') => soundRef.current && sfx[k]();
   useEffect(() => {
     if (intro) play('intro');
   }, [intro]);
@@ -331,6 +356,10 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
         padding: { top: 140, bottom, left: 20, right: 20 },
       });
     if (!reducedCam) map.once('moveend', drift);
+    // Durante la intro solo se coloca la cámara: flechas y lugares empiezan al acabar.
+    if (intro) return () => map.off('moveend', drift);
+    // Con plano de foto al principio, el mapa se ve después: todo espera a que se vaya la foto.
+    const lead = photoMsOf(s);
     map.setFilter('lesson-highlight', ['in', ['get', 'countryId'], ['literal', s.highlight ?? []]]);
     const zoneIds = (s.zones ?? []).flatMap((z) => z.ids);
     map.setFilter('lesson-zones', ['in', ['get', 'countryId'], ['literal', zoneIds]]);
@@ -370,7 +399,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     const heads = map.getSource('lesson-heads') as maplibregl.GeoJSONSource;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     // Las flechas empiezan cuando la cámara casi ha llegado.
-    const t0 = performance.now() + (reduced ? 0 : Math.min(1800, (s.camera.duration ?? 3200) * 0.55));
+    const t0 = performance.now() + (reduced ? lead : Math.max(lead + 300, Math.min(1800, (s.camera.duration ?? 3200) * 0.55)));
     let raf = 0;
     // Emoji que viajan en la punta de las flechas (barcos, ejércitos…).
     const riders = cur.map((c) => {
@@ -419,7 +448,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
         el.append(inner);
         markers.push(new maplibregl.Marker({ element: el, anchor: 'left', offset: [-7, 0] }).setLngLat(m.at).addTo(map));
       });
-    }, reduced ? 0 : Math.min(2200, s.camera.duration ?? 3200));
+    }, reduced ? lead : Math.max(lead + 500, Math.min(2200, s.camera.duration ?? 3200)));
     return () => {
       cancelAnimationFrame(raf);
       clearTimeout(timer);
@@ -427,7 +456,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       riders.forEach((r) => r?.remove());
       map.off('moveend', drift);
     };
-  }, [idx, ended, lesson, curves, map]);
+  }, [idx, ended, lesson, curves, map, intro]);
 
   // Las etiquetas de los lugares cambian de idioma sin repetir la animación.
   useEffect(() => {
@@ -532,171 +561,223 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     return Math.round(v / mag) * mag;
   };
 
-  // Frases que van apareciendo según avanza la escena.
+  // ---------- Documental: plano de foto, mapa, subtítulos ----------
+  // Cada escena abre con la foto a pantalla completa (con movimiento lento) y luego pasa al mapa.
+  const [badPhoto, setBadPhoto] = useState<Record<number, boolean>>({});
+  const photoMs = scene.photo && !badPhoto[idx] ? photoMsOf(scene) : 0;
+  const inPhoto = !ended && !intro && elapsed < photoMs;
+  // Subtítulos: una frase cada vez, repartidas por número de palabras.
   const parts = sentences(tr(scene.text, lang));
-  const visible = Math.min(parts.length, 1 + Math.floor((elapsed / ms) * parts.length * 1.15));
+  const weights = parts.map((p) => p.split(/\s+/).length);
+  const totalW = weights.reduce((x, y) => x + y, 0) || 1;
+  let acc = 0;
+  const ends = weights.map((w) => (acc += w) / totalW);
+  const frac = Math.min(1, elapsed / (baseMs * 0.97));
+  const sub = Math.max(0, ends.findIndex((x) => frac < x));
+  const subIndex = frac >= 1 ? parts.length - 1 : sub;
+  const visible = subIndex + 1;
+  const asking = !!scene.ask && picked == null && elapsed >= baseMs - 200;
+  const statAt = closeUp(scene) ? 2600 : photoMs + 400;
+  const statOn = !!scene.stat && !ended && !intro && elapsed > statAt && elapsed < statAt + 4800;
 
   // La mascota reacciona a lo que pasa en la escena (no dice nada propio: el texto es el de la clase).
   const mood: MascotState = ended
     ? asked > 0 && okCount * 2 < asked ? 'sad' : 'cheer'
-    : picked != null
-      ? picked === scene.ask!.answer ? 'cheer' : 'sad'
-      : scene.ask && visible >= parts.length
+    : picked != null && scene.ask
+      ? picked === scene.ask.answer ? 'cheer' : 'sad'
+      : asking
         ? 'think'
-        : scene.stat && elapsed > 600 && elapsed < 3200
+        : statOn
           ? 'surprised'
-          : (scene.arrows?.length || scene.markers?.length) && elapsed < 2400
+          : (scene.arrows?.length || scene.markers?.length) && elapsed < photoMs + 2400
             ? 'point'
-            : playing && visible < parts.length
+            : playing
               ? 'talk'
               : 'idle';
   const mascot = (
-    <button onClick={nextMascot} className="pointer-events-auto absolute bottom-full right-1 z-10 -mb-3" aria-label={MASCOTS.find((m) => m.id === species)?.name}>
+    <button onClick={(e) => { e.stopPropagation(); nextMascot(); }} className="pointer-events-auto absolute bottom-full right-1 z-10 -mb-2" aria-label={MASCOTS.find((m) => m.id === species)?.name}>
       {mascotName && (
         <span className="story-fade-up absolute -top-5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-slate-950/90 px-2 py-0.5 text-[11px] font-bold text-white">
           {MASCOTS.find((m) => m.id === species)?.name}
         </span>
       )}
-      <Mascot species={species} state={mood} size={76} flip reducedMotion={calm} />
+      <Mascot species={species} state={mood} size={68} flip reducedMotion={calm} />
     </button>
   );
 
-  return (
-    <div className="pointer-events-none absolute inset-0 z-40 flex flex-col">
-      <div className="lesson-vignette pointer-events-none absolute inset-0 -z-10" />
-      {/* Grano de película y «corte» a negro entre escenas */}
-      {!calm && <div className="film-grain pointer-events-none absolute inset-0 -z-10" />}
-      {!ended && !intro && idx > 0 && !calm && <div key={`dip-${idx}`} className="film-dip pointer-events-none absolute inset-0 z-30" />}
-      {/* Cabecera: progreso por escenas, título y botones */}
-      <div className={`film-top pointer-events-auto relative bg-black px-3 pb-2 transition-opacity duration-700 ${intro ? 'opacity-0' : ''}`} style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 8px)' }}>
-        <div className="flex gap-1">
-          {lesson.scenes.map((_, i) => (
-            <button key={i} onClick={() => go(i - idx)} className="h-1 flex-1 overflow-hidden rounded-full bg-white/25" aria-label={`${i + 1}`}>
-              <div className="h-full bg-amber-400" style={{ width: i < idx || ended ? '100%' : i === idx ? `${(elapsed / ms) * 100}%` : '0%' }} />
-            </button>
-          ))}
-        </div>
-        <div className="mt-2 flex items-center gap-2">
-          <div className="min-w-0 flex-1">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-amber-300">{place ? `${tr(place.course.title, lang)} · ${tr(UI.lesson, lang)} ${place.number}` : ''}</p>
-            <h2 className="truncate text-base font-black text-white">{tr(lesson.title, lang)}</h2>
-          </div>
-          <button
-            onClick={() => setLang(lang === 'es' ? 'en' : 'es')}
-            className="rounded-full border border-white/20 bg-slate-900/80 px-2.5 py-1.5 text-[11px] font-bold text-white"
-            aria-label="Idioma / Language"
-          >
-            {lang === 'es' ? 'ES → EN' : 'EN → ES'}
-          </button>
-          <button onClick={toggleSound} className="rounded-full border border-white/20 bg-slate-900/80 p-2 text-white" aria-label={tr(UI.voice, lang)}>
-            {sound ? <Volume2 size={16} /> : <VolumeX size={16} />}
-          </button>
-          <button onClick={onClose} className="rounded-full border border-white/20 bg-slate-900/80 p-2 text-white" aria-label={tr(UI.close, lang)}>
-            <X size={16} />
-          </button>
-        </div>
-      </div>
+  // Controles ocultos: aparecen al tocar la pantalla y se esconden solos.
+  const [ui, setUi] = useState(false);
+  useEffect(() => {
+    if (!ui || !playing) return;
+    const t = setTimeout(() => setUi(false), 3500);
+    return () => clearTimeout(t);
+  }, [ui, playing, idx]);
 
-      {/* Leyenda de las zonas de color */}
-      {!ended && scene.zones?.some((z) => z.label) && (
-        <div key={`zones-${idx}`} className="story-fade-up flex flex-wrap gap-1.5 px-3">
-          {scene.zones.filter((z) => z.label).map((z, i) => (
-            <span key={i} className="flex items-center gap-1.5 rounded-full border border-white/10 bg-slate-950/80 px-2.5 py-1 text-[11px] font-bold text-white backdrop-blur-md">
-              <span className="h-2.5 w-2.5 rounded-full" style={{ background: z.color }} />
-              {tr(z.label, lang)}
-            </span>
-          ))}
+  // Música de fondo (acordes suaves) mientras dura la clase, si hay sonido.
+  useEffect(() => {
+    if (!sound || ended || !playing) {
+      sfx.musicStop();
+      return;
+    }
+    sfx.music(idx, lesson.style ?? 'slate');
+  }, [sound, ended, playing, idx, lesson.style]);
+  useEffect(() => () => sfx.musicStop(), []);
+
+  const photoAlt = idx % 2 ? 'doc-kb-b' : 'doc-kb-a';
+
+  return (
+    <div className="pointer-events-none absolute inset-0 z-40 overflow-hidden">
+      <div className="lesson-vignette pointer-events-none absolute inset-0" />
+      {!calm && <div className="film-grain pointer-events-none absolute inset-0 z-[45]" />}
+
+      {/* Capa que recoge los toques: muestra u oculta los controles (el mapa no se arrastra en el documental). */}
+      {!intro && !ended && <div className="pointer-events-auto absolute inset-0 z-10" onClick={() => setUi((u) => !u)} />}
+
+      {/* Plano de foto a pantalla completa, con movimiento lento y título del capítulo */}
+      {!ended && !intro && scene.photo && !badPhoto[idx] && (
+        <div key={`ph-${idx}`} className={`doc-photo pointer-events-none absolute inset-0 z-20 ${inPhoto ? '' : 'doc-photo-out'}`}>
+          <img
+            src={scene.photo.thumb}
+            alt=""
+            className={`absolute inset-0 h-full w-full object-cover ${calm ? '' : photoAlt}`}
+            style={closeUp(scene) ? { animationDuration: `${Math.max(9000, ms)}ms` } : undefined}
+            onError={() => setBadPhoto((b) => ({ ...b, [idx]: true }))}
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/10 to-black/85" />
+          <div className={`absolute inset-x-0 top-[30%] px-6 ${closeUp(scene) ? 'doc-title-fade' : ''}`}>
+            <p className="doc-kicker text-[11px] font-black uppercase tracking-[0.4em] text-amber-300">
+              {lang === 'es' ? 'Capítulo' : 'Chapter'} {idx + 1}{scene.card && scene.title ? ` · ${tr(scene.title, lang)}` : ''}
+            </p>
+            <h2 className="doc-title mt-2 text-[34px] font-black leading-[1.05] text-white">{tr(scene.card ?? scene.title ?? lesson.title, lang)}</h2>
+          </div>
+          <p className="absolute right-3 text-[9px] text-white/50" style={{ top: 'calc(env(safe-area-inset-top, 0px) + 10px)' }}>
+            {scene.photo.author} · {scene.photo.license}
+          </p>
         </div>
       )}
 
-      <div className="flex-1" />
+      {/* «Corte» a negro entre escenas */}
+      {!ended && !intro && idx > 0 && !calm && <div key={`dip-${idx}`} className="film-dip pointer-events-none absolute inset-0 z-30" />}
 
-      {/* Panel de la escena (tras la intro) */}
-      {!ended && !intro && (
-        <div ref={cardRef} className="film-bottom pointer-events-auto relative w-full bg-black" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 4px)' }}>
-          <div className="relative mx-auto w-full max-w-xl px-3">
-          {mascot}
-          {/* Línea del tiempo, en una sola fila */}
-          {target != null && shown != null && (
-            <div className="flex items-center gap-3 px-1 pt-2">
-              <span className="shrink-0 text-base font-black tabular-nums text-amber-300">{dateText(useAgo ? roundShown(shown) : Math.round(shown))}</span>
-              <div className="relative h-1.5 flex-1 rounded-full bg-white/15">
-                <div className="absolute inset-y-0 left-0 rounded-full bg-gradient-to-r from-amber-600 to-amber-300" style={{ width: `${pos(shown) * 100}%` }} />
-                {lesson.scenes.map((s, i) => {
-                  const d = dateOf(s);
-                  return d == null ? null : (
-                    <span key={i} className={`absolute top-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-slate-950 ${i <= idx ? 'bg-amber-300' : 'bg-slate-500'}`} style={{ left: `${pos(d) * 100}%` }} />
-                  );
-                })}
-              </div>
+      {/* Rótulo de fecha, como en los documentales */}
+      {!ended && !intro && !ui && target != null && shown != null && (
+        <div className="pointer-events-none absolute left-4 z-30" style={{ top: 'calc(env(safe-area-inset-top, 0px) + 14px)' }}>
+          <p className="doc-date text-[26px] font-black tabular-nums leading-none text-white">{dateText(useAgo ? roundShown(shown) : Math.round(shown))}</p>
+          <div className="mt-1.5 h-[3px] w-28 overflow-hidden rounded-full bg-white/20">
+            <div className="h-full bg-amber-400" style={{ width: `${pos(shown) * 100}%` }} />
+          </div>
+          {!inPhoto && scene.zones?.some((z) => z.label) && (
+            <div key={`zones-${idx}`} className="story-fade-up mt-2 flex max-w-[70vw] flex-wrap gap-1.5">
+              {scene.zones.filter((z) => z.label).map((z, i) => (
+                <span key={i} className="flex items-center gap-1.5 rounded-full bg-black/60 px-2 py-0.5 text-[11px] font-bold text-white backdrop-blur-sm">
+                  <span className="h-2 w-2 rounded-full" style={{ background: z.color }} />
+                  {tr(z.label, lang)}
+                </span>
+              ))}
             </div>
           )}
+        </div>
+      )}
 
-          {/* Texto de la escena */}
-          <div key={`${idx}-${lang}`} className="story-fade-up overflow-hidden">
-            <div className="max-h-[38vh] overflow-y-auto px-2 pb-1 pt-2">
-              <div className="flex items-start gap-3">
-                <div className="min-w-0 flex-1 text-center">
-                  {scene.title && <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-amber-300/80">{tr(scene.title, lang)}</p>}
-                  <p className="film-sub mt-0.5 text-[17px] font-medium leading-snug text-white">
-                    {parts.slice(0, visible).map((p, i) => (
-                      <span key={i} className="lesson-sentence">{p} </span>
-                    ))}
-                  </p>
-                </div>
-              </div>
-              {scene.stat && <Stat value={scene.stat.value} unit={tr(scene.stat.unit, lang)} label={tr(scene.stat.label, lang)} lang={lang} />}
-              {scene.ask && (visible >= parts.length || picked != null) && (
-                <div className="story-fade-up mt-2.5 rounded-xl border border-amber-300/30 bg-amber-400/10 p-2.5">
-                  <p className="text-[10px] font-bold uppercase tracking-wider text-amber-300">{tr(UI.think, lang)}</p>
-                  <p className="mt-0.5 text-sm font-semibold text-white">{tr(scene.ask.q, lang)}</p>
-                  <div className="mt-2 grid gap-1.5">
-                    {scene.ask.options.map((o, k) => {
-                      const st = picked == null ? '' : k === scene.ask!.answer ? 'ok' : k === picked ? 'bad' : 'dim';
-                      return (
-                        <button
-                          key={k}
-                          disabled={picked != null}
-                          onClick={() => { setPicked(k); play(k === scene.ask!.answer ? 'right' : 'wrong'); setAnswers((a) => (idx in a ? a : { ...a, [idx]: k === scene.ask!.answer })); }}
-                          className={`rounded-lg border px-3 py-1.5 text-left text-[13px] transition-colors ${
-                            st === 'ok' ? 'border-emerald-400 bg-emerald-500/25 text-white' : st === 'bad' ? 'border-rose-400 bg-rose-500/20 text-white' : st === 'dim' ? 'border-white/5 text-slate-500' : 'border-white/15 bg-slate-900/70 text-slate-100 active:bg-white/10'
-                          }`}
-                        >
-                          {tr(o, lang)}
-                        </button>
-                      );
-                    })}
-                  </div>
-                  {picked != null && (
-                    <p className="story-fade-up mt-2 text-sm leading-relaxed text-slate-100">
-                      <b className={picked === scene.ask.answer ? 'text-emerald-300' : 'text-rose-300'}>{tr(picked === scene.ask.answer ? UI.right : UI.wrong, lang)}</b> {tr(scene.ask.reveal, lang)}
-                    </p>
-                  )}
-                </div>
-              )}
-              <p className="mt-2 truncate text-[9px] text-slate-500">
-                {[scene.arrows?.length ? tr(UI.approx, lang) : '', scene.zones?.length || scene.highlight?.length ? tr(UI.borders, lang) : '', scene.photo ? `${tr(UI.photo, lang)}: ${scene.photo.author} · ${scene.photo.license}` : ''].filter(Boolean).join(' · ')}
+      {/* Cifra grande en el centro */}
+      {statOn && scene.stat && (
+        <div key={`stat-${idx}`} className="doc-stat pointer-events-none absolute inset-x-0 top-[17%] z-30 flex flex-col items-center px-6 text-center">
+          <DocStat value={scene.stat.value} lang={lang} />
+          {scene.stat.unit && <p className="text-lg font-black uppercase tracking-widest text-amber-200">{tr(scene.stat.unit, lang)}</p>}
+          <p className="mt-1 max-w-xs text-sm font-semibold text-white/90">{tr(scene.stat.label, lang)}</p>
+        </div>
+      )}
+
+      {/* Subtítulos de documental: una frase cada vez, sin caja */}
+      {!ended && !intro && (
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-30" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 22px)' }}>
+          <div className="doc-subs-bg absolute inset-x-0 bottom-0 h-56" />
+          <div className="relative mx-auto max-w-xl px-5">
+            {!inPhoto && !asking && mascot}
+            {picked != null && scene.ask ? (
+              <p key={`rev-${idx}-${lang}`} className="doc-sub text-center text-[18px] font-semibold leading-snug text-white">
+                <b className={picked === scene.ask.answer ? 'text-emerald-300' : 'text-rose-300'}>{tr(picked === scene.ask.answer ? UI.right : UI.wrong, lang)}</b> {tr(scene.ask.reveal, lang)}
               </p>
+            ) : (
+              <p key={`sub-${idx}-${subIndex}-${lang}`} className="doc-sub text-center text-[19px] font-semibold leading-snug text-white">{parts[subIndex]}</p>
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* Pregunta: el documental se para y te pregunta */}
+      {!ended && !intro && asking && scene.ask && (
+        <div className="doc-ask pointer-events-auto absolute inset-0 z-[55] flex flex-col justify-center bg-black/75 px-5 backdrop-blur-sm">
+          <div className="mx-auto w-full max-w-md">
+            <div className="flex justify-center"><Mascot species={species} state="think" size={110} reducedMotion={calm} /></div>
+            <p className="mt-2 text-center text-[11px] font-black uppercase tracking-[0.3em] text-amber-300">{tr(UI.think, lang)}</p>
+            <p className="mt-2 text-center text-[22px] font-black leading-tight text-white">{tr(scene.ask.q, lang)}</p>
+            <div className="mt-5 grid gap-2">
+              {scene.ask.options.map((o, k) => (
+                <button
+                  key={k}
+                  onClick={() => { setPicked(k); play(k === scene.ask!.answer ? 'right' : 'wrong'); setAnswers((a) => (idx in a ? a : { ...a, [idx]: k === scene.ask!.answer })); }}
+                  className="doc-option rounded-2xl border border-white/20 bg-white/10 px-4 py-3 text-left text-[15px] font-bold text-white active:bg-amber-400 active:text-slate-950"
+                  style={{ animationDelay: `${0.15 + k * 0.1}s` }}
+                >
+                  {tr(o, lang)}
+                </button>
+              ))}
             </div>
-            <div className="flex items-center justify-between px-3">
-              <button onClick={() => go(-1)} disabled={idx === 0} className="rounded-full p-2 text-slate-300 disabled:opacity-30" aria-label={tr(UI.prev, lang)}>
-                <ChevronLeft size={22} />
+          </div>
+        </div>
+      )}
+
+      {/* Controles (al tocar): arriba título y botones; en el centro, atrás / pausa / adelante */}
+      {!ended && !intro && ui && (
+        <div className="doc-ui pointer-events-none absolute inset-0 z-50">
+          <div className="pointer-events-auto absolute inset-x-0 top-0 bg-gradient-to-b from-black/85 to-transparent px-4 pb-10" style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 10px)' }}>
+            <div className="flex items-center gap-2">
+              <div className="min-w-0 flex-1">
+                <p className="text-[10px] font-bold uppercase tracking-widest text-amber-300">{place ? `${tr(place.course.title, lang)} · ${tr(UI.lesson, lang)} ${place.number}` : ''}</p>
+                <h2 className="truncate text-base font-black text-white">{tr(lesson.title, lang)}</h2>
+              </div>
+              <button onClick={() => setLang(lang === 'es' ? 'en' : 'es')} className="rounded-full border border-white/20 bg-black/60 px-2.5 py-1.5 text-[11px] font-bold text-white" aria-label="Idioma / Language">
+                {lang === 'es' ? 'ES → EN' : 'EN → ES'}
               </button>
-              <span className="text-[11px] tabular-nums text-slate-500">{idx + 1} / {total}</span>
-              <button onClick={() => setPlaying((p) => !p)} className="rounded-full bg-amber-400 p-2 text-slate-950" aria-label={tr(playing ? UI.pause : UI.play, lang)}>
-                {playing ? <Pause size={18} /> : <Play size={18} />}
+              <button onClick={toggleSound} className="rounded-full border border-white/20 bg-black/60 p-2 text-white" aria-label={tr(UI.voice, lang)}>
+                {sound ? <Volume2 size={16} /> : <VolumeX size={16} />}
               </button>
-              <span className="w-10" />
-              <button
-                onClick={() => (idx + 1 < total ? go(1) : (setEnded(true), onDone?.()))}
-                className="rounded-full p-2 text-slate-300"
-                aria-label={tr(UI.next, lang)}
-              >
-                <ChevronRight size={22} />
+              <button onClick={onClose} className="rounded-full border border-white/20 bg-black/60 p-2 text-white" aria-label={tr(UI.close, lang)}>
+                <X size={16} />
               </button>
             </div>
           </div>
+          <div className="pointer-events-auto absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-6">
+            <button onClick={() => go(-1)} disabled={idx === 0} className="rounded-full bg-black/55 p-3 text-white backdrop-blur-sm disabled:opacity-30" aria-label={tr(UI.prev, lang)}>
+              <ChevronLeft size={26} />
+            </button>
+            <button onClick={() => setPlaying((p) => !p)} className="rounded-full bg-amber-400 p-4 text-slate-950 shadow-2xl" aria-label={tr(playing ? UI.pause : UI.play, lang)}>
+              {playing ? <Pause size={30} /> : <Play size={30} />}
+            </button>
+            <button onClick={() => (idx + 1 < total ? go(1) : (setEnded(true), onDone?.()))} className="rounded-full bg-black/55 p-3 text-white backdrop-blur-sm" aria-label={tr(UI.next, lang)}>
+              <ChevronRight size={26} />
+            </button>
           </div>
+          {scene.photo && (
+            <button
+              onClick={() => { setZoomPhoto(true); setPlaying(false); }}
+              className="pointer-events-auto absolute bottom-40 left-1/2 -translate-x-1/2 rounded-full bg-black/60 px-3 py-1.5 text-xs font-bold text-white"
+            >
+              {tr(UI.photo, lang)} · {scene.photo.author}
+            </button>
+          )}
+        </div>
+      )}
+
+      {/* Barra fina de progreso, siempre abajo */}
+      {!ended && !intro && (
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-40 flex gap-0.5 px-1" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 4px)' }}>
+          {lesson.scenes.map((_, i) => (
+            <div key={i} className="h-[3px] flex-1 overflow-hidden rounded-full bg-white/20">
+              <div className="h-full bg-amber-400" style={{ width: i < idx ? '100%' : i === idx ? `${(elapsed / ms) * 100}%` : '0%' }} />
+            </div>
+          ))}
         </div>
       )}
 
@@ -724,46 +805,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
         </div>
       )}
 
-      {/* Rótulo de cine al empezar la escena (encima de todo, en la parte del mapa), con bandas negras */}
-      {/* Rótulo de capítulo en cada escena con título (como los capítulos de un documental) */}
-      {!ended && !intro && !scene.card && scene.title && (
-        <div key={`chap-${idx}-${lang}`} className="film-chapter pointer-events-none absolute inset-x-0 top-[24%] z-50 flex flex-col items-center px-6 text-center">
-          <p className="text-[10px] font-black uppercase tracking-[0.4em] text-amber-300 drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]">
-            {lang === 'es' ? 'Capítulo' : 'Chapter'} {idx + 1}
-          </p>
-          <p className="film-chapter-title mt-1 text-[28px] font-black leading-tight text-white drop-shadow-[0_4px_18px_rgba(0,0,0,0.95)]">{tr(scene.title, lang)}</p>
-        </div>
-      )}
-      {!ended && !intro && scene.card && (
-        <div key={`card-${idx}-${lang}`} className="lesson-card pointer-events-none absolute inset-x-0 top-[22%] z-50 flex justify-center px-6">
-          <p className="rounded-2xl bg-slate-950/70 px-5 py-3 text-center text-3xl font-black uppercase tracking-wide text-white shadow-2xl backdrop-blur-sm">{tr(scene.card, lang)}</p>
-        </div>
-      )}
-
-      {/* Foto de la escena como una polaroid que entra y sale, como en un documental */}
-      {!ended && !zoomPhoto && scene.photo && (
-        <div
-          key={`pol-${idx}`}
-          className="lesson-polaroid pointer-events-auto absolute right-3 top-[12%] z-40 w-[44%] max-w-[250px]"
-          style={{ animationDelay: scene.card || scene.title ? '2.6s' : '0.8s' }}
-          onClick={() => { setZoomPhoto(true); setPlaying(false); }}
-          role="button"
-          aria-label={tr(UI.photo, lang)}
-        >
-          <div className="rotate-[2.5deg] rounded-sm bg-[#fbf7ee] p-1.5 pb-6 shadow-[0_18px_40px_rgba(0,0,0,0.55)]">
-            <div className="aspect-[4/3] overflow-hidden bg-slate-300">
-              <img
-                src={scene.photo.thumb}
-                alt=""
-                className="story-kenburns-1 h-full w-full object-cover"
-                onError={(e) => ((e.target as HTMLElement).closest('.lesson-polaroid') as HTMLElement).style.display = 'none'}
-              />
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* Foto a pantalla completa */}
+      {/* Foto a pantalla completa (desde los controles) */}
       {zoomPhoto && scene.photo && (
         <div className="pointer-events-auto absolute inset-0 z-[60] flex flex-col items-center justify-center bg-black/90 p-4 backdrop-blur-sm" onClick={() => { setZoomPhoto(false); setPlaying(true); }}>
           <img src={scene.photo.thumb} alt="" className="story-fade-up max-h-[70vh] w-full max-w-3xl rounded-lg object-contain shadow-2xl" />
@@ -777,7 +819,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       )}
 
       {ended && (
-        <div className="pointer-events-auto relative mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 10px)' }}>
+        <div className="pointer-events-auto absolute inset-x-0 bottom-0 z-40 mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 10px)' }}>
           {mascot}
           <div className="max-h-[75vh] overflow-y-auto">
           <div className="story-fade-up rounded-2xl border border-white/10 bg-slate-950/90 p-4 shadow-2xl backdrop-blur-md">

@@ -51,7 +51,71 @@ function whoosh(at = 0, dur = 0.55, vol = 0.07) {
   src.start(t);
 }
 
+// ---------- Música de fondo: acordes suaves que cambian con cada escena ----------
+const N = (semi: number) => 110 * 2 ** (semi / 12); // semitonos desde La2
+const PROGRESSIONS: Record<string, number[][]> = {
+  slate: [[0, 3, 7], [-4, 0, 3], [3, 7, 10], [-2, 2, 5]], // Lam, Fa, Do, Sol
+  parchment: [[5, 8, 12], [1, 5, 8], [-4, 0, 3], [3, 7, 10]], // Rem, Sib, Fa, Do
+  night: [[3, 6, 10], [-1, 3, 6], [-6, -2, 1], [1, 5, 8]], // Dom, Lab, Mib, Sib
+};
+let music: { bus: GainNode; voices: { o: OscillatorNode[]; g: GainNode } | null; key: string } | null = null;
+
+function chord(semis: number[]) {
+  const a = audio()!;
+  const g = a.createGain();
+  g.gain.setValueAtTime(0.0001, a.currentTime);
+  g.gain.exponentialRampToValueAtTime(1, a.currentTime + 2.5);
+  g.connect(music!.bus);
+  const o = semis.flatMap((s) =>
+    [0, 7].map((det) => {
+      const osc = a.createOscillator();
+      osc.type = 'triangle';
+      osc.frequency.value = N(s);
+      osc.detune.value = det - 3.5;
+      osc.connect(g);
+      osc.start();
+      return osc;
+    }),
+  );
+  return { o, g };
+}
+
 export const sfx = {
+  /** Pone (o cambia) el acorde de fondo para la escena `i`. */
+  music(i: number, style: string) {
+    const a = audio();
+    if (!a) return;
+    if (!music) {
+      const bus = a.createGain();
+      bus.gain.value = 0.022;
+      const lp = a.createBiquadFilter();
+      lp.type = 'lowpass';
+      lp.frequency.value = 900;
+      bus.connect(lp).connect(a.destination);
+      music = { bus, voices: null, key: '' };
+    }
+    const prog = PROGRESSIONS[style] ?? PROGRESSIONS.slate;
+    const key = `${style}:${i % prog.length}`;
+    if (music.key === key) return;
+    music.key = key;
+    const old = music.voices;
+    if (old) {
+      old.g.gain.cancelScheduledValues(a.currentTime);
+      old.g.gain.setValueAtTime(old.g.gain.value, a.currentTime);
+      old.g.gain.exponentialRampToValueAtTime(0.0001, a.currentTime + 2.5);
+      old.o.forEach((o) => o.stop(a.currentTime + 2.6));
+    }
+    music.voices = chord(prog[i % prog.length]);
+  },
+  musicStop() {
+    if (!music || !ctx) return;
+    const t = ctx.currentTime;
+    music.bus.gain.setTargetAtTime(0, t, 0.4);
+    const m = music;
+    music = null;
+    m.voices?.o.forEach((o) => o.stop(t + 2));
+    setTimeout(() => m.bus.disconnect(), 2200);
+  },
   /** Golpe grave de cine al empezar la clase. */
   intro() {
     tone(55, 0, 1.8, 0.22, 'sine', 40);
