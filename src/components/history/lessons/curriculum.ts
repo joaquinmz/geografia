@@ -110,3 +110,89 @@ export const CURRICULUM: Unit[] = [
     ],
   },
 ];
+
+const find = (id: string) => CURRICULUM.flatMap((u) => u.lessons).find((l) => l.id === id)!;
+
+/** Curso de historia de la ciencia. */
+export const SCIENCE: Unit[] = [
+  {
+    id: 'c-u1', title: { es: 'De la Antigüedad a la imprenta', en: 'From Antiquity to the printing press' }, period: { es: 'hasta 1500', en: 'to 1500' },
+    lessons: [
+      L('c01-eratostenes', 'Eratóstenes mide la Tierra', 'Eratosthenes measures the Earth', 'Alejandría', 'Alexandria'),
+      L('c04-china-inventos', 'Los cuatro grandes inventos de China', 'The Four Great Inventions of China', 'China', 'China'),
+      L('c05-casa-sabiduria', 'La Casa de la Sabiduría de Bagdad', 'The House of Wisdom in Baghdad', 'Mundo islámico', 'Islamic world'),
+      L('c06-gutenberg', 'La imprenta de Gutenberg', 'Gutenberg\'s printing press', 'Europa', 'Europe'),
+    ],
+  },
+  {
+    id: 'c-u2', title: { es: 'La ciencia moderna', en: 'Modern science' }, period: { es: '1500–1900', en: '1500–1900' },
+    lessons: [
+      L('c02-revolucion-cientifica', 'Copérnico, Kepler, Galileo y Newton', 'Copernicus, Kepler, Galileo and Newton', 'Europa', 'Europe'),
+      L('c07-medicina', 'De Vesalio a las vacunas', 'From Vesalius to vaccines', 'Europa', 'Europe'),
+      L('c03-darwin', 'Darwin y el viaje del Beagle', 'Darwin and the voyage of the Beagle', 'Alrededor del mundo', 'Around the world'),
+      L('c08-electricidad', 'Electricidad: de Volta a Edison', 'Electricity: from Volta to Edison', 'Europa y EE. UU.', 'Europe and the USA'),
+    ],
+  },
+  {
+    id: 'c-u3', title: { es: 'El siglo de la ciencia', en: 'The century of science' }, period: { es: 'desde 1900', en: 'since 1900' },
+    lessons: [
+      L('c09-curie', 'Marie Curie y la radiactividad', 'Marie Curie and radioactivity', 'Polonia y Francia', 'Poland and France'),
+      L('c10-einstein', 'Einstein y la relatividad', 'Einstein and relativity', 'Europa', 'Europe'),
+      L('c11-penicilina', 'Fleming y la penicilina', 'Fleming and penicillin', 'Londres', 'London'),
+      L('c12-adn', 'La doble hélice del ADN', 'The DNA double helix', 'Cambridge', 'Cambridge'),
+      find('68-carrera-espacial'),
+      L('c14-internet', 'Ordenadores e internet', 'Computers and the internet', 'El mundo', 'The world'),
+    ],
+  },
+];
+
+/** Curso de grandes guerras y batallas. */
+export const WARS: Unit[] = [
+  {
+    id: 'g-u1', title: { es: 'Guerras antiguas y medievales', en: 'Ancient and medieval wars' }, period: { es: 'hasta 1500', en: 'to 1500' },
+    lessons: [
+      L('g02-guerras-medicas', 'Guerras médicas: Maratón y Salamina', 'The Persian Wars: Marathon and Salamis', 'Grecia', 'Greece'),
+      L('g01-anibal', 'Aníbal contra Roma', 'Hannibal against Rome', 'Mediterráneo', 'Mediterranean'),
+      L('g03-gengis-kan', 'Las conquistas de Gengis Kan', 'The conquests of Genghis Khan', 'Eurasia', 'Eurasia'),
+      L('g04-cien-anos', 'La guerra de los Cien Años', 'The Hundred Years\' War', 'Francia e Inglaterra', 'France and England'),
+    ],
+  },
+  {
+    id: 'g-u2', title: { es: 'Guerras modernas', en: 'Early modern and 19th-century wars' }, period: { es: '1500–1914', en: '1500–1914' },
+    lessons: [
+      L('g05-armada', 'Felipe II y la Armada Invencible', 'Philip II and the Spanish Armada', 'Atlántico', 'Atlantic'),
+      find('51-napoleon'),
+      find('57-secesion'),
+    ],
+  },
+  {
+    id: 'g-u3', title: { es: 'Las guerras del siglo XX', en: 'The wars of the 20th century' }, period: { es: 'desde 1914', en: 'since 1914' },
+    lessons: [
+      find('59-primera-guerra'),
+      find('61-entreguerras'),
+      find('62-segunda-guerra-europa'),
+      find('63-guerra-pacifico'),
+      L('g08-corea', 'La guerra de Corea', 'The Korean War', 'Corea', 'Korea'),
+      L('g09-vietnam', 'La guerra de Vietnam', 'The Vietnam War', 'Sudeste asiático', 'Southeast Asia'),
+      find('64-guerra-fria'),
+    ],
+  },
+];
+
+export interface Course { id: string; title: Text; blurb: Text; units: Unit[] }
+
+export const COURSES: Course[] = [
+  { id: 'mundo', title: { es: 'Historia del mundo', en: 'World history' }, blurb: { es: 'De los primeros humanos a hoy, por todo el planeta.', en: 'From the first humans to today, all around the planet.' }, units: CURRICULUM },
+  { id: 'ciencia', title: { es: 'Historia de la ciencia', en: 'History of science' }, blurb: { es: 'Las ideas que cambiaron cómo entendemos el mundo.', en: 'The ideas that changed how we understand the world.' }, units: SCIENCE },
+  { id: 'guerras', title: { es: 'Grandes guerras', en: 'Great wars' }, blurb: { es: 'Batallas y campañas, con los ejércitos moviéndose sobre el mapa.', en: 'Battles and campaigns, with armies moving across the map.' }, units: WARS },
+];
+
+/** Curso y número de una clase (para el rótulo «Ciencia · clase 3»). */
+export function lessonPlace(id: string) {
+  for (const c of COURSES) {
+    const all = c.units.flatMap((u) => u.lessons);
+    const i = all.findIndex((l) => l.id === id);
+    if (i >= 0) return { course: c, number: i + 1, next: all[i + 1] };
+  }
+  return null;
+}

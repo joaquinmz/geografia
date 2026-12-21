@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { CheckCircle2, ChevronDown, Lock, PlayCircle, X } from 'lucide-react';
+import { Atom, CheckCircle2, ChevronDown, Globe2, Lock, PlayCircle, Swords, X } from 'lucide-react';
 import { tr, useLang } from '../../../lib/i18n';
-import { CURRICULUM } from './curriculum';
+import { COURSES } from './curriculum';
 
 interface Props {
   ready: string[];
@@ -13,10 +13,22 @@ interface Props {
 /** Temario del curso: unidades por época y clases (las que aún no están, «Próximamente»). */
 export const LessonsMenu: React.FC<Props> = ({ ready, done, onOpen, onClose }) => {
   const lang = useLang();
-  // Abierta la unidad de la primera clase disponible sin terminar.
-  const firstOpen = CURRICULUM.find((u) => u.lessons.some((l) => ready.includes(l.id) && !done.includes(l.id)))?.id ?? CURRICULUM[0].id;
-  const [open, setOpen] = useState<string[]>([firstOpen]);
+  const [courseId, setCourseId] = useState(() => localStorage.getItem('historia-curso') ?? 'mundo');
+  const course = COURSES.find((c) => c.id === courseId) ?? COURSES[0];
+  const CURRICULUM = course.units;
+  // Abiertas las unidades con alguna clase disponible sin terminar.
+  const firstOpen = CURRICULUM.filter((u) => u.lessons.some((l) => ready.includes(l.id) && !done.includes(l.id))).map((u) => u.id);
+  const [open, setOpen] = useState<string[]>(firstOpen.length ? firstOpen : [CURRICULUM[0].id]);
   const totalLessons = CURRICULUM.reduce((n, u) => n + u.lessons.length, 0);
+  const doneHere = CURRICULUM.flatMap((u) => u.lessons).filter((l) => done.includes(l.id)).length;
+  const pick = (id: string) => {
+    localStorage.setItem('historia-curso', id);
+    setCourseId(id);
+    const units = COURSES.find((c) => c.id === id)!.units;
+    const o = units.filter((u) => u.lessons.some((l) => ready.includes(l.id) && !done.includes(l.id))).map((u) => u.id);
+    setOpen(o.length ? o : [units[0].id]);
+  };
+  const ICONS: Record<string, React.ReactNode> = { mundo: <Globe2 size={16} />, ciencia: <Atom size={16} />, guerras: <Swords size={16} /> };
 
   return (
     <div className="absolute inset-0 z-40 overflow-y-auto bg-slate-950/95 backdrop-blur-md" style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 52px)' }}>
@@ -24,11 +36,9 @@ export const LessonsMenu: React.FC<Props> = ({ ready, done, onOpen, onClose }) =
         <div className="flex items-start gap-3">
           <div className="flex-1">
             <p className="text-[11px] font-bold uppercase tracking-widest text-amber-300">{lang === 'es' ? 'Curso' : 'Course'}</p>
-            <h2 className="text-2xl font-black text-white">{lang === 'es' ? 'Historia del mundo' : 'World history'}</h2>
+            <h2 className="text-2xl font-black text-white">{tr(course.title, lang)}</h2>
             <p className="mt-1 text-sm text-slate-400">
-              {lang === 'es'
-                ? `${totalLessons} clases, de los primeros humanos a hoy, por todo el planeta. ${done.length} terminadas.`
-                : `${totalLessons} lessons, from the first humans to today, all around the planet. ${done.length} completed.`}
+              {tr(course.blurb, lang)} {totalLessons} {lang === 'es' ? 'clases' : 'lessons'} · {doneHere} {lang === 'es' ? 'terminadas' : 'completed'}
             </p>
           </div>
           <button onClick={onClose} className="rounded-full border border-white/15 bg-slate-900 p-2 text-white" aria-label={lang === 'es' ? 'Cerrar' : 'Close'}>
@@ -36,7 +46,23 @@ export const LessonsMenu: React.FC<Props> = ({ ready, done, onOpen, onClose }) =
           </button>
         </div>
 
-        <div className="mt-5 space-y-3">
+        <div className="mt-4 flex gap-2 overflow-x-auto pb-1" role="tablist">
+          {COURSES.map((c) => (
+            <button
+              key={c.id}
+              role="tab"
+              aria-selected={c.id === course.id}
+              onClick={() => pick(c.id)}
+              className={`flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-2 text-xs font-bold transition-colors ${
+                c.id === course.id ? 'border-amber-300 bg-amber-400 text-slate-950' : 'border-white/15 bg-slate-900 text-slate-200'
+              }`}
+            >
+              {ICONS[c.id]} {tr(c.title, lang)}
+            </button>
+          ))}
+        </div>
+
+        <div className="mt-4 space-y-3">
           {CURRICULUM.map((u, ui) => {
             const isOpen = open.includes(u.id);
             const readyHere = u.lessons.filter((l) => ready.includes(l.id)).length;
@@ -69,7 +95,7 @@ export const LessonsMenu: React.FC<Props> = ({ ready, done, onOpen, onClose }) =
                             onClick={() => onOpen(l.id)}
                             className="flex w-full items-center gap-3 px-4 py-2.5 text-left enabled:hover:bg-white/5 disabled:opacity-45"
                           >
-                            <span className="w-6 text-right text-xs tabular-nums text-slate-500">{Number(l.id.slice(0, 2))}</span>
+                            <span className="w-6 text-right text-xs tabular-nums text-slate-500">{CURRICULUM.flatMap((x) => x.lessons).indexOf(l) + 1}</span>
                             <span className="min-w-0 flex-1">
                               <span className="block text-sm font-semibold text-slate-100">{tr(l.title, lang)}</span>
                               <span className="block text-[11px] text-slate-400">

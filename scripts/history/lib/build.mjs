@@ -35,6 +35,15 @@ const photoOf = (commons, noPhoto) =>
     ? { thumb: commons.thumb, author: commons.author, license: commons.license, licenseUrl: commons.licenseUrl, pageUrl: commons.pageUrl }
     : null;
 
+/** Miniatura de 120 px de una foto de Commons (para los pines con foto del globo). */
+export function smallThumb(url) {
+  if (!url) return undefined;
+  if (url.includes('/thumb/')) return url.replace(/\/\d+px-([^/]+)$/, '/120px-$1');
+  const m = url.match(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/(\w\/\w\w)\/([^/]+)$/);
+  if (!m) return undefined;
+  return `https://upload.wikimedia.org/wikipedia/commons/thumb/${m[1]}/${m[2]}/120px-${m[2]}${/\.svg$/i.test(m[2]) ? '.png' : ''}`;
+}
+
 /** Motivo por el que un lugar masivo no entra (o null si está bien). */
 export function bulkProblem(raw, now = new Date()) {
   const w = raw?.wikidata;
@@ -64,14 +73,15 @@ export function buildOutputs({ seeds, raws, texts }, bulk = { points: [], raw: {
     const w = raw.wikidata;
     const name = t.name_es || w.labels.es || w.labels.en;
     const [lat, lon] = w.coords;
-    index.push({ id: s.qid, c: s.cat, t: s.type, r: s.rank, n: name, lat: round(lat), lon: round(lon), y0: startYear(w.dates), y1: endYear(w.dates), k: countryOf(lat, lon) });
+    const photo = photoOf(raw.commons, s.noPhoto);
+    index.push({ id: s.qid, c: s.cat, t: s.type, r: s.rank, n: name, lat: round(lat), lon: round(lon), y0: startYear(w.dates), y1: endYear(w.dates), k: countryOf(lat, lon), ...(s.rank <= 2 && photo ? { p: smallThumb(photo.thumb) } : {}) });
     const wp = raw.wikipedia;
     put(s.qid, {
       name,
       date: dateLabel(w.dates),
       summary: t.summary_es,
       quote: false,
-      photo: photoOf(raw.commons, s.noPhoto),
+      photo,
       wikipedia: wp.url,
       further: t.further ? { kind: t.further.kind, title: t.further.title, author: t.further.author, year: t.further.year, url: t.further.wikipedia_url } : null,
       sources: [
@@ -91,14 +101,15 @@ export function buildOutputs({ seeds, raws, texts }, bulk = { points: [], raw: {
     const w = raw.wikidata;
     const name = w.labels.es || w.labels.en;
     const [lat, lon] = w.coords;
-    index.push({ id: s.qid, c: s.cat, t: s.type, r: s.rank, n: name, lat: round(lat), lon: round(lon), y0: startYear(w.dates), y1: endYear(w.dates), k: s.country ?? countryOf(lat, lon) });
+    const photo = photoOf(raw.commons, false);
+    index.push({ id: s.qid, c: s.cat, t: s.type, r: s.rank, n: name, lat: round(lat), lon: round(lon), y0: startYear(w.dates), y1: endYear(w.dates), k: s.country ?? countryOf(lat, lon), ...(s.rank <= 2 && photo ? { p: smallThumb(photo.thumb) } : {}) });
     const wp = raw.wikipedia;
     put(s.qid, {
       name,
       date: dateLabel(w.dates),
       summary: quoteSummary(wp.extract),
       quote: true,
-      photo: photoOf(raw.commons, false),
+      photo,
       wikipedia: wp.url,
       further: null,
       sources: [
