@@ -1,0 +1,458 @@
+{
+ "id": "10-fenicios",
+ "title": {
+  "es": "Fenicios: los marinos del Mediterráneo",
+  "en": "Phoenicians: sailors of the Mediterranean"
+ },
+ "era": {
+  "year": [
+   -1200,
+   -450
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Fenicia": "Fenicia",
+  "fenicios": "fenicios",
+  "Líbano": "Lebanon",
+  "Tiro": "Tyre",
+  "Biblos": "Byblos",
+  "Sidón": "Sidon",
+  "Egipto": "Egypt",
+  "Mediterráneo": "Mediterranean",
+  "cedro del Líbano": "cedar of Lebanon",
+  "púrpura de Tiro": "púrpura de Tiro",
+  "Púrpura de Tiro": "Tyrian purple",
+  "múrex": "murex",
+  "Gadir": "Gadir",
+  "Cádiz": "Cádiz",
+  "Málaga": "Málaga",
+  "Gibraltar": "Gibraltar",
+  "Cartago": "Carthage",
+  "Túnez": "Tunisia",
+  "Dido": "Dido",
+  "Elisa": "Elissa",
+  "Eneida": "Aeneid",
+  "Virgilio": "Virgil",
+  "Roma": "Rome",
+  "guerras púnicas": "Punic Wars",
+  "Hannón": "Hanno",
+  "África": "Africa",
+  "Marruecos": "Morocco",
+  "Gabón": "Gabon",
+  "griego": "Greek",
+  "Troya": "Troya"
+ },
+ "sources": [
+  "en:Phoenicia",
+  "es:Fenicia",
+  "es:Cádiz",
+  "en:Tyre, Lebanon",
+  "en:Byblos",
+  "en:Sidon",
+  "en:Phoenician alphabet",
+  "en:Tyrian purple",
+  "en:Carthage",
+  "en:Cádiz",
+  "en:Cedrus libani",
+  "en:Hanno the Navigator",
+  "en:Dido"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Ciudades frente al mar",
+    "en": "Cities facing the sea"
+   },
+   "year": -1200,
+   "card": {
+    "es": "Costa del Líbano",
+    "en": "The coast of Lebanon"
+   },
+   "camera": {
+    "center": [
+     35.4,
+     33.7
+    ],
+    "zoom": 7,
+    "pitch": 40,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Tiro",
+      "en": "Tyre"
+     },
+     "place": "en:Tyre, Lebanon",
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "Sidón",
+      "en": "Sidon"
+     },
+     "place": "en:Sidon",
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "Biblos",
+      "en": "Byblos"
+     },
+     "place": "en:Byblos",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Los fenicios vivían en una franja de costa, en el actual Líbano. No formaban un país, sino ciudades independientes como Tiro, Sidón y Biblos. Con la madera de los cedros del Líbano construían barcos y comerciaban con Egipto, que no tenía esa madera.",
+    "en": "The Phoenicians lived on the coast of present-day Lebanon, in city-states such as Tyre, Sidon and Byblos. They used cedar wood for shipbuilding and provided Egypt with cedarwood, of which there was no equivalent in the Egyptian homeland."
+   },
+   "photo": "Cèdre_du_Liban_Barouk_2005.jpg"
+  },
+  {
+   "title": {
+    "es": "El color de los reyes",
+    "en": "The colour of kings"
+   },
+   "year": -1150,
+   "card": {
+    "es": "Púrpura de Tiro",
+    "en": "Tyrian purple"
+   },
+   "camera": {
+    "center": [
+     35.1961,
+     33.2708
+    ],
+    "zoom": 9,
+    "pitch": 50,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Su producto más famoso era la púrpura de Tiro, un tinte sacado de caracoles marinos, los múrex. Hacían falta decenas de miles de caracoles, así que era carísimo: por eso se llamó púrpura real o imperial.",
+    "en": "Their most famous product was Tyrian purple, a dye secreted by sea snails known as murex. Extracting it involved tens of thousands of snails, so the dye was costly; it was also known as royal purple or imperial purple."
+   },
+   "ask": {
+    "q": {
+     "es": "¿De dónde sacaban los fenicios la púrpura?",
+     "en": "Where did the Phoenicians get purple dye from?"
+    },
+    "options": [
+     {
+      "es": "De unas flores",
+      "en": "From flowers"
+     },
+     {
+      "es": "De caracoles marinos",
+      "en": "From sea snails"
+     },
+     {
+      "es": "De una piedra",
+      "en": "From a stone"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "De los múrex, caracoles marinos. Hacían falta decenas de miles.",
+     "en": "From murex sea snails, tens of thousands of them."
+    }
+   },
+   "photo": "Purple_Purpur_(retouched).jpg"
+  },
+  {
+   "title": {
+    "es": "Hasta el fin del mundo conocido",
+    "en": "To the end of the known world"
+   },
+   "year": -1104,
+   "card": {
+    "es": "Gadir, 1104 a. C. (según la tradición)",
+    "en": "Gadir, 1104 BC (by tradition)"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     14,
+     36
+    ],
+    "zoom": 2.6,
+    "duration": 6500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       35.1961,
+       33.2708
+      ],
+      [
+       30,
+       34
+      ],
+      [
+       20,
+       34.5
+      ],
+      [
+       12,
+       37.5
+      ],
+      [
+       3,
+       37.5
+      ],
+      [
+       -5.4,
+       36
+      ],
+      [
+       -6.2975,
+       36.535
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "⛵",
+     "ms": 6000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Gadir (Cádiz)",
+      "en": "Gadir (Cádiz)"
+     },
+     "place": "en:Cádiz",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Navegaron todo el Mediterráneo y pasaron el estrecho de Gibraltar. Allí los de Tiro fundaron Gadir, «recinto amurallado»: la actual Cádiz. Según la tradición fue en 1104 a. C., y es uno de los asentamientos fenicios más antiguos de Occidente.",
+    "en": "The Phoenicians sailed across the Mediterranean and beyond the Strait of Gibraltar. There the Tyrians founded Gadir, 'walled enclosure': today's Cádiz. By tradition it was founded in 1104 BC, one of the oldest Phoenician settlements in the West."
+   },
+   "stat": {
+    "value": 1104,
+    "unit": {
+     "es": "a. C.",
+     "en": "BC"
+    },
+    "label": {
+     "es": "fundación de Gadir (tradición)",
+     "en": "founding of Gadir (tradition)"
+    }
+   },
+   "photo": "Cadiz_aerea.jpg"
+  },
+  {
+   "title": {
+    "es": "La ciudad nueva",
+    "en": "The new city"
+   },
+   "year": -814,
+   "card": {
+    "es": "814 a. C.",
+    "en": "814 BC"
+   },
+   "camera": {
+    "center": [
+     10.3233,
+     36.8528
+    ],
+    "zoom": 6.5,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       35.1961,
+       33.2708
+      ],
+      [
+       28,
+       33.5
+      ],
+      [
+       18,
+       34
+      ],
+      [
+       10.3233,
+       36.8528
+      ]
+     ],
+     "color": "#c026d3",
+     "icon": "👑",
+     "ms": 4500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Cartago",
+      "en": "Carthage"
+     },
+     "place": "en:Carthage",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Según la leyenda, la reina Dido, también llamada Elisa, huyó de Tiro y fundó Cartago, en el actual Túnez. Su nombre fenicio significa «ciudad nueva». Los historiadores aceptan la fecha de 814 a. C. Cartago llegó a ser un gran imperio.",
+    "en": "In legend, Dido, also known as Elissa, fled Tyre to found Carthage, in modern-day Tunisia. Its Punic name, Qart-Ḥadašt, means 'New City'. The foundation of Carthage in 814 BC is the date generally accepted by modern historians. Carthage grew into an empire."
+   },
+   "photo": "Affresco_romano_-_Enea_e_di_(cropped).jpg"
+  },
+  {
+   "title": {
+    "es": "22 letras que cambiaron el mundo",
+    "en": "22 letters that changed the world"
+   },
+   "year": -700,
+   "card": {
+    "es": "Primer milenio a. C.",
+    "en": "1st millennium BC"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     22,
+     36
+    ],
+    "zoom": 3.2,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       35.6511,
+       34.1236
+      ],
+      [
+       30,
+       35.5
+      ],
+      [
+       24,
+       37.9
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🔤",
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "Su gran legado es el alfabeto: solo 22 signos para las consonantes, sin vocales. Era sencillo y práctico, a diferencia de otras escrituras de su tiempo. Los comerciantes fenicios lo llevaron por el Mediterráneo y de él salió el alfabeto griego, antepasado del nuestro.",
+    "en": "Their most enduring legacy is the alphabet: 22 letters, all consonants. The Phoenician merchants disseminated it throughout the Mediterranean, and it gave rise to the Greek alphabet."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué le faltaba al alfabeto fenicio?",
+     "en": "What was missing from the Phoenician alphabet?"
+    },
+    "options": [
+     {
+      "es": "Las vocales",
+      "en": "Vowels"
+     },
+     {
+      "es": "Las consonantes",
+      "en": "Consonants"
+     },
+     {
+      "es": "Los números",
+      "en": "Numbers"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Tenía 22 consonantes y ninguna vocal.",
+     "en": "It had 22 consonants and no vowels."
+    }
+   },
+   "photo": "Byblos_Libanon_2003.JPG"
+  },
+  {
+   "title": {
+    "es": "Rodeando África",
+    "en": "Around Africa"
+   },
+   "year": -450,
+   "card": {
+    "es": "Siglo V a. C.",
+    "en": "5th century BC"
+   },
+   "camera": {
+    "center": [
+     -5,
+     20
+    ],
+    "zoom": 2.6,
+    "duration": 6000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       10.3233,
+       36.8528
+      ],
+      [
+       0,
+       37
+      ],
+      [
+       -6,
+       35.9
+      ],
+      [
+       -10,
+       30
+      ],
+      [
+       -17,
+       20
+      ],
+      [
+       -17,
+       10
+      ],
+      [
+       -5,
+       4.5
+      ],
+      [
+       9.5,
+       0
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "⛵",
+     "ms": 6000,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "El cartaginés Hannón el Navegante bajó por la costa occidental de África en el siglo V a. C. Algunos creen que llegó hasta Gabón; otros, que no pasó del sur de Marruecos. Al final Roma destruyó Cartago en las guerras púnicas.",
+    "en": "Hanno the Navigator, a Carthaginian explorer of the fifth century BC, sailed along the coast of West Africa. His expedition could have reached as far south as Gabon; other sources say not much farther than southern Morocco. Carthage was ultimately destroyed by Rome in the Punic Wars."
+   },
+   "photo": "Montage_ville_de_Carthage.png"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Los fenicios eran ciudades comerciantes del actual Líbano.",
+   "Vendían cedro y la cara púrpura de Tiro.",
+   "Fundaron Gadir (Cádiz) y Cartago.",
+   "Su alfabeto de 22 letras es el abuelo del nuestro."
+  ],
+  "en": [
+   "The Phoenicians were trading cities in today's Lebanon.",
+   "They sold cedar and costly Tyrian purple.",
+   "They founded Gadir (Cádiz) and Carthage.",
+   "Their 22-letter alphabet is the grandparent of ours."
+  ]
+ }
+}
