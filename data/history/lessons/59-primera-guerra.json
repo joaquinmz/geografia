@@ -1,0 +1,560 @@
+{
+ "id": "59-primera-guerra",
+ "title": {
+  "es": "La Primera Guerra Mundial",
+  "en": "The First World War"
+ },
+ "era": {
+  "year": [
+   1914,
+   1919
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "Sarajevo": "Sarajevo",
+  "Francisco Fernando": "Franz Ferdinand",
+  "Austria-Hungría": "Austria-Hungary",
+  "Serbia": "Serbia",
+  "Gavrilo Princip": "Gavrilo Princip",
+  "Alemania": "Germany",
+  "Francia": "France",
+  "Reino Unido": "United Kingdom",
+  "Rusia": "Russia",
+  "Bélgica": "Belgium",
+  "París": "Paris",
+  "Marne": "Marne",
+  "Verdún": "Verdun",
+  "Somme": "Somme",
+  "Galípoli": "Gallipoli",
+  "Imperio otomano": "Ottoman Empire",
+  "Estados Unidos": "United States",
+  "México": "Mexico",
+  "Texas": "Texas",
+  "Arizona": "Arizona",
+  "Nuevo México": "New Mexico",
+  "Compiègne": "Compiègne",
+  "Versalles": "Versailles",
+  "Navidad": "Christmas",
+  "Aliados": "Allies",
+  "Potencias Centrales": "Central Powers",
+  "Zimmermann": "Zimmermann",
+  "Bulgaria": "Bulgaria",
+  "Australia": "Australia",
+  "Nueva Zelanda": "New Zealand",
+  "Lusitania": "Lusitania",
+  "Brest-Litovsk": "Brest-Litovsk",
+  "Gran Guerra": "Great War",
+  "Europa": "Europe",
+  "Balcanes": "Balkans",
+  "Imperio alemán": "German Empire"
+ },
+ "sources": [
+  "en:World War I",
+  "es:Primera Guerra Mundial",
+  "en:Assassination of Archduke Franz Ferdinand",
+  "en:First Battle of the Marne",
+  "en:Battle of Verdun",
+  "en:Battle of the Somme",
+  "es:Batalla del Somme",
+  "en:Christmas truce",
+  "en:Gallipoli campaign",
+  "en:Zimmermann Telegram",
+  "en:Armistice of 11 November 1918"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Dos disparos en Sarajevo",
+    "en": "Two shots in Sarajevo"
+   },
+   "year": 1914,
+   "card": {
+    "es": "28 de junio de 1914",
+    "en": "28 June 1914"
+   },
+   "camera": {
+    "center": [
+     18.43,
+     43.86
+    ],
+    "zoom": 6.5,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Sarajevo",
+      "en": "Sarajevo"
+     },
+     "place": "en:Assassination of Archduke Franz Ferdinand",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El 28 de junio de 1914, el estudiante serbobosnio Gavrilo Princip mató en Sarajevo al archiduque Francisco Fernando, heredero del trono de Austria-Hungría, y a su esposa, Sofía. Las tensiones en los Balcanes llegaron al límite.",
+    "en": "On 28 June 1914, Bosnian Serb student Gavrilo Princip assassinated Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, and his wife, Sophie, in Sarajevo. Tensions in the Balkans reached a breaking point."
+   },
+   "photo": "DC-1914-27-d-Sarajevo-cropped.jpg"
+  },
+  {
+   "title": {
+    "es": "Europa en dos bandos",
+    "en": "Europe in two camps"
+   },
+   "year": 1914,
+   "camera": {
+    "center": [
+     20,
+     48
+    ],
+    "zoom": 2.9,
+    "duration": 4000
+   },
+   "zones": [
+    {
+     "ids": [
+      "276",
+      "040",
+      "348",
+      "203",
+      "703",
+      "792",
+      "100"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "Potencias Centrales (fronteras actuales)",
+      "en": "Central Powers (modern borders)"
+     }
+    },
+    {
+     "ids": [
+      "250",
+      "826",
+      "643",
+      "688",
+      "056"
+     ],
+     "color": "#a78bfa",
+     "label": {
+      "es": "Aliados (fronteras actuales)",
+      "en": "Allies (modern borders)"
+     }
+    }
+   ],
+   "text": {
+    "es": "Las alianzas arrastraron a todos. El 28 de julio empezó la guerra: de un lado, los Aliados, con Francia, el Reino Unido y Rusia; del otro, las Potencias Centrales, con el Imperio alemán y Austria-Hungría, a las que se unirían el Imperio otomano y Bulgaria.",
+    "en": "Alliances dragged everyone in. On 28 July the war began: on one side the Allies, with France, the United Kingdom and Russia; on the other the Central Powers, with the German Empire and Austria-Hungary, later joined by the Ottoman Empire and Bulgaria."
+   },
+   "photo": "PrimeraGuerraMundial-collague.jpg"
+  },
+  {
+   "title": {
+    "es": "El milagro del Marne",
+    "en": "The Miracle on the Marne"
+   },
+   "year": 1914,
+   "camera": {
+    "center": [
+     4,
+     49.8
+    ],
+    "zoom": 5.2,
+    "duration": 3500
+   },
+   "zones": [
+    {
+     "ids": [
+      "276"
+     ],
+     "color": "#f87171"
+    },
+    {
+     "ids": [
+      "250",
+      "056"
+     ],
+     "color": "#a78bfa"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       6.5,
+       51
+      ],
+      [
+       4.5,
+       50.4
+      ],
+      [
+       3.6,
+       49.6
+      ],
+      [
+       3.3,
+       48.95
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🪖",
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "París",
+      "en": "Paris"
+     },
+     "at": [
+      2.35,
+      48.86
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Alemania invadió Bélgica y Francia con un plan para ganar en 40 días tomando París. Llegó a 40 km de la capital, pero entre el 5 y el 12 de septiembre franceses y británicos la frenaron en el Marne. La guerra rápida había fracasado.",
+    "en": "Germany invaded Belgium and France with a plan for winning the war in 40 days by occupying Paris. It advanced to 40 km from the capital, but from 5 to 12 September the French and British stopped it on the Marne. The quick war had failed."
+   },
+   "ask": {
+    "q": {
+     "es": "Después del Marne, ¿qué crees que hicieron los dos ejércitos?",
+     "en": "After the Marne, what do you think both armies did?"
+    },
+    "options": [
+     {
+      "es": "Cavaron trincheras",
+      "en": "They dug trenches"
+     },
+     {
+      "es": "Firmaron la paz",
+      "en": "They made peace"
+     },
+     {
+      "es": "Se retiraron a casa",
+      "en": "They went home"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Ambos bandos cavaron líneas de trincheras desde el mar del Norte hasta Suiza: empezaba la guerra de trincheras.",
+     "en": "Both sides dug lines of trenches: trench warfare had begun."
+    }
+   },
+   "photo": "German_soldiers_Battle_of_Marne_WWI.jpg"
+  },
+  {
+   "title": {
+    "es": "La tregua de Navidad",
+    "en": "The Christmas truce"
+   },
+   "year": 1914,
+   "camera": {
+    "center": [
+     2.9,
+     50.6
+    ],
+    "zoom": 6.3,
+    "duration": 3500
+   },
+   "text": {
+    "es": "En la Navidad de 1914, en muchos puntos del frente occidental, soldados franceses, alemanes y británicos salieron de las trincheras para felicitarse, intercambiar comida y recuerdos. Incluso jugaron al fútbol. Fue una tregua no oficial: al año siguiente, los mandos la prohibieron con órdenes estrictas.",
+    "en": "At Christmas 1914, along much of the Western Front, French, German and British soldiers crossed trenches to exchange seasonal greetings, food and souvenirs. They even played football against each other. It was an unofficial ceasefire: the following year, strongly worded orders from commanders prohibited truces."
+   },
+   "photo": "Cheshire_Regiment_trench_Somme_1916.jpg"
+  },
+  {
+   "title": {
+    "es": "Galípoli",
+    "en": "Gallipoli"
+   },
+   "year": 1915,
+   "camera": {
+    "center": [
+     26.3,
+     40.2
+    ],
+    "zoom": 6.5,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       32,
+       31.2
+      ],
+      [
+       29,
+       35
+      ],
+      [
+       26,
+       39.2
+      ],
+      [
+       26.28,
+       40.24
+      ]
+     ],
+     "color": "#a78bfa",
+     "icon": "⛵",
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Galípoli",
+      "en": "Gallipoli"
+     },
+     "place": "en:Gallipoli campaign",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En 1915 los Aliados desembarcaron en la península de Galípoli para atacar al Imperio otomano. Entre ellos estaban las tropas australianas y neozelandesas, el ANZAC. La campaña fracasó, y cada 25 de abril Australia y Nueva Zelanda recuerdan a sus caídos.",
+    "en": "In 1915 the Allies landed on the Gallipoli peninsula to attack the Ottoman Empire. Among them were Australian and New Zealand troops, the ANZAC. The campaign failed, and every 25 April Australia and New Zealand remember their fallen."
+   },
+   "photo": "Scene_just_before_the_evacuation_at_Anzac._Australian_troops_charging_near_a_Turkish_trench._When_they_got_there_the..._-_NARA_-_533108.jpg"
+  },
+  {
+   "title": {
+    "es": "Verdún",
+    "en": "Verdun"
+   },
+   "year": 1916,
+   "camera": {
+    "center": [
+     5.4,
+     49.2
+    ],
+    "zoom": 7.5,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Verdún",
+      "en": "Verdun"
+     },
+     "place": "en:Battle of Verdun",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Del 21 de febrero al 18 de diciembre de 1916, alemanes y franceses lucharon en las colinas al norte de Verdún. Fue la batalla más larga de toda la guerra: casi diez meses de bombardeos para ganar apenas unos kilómetros.",
+    "en": "From 21 February to 18 December 1916, Germans and French fought on the hills north of Verdun. It was the longest battle of the First World War: almost ten months of shelling for a few kilometres."
+   },
+   "photo": "Bataille_de_Verdun_1916.jpg"
+  },
+  {
+   "title": {
+    "es": "El Somme",
+    "en": "The Somme"
+   },
+   "year": 1916,
+   "camera": {
+    "center": [
+     2.7,
+     50.0
+    ],
+    "zoom": 7.5,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Somme",
+      "en": "Somme"
+     },
+     "place": "en:Battle of the Somme",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El 1 de julio de 1916, británicos y franceses atacaron en el Somme. Solo el primer día murieron 19 240 soldados británicos. Más de tres millones de hombres combatieron allí y más de un millón fueron heridos o muertos.",
+    "en": "On 1 July 1916, the British and French attacked on the Somme. On the first day alone, 19,240 British soldiers died. More than three million men fought in the battle, of whom more than one million were either wounded or killed."
+   },
+   "stat": {
+    "value": 19240,
+    "unit": {
+     "es": "muertos británicos",
+     "en": "British dead"
+    },
+    "label": {
+     "es": "en el primer día del Somme",
+     "en": "on the first day of the Somme"
+    }
+   },
+   "photo": "Going_over_the_top_01.jpg"
+  },
+  {
+   "title": {
+    "es": "Un telegrama secreto",
+    "en": "A secret telegram"
+   },
+   "year": 1917,
+   "camera": {
+    "center": [
+     -50,
+     38
+    ],
+    "zoom": 1.9,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       13.4,
+       52.5
+      ],
+      [
+       -20,
+       50
+      ],
+      [
+       -77,
+       39
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "✉️",
+     "ms": 3500,
+     "dashed": true
+    }
+   ],
+   "zones": [
+    {
+     "ids": [
+      "840"
+     ],
+     "color": "#a78bfa",
+     "label": {
+      "es": "Estados Unidos",
+      "en": "United States"
+     }
+    }
+   ],
+   "text": {
+    "es": "En 1917 los británicos interceptaron un telegrama secreto alemán: si Estados Unidos entraba en la guerra, Alemania ayudaría a México a recuperar Texas, Arizona y Nuevo México. Al hacerse público, indignó a los estadounidenses, y en abril Estados Unidos declaró la guerra a Alemania.",
+    "en": "In 1917 British intelligence intercepted a secret German telegram: if the United States entered the war, Germany would help Mexico recover Texas, Arizona and New Mexico. Its revelation enraged Americans, and in April the United States declared war on Germany."
+   },
+   "ask": {
+    "q": {
+     "es": "Ese mismo año, otro gran país abandonó la guerra. ¿Cuál?",
+     "en": "That same period, another great power left the war. Which one?"
+    },
+    "options": [
+     {
+      "es": "Rusia",
+      "en": "Russia"
+     },
+     {
+      "es": "Italia",
+      "en": "Italy"
+     },
+     {
+      "es": "Francia",
+      "en": "France"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Tras la revolución, Rusia firmó la paz con Alemania en Brest-Litovsk el 3 de marzo de 1918.",
+     "en": "After the revolution, Russia made peace with Germany at Brest-Litovsk on 3 March 1918."
+    }
+   },
+   "photo": "Zimmermann_Telegram_as_Received_by_the_German_Ambassador_to_Mexico_-_NARA_-_302025.jpg"
+  },
+  {
+   "title": {
+    "es": "El armisticio",
+    "en": "The armistice"
+   },
+   "year": 1918,
+   "card": {
+    "es": "11 de noviembre de 1918",
+    "en": "11 November 1918"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     2.9,
+     49.43
+    ],
+    "zoom": 7,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Compiègne",
+      "en": "Compiègne"
+     },
+     "place": "en:Armistice of 11 November 1918",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Agotada, Alemania firmó el armisticio en un vagón de tren en el bosque de Compiègne. El 11 de noviembre de 1918 callaron las armas. El 28 de junio de 1919, cinco años después de Sarajevo, se firmó el Tratado de Versalles.",
+    "en": "Exhausted, Germany signed the armistice in a railroad car in the Compiègne Forest. On 11 November 1918 the guns fell silent. On 28 June 1919, five years after Sarajevo, the Treaty of Versailles was signed."
+   },
+   "photo": "Armisticetrain_(slight_crop).jpg"
+  },
+  {
+   "title": {
+    "es": "El precio",
+    "en": "The cost"
+   },
+   "year": 1919,
+   "camera": {
+    "center": [
+     15,
+     48
+    ],
+    "zoom": 2.7,
+    "duration": 4000
+   },
+   "text": {
+    "es": "La Gran Guerra causó entre 15 y 22 millones de muertos y fue uno de los conflictos más mortíferos de la historia. Trajo nuevas armas, como ametralladoras, aviones, gases y tanques, y contribuyó a extender la gripe española.",
+    "en": "The Great War caused 15 to 22 million deaths and was one of the deadliest conflicts in history. It brought new weapons such as machine guns, aircraft, chemical weapons and tanks, and contributed to the spread of the Spanish flu pandemic."
+   },
+   "stat": {
+    "value": 22,
+    "unit": {
+     "es": "millones",
+     "en": "million"
+    },
+    "label": {
+     "es": "de muertos, en la estimación más alta",
+     "en": "deaths, at the highest estimate"
+    }
+   },
+   "photo": "Treaty_of_Versailles,_English_version.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "El 28 de junio de 1914, Gavrilo Princip mató a Francisco Fernando en Sarajevo.",
+   "Aliados (Francia, Reino Unido, Rusia) contra Potencias Centrales (Alemania, Austria-Hungría).",
+   "El Marne frenó a Alemania en 1914 y empezó la guerra de trincheras.",
+   "Verdún y el Somme (1916) fueron de las batallas más mortíferas de la historia.",
+   "Estados Unidos entró en 1917; Rusia salió en 1918.",
+   "El armisticio del 11 de noviembre de 1918 terminó los combates."
+  ],
+  "en": [
+   "On 28 June 1914, Gavrilo Princip killed Franz Ferdinand in Sarajevo.",
+   "Allies (France, United Kingdom, Russia) against the Central Powers (Germany, Austria-Hungary).",
+   "The Marne stopped Germany in 1914 and trench warfare began.",
+   "Verdun and the Somme (1916) were among the deadliest battles in history.",
+   "The United States entered in 1917; Russia left in 1918.",
+   "The armistice of 11 November 1918 ended the fighting."
+  ]
+ }
+}
