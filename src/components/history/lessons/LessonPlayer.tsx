@@ -7,6 +7,7 @@ import { arrowHeadImage, cumulative, easeInOut, partial, smoothPath } from './ar
 import type { Lesson, LessonScene, LngLat } from './types';
 import { lessonPlace } from './curriculum';
 import { Mascot, MASCOTS, type MascotSpecies, type MascotState } from './Mascot';
+import { sfx } from './sfx';
 
 // Reproductor de una clase: el mapa es la pizarra. En cada escena la cámara vuela, se iluminan
 // países, crecen flechas de movimiento, aparecen lugares y una línea del tiempo viaja a la fecha,
@@ -174,6 +175,19 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
   const [species, setSpecies] = useState<MascotSpecies>(() => savedMascot(courseId));
   const [mascotName, setMascotName] = useState(false);
   const calm = useMemo(reducedMotion, []);
+  // Intro de cine: bandas negras, título y mascota. La clase arranca al acabar (o al tocar).
+  const [intro, setIntro] = useState(true);
+  useEffect(() => {
+    if (!intro) return;
+    const t = setTimeout(() => setIntro(false), calm ? 2200 : 4600);
+    return () => clearTimeout(t);
+  }, [intro, calm]);
+  const soundRef = useRef(sound);
+  soundRef.current = sound;
+  const play = (k: keyof typeof sfx) => soundRef.current && sfx[k]();
+  useEffect(() => {
+    if (intro) play('intro');
+  }, [intro]);
   const nextMascot = () => {
     const i = MASCOTS.findIndex((m) => m.id === species);
     const n = MASCOTS[(i + 1) % MASCOTS.length].id;
@@ -306,6 +320,17 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       padding: { top: 140, bottom, left: 20, right: 20 },
       essential: true,
     });
+    // Cámara de cine: al llegar, un acercamiento lento con un leve giro mientras se cuenta la escena.
+    const reducedCam = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const drift = () =>
+      map.easeTo({
+        zoom: s.camera.zoom + 0.18,
+        bearing: (s.camera.bearing ?? 0) + (idx % 2 ? -2.5 : 2.5),
+        duration: 11000,
+        easing: (k) => k,
+        padding: { top: 140, bottom, left: 20, right: 20 },
+      });
+    if (!reducedCam) map.once('moveend', drift);
     map.setFilter('lesson-highlight', ['in', ['get', 'countryId'], ['literal', s.highlight ?? []]]);
     const zoneIds = (s.zones ?? []).flatMap((z) => z.ids);
     map.setFilter('lesson-zones', ['in', ['get', 'countryId'], ['literal', zoneIds]]);
@@ -382,6 +407,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     // Lugares: aparecen al terminar el vuelo, con un pulso.
     const markers: maplibregl.Marker[] = [];
     const timer = window.setTimeout(() => {
+      if (s.markers?.length) play('pop');
       (s.markers ?? []).forEach((m, i) => {
         // MapLibre mueve el contenedor con transform: la animación va en el hijo.
         const el = document.createElement('div');
@@ -399,6 +425,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       clearTimeout(timer);
       markers.forEach((m) => m.remove());
       riders.forEach((r) => r?.remove());
+      map.off('moveend', drift);
     };
   }, [idx, ended, lesson, curves, map]);
 
@@ -416,7 +443,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     if (!synth) return;
     synth.cancel();
     speakingRef.current = false;
-    if (!sound || !playing || ended) return;
+    if (!sound || !playing || ended || intro) return;
     const said = picked != null && scene.ask ? tr(scene.ask.reveal, lang) : `${tr(scene.text, lang)}${scene.ask ? ` ${tr(scene.ask.q, lang)}` : ''}`;
     const u = new SpeechSynthesisUtterance(said);
     u.lang = lang === 'es' ? 'es-ES' : 'en-GB';
@@ -433,13 +460,17 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       clearTimeout(t);
       synth.cancel();
     };
-  }, [scene, lang, sound, playing, ended, picked]);
+  }, [scene, lang, sound, playing, ended, picked, intro]);
 
   // ---------- Reloj de la escena ----------
   useEffect(() => {
     setElapsed(0);
     setPicked(null);
+    if (idx > 0) play('scene');
   }, [idx]);
+  useEffect(() => {
+    if (ended) play(asked > 0 && okCount * 2 < asked ? 'pop' : 'fanfare');
+  }, [ended]);
   useEffect(() => {
     if (ended) return;
     let raf = 0;
@@ -447,7 +478,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     const tick = (t: number) => {
       const dt = t - last;
       last = t;
-      if (playing) {
+      if (playing && !intro) {
         setElapsed((e) => {
           const n = e + dt;
           // Con voz, se espera a que termine de hablar antes de pasar.
@@ -467,7 +498,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [playing, ms, idx, total, sound, ended, onDone, holding]);
+  }, [playing, ms, idx, total, sound, ended, onDone, holding, intro]);
 
   const go = useCallback(
     (d: number) => {
@@ -534,7 +565,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     <div className="pointer-events-none absolute inset-0 z-40 flex flex-col">
       <div className="lesson-vignette pointer-events-none absolute inset-0 -z-10" />
       {/* Cabecera: progreso por escenas, título y botones */}
-      <div className="pointer-events-auto bg-gradient-to-b from-slate-950/90 to-transparent px-3 pb-6" style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 8px)' }}>
+      <div className={`pointer-events-auto bg-gradient-to-b from-slate-950/90 to-transparent px-3 pb-6 transition-opacity duration-700 ${intro ? 'opacity-0' : ''}`} style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 8px)' }}>
         <div className="flex gap-1">
           {lesson.scenes.map((_, i) => (
             <button key={i} onClick={() => go(i - idx)} className="h-1 flex-1 overflow-hidden rounded-full bg-white/25" aria-label={`${i + 1}`}>
@@ -577,8 +608,8 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
 
       <div className="flex-1" />
 
-      {/* Rótulo de cine al empezar la escena */}
-      {!ended && (
+      {/* Panel de la escena (tras la intro) */}
+      {!ended && !intro && (
         <div ref={cardRef} className="pointer-events-auto relative mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 8px)' }}>
           {mascot}
           {/* Línea del tiempo, en una sola fila */}
@@ -627,7 +658,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
                         <button
                           key={k}
                           disabled={picked != null}
-                          onClick={() => { setPicked(k); setAnswers((a) => (idx in a ? a : { ...a, [idx]: k === scene.ask!.answer })); }}
+                          onClick={() => { setPicked(k); play(k === scene.ask!.answer ? 'right' : 'wrong'); setAnswers((a) => (idx in a ? a : { ...a, [idx]: k === scene.ask!.answer })); }}
                           className={`rounded-lg border px-3 py-1.5 text-left text-[13px] transition-colors ${
                             st === 'ok' ? 'border-emerald-400 bg-emerald-500/25 text-white' : st === 'bad' ? 'border-rose-400 bg-rose-500/20 text-white' : st === 'dim' ? 'border-white/5 text-slate-500' : 'border-white/15 bg-slate-900/70 text-slate-100 active:bg-white/10'
                           }`}
@@ -669,8 +700,38 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
         </div>
       )}
 
-      {/* Rótulo de cine al empezar la escena (encima de todo, en la parte del mapa) */}
-      {!ended && scene.card && (
+      {/* Intro de cine: bandas negras, curso, título, época y mascota. Se salta tocando. */}
+      {intro && (
+        <div className={`film-intro pointer-events-auto absolute inset-0 z-[70] ${calm ? 'film-calm' : ''}`} onClick={() => setIntro(false)}>
+          <div className="film-bar film-bar-top" />
+          <div className="film-bar film-bar-bottom" />
+          <div className="absolute inset-x-0 top-[30%] flex flex-col items-center px-6 text-center">
+            {place && (
+              <p className="film-line text-[11px] font-bold uppercase tracking-[0.3em] text-amber-300" style={{ animationDelay: '0.5s' }}>
+                {tr(place.course.title, lang)} · {tr(UI.lesson, lang)} {place.number}
+              </p>
+            )}
+            <h1 className="film-title mt-3 text-4xl font-black leading-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.8)]" style={{ animationDelay: '0.9s' }}>
+              {tr(lesson.title, lang)}
+            </h1>
+            <p className="film-line mt-3 text-sm font-bold tabular-nums text-slate-200" style={{ animationDelay: '1.6s' }}>
+              {useAgo ? `${agoLabel(eMax, lang)} – ${agoLabel(eMin, lang)}` : `${yearLabel(eMin, lang)} – ${yearLabel(eMax, lang)}`}
+            </p>
+          </div>
+          <div className="film-mascot absolute inset-x-0 bottom-[14%] flex justify-center" style={{ animationDelay: '1.9s' }}>
+            <Mascot species={species} state="cheer" size={120} reducedMotion={calm} />
+          </div>
+        </div>
+      )}
+
+      {/* Rótulo de cine al empezar la escena (encima de todo, en la parte del mapa), con bandas negras */}
+      {!ended && !intro && scene.card && !calm && (
+        <div key={`bars-${idx}`} className="film-flash pointer-events-none absolute inset-0 z-50">
+          <div className="film-bar film-bar-top" />
+          <div className="film-bar film-bar-bottom" />
+        </div>
+      )}
+      {!ended && !intro && scene.card && (
         <div key={`card-${idx}-${lang}`} className="lesson-card pointer-events-none absolute inset-x-0 top-[22%] z-50 flex justify-center px-6">
           <p className="rounded-2xl bg-slate-950/70 px-5 py-3 text-center text-3xl font-black uppercase tracking-wide text-white shadow-2xl backdrop-blur-sm">{tr(scene.card, lang)}</p>
         </div>

@@ -144,6 +144,26 @@ body.lesson-open .app-top-switch { display: none; }
 @keyframes lesson-card { 0% { opacity: 0; transform: scale(1.12); } 12% { opacity: 1; transform: scale(1); } 80% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(0.97); } }
 @media (prefers-reduced-motion: reduce) { .lesson-card { animation: lesson-card-fade 2.4s both; } .lesson-marker-battle .lesson-marker-dot { animation: none; } }
 @keyframes lesson-card-fade { 0%, 100% { opacity: 0; } 20%, 75% { opacity: 1; } }
+/* Modo peli: intro con bandas negras y rótulos */
+.film-intro { animation: film-out 0.6s ease-in 4s both; }
+.film-intro::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(2, 6, 23, 0.35), rgba(2, 6, 23, 0.85)); }
+.film-bar { position: absolute; left: 0; right: 0; height: 12vh; background: #000; }
+.film-bar-top { top: 0; animation: film-bar-top 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.film-bar-bottom { bottom: 0; animation: film-bar-bottom 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes film-bar-top { from { transform: translateY(-100%); } to { transform: none; } }
+@keyframes film-bar-bottom { from { transform: translateY(100%); } to { transform: none; } }
+.film-line { animation: film-line 0.8s ease-out both; }
+@keyframes film-line { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.film-title { animation: film-title 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes film-title { from { opacity: 0; letter-spacing: 0.35em; filter: blur(8px); transform: scale(1.08); } to { opacity: 1; letter-spacing: 0; filter: none; transform: none; } }
+.film-mascot { animation: film-mascot 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+@keyframes film-mascot { from { opacity: 0; transform: translateY(80px) scale(0.6); } to { opacity: 1; transform: none; } }
+@keyframes film-out { to { opacity: 0; } }
+.film-flash .film-bar { height: 8vh; }
+.film-flash { animation: film-flash 2.6s ease-in-out both; }
+@keyframes film-flash { 0% { opacity: 0; } 10%, 80% { opacity: 1; } 100% { opacity: 0; } }
+.film-calm, .film-calm * { animation-duration: 0.01s !important; animation-delay: 0s !important; }
+.film-calm.film-intro { animation: film-out 0.4s ease-in 1.8s both !important; }
 
 /* Pines con foto del globo de Historia */
 .photo-pin-wrap { background: none; border: 0; padding: 0; cursor: pointer; }
