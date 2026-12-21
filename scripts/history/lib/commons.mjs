@@ -60,3 +60,58 @@ export async function getPhotoInfos(fileNames) {
   }
   return out;
 }
+
+/**
+ * Fotos y vídeos de Commons para el modo documental: imagen a 1280 px y, en los vídeos, la versión
+ * WebM de 480p (o la más cercana) con su fotograma de portada. Devuelve nombre de archivo → info.
+ */
+export async function getMediaInfos(fileNames) {
+  const out = {};
+  for (let i = 0; i < fileNames.length; i += 40) {
+    const batch = fileNames.slice(i, i + 40);
+    const url =
+      `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo|videoinfo` +
+      `&iiprop=url|mime|size|extmetadata&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist|ImageDescription&iiextmetadatalanguage=en` +
+      `&iiurlwidth=1280&viprop=derivatives&titles=${encodeURIComponent(batch.map((f) => `File:${f}`).join('|'))}`;
+    let data;
+    try {
+      data = await getJson(url);
+    } catch (e) {
+      console.log('  media: lote fallido', e.message);
+      continue;
+    }
+    const final = Object.fromEntries(batch.map((f) => [f, `File:${f}`]));
+    for (const n of data.query?.normalized ?? []) for (const k in final) if (final[k] === n.from) final[k] = n.to;
+    const byTitle = Object.fromEntries(Object.values(data.query?.pages ?? {}).map((p) => [p.title, p]));
+    for (const f of batch) {
+      const page = byTitle[final[f]];
+      const info = page?.imageinfo?.[0];
+      if (!info) continue;
+      const md = info.extmetadata ?? {};
+      const license = stripHtml(md.LicenseShortName?.value);
+      const video = /^video\//.test(info.mime ?? '') || /\.(webm|ogv)$/i.test(f);
+      let src = null;
+      if (video) {
+        const ders = (page.videoinfo?.[0]?.derivatives ?? []).filter((d) => /webm/.test(d.type ?? ''));
+        const best = ders.sort((a, b) => Math.abs((a.height ?? 0) - 480) - Math.abs((b.height ?? 0) - 480))[0];
+        src = best?.src ?? (/\.webm$/i.test(f) ? info.url : null);
+        if (!src) continue;
+      }
+      out[f] = {
+        file: f,
+        type: video ? 'video' : 'image',
+        w: info.width ?? null,
+        h: info.height ?? null,
+        author: stripHtml(md.Artist?.value) || 'Autor desconocido',
+        license,
+        licenseUrl: md.LicenseUrl?.value ?? null,
+        pageUrl: info.descriptionurl,
+        thumb: info.thumburl?.split('?')[0] ?? null,
+        src,
+        desc: stripHtml(md.ImageDescription?.value).slice(0, 300),
+        allowed: isAllowedLicense(license),
+      };
+    }
+  }
+  return out;
+}

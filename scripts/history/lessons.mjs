@@ -1,11 +1,12 @@
 // Clases de historia: descarga de fuentes, validación y construcción.
 //   node scripts/history/lessons.mjs fetch     → data/history/lessons/raw/<id>.json (necesita red: se ejecuta en la Action)
+//   node scripts/history/lessons.mjs media     → data/history/lessons/media/<id>.json (fotos y vídeos de los artículos; red)
 //   node scripts/history/lessons.mjs validate  → comprueba que cada cifra y nombre de las clases sale en sus fuentes
 //   node scripts/history/lessons.mjs build     → public/history/lessons/<id>.json + index.json
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { getJson } from './lib/http.mjs';
-import { getPhotoInfos } from './lib/commons.mjs';
+import { getMediaInfos, getPhotoInfos } from './lib/commons.mjs';
 import { checkLessonText } from './lib/lessons.mjs';
 
 const DIR = 'data/history/lessons';
@@ -56,6 +57,50 @@ async function fetchAll() {
     writeFileSync(join(DIR, 'raw', `${id}.json`), JSON.stringify({ id, fetched: new Date().toISOString(), missing, articles, photos }, null, 1));
     console.log(`${id}: ${Object.keys(articles).length} artículos, ${missing.length} sin encontrar, ${Object.keys(photos).length} fotos`);
     if (missing.length) console.log('  sin encontrar:', missing.join(', '));
+  }
+}
+
+/** Archivos de imagen y vídeo de un artículo, con su pie de foto si la API REST lo da. */
+async function articleMedia(lang, title) {
+  try {
+    const d = await getJson(`https://${lang}.wikipedia.org/api/rest_v1/page/media-list/${encodeURIComponent(title.replace(/ /g, '_'))}`);
+    return (d.items ?? [])
+      .filter((x) => (x.type === 'image' || x.type === 'video') && x.showInGallery !== false && x.title?.startsWith('File:'))
+      .map((x) => ({ file: x.title.slice(5).replace(/_/g, ' '), caption: x.caption?.text?.trim() || null }));
+  } catch {
+    // Sin la API REST: lista simple de archivos del artículo (sin pie de foto).
+    const d = await getJson(`https://${lang}.wikipedia.org/w/api.php?action=query&format=json&prop=images&imlimit=max&titles=${encodeURIComponent(title)}`);
+    const p = Object.values(d.query?.pages ?? {})[0];
+    return (p?.images ?? []).map((x) => ({ file: x.title.replace(/^[^:]+:/, ''), caption: null }));
+  }
+}
+
+// Iconos, banderas, escudos pequeños y similares no sirven como plano de documental.
+const JUNK = /(\bicon|flag[ _]of|bandera[ _]de|\blogo|wikipedia|wikimedia|commons-logo|disambig|padlock|portal-puzzle|\bstub\b)/i;
+
+/** Todas las fotos y vídeos libres de los artículos de cada clase (para el modo documental). */
+async function fetchMedia() {
+  const only = process.argv[3];
+  mkdirSync(join(DIR, 'media'), { recursive: true });
+  for (const id of ids('raw')) {
+    if (only && id !== only) continue;
+    if (!only && existsSync(join(DIR, 'media', `${id}.json`))) continue;
+    const raw = readJson(join(DIR, 'raw', `${id}.json`));
+    const found = new Map(); // archivo → { caption: {es?, en?}, from }
+    for (const a of Object.values(raw.articles)) {
+      for (const m of await articleMedia(a.lang, a.title)) {
+        if (JUNK.test(m.file) || !/\.(jpe?g|png|webm|ogv|tiff?)$/i.test(m.file)) continue;
+        const cur = found.get(m.file) ?? { caption: {}, from: `${a.lang}:${a.title}` };
+        if (m.caption && !cur.caption[a.lang]) cur.caption[a.lang] = m.caption;
+        found.set(m.file, cur);
+      }
+    }
+    const infos = await getMediaInfos([...found.keys()]);
+    const items = Object.values(infos)
+      .filter((x) => x.allowed && (x.type === 'video' || (x.w ?? 0) >= 500))
+      .map((x) => ({ ...x, caption: found.get(x.file)?.caption ?? {}, from: found.get(x.file)?.from }));
+    writeFileSync(join(DIR, 'media', `${id}.json`), JSON.stringify({ id, fetched: new Date().toISOString(), items }, null, 1));
+    console.log(`${id}: ${items.filter((x) => x.type === 'image').length} fotos, ${items.filter((x) => x.type === 'video').length} vídeos (de ${found.size} archivos)`);
   }
 }
 
@@ -152,6 +197,7 @@ function buildAll() {
 
 const cmd = process.argv[2];
 if (cmd === 'fetch') await fetchAll();
+else if (cmd === 'media') await fetchMedia();
 else if (cmd === 'validate') validateAll();
 else if (cmd === 'build') buildAll();
-else if (cmd) { console.error('Uso: lessons.mjs fetch|validate|build'); process.exit(1); }
+else if (cmd) { console.error('Uso: lessons.mjs fetch|media|validate|build'); process.exit(1); }
