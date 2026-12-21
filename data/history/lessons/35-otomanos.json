@@ -1,0 +1,618 @@
+{
+ "id": "35-otomanos",
+ "title": {
+  "es": "Los otomanos y la caída de Constantinopla",
+  "en": "The Ottomans and the fall of Constantinople"
+ },
+ "era": {
+  "year": [
+   1300,
+   1566
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "otomanos": "Ottoman",
+  "otomano": "Ottoman",
+  "Imperio otomano": "Ottoman Empire",
+  "Osmán": "Osman",
+  "Osmán I": "Osman I",
+  "Orhan": "Orhan",
+  "Bursa": "Bursa",
+  "Bitinia": "Bithynia",
+  "Anatolia": "Anatolia",
+  "Kosovo": "Kosovo",
+  "Timur": "Timur",
+  "Ankara": "Ankara",
+  "Bayezid I": "Bayezid I",
+  "Constantinopla": "Constantinople",
+  "Mehmed II": "Mehmed II",
+  "Constantino XI": "Constantine XI",
+  "Orbán": "Orban",
+  "Cuerno de Oro": "Golden Horn",
+  "Gálata": "Galata",
+  "Teodosio": "Theodosian",
+  "Santa Sofía": "Hagia Sophia",
+  "Justiniano": "Justinian",
+  "Imperio romano": "Roman Empire",
+  "Estambul": "Istanbul",
+  "Topkapı": "Topkapı",
+  "Selim I": "Selim I",
+  "Egipto": "Egypt",
+  "mamelucos": "Mamluk",
+  "Solimán": "Suleiman",
+  "Solimán el Magnífico": "Suleiman the Magnificent",
+  "Belgrado": "Belgrade",
+  "Rodas": "Rhodes",
+  "Mohács": "Mohács",
+  "Hungría": "Hungary",
+  "Viena": "Vienna",
+  "Habsburgo": "Habsburg",
+  "jenízaros": "Janissaries",
+  "Europa": "Europe",
+  "Bósforo": "Bosporus",
+  "Edirne": "Edirne",
+  "Hürrem": "Hürrem",
+  "Kanuni": "Kanûnî",
+  "Serbia": "Serbian",
+  "Roma": "Rome",
+  "Argelia": "Algeria"
+ },
+ "sources": [
+  "es:Imperio otomano",
+  "es:Caída de Constantinopla",
+  "en:Ottoman Empire",
+  "en:Osman I",
+  "en:Fall of Constantinople",
+  "en:Mehmed II",
+  "en:Hagia Sophia",
+  "en:Suleiman the Magnificent",
+  "en:Siege of Vienna (1529)",
+  "en:Topkapı Palace"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un pequeño principado",
+    "en": "A small principality"
+   },
+   "year": 1300,
+   "camera": {
+    "center": [
+     30.0,
+     40.0
+    ],
+    "zoom": 5.2,
+    "duration": 4500
+   },
+   "highlight": [
+    "792"
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       30.0,
+       40.0
+      ],
+      [
+       29.5,
+       40.4
+      ],
+      [
+       28.97,
+       41.01
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🏹",
+     "ms": 3500,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "A finales del siglo trece, Anatolia estaba llena de pequeños principados turcos. Uno de ellos, en Bitinia, bien situado para atacar al Imperio bizantino, lo gobernaba Osmán I. De su nombre viene la palabra «otomano». Aquel principado acabaría siendo un inmenso imperio.",
+    "en": "In the second half of the 13th century, Anatolia was full of small Turkoman beyliks. One of them, in Bithynia, well placed to attack the Byzantine Empire, was ruled by Osman I, the eponymous founder of the Ottoman Empire. His beylik transformed into a vast empire."
+   },
+   "photo": "I_Osman.jpg"
+  },
+  {
+   "title": {
+    "es": "Hacia Europa",
+    "en": "Into Europe"
+   },
+   "year": 1389,
+   "camera": {
+    "center": [
+     26.0,
+     41.5
+    ],
+    "zoom": 4.8,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       30.0,
+       40.0
+      ],
+      [
+       29.06,
+       40.18
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 2500
+    },
+    {
+     "path": [
+      [
+       29.06,
+       40.18
+      ],
+      [
+       26.67,
+       40.41
+      ],
+      [
+       26.56,
+       41.68
+      ],
+      [
+       21.1,
+       42.6
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🐎",
+     "delay": 2500,
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "Su hijo Orhan tomó Bursa en 1326 y la convirtió en su capital. Después los otomanos cruzaron a Europa, y su victoria en Kosovo en 1389 acabó con el poder serbio en la región. Constantinopla quedó rodeada, aunque su posición junto al Bósforo la hacía difícil de conquistar.",
+    "en": "Osman's son Orhan captured Bursa in 1326 and made it the new capital. The Ottomans then crossed into Europe, and their victory in Kosovo in 1389 effectively marked the end of Serbian power in the region. Constantinople's strategic position on the Bosporus made it difficult to conquer."
+   },
+   "photo": "Flag_of_the_Ottoman_Empire_(1844–1922).svg"
+  },
+  {
+   "title": {
+    "es": "El golpe de Timur",
+    "en": "Timur strikes"
+   },
+   "year": 1402,
+   "camera": {
+    "center": [
+     36.0,
+     39.5
+    ],
+    "zoom": 4.6,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       45.0,
+       39.0
+      ],
+      [
+       39.0,
+       39.5
+      ],
+      [
+       32.85,
+       39.93
+      ]
+     ],
+     "color": "#c084fc",
+     "icon": "🐎",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "En 1402, el caudillo turco-mongol Timur invadió Anatolia desde el este. En la batalla de Ankara derrotó a los otomanos e hizo prisionero al sultán Bayezid I. El imperio se sumió en el caos, y los bizantinos ganaron un respiro.",
+    "en": "In 1402, the Turco-Mongol leader Timur invaded Ottoman Anatolia from the east. In the Battle of Ankara he defeated Ottoman forces and took Sultan Bayezid I as prisoner, throwing the empire into disorder. The Byzantines were temporarily relieved."
+   }
+  },
+  {
+   "title": {
+    "es": "El asedio",
+    "en": "The siege"
+   },
+   "year": 1453,
+   "card": {
+    "es": "6 de abril de 1453",
+    "en": "6 April 1453"
+   },
+   "camera": {
+    "center": [
+     28.95,
+     41.02
+    ],
+    "zoom": 10.5,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Constantinopla",
+      "en": "Constantinople"
+     },
+     "place": "en:Fall of Constantinople",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El 6 de abril de 1453, el sultán Mehmed II, de 21 años, sitió Constantinopla con entre 50.000 y 80.000 soldados. El emperador Constantino XI tenía unos 7000 defensores. Su gran esperanza eran las murallas de Teodosio, que habían protegido la ciudad durante 800 años.",
+    "en": "On 6 April 1453, Sultan Mehmed II, at the age of 21, besieged Constantinople with some 50,000–80,000 soldiers. Emperor Constantine XI had about 7,000 defenders. Their hope was the Theodosian walls, which had protected Constantinople from attack for 800 years."
+   },
+   "stat": {
+    "value": 7000,
+    "unit": {
+     "es": "defensores",
+     "en": "defenders"
+    },
+    "label": {
+     "es": "frente a decenas de miles",
+     "en": "against tens of thousands"
+    }
+   },
+   "photo": "Le_siège_de_Constantinople_(1453)_by_Jean_Le_Tavernier_after_1455.jpg"
+  },
+  {
+   "title": {
+    "es": "Barcos sobre la colina",
+    "en": "Ships over the hill"
+   },
+   "year": 1453,
+   "camera": {
+    "center": [
+     28.97,
+     41.03
+    ],
+    "zoom": 12,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       29.005,
+       41.035
+      ],
+      [
+       28.985,
+       41.04
+      ],
+      [
+       28.965,
+       41.035
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "⛵",
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "Los cañones otomanos disparaban bolas de 500 kilos y abrían brechas en las murallas. Una cadena cerraba el puerto del Cuerno de Oro, así que Mehmed hizo un camino de troncos engrasados por Gálata y arrastró sus barcos por encima de la colina.",
+    "en": "The Ottoman cannons fired massive cannonballs weighing 500 kilograms, which created gaps in the walls. A chain closed the Golden Horn, so Mehmed ordered the construction of a road of greased logs across Galata and dragged his ships over the hill."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cómo metió Mehmed sus barcos en el puerto cerrado por una cadena?",
+     "en": "How did Mehmed get his ships into the harbour closed by a chain?"
+    },
+    "options": [
+     {
+      "es": "Arrastrándolos por tierra",
+      "en": "Dragging them over land"
+     },
+     {
+      "es": "Rompiendo la cadena con cañones",
+      "en": "Breaking the chain with cannons"
+     },
+     {
+      "es": "Sobornando a los guardias",
+      "en": "Bribing the guards"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Construyó un camino de troncos engrasados por Gálata y arrastró los barcos por la colina hasta el Cuerno de Oro.",
+     "en": "He built a road of greased logs across Galata and dragged the ships over the hill into the Golden Horn."
+    }
+   },
+   "photo": "Conquest_of_Constantinople,_Zonaro.jpg"
+  },
+  {
+   "title": {
+    "es": "El fin de Roma",
+    "en": "The end of Rome"
+   },
+   "year": 1453,
+   "card": {
+    "es": "29 de mayo de 1453",
+    "en": "29 May 1453"
+   },
+   "camera": {
+    "center": [
+     28.98,
+     41.0083
+    ],
+    "zoom": 12.5,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Santa Sofía",
+      "en": "Hagia Sophia"
+     },
+     "place": "en:Hagia Sophia",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El 29 de mayo de 1453, tras 53 días de asedio, la ciudad cayó. Fue el fin efectivo del Imperio romano, que había empezado hacia el 27 a. C. Santa Sofía, la catedral de Justiniano, pasó a ser una mezquita, y pronto se le añadieron minaretes.",
+    "en": "On 29 May 1453, after a 53-day siege, the city fell. It marked the effective end of the Roman Empire, a state which began in roughly 27 BC. Hagia Sophia, Justinian's cathedral, served as a mosque, having its minarets added soon after."
+   },
+   "stat": {
+    "value": 53,
+    "unit": {
+     "es": "días",
+     "en": "days"
+    },
+    "label": {
+     "es": "de asedio",
+     "en": "of siege"
+    }
+   },
+   "photo": "Hagia_Sophia_(228968325).jpeg"
+  },
+  {
+   "title": {
+    "es": "La nueva capital",
+    "en": "The new capital"
+   },
+   "year": 1460,
+   "camera": {
+    "center": [
+     28.984,
+     41.013
+    ],
+    "zoom": 13,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Topkapı",
+      "en": "Topkapı"
+     },
+     "place": "en:Topkapı Palace",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Mehmed el Conquistador trasladó allí la capital y se proclamó césar de Roma. Mandó construir el palacio de Topkapı, que desde la década de 1460 fue la residencia de los sultanes y el centro del gobierno. La ciudad acabaría llamándose Estambul.",
+    "en": "Mehmed the Conqueror moved the Ottoman capital there and claimed the title caesar of Rome. He ordered the construction of Topkapı Palace, which from the 1460s was the administrative center of the empire and the main residence of its sultans. The city became known as Istanbul."
+   },
+   "photo": "Topkapı_-_01.jpg"
+  },
+  {
+   "title": {
+    "es": "Califas",
+    "en": "Caliphs"
+   },
+   "year": 1517,
+   "camera": {
+    "center": [
+     33.0,
+     33.0
+    ],
+    "zoom": 4,
+    "duration": 4500
+   },
+   "highlight": [
+    "818"
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       28.97,
+       41.01
+      ],
+      [
+       32.5,
+       38.0
+      ],
+      [
+       36.2,
+       33.5
+      ],
+      [
+       34.0,
+       31.0
+      ],
+      [
+       31.24,
+       30.04
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "El sultán Selim I, padre de Solimán, derrotó a los mamelucos y conquistó Egipto en 1517. Desde entonces, los sultanes otomanos se presentaron también como califas, líderes de los musulmanes.",
+    "en": "Sultan Selim I established Ottoman rule in Egypt by defeating and annexing the Mamluk Sultanate, and in 1517 the caliphate was transferred to the Ottoman sultans, whose members were recognised as caliphs."
+   },
+   "photo": "Flag_of_the_Ottoman_Empire_(1844–1922).svg"
+  },
+  {
+   "title": {
+    "es": "El Magnífico",
+    "en": "The Magnificent"
+   },
+   "year": 1526,
+   "camera": {
+    "center": [
+     23.0,
+     42.0
+    ],
+    "zoom": 4.4,
+    "duration": 4500
+   },
+   "highlight": [
+    "348"
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       28.97,
+       41.01
+      ],
+      [
+       24.0,
+       42.5
+      ],
+      [
+       20.46,
+       44.82
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       28.97,
+       41.01
+      ],
+      [
+       28.22,
+       36.44
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "delay": 1500,
+     "ms": 2500
+    },
+    {
+     "path": [
+      [
+       20.46,
+       44.82
+      ],
+      [
+       18.68,
+       45.99
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "delay": 3000,
+     "ms": 2000
+    }
+   ],
+   "text": {
+    "es": "Solimán el Magnífico reinó de 1520 a 1566, más que ningún otro sultán. Tomó Belgrado en 1521 y Rodas en 1522, y en Mohács, en 1526, quebró el poder del reino de Hungría. Los turcos lo recuerdan como Kanuni, «el legislador».",
+    "en": "Suleiman the Magnificent ruled from 1520 to 1566, the longest reign among the Ottoman sultans. Belgrade fell to him in 1521 and Rhodes in 1522, and at Mohács in 1526 he broke the strength of the Kingdom of Hungary. He is also known as Kanûnî, “the Lawgiver”."
+   },
+   "photo": "EmperorSuleiman.jpg"
+  },
+  {
+   "title": {
+    "es": "A las puertas de Viena",
+    "en": "At the gates of Vienna"
+   },
+   "year": 1529,
+   "card": {
+    "es": "Del 27 de septiembre al 15 de octubre",
+    "en": "27 September to 15 October"
+   },
+   "camera": {
+    "center": [
+     16.3731,
+     48.2083
+    ],
+    "zoom": 7,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Viena",
+      "en": "Vienna"
+     },
+     "place": "en:Siege of Vienna (1529)",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       18.68,
+       45.99
+      ],
+      [
+       19.04,
+       47.5
+      ],
+      [
+       17.1,
+       48.15
+      ],
+      [
+       16.37,
+       48.21
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🐎",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "En 1529 Solimán intentó por primera vez tomar Viena. El asedio duró poco más de dos semanas, del 27 de septiembre al 15 de octubre, y fracasó. Fue el límite de lo que un ejército otomano podía alcanzar en el centro de Europa, y el comienzo de 150 años de tensión con los Habsburgo.",
+    "en": "In 1529 the Ottoman Empire made its first attempt to capture Vienna. The siege lasted just over two weeks, from 27 September to 15 October, and failed. It marked the extreme limit of Ottoman armies deep in central Europe, and the beginning of 150 years of tension between the Habsburgs and Ottomans."
+   },
+   "photo": "Siegeofvienna1529.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Osmán I fundó un pequeño principado en Anatolia.",
+   "Los otomanos pasaron a Europa y vencieron en Kosovo en 1389.",
+   "Mehmed II tomó Constantinopla el 29 de mayo de 1453.",
+   "Arrastró sus barcos por tierra para entrar en el Cuerno de Oro.",
+   "Santa Sofía pasó a ser mezquita.",
+   "Selim I conquistó Egipto en 1517.",
+   "Solimán el Magnífico fracasó ante Viena en 1529."
+  ],
+  "en": [
+   "Osman I founded a small beylik in Anatolia.",
+   "The Ottomans crossed into Europe and won at Kosovo in 1389.",
+   "Mehmed II took Constantinople on 29 May 1453.",
+   "He dragged his ships over land into the Golden Horn.",
+   "Hagia Sophia became a mosque.",
+   "Selim I conquered Egypt in 1517.",
+   "Suleiman the Magnificent failed at Vienna in 1529."
+  ]
+ }
+}
