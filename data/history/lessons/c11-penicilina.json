@@ -1,0 +1,380 @@
+{
+ "id": "c11-penicilina",
+ "title": {
+  "es": "Fleming y la penicilina",
+  "en": "Fleming and penicillin"
+ },
+ "era": {
+  "year": [
+   1928,
+   1945
+  ]
+ },
+ "style": "slate",
+ "aliases": {
+  "Alexander Fleming": "Alexander Fleming",
+  "Fleming": "Fleming",
+  "Londres": "London",
+  "Hospital St Mary": "St Mary's Hospital",
+  "Suffolk": "Suffolk",
+  "Penicillium": "Penicillium",
+  "estafilococos": "staphylococci",
+  "penicilina": "penicillin",
+  "Oxford": "Oxford",
+  "Howard Florey": "Howard Florey",
+  "Florey": "Florey",
+  "Ernst Chain": "Ernst Chain",
+  "Albert Alexander": "Albert Alexander",
+  "Estados Unidos": "United States",
+  "Peoria": "Peoria",
+  "Illinois": "Illinois",
+  "Desembarco de Normandía": "D-Day",
+  "Día D": "D-Day",
+  "Premio Nobel": "Nobel Prize",
+  "Dorothy Hodgkin": "Dorothy Hodgkin",
+  "Escocia": "Scottish",
+  "Segunda Guerra Mundial": "war",
+  "Aliados": "Allied",
+  "Churchill": "Churchill"
+ },
+ "sources": [
+  "en:Alexander Fleming",
+  "es:Alexander Fleming",
+  "en:Penicillin",
+  "en:History of penicillin",
+  "en:Howard Florey",
+  "en:Ernst Boris Chain",
+  "en:Dorothy Hodgkin",
+  "en:St Mary's Hospital, London",
+  "en:Antibiotic",
+  "en:Antimicrobial resistance",
+  "en:Oxford",
+  "en:Peoria, Illinois"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Unas placas olvidadas",
+    "en": "Some forgotten dishes"
+   },
+   "year": 1928,
+   "card": {
+    "es": "3 de septiembre de 1928",
+    "en": "3 September 1928"
+   },
+   "camera": {
+    "center": [
+     -0.1731,
+     51.5172
+    ],
+    "zoom": 10,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Hospital St Mary",
+      "en": "St Mary's Hospital"
+     },
+     "place": "en:St Mary's Hospital, London",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El médico escocés Alexander Fleming trabajaba en el Hospital St Mary de Londres. Antes de irse de vacaciones dejó unas placas con estafilococos en un rincón del laboratorio. El 3 de septiembre de 1928 volvió… y una de ellas estaba contaminada por un hongo.",
+    "en": "The Scottish physician Alexander Fleming worked at St Mary's Hospital in London. Before leaving for his holiday he left culture plates of staphylococci on a bench in a corner of his laboratory. On 3 September 1928 he returned, and one culture was contaminated with a fungus."
+   },
+   "photo": "St_Mary's_Hospital.jpg"
+  },
+  {
+   "title": {
+    "es": "El zumo de moho",
+    "en": "Mould juice"
+   },
+   "year": 1929,
+   "card": {
+    "es": "7 de marzo de 1929",
+    "en": "7 March 1929"
+   },
+   "camera": {
+    "center": [
+     -0.1731,
+     51.5172
+    ],
+    "zoom": 11,
+    "pitch": 45,
+    "duration": 3500
+   },
+   "text": {
+    "es": "Alrededor del hongo, las bacterias habían muerto. Era un moho del género Penicillium. Fleming lo llamó primero «zumo de moho» y, el 7 de marzo de 1929, penicilina. Lo publicó ese año, pero casi nadie le hizo caso.",
+    "en": "The colonies of staphylococci surrounding the fungus had been destroyed. The mould was from the genus Penicillium. After calling it 'mould juice', on 7 March 1929 he named it penicillin. He published his discovery in 1929, but little attention was paid to the article."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué fue lo primero que vio Fleming en la placa contaminada?",
+     "en": "What did Fleming first notice on the contaminated plate?"
+    },
+    "options": [
+     {
+      "es": "Que el hongo brillaba",
+      "en": "That the fungus glowed"
+     },
+     {
+      "es": "Que alrededor del hongo no había bacterias",
+      "en": "That the bacteria around the fungus had died"
+     },
+     {
+      "es": "Que la placa olía a pan",
+      "en": "That it smelled of bread"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Las bacterias que rodeaban al hongo habían sido destruidas.",
+     "en": "The staphylococci immediately surrounding the fungus had been destroyed."
+    }
+   },
+   "photo": "Staphylococcus_aureus_(AB_Test).jpg"
+  },
+  {
+   "title": {
+    "es": "El milagro de Oxford",
+    "en": "The Oxford miracle"
+   },
+   "year": 1940,
+   "card": {
+    "es": "25 de mayo de 1940",
+    "en": "25 May 1940"
+   },
+   "camera": {
+    "center": [
+     -0.8,
+     51.65
+    ],
+    "zoom": 7.5,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -0.1731,
+       51.5172
+      ],
+      [
+       -0.7,
+       51.65
+      ],
+      [
+       -1.2578,
+       51.7519
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🧪",
+     "ms": 3000,
+     "dashed": true
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Oxford",
+      "en": "Oxford"
+     },
+     "place": "en:Oxford",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Diez años después, en Oxford, Howard Florey y Ernst Chain lograron purificarla. El 25 de mayo de 1940 infectaron a ocho ratones y trataron solo a cuatro. De madrugada, los cuatro sin tratar habían muerto; los tratados seguían vivos. Florey lo llamó «un milagro».",
+    "en": "In Oxford, Howard Florey and Ernst Chain developed a method of purifying penicillin. On 25 May 1940 Florey injected eight mice with Streptococcus and treated four of them. By 3:30 am all four untreated mice were dead; the treated ones were alive. Florey called it 'a miracle'."
+   },
+   "stat": {
+    "value": 4,
+    "unit": {
+     "es": "de 4",
+     "en": "of 4"
+    },
+    "label": {
+     "es": "ratones tratados sobrevivieron",
+     "en": "treated mice survived"
+    }
+   },
+   "photo": "Sir_Howard_Florey.jpg"
+  },
+  {
+   "title": {
+    "es": "El primer paciente",
+    "en": "The first patient"
+   },
+   "year": 1941,
+   "card": {
+    "es": "1941",
+    "en": "1941"
+   },
+   "camera": {
+    "center": [
+     -1.2578,
+     51.7519
+    ],
+    "zoom": 9,
+    "duration": 3500
+   },
+   "text": {
+    "es": "El primer paciente fue un policía de Oxford, Albert Alexander, con una infección grave en la cara. Mejoró, pero se acabó la penicilina: tenían tan poca que la recuperaban de su orina. Recayó y murió. Hacía falta fabricarla en masa.",
+    "en": "The first patient was an Oxford policeman, Albert Alexander, with a severe facial infection. He improved, but there was not enough: penicillin was recovered from his urine, but it was not enough. He relapsed and died. Mass production was needed."
+   },
+   "photo": "Museum_of_Oxford_(5652685943).jpg"
+  },
+  {
+   "title": {
+    "es": "Fabricarla a lo grande",
+    "en": "Making it on a large scale"
+   },
+   "year": 1944,
+   "card": {
+    "es": "1944",
+    "en": "1944"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -45,
+     46
+    ],
+    "zoom": 1.5,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -1.2578,
+       51.7519
+      ],
+      [
+       -30,
+       52
+      ],
+      [
+       -60,
+       47
+      ],
+      [
+       -89.5906,
+       40.6928
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🧪",
+     "ms": 4500
+    },
+    {
+     "path": [
+      [
+       -89.5906,
+       40.6928
+      ],
+      [
+       -60,
+       47
+      ],
+      [
+       -30,
+       50
+      ],
+      [
+       -0.7,
+       49.3
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "💉",
+     "delay": 4800,
+     "ms": 4500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Peoria",
+      "en": "Peoria"
+     },
+     "place": "en:Peoria, Illinois",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En plena guerra, los científicos llevaron el moho a Estados Unidos, a un laboratorio de Peoria, donde se buscaron cepas nuevas y se inventó la producción en masa. Para el Día D, en 1944, ya había penicilina para tratar a todos los soldados aliados heridos.",
+    "en": "During the war, the mould was taken to the United States, to a laboratory in Peoria, Illinois, where new strains were found and mass production techniques developed. By D-Day in 1944, enough penicillin had been produced to treat all the wounded of the Allied troops."
+   },
+   "photo": "Glass_phial_of_British_Standard_penicillin,_London,_England,_Wellcome_L0059573.jpg"
+  },
+  {
+   "title": {
+    "es": "Nobel y una advertencia",
+    "en": "A Nobel and a warning"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -0.1731,
+     51.5172
+    ],
+    "zoom": 6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "En 1945 Fleming, Florey y Chain compartieron el Premio Nobel de Medicina. Pero Fleming avisó: si se usa mal, en dosis pequeñas, las bacterias aprenden a resistir. Hoy muchas bacterias ya son resistentes. Dorothy Hodgkin descifró la estructura de la penicilina con rayos X.",
+    "en": "In 1945 Fleming, Florey and Chain shared the Nobel Prize in Physiology or Medicine. But Fleming warned that underdosing could make microbes resistant. Today many types of bacteria have developed resistance. Dorothy Hodgkin confirmed penicillin's structure using X-ray crystallography."
+   },
+   "ask": {
+    "q": {
+     "es": "Según Fleming, ¿qué hace que las bacterias se vuelvan resistentes?",
+     "en": "According to Fleming, what makes bacteria resistant?"
+    },
+    "options": [
+     {
+      "es": "Tomar dosis demasiado pequeñas",
+      "en": "Taking doses that are too small"
+     },
+     {
+      "es": "Tomarla con agua",
+      "en": "Taking it with water"
+     },
+     {
+      "es": "El frío",
+      "en": "The cold"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Las dosis que no matan a los microbios los acostumbran a resistir. Por eso no hay que usar antibióticos sin diagnóstico.",
+     "en": "Non-lethal quantities make microbes resistant. He cautioned not to use penicillin without a properly diagnosed reason."
+    }
+   },
+   "photo": "Antibiotic_sensitivity_and_resistance.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Fleming descubrió la penicilina por casualidad en 1928.",
+   "Florey y Chain la purificaron en Oxford en 1940.",
+   "Para 1944 ya se fabricaba en masa.",
+   "Mal usada, crea bacterias resistentes."
+  ],
+  "en": [
+   "Fleming discovered penicillin by chance in 1928.",
+   "Florey and Chain purified it in Oxford in 1940.",
+   "By 1944 it was mass-produced.",
+   "Misused, it breeds resistant bacteria."
+  ]
+ }
+}

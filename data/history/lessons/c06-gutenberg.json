@@ -1,0 +1,479 @@
+{
+ "id": "c06-gutenberg",
+ "title": {
+  "es": "La imprenta de Gutenberg",
+  "en": "Gutenberg's printing press"
+ },
+ "era": {
+  "year": [
+   1440,
+   1520
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Johannes Gutenberg": "Johannes Gutenberg",
+  "Gutenberg": "Gutenberg",
+  "Maguncia": "Mainz",
+  "Estrasburgo": "Strasbourg",
+  "Alemania": "German",
+  "Europa": "Europe",
+  "Biblia de Gutenberg": "Gutenberg Bible",
+  "Biblia": "Bible",
+  "Biblioteca Británica": "British Library",
+  "Venecia": "Venice",
+  "Aldo Manucio": "Aldus Manutius",
+  "Italia": "Italy",
+  "Martín Lutero": "Martin Luther",
+  "Lutero": "Luther",
+  "Wittenberg": "Wittenberg",
+  "Reforma": "Reformation",
+  "Renacimiento": "Renaissance",
+  "Time Life": "Time Life",
+  "latín": "Latin",
+  "griego": "Greek",
+  "China": "China",
+  "Bi Sheng": "Bi Sheng"
+ },
+ "sources": [
+  "en:Johannes Gutenberg",
+  "es:Johannes Gutenberg",
+  "en:Printing press",
+  "en:Gutenberg Bible",
+  "en:Mainz",
+  "en:Movable type",
+  "en:Incunable",
+  "en:Venice",
+  "en:Aldus Manutius",
+  "en:Ninety-five Theses",
+  "en:Martin Luther",
+  "en:Wittenberg",
+  "en:Strasbourg"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un orfebre con un secreto",
+    "en": "A goldsmith with a secret"
+   },
+   "year": 1440,
+   "card": {
+    "es": "Hacia 1440",
+    "en": "Around 1440"
+   },
+   "camera": {
+    "center": [
+     7.7458,
+     48.5833
+    ],
+    "zoom": 7,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Estrasburgo",
+      "en": "Strasbourg"
+     },
+     "at": [
+      7.7458,
+      48.5833
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Antes, cada libro se copiaba a mano. Johannes Gutenberg, un orfebre alemán, vivía en Estrasburgo cuando, hacia 1440, perfeccionó en secreto su invento: una prensa de imprenta con tipos móviles de metal.",
+    "en": "Before, books were copied by hand. Johannes Gutenberg, a German goldsmith, was living in Strasbourg when, around 1440, he is said to have perfected and unveiled the secret of printing: a press with movable metal type."
+   },
+   "photo": "Gutenberg.jpg"
+  },
+  {
+   "title": {
+    "es": "Letras de metal",
+    "en": "Letters of metal"
+   },
+   "year": 1450,
+   "card": {
+    "es": "Maguncia, 1450",
+    "en": "Mainz, 1450"
+   },
+   "camera": {
+    "center": [
+     8.2736,
+     49.9994
+    ],
+    "zoom": 8,
+    "pitch": 40,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       7.7458,
+       48.5833
+      ],
+      [
+       7.9,
+       49.2
+      ],
+      [
+       8.2736,
+       49.9994
+      ]
+     ],
+     "color": "#fbbf24",
+     "ms": 3000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Maguncia",
+      "en": "Mainz"
+     },
+     "at": [
+      8.2736,
+      49.9994
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "De vuelta en Maguncia, en 1450 su taller ya funcionaba. Fundía letras con una aleación de plomo, estaño y antimonio en un molde de mano, usaba tinta con base de aceite y una prensa. Cada página compuesta se podía imprimir cientos o miles de veces.",
+    "en": "Back in Mainz, by 1450 his press was in operation. He cast type in a hand mould from an alloy of lead, tin and antimony, used oil-based ink and a press. Each page set up could be printed hundreds, or thousands, of times."
+   },
+   "photo": "Metal_movable_type.jpg"
+  },
+  {
+   "title": {
+    "es": "La Biblia de Gutenberg",
+    "en": "The Gutenberg Bible"
+   },
+   "year": 1455,
+   "card": {
+    "es": "1455",
+    "en": "1455"
+   },
+   "camera": {
+    "center": [
+     8.2736,
+     49.9994
+    ],
+    "zoom": 9,
+    "pitch": 45,
+    "duration": 4000
+   },
+   "text": {
+    "es": "En 1455 terminó su obra maestra, la Biblia de Gutenberg, de 42 líneas por página. Imprimió unas 180 copias. Cada una costaba 30 florines, unos tres años de sueldo de un escribiente. Hoy se conservan 48 casi completas.",
+    "en": "In 1455 Gutenberg completed his 42-line Bible, the Gutenberg Bible. About 180 copies were printed. Copies sold for 30 florins each, roughly three years' wages for a clerk. 48 substantially complete copies are known to survive."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cuántas Biblias de Gutenberg imprimió?",
+     "en": "How many Gutenberg Bibles did he print?"
+    },
+    "options": [
+     {
+      "es": "Unas 18",
+      "en": "About 18"
+     },
+     {
+      "es": "Unas 180",
+      "en": "About 180"
+     },
+     {
+      "es": "Unas 18 000",
+      "en": "About 18,000"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Unas 180: tres cuartas partes en papel y el resto en pergamino.",
+     "en": "About 180: three quarters on paper, and the rest on vellum."
+    }
+   },
+   "stat": {
+    "value": 180,
+    "unit": {
+     "es": "copias",
+     "en": "copies"
+    },
+    "label": {
+     "es": "de la Biblia de Gutenberg",
+     "en": "of the Gutenberg Bible"
+    }
+   },
+   "photo": "Gutenberg_Bible.jpg"
+  },
+  {
+   "title": {
+    "es": "La imprenta se extiende",
+    "en": "Printing spreads"
+   },
+   "year": 1500,
+   "card": {
+    "es": "1500",
+    "en": "1500"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     8,
+     48
+    ],
+    "zoom": 3.8,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       8.2736,
+       49.9994
+      ],
+      [
+       5.5,
+       47.5
+      ],
+      [
+       2.35,
+       48.85
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "📖",
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       8.2736,
+       49.9994
+      ],
+      [
+       10,
+       47.5
+      ],
+      [
+       12.3358,
+       45.4375
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "📖",
+     "delay": 400,
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       8.2736,
+       49.9994
+      ],
+      [
+       6.96,
+       50.94
+      ],
+      [
+       4.9,
+       52.37
+      ],
+      [
+       -0.12,
+       51.5
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "📖",
+     "delay": 800,
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       8.2736,
+       49.9994
+      ],
+      [
+       3,
+       44
+      ],
+      [
+       -3.7,
+       40.42
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "📖",
+     "delay": 1200,
+     "ms": 3500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Venecia",
+      "en": "Venice"
+     },
+     "at": [
+      12.3358,
+      45.4375
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Al principio el de Maguncia era el único taller de Europa; a finales del siglo XV imprimían ya unas 270 ciudades. Venecia se convirtió en la capital de la imprenta, donde Aldo Manucio publicó los grandes textos griegos y latinos. Hacia 1500 ya se habían impreso más de 20 millones de ejemplares.",
+    "en": "Gutenberg's shop in Mainz was originally the only one in Europe, but by the end of the 15th century around 270 European cities were involved in printing. Venice became the capital of printing, where Aldus Manutius made the major Greek and Latin texts widely available. By 1500 over 20 million copies had been produced."
+   },
+   "stat": {
+    "value": 20,
+    "unit": {
+     "es": "millones",
+     "en": "million"
+    },
+    "label": {
+     "es": "de ejemplares impresos hacia 1500",
+     "en": "copies printed by 1500"
+    }
+   },
+   "photo": "Venezia_aerial_view.jpg"
+  },
+  {
+   "title": {
+    "es": "Ideas que vuelan",
+    "en": "Ideas that fly"
+   },
+   "year": 1517,
+   "card": {
+    "es": "1517",
+    "en": "1517"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     12.6484,
+     51.8671
+    ],
+    "zoom": 6,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       12.6484,
+       51.8671
+      ],
+      [
+       10,
+       50.5
+      ],
+      [
+       8.2736,
+       49.9994
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "📜",
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       12.6484,
+       51.8671
+      ],
+      [
+       14.5,
+       50.1
+      ],
+      [
+       16.37,
+       48.2
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "📜",
+     "delay": 400,
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       12.6484,
+       51.8671
+      ],
+      [
+       10,
+       53.55
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "📜",
+     "delay": 800,
+     "ms": 2500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Wittenberg",
+      "en": "Wittenberg"
+     },
+     "at": [
+      12.6484,
+      51.8671
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "La imprenta cambió la historia. En 1517 Martín Lutero escribió en Wittenberg sus 95 tesis contra las indulgencias, y se imprimieron y circularon por todas partes. Entre 1518 y 1520 se repartieron 300 000 copias de sus obras: empezaba la Reforma.",
+    "en": "Printing changed history. In 1517 Martin Luther wrote his Ninety-five Theses in Wittenberg, and they were printed and circulated widely. Between 1518 and 1520 printers distributed 300,000 printed copies of his works, contributing to the Reformation."
+   },
+   "ask": {
+    "q": {
+     "es": "En 1997, ¿qué eligió Time Life como el invento más importante del segundo milenio?",
+     "en": "In 1997, what did Time Life pick as the most important invention of the second millennium?"
+    },
+    "options": [
+     {
+      "es": "La brújula",
+      "en": "The compass"
+     },
+     {
+      "es": "La imprenta de Gutenberg",
+      "en": "Gutenberg's printing press"
+     },
+     {
+      "es": "El reloj mecánico",
+      "en": "The mechanical clock"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "La imprenta de Gutenberg.",
+     "en": "Gutenberg's invention."
+    }
+   },
+   "photo": "Luther_95_Thesen.png"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Gutenberg inventó la imprenta de tipos móviles de metal hacia 1440.",
+   "Su Biblia de 1455 tuvo unas 180 copias.",
+   "En 1500 ya había más de 20 millones de libros impresos.",
+   "La imprenta impulsó el Renacimiento y la Reforma."
+  ],
+  "en": [
+   "Gutenberg invented movable metal type printing around 1440.",
+   "His 1455 Bible had about 180 copies.",
+   "By 1500 over 20 million books had been printed.",
+   "Printing powered the Renaissance and the Reformation."
+  ]
+ }
+}
