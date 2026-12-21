@@ -1,0 +1,432 @@
+{
+ "id": "20-caida-roma",
+ "title": {
+  "es": "La caída de Roma",
+  "en": "The fall of Rome"
+ },
+ "era": {
+  "year": [
+   376,
+   480
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Imperio romano de Occidente": "Western Roman Empire",
+  "Imperio romano": "Roman Empire",
+  "Roma": "Rome",
+  "godos": "Goths",
+  "visigodos": "Visigoths",
+  "hunos": "Huns",
+  "Danubio": "Danube",
+  "Rin": "Rhine",
+  "Adrianópolis": "Adrianople",
+  "Valente": "Valens",
+  "Teodosio": "Theodosius",
+  "Alarico": "Alaric",
+  "Rávena": "Ravenna",
+  "Milán": "Milan",
+  "san Jerónimo": "St. Jerome",
+  "Belén": "Bethlehem",
+  "Atila": "Attila",
+  "Azote de Dios": "Scourge of God",
+  "Galia": "Gaul",
+  "Orleans": "Orléans",
+  "Campos Cataláunicos": "Catalaunian Plains",
+  "León I": "Leo I",
+  "papa León I": "Pope Leo I",
+  "Italia": "Italy",
+  "vándalos": "Vandals",
+  "Genserico": "Gaiseric",
+  "Rómulo Augústulo": "Romulus Augustulus",
+  "Rómulo": "Romulus",
+  "Odoacro": "Odoacer",
+  "Zenón": "Zeno",
+  "Bizancio": "Byzantine",
+  "Imperio bizantino": "Byzantine Empire",
+  "Mediterráneo": "Mediterranean",
+  "Europa": "Europe",
+  "Constantinopla": "Constantinople",
+  "Senado": "Senate",
+  "Augusto": "Augustus"
+ },
+ "sources": [
+  "es:Caída del Imperio romano de Occidente",
+  "en:Fall of the Western Roman Empire",
+  "en:Sack of Rome (410)",
+  "en:Alaric I",
+  "en:Attila",
+  "en:Sack of Rome (455)",
+  "en:Romulus Augustulus",
+  "en:Odoacer",
+  "en:Migration Period"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Huyendo de los hunos",
+    "en": "Fleeing the Huns"
+   },
+   "year": 376,
+   "camera": {
+    "center": [
+     24,
+     45
+    ],
+    "zoom": 4.4,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       40.0,
+       48.0
+      ],
+      [
+       33.0,
+       47.0
+      ],
+      [
+       28.5,
+       45.3
+      ]
+     ],
+     "color": "#fb923c",
+     "icon": "🐎",
+     "ms": 3500,
+     "dashed": true
+    },
+    {
+     "path": [
+      [
+       28.5,
+       45.0
+      ],
+      [
+       27.0,
+       43.0
+      ],
+      [
+       26.56,
+       41.68
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "delay": 1500,
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "En el 376, miles de godos que huían de los hunos cruzaron el Danubio y entraron en el Imperio. Roma no pudo expulsarlos. En el 378, en la batalla de Adrianópolis, el emperador Valente perdió gran parte de su ejército y su propia vida.",
+    "en": "In 376, a large migration of Goths, fleeing from the Huns, crossed the Danube and entered the Empire. Roman forces were unable to expel them. In 378, at the Battle of Adrianople, Emperor Valens lost much of his army and his own life."
+   },
+   "photo": "Invasions_of_the_Roman_Empire_1.png"
+  },
+  {
+   "title": {
+    "es": "Un imperio partido",
+    "en": "A divided empire"
+   },
+   "year": 395,
+   "camera": {
+    "center": [
+     16,
+     41
+    ],
+    "zoom": 3.6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "En el 395 murió el emperador Teodosio y el imperio quedó repartido entre sus dos hijos: Oriente y Occidente. El ejército de Occidente se fue quedando pequeño e ineficaz, mientras más pueblos bárbaros cruzaban el Rin y las demás fronteras.",
+    "en": "In 395, Emperor Theodosius I died and the Empire was divided between his two sons: East and West. The armed forces of the Western Empire became few and ineffective, as further barbarian groups crossed the Rhine and other frontiers."
+   },
+   "photo": "Roman_Republic_Empire_map.gif"
+  },
+  {
+   "title": {
+    "es": "Alarico saquea Roma",
+    "en": "Alaric sacks Rome"
+   },
+   "year": 410,
+   "card": {
+    "es": "24 de agosto de 410",
+    "en": "24 August 410"
+   },
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 6.5,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       19.0,
+       45.5
+      ],
+      [
+       14.5,
+       45.8
+      ],
+      [
+       12.3,
+       45.0
+      ],
+      [
+       12.2,
+       44.4
+      ],
+      [
+       12.5,
+       41.9
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "El 24 de agosto del 410, los visigodos de su rey Alarico entraron en Roma y la saquearon durante tres días. La capital ya era Rávena, pero era la primera vez en casi 800 años que Roma caía ante un enemigo extranjero. San Jerónimo escribió: «la ciudad que había conquistado el mundo entero ha sido conquistada».",
+    "en": "On 24 August 410, the Visigoths led by their king Alaric entered Rome and pillaged it for three days. The capital was by then Ravenna, but it was the first time in almost 800 years that Rome had fallen to a foreign enemy. St. Jerome wrote: “the city which had taken the whole world was itself taken”."
+   },
+   "stat": {
+    "value": 800,
+    "unit": {
+     "es": "años",
+     "en": "years"
+    },
+    "label": {
+     "es": "sin que Roma cayera ante un enemigo extranjero",
+     "en": "without Rome falling to a foreign enemy"
+    }
+   },
+   "photo": "Visigoths_sack_Rome.jpg"
+  },
+  {
+   "title": {
+    "es": "Atila, el azote de Dios",
+    "en": "Attila, the Scourge of God"
+   },
+   "year": 451,
+   "camera": {
+    "center": [
+     8,
+     47
+    ],
+    "zoom": 4.4,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       19.0,
+       47.5
+      ],
+      [
+       13.0,
+       48.5
+      ],
+      [
+       8.0,
+       49.5
+      ],
+      [
+       4.0,
+       48.9
+      ],
+      [
+       1.9,
+       47.9
+      ]
+     ],
+     "color": "#fb923c",
+     "icon": "🐎",
+     "ms": 4500
+    },
+    {
+     "path": [
+      [
+       13.5,
+       46.0
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       10.8,
+       45.2
+      ]
+     ],
+     "color": "#fb923c",
+     "icon": "🐎",
+     "delay": 2500,
+     "ms": 2500
+    }
+   ],
+   "text": {
+    "es": "Atila, rey de los hunos, llamado «el azote de Dios», cruzó el Rin en el 451 y llegó hasta Orleans, pero lo frenaron en los Campos Cataláunicos. Luego arrasó el norte de Italia, aunque se retiró sin atacar Roma tras reunirse con el papa León I. Murió en el 453.",
+    "en": "Attila, ruler of the Huns, called “the Scourge of God”, crossed the Rhine in 451 and marched as far as Orléans, before being stopped at the Catalaunian Plains. He then devastated northern Italy, but turned back from Rome after a meeting with Pope Leo I. He died in 453."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Quién convenció a Atila de no atacar Roma?",
+     "en": "Who persuaded Attila not to attack Rome?"
+    },
+    "options": [
+     {
+      "es": "El papa León I",
+      "en": "Pope Leo I"
+     },
+     {
+      "es": "El rey Alarico",
+      "en": "King Alaric"
+     },
+     {
+      "es": "El emperador Valente",
+      "en": "Emperor Valens"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Atila se retiró de Roma tras reunirse con el papa León I.",
+     "en": "Attila turned back from Rome following a meeting with Pope Leo I."
+    }
+   },
+   "photo": "Alaric_entering_Athens.jpg"
+  },
+  {
+   "title": {
+    "es": "Los vándalos",
+    "en": "The Vandals"
+   },
+   "year": 455,
+   "camera": {
+    "center": [
+     11.5,
+     39.5
+    ],
+    "zoom": 4.8,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       10.32,
+       36.85
+      ],
+      [
+       11.5,
+       39.0
+      ],
+      [
+       12.5,
+       41.9
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "En el 455 llegaron los vándalos de su rey Genserico. El papa León I logró que no hicieran daño a los habitantes, pero saquearon Roma durante dos semanas y se llevaron casi todas sus riquezas.",
+    "en": "In 455 the Vandals came, led by their king Gaiseric. Pope Leo I convinced him to avoid violence against residents of the city, but the Vandals looted Rome for two weeks, stripping it of most of its valuables."
+   },
+   "photo": "Genseric_sacking_rome_456.jpg"
+  },
+  {
+   "title": {
+    "es": "El último emperador",
+    "en": "The last emperor"
+   },
+   "year": 476,
+   "camera": {
+    "center": [
+     12.2,
+     44.42
+    ],
+    "zoom": 7,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el 475, un niño, Rómulo Augústulo, fue puesto en el trono por su padre. Diez meses después, el 4 de septiembre del 476, el jefe bárbaro Odoacro lo depuso y mandó las insignias imperiales al emperador de Oriente, Zenón. Se suele tomar como el fin del Imperio romano de Occidente.",
+    "en": "In 475, a child, Romulus Augustulus, was placed on the imperial throne by his father. After a rule of ten months, on 4 September 476, the barbarian Odoacer deposed him and the imperial insignia were sent to the Eastern Roman emperor Zeno. This is traditionally understood as marking the end of the Western Roman Empire."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué pasó con la mitad oriental del imperio?",
+     "en": "What happened to the eastern half of the empire?"
+    },
+    "options": [
+     {
+      "es": "Sobrevivió siglos como Imperio bizantino",
+      "en": "It survived for centuries as the Byzantine Empire"
+     },
+     {
+      "es": "Cayó el mismo año",
+      "en": "It fell the same year"
+     },
+     {
+      "es": "La conquistó Atila",
+      "en": "Attila conquered it"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El Imperio romano de Oriente, o bizantino, sobrevivió y siguió siendo durante siglos una potencia del Mediterráneo oriental.",
+     "en": "The Eastern Roman, or Byzantine, Empire survived and remained for centuries an effective power of the Eastern Mediterranean."
+    }
+   },
+   "photo": "Gold_Solidus_of_Romulus_Augustulus.jpg"
+  },
+  {
+   "title": {
+    "es": "Reinos nuevos",
+    "en": "New kingdoms"
+   },
+   "year": 480,
+   "camera": {
+    "center": [
+     8,
+     45
+    ],
+    "zoom": 3.6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Fue la época de las grandes migraciones, del 300 al 600: los pueblos que llegaron se asentaron en las antiguas tierras romanas y fundaron reinos nuevos. Del Imperio de Occidente nacieron así los reinos de la Europa medieval.",
+    "en": "It was the Migration Period, c. 300 to 600: the peoples who arrived settled in the former Roman territories and established post-Roman kingdoms. From the Western Empire arose the kingdoms of medieval Europe."
+   },
+   "photo": "Coin_of_Odoacer_at_the_British_Museum_(obverse).png"
+  }
+ ],
+ "summary": {
+  "es": [
+   "En el 376 los godos, huyendo de los hunos, entraron en el Imperio.",
+   "En el 395 el imperio quedó repartido entre Oriente y Occidente.",
+   "En el 410 Alarico saqueó Roma.",
+   "Atila fue frenado en el 451 y se retiró de Roma.",
+   "Los vándalos saquearon Roma en el 455.",
+   "En el 476 Odoacro depuso a Rómulo Augústulo.",
+   "El Imperio de Oriente, o bizantino, sobrevivió siglos."
+  ],
+  "en": [
+   "In 376 the Goths, fleeing the Huns, entered the Empire.",
+   "In 395 the Empire was divided into East and West.",
+   "In 410 Alaric sacked Rome.",
+   "Attila was stopped in 451 and turned back from Rome.",
+   "The Vandals sacked Rome in 455.",
+   "In 476 Odoacer deposed Romulus Augustulus.",
+   "The Eastern, or Byzantine, Empire survived for centuries."
+  ]
+ }
+}
