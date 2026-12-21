@@ -697,22 +697,18 @@
    }
   }
  ],
- "summary": [
-  {
-   "es": "Estados Unidos y la URSS se enfrentaron sin luchar directamente.",
-   "en": "The United States and the USSR clashed without fighting directly."
-  },
-  {
-   "es": "Europa quedó partida por el Telón de Acero; Berlín, por un muro.",
-   "en": "Europe was split by the Iron Curtain; Berlin, by a wall."
-  },
-  {
-   "es": "Corea y Cuba fueron los momentos más peligrosos.",
-   "en": "Korea and Cuba were the most dangerous moments."
-  },
-  {
-   "es": "El Muro cayó en 1989 y la URSS se disolvió en 1991.",
-   "en": "The Wall fell in 1989 and the USSR dissolved in 1991."
-  }
- ]
+ "summary": {
+  "es": [
+   "Estados Unidos y la URSS se enfrentaron sin luchar directamente.",
+   "Europa quedó partida por el Telón de Acero; Berlín, por un muro.",
+   "Corea y Cuba fueron los momentos más peligrosos.",
+   "El Muro cayó en 1989 y la URSS se disolvió en 1991."
+  ],
+  "en": [
+   "The United States and the USSR clashed without fighting directly.",
+   "Europe was split by the Iron Curtain; Berlin, by a wall.",
+   "Korea and Cuba were the most dangerous moments.",
+   "The Wall fell in 1989 and the USSR dissolved in 1991."
+  ]
+ }
 }

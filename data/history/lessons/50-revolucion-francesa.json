@@ -322,6 +322,7 @@
     "es": "22 de septiembre de 1792",
     "en": "22 September 1792"
    },
+   "clear": true,
    "camera": {
     "center": [
      3.5,
@@ -475,22 +476,18 @@
    }
   }
  ],
- "summary": [
-  {
-   "es": "1789: crisis, Estados Generales y toma de la Bastilla.",
-   "en": "1789: crisis, Estates General and the storming of the Bastille."
-  },
-  {
-   "es": "La Declaración de los Derechos del Hombre proclamó libertad e igualdad.",
-   "en": "The Declaration of the Rights of Man proclaimed liberty and equality."
-  },
-  {
-   "es": "1792: nace la República; 1793: guillotinan al rey; luego, el Terror.",
-   "en": "1792: the Republic; 1793: the king is guillotined; then the Terror."
-  },
-  {
-   "es": "1799: Napoleón toma el poder.",
-   "en": "1799: Napoleon takes power."
-  }
- ]
+ "summary": {
+  "es": [
+   "1789: crisis, Estados Generales y toma de la Bastilla.",
+   "La Declaración de los Derechos del Hombre proclamó libertad e igualdad.",
+   "1792: nace la República; 1793: guillotinan al rey; luego, el Terror.",
+   "1799: Napoleón toma el poder."
+  ],
+  "en": [
+   "1789: crisis, Estates General and the storming of the Bastille.",
+   "The Declaration of the Rights of Man proclaimed liberty and equality.",
+   "1792: the Republic; 1793: the king is guillotined; then the Terror.",
+   "1799: Napoleon takes power."
+  ]
+ }
 }

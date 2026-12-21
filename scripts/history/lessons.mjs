@@ -91,6 +91,8 @@ export function validateLesson(lesson, raw) {
     }
     if (s.photo && !raw.photos[s.photo]?.allowed) problems.push(`escena ${i + 1}: foto sin licencia libre o no descargada: ${s.photo}`);
   });
+  if (lesson.summary && (Array.isArray(lesson.summary) || !Array.isArray(lesson.summary.es) || !Array.isArray(lesson.summary.en)))
+    problems.push('resumen: debe ser { es: [...], en: [...] }');
   for (const lang of ['es', 'en']) {
     (lesson.summary?.[lang] ?? []).forEach((t, i) => {
       const { missingNumbers, missingNames } = checkLessonText(t, texts, lesson.aliases ?? {});
