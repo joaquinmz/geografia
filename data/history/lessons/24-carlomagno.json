@@ -1,0 +1,436 @@
+{
+ "id": "24-carlomagno",
+ "title": {
+  "es": "Carlomagno y el feudalismo",
+  "en": "Charlemagne and feudalism"
+ },
+ "era": {
+  "year": [
+   768,
+   900
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Carlomagno": "Charlemagne",
+  "Carlos": "Charles",
+  "francos": "Franks",
+  "lombardos": "Lombards",
+  "Italia": "Italy",
+  "Baviera": "Bavaria",
+  "Sajonia": "Saxony",
+  "sajones": "Saxons",
+  "Verden": "Verden",
+  "Widukind": "Widukind",
+  "Roncesvalles": "Roncevaux",
+  "Pirineos": "Pyrenees",
+  "vascos": "Basques",
+  "Roldán": "Roland",
+  "Cantar de Roldán": "Song of Roland",
+  "Pamplona": "Pamplona",
+  "Roma": "Rome",
+  "León III": "Leo III",
+  "Navidad": "Christmas",
+  "Aquisgrán": "Aachen",
+  "Alcuino": "Alcuin",
+  "Renacimiento carolingio": "Carolingian Renaissance",
+  "Padre de Europa": "Father of Europe",
+  "Europa": "Europe",
+  "Imperio carolingio": "Carolingian Empire",
+  "Verdún": "Verdun",
+  "Luis": "Louis",
+  "Lotario": "Lothair",
+  "Francia": "France",
+  "Alemania": "Germany",
+  "Estrasburgo": "Strasbourg",
+  "Harún al-Rashid": "Harun al-Rashid",
+  "Edad Media": "Middle Ages",
+  "Imperio romano de Occidente": "Western Roman Empire",
+  "España": "Spain"
+ },
+ "sources": [
+  "es:Carlomagno",
+  "es:Feudalismo",
+  "en:Charlemagne",
+  "en:Carolingian Empire",
+  "en:Aachen Cathedral",
+  "en:Feudalism",
+  "en:Battle of Roncevaux Pass",
+  "en:Treaty of Verdun",
+  "en:Manorialism"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "El rey de los francos",
+    "en": "King of the Franks"
+   },
+   "year": 768,
+   "camera": {
+    "center": [
+     6,
+     48
+    ],
+    "zoom": 4.4,
+    "duration": 4500
+   },
+   "highlight": [
+    "250"
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       6.0839,
+       50.7748
+      ],
+      [
+       9.0,
+       51.5
+      ],
+      [
+       10.5,
+       52.5
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       6.0839,
+       50.7748
+      ],
+      [
+       9.0,
+       47.5
+      ],
+      [
+       9.2,
+       45.5
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "delay": 600,
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       6.0839,
+       50.7748
+      ],
+      [
+       9.5,
+       49.0
+      ],
+      [
+       11.6,
+       48.1
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "delay": 1200,
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "En el 768, Carlos, a quien llamaremos Carlomagno, se convirtió en rey de los francos. En el 774 se hizo también rey de los lombardos, en Italia. Conquistó Baviera, Sajonia y el norte de España, y unió la mayor parte de Europa occidental y central.",
+    "en": "In 768, Charles, known to us as Charlemagne, became King of the Franks. In 774 he also became King of the Lombards, in Italy. He conquered Bavaria, Saxony and northern Spain, and united most of Western and Central Europe."
+   },
+   "photo": "Louis-Félix_Amiel_-_Charlemagne_empereur_d'Occident_(742-814).jpg"
+  },
+  {
+   "title": {
+    "es": "Roncesvalles",
+    "en": "Roncevaux"
+   },
+   "year": 778,
+   "camera": {
+    "center": [
+     -1.3239,
+     43.02
+    ],
+    "zoom": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Roncesvalles",
+      "en": "Roncevaux"
+     },
+     "place": "en:Battle of Roncevaux Pass",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       -1.64,
+       42.81
+      ],
+      [
+       -1.4,
+       42.95
+      ],
+      [
+       -1.25,
+       43.15
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚔️",
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "En el 778, al volver de España, la retaguardia de su ejército fue emboscada por los vascos en el paso de Roncesvalles, en los Pirineos. Allí murió el jefe franco Roldán. Su historia se convirtió en el Cantar de Roldán, la obra mayor más antigua de la literatura francesa.",
+    "en": "In 778, retreating from Spain, the rearguard of his army was ambushed by the Basques in Roncevaux Pass, in the Pyrenees. Among those killed was Roland, a Frankish commander. His story became The Song of Roland, the oldest surviving major work of French literature."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Quién atacó al ejército de Carlomagno en Roncesvalles?",
+     "en": "Who attacked Charlemagne's army at Roncevaux?"
+    },
+    "options": [
+     {
+      "es": "Los vascos",
+      "en": "The Basques"
+     },
+     {
+      "es": "Los sajones",
+      "en": "The Saxons"
+     },
+     {
+      "es": "Los vikingos",
+      "en": "The Vikings"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Fue una emboscada de una gran fuerza de vascos en el paso de los Pirineos.",
+     "en": "It was an ambush by a large force of Basques in the Pyrenees pass."
+    }
+   },
+   "photo": "Batalla.roncesvalles.jpg"
+  },
+  {
+   "title": {
+    "es": "Treinta años contra los sajones",
+    "en": "Thirty years against the Saxons"
+   },
+   "year": 782,
+   "camera": {
+    "center": [
+     9.2,
+     52.6
+    ],
+    "zoom": 6,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Contra los sajones, que seguían siendo paganos, Carlomagno luchó más de 30 años casi sin parar. Los obligó a bautizarse y, según los anales, en la matanza de Verden mandó decapitar a 4500 prisioneros sajones. Es la mayor mancha de su reputación.",
+    "en": "Against the Saxons, who were still pagan, Charlemagne waged over 30 years of nearly-continuous warfare. He forced them to accept baptism and, according to the annals, had 4,500 Saxon prisoners beheaded in the massacre of Verden. It is perhaps the greatest stain on his reputation."
+   },
+   "photo": "Francia_814.svg"
+  },
+  {
+   "title": {
+    "es": "Emperador en Navidad",
+    "en": "Emperor on Christmas Day"
+   },
+   "year": 800,
+   "card": {
+    "es": "25 de diciembre de 800",
+    "en": "Christmas Day, 800"
+   },
+   "camera": {
+    "center": [
+     12.4534,
+     41.9022
+    ],
+    "zoom": 8,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       6.0839,
+       50.7748
+      ],
+      [
+       7.5,
+       47.5
+      ],
+      [
+       9.2,
+       45.5
+      ],
+      [
+       11.3,
+       43.8
+      ],
+      [
+       12.45,
+       41.9
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "👑",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "El día de Navidad del año 800, en Roma, el papa León III coronó a Carlomagno emperador de los romanos. Era el primer emperador reconocido en Occidente desde la caída del Imperio romano de Occidente, más de tres siglos antes.",
+    "en": "On Christmas Day 800, in Rome, Pope Leo III crowned Charlemagne as Roman emperor. He was the first recognised emperor to rule from the west after the fall of the Western Roman Empire, more than three centuries earlier."
+   },
+   "photo": "Charlemagne_denier_Mayence_812_814.jpg"
+  },
+  {
+   "title": {
+    "es": "La capilla de Aquisgrán",
+    "en": "The chapel of Aachen"
+   },
+   "year": 814,
+   "camera": {
+    "center": [
+     6.0839,
+     50.7748
+    ],
+    "zoom": 9.4,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Aquisgrán",
+      "en": "Aachen"
+     },
+     "place": "en:Aachen Cathedral",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Su corte estaba en Aquisgrán. Con sabios como Alcuino impulsó el estudio y la cultura: el Renacimiento carolingio. Él mismo intentó aprender a escribir ya mayor. Murió en el 814 y fue enterrado en su capilla, hoy catedral de Aquisgrán. Muchos historiadores lo llaman el «Padre de Europa».",
+    "en": "His court was at Aachen. With scholars such as Alcuin he began the Carolingian Renaissance. He himself only attempted to learn to write later in life. He died in 814 and was buried at the Palatine Chapel, now Aachen Cathedral. Many historians call him the “Father of Europe”."
+   },
+   "photo": "Aachen_Germany_Imperial-Cathedral-01.jpg"
+  },
+  {
+   "title": {
+    "es": "El imperio se reparte",
+    "en": "The empire is divided"
+   },
+   "year": 843,
+   "camera": {
+    "center": [
+     7,
+     48
+    ],
+    "zoom": 4.4,
+    "duration": 4500
+   },
+   "zones": [
+    {
+     "ids": [
+      "250"
+     ],
+     "color": "#38bdf8",
+     "label": {
+      "es": "Francia occidental (aprox.)",
+      "en": "West Francia (approx.)"
+     }
+    },
+    {
+     "ids": [
+      "276"
+     ],
+     "color": "#fbbf24",
+     "label": {
+      "es": "Francia oriental (aprox.)",
+      "en": "East Francia (approx.)"
+     }
+    }
+   ],
+   "text": {
+    "es": "Sus nietos se pelearon por la herencia. En el tratado de Verdún, en el 843, el imperio se dividió en tres. Un año antes, los juramentos de Estrasburgo entre Carlos y Luis se consideran el símbolo del nacimiento de Francia y de Alemania.",
+    "en": "His grandsons fought over the inheritance. In the Treaty of Verdun, in 843, the empire was divided in three. A year earlier, the Oaths of Strasbourg between Charles and Louis came to symbolize the birth of both France and Germany."
+   },
+   "photo": "Louis_the_Pious_blessing_the_division_of_the_Carolingian_Empire_in_843_into_West_Francia,_Lotharingia,_and_East_Francia.jpg"
+  },
+  {
+   "title": {
+    "es": "Señores, vasallos y siervos",
+    "en": "Lords, vassals and serfs"
+   },
+   "year": 900,
+   "camera": {
+    "center": [
+     3,
+     47.5
+    ],
+    "zoom": 5,
+    "duration": 4500
+   },
+   "text": {
+    "es": "Con un poder central débil, del siglo IX al XV se extendió el feudalismo. Un señor daba a su vasallo una tierra, el feudo, a cambio de servicio militar y lealtad. En los señoríos, los siervos trabajaban la tierra para mantenerse y mantener al señor, que vivía en su castillo.",
+    "en": "With central power weak, feudalism flourished from the 9th to 15th centuries. A lord gave his vassal land, a fief, in exchange for military service and loyalty. On manors, serfs worked the land to support themselves and the lord, who lived in his manor house or castle."
+   },
+   "ask": {
+    "q": {
+     "es": "En el feudalismo, ¿qué recibía un vasallo de su señor?",
+     "en": "In feudalism, what did a vassal receive from his lord?"
+    },
+    "options": [
+     {
+      "es": "Una tierra, el feudo",
+      "en": "Land, a fief"
+     },
+     {
+      "es": "Un sueldo en monedas de oro",
+      "en": "A salary in gold coins"
+     },
+     {
+      "es": "Un título de rey",
+      "en": "A king's title"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Recibía tierra, el feudo, a cambio de servicio y lealtad.",
+     "en": "He received land, a fief, in exchange for service and loyalty."
+    }
+   },
+   "photo": "Les_Très_Riches_Heures_du_duc_de_Berry_mars.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Carlomagno fue rey de los francos desde el 768.",
+   "Unió la mayor parte de Europa occidental y central.",
+   "En el 778 su retaguardia cayó en Roncesvalles.",
+   "El papa lo coronó emperador en la Navidad del 800.",
+   "Murió en el 814 y está enterrado en Aquisgrán.",
+   "En el 843 el imperio se dividió en el tratado de Verdún.",
+   "El feudalismo unía a señores, vasallos y siervos."
+  ],
+  "en": [
+   "Charlemagne was King of the Franks from 768.",
+   "He united most of Western and Central Europe.",
+   "In 778 his rearguard fell at Roncevaux.",
+   "The pope crowned him emperor on Christmas Day 800.",
+   "He died in 814 and is buried at Aachen.",
+   "In 843 the empire was divided by the Treaty of Verdun.",
+   "Feudalism bound lords, vassals and serfs together."
+  ]
+ }
+}
