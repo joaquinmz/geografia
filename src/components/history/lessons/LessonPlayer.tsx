@@ -85,7 +85,62 @@ function useTween(target: number | undefined, log: boolean, ms = 1600) {
 }
 
 /** Cuánto dura el plano de foto al empezar la escena (menos si hay flechas: el mapa es el protagonista). */
-const photoMsOf = (s: LessonScene) => (s.photo ? (closeUp(s) ? 1e9 : s.arrows?.length ? 3200 : 4400) : 0);
+/** Planos de imagen de una escena: vídeo (si hay), foto principal y fotos extra de los artículos. */
+interface Visual { kind: 'image' | 'video'; url: string; poster?: string; author: string; license: string; caption?: { es?: string; en?: string }; from?: string }
+function visualsOf(s: LessonScene): Visual[] {
+  const out: Visual[] = [];
+  const media = s.media ?? [];
+  const vids = media.filter((m) => m.type === 'video' && m.src);
+  const imgs = media.filter((m) => m.type === 'image' && m.thumb);
+  const asV = (m: (typeof media)[number]): Visual =>
+    m.type === 'video'
+      ? { kind: 'video', url: m.src!, poster: m.thumb ?? undefined, author: m.author, license: m.license, caption: m.caption, from: m.from }
+      : { kind: 'image', url: m.thumb!, author: m.author, license: m.license, caption: m.caption, from: m.from };
+  if (vids[0]) out.push(asV(vids[0]));
+  if (s.photo) out.push({ kind: 'image', url: s.photo.thumb, author: s.photo.author, license: s.photo.license });
+  imgs.forEach((m) => out.push(asV(m)));
+  vids.slice(1).forEach((m) => out.push(asV(m)));
+  return out;
+}
+interface Slot { v: Visual; start: number; end: number }
+const VIDEO_MS = 6500;
+const IMG_MS = 3400;
+const INSET_MS = 4600;
+/**
+ * Guion visual de la escena: primero planos a pantalla completa (hasta ~55 % de la escena, o toda si es un
+ * primer plano), luego el mapa con el resto de imágenes como recuadros que entran y salen.
+ */
+function planOf(s: LessonScene) {
+  const vs = visualsOf(s);
+  const total = sceneMs(s, 'es');
+  const whole = closeUp(s);
+  const budget = whole ? Infinity : Math.max(IMG_MS, Math.min(11000, total * 0.55));
+  const full: Slot[] = [];
+  const insets: Slot[] = [];
+  let t = 0;
+  const rest: Visual[] = [];
+  for (const v of vs) {
+    const d = v.kind === 'video' ? VIDEO_MS : IMG_MS;
+    if (!full.length) {
+      const dd = Math.min(d, budget);
+      full.push({ v, start: 0, end: dd });
+      t = dd;
+    } else if (t + d <= budget) {
+      full.push({ v, start: t, end: t + d });
+      t += d;
+    } else rest.push(v);
+  }
+  if (whole && full.length) full[full.length - 1].end = 1e9;
+  const fullEnd = whole ? 1e9 : t;
+  let u = fullEnd + 2200;
+  for (const v of rest) {
+    if (u + INSET_MS > total + 4000) break;
+    insets.push({ v, start: u, end: u + INSET_MS });
+    u += INSET_MS + 600;
+  }
+  return { full, insets, fullEnd };
+}
+const photoMsOf = (s: LessonScene) => planOf(s).fullEnd;
 /** Escena muy cerca de un sitio concreto y sin flechas ni zonas: el mapa no aporta, se queda la foto toda la escena. */
 const closeUp = (s: LessonScene) => s.camera.zoom >= 8 && !s.arrows?.length && !s.zones?.length && !s.highlight?.length;
 
@@ -563,8 +618,12 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
 
   // ---------- Documental: plano de foto, mapa, subtítulos ----------
   // Cada escena abre con la foto a pantalla completa (con movimiento lento) y luego pasa al mapa.
-  const [badPhoto, setBadPhoto] = useState<Record<number, boolean>>({});
-  const photoMs = scene.photo && !badPhoto[idx] ? photoMsOf(scene) : 0;
+  const [badUrl, setBadUrl] = useState<Record<string, boolean>>({});
+  const plan = useMemo(() => planOf(scene), [scene]);
+  const photoMs = plan.fullEnd;
+  const slotNow = plan.full.findIndex((f) => elapsed >= f.start && elapsed < f.end);
+  const insetNow = plan.insets.find((f) => elapsed >= f.start && elapsed < f.end);
+  const capOf = (v?: Visual) => (v?.caption ? v.caption[lang] : undefined);
   const inPhoto = !ended && !intro && elapsed < photoMs;
   // Subtítulos: una frase cada vez, repartidas por número de palabras.
   const parts = sentences(tr(scene.text, lang));
@@ -633,26 +692,72 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       {/* Capa que recoge los toques: muestra u oculta los controles (el mapa no se arrastra en el documental). */}
       {!intro && !ended && <div className="pointer-events-auto absolute inset-0 z-10" onClick={() => setUi((u) => !u)} />}
 
-      {/* Plano de foto a pantalla completa, con movimiento lento y título del capítulo */}
-      {!ended && !intro && scene.photo && !badPhoto[idx] && (
-        <div key={`ph-${idx}`} className={`doc-photo pointer-events-none absolute inset-0 z-20 ${inPhoto ? '' : 'doc-photo-out'}`}>
-          <img
-            src={scene.photo.thumb}
-            alt=""
-            className={`absolute inset-0 h-full w-full object-cover ${calm ? '' : photoAlt}`}
-            style={closeUp(scene) ? { animationDuration: `${Math.max(9000, ms)}ms` } : undefined}
-            onError={() => setBadPhoto((b) => ({ ...b, [idx]: true }))}
-          />
+      {/* Planos a pantalla completa: vídeo y fotos encadenados, con movimiento lento y el título del capítulo */}
+      {!ended && !intro && plan.full.length > 0 && (
+        <div key={`ph-${idx}`} className={`doc-photo pointer-events-none absolute inset-0 z-20 bg-black ${inPhoto ? '' : 'doc-photo-out'}`}>
+          {plan.full.map((f, k) => {
+            const on = k === Math.max(0, slotNow);
+            if (badUrl[f.v.url]) return null;
+            const dur = f.end > 1e8 ? Math.max(9000, ms) : f.end - f.start + 1500;
+            return f.v.kind === 'video' ? (
+              on && (
+                <video
+                  key={k}
+                  src={f.v.url}
+                  poster={f.v.poster}
+                  autoPlay
+                  muted
+                  playsInline
+                  loop
+                  className="doc-layer absolute inset-0 h-full w-full object-cover"
+                  onError={() => setBadUrl((b) => ({ ...b, [f.v.url]: true }))}
+                />
+              )
+            ) : (
+              <img
+                key={k}
+                src={f.v.url}
+                alt=""
+                className={`doc-layer absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${on ? 'opacity-100' : 'opacity-0'} ${on && !calm ? (k + idx) % 2 ? 'doc-kb-b' : 'doc-kb-a' : ''}`}
+                style={on ? { animationDuration: `${dur}ms` } : undefined}
+                onError={() => setBadUrl((b) => ({ ...b, [f.v.url]: true }))}
+              />
+            );
+          })}
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/10 to-black/85" />
-          <div className={`absolute inset-x-0 top-[30%] px-6 ${closeUp(scene) ? 'doc-title-fade' : ''}`}>
-            <p className="doc-kicker text-[11px] font-black uppercase tracking-[0.4em] text-amber-300">
-              {lang === 'es' ? 'Capítulo' : 'Chapter'} {idx + 1}{scene.card && scene.title ? ` · ${tr(scene.title, lang)}` : ''}
+          {slotNow <= 0 && (
+            <div className={`absolute inset-x-0 top-[30%] px-6 ${closeUp(scene) ? 'doc-title-fade' : ''}`}>
+              <p className="doc-kicker text-[11px] font-black uppercase tracking-[0.4em] text-amber-300">
+                {lang === 'es' ? 'Capítulo' : 'Chapter'} {idx + 1}{scene.card && scene.title ? ` · ${tr(scene.title, lang)}` : ''}
+              </p>
+              <h2 className="doc-title mt-2 text-[34px] font-black leading-[1.05] text-white">{tr(scene.card ?? scene.title ?? lesson.title, lang)}</h2>
+            </div>
+          )}
+          {slotNow > 0 && capOf(plan.full[slotNow]?.v) && (
+            <p key={`cap-${slotNow}`} className="doc-caption absolute inset-x-0 top-[34%] px-8 text-center text-[15px] font-semibold italic leading-snug text-white/95">
+              {capOf(plan.full[slotNow].v)}
             </p>
-            <h2 className="doc-title mt-2 text-[34px] font-black leading-[1.05] text-white">{tr(scene.card ?? scene.title ?? lesson.title, lang)}</h2>
+          )}
+          {plan.full[Math.max(0, slotNow)] && (
+            <p className="absolute right-3 max-w-[60%] truncate text-right text-[9px] text-white/50" style={{ top: 'calc(env(safe-area-inset-top, 0px) + 10px)' }}>
+              {plan.full[Math.max(0, slotNow)].v.author} · {plan.full[Math.max(0, slotNow)].v.license} · {plan.full[Math.max(0, slotNow)].v.from ?? 'Wikimedia Commons'}
+            </p>
+          )}
+        </div>
+      )}
+
+      {/* Sobre el mapa, el resto de imágenes entran como recuadros con su pie */}
+      {!ended && !intro && !inPhoto && !asking && insetNow && !badUrl[insetNow.v.url] && (
+        <div key={`in-${idx}-${insetNow.start}`} className="doc-inset pointer-events-none absolute right-3 z-30 w-[46%] max-w-[250px]" style={{ top: 'calc(env(safe-area-inset-top, 0px) + 70px)' }}>
+          <div className="overflow-hidden rounded-lg bg-black shadow-[0_18px_40px_rgba(0,0,0,0.6)] ring-1 ring-white/20">
+            {insetNow.v.kind === 'video' ? (
+              <video src={insetNow.v.url} poster={insetNow.v.poster} autoPlay muted playsInline loop className="aspect-video w-full object-cover" onError={() => setBadUrl((b) => ({ ...b, [insetNow.v.url]: true }))} />
+            ) : (
+              <img src={insetNow.v.url} alt="" className="doc-kb-a aspect-[4/3] w-full object-cover" style={{ animationDuration: `${INSET_MS + 1500}ms` }} onError={() => setBadUrl((b) => ({ ...b, [insetNow.v.url]: true }))} />
+            )}
+            {capOf(insetNow.v) && <p className="line-clamp-2 px-2 py-1 text-[11px] leading-tight text-white/90">{capOf(insetNow.v)}</p>}
+            <p className="truncate px-2 pb-1 text-[8px] text-white/45">{insetNow.v.author} · {insetNow.v.license}</p>
           </div>
-          <p className="absolute right-3 text-[9px] text-white/50" style={{ top: 'calc(env(safe-area-inset-top, 0px) + 10px)' }}>
-            {scene.photo.author} · {scene.photo.license}
-          </p>
         </div>
       )}
 

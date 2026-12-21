@@ -60,3 +60,67 @@ export async function getPhotoInfos(fileNames) {
   }
   return out;
 }
+
+/**
+ * Fotos y vídeos de Commons para el modo documental: imagen a 1280 px y, en los vídeos, la versión
+ * WebM de 480p (o la más cercana) con su fotograma de portada. Devuelve nombre de archivo → info.
+ */
+export async function getMediaInfos(fileNames) {
+  const out = {};
+  const videos = [];
+  for (let i = 0; i < fileNames.length; i += 25) {
+    const batch = fileNames.slice(i, i + 25);
+    // Primero solo imageinfo (rápido). Los datos de vídeo, aparte y solo para los vídeos.
+    const url =
+      `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo` +
+      `&iiprop=url|mime|size|extmetadata&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist&iiextmetadatalanguage=en` +
+      `&iiurlwidth=1280&titles=${encodeURIComponent(batch.map((f) => `File:${f}`).join('|'))}`;
+    let data;
+    try {
+      data = await getJson(url, { retries: 1 });
+    } catch (e) {
+      console.log('  media: lote fallido', e.message);
+      continue;
+    }
+    const final = Object.fromEntries(batch.map((f) => [f, `File:${f}`]));
+    for (const n of data.query?.normalized ?? []) for (const k in final) if (final[k] === n.from) final[k] = n.to;
+    const byTitle = Object.fromEntries(Object.values(data.query?.pages ?? {}).map((p) => [p.title, p]));
+    for (const f of batch) {
+      const page = byTitle[final[f]];
+      const info = page?.imageinfo?.[0];
+      if (!info) continue;
+      const md = info.extmetadata ?? {};
+      const license = stripHtml(md.LicenseShortName?.value);
+      const video = /^video\//.test(info.mime ?? '') || /\.(webm|ogv)$/i.test(f);
+      out[f] = {
+        file: f,
+        type: video ? 'video' : 'image',
+        w: info.width ?? null,
+        h: info.height ?? null,
+        author: stripHtml(md.Artist?.value) || 'Autor desconocido',
+        license,
+        licenseUrl: md.LicenseUrl?.value ?? null,
+        pageUrl: info.descriptionurl,
+        thumb: info.thumburl?.split('?')[0] ?? null,
+        src: video && /\.webm$/i.test(f) ? info.url : null,
+        desc: '',
+        allowed: isAllowedLicense(license),
+      };
+      if (video && out[f].allowed) videos.push([f, final[f]]);
+    }
+  }
+  // Vídeos: la versión WebM de ~480p (más ligera que el original), de uno en uno.
+  for (const [f, title] of videos.slice(0, 30)) {
+    try {
+      const d = await getJson(`https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=videoinfo&viprop=derivatives&titles=${encodeURIComponent(title)}`, { retries: 1 });
+      const ders = (Object.values(d.query?.pages ?? {})[0]?.videoinfo?.[0]?.derivatives ?? []).filter((x) => /webm/.test(x.type ?? ''));
+      const best = ders.sort((a, b) => Math.abs((a.height ?? 0) - 480) - Math.abs((b.height ?? 0) - 480))[0];
+      if (best?.src) out[f].src = best.src;
+    } catch (e) {
+      console.log('  vídeo sin derivados', f, e.message);
+    }
+    if (!out[f].src) delete out[f];
+  }
+  for (const f of Object.keys(out)) if (out[f].type === 'video' && !out[f].src) delete out[f];
+  return out;
+}
