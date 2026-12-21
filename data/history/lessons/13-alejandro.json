@@ -1,0 +1,672 @@
+{
+ "id": "13-alejandro",
+ "title": {
+  "es": "Alejandro Magno",
+  "en": "Alexander the Great"
+ },
+ "era": {
+  "year": [
+   -356,
+   -323
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Alejandro Magno": "Alexander the Great",
+  "Alejandro": "Alexander",
+  "Macedonia": "Macedon",
+  "Pela": "Pella",
+  "Aristóteles": "Aristotle",
+  "Filipo II": "Philip II",
+  "Helesponto": "Hellespont",
+  "Gránico": "Granicus",
+  "Imperio persa": "Persian Empire",
+  "Imperio aqueménida": "Achaemenid Empire",
+  "Darío III": "Darius III",
+  "Gordio": "Gordium",
+  "Nudo gordiano": "Gordian Knot",
+  "Asia": "Asia",
+  "Isos": "Issus",
+  "Tiro": "Tyre",
+  "Egipto": "Egypt",
+  "Alejandría": "Alexandria",
+  "Siwa": "Siwa",
+  "Gaugamela": "Gaugamela",
+  "Babilonia": "Babylon",
+  "Persépolis": "Persepolis",
+  "India": "India",
+  "Poros": "Porus",
+  "Hidaspes": "Hydaspes",
+  "Bucéfalo": "Bucephalus",
+  "Punyab": "Punjab",
+  "Pakistán": "Pakistan",
+  "Beas": "Beas",
+  "Mesopotamia": "Mesopotamia",
+  "Faro de Alejandría": "Lighthouse of Alexandria",
+  "Siete Maravillas": "Seven Wonders",
+  "Ptolomeo": "Ptolemy",
+  "Biblioteca de Alejandría": "Library of Alexandria",
+  "Grecia": "Greece",
+  "Atenas": "Athens",
+  "Jerjes": "Xerxes",
+  "Afganistán": "Afghanistan",
+  "Kandahar": "Kandahar"
+ },
+ "sources": [
+  "en:Alexander the Great",
+  "es:Alejandro Magno",
+  "en:Pella",
+  "en:Battle of the Granicus",
+  "en:Battle of Issus",
+  "en:Siege of Tyre (332 BC)",
+  "en:Alexandria",
+  "en:Battle of Gaugamela",
+  "en:Persepolis",
+  "en:Battle of the Hydaspes",
+  "en:Babylon",
+  "en:Lighthouse of Alexandria",
+  "en:Library of Alexandria",
+  "en:Bucephalus",
+  "en:Hellenistic period"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un príncipe de Macedonia",
+    "en": "A prince of Macedon"
+   },
+   "year": -356,
+   "card": {
+    "es": "356 a. C.",
+    "en": "356 BC"
+   },
+   "camera": {
+    "center": [
+     22.5211,
+     40.7547
+    ],
+    "zoom": 6.5,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Pela",
+      "en": "Pella"
+     },
+     "place": "en:Pella",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Alejandro nació en el 356 a. C. en Pela, capital de Macedonia, al norte de Grecia. Su padre, el rey Filipo II, le puso como profesor al filósofo Aristóteles. Cuando asesinaron a Filipo, Alejandro se hizo rey con solo 20 años.",
+    "en": "Alexander was born in 356 BC in Pella, the capital of Macedonia, north of Greece. His father, King Philip II, brought Aristotle to teach him. When Philip was assassinated, Alexander assumed the throne at only twenty years of age."
+   },
+   "photo": "0_Mosaïque_de_la_chasse_au_lion_-_Musée_archéologique_de_Pella.JPG"
+  },
+  {
+   "title": {
+    "es": "Rumbo a Persia",
+    "en": "Bound for Persia"
+   },
+   "year": -334,
+   "card": {
+    "es": "334 a. C.",
+    "en": "334 BC"
+   },
+   "camera": {
+    "center": [
+     25.5,
+     40
+    ],
+    "zoom": 5.2,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       22.5211,
+       40.7547
+      ],
+      [
+       24.5,
+       40.9
+      ],
+      [
+       26.4,
+       40.2
+      ],
+      [
+       27.2811,
+       40.3167
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐎",
+     "ms": 4500
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Gránico",
+      "en": "Granicus"
+     },
+     "place": "en:Battle of the Granicus",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En el 334 a. C. cruzó el Helesponto, el paso entre Europa y Asia, con unos 48 100 soldados para invadir el enorme Imperio persa. Su primera victoria fue junto al río Gránico. Empezaban diez años de campañas.",
+    "en": "In 334 BC he crossed the Hellespont, between Europe and Asia, with approximately 48,100 soldiers to invade the Achaemenid Persian Empire. His first victory came at the Granicus. A series of campaigns which lasted for ten years began."
+   },
+   "stat": {
+    "value": 48100,
+    "unit": {
+     "es": "soldados",
+     "en": "soldiers"
+    },
+    "label": {
+     "es": "cruzaron a Asia",
+     "en": "crossed into Asia"
+    }
+   },
+   "photo": "Charles_Le_Brun,_Le_Passage_du_Granique,_1665.png"
+  },
+  {
+   "title": {
+    "es": "El nudo y el rey que huyó",
+    "en": "The knot and the king who fled"
+   },
+   "year": -333,
+   "camera": {
+    "center": [
+     32,
+     38.5
+    ],
+    "zoom": 5,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       27.2811,
+       40.3167
+      ],
+      [
+       29.5,
+       40.0
+      ],
+      [
+       31.99,
+       39.65
+      ],
+      [
+       34.5,
+       38.0
+      ],
+      [
+       36.1923,
+       36.7525
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐎",
+     "ms": 5000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Gordio",
+      "en": "Gordium"
+     },
+     "at": [
+      31.99,
+      39.65
+     ],
+     "kind": "star"
+    },
+    {
+     "label": {
+      "es": "Isos",
+      "en": "Issus"
+     },
+     "place": "en:Battle of Issus",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En Gordio había un nudo que nadie lograba deshacer: se decía que quien lo hiciera reinaría en Asia. Después, en Isos, derrotó al rey persa Darío III, que huyó dejando atrás a su familia y un tesoro fabuloso.",
+    "en": "At Gordium there was the unsolvable Gordian Knot, a feat said to await the future “king of Asia”. Then, at Issus, he defeated the Achaemenid king Darius III, who fled the battle, leaving behind his family and a fabulous treasure."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cómo «deshizo» Alejandro el nudo gordiano?",
+     "en": "How did Alexander 'undo' the Gordian Knot?"
+    },
+    "options": [
+     {
+      "es": "Con paciencia, durante días",
+      "en": "Patiently, over days"
+     },
+     {
+      "es": "Lo cortó con su espada",
+      "en": "He cut it with his sword"
+     },
+     {
+      "es": "Lo quemó",
+      "en": "He burned it"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Según la historia, dijo que no importaba cómo se deshiciera… y lo cortó con su espada.",
+     "en": "According to the story, he said it did not matter how the knot was undone, and cut it apart with his sword."
+    }
+   },
+   "photo": "Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg"
+  },
+  {
+   "title": {
+    "es": "Faraón de Egipto",
+    "en": "Pharaoh of Egypt"
+   },
+   "year": -332,
+   "card": {
+    "es": "332 a. C.",
+    "en": "332 BC"
+   },
+   "camera": {
+    "center": [
+     33,
+     32.5
+    ],
+    "zoom": 5.2,
+    "duration": 4500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       36.1923,
+       36.7525
+      ],
+      [
+       35.8,
+       35.0
+      ],
+      [
+       35.1961,
+       33.2708
+      ],
+      [
+       34.3,
+       31.3
+      ],
+      [
+       31.8,
+       31.1
+      ],
+      [
+       29.8925,
+       31.1975
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐎",
+     "ms": 5000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Tiro",
+      "en": "Tyre"
+     },
+     "place": "en:Siege of Tyre (332 BC)",
+     "kind": "battle"
+    },
+    {
+     "label": {
+      "es": "Alejandría",
+      "en": "Alexandria"
+     },
+     "place": "en:Alexandria",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En el 332 a. C. tomó la ciudad de Tiro tras un largo y difícil asedio. En Egipto lo recibieron como un libertador y fue coronado faraón. Allí fundó Alejandría, que llegaría a ser una próspera capital.",
+    "en": "In 332 BC he captured Tyre after a long and difficult siege. In Egypt he was regarded as a liberator and was crowned in the temple of Ptah at Memphis. There he founded Alexandria, which would become the prosperous capital of the Ptolemaic Kingdom."
+   },
+   "photo": "Siege_tryre.gif"
+  },
+  {
+   "title": {
+    "es": "El fin del Imperio persa",
+    "en": "The end of the Persian Empire"
+   },
+   "year": -331,
+   "card": {
+    "es": "331 a. C.",
+    "en": "331 BC"
+   },
+   "camera": {
+    "center": [
+     42,
+     33.5
+    ],
+    "zoom": 4.4,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       29.8925,
+       31.1975
+      ],
+      [
+       34.3,
+       31.3
+      ],
+      [
+       36.5,
+       34.5
+      ],
+      [
+       39.0,
+       36.3
+      ],
+      [
+       43.44,
+       36.56
+      ],
+      [
+       44.4211,
+       32.5425
+      ],
+      [
+       48.5,
+       31.5
+      ],
+      [
+       52.89,
+       29.935
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐎",
+     "ms": 6000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Gaugamela",
+      "en": "Gaugamela"
+     },
+     "place": "en:Battle of Gaugamela",
+     "kind": "battle"
+    },
+    {
+     "label": {
+      "es": "Persépolis",
+      "en": "Persepolis"
+     },
+     "place": "en:Persepolis",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En Gaugamela, en el 331 a. C., venció de nuevo a Darío, que volvió a huir. Alejandro entró en Babilonia y después en Persépolis, la capital ceremonial persa, cuyo palacio ardió. Con la muerte de Darío cayó el Imperio aqueménida.",
+    "en": "At Gaugamela, in 331 BC, he defeated Darius again, who once more fled the field. Alexander captured Babylon and then Persepolis, the Persian ceremonial capital, whose palace burned. The Achaemenid Empire is considered to have fallen with Darius."
+   },
+   "photo": "Pietro_da_Cortona_-_Battle_of_Alexander_versus_Darius_-_Google_Art_Project.jpg"
+  },
+  {
+   "title": {
+    "es": "Hasta la India",
+    "en": "All the way to India"
+   },
+   "year": -326,
+   "card": {
+    "es": "326 a. C.",
+    "en": "326 BC"
+   },
+   "camera": {
+    "center": [
+     63,
+     32
+    ],
+    "zoom": 4,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       52.89,
+       29.935
+      ],
+      [
+       58,
+       31.5
+      ],
+      [
+       65.7,
+       31.6
+      ],
+      [
+       69.2,
+       34.5
+      ],
+      [
+       73.6389,
+       32.8278
+      ],
+      [
+       75.0,
+       31.5
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐎",
+     "ms": 6000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Hidaspes",
+      "en": "Hydaspes"
+     },
+     "place": "en:Battle of the Hydaspes",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Quería llegar «al fin del mundo». En el 326 a. C. invadió la India y venció al rey Poros, que luchaba con elefantes, junto al río Hidaspes. Allí murió su famoso caballo, Bucéfalo. En el río Beas, sus soldados, agotados, se negaron a seguir.",
+    "en": "He wanted to reach the “ends of the world”. In 326 BC he invaded India and defeated King Porus, whose army had elephants, at the Hydaspes. His famous horse Bucephalus died there. At the Beas River his exhausted army mutinied, refusing to march farther east."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué hizo Alejandro con el rey Poros tras vencerlo?",
+     "en": "What did Alexander do with King Porus after defeating him?"
+    },
+    "options": [
+     {
+      "es": "Lo ejecutó",
+      "en": "Executed him"
+     },
+     {
+      "es": "Lo hizo su aliado y le dio más tierras",
+      "en": "Made him an ally and enlarged his lands"
+     },
+     {
+      "es": "Lo llevó preso a Grecia",
+      "en": "Took him prisoner to Greece"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Impresionado por su valor, lo hizo aliado y amplió su territorio.",
+     "en": "Impressed by his bravery, he made him an ally and enlarged his territory."
+    }
+   },
+   "photo": "Alexander_the_Great_(356-23_BC)_and_Porus_(oil_on_canvas).jpg"
+  },
+  {
+   "title": {
+    "es": "Un imperio de Grecia a la India",
+    "en": "An empire from Greece to India"
+   },
+   "year": -323,
+   "card": {
+    "es": "323 a. C.",
+    "en": "323 BC"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     48,
+     33
+    ],
+    "zoom": 2.9,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       75.0,
+       31.5
+      ],
+      [
+       67,
+       27
+      ],
+      [
+       58,
+       27
+      ],
+      [
+       52,
+       30
+      ],
+      [
+       44.4211,
+       32.5425
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🐎",
+     "ms": 4500,
+     "dashed": true
+    }
+   ],
+   "zones": [
+    {
+     "ids": [
+      "300",
+      "807",
+      "792",
+      "196",
+      "760",
+      "422",
+      "376",
+      "400",
+      "818",
+      "368",
+      "364",
+      "004",
+      "795",
+      "762",
+      "860",
+      "586"
+     ],
+     "color": "#a78bfa",
+     "label": {
+      "es": "Imperio de Alejandro (aprox., fronteras actuales)",
+      "en": "Alexander's empire (approx., modern borders)"
+     }
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Babilonia",
+      "en": "Babylon"
+     },
+     "place": "en:Babylon",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "De vuelta en Babilonia, Alejandro murió en el 323 a. C., con solo 32 años. Nunca perdió una batalla. Había creado uno de los mayores imperios de la historia y fundado más de veinte ciudades, casi todas llamadas Alejandría.",
+    "en": "Back in Babylon, Alexander died in 323 BC, aged 32. He was undefeated in battle. He had created one of the largest empires in history and founded more than twenty cities, many called Alexandria."
+   },
+   "stat": {
+    "value": 32,
+    "unit": {
+     "es": "años",
+     "en": "years old"
+    },
+    "label": {
+     "es": "tenía al morir",
+     "en": "at his death"
+    }
+   },
+   "photo": "Alexander_the_Great_mosaic.jpg"
+  },
+  {
+   "title": {
+    "es": "La herencia: Alejandría",
+    "en": "The legacy: Alexandria"
+   },
+   "year": -280,
+   "clear": true,
+   "camera": {
+    "center": [
+     29.886,
+     31.2148
+    ],
+    "zoom": 8,
+    "pitch": 45,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Faro de Alejandría",
+      "en": "Lighthouse of Alexandria"
+     },
+     "place": "en:Lighthouse of Alexandria",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Tras su muerte, sus generales se repartieron el imperio. En Egipto reinó Ptolomeo, y Alejandría brilló con su Biblioteca y su Faro, de al menos 100 metros, una de las Siete Maravillas. La cultura griega se extendió por Oriente: era la época helenística.",
+    "en": "After his death his generals divided the empire. Ptolemy ruled Egypt, and Alexandria shone with its Library and its Lighthouse, at least 100 metres tall, one of the Seven Wonders. Greek culture spread east: the Hellenistic period."
+   },
+   "photo": "Lighthouse_-_Thiersch.png"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Alejandro, alumno de Aristóteles, fue rey de Macedonia a los 20 años.",
+   "Derrotó al Imperio persa en Isos y Gaugamela.",
+   "Llegó hasta la India y fundó Alejandría en Egipto.",
+   "Murió a los 32 años; empezó la época helenística."
+  ],
+  "en": [
+   "Alexander, Aristotle's student, became king of Macedon at 20.",
+   "He defeated the Persian Empire at Issus and Gaugamela.",
+   "He reached India and founded Alexandria in Egypt.",
+   "He died at 32; the Hellenistic period began."
+  ]
+ }
+}
