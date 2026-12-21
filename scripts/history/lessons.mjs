@@ -98,6 +98,7 @@ async function fetchMedia() {
         found.set(m.file, cur);
       }
     }
+    console.log(`${id}: ${found.size} archivos en los artículos…`);
     const infos = await getMediaInfos([...found.keys()]);
     const items = Object.values(infos)
       .filter((x) => x.allowed && (x.type === 'video' || (x.w ?? 0) >= 500))

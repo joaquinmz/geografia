@@ -67,15 +67,17 @@ export async function getPhotoInfos(fileNames) {
  */
 export async function getMediaInfos(fileNames) {
   const out = {};
-  for (let i = 0; i < fileNames.length; i += 40) {
-    const batch = fileNames.slice(i, i + 40);
+  const videos = [];
+  for (let i = 0; i < fileNames.length; i += 25) {
+    const batch = fileNames.slice(i, i + 25);
+    // Primero solo imageinfo (rápido). Los datos de vídeo, aparte y solo para los vídeos.
     const url =
-      `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo|videoinfo` +
-      `&iiprop=url|mime|size|extmetadata&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist|ImageDescription&iiextmetadatalanguage=en` +
-      `&iiurlwidth=1280&viprop=derivatives&titles=${encodeURIComponent(batch.map((f) => `File:${f}`).join('|'))}`;
+      `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo` +
+      `&iiprop=url|mime|size|extmetadata&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist&iiextmetadatalanguage=en` +
+      `&iiurlwidth=1280&titles=${encodeURIComponent(batch.map((f) => `File:${f}`).join('|'))}`;
     let data;
     try {
-      data = await getJson(url);
+      data = await getJson(url, { retries: 1 });
     } catch (e) {
       console.log('  media: lote fallido', e.message);
       continue;
@@ -90,13 +92,6 @@ export async function getMediaInfos(fileNames) {
       const md = info.extmetadata ?? {};
       const license = stripHtml(md.LicenseShortName?.value);
       const video = /^video\//.test(info.mime ?? '') || /\.(webm|ogv)$/i.test(f);
-      let src = null;
-      if (video) {
-        const ders = (page.videoinfo?.[0]?.derivatives ?? []).filter((d) => /webm/.test(d.type ?? ''));
-        const best = ders.sort((a, b) => Math.abs((a.height ?? 0) - 480) - Math.abs((b.height ?? 0) - 480))[0];
-        src = best?.src ?? (/\.webm$/i.test(f) ? info.url : null);
-        if (!src) continue;
-      }
       out[f] = {
         file: f,
         type: video ? 'video' : 'image',
@@ -107,11 +102,25 @@ export async function getMediaInfos(fileNames) {
         licenseUrl: md.LicenseUrl?.value ?? null,
         pageUrl: info.descriptionurl,
         thumb: info.thumburl?.split('?')[0] ?? null,
-        src,
-        desc: stripHtml(md.ImageDescription?.value).slice(0, 300),
+        src: video && /\.webm$/i.test(f) ? info.url : null,
+        desc: '',
         allowed: isAllowedLicense(license),
       };
+      if (video && out[f].allowed) videos.push([f, final[f]]);
     }
   }
+  // Vídeos: la versión WebM de ~480p (más ligera que el original), de uno en uno.
+  for (const [f, title] of videos.slice(0, 30)) {
+    try {
+      const d = await getJson(`https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=videoinfo&viprop=derivatives&titles=${encodeURIComponent(title)}`, { retries: 1 });
+      const ders = (Object.values(d.query?.pages ?? {})[0]?.videoinfo?.[0]?.derivatives ?? []).filter((x) => /webm/.test(x.type ?? ''));
+      const best = ders.sort((a, b) => Math.abs((a.height ?? 0) - 480) - Math.abs((b.height ?? 0) - 480))[0];
+      if (best?.src) out[f].src = best.src;
+    } catch (e) {
+      console.log('  vídeo sin derivados', f, e.message);
+    }
+    if (!out[f].src) delete out[f];
+  }
+  for (const f of Object.keys(out)) if (out[f].type === 'video' && !out[f].src) delete out[f];
   return out;
 }
