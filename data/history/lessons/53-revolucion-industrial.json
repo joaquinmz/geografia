@@ -1,0 +1,463 @@
+{
+ "id": "53-revolucion-industrial",
+ "title": {
+  "es": "La Revolución industrial",
+  "en": "The Industrial Revolution"
+ },
+ "era": {
+  "year": [
+   1709,
+   1851
+  ]
+ },
+ "style": "slate",
+ "aliases": {
+  "Revolución industrial": "Industrial Revolution",
+  "Gran Bretaña": "Great Britain",
+  "Reino Unido": "United Kingdom",
+  "Inglaterra": "England",
+  "Europa": "Europe",
+  "Estados Unidos": "United States",
+  "Coalbrookdale": "Coalbrookdale",
+  "Abraham Darby": "Abraham Darby",
+  "Iron Bridge": "Iron Bridge",
+  "Severn": "Severn",
+  "James Hargreaves": "James Hargreaves",
+  "Spinning Jenny": "spinning jenny",
+  "Richard Arkwright": "Richard Arkwright",
+  "Cromford": "Cromford",
+  "James Watt": "James Watt",
+  "Watt": "Watt",
+  "Newcomen": "Newcomen",
+  "Glasgow": "Glasgow",
+  "Matthew Boulton": "Matthew Boulton",
+  "Mánchester": "Manchester",
+  "Liverpool": "Liverpool",
+  "Cottonópolis": "Cottonopolis",
+  "George Stephenson": "George Stephenson",
+  "Robert Stephenson": "Robert Stephenson",
+  "Rocket": "Rocket",
+  "Rainhill": "Rainhill",
+  "ludditas": "Luddites",
+  "Ned Ludd": "Ned Ludd",
+  "Leyes de Fábricas": "Factory Acts",
+  "Gran Exposición": "Great Exhibition",
+  "Palacio de Cristal": "Crystal Palace",
+  "Hyde Park": "Hyde Park",
+  "Londres": "London",
+  "Joseph Paxton": "Joseph Paxton",
+  "Escocia": "Scottish",
+  "Derbyshire": "Derbyshire"
+ },
+ "sources": [
+  "en:Industrial Revolution",
+  "es:Revolución Industrial",
+  "en:Watt steam engine",
+  "en:James Watt",
+  "en:Spinning jenny",
+  "en:Cromford Mill",
+  "en:Manchester",
+  "en:Liverpool and Manchester Railway",
+  "en:Stephenson's Rocket",
+  "en:George Stephenson",
+  "en:Ironbridge",
+  "en:Child labour",
+  "en:Luddite",
+  "en:Coalbrookdale",
+  "en:Great Exhibition",
+  "en:The Crystal Palace"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "De las manos a las máquinas",
+    "en": "From hands to machines"
+   },
+   "year": 1760,
+   "card": {
+    "es": "Hacia 1760",
+    "en": "Around 1760"
+   },
+   "camera": {
+    "center": [
+     -2.5,
+     53.5
+    ],
+    "zoom": 4.8,
+    "duration": 4500
+   },
+   "zones": [
+    {
+     "ids": [
+      "826"
+     ],
+     "color": "#a78bfa",
+     "label": {
+      "es": "Gran Bretaña",
+      "en": "Great Britain"
+     }
+    }
+   ],
+   "text": {
+    "es": "Hacia 1760, en Gran Bretaña, empezó un cambio enorme: el paso del trabajo a mano a las máquinas, con agua, carbón y vapor como energía. Hacia 1840 ya se había extendido por Europa y Estados Unidos. La población y la producción crecieron como nunca.",
+    "en": "Beginning in Great Britain around 1760, an enormous change began: going from hand production methods to machines, powered by water, coal and steam. By about 1840 it had spread to continental Europe and the United States. Output and population grew as never before."
+   },
+   "photo": "Philipp_Jakob_Loutherbourg_d._J._002.jpg"
+  },
+  {
+   "title": {
+    "es": "Hierro y carbón",
+    "en": "Iron and coal"
+   },
+   "year": 1779,
+   "card": {
+    "es": "1709-1779",
+    "en": "1709-1779"
+   },
+   "camera": {
+    "center": [
+     -2.485,
+     52.6277
+    ],
+    "zoom": 9,
+    "pitch": 45,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Iron Bridge",
+      "en": "Iron Bridge"
+     },
+     "place": "en:Ironbridge",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En 1709, en Coalbrookdale, Abraham Darby empezó a fundir hierro con coque, un carbón que abundaba más que la madera. Muy cerca, en 1779, se construyó sobre el río Severn el Iron Bridge, un puente de 30 metros todo de hierro fundido.",
+    "en": "In 1709, at Coalbrookdale, Abraham Darby made progress using coke to fuel his blast furnaces; coal was more abundant than wood. Nearby, in 1779, the Iron Bridge was built over the River Severn: a 30 m cast iron bridge."
+   },
+   "photo": "Cottages_at_Coalbrookdale_with_Holy_Trinity_Church_behind._-_geograph.org.uk_-_1239753.jpg"
+  },
+  {
+   "title": {
+    "es": "Hilar a toda máquina",
+    "en": "Spinning at full speed"
+   },
+   "year": 1771,
+   "card": {
+    "es": "1764-1771",
+    "en": "1764-1771"
+   },
+   "camera": {
+    "center": [
+     -1.556,
+     53.109
+    ],
+    "zoom": 8.5,
+    "pitch": 40,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Cromford",
+      "en": "Cromford"
+     },
+     "place": "en:Cromford Mill",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El algodón fue la primera industria. Con la spinning jenny de James Hargreaves, de 1764, un trabajador manejaba ocho o más husos a la vez. En 1771 Richard Arkwright abrió en Cromford la primera fábrica de hilar algodón movida por agua.",
+    "en": "Cotton was the first industry. With James Hargreaves's spinning jenny of 1764, a worker was able to work eight or more spools at once. In 1771 Richard Arkwright established at Cromford the world's first cotton spinning mill powered by water."
+   },
+   "ask": {
+    "q": {
+     "es": "Con las mejoras, ¿cuántos husos llegó a mover una sola spinning jenny?",
+     "en": "With improvements, how many spools could a single spinning jenny reach?"
+    },
+    "options": [
+     {
+      "es": "12",
+      "en": "12"
+     },
+     {
+      "es": "120",
+      "en": "120"
+     },
+     {
+      "es": "1200",
+      "en": "1,200"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Hasta 120 a medida que mejoró la técnica.",
+     "en": "It grew to 120 as technology advanced."
+    }
+   },
+   "photo": "Spinning_jenny.jpg"
+  },
+  {
+   "title": {
+    "es": "La máquina de vapor",
+    "en": "The steam engine"
+   },
+   "year": 1776,
+   "card": {
+    "es": "1776",
+    "en": "1776"
+   },
+   "camera": {
+    "center": [
+     -4.25,
+     55.86
+    ],
+    "zoom": 6.5,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Glasgow",
+      "en": "Glasgow"
+     },
+     "at": [
+      -4.25,
+      55.86
+     ],
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "El escocés James Watt no inventó la máquina de vapor, pero en 1776 mejoró muchísimo la de Newcomen con un condensador separado, que ahorraba gran parte del combustible. Con su socio Matthew Boulton la vendió por todas partes: fue el motor de la revolución.",
+    "en": "The Scottish engineer James Watt did not invent the steam engine, but in 1776 he greatly improved Newcomen's with a separate condenser, which avoided wasting energy. With his partner Matthew Boulton he made it highly successful: it was a driving force of the Industrial Revolution."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué lleva hoy el nombre de Watt?",
+     "en": "What is named after Watt today?"
+    },
+    "options": [
+     {
+      "es": "Una ciudad escocesa",
+      "en": "A Scottish city"
+     },
+     {
+      "es": "La unidad de potencia, el vatio",
+      "en": "The unit of power, the watt"
+     },
+     {
+      "es": "Un tipo de tren",
+      "en": "A type of train"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "El vatio, la unidad de potencia del Sistema Internacional.",
+     "en": "The watt, the SI unit of power."
+    }
+   },
+   "photo": "Maquina_vapor_Watt_ETSIIM.jpg"
+  },
+  {
+   "title": {
+    "es": "Cottonópolis",
+    "en": "Cottonopolis"
+   },
+   "year": 1820,
+   "clear": true,
+   "camera": {
+    "center": [
+     -2.2453,
+     53.4794
+    ],
+    "zoom": 8.5,
+    "pitch": 40,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Mánchester",
+      "en": "Manchester"
+     },
+     "place": "en:Manchester",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Las fábricas se llenaron de máquinas. En 1788 había en Gran Bretaña 50 000 husos; 30 años después, 7 millones. Mánchester se llenó tanto de fábricas textiles que la llamaron Cottonópolis, la ciudad del algodón.",
+    "en": "Factories filled with machines. In 1788 there were 50,000 spindles in Britain, rising to 7 million over the next 30 years. Manchester acquired the nickname Cottonopolis owing to its sprawl of textile factories."
+   },
+   "stat": {
+    "value": 7,
+    "unit": {
+     "es": "millones de husos",
+     "en": "million spindles"
+    },
+    "label": {
+     "es": "en Gran Bretaña hacia 1818",
+     "en": "in Britain around 1818"
+    }
+   },
+   "photo": "Powerloom_weaving_in_1835.jpg"
+  },
+  {
+   "title": {
+    "es": "El primer tren entre ciudades",
+    "en": "The first inter-city railway"
+   },
+   "year": 1830,
+   "card": {
+    "es": "15 de septiembre de 1830",
+    "en": "15 September 1830"
+   },
+   "camera": {
+    "center": [
+     -2.6,
+     53.44
+    ],
+    "zoom": 8.6,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -2.983,
+       53.408
+      ],
+      [
+       -2.75,
+       53.42
+      ],
+      [
+       -2.5,
+       53.45
+      ],
+      [
+       -2.2453,
+       53.4794
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🚂",
+     "ms": 5000
+    }
+   ],
+   "markers": [
+    {
+     "label": {
+      "es": "Liverpool",
+      "en": "Liverpool"
+     },
+     "at": [
+      -2.983,
+      53.408
+     ],
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "Mánchester",
+      "en": "Manchester"
+     },
+     "place": "en:Manchester",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "En 1829 la locomotora Rocket, de los Stephenson, ganó un concurso de velocidad. El 15 de septiembre de 1830 se abrió el ferrocarril de Liverpool a Mánchester, el primero entre dos ciudades y solo con locomotoras de vapor. El ancho de vía de Stephenson, 1,435 m, es hoy el de casi todo el mundo.",
+    "en": "In 1829 the Stephensons' Rocket won the Rainhill Trials. On 15 September 1830 the Liverpool and Manchester Railway opened: the first inter-city railway, relying exclusively on steam locomotives. Stephenson's gauge, 1.435 m, is used by most of the world's railways."
+   },
+   "photo": "Opening_Liverpool_and_Manchester_Railway.jpg"
+  },
+  {
+   "title": {
+    "es": "La cara oscura",
+    "en": "The dark side"
+   },
+   "year": 1833,
+   "card": {
+    "es": "1811-1833",
+    "en": "1811-1833"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     -2.0,
+     53.3
+    ],
+    "zoom": 6,
+    "duration": 4000
+   },
+   "text": {
+    "es": "Pero la vida en las fábricas era dura: sueldos bajos, malas condiciones y niños trabajando. Algunos obreros textiles, los ludditas, destruían las máquinas que les quitaban el trabajo. En 1833 llegaron las primeras Leyes de Fábricas: prohibido trabajar a los menores de nueve años.",
+    "en": "But factory life was hard, with low pay and children at work. Some textile workers, the Luddites, destroyed production machines over pay, child labour and working conditions. In 1833 the first Factory Acts were passed: children younger than nine were not allowed to work."
+   },
+   "photo": "Luddite.jpg"
+  },
+  {
+   "title": {
+    "es": "El Palacio de Cristal",
+    "en": "The Crystal Palace"
+   },
+   "year": 1851,
+   "card": {
+    "es": "1851",
+    "en": "1851"
+   },
+   "camera": {
+    "center": [
+     -0.17,
+     51.5031
+    ],
+    "zoom": 10,
+    "pitch": 45,
+    "duration": 4500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Palacio de Cristal",
+      "en": "Crystal Palace"
+     },
+     "place": "en:Great Exhibition",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "En 1851 Gran Bretaña presumió de su poder con la Gran Exposición de Londres, la primera exposición universal. Se celebró en Hyde Park, en el Palacio de Cristal, un edificio de hierro y vidrio. Más de 14 000 expositores mostraron los inventos de la nueva era.",
+    "en": "In 1851 Britain showed off with the Great Exhibition in London, the first in a series of world's fairs. It was held in Hyde Park, in the Crystal Palace, a cast iron and plate glass structure. More than 14,000 exhibitors displayed technology of the Industrial Revolution."
+   },
+   "stat": {
+    "value": 14000,
+    "unit": {
+     "es": "expositores",
+     "en": "exhibitors"
+    },
+    "label": {
+     "es": "de todo el mundo",
+     "en": "from around the world"
+    }
+   },
+   "photo": "The_Crystal_Palace_in_Hyde_Park_for_Grand_International_Exhibition_of_1851.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Empezó en Gran Bretaña hacia 1760 y pasó de las manos a las máquinas.",
+   "Carbón, hierro, algodón y la máquina de vapor de Watt fueron la clave.",
+   "En 1830 nació el primer ferrocarril entre ciudades.",
+   "Tuvo una cara oscura: trabajo infantil y condiciones duras."
+  ],
+  "en": [
+   "It began in Britain around 1760: from hands to machines.",
+   "Coal, iron, cotton and Watt's steam engine were the key.",
+   "In 1830 the first inter-city railway opened.",
+   "It had a dark side: child labour and harsh conditions."
+  ]
+ }
+}
