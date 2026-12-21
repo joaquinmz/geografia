@@ -39,6 +39,7 @@ async function fetchAll() {
   const only = process.argv[3];
   for (const id of ids('sources')) {
     if (only && id !== only) continue;
+    if (!only && existsSync(join(DIR, 'raw', `${id}.json`))) continue; // ya descargada
     const src = readJson(join(DIR, 'sources', `${id}.json`));
     const articles = {};
     const missing = [];
