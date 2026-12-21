@@ -1,0 +1,455 @@
+{
+ "id": "c01-eratostenes",
+ "title": {
+  "es": "Eratóstenes mide la Tierra",
+  "en": "Eratosthenes measures the Earth"
+ },
+ "era": {
+  "year": [
+   -331,
+   415
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Alejandría": "Alexandria",
+  "Siena": "Syene",
+  "Asuán": "Aswan",
+  "Cirene": "Cyrene",
+  "Euclides": "Euclid",
+  "Arquímedes": "Archimedes",
+  "Siracusa": "Syracuse",
+  "Aristarco": "Aristarchus",
+  "Samos": "Samos",
+  "Hiparco": "Hipparchus",
+  "Ptolomeo": "Ptolemy",
+  "Hipatia": "Hypatia",
+  "Elementos": "Elements",
+  "Almagesto": "Almagest",
+  "César": "Caesar",
+  "Nilo": "Nile",
+  "Alejandro": "Alexander"
+ },
+ "sources": [
+  "en:Eratosthenes",
+  "es:Eratóstenes",
+  "en:Library of Alexandria",
+  "es:Biblioteca de Alejandría",
+  "en:Earth's circumference"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "La ciudad del saber",
+    "en": "The city of knowledge"
+   },
+   "year": -331,
+   "card": {
+    "es": "Alejandría",
+    "en": "Alexandria"
+   },
+   "camera": {
+    "center": [
+     29.9,
+     31.2
+    ],
+    "zoom": 6.5,
+    "duration": 4000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Alejandría",
+      "en": "Alexandria"
+     },
+     "place": "en:Alexandria",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "Alejandro Magno fundó Alejandría, en Egipto, en el 331 a. C. Los reyes ptolemaicos la convirtieron en el gran centro de la ciencia de la Antigüedad: allí crearon el Museion, dedicado a las musas, y su famosa Biblioteca, una de las mayores del mundo antiguo.",
+    "en": "Alexander the Great founded Alexandria, in Egypt, in 331 BC. The Ptolemaic kings turned it into a leading hub for science: there they created the Mouseion, dedicated to the Muses, and its famous Library, one of the largest and most significant of the ancient world."
+   },
+   "photo": "Ancientlibraryalex.jpg"
+  },
+  {
+   "title": {
+    "es": "Mentes brillantes",
+    "en": "Brilliant minds"
+   },
+   "year": -300,
+   "camera": {
+    "center": [
+     24,
+     35
+    ],
+    "zoom": 4.3,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       15.29,
+       37.07
+      ],
+      [
+       22,
+       34.5
+      ],
+      [
+       29.89,
+       31.2
+      ]
+     ],
+     "color": "#38bdf8",
+     "icon": "💡",
+     "ms": 3200,
+     "dashed": true
+    },
+    {
+     "path": [
+      [
+       26.9,
+       37.75
+      ],
+      [
+       28.5,
+       34.5
+      ],
+      [
+       29.89,
+       31.2
+      ]
+     ],
+     "color": "#38bdf8",
+     "icon": "💡",
+     "delay": 800,
+     "ms": 3000,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "Por allí pasaron algunos de los mayores sabios de la historia. Euclides, el «padre de la geometría», escribió los Elementos. Arquímedes, de Siracusa, adelantó ideas del cálculo moderno. Y Aristarco de Samos propuso el primer modelo conocido con el Sol en el centro, y la Tierra girando a su alrededor.",
+    "en": "Some of history's greatest scholars passed through. Euclid, the 'father of geometry', wrote the Elements. Archimedes of Syracuse anticipated modern calculus. And Aristarchus of Samos presented the first known heliocentric model, with the Earth revolving around the Sun."
+   },
+   "photo": "Domenico-Fetti_Archimedes_1620.jpg"
+  },
+  {
+   "title": {
+    "es": "El bibliotecario",
+    "en": "The librarian"
+   },
+   "year": -245,
+   "camera": {
+    "center": [
+     26,
+     32
+    ],
+    "zoom": 5,
+    "duration": 3500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       21.86,
+       32.82
+      ],
+      [
+       25.5,
+       32.2
+      ],
+      [
+       29.89,
+       31.2
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "📜",
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "Eratóstenes nació en Cirene hacia el 276 a. C. Era matemático, geógrafo, astrónomo y poeta, y llegó a dirigir la Biblioteca de Alejandría. Fue él quien inventó la palabra «geografía». Y un día se propuso algo que parecía imposible: medir el tamaño de la Tierra entera.",
+    "en": "Eratosthenes was born in Cyrene around 276 BC. A mathematician, geographer, astronomer and poet, he became the chief librarian at the Library of Alexandria. He coined the term geography. And one day he set out to do something that seemed impossible: measure the size of the whole Earth."
+   },
+   "photo": "Portrait_of_Eratosthenes.png"
+  },
+  {
+   "title": {
+    "es": "Una pista en un pozo",
+    "en": "A clue in a well"
+   },
+   "year": -240,
+   "camera": {
+    "center": [
+     31.4,
+     27.6
+    ],
+    "zoom": 5.3,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Alejandría",
+      "en": "Alexandria"
+     },
+     "place": "en:Alexandria",
+     "kind": "city"
+    },
+    {
+     "label": {
+      "es": "Siena (Asuán)",
+      "en": "Syene (Aswan)"
+     },
+     "place": "en:Aswan",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Eratóstenes sabía que en Siena, la actual Asuán, el día del solsticio de verano a mediodía los objetos no daban sombra y el Sol iluminaba el fondo de los pozos. Ese mismo día, en Alejandría, más al norte, un palo vertical sí proyectaba sombra.",
+    "en": "Eratosthenes knew that in Syene, modern Aswan, at noon on the summer solstice rods cast no shadows and the Sun shone straight down into the wells. On the same day in Alexandria, further north, a vertical rod did cast a shadow."
+   },
+   "ask": {
+    "q": {
+     "es": "Si en un sitio no hay sombra y en otro sí, a la misma hora, ¿qué significa?",
+     "en": "If there is no shadow in one place but there is in another at the same time, what does it mean?"
+    },
+    "options": [
+     {
+      "es": "Que la Tierra es curva",
+      "en": "That the Earth is curved"
+     },
+     {
+      "es": "Que el Sol está más cerca de Siena",
+      "en": "That the Sun is closer to Syene"
+     },
+     {
+      "es": "Que Alejandría está más alta",
+      "en": "That Alexandria is higher up"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Como el Sol está tan lejos que sus rayos llegan paralelos, la diferencia de sombra solo se explica porque la superficie de la Tierra es curva.",
+     "en": "Since the Sun is so far away that its rays arrive parallel, the difference in shadow can only mean that the Earth's surface is curved."
+    }
+   },
+   "photo": "Panoramic_view_of_Aswan,_Egypt.jpg"
+  },
+  {
+   "title": {
+    "es": "La medida",
+    "en": "The measurement"
+   },
+   "year": -240,
+   "camera": {
+    "center": [
+     31.4,
+     27.6
+    ],
+    "zoom": 5.3,
+    "duration": 2000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       32.9,
+       24.09
+      ],
+      [
+       31.2,
+       26.5
+      ],
+      [
+       30.8,
+       29.2
+      ],
+      [
+       29.89,
+       31.2
+      ]
+     ],
+     "color": "#fbbf24",
+     "icon": "🚶",
+     "ms": 5000
+    }
+   ],
+   "text": {
+    "es": "En Alejandría midió el ángulo de la sombra: unos 7,2 grados, la cincuentava parte de un círculo completo. Así que la distancia entre las dos ciudades debía de ser 1/50 de la vuelta a la Tierra. Esa distancia, unos 5000 estadios, la habían medido a pie unos agrimensores profesionales.",
+    "en": "In Alexandria he measured the shadow's angle: about 7.2 degrees, which is 1/50 of a full circle. So the distance between the two cities had to be 1/50 of the way around the Earth. That distance, about 5,000 stadia, had been measured on foot by professional bematists."
+   },
+   "stat": {
+    "value": 7.2,
+    "unit": {
+     "es": "grados",
+     "en": "degrees"
+    },
+    "label": {
+     "es": "ángulo de la sombra en Alejandría",
+     "en": "angle of the shadow in Alexandria"
+    }
+   },
+   "photo": "Eratosthenes.jpg"
+  },
+  {
+   "title": {
+    "es": "La vuelta al mundo",
+    "en": "Around the world"
+   },
+   "year": -240,
+   "card": {
+    "es": "5000 × 50",
+    "en": "5,000 × 50"
+   },
+   "camera": {
+    "center": [
+     30,
+     20
+    ],
+    "zoom": 0.9,
+    "duration": 4000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       29.89,
+       31.2
+      ],
+      [
+       30,
+       60
+      ],
+      [
+       30,
+       88
+      ],
+      [
+       -150,
+       60
+      ],
+      [
+       -150,
+       0
+      ],
+      [
+       -150,
+       -60
+      ],
+      [
+       -150,
+       -88
+      ],
+      [
+       30,
+       -60
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       30,
+       29
+      ]
+     ],
+     "color": "#fbbf24",
+     "ms": 7000
+    }
+   ],
+   "text": {
+    "es": "5000 estadios por 50: unos 250 000 estadios de circunferencia, que después afinó a 252 000. Según el valor que se dé al estadio, el error es de solo unas pocas unidades por ciento. Con un palo, una sombra y mucho ingenio, había medido la Tierra hace más de 2000 años.",
+    "en": "5,000 stadia times 50: roughly 250,000 stadia around, later refined to 252,000 stadia. Depending on the length of the stadion, the error is just a few percent, between −2.4% and +0.8%. With a stick, a shadow and great ingenuity, he had measured the Earth more than 2,000 years ago."
+   },
+   "stat": {
+    "value": 252000,
+    "unit": {
+     "es": "estadios",
+     "en": "stadia"
+    },
+    "label": {
+     "es": "la circunferencia de la Tierra según Eratóstenes",
+     "en": "Earth's circumference according to Eratosthenes"
+    }
+   },
+   "photo": "Globe_Atlantic.svg"
+  },
+  {
+   "title": {
+    "es": "El fin de la Biblioteca",
+    "en": "The end of the Library"
+   },
+   "year": 415,
+   "camera": {
+    "center": [
+     29.9,
+     31.2
+    ],
+    "zoom": 6,
+    "duration": 3500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Alejandría",
+      "en": "Alexandria"
+     },
+     "place": "en:Alexandria",
+     "kind": "city"
+    }
+   ],
+   "text": {
+    "es": "La tradición siguió con Hiparco, el fundador de la trigonometría; con Ptolomeo, autor del Almagesto; y con Hipatia, gran maestra de filosofía y astronomía, muerta en el 415. Pero de las obras de Eratóstenes solo nos han llegado fragmentos.",
+    "en": "The tradition continued with Hipparchus, the founder of trigonometry; with Ptolemy, author of the Almagest; and with Hypatia, a renowned teacher of philosophy and astronomy, who died in 415 AD. But only fragments of Eratosthenes' works have survived."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cómo crees que desapareció la Biblioteca de Alejandría?",
+     "en": "How do you think the Library of Alexandria disappeared?"
+    },
+    "options": [
+     {
+      "es": "En un único gran incendio",
+      "en": "In a single great fire"
+     },
+     {
+      "es": "Fue decayendo poco a poco durante siglos",
+      "en": "It declined gradually over centuries"
+     },
+     {
+      "es": "La inundó el Nilo",
+      "en": "The Nile flooded it"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Aunque suele decirse que ardió de golpe, decayó poco a poco a lo largo de varios siglos. Julio César incendió parte de ella en el 48 a. C., pero sobrevivió o se reconstruyó.",
+     "en": "Although it is often said that it burned down at once, it declined gradually over several centuries. Julius Caesar accidentally burned part of it in 48 BC, but it survived or was rebuilt."
+    }
+   },
+   "photo": "Sanzio_01_Hypatia.jpg"
+  }
+ ],
+ "summary": {
+  "es": [
+   "Alejandría, fundada en el 331 a. C., fue el gran centro científico de la Antigüedad.",
+   "Allí trabajaron sabios como Euclides, Arquímedes o Aristarco.",
+   "Eratóstenes, director de la Biblioteca, inventó la palabra «geografía».",
+   "Con la sombra en Alejandría (7,2°) y la distancia a Siena (5000 estadios), calculó la circunferencia de la Tierra.",
+   "Obtuvo unos 252 000 estadios, con un error de pocas unidades por ciento.",
+   "La Biblioteca no ardió de golpe: decayó durante siglos."
+  ],
+  "en": [
+   "Alexandria, founded in 331 BC, was the great scientific centre of antiquity.",
+   "Scholars such as Euclid, Archimedes and Aristarchus worked there.",
+   "Eratosthenes, chief librarian, coined the word geography.",
+   "With the shadow in Alexandria (7.2°) and the distance to Syene (5,000 stadia), he calculated Earth's circumference.",
+   "He got about 252,000 stadia, within a few percent.",
+   "The Library did not burn down at once: it declined over centuries."
+  ]
+ }
+}

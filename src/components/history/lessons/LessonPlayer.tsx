@@ -512,7 +512,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
           )}
 
           {/* Texto de la escena */}
-          <div key={`${idx}-${lang}`} className="story-fade-up overflow-hidden rounded-2xl border border-white/10 bg-slate-950/88 shadow-2xl backdrop-blur-md">
+          <div key={`${idx}-${lang}`} className="story-fade-up overflow-hidden rounded-2xl border border-white/10 bg-slate-950/90 shadow-2xl backdrop-blur-md">
             <div className="max-h-[38vh] overflow-y-auto px-4 pb-2 pt-3">
               <div className="flex items-start gap-3">
                 {scene.photo && (
