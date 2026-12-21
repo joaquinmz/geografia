@@ -70,9 +70,19 @@ export function validateLesson(lesson, raw) {
       if (!t) { problems.push(`escena ${i + 1}: falta el texto ${lang}`); continue; }
       const words = t.split(/\s+/).length;
       if (words > 70) problems.push(`escena ${i + 1} ${lang}: ${words} palabras (máx. 70)`);
-      const { missingNumbers, missingNames } = checkLessonText(t, texts, lesson.aliases ?? {});
-      if (missingNumbers.length) problems.push(`escena ${i + 1} ${lang}: cifras sin fuente: ${missingNumbers.join(', ')}`);
-      if (missingNames.length) problems.push(`escena ${i + 1} ${lang}: nombres sin fuente: ${missingNames.join(', ')}`);
+      // Todo lo que se lee en la escena se comprueba: texto, rótulo, cifra, pregunta y leyenda.
+      const extra = [
+        s.card?.[lang],
+        s.stat ? `Total: ${s.stat.value} ${s.stat.unit?.[lang] ?? ''}. ${s.stat.label[lang]}` : null,
+        s.ask ? [s.ask.q[lang], ...s.ask.options.map((o) => o[lang]), s.ask.reveal[lang]].join('. ') : null,
+        ...(s.zones ?? []).map((z) => z.label?.[lang]),
+      ].filter(Boolean);
+      if (s.ask && !(s.ask.answer >= 0 && s.ask.answer < s.ask.options.length)) problems.push(`escena ${i + 1}: respuesta fuera de rango`);
+      for (const piece of [t, ...extra]) {
+        const { missingNumbers, missingNames } = checkLessonText(piece, texts, lesson.aliases ?? {});
+        if (missingNumbers.length) problems.push(`escena ${i + 1} ${lang}: cifras sin fuente: ${missingNumbers.join(', ')}`);
+        if (missingNames.length) problems.push(`escena ${i + 1} ${lang}: nombres sin fuente: ${missingNames.join(', ')}`);
+      }
     }
     for (const m of s.markers ?? []) {
       if (m.place && !place(m.place)?.coord) problems.push(`escena ${i + 1}: el lugar ${m.place} no tiene coordenadas en Wikipedia`);
@@ -122,7 +132,7 @@ function buildAll() {
     }));
     for (const k of lesson.sources ?? []) if (raw.articles[k]) usedSources.set(k, raw.articles[k]);
     const sources = [...usedSources.values()].map(({ lang, title, url, rev }) => ({ lang, title, url, rev }));
-    writeFileSync(join(OUT, `${id}.json`), JSON.stringify({ id, title: lesson.title, era: lesson.era, scenes, sources, summary: lesson.summary }));
+    writeFileSync(join(OUT, `${id}.json`), JSON.stringify({ id, title: lesson.title, era: lesson.era, style: lesson.style, scenes, sources, summary: lesson.summary }));
     ready.push(id);
     console.log(`✓ ${id}: ${scenes.length} escenas`);
   }

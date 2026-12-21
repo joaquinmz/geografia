@@ -10,10 +10,12 @@ import { PointSheet } from './PointSheet';
 import { StoryPlayer } from './StoryPlayer';
 import { WhereGame } from './WhereGame';
 import { saveProgress } from './quiz';
-import { Gamepad2, GraduationCap } from 'lucide-react';
+import { Gamepad2, GraduationCap, Hourglass } from 'lucide-react';
+import { PhotoPins } from './PhotoPins';
+import { TimeTravel, eventWindow } from './TimeTravel';
 import { LessonsMenu } from './lessons/LessonsMenu';
 import { LessonPlayer } from './lessons/LessonPlayer';
-import { CURRICULUM } from './lessons/curriculum';
+import { lessonPlace } from './lessons/curriculum';
 import { loadDone, loadLesson, loadReady, markDone } from './lessons/data';
 import type { Lesson } from './lessons/types';
 import { useLang } from '../../lib/i18n';
@@ -40,6 +42,20 @@ const categoryFilter = (active: string[]): maplibregl.ExpressionSpecification =>
   ['literal', active],
 ];
 
+// Lo que dura (monumentos, obras) se ve desde que existe; los hechos, solo en su época.
+const LASTING = ['monumentos', 'ingenieria'];
+const timeFilter = (year: number | null): maplibregl.ExpressionSpecification =>
+  year == null
+    ? ['literal', true]
+    : [
+        'all',
+        ['has', 'y0'],
+        ['<=', ['get', 'y0'], year],
+        ['any', ['in', ['get', 'c'], ['literal', LASTING]], ['>=', ['get', 'y0'], year - eventWindow(year)]],
+      ];
+const inTime = (p: HistoryPoint, year: number | null) =>
+  year == null || (p.y0 != null && p.y0 <= year && (LASTING.includes(p.c) || p.y0 >= year - eventWindow(year)));
+
 /** Mapa de la sección Historia: mismo globo que Geografía, con puntos por capas y satélite al máximo zoom. */
 const HistoryMap: React.FC = () => {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -57,12 +73,12 @@ const HistoryMap: React.FC = () => {
   const [game, setGame] = useState(false);
   const [zoom, setZoom] = useState(1.6);
   const lang = useLang();
+  const [timeYear, setTimeYear] = useState<number | null>(null);
   // Clases: temario abierto, clase en curso, clases disponibles y terminadas.
   const [menu, setMenu] = useState(false);
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [ready, setReady] = useState<string[]>([]);
   const [done, setDone] = useState<string[]>(loadDone);
-  const allLessons = useMemo(() => CURRICULUM.flatMap((u) => u.lessons), []);
   const openLesson = useCallback(async (id: string) => {
     const l = await loadLesson(id);
     if (!l) return;
@@ -109,6 +125,16 @@ const HistoryMap: React.FC = () => {
       style: {
         version: 8,
         projection: { type: 'globe' },
+        // Halo de atmósfera alrededor del globo (se apaga al acercarse).
+        sky: {
+          'sky-color': '#0b1d3a',
+          'horizon-color': '#7dd3fc',
+          'fog-color': '#0b4b83',
+          'sky-horizon-blend': 0.6,
+          'horizon-fog-blend': 0.6,
+          'fog-ground-blend': 0.9,
+          'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 5, 1, 8, 0],
+        },
         sources: {
           graticule: { type: 'geojson', data: graticule },
           countries: { type: 'geojson', data: countries, tolerance: 0.1, buffer: 128, maxzoom: 12 },
@@ -206,7 +232,7 @@ const HistoryMap: React.FC = () => {
       features: points.map((p) => ({
         type: 'Feature',
         geometry: { type: 'Point', coordinates: [p.lon, p.lat] },
-        properties: { id: p.id, c: p.c, r: p.r, icon: iconKey(p.c, p.t) },
+        properties: { id: p.id, c: p.c, r: p.r, icon: iconKey(p.c, p.t), ...(p.y0 != null ? { y0: p.y0 } : {}) },
       })),
     });
   }, [points, mapReady]);
@@ -217,9 +243,11 @@ const HistoryMap: React.FC = () => {
     const map = mapRef.current;
     if (!map || !mapReady) return;
     [1, 2, 3, 4].forEach((r) =>
-      map.setFilter(`history-points-r${r}`, ['all', ['==', ['get', 'r'], r], categoryFilter(active)]),
+      map.setFilter(`history-points-r${r}`, ['all', ['==', ['get', 'r'], r], categoryFilter(active), timeFilter(timeYear)]),
     );
-  }, [active, mapReady]);
+  }, [active, mapReady, timeYear]);
+  const pinVisible = useCallback((p: HistoryPoint) => active.includes(p.c) && inTime(p, timeYear), [active, timeYear]);
+  const timeShown = useMemo(() => (timeYear == null ? 0 : points.filter((p) => active.includes(p.c) && inTime(p, timeYear)).length), [points, active, timeYear]);
 
   // Durante el juego se ocultan los puntos (si no, se vería la respuesta).
   useEffect(() => {
@@ -276,23 +304,35 @@ const HistoryMap: React.FC = () => {
       {!game && !story && !lesson && !menu && (
         <div className="absolute left-3 z-20 flex flex-col items-start gap-2" style={{ top: 'calc(env(safe-area-inset-top, 0px) + 52px)' }}>
           <button
-            onClick={() => { setSelected(null); setPanelOpen(false); setMenu(true); }}
+            onClick={() => { setSelected(null); setPanelOpen(false); setTimeYear(null); setMenu(true); }}
             className="flex items-center gap-1.5 rounded-full border border-amber-300/40 bg-amber-400 px-3 py-2 text-xs font-black text-slate-950 shadow-lg"
           >
             <GraduationCap size={15} /> {lang === 'es' ? 'Clases' : 'Lessons'}
           </button>
           <button
-            onClick={() => { setSelected(null); setPanelOpen(false); setGame(true); }}
+            onClick={() => { setSelected(null); setPanelOpen(false); setTimeYear(null); setGame(true); }}
             className="flex items-center gap-1.5 rounded-full border border-white/15 bg-slate-950/80 px-3 py-2 text-xs font-bold text-slate-100 shadow-lg backdrop-blur-md"
           >
             <Gamepad2 size={14} /> {lang === 'es' ? 'Jugar' : 'Play'}
           </button>
+          <button
+            onClick={() => { setSelected(null); setPanelOpen(false); setTimeYear((y) => (y == null ? -500 : null)); }}
+            aria-pressed={timeYear != null}
+            className={`flex items-center gap-1.5 rounded-full border px-3 py-2 text-xs font-bold shadow-lg backdrop-blur-md ${timeYear != null ? 'border-amber-300 bg-amber-400/20 text-amber-200' : 'border-white/15 bg-slate-950/80 text-slate-100'}`}
+          >
+            <Hourglass size={14} /> {lang === 'es' ? 'Época' : 'Era'}
+          </button>
         </div>
+      )}
+      {timeYear != null && !game && !story && !lesson && !menu && !selected && (
+        <TimeTravel year={timeYear} onChange={setTimeYear} onClose={() => setTimeYear(null)} shown={timeShown} />
+      )}
+      {mapReady && mapRef.current && !game && !story && !lesson && !menu && (
+        <PhotoPins map={mapRef.current} points={points} visible={pinVisible} onSelect={setSelected} />
       )}
       {menu && <LessonsMenu ready={ready} done={done} onOpen={openLesson} onClose={() => setMenu(false)} />}
       {lesson && mapRef.current && (() => {
-        const i = allLessons.findIndex((l) => l.id === lesson.id);
-        const nxt = allLessons[i + 1];
+        const nxt = lessonPlace(lesson.id)?.next;
         return (
           <LessonPlayer
             key={lesson.id}

@@ -5,6 +5,7 @@ import { setLang, tr, useLang, type Lang, type Text } from '../../../lib/i18n';
 import { agoLabel, fmtNum, sentences, yearLabel } from './format';
 import { arrowHeadImage, cumulative, easeInOut, partial, smoothPath } from './arrows';
 import type { Lesson, LessonScene, LngLat } from './types';
+import { lessonPlace } from './curriculum';
 
 // Reproductor de una clase: el mapa es la pizarra. En cada escena la cámara vuela, se iluminan
 // países, crecen flechas de movimiento, aparecen lugares y una línea del tiempo viaja a la fecha,
@@ -20,6 +21,7 @@ const UI: Record<string, Text> = {
   pause: { es: 'Pausa', en: 'Pause' },
   play: { es: 'Seguir', en: 'Play' },
   approx: { es: 'Rutas aproximadas', en: 'Approximate routes' },
+  borders: { es: 'Fronteras actuales', en: 'Present-day borders' },
   done: { es: 'Clase terminada', en: 'Lesson complete' },
   keys: { es: 'Lo esencial', en: 'Key points' },
   sources: { es: 'Fuentes (Wikipedia)', en: 'Sources (Wikipedia)' },
@@ -27,7 +29,18 @@ const UI: Record<string, Text> = {
   nextLesson: { es: 'Siguiente clase', en: 'Next lesson' },
   menu: { es: 'Temario', en: 'Course' },
   photo: { es: 'Foto', en: 'Photo' },
+  think: { es: '¿Tú qué crees?', en: 'What do you think?' },
+  right: { es: '¡Exacto!', en: 'Exactly!' },
+  wrong: { es: 'No exactamente…', en: 'Not quite…' },
+  lesson: { es: 'clase', en: 'lesson' },
 };
+
+// Colores del mapa según el estilo de la clase.
+const STYLES = {
+  slate: { ocean: '#0b3a66', land: '#2b3f57', border: '#0a1626', grid: 'rgba(186, 230, 253, 0.10)' },
+  parchment: { ocean: '#8fb3bd', land: '#e7d3a4', border: '#8a6a3c', grid: 'rgba(120, 85, 40, 0.18)' },
+  night: { ocean: '#020617', land: '#1e293b', border: '#475569', grid: 'rgba(148, 163, 184, 0.08)' },
+} as const;
 
 function pickVoice(lang: Lang) {
   const voices = window.speechSynthesis.getVoices();
@@ -64,6 +77,30 @@ function useTween(target: number | undefined, log: boolean, ms = 1600) {
   return v;
 }
 
+/** Cifra grande que cuenta desde cero. */
+const Stat: React.FC<{ value: number; unit: string; label: string; lang: Lang }> = ({ value, unit, label, lang }) => {
+  const [v, setV] = useState(0);
+  useEffect(() => {
+    const t0 = performance.now() + 700;
+    let raf = 0;
+    const step = (t: number) => {
+      const k = Math.max(0, Math.min(1, (t - t0) / 1800));
+      setV(value * (1 - (1 - k) ** 3));
+      if (k < 1) raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(raf);
+  }, [value]);
+  const shown = Number.isInteger(value) ? fmtNum(v, lang) : v.toFixed(1).replace('.', lang === 'es' ? ',' : '.');
+  return (
+    <div className="mt-2 flex items-baseline gap-2 rounded-xl bg-white/5 px-3 py-1.5">
+      <span className="text-2xl font-black tabular-nums text-amber-300">{shown}</span>
+      {unit && <span className="text-sm font-bold text-amber-200">{unit}</span>}
+      <span className="ml-1 text-xs leading-tight text-slate-300">{label}</span>
+    </div>
+  );
+};
+
 interface Props {
   map: maplibregl.Map;
   lesson: Lesson;
@@ -83,7 +120,13 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
   const speakingRef = useRef(false);
   const scene = lesson.scenes[idx];
   const total = lesson.scenes.length;
-  const ms = sceneMs(scene, lang);
+  const [picked, setPicked] = useState<number | null>(null);
+  const baseMs = sceneMs(scene, lang);
+  const revealMs = scene.ask ? Math.max(5000, tr(scene.ask.reveal, lang).split(/\s+/).length * 420 + 1500) : 0;
+  const ms = baseMs + (picked != null ? revealMs : 0);
+  // Con pregunta, la escena espera a que elijas.
+  const holding = !!scene.ask && picked == null;
+  const place = useMemo(() => lessonPlace(lesson.id), [lesson.id]);
 
   // ---------- Capas del mapa (se crean al abrir la clase y se borran al cerrarla) ----------
   useEffect(() => {
@@ -115,7 +158,16 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       type: 'line',
       source: 'lesson-arrows',
       layout: { 'line-cap': 'round', 'line-join': 'round' },
+      filter: ['!=', ['get', 'dashed'], true],
       paint: { 'line-color': ['get', 'color'], 'line-width': 3.5, 'line-opacity': ['get', 'o'] },
+    });
+    map.addLayer({
+      id: 'lesson-arrows-dash',
+      type: 'line',
+      source: 'lesson-arrows',
+      layout: { 'line-cap': 'butt', 'line-join': 'round' },
+      filter: ['==', ['get', 'dashed'], true],
+      paint: { 'line-color': ['get', 'color'], 'line-width': 3, 'line-opacity': ['get', 'o'], 'line-dasharray': [2, 1.5] },
     });
     map.addLayer({
       id: 'lesson-heads',
@@ -132,18 +184,41 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       paint: { 'icon-color': ['get', 'color'], 'icon-opacity': ['get', 'o'] },
     });
     for (const l of POINT_LAYERS) if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', 'none');
-    // Mapa apagado (como una pizarra) para que resalten las zonas y las flechas.
-    const fill = map.getPaintProperty('countries-fill', 'fill-color');
-    map.setPaintProperty('countries-fill', 'fill-color', '#2b3f57');
+    // Mapa apagado (pizarra, pergamino o noche) para que resalten las zonas y las flechas.
+    const st = STYLES[lesson.style ?? 'slate'];
+    const saved = {
+      fill: map.getPaintProperty('countries-fill', 'fill-color'),
+      ocean: map.getPaintProperty('ocean', 'background-color'),
+      border: map.getPaintProperty('countries-border', 'line-color'),
+      grid: map.getPaintProperty('graticule', 'line-color'),
+    };
+    map.setPaintProperty('countries-fill', 'fill-color', st.land);
+    map.setPaintProperty('ocean', 'background-color', st.ocean);
+    map.setPaintProperty('countries-border', 'line-color', st.border);
+    map.setPaintProperty('graticule', 'line-color', st.grid);
+    map.addLayer(
+      {
+        id: 'lesson-zones',
+        type: 'fill',
+        source: 'countries',
+        filter: ['in', ['get', 'countryId'], ['literal', []]],
+        paint: { 'fill-color': '#f59e0b', 'fill-opacity': 0.8 },
+      },
+      before,
+    );
     return () => {
-      map.setPaintProperty('countries-fill', 'fill-color', fill ?? ['get', 'atlasColor']);
+      map.setPaintProperty('countries-fill', 'fill-color', saved.fill ?? ['get', 'atlasColor']);
+      map.setPaintProperty('ocean', 'background-color', saved.ocean ?? '#0b4b83');
+      map.setPaintProperty('countries-border', 'line-color', saved.border ?? '#07223e');
+      map.setPaintProperty('graticule', 'line-color', saved.grid ?? 'rgba(186, 230, 253, 0.13)');
+      if (map.getLayer('lesson-zones')) map.removeLayer('lesson-zones');
       document.body.classList.remove('lesson-open');
       window.speechSynthesis?.cancel();
-      for (const l of ['lesson-heads', 'lesson-arrows-line', 'lesson-arrows-glow', 'lesson-highlight']) if (map.getLayer(l)) map.removeLayer(l);
+      for (const l of ['lesson-heads', 'lesson-arrows-dash', 'lesson-arrows-line', 'lesson-arrows-glow', 'lesson-highlight']) if (map.getLayer(l)) map.removeLayer(l);
       for (const s of ['lesson-arrows', 'lesson-heads']) if (map.getSource(s)) map.removeSource(s);
       for (const l of POINT_LAYERS) if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', 'visible');
     };
-  }, [map]);
+  }, [map, lesson.style]);
 
   // Curvas suavizadas de todas las flechas (se calculan una vez).
   const curves = useMemo(
@@ -151,7 +226,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       lesson.scenes.map((s) =>
         (s.arrows ?? []).map((a) => {
           const line = smoothPath(a.path);
-          return { line, acc: cumulative(line), color: a.color ?? '#fbbf24', delay: a.delay ?? 0 };
+          return { line, acc: cumulative(line), color: a.color ?? '#fbbf24', delay: a.delay ?? 0, icon: a.icon, dashed: !!a.dashed, ms: a.ms ?? ARROW_MS };
         }),
       ),
     [lesson],
@@ -161,34 +236,48 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
   useEffect(() => {
     if (ended) return;
     const s = lesson.scenes[idx];
-    const bottom = Math.min((cardRef.current?.offsetHeight ?? 260) + 40, window.innerHeight * 0.55);
+    // Hueco fijo para el panel de abajo (crece al aparecer las frases).
+    const bottom = Math.round(window.innerHeight * 0.42);
     map.flyTo({
       center: s.camera.center,
       zoom: s.camera.zoom,
       bearing: s.camera.bearing ?? 0,
       pitch: s.camera.pitch ?? 0,
       duration: s.camera.duration ?? 3200,
-      padding: { top: 80, bottom, left: 10, right: 10 },
+      padding: { top: 140, bottom, left: 20, right: 20 },
       essential: true,
     });
     map.setFilter('lesson-highlight', ['in', ['get', 'countryId'], ['literal', s.highlight ?? []]]);
+    const zoneIds = (s.zones ?? []).flatMap((z) => z.ids);
+    map.setFilter('lesson-zones', ['in', ['get', 'countryId'], ['literal', zoneIds]]);
+    if (zoneIds.length) {
+      const match: unknown[] = ['match', ['get', 'countryId']];
+      const seen = new Set<string>();
+      for (const z of s.zones!) {
+        const ids = z.ids.filter((id) => !seen.has(id));
+        ids.forEach((id) => seen.add(id));
+        if (ids.length) match.push(ids, z.color);
+      }
+      match.push('#f59e0b');
+      map.setPaintProperty('lesson-zones', 'fill-color', match as maplibregl.ExpressionSpecification);
+    }
 
     // Flechas de escenas anteriores (desde el último «clear»): quietas y más tenues.
     let first = idx;
     while (first > 0 && !lesson.scenes[first].clear) first--;
     const old = curves.slice(first, idx).flat();
     const cur = curves[idx];
-    const feature = (coords: LngLat[], color: string, o: number): GeoJSON.Feature => ({
+    const feature = (coords: LngLat[], color: string, o: number, dashed = false): GeoJSON.Feature => ({
       type: 'Feature',
       geometry: { type: 'LineString', coordinates: coords },
-      properties: { color, o },
+      properties: { color, o, dashed },
     });
     const head = (at: LngLat, rot: number, color: string, o: number): GeoJSON.Feature => ({
       type: 'Feature',
       geometry: { type: 'Point', coordinates: at },
       properties: { rot, color, o },
     });
-    const oldLines = old.map((c) => feature(c.line, c.color, 0.4));
+    const oldLines = old.map((c) => feature(c.line, c.color, 0.4, c.dashed));
     const oldHeads = old.map((c) => {
       const p = partial(c.line, c.acc, 1);
       return head(p.tip, p.bearing, c.color, 0.4);
@@ -199,18 +288,31 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     // Las flechas empiezan cuando la cámara casi ha llegado.
     const t0 = performance.now() + (reduced ? 0 : Math.min(1800, (s.camera.duration ?? 3200) * 0.55));
     let raf = 0;
+    // Emoji que viajan en la punta de las flechas (barcos, ejércitos…).
+    const riders = cur.map((c) => {
+      if (!c.icon) return null;
+      const el = document.createElement('div');
+      el.className = 'lesson-rider';
+      el.textContent = c.icon;
+      el.style.opacity = '0';
+      return new maplibregl.Marker({ element: el }).setLngLat(c.line[0]).addTo(map);
+    });
     const frame = (t: number) => {
       let running = false;
       const lines = [...oldLines];
       const tips = [...oldHeads];
-      for (const c of cur) {
-        const k = reduced ? 1 : (t - t0 - c.delay) / ARROW_MS;
+      cur.forEach((c, i) => {
+        const k = reduced ? 1 : (t - t0 - c.delay) / c.ms;
         if (k < 1) running = true;
-        if (k <= 0) continue;
+        if (k <= 0) return;
         const p = partial(c.line, c.acc, easeInOut(Math.min(1, k)));
-        if (p.coords.length > 1) lines.push(feature(p.coords, c.color, 1));
-        tips.push(head(p.tip, p.bearing, c.color, 1));
-      }
+        if (p.coords.length > 1) lines.push(feature(p.coords, c.color, 1, c.dashed));
+        const rider = riders[i];
+        if (rider) {
+          rider.setLngLat(p.tip);
+          rider.getElement().style.opacity = '1';
+        } else tips.push(head(p.tip, p.bearing, c.color, 1));
+      });
       arrows.setData({ type: 'FeatureCollection', features: lines });
       heads.setData({ type: 'FeatureCollection', features: tips });
       if (running) raf = requestAnimationFrame(frame);
@@ -221,11 +323,14 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     const markers: maplibregl.Marker[] = [];
     const timer = window.setTimeout(() => {
       (s.markers ?? []).forEach((m, i) => {
+        // MapLibre mueve el contenedor con transform: la animación va en el hijo.
         const el = document.createElement('div');
-        el.className = 'lesson-marker';
-        el.style.animationDelay = `${i * 250}ms`;
-        el.innerHTML = '<span class="lesson-marker-dot"></span><span class="lesson-marker-label"></span>';
-        (el.lastChild as HTMLElement).textContent = tr(m.label);
+        const inner = document.createElement('div');
+        inner.className = `lesson-marker${m.kind ? ` lesson-marker-${m.kind}` : ''}`;
+        inner.style.animationDelay = `${i * 250}ms`;
+        inner.innerHTML = `<span class="lesson-marker-dot">${m.kind === 'battle' ? '⚔️' : m.kind === 'star' ? '★' : ''}</span><span class="lesson-marker-label"></span>`;
+        (inner.lastChild as HTMLElement).textContent = tr(m.label);
+        el.append(inner);
         markers.push(new maplibregl.Marker({ element: el, anchor: 'left', offset: [-7, 0] }).setLngLat(m.at).addTo(map));
       });
     }, reduced ? 0 : Math.min(2200, s.camera.duration ?? 3200));
@@ -233,6 +338,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
       cancelAnimationFrame(raf);
       clearTimeout(timer);
       markers.forEach((m) => m.remove());
+      riders.forEach((r) => r?.remove());
     };
   }, [idx, ended, lesson, curves, map]);
 
@@ -251,7 +357,8 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     synth.cancel();
     speakingRef.current = false;
     if (!sound || !playing || ended) return;
-    const u = new SpeechSynthesisUtterance(tr(scene.text, lang));
+    const said = picked != null && scene.ask ? tr(scene.ask.reveal, lang) : `${tr(scene.text, lang)}${scene.ask ? ` ${tr(scene.ask.q, lang)}` : ''}`;
+    const u = new SpeechSynthesisUtterance(said);
     u.lang = lang === 'es' ? 'es-ES' : 'en-GB';
     const v = pickVoice(lang);
     if (v) u.voice = v;
@@ -261,15 +368,18 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     const t = window.setTimeout(() => {
       speakingRef.current = true;
       synth.speak(u);
-    }, 600);
+    }, picked != null ? 100 : scene.card ? 1800 : 600);
     return () => {
       clearTimeout(t);
       synth.cancel();
     };
-  }, [scene, lang, sound, playing, ended]);
+  }, [scene, lang, sound, playing, ended, picked]);
 
   // ---------- Reloj de la escena ----------
-  useEffect(() => setElapsed(0), [idx]);
+  useEffect(() => {
+    setElapsed(0);
+    setPicked(null);
+  }, [idx]);
   useEffect(() => {
     if (ended) return;
     let raf = 0;
@@ -281,6 +391,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
         setElapsed((e) => {
           const n = e + dt;
           // Con voz, se espera a que termine de hablar antes de pasar.
+          if (holding) return Math.min(n, ms);
           if (n >= ms && !(sound && speakingRef.current)) {
             if (idx + 1 < total) setIdx(idx + 1);
             else {
@@ -296,7 +407,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [playing, ms, idx, total, sound, ended, onDone]);
+  }, [playing, ms, idx, total, sound, ended, onDone, holding]);
 
   const go = useCallback(
     (d: number) => {
@@ -336,6 +447,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
 
   return (
     <div className="pointer-events-none absolute inset-0 z-40 flex flex-col">
+      <div className="lesson-vignette pointer-events-none absolute inset-0 -z-10" />
       {/* Cabecera: progreso por escenas, título y botones */}
       <div className="pointer-events-auto bg-gradient-to-b from-slate-950/90 to-transparent px-3 pb-6" style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 8px)' }}>
         <div className="flex gap-1">
@@ -347,7 +459,7 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
         </div>
         <div className="mt-2 flex items-center gap-2">
           <div className="min-w-0 flex-1">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-amber-300">{lang === 'es' ? 'Clase' : 'Lesson'} {Number(lesson.id.slice(0, 2))}</p>
+            <p className="text-[10px] font-bold uppercase tracking-widest text-amber-300">{place ? `${tr(place.course.title, lang)} · ${tr(UI.lesson, lang)} ${place.number}` : ''}</p>
             <h2 className="truncate text-base font-black text-white">{tr(lesson.title, lang)}</h2>
           </div>
           <button
@@ -366,69 +478,115 @@ export const LessonPlayer: React.FC<Props> = ({ map, lesson, onClose, onDone, ne
         </div>
       </div>
 
+      {/* Leyenda de las zonas de color */}
+      {!ended && scene.zones?.some((z) => z.label) && (
+        <div key={`zones-${idx}`} className="story-fade-up flex flex-wrap gap-1.5 px-3">
+          {scene.zones.filter((z) => z.label).map((z, i) => (
+            <span key={i} className="flex items-center gap-1.5 rounded-full border border-white/10 bg-slate-950/80 px-2.5 py-1 text-[11px] font-bold text-white backdrop-blur-md">
+              <span className="h-2.5 w-2.5 rounded-full" style={{ background: z.color }} />
+              {tr(z.label, lang)}
+            </span>
+          ))}
+        </div>
+      )}
+
       <div className="flex-1" />
 
+      {/* Rótulo de cine al empezar la escena */}
       {!ended && (
-        <div ref={cardRef} className="pointer-events-auto mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 10px)' }}>
-          {/* Línea del tiempo */}
+        <div ref={cardRef} className="pointer-events-auto mx-auto w-full max-w-xl px-3" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 8px)' }}>
+          {/* Línea del tiempo, en una sola fila */}
           {target != null && shown != null && (
-            <div className="mb-2 rounded-2xl border border-white/10 bg-slate-950/75 px-3 pb-2 pt-1.5 backdrop-blur-md">
-              <div className="flex items-baseline justify-between">
-                <span className="text-lg font-black tabular-nums text-amber-300">{dateText(roundShown(shown))}</span>
-                {scene.arrows?.length ? <span className="text-[10px] text-slate-400">{tr(UI.approx, lang)}</span> : null}
-              </div>
-              <div className="relative mt-1 h-1.5 rounded-full bg-white/15">
+            <div className="mb-1.5 flex items-center gap-3 rounded-2xl border border-white/10 bg-slate-950/80 px-3 py-1.5 backdrop-blur-md">
+              <span className="shrink-0 text-base font-black tabular-nums text-amber-300">{dateText(useAgo ? roundShown(shown) : Math.round(shown))}</span>
+              <div className="relative h-1.5 flex-1 rounded-full bg-white/15">
                 <div className="absolute inset-y-0 left-0 rounded-full bg-gradient-to-r from-amber-600 to-amber-300" style={{ width: `${pos(shown) * 100}%` }} />
                 {lesson.scenes.map((s, i) => {
                   const d = dateOf(s);
                   return d == null ? null : (
-                    <span key={i} className={`absolute top-1/2 h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-slate-950 ${i <= idx ? 'bg-amber-300' : 'bg-slate-500'}`} style={{ left: `${pos(d) * 100}%` }} />
+                    <span key={i} className={`absolute top-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-slate-950 ${i <= idx ? 'bg-amber-300' : 'bg-slate-500'}`} style={{ left: `${pos(d) * 100}%` }} />
                   );
                 })}
-              </div>
-              <div className="mt-1 flex justify-between text-[9px] text-slate-500">
-                <span>{dateText(useAgo ? eMax : eMin)}</span>
-                <span>{dateText(useAgo ? eMin : eMax)}</span>
               </div>
             </div>
           )}
 
           {/* Texto de la escena */}
-          <div key={`${idx}-${lang}`} className="story-fade-up overflow-hidden rounded-2xl border border-white/10 bg-slate-950/85 shadow-2xl backdrop-blur-md">
-            {scene.photo && (
-              <figure className="relative h-28 overflow-hidden bg-slate-900">
-                <img src={scene.photo.thumb} alt="" className="story-kenburns-0 h-full w-full object-cover" />
-                <figcaption className="absolute bottom-0 right-0 max-w-full truncate bg-black/60 px-1.5 text-[9px] text-slate-300">
-                  <a href={scene.photo.pageUrl} target="_blank" rel="noreferrer">{tr(UI.photo, lang)}: {scene.photo.author} · {scene.photo.license}</a>
-                </figcaption>
-              </figure>
-            )}
-            <div className="px-4 pb-3 pt-3">
-              {scene.title && <p className="mb-1 text-[11px] font-bold uppercase tracking-wider text-amber-300">{tr(scene.title, lang)}</p>}
-              <p className="text-[15px] leading-relaxed text-slate-100">
-                {parts.map((p, i) => (
-                  <span key={i} className={`transition-opacity duration-700 ${i < visible ? 'opacity-100' : 'opacity-0'}`}>{p} </span>
-                ))}
-              </p>
-              <div className="mt-3 flex items-center justify-between">
-                <button onClick={() => go(-1)} disabled={idx === 0} className="rounded-full p-2 text-slate-300 disabled:opacity-30" aria-label={tr(UI.prev, lang)}>
-                  <ChevronLeft size={22} />
-                </button>
-                <span className="text-[11px] tabular-nums text-slate-500">{idx + 1} / {total}</span>
-                <button onClick={() => setPlaying((p) => !p)} className="rounded-full bg-amber-400 p-2.5 text-slate-950" aria-label={tr(playing ? UI.pause : UI.play, lang)}>
-                  {playing ? <Pause size={18} /> : <Play size={18} />}
-                </button>
-                <span className="w-10" />
-                <button
-                  onClick={() => (idx + 1 < total ? go(1) : (setEnded(true), onDone?.()))}
-                  className="rounded-full p-2 text-slate-300"
-                  aria-label={tr(UI.next, lang)}
-                >
-                  <ChevronRight size={22} />
-                </button>
+          <div key={`${idx}-${lang}`} className="story-fade-up overflow-hidden rounded-2xl border border-white/10 bg-slate-950/90 shadow-2xl backdrop-blur-md">
+            <div className="max-h-[38vh] overflow-y-auto px-4 pb-2 pt-3">
+              <div className="flex items-start gap-3">
+                {scene.photo && (
+                  <a href={scene.photo.pageUrl} target="_blank" rel="noreferrer" className="relative h-14 w-14 shrink-0 overflow-hidden rounded-xl bg-slate-800 ring-1 ring-white/15">
+                    <img src={scene.photo.thumb} alt="" className="story-kenburns-0 h-full w-full object-cover" onError={(e) => ((e.target as HTMLImageElement).style.display = 'none')} />
+                  </a>
+                )}
+                <div className="min-w-0 flex-1">
+                  {scene.title && <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">{tr(scene.title, lang)}</p>}
+                  <p className="text-[15px] leading-relaxed text-slate-100">
+                    {parts.slice(0, visible).map((p, i) => (
+                      <span key={i} className="lesson-sentence">{p} </span>
+                    ))}
+                  </p>
+                </div>
               </div>
+              {scene.stat && <Stat value={scene.stat.value} unit={tr(scene.stat.unit, lang)} label={tr(scene.stat.label, lang)} lang={lang} />}
+              {scene.ask && (visible >= parts.length || picked != null) && (
+                <div className="story-fade-up mt-2.5 rounded-xl border border-amber-300/30 bg-amber-400/10 p-2.5">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-amber-300">{tr(UI.think, lang)}</p>
+                  <p className="mt-0.5 text-sm font-semibold text-white">{tr(scene.ask.q, lang)}</p>
+                  <div className="mt-2 grid gap-1.5">
+                    {scene.ask.options.map((o, k) => {
+                      const st = picked == null ? '' : k === scene.ask!.answer ? 'ok' : k === picked ? 'bad' : 'dim';
+                      return (
+                        <button
+                          key={k}
+                          disabled={picked != null}
+                          onClick={() => setPicked(k)}
+                          className={`rounded-lg border px-3 py-1.5 text-left text-[13px] transition-colors ${
+                            st === 'ok' ? 'border-emerald-400 bg-emerald-500/25 text-white' : st === 'bad' ? 'border-rose-400 bg-rose-500/20 text-white' : st === 'dim' ? 'border-white/5 text-slate-500' : 'border-white/15 bg-slate-900/70 text-slate-100 active:bg-white/10'
+                          }`}
+                        >
+                          {tr(o, lang)}
+                        </button>
+                      );
+                    })}
+                  </div>
+                  {picked != null && (
+                    <p className="story-fade-up mt-2 text-sm leading-relaxed text-slate-100">
+                      <b className={picked === scene.ask.answer ? 'text-emerald-300' : 'text-rose-300'}>{tr(picked === scene.ask.answer ? UI.right : UI.wrong, lang)}</b> {tr(scene.ask.reveal, lang)}
+                    </p>
+                  )}
+                </div>
+              )}
+              <p className="mt-2 truncate text-[9px] text-slate-500">
+                {[scene.arrows?.length ? tr(UI.approx, lang) : '', scene.zones?.length || scene.highlight?.length ? tr(UI.borders, lang) : '', scene.photo ? `${tr(UI.photo, lang)}: ${scene.photo.author} · ${scene.photo.license}` : ''].filter(Boolean).join(' · ')}
+              </p>
+            </div>
+            <div className="flex items-center justify-between border-t border-white/5 px-3 py-1">
+              <button onClick={() => go(-1)} disabled={idx === 0} className="rounded-full p-2 text-slate-300 disabled:opacity-30" aria-label={tr(UI.prev, lang)}>
+                <ChevronLeft size={22} />
+              </button>
+              <span className="text-[11px] tabular-nums text-slate-500">{idx + 1} / {total}</span>
+              <button onClick={() => setPlaying((p) => !p)} className="rounded-full bg-amber-400 p-2 text-slate-950" aria-label={tr(playing ? UI.pause : UI.play, lang)}>
+                {playing ? <Pause size={18} /> : <Play size={18} />}
+              </button>
+              <span className="w-10" />
+              <button
+                onClick={() => (idx + 1 < total ? go(1) : (setEnded(true), onDone?.()))}
+                className="rounded-full p-2 text-slate-300"
+                aria-label={tr(UI.next, lang)}
+              >
+                <ChevronRight size={22} />
+              </button>
             </div>
           </div>
+        </div>
+      )}
+
+      {/* Rótulo de cine al empezar la escena (encima de todo, en la parte del mapa) */}
+      {!ended && scene.card && (
+        <div key={`card-${idx}-${lang}`} className="lesson-card pointer-events-none absolute inset-x-0 top-[22%] z-50 flex justify-center px-6">
+          <p className="rounded-2xl bg-slate-950/70 px-5 py-3 text-center text-3xl font-black uppercase tracking-wide text-white shadow-2xl backdrop-blur-sm">{tr(scene.card, lang)}</p>
         </div>
       )}
 

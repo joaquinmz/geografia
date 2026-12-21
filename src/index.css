@@ -134,3 +134,28 @@ body.lesson-open .app-top-switch { display: none; }
 .lesson-marker-dot { width: 14px; height: 14px; border-radius: 9999px; background: #fbbf24; border: 2px solid #0f172a; animation: story-pulse 1.6s infinite; box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.7); flex-shrink: 0; }
 .lesson-marker-label { background: rgba(2, 6, 23, 0.85); color: #f8fafc; font: 700 11px/1.2 system-ui, sans-serif; padding: 3px 7px; border-radius: 9999px; border: 1px solid rgba(255, 255, 255, 0.15); white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) { .lesson-marker, .lesson-marker-dot { animation: none; } }
+.lesson-vignette { background: radial-gradient(ellipse at center, transparent 55%, rgba(2, 6, 23, 0.55) 100%); }
+.lesson-rider { font-size: 26px; line-height: 1; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.7)); transition: opacity 0.3s; pointer-events: none; }
+.lesson-marker-battle .lesson-marker-dot { width: 26px; height: 26px; background: #dc2626; display: flex; align-items: center; justify-content: center; font-size: 13px; animation: lesson-burst 1.4s ease-out infinite; }
+.lesson-marker-star .lesson-marker-dot { width: 20px; height: 20px; background: #38bdf8; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 12px; }
+.lesson-marker-city .lesson-marker-dot { width: 11px; height: 11px; background: #f8fafc; animation: none; }
+@keyframes lesson-burst { 0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.8); } 80% { box-shadow: 0 0 0 18px rgba(239, 68, 68, 0); } 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); } }
+.lesson-card { animation: lesson-card 2.6s ease-out both; }
+@keyframes lesson-card { 0% { opacity: 0; transform: scale(1.12); } 12% { opacity: 1; transform: scale(1); } 80% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(0.97); } }
+@media (prefers-reduced-motion: reduce) { .lesson-card { animation: lesson-card-fade 2.4s both; } .lesson-marker-battle .lesson-marker-dot { animation: none; } }
+@keyframes lesson-card-fade { 0%, 100% { opacity: 0; } 20%, 75% { opacity: 1; } }
+
+/* Pines con foto del globo de Historia */
+.photo-pin-wrap { background: none; border: 0; padding: 0; cursor: pointer; }
+.photo-pin { display: flex; flex-direction: column; align-items: center; gap: 2px; background: none; border: 0; padding: 0; cursor: pointer; animation: photo-pin-pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.photo-pin img, .photo-pin-fallback { width: 44px; height: 44px; border-radius: 9999px; object-fit: cover; border: 3px solid var(--pin-color); box-shadow: 0 0 0 2px #fff, 0 6px 16px rgba(0, 0, 0, 0.55); background: #0f172a; }
+.photo-pin-fallback { display: flex; align-items: center; justify-content: center; color: #fff; font: 900 18px system-ui, sans-serif; background: var(--pin-color); }
+.photo-pin-label { max-width: 96px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: rgba(2, 6, 23, 0.82); color: #f8fafc; font: 700 10px/1.25 system-ui, sans-serif; padding: 2px 6px; border-radius: 9999px; border: 1px solid rgba(255, 255, 255, 0.15); }
+.photo-pin:active img { transform: scale(0.94); }
+@keyframes photo-pin-pop { from { opacity: 0; transform: translateY(8px) scale(0.6); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .photo-pin { animation: none; } }
+.time-range { -webkit-appearance: none; appearance: none; height: 6px; border-radius: 9999px; background: linear-gradient(90deg, #b45309, #fbbf24 60%, #38bdf8); outline: none; }
+.time-range::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 9999px; background: #fff; border: 3px solid #f59e0b; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5); }
+.time-range::-moz-range-thumb { width: 18px; height: 18px; border-radius: 9999px; background: #fff; border: 3px solid #f59e0b; }
+.lesson-sentence { animation: lesson-sentence 0.7s ease-out both; }
+@keyframes lesson-sentence { from { opacity: 0; } to { opacity: 1; } }

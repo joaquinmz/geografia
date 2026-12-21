@@ -1,52 +1,234 @@
 {
   "id": "01-africa-al-mundo",
-  "title": { "es": "De África al mundo", "en": "Out of Africa" },
-  "era": { "ago": [2000000, 700] },
-  "aliases": { "Antártida": "Antarctica", "Hawái": "Hawaii", "Pascua": "Easter Island", "Nueva Zelanda": "New Zealand", "Marruecos": "Morocco", "Etiopía": "Ethiopia", "Grecia": "Greece", "Sudáfrica": "South Africa", "Levante": "Levantine", "Polinesia": "Polynesia" },
-  "sources": ["en:Recent African origin of modern humans", "en:Early human migrations", "es:Homo sapiens", "en:Homo sapiens", "en:Interbreeding between archaic and modern humans", "en:Denisovan", "en:Neanderthal", "en:Settlement of the Americas", "es:Poblamiento de América", "es:Beringia", "en:Polynesian navigation", "es:Cueva de Blombos", "en:Blombos Cave", "es:Homo erectus", "en:Lake Mungo remains"],
+  "title": {
+    "es": "De África al mundo",
+    "en": "Out of Africa"
+  },
+  "era": {
+    "ago": [
+      2000000,
+      700
+    ]
+  },
+  "aliases": {
+    "Antártida": "Antarctica",
+    "Hawái": "Hawaii",
+    "Pascua": "Easter Island",
+    "Nueva Zelanda": "New Zealand",
+    "Marruecos": "Morocco",
+    "Etiopía": "Ethiopia",
+    "Grecia": "Greece",
+    "Sudáfrica": "South Africa",
+    "Levante": "Levantine",
+    "Polinesia": "Polynesia",
+    "Rojo": "Red Sea",
+    "Sáhara": "Sahara",
+    "Sinaí": "Sinai"
+  },
+  "sources": [
+    "en:Recent African origin of modern humans",
+    "en:Early human migrations",
+    "es:Homo sapiens",
+    "en:Homo sapiens",
+    "en:Interbreeding between archaic and modern humans",
+    "en:Denisovan",
+    "en:Neanderthal",
+    "en:Settlement of the Americas",
+    "es:Poblamiento de América",
+    "es:Beringia",
+    "en:Polynesian navigation",
+    "es:Cueva de Blombos",
+    "en:Blombos Cave",
+    "es:Homo erectus",
+    "en:Lake Mungo remains"
+  ],
   "scenes": [
     {
-      "title": { "es": "Antes de nosotros", "en": "Before us" },
+      "title": {
+        "es": "Antes de nosotros",
+        "en": "Before us"
+      },
       "ago": 1800000,
-      "camera": { "center": [60, 20], "zoom": 1.7, "duration": 3500 },
-      "highlight": ["268"],
+      "camera": {
+        "center": [
+          60,
+          20
+        ],
+        "zoom": 1.7,
+        "duration": 3500
+      },
+      "highlight": [
+        "268"
+      ],
       "arrows": [
-        { "path": [[37, 1], [38, 15], [35, 31], [44.3, 41.3], [70, 38], [105, 32], [111, -7.5]], "color": "#94a3b8" }
+        {
+          "path": [
+            [
+              37,
+              1
+            ],
+            [
+              38,
+              15
+            ],
+            [
+              35,
+              31
+            ],
+            [
+              44.3,
+              41.3
+            ],
+            [
+              70,
+              38
+            ],
+            [
+              105,
+              32
+            ],
+            [
+              111,
+              -7.5
+            ]
+          ],
+          "color": "#94a3b8"
+        }
       ],
       "text": {
         "es": "Mucho antes que nosotros, hace unos 1,8 millones de años, Homo erectus salió de África y se extendió por Asia. En Dmanisi, en Georgia, se han hallado fósiles de esa época. Pero aquellos viajeros no son nuestros antepasados directos: nuestra historia empieza mucho después.",
         "en": "Long before us, around 1.8 million years ago, Homo erectus left Africa via the Levantine corridor and spread across Asia. Fossils from that time have been found at Dmanisi in Georgia. But those travellers are not our direct ancestors: our story begins much later."
       },
-      "photo": "Homo_Georgicus_IMG_2921.JPG"
+      "photo": "Homo_Georgicus_IMG_2921.JPG",
+      "card": {
+        "es": "Hace 1,8 millones de años",
+        "en": "1.8 million years ago"
+      }
     },
     {
-      "title": { "es": "Nace nuestra especie", "en": "Our species is born" },
+      "title": {
+        "es": "Nace nuestra especie",
+        "en": "Our species is born"
+      },
       "ago": 315000,
       "clear": true,
-      "camera": { "center": [15, 10], "zoom": 2.4, "duration": 3500 },
-      "highlight": ["504", "231"],
+      "camera": {
+        "center": [
+          15,
+          10
+        ],
+        "zoom": 2.4,
+        "duration": 3500
+      },
+      "highlight": [
+        "504",
+        "231"
+      ],
       "markers": [
-        { "place": "en:Jebel Irhoud", "label": { "es": "Jebel Irhoud", "en": "Jebel Irhoud" } },
-        { "place": "en:Omo remains", "label": { "es": "Omo", "en": "Omo" } }
+        {
+          "place": "en:Jebel Irhoud",
+          "label": {
+            "es": "Jebel Irhoud",
+            "en": "Jebel Irhoud"
+          }
+        },
+        {
+          "place": "en:Omo remains",
+          "label": {
+            "es": "Omo",
+            "en": "Omo"
+          }
+        }
       ],
       "text": {
         "es": "Todos los humanos de hoy descendemos de África. Los fósiles de Homo sapiens más antiguos que se conocen, de Jebel Irhoud, en Marruecos, tienen unos 315 000 años. En Etiopía, los restos de Omo I rondan los 233 000. Desde su origen, nuestra especie se fue repartiendo por todo el continente.",
         "en": "Every human alive today descends from Africa. The oldest known Homo sapiens fossils, from Jebel Irhoud in Morocco, are about 315,000 years old. In Ethiopia, the Omo I remains are around 233,000 years old. From its origin, our species dispersed across the whole continent."
       },
-      "photo": "Omo_Kibish_-_MCN_4152_(cropped).jpg"
+      "photo": "Omo_Kibish_-_MCN_4152_(cropped).jpg",
+      "card": {
+        "es": "Hace 315 000 años",
+        "en": "315,000 years ago"
+      }
     },
     {
-      "title": { "es": "Primeros intentos", "en": "Early attempts" },
+      "title": {
+        "es": "Primeros intentos",
+        "en": "Early attempts"
+      },
       "ago": 194000,
-      "camera": { "center": [30, 25], "zoom": 3.2, "duration": 3000 },
-      "highlight": ["376", "300"],
+      "camera": {
+        "center": [
+          30,
+          25
+        ],
+        "zoom": 3.2,
+        "duration": 3000
+      },
+      "highlight": [
+        "376",
+        "300"
+      ],
       "arrows": [
-        { "path": [[38, 8], [37, 20], [33.5, 29], [34.97, 32.74]], "color": "#fbbf24" },
-        { "path": [[34.97, 32.74], [31, 35.5], [26, 36.2], [22.36, 36.66]], "color": "#fbbf24", "delay": 1200 }
+        {
+          "path": [
+            [
+              38,
+              8
+            ],
+            [
+              37,
+              20
+            ],
+            [
+              33.5,
+              29
+            ],
+            [
+              34.97,
+              32.74
+            ]
+          ],
+          "color": "#fbbf24",
+          "icon": "🚶"
+        },
+        {
+          "path": [
+            [
+              34.97,
+              32.74
+            ],
+            [
+              31,
+              35.5
+            ],
+            [
+              26,
+              36.2
+            ],
+            [
+              22.36,
+              36.66
+            ]
+          ],
+          "color": "#fbbf24",
+          "delay": 1200
+        }
       ],
       "markers": [
-        { "place": "en:Misliya Cave", "label": { "es": "Misliya", "en": "Misliya" } },
-        { "place": "en:Apidima Cave", "label": { "es": "Apidima", "en": "Apidima" } }
+        {
+          "place": "en:Misliya Cave",
+          "label": {
+            "es": "Misliya",
+            "en": "Misliya"
+          }
+        },
+        {
+          "place": "en:Apidima Cave",
+          "label": {
+            "es": "Apidima",
+            "en": "Apidima"
+          }
+        }
       ],
       "text": {
         "es": "Hubo salidas tempranas. En la cueva de Misliya, en Israel, hay restos de Homo sapiens de entre 194 000 y 177 000 años, y en Apidima, en Grecia, un cráneo de unos 210 000 años podría ser de nuestra especie. Pero casi todas esas primeras oleadas se extinguieron o volvieron atrás.",
@@ -55,11 +237,31 @@
       "photo": "Misliya_cave_in_Megadim_Cliff,_Mount_Carmel.jpg"
     },
     {
-      "title": { "es": "Una mente nueva", "en": "A new mind" },
+      "title": {
+        "es": "Una mente nueva",
+        "en": "A new mind"
+      },
       "ago": 76000,
-      "camera": { "center": [21.2, -31], "zoom": 4, "duration": 3500 },
-      "highlight": ["710"],
-      "markers": [{ "place": "en:Blombos Cave", "label": { "es": "Cueva de Blombos", "en": "Blombos Cave" } }],
+      "camera": {
+        "center": [
+          21.2,
+          -31
+        ],
+        "zoom": 4,
+        "duration": 3500
+      },
+      "highlight": [
+        "710"
+      ],
+      "markers": [
+        {
+          "place": "en:Blombos Cave",
+          "label": {
+            "es": "Cueva de Blombos",
+            "en": "Blombos Cave"
+          }
+        }
+      ],
       "text": {
         "es": "Mientras, en el sur de África, la gente ya pensaba como nosotros. En la cueva de Blombos, en Sudáfrica, aparecieron piezas de ocre de 76 000 años grabadas con diseños abstractos, cuentas de concha y herramientas de hueso. Son de las obras de arte más antiguas que se conocen.",
         "en": "Meanwhile, in southern Africa, people already thought like us. Blombos Cave in South Africa yielded engraved ochre, shell beads and bone tools from between 101,000 and 70,000 years ago. These abstract designs are among the oldest known works of art."
@@ -67,57 +269,342 @@
       "photo": "Blombos.jpg"
     },
     {
-      "title": { "es": "La gran salida", "en": "The great exodus" },
+      "title": {
+        "es": "La gran salida",
+        "en": "The great exodus"
+      },
       "ago": 70000,
-      "camera": { "center": [65, 12], "zoom": 2.3, "duration": 3500 },
-      "highlight": ["231", "232", "262", "887", "682"],
+      "camera": {
+        "center": [
+          65,
+          12
+        ],
+        "zoom": 2.3,
+        "duration": 3500
+      },
+      "highlight": [
+        "231",
+        "232",
+        "262",
+        "887",
+        "682"
+      ],
       "arrows": [
-        { "path": [[38, 9], [43.4, 12.6], [49, 14.5], [57, 19], [66, 25], [73, 17], [80, 9], [94, 16], [100.5, 6], [104, 0]], "color": "#fbbf24" }
+        {
+          "path": [
+            [
+              38,
+              9
+            ],
+            [
+              43.4,
+              12.6
+            ],
+            [
+              49,
+              14.5
+            ],
+            [
+              57,
+              19
+            ],
+            [
+              66,
+              25
+            ],
+            [
+              73,
+              17
+            ],
+            [
+              80,
+              9
+            ],
+            [
+              94,
+              16
+            ],
+            [
+              100.5,
+              6
+            ],
+            [
+              104,
+              0
+            ]
+          ],
+          "color": "#fbbf24",
+          "icon": "🚶",
+          "ms": 5200
+        }
       ],
       "text": {
         "es": "La gran salida llegó hace entre 70 000 y 50 000 años. Un grupo cruzó del este de África a Arabia por la llamada ruta del sur y avanzó deprisa siguiendo la costa de Asia. Casi todos los humanos que viven hoy fuera de África descienden de esa única expansión.",
         "en": "The great exodus came between 70,000 and 50,000 years ago. A group crossed from East Africa into Arabia along the so-called Southern Route and spread rapidly along the coast of Asia. Almost everyone living outside Africa today descends from that single expansion."
+      },
+      "card": {
+        "es": "Hace 70 000 años",
+        "en": "70,000 years ago"
+      },
+      "ask": {
+        "q": {
+          "es": "¿Por dónde crees que salió de África el grupo del que descendemos?",
+          "en": "Which way do you think the group we descend from left Africa?"
+        },
+        "options": [
+          {
+            "es": "Por el estrecho de Gibraltar, hacia Europa",
+            "en": "Across the Strait of Gibraltar, into Europe"
+          },
+          {
+            "es": "Cruzando el mar Rojo hacia Arabia",
+            "en": "Across the Red Sea into Arabia"
+          },
+          {
+            "es": "Atravesando el Sáhara y el Sinaí",
+            "en": "Across the Sahara and the Sinai"
+          }
+        ],
+        "answer": 1,
+        "reveal": {
+          "es": "Fue la ruta del sur: del este de África a Arabia por el Bab-el-Mandeb, y después siguiendo la costa de Asia hasta Australia.",
+          "en": "It was the Southern Route: from East Africa into Arabia across the Bab-el-Mandeb, then along the coast of Asia all the way to Australia."
+        }
       }
     },
     {
-      "title": { "es": "Hasta Australia", "en": "All the way to Australia" },
+      "title": {
+        "es": "Hasta Australia",
+        "en": "All the way to Australia"
+      },
       "ago": 65000,
-      "camera": { "center": [122, -8], "zoom": 2.9, "duration": 3500 },
-      "highlight": ["036", "598"],
-      "arrows": [
-        { "path": [[104, 0], [110, -7], [115, -8.6], [124, -9.6], [132.88, -12.5]], "color": "#fbbf24" },
-        { "path": [[124, -9.6], [133, -4.5], [141, -5.5]], "color": "#fbbf24", "delay": 1400 }
+      "camera": {
+        "center": [
+          122,
+          -8
+        ],
+        "zoom": 2.9,
+        "duration": 3500
+      },
+      "highlight": [
+        "036",
+        "598"
       ],
-      "markers": [{ "place": "en:Madjedbebe", "label": { "es": "Madjedbebe", "en": "Madjedbebe" } }],
+      "arrows": [
+        {
+          "path": [
+            [
+              104,
+              0
+            ],
+            [
+              110,
+              -7
+            ],
+            [
+              115,
+              -8.6
+            ],
+            [
+              124,
+              -9.6
+            ],
+            [
+              132.88,
+              -12.5
+            ]
+          ],
+          "color": "#fbbf24",
+          "icon": "🛶"
+        },
+        {
+          "path": [
+            [
+              124,
+              -9.6
+            ],
+            [
+              133,
+              -4.5
+            ],
+            [
+              141,
+              -5.5
+            ]
+          ],
+          "color": "#fbbf24",
+          "delay": 1400,
+          "icon": "🛶"
+        }
+      ],
+      "markers": [
+        {
+          "place": "en:Madjedbebe",
+          "label": {
+            "es": "Madjedbebe",
+            "en": "Madjedbebe"
+          }
+        }
+      ],
       "text": {
         "es": "Saltando de isla en isla por Indonesia, llegaron a Australia, y para eso necesitaron cruzar el mar. El yacimiento de Madjedbebe podría tener 65 000 años, aunque algunos lo rebajan a 50 000. El Hombre de Mungo, de unos 40 000 años, es el resto humano más antiguo hallado en Australia.",
         "en": "Hopping from island to island through Indonesia, they reached Australia, which meant crossing the sea. The Madjedbebe site may be 65,000 years old, though some researchers say 50,000 at most. Mungo Man, about 40,000 years old, is the oldest human found in Australia."
       },
-      "photo": "Mungo_Man.jpg"
+      "photo": "Mungo_Man.jpg",
+      "stat": {
+        "value": 65000,
+        "unit": {
+          "es": "años",
+          "en": "years"
+        },
+        "label": {
+          "es": "edad posible de Madjedbebe, en Australia",
+          "en": "possible age of Madjedbebe, Australia"
+        }
+      }
     },
     {
-      "title": { "es": "Europa y los neandertales", "en": "Europe and the Neanderthals" },
+      "title": {
+        "es": "Europa y los neandertales",
+        "en": "Europe and the Neanderthals"
+      },
       "ago": 45000,
-      "camera": { "center": [25, 45], "zoom": 2.9, "duration": 3500 },
-      "highlight": ["276", "380", "826"],
+      "camera": {
+        "center": [
+          25,
+          45
+        ],
+        "zoom": 2.9,
+        "duration": 3500
+      },
+      "highlight": [
+        "276",
+        "380",
+        "826"
+      ],
       "arrows": [
-        { "path": [[35, 32], [33, 38.5], [26, 41.5], [19, 45], [11, 48.5], [2, 47], [-4, 41]], "color": "#fbbf24" },
-        { "path": [[35, 32], [42, 40], [45, 47], [40, 55]], "color": "#fbbf24", "delay": 1000 }
+        {
+          "path": [
+            [
+              35,
+              32
+            ],
+            [
+              33,
+              38.5
+            ],
+            [
+              26,
+              41.5
+            ],
+            [
+              19,
+              45
+            ],
+            [
+              11,
+              48.5
+            ],
+            [
+              2,
+              47
+            ],
+            [
+              -4,
+              41
+            ]
+          ],
+          "color": "#fbbf24"
+        },
+        {
+          "path": [
+            [
+              35,
+              32
+            ],
+            [
+              42,
+              40
+            ],
+            [
+              45,
+              47
+            ],
+            [
+              40,
+              55
+            ]
+          ],
+          "color": "#fbbf24",
+          "delay": 1000
+        }
       ],
       "text": {
         "es": "Hace unos 45 000 años, los humanos modernos entraron en Europa, donde ya vivían los neandertales. Hubo cruces: hoy los euroasiáticos conservan entre un 1 y un 4 % de ADN neandertal, y en Melanesia ronda el 5 % de ADN denisovano. Hace 40 000 años, los neandertales ya habían desaparecido de casi toda Europa.",
         "en": "Around 45,000 years ago, modern humans entered Europe, home to the Neanderthals. They interbred: Eurasians today carry 1 to 4% Neanderthal DNA, and Melanesians around 5% Denisovan DNA. By 40,000 years ago, the Neanderthals had vanished from most of Europe."
       },
-      "photo": "Range_of_Homo_neanderthalensis.png"
+      "photo": "Range_of_Homo_neanderthalensis.png",
+      "card": {
+        "es": "Hace 45 000 años",
+        "en": "45,000 years ago"
+      }
     },
     {
-      "title": { "es": "El puente de Beringia", "en": "The Beringia land bridge" },
+      "title": {
+        "es": "El puente de Beringia",
+        "en": "The Beringia land bridge"
+      },
       "ago": 15000,
-      "camera": { "center": [-175, 62], "zoom": 2.6, "duration": 4000 },
+      "camera": {
+        "center": [
+          -175,
+          62
+        ],
+        "zoom": 2.6,
+        "duration": 4000
+      },
       "arrows": [
-        { "path": [[70, 45], [100, 54], [130, 62], [160, 66], [-170, 65.5], [-150, 64]], "color": "#fbbf24" }
+        {
+          "path": [
+            [
+              70,
+              45
+            ],
+            [
+              100,
+              54
+            ],
+            [
+              130,
+              62
+            ],
+            [
+              160,
+              66
+            ],
+            [
+              -170,
+              65.5
+            ],
+            [
+              -150,
+              64
+            ]
+          ],
+          "color": "#fbbf24",
+          "icon": "🚶",
+          "ms": 4200
+        }
       ],
-      "markers": [{ "place": "en:Bluefish Caves", "label": { "es": "Cuevas Bluefish", "en": "Bluefish Caves" } }],
+      "markers": [
+        {
+          "place": "en:Bluefish Caves",
+          "label": {
+            "es": "Cuevas Bluefish",
+            "en": "Bluefish Caves"
+          }
+        }
+      ],
       "text": {
         "es": "Durante la última glaciación el mar estaba más bajo, y Siberia y Alaska quedaron unidas por un puente de tierra: Beringia. Por él pasaron a América cazadores recolectores llegados de Asia. Cuando el hielo se fundió, el mar volvió a cubrirlo, hace unos 11 000 años.",
         "en": "During the last ice age, sea levels were lower and Siberia and Alaska were joined by a land bridge: Beringia. Hunter-gatherers from Asia crossed it into the Americas. When the ice melted, the sea covered it again, around 11,000 years ago."
@@ -125,59 +612,343 @@
       "photo": "Beringia_at_Arctica_surface.png"
     },
     {
-      "title": { "es": "Un continente nuevo", "en": "A new continent" },
+      "title": {
+        "es": "Un continente nuevo",
+        "en": "A new continent"
+      },
       "ago": 14500,
-      "camera": { "center": [-95, 8], "zoom": 1.6, "duration": 4000 },
-      "highlight": ["152"],
-      "arrows": [
-        { "path": [[-150, 62], [-136, 57], [-125, 48], [-118, 34], [-105, 21], [-90, 14], [-79, 8], [-80, -2], [-77, -12], [-71.5, -30], [-73.2, -41.5]], "color": "#fbbf24" },
-        { "path": [[-125, 60], [-115, 52], [-102, 42], [-92, 35]], "color": "#fbbf24", "delay": 1500 }
+      "camera": {
+        "center": [
+          -95,
+          8
+        ],
+        "zoom": 1.6,
+        "duration": 4000
+      },
+      "highlight": [
+        "152"
       ],
-      "markers": [{ "place": "en:Monte Verde", "label": { "es": "Monte Verde", "en": "Monte Verde" } }],
+      "arrows": [
+        {
+          "path": [
+            [
+              -150,
+              62
+            ],
+            [
+              -136,
+              57
+            ],
+            [
+              -125,
+              48
+            ],
+            [
+              -118,
+              34
+            ],
+            [
+              -105,
+              21
+            ],
+            [
+              -90,
+              14
+            ],
+            [
+              -79,
+              8
+            ],
+            [
+              -80,
+              -2
+            ],
+            [
+              -77,
+              -12
+            ],
+            [
+              -71.5,
+              -30
+            ],
+            [
+              -73.2,
+              -41.5
+            ]
+          ],
+          "color": "#fbbf24",
+          "icon": "🚶",
+          "ms": 5000
+        },
+        {
+          "path": [
+            [
+              -125,
+              60
+            ],
+            [
+              -115,
+              52
+            ],
+            [
+              -102,
+              42
+            ],
+            [
+              -92,
+              35
+            ]
+          ],
+          "color": "#fbbf24",
+          "delay": 1500
+        }
+      ],
+      "markers": [
+        {
+          "place": "en:Monte Verde",
+          "label": {
+            "es": "Monte Verde",
+            "en": "Monte Verde"
+          }
+        }
+      ],
       "text": {
         "es": "Desde Alaska bajaron hacia el sur, quizá por la costa del Pacífico o por un corredor libre de hielo. La llegada a América se sitúa hace unos 15 000 años. En Monte Verde, en el sur de Chile, hay un campamento de hace 14 500 años: casi en el otro extremo del continente.",
         "en": "From Alaska they headed south, perhaps along the Pacific coast or through an ice-free corridor. Humans reached the Americas around 15,000 years ago. At Monte Verde, in southern Chile, there is a camp from 14,500 years ago: almost at the far end of the continent."
       },
-      "photo": "Monte_Verde_2012.jpg"
+      "photo": "Monte_Verde_2012.jpg",
+      "stat": {
+        "value": 14500,
+        "unit": {
+          "es": "años",
+          "en": "years"
+        },
+        "label": {
+          "es": "antigüedad de Monte Verde, en Chile",
+          "en": "age of Monte Verde, Chile"
+        }
+      }
     },
     {
-      "title": { "es": "Al océano", "en": "Into the ocean" },
+      "title": {
+        "es": "Al océano",
+        "en": "Into the ocean"
+      },
       "ago": 3300,
-      "camera": { "center": [172, -14], "zoom": 3, "duration": 4000 },
-      "highlight": ["598", "242", "776", "882"],
+      "camera": {
+        "center": [
+          172,
+          -14
+        ],
+        "zoom": 3,
+        "duration": 4000
+      },
+      "highlight": [
+        "598",
+        "242",
+        "776",
+        "882"
+      ],
       "arrows": [
-        { "path": [[150, -4], [159, -8.5], [167, -15.5], [178, -17.8], [-175.2, -21.2], [-172, -13.8]], "color": "#38bdf8" }
+        {
+          "path": [
+            [
+              150,
+              -4
+            ],
+            [
+              159,
+              -8.5
+            ],
+            [
+              167,
+              -15.5
+            ],
+            [
+              178,
+              -17.8
+            ],
+            [
+              -175.2,
+              -21.2
+            ],
+            [
+              -172,
+              -13.8
+            ]
+          ],
+          "color": "#38bdf8",
+          "icon": "🛶",
+          "ms": 4500
+        }
       ],
       "text": {
         "es": "El último gran viaje fue por el océano. Entre los años 1600 y 1000 a. C., un grupo de austronesios llegó a Melanesia y creó la cultura lapita, famosa por su cerámica decorada. Entre el 1300 y el 900 a. C. se extendió 6000 kilómetros hacia el este, hasta Tonga y Samoa.",
         "en": "The last great journey was across the ocean. Between 1600 and 1000 BCE, a branch of the Austronesians reached Island Melanesia and founded the Lapita culture, known for its decorated pottery. Between 1300 and 900 BC it spread 6,000 km east, to Tonga and Samoa."
       },
-      "photo": "Carte_lapita.png"
+      "photo": "Carte_lapita.png",
+      "stat": {
+        "value": 6000,
+        "unit": {
+          "es": "km",
+          "en": "km"
+        },
+        "label": {
+          "es": "de expansión lapita hacia el este",
+          "en": "Lapita expansion to the east"
+        }
+      }
     },
     {
-      "title": { "es": "Navegantes de las estrellas", "en": "Star navigators" },
+      "title": {
+        "es": "Navegantes de las estrellas",
+        "en": "Star navigators"
+      },
       "ago": 745,
-      "camera": { "center": [-160, -8], "zoom": 1.8, "duration": 4000 },
-      "highlight": ["554"],
+      "camera": {
+        "center": [
+          -160,
+          -8
+        ],
+        "zoom": 1.8,
+        "duration": 4000
+      },
+      "highlight": [
+        "554"
+      ],
       "arrows": [
-        { "path": [[-172, -13.8], [-160, -16], [-151.5, -16.7]], "color": "#38bdf8" },
-        { "path": [[-151.5, -16.7], [-153, 2], [-155.5, 19.6]], "color": "#38bdf8", "delay": 900 },
-        { "path": [[-151.5, -16.7], [-130, -23], [-109.4, -27.1]], "color": "#38bdf8", "delay": 1300 },
-        { "path": [[-151.5, -16.7], [-159.8, -21.2], [-180, -33], [174.8, -40]], "color": "#38bdf8", "delay": 1700 }
+        {
+          "path": [
+            [
+              -172,
+              -13.8
+            ],
+            [
+              -160,
+              -16
+            ],
+            [
+              -151.5,
+              -16.7
+            ]
+          ],
+          "color": "#38bdf8",
+          "icon": "🛶"
+        },
+        {
+          "path": [
+            [
+              -151.5,
+              -16.7
+            ],
+            [
+              -153,
+              2
+            ],
+            [
+              -155.5,
+              19.6
+            ]
+          ],
+          "color": "#38bdf8",
+          "delay": 900,
+          "icon": "🛶"
+        },
+        {
+          "path": [
+            [
+              -151.5,
+              -16.7
+            ],
+            [
+              -130,
+              -23
+            ],
+            [
+              -109.4,
+              -27.1
+            ]
+          ],
+          "color": "#38bdf8",
+          "delay": 1300,
+          "icon": "🛶"
+        },
+        {
+          "path": [
+            [
+              -151.5,
+              -16.7
+            ],
+            [
+              -159.8,
+              -21.2
+            ],
+            [
+              -180,
+              -33
+            ],
+            [
+              174.8,
+              -40
+            ]
+          ],
+          "color": "#38bdf8",
+          "delay": 1700,
+          "icon": "🛶"
+        }
       ],
       "text": {
-        "es": "Los navegantes polinesios se orientaban por las estrellas, las aves, el oleaje y los vientos. En canoas de doble casco alcanzaron islas remotísimas como Hawái, la isla de Pascua y Nueva Zelanda, entre los años 300 y 1280. Fueron de los últimos rincones del planeta en recibir a los humanos.",
-        "en": "Polynesian navigators found their way by the stars, birds, ocean swells and winds. In double-hulled canoes they reached remote islands such as Hawaii, Easter Island and New Zealand between the years 300 and 1280. They were among the last places on Earth to be settled."
+        "es": "En canoas de doble casco, los navegantes polinesios alcanzaron islas remotísimas como Hawái, la isla de Pascua y Nueva Zelanda, entre los años 300 y 1280. Fueron de los últimos rincones del planeta en recibir a los humanos.",
+        "en": "In double-hulled canoes, Polynesian navigators reached remote islands such as Hawaii, Easter Island and New Zealand between the years 300 and 1280. They were among the last places on Earth to be settled."
       },
-      "photo": "Hokule'aSailing2009.jpg"
+      "photo": "Hokule'aSailing2009.jpg",
+      "ask": {
+        "q": {
+          "es": "Sin brújula ni mapas, ¿cómo se orientaban en mitad del océano?",
+          "en": "With no compass or maps, how did they find their way in the open ocean?"
+        },
+        "options": [
+          {
+            "es": "Siguiendo la costa",
+            "en": "By following the coast"
+          },
+          {
+            "es": "Con las estrellas, las aves, el oleaje y los vientos",
+            "en": "With the stars, birds, ocean swells and winds"
+          },
+          {
+            "es": "Iban a la deriva",
+            "en": "They just drifted"
+          }
+        ],
+        "answer": 1,
+        "reveal": {
+          "es": "Se orientaban por las estrellas, las aves, el oleaje y los vientos, y guardaban ese saber en la tradición oral.",
+          "en": "They navigated by the stars, birds, ocean swells and wind patterns, and kept that knowledge in oral tradition."
+        }
+      }
     },
     {
-      "title": { "es": "Un solo planeta", "en": "One planet" },
+      "title": {
+        "es": "Un solo planeta",
+        "en": "One planet"
+      },
       "ago": 745,
-      "camera": { "center": [40, 15], "zoom": 0.9, "duration": 4500 },
+      "camera": {
+        "center": [
+          40,
+          15
+        ],
+        "zoom": 0.9,
+        "duration": 4500
+      },
       "text": {
         "es": "Así, una especie nacida en África llegó a todos los continentes salvo la Antártida. Todo lo que veremos en este curso, de las primeras ciudades a hoy, lo protagonizan sus descendientes. En la próxima clase: la revolución neolítica, cuando empezamos a cultivar la tierra.",
         "en": "And so a species born in Africa reached every continent except Antarctica. Everything in this course, from the first cities to today, is the story of its descendants. Next lesson: the Neolithic Revolution, when we began to farm the land."
+      },
+      "card": {
+        "es": "Un solo planeta",
+        "en": "One planet"
       }
     }
   ],
@@ -198,5 +969,6 @@
       "We interbred with Neanderthals and Denisovans: we still carry some of their DNA.",
       "Polynesians were the last great explorers: Hawaii, Easter Island and New Zealand (AD 300–1280)."
     ]
-  }
+  },
+  "style": "slate"
 }

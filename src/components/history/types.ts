@@ -9,6 +9,7 @@ export interface HistoryPoint {
   y0: number | null;
   y1: number | null;
   k: string | null; // país (id numérico de src/data/countries.ts)
+  p?: string; // miniatura de 120 px (solo los más importantes)
 }
 
 export interface HistoryDetail {

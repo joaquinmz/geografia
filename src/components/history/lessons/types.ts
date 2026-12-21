@@ -7,7 +7,14 @@ export interface LessonArrow {
   color?: string;
   /** Retraso en ms dentro de la escena (para que no salgan todas a la vez). */
   delay?: number;
+  /** Emoji que viaja en la punta (⛵ barco, 🐘 elefantes, ✈️ avión, 🪖 ejército…). */
+  icon?: string;
+  dashed?: boolean;
+  /** Duración del recorrido en ms (por defecto 2600). */
+  ms?: number;
 }
+
+export interface LessonZone { ids: string[]; color: string; label?: Text }
 
 export interface LessonScene {
   title?: Text;
@@ -21,7 +28,15 @@ export interface LessonScene {
   arrows?: LessonArrow[];
   /** Borra las flechas de escenas anteriores. */
   clear?: boolean;
-  markers?: { at: LngLat; label: Text; approx?: boolean }[];
+  /** Grupos de países con color propio (Aliados en azul, Eje en rojo…), con leyenda. */
+  zones?: LessonZone[];
+  markers?: { at: LngLat; label: Text; approx?: boolean; kind?: 'battle' | 'city' | 'star' }[];
+  /** Rótulo de cine que ocupa la pantalla al empezar la escena (una fecha, un capítulo…). */
+  card?: Text;
+  /** Cifra destacada que se anima contando. */
+  stat?: { value: number; unit?: Text; label: Text };
+  /** Pregunta para pensar: la escena se para hasta que eliges, y luego se explica. */
+  ask?: { q: Text; options: Text[]; answer: number; reveal: Text };
   photo?: { thumb: string; author: string; license: string; licenseUrl?: string | null; pageUrl: string };
 }
 
@@ -29,6 +44,8 @@ export interface Lesson {
   id: string;
   title: Text;
   era: { ago?: [number, number]; year?: [number, number] };
+  /** Aspecto del mapa: pizarra (por defecto), pergamino (Antigüedad) o noche (guerras modernas). */
+  style?: 'slate' | 'parchment' | 'night';
   scenes: LessonScene[];
   sources: { lang: string; title: string; url: string; rev: number | null }[];
   summary?: { es: string[]; en: string[] };
