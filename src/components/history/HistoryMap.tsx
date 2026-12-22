@@ -88,6 +88,7 @@ const COURSE_ICONS: Record<string, React.ReactNode> = {
   regiones: <Compass size={16} aria-hidden="true" />,
   mundo: <Globe2 size={16} aria-hidden="true" />,
   ciencia: <Atom size={16} aria-hidden="true" />,
+  atlas: <BookOpen size={16} aria-hidden="true" />,
 };
 
 /** Mapa de la sección Historia: hub protagonista de Clases sobre el globo 3D vivo con miles de lugares. */

@@ -1,0 +1,251 @@
+{
+ "id": "a-neolithic",
+ "title": {
+  "es": "Neolítico",
+  "en": "Neolithic"
+ },
+ "era": {
+  "year": [
+   -8000,
+   1865
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Neolithic",
+  "es:Neolítico"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Neolítico",
+    "en": "Neolithic"
+   },
+   "year": -5500,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Neolítico es el último de los períodos de la Edad de Piedra. El Neolítico es el periodo de la Prehistoria donde aparecen las primeras estrategias económicas agrícolas y ganaderas.",
+    "en": "The Neolithic, or New Stone Age, is an archaeological period, the final division of the Stone Age in Asia, Europe and Africa. It saw the Neolithic Revolution, a wide-ranging set of developments that appear to have arisen independently in several parts of the world."
+   },
+   "photo": "Asikli_Hoyuk_sarah_c_murray_6176.jpg",
+   "videoQuery": [
+    "Neolithic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Neolítico",
+    "en": "Periods by region"
+   },
+   "year": -8000,
+   "card": {
+    "es": "8000 a. C.",
+    "en": "8000 BC"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Aparece en Oriente Próximo entre el tránsito del Pleistoceno Superior al Holoceno, siendo el Neolítico Pre-Cerámico A la primera fase cultural arqueológica del Neolítico Antiguo registrada en Oriente Próximo en el denominado «Creciente fértil»: Levante, Mesopotamia y Anatolia.",
+    "en": "In the Middle East, cultures identified as Neolithic began appearing in the 10th millennium BC. Early development occurred in the Levant and from there spread eastwards and westwards. Neolithic cultures are also attested in southeastern Anatolia, northern Mesopotamia, and the Sinai Peninsula by around 8000 BC, reflecting the southward expansion of Pre-Pottery Neolithic traditions across the Levantine corridor."
+   },
+   "videoQuery": [
+    "Neolithic Periods by region",
+    "Neolithic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Introducción",
+    "en": "Origin"
+   },
+   "year": -200,
+   "card": {
+    "es": "200 a. C.",
+    "en": "200 BC"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La revolución neolítica se produjo de manera independiente a partir de al menos seis regiones del planeta, sin contacto entre sí, conocidas como las cunas de la civilización: Asia occidental, China oriental, Nueva Guinea, Mesoamérica, Cordillera de los Andes, Norteamérica oriental, y posiblemente también África subsahariana y Amazonia.",
+    "en": "Following the ASPRO chronology, the Neolithic started in around 10,200 BC in the Levant, arising from the Natufian culture, when pioneering use of wild cereals evolved into early farming."
+   },
+   "videoQuery": [
+    "Neolithic Origin",
+    "Neolithic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Introducción",
+    "en": "Neolithic"
+   },
+   "year": 1865,
+   "card": {
+    "es": "1865",
+    "en": "1865"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El término fue acuñado por John Lubbock en su obra Prehistoric Times, debido a los hallazgos de herramientas de piedra pulimentada, en vez de tallada, que parecían acompañar al desarrollo y expansión de la agricultura.",
+    "en": "This \"Neolithic package\" included the introduction of farming, domestication of animals, and change from a hunter-gatherer lifestyle to one of settlement. The term 'Neolithic' was coined by John Lubbock in 1865 as a refinement of the three-age system."
+   },
+   "videoQuery": [
+    "Neolithic",
+    "Neolithic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Fases del Neolítico",
+    "en": "Periods by region"
+   },
+   "year": 1865,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Neolítico se divide en tres fases:",
+    "en": "Anatolian Neolithic farmers derived a significant portion of their ancestry from the Anatolian hunter-gatherers, suggesting that agriculture was adopted in site by these hunter-gatherers and not spread by demic diffusion into the region."
+   },
+   "videoQuery": [
+    "Neolithic Periods by region",
+    "Neolithic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Vida en el Neolítico",
+    "en": "Cultural characteristics"
+   },
+   "year": 1865,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El cambio climático provoca una lenta conversión de la economía de subsistencia, basada en la caza, hacia una economía más estable de base pastoril y apoyada en los cultivos. Se aprecia que el hombre deja las montañas para desplazarse hacia los llanos en persecución de sus presas de caza.",
+    "en": "During most of the Neolithic age of Eurasia, people lived in small tribes composed of multiple bands or lineages. There is little scientific evidence of developed social stratification in most Neolithic societies; social stratification is more associated with the later Bronze Age."
+   },
+   "videoQuery": [
+    "Neolithic Cultural characteristics",
+    "Neolithic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Vida en el Neolítico",
+    "en": "Cultural characteristics"
+   },
+   "year": 1865,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El hombre vuelve a las cuevas aunque en algunos puntos pudo conservar la utilización de chozas en las cercanías de ríos. El desarrollo del pastoreo da lugar a la trashumancia y a los contactos relativamente frecuentes con gente de otras tierras, existiendo una mayor intercomunicación entre las diversas tribus.",
+    "en": "Although some late Eurasian Neolithic societies formed complex stratified chiefdoms or even states, generally states evolved in Eurasia only with the rise of metallurgy, and most Neolithic societies on the whole were relatively simple and egalitarian."
+   },
+   "videoQuery": [
+    "Neolithic Cultural characteristics",
+    "Neolithic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Arte neolítico",
+    "en": "List of cultures and sites"
+   },
+   "year": -8000,
+   "card": {
+    "es": "8000 a. C.",
+    "en": "8000 BC"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El estilo del Neolítico manifiesta una intención artística geométrica y estilizada: grafos esquemáticos que indican, más que reproducen, el objeto, símbolos en vez de imágenes realistas fieles a la naturaleza.",
+    "en": "Note: Dates are very approximate, and are only given for a rough estimate; consult each culture for specific time periods. Periodization: The Levant: 9500–8000 BC; Europe: 7000–4000 BC; Elsewhere: varies greatly, depending on region."
+   },
+   "videoQuery": [
+    "Neolithic List of cultures and sites",
+    "Neolithic"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Neolítico es el último de los períodos de la Edad de Piedra.",
+   "La revolución neolítica se produjo de manera independiente a partir de al menos seis regiones del planeta, sin contacto entre sí, conocidas como las cunas de la civilización: Asia occidental, China oriental, Nueva Guinea, Mesoamérica, Cordillera de los Andes, Norteamérica oriental, y posiblemente también África subsahariana y Amazonia.",
+   "El cambio climático provoca una lenta conversión de la economía de subsistencia, basada en la caza, hacia una economía más estable de base pastoril y apoyada en los cultivos.",
+   "El estilo del Neolítico manifiesta una intención artística geométrica y estilizada: grafos esquemáticos que indican, más que reproducen, el objeto, símbolos en vez de imágenes realistas fieles a la naturaleza."
+  ],
+  "en": [
+   "The Neolithic, or New Stone Age, is an archaeological period, the final division of the Stone Age in Asia, Europe and Africa.",
+   "Following the ASPRO chronology, the Neolithic started in around 10,200 BC in the Levant, arising from the Natufian culture, when pioneering use of wild cereals evolved into early farming.",
+   "During most of the Neolithic age of Eurasia, people lived in small tribes composed of multiple bands or lineages.",
+   "Note: Dates are very approximate, and are only given for a rough estimate; consult each culture for specific time periods."
+  ]
+ }
+}

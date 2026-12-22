@@ -1,0 +1,147 @@
+{
+ "id": "a-history-of-poland",
+ "title": {
+  "es": "Historia de Polonia",
+  "en": "History of Poland"
+ },
+ "era": {
+  "year": [
+   963,
+   1385
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:History of Poland",
+  "es:Historia de Polonia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia de Polonia",
+    "en": "History of Poland"
+   },
+   "year": 963,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La historia de Polonia abarca tanto la historia del actual Estado de Polonia, como las pasadas entidades políticas y sociales de la región, hasta las antiguas poblaciones prehistóricas. Los pueblos eslavos pueblan este territorio desde hace 1500 años y la historia de Polonia como Estado abarca casi un milenio.",
+    "en": "The history of Poland spans over a thousand years, from medieval tribes, Christianization and monarchy; through Poland's Golden Age, expansionism and becoming one of the largest European powers; to its collapse and partitions, two world wars, communism, and the restoration of democracy."
+   },
+   "photo": "Tobias_Mayer_Carte_de_la_Pologne_1757.jpg",
+   "videoQuery": [
+    "History of Poland"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia de Polonia",
+    "en": "Piast period (10th century–1385)"
+   },
+   "year": 963,
+   "card": {
+    "es": "963",
+    "en": "963"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El territorio de Polonia ha variado enormemente durante su historia. En el siglo XVI durante la Mancomunidad polaco-lituana formaba al estado más grande de Europa, antes de la expansión del Imperio ruso.",
+    "en": "Poland was established as a state under the Piast dynasty, which ruled the country between the 10th and 14th centuries. Historical records referring to the Polish state begin with the rule of Duke Mieszko I, whose reign commenced sometime before 963 and continued until his death in 992."
+   },
+   "videoQuery": [
+    "History of Poland Piast period (10th century–1385)",
+    "History of Poland"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Jagiellonian dynasty (1385–1572)"
+   },
+   "year": 1385,
+   "card": {
+    "es": "1385",
+    "en": "1385"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante la Edad Media, se encontraba dividida en varios grupos rivales de los cuales destacaban los vislanos y polanos, que vieron como su poder aumentó con el dominio de las rutas mercantiles.",
+    "en": "The marriage established a personal Polish–Lithuanian union ruled by the Jagiellonian dynasty. The first in a series of formal \"unions\" was the Union of Krewo of 1385, whereby arrangements were made for the marriage of Jogaila and Jadwiga."
+   },
+   "videoQuery": [
+    "History of Poland Jagiellonian dynasty (1385–1572)",
+    "History of Poland"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Partitioned Poland (1795–1918)"
+   },
+   "year": 1000,
+   "card": {
+    "es": "1000",
+    "en": "1000"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A finales del siglo X, los polanos dirigidos por la dinastía Piast, unificaron el territorio. Durante el gobierno de Miecislao I se mantiene dicha unificación que abarcaba desde el Óder al Vístula y además se aproxima al resto de Europa con su conversión al cristianismo con lo cual se constituye como provincia eclesiástica autónoma en el año 1000.",
+    "en": "Although no sovereign Polish state existed between 1795 and 1918, the idea of Polish independence was kept alive throughout the 19th century. There were a number of uprisings and other armed undertakings waged against the partitioning powers."
+   },
+   "videoQuery": [
+    "History of Poland Partitioned Poland (1795–1918)",
+    "History of Poland"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La historia de Polonia abarca tanto la historia del actual Estado de Polonia, como las pasadas entidades políticas y sociales de la región, hasta las antiguas poblaciones prehistóricas.",
+   "El territorio de Polonia ha variado enormemente durante su historia.",
+   "Durante la Edad Media, se encontraba dividida en varios grupos rivales de los cuales destacaban los vislanos y polanos, que vieron como su poder aumentó con el dominio de las rutas mercantiles.",
+   "A finales del siglo X, los polanos dirigidos por la dinastía Piast, unificaron el territorio."
+  ],
+  "en": [
+   "The history of Poland spans over a thousand years, from medieval tribes, Christianization and monarchy; through Poland's Golden Age, expansionism and becoming one of the largest European powers; to its collapse and partitions, two world wars, communism, and the restoration of democracy.",
+   "Poland was established as a state under the Piast dynasty, which ruled the country between the 10th and 14th centuries.",
+   "The marriage established a personal Polish–Lithuanian union ruled by the Jagiellonian dynasty.",
+   "Although no sovereign Polish state existed between 1795 and 1918, the idea of Polish independence was kept alive throughout the 19th century."
+  ]
+ }
+}

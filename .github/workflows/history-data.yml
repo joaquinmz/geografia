@@ -7,18 +7,23 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: 'candidates | resolve | fetch | further | extra-en | bulk-candidates | bulk-thin | bulk-fetch | lessons-fetch | lessons-media | lessons-media-extra | lessons-video'
+        description: 'candidates | resolve | fetch | further | extra-en | bulk-candidates | bulk-thin | bulk-fetch | lessons-fetch | lessons-media | lessons-media-extra | lessons-video | lessons-build | auto-topics | auto-fetch (varios separados por comas)'
         required: true
         default: candidates
       cat:
         description: 'Categoría (opcional)'
         required: false
+      chain:
+        description: 'Cuántas veces se ha relanzado sola (para no seguir sin fin)'
+        required: false
+        default: '0'
   push:
     branches: ['claude/**']
     paths: ['data/history/request.json']
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: history-data-${{ github.ref }}
@@ -53,6 +58,11 @@ jobs:
         env:
           STEP: ${{ steps.req.outputs.step }}
           CAT: ${{ steps.req.outputs.cat }}
+          # Cada paso largo se para a los 20 min; si queda trabajo, la Action se relanza sola (abajo).
+          MEDIA_MAX_SECONDS: 1200
+          AUTO_MAX_SECONDS: 1200
+          AUTO_LIMIT: 1000
+          MORE_FILE: ${{ runner.temp }}/history-more
         # Varios pasos seguidos separados por comas: "lessons-fetch,lessons-media,lessons-video".
         run: |
           for STEP in ${STEP//,/ }; do
@@ -70,15 +80,19 @@ jobs:
             lessons-media) npm run history:lessons -- media $CAT ;;
             lessons-media-extra) npm run history:lessons -- media-extra $CAT ;;
             lessons-video) npm run history:lessons -- video $CAT ;;
-            *) echo "Paso desconocido: $STEP"; exit 1 ;;
-          esac
+            lessons-build) npm run history:lessons -- build ;;
+            auto-topics) node scripts/history/auto.mjs topics ;;
+            auto-fetch) node scripts/history/auto.mjs fetch $CAT ;;
+            *) echo "Paso desconocido: $STEP"; FAILED=1 ;;
+          esac || FAILED=1
           done
+          exit ${FAILED:-0}
         continue-on-error: true
       - name: Guardar resultados en la rama
         run: |
           git config user.name "history-data-bot"
           git config user.email "history-data-bot@users.noreply.github.com"
-          git add data/history
+          git add data/history public/history/lessons src/components/history/lessons/atlas.json
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -m "Datos de Historia: ${{ steps.req.outputs.step }} ${{ steps.req.outputs.cat }}"
           # Si alguien ha subido algo a la rama mientras corría el paso, se integra antes de subir.
@@ -87,6 +101,17 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: Seguir en otra ejecución si quedó trabajo
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STEP: ${{ steps.req.outputs.step }}
+          CAT: ${{ steps.req.outputs.cat }}
+          CHAIN: ${{ inputs.chain || '0' }}
+        run: |
+          if [ -f "$RUNNER_TEMP/history-more" ] && [ "$CHAIN" -lt 5 ]; then
+            echo "Queda trabajo: relanzo ($((CHAIN + 1)))"
+            gh workflow run history-data.yml --ref "$GITHUB_REF_NAME" -f step="$STEP" -f cat="$CAT" -f chain=$((CHAIN + 1))
+          fi
       - name: Fallar si el paso falló (después de guardar lo conseguido)
         if: steps.exec.outcome == 'failure'
         run: exit 1

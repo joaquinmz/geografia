@@ -1,0 +1,253 @@
+{
+ "id": "a-han-dynasty",
+ "title": {
+  "es": "Dinastía Han",
+  "en": "Han dynasty"
+ },
+ "era": {
+  "year": [
+   -206,
+   220
+  ]
+ },
+ "style": "parchment",
+ "auto": true,
+ "sources": [
+  "en:Han dynasty",
+  "es:Dinastía Han"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Dinastía Han",
+    "en": "Han dynasty"
+   },
+   "year": -206,
+   "card": {
+    "es": "206 a. C.",
+    "en": "206 BC"
+   },
+   "camera": {
+    "center": [
+     108.8572,
+     34.3044
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Dinastía Han",
+     "label": {
+      "es": "Dinastía Han",
+      "en": "Han dynasty"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La dinastía Han fue la segunda dinastía imperial china. Duró desde el año 206 a. C. hasta el 220 d. C. El periodo Han es considerado como una edad dorada en la historia china, y dejó un legado cultural que aún prevalece.",
+    "en": "The Han dynasty was an imperial dynasty of China established by Liu Bang, and preceded by the short-lived Qin dynasty and the interregnum known as the Chu–Han Contention. It was succeeded by the Three Kingdoms period and also briefly interrupted by the Xin dynasty established by the usurping regent Wang Mang."
+   },
+   "photo": "Han_Dynasty_2_BC_(cropped).svg",
+   "videoQuery": [
+    "Han dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Dinastía Han",
+    "en": "History"
+   },
+   "year": -206,
+   "camera": {
+    "center": [
+     108.8572,
+     34.3044
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La dinastía dio nombre al grupo étnico mayoritario de China, la etnia han.",
+    "en": "Within four years, the dynasty's authority had collapsed in a rebellion. Two former rebel leaders, Xiang Yu of Chu and Liu Bang of Han, engaged in a war to determine who would have hegemony over China, which had fissured into Eighteen Kingdoms, each claiming allegiance to either Xiang Yu or Liu Bang."
+   },
+   "videoQuery": [
+    "Han dynasty History",
+    "Han dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Etimología",
+    "en": "Etymology"
+   },
+   "year": -206,
+   "camera": {
+    "center": [
+     108.8572,
+     34.3044
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Según los Registros del Gran Historiador, tras el colapso de la dinastía Qin, el hegemón Xiang Yu nombró a Liu Bang príncipe del pequeño feudo de Hanzhong, llamado así por su ubicación en el río Han.",
+    "en": "According to the Shiji, after the collapse of the Qin dynasty the hegemon Xiang Yu appointed Liu Bang as prince of the small fief of Hanzhong, named after its location on the Han River."
+   },
+   "videoQuery": [
+    "Han dynasty Etymology",
+    "Han dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Etimología",
+    "en": "Etymology"
+   },
+   "year": -206,
+   "camera": {
+    "center": [
+     108.8572,
+     34.3044
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la victoria de Liu Bang en la disputa Chu-Han, la dinastía Han resultante recibió el nombre del feudo de Hanzhong.",
+    "en": "Following Liu Bang's victory in the Chu–Han Contention, the resulting Han dynasty was named after the Hanzhong fief. The Chinese character Han was also an ancient name for the Milky Way or \"Sky River\"."
+   },
+   "videoQuery": [
+    "Han dynasty Etymology",
+    "Han dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": -206,
+   "camera": {
+    "center": [
+     108.8572,
+     34.3044
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En los meses tras la muerte del emperador Qin Shi Huang surgieron revueltas por todos los rincones de China en las que estaban involucrados campesinos, prisioneros, soldados y descendientes de los nobles de los reinos combatientes.",
+    "en": "China's first imperial dynasty was the Qin dynasty. The Qin united the Chinese Warring States by conquest, but their regime became unstable after the death of the first emperor Qin Shi Huang."
+   },
+   "videoQuery": [
+    "Han dynasty History",
+    "Han dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Government and politics"
+   },
+   "year": -206,
+   "card": {
+    "es": "206 a. C.",
+    "en": "206 BC"
+   },
+   "camera": {
+    "center": [
+     108.8572,
+     34.3044
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las continuas insurgencias finalmente acabaron con la dinastía Qin en el 206 a. C. El líder de los insurgentes era Xiang Yu, un destacado comandante militar que, sin embargo, carecía de experiencia política.",
+    "en": "Theoretically, there were no limits to his power. However, state organs with competing interests and institutions such as the court conference—where ministers were convened to reach a majority consensus on an issue—pressured the emperor to accept the advice of his ministers on policy decisions."
+   },
+   "videoQuery": [
+    "Han dynasty Government and politics",
+    "Han dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sociedad y cultura",
+    "en": "Economy"
+   },
+   "year": -206,
+   "camera": {
+    "center": [
+     108.8572,
+     34.3044
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La familia de la época Han era patrilineal y por lo general tenía de cuatro a cinco miembros de la familia nuclear viviendo en cada hogar. Varias generaciones de miembros de la familia extendida no ocupaban la misma casa, a diferencia de las familias de las dinastías posteriores.",
+    "en": "The Han dynasty inherited the ban liang coin type from the Qin. In the beginning of the Han, Emperor Gaozu closed the government mint in favour of private minting of coins."
+   },
+   "videoQuery": [
+    "Han dynasty Economy",
+    "Han dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sociedad y cultura",
+    "en": "Science and technology"
+   },
+   "year": -206,
+   "camera": {
+    "center": [
+     108.8572,
+     34.3044
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "De acuerdo con las normas familiares confucianas, varios miembros de la familia eran tratados con diferentes niveles de respeto e intimidad. Por ejemplo, existían diferentes plazos aceptados para el duelo por la muerte de un padre frente a la de un tío paterno. Los matrimonios estaban muy ritualizados, especialmente para los ricos, e incluían muchos pasos importantes.",
+    "en": "The Han dynasty was a unique period in the development of premodern Chinese science and technology, comparable to the level of scientific and technological growth during the Song dynasty. In the 1st millennium BC, typical ancient Chinese writing materials were bronzeware, oracle bones, and bamboo slips or wooden boards."
+   },
+   "videoQuery": [
+    "Han dynasty Science and technology",
+    "Han dynasty"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La dinastía Han fue la segunda dinastía imperial china.",
+   "Según los Registros del Gran Historiador, tras el colapso de la dinastía Qin, el hegemón Xiang Yu nombró a Liu Bang príncipe del pequeño feudo de Hanzhong, llamado así por su ubicación en el río Han.",
+   "Las continuas insurgencias finalmente acabaron con la dinastía Qin en el 206 a. C. El líder de los insurgentes era Xiang Yu, un destacado comandante militar que, sin embargo, carecía de experiencia política.",
+   "De acuerdo con las normas familiares confucianas, varios miembros de la familia eran tratados con diferentes niveles de respeto e intimidad."
+  ],
+  "en": [
+   "The Han dynasty was an imperial dynasty of China established by Liu Bang, and preceded by the short-lived Qin dynasty and the interregnum known as the Chu–Han Contention.",
+   "According to the Shiji, after the collapse of the Qin dynasty the hegemon Xiang Yu appointed Liu Bang as prince of the small fief of Hanzhong, named after its location on the Han River.",
+   "Theoretically, there were no limits to his power.",
+   "The Han dynasty was a unique period in the development of premodern Chinese science and technology, comparable to the level of scientific and technological growth during the Song dynasty."
+  ]
+ }
+}

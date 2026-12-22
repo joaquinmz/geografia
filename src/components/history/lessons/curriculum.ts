@@ -1,6 +1,8 @@
 // Temario del curso de historia del mundo: de los primeros humanos a hoy, todas las regiones.
 // Una clase está disponible cuando existe public/history/lessons/<id>.json (lo genera history:lessons).
 import type { Text } from '../../../lib/i18n';
+// Clases automáticas montadas desde Wikipedia y Wikidata (lo genera `npm run history:lessons build`).
+import atlas from './atlas.json';
 
 export interface LessonRef { id: string; title: Text; region: Text }
 export interface Unit { id: string; title: Text; period: Text; lessons: LessonRef[] }
@@ -324,7 +326,17 @@ export const COURSES: Course[] = [
     blurb: { es: 'Las ideas que cambiaron cómo entendemos el mundo.', en: 'The ideas that changed how we understand the world.' },
     units: SCIENCE,
   },
-];
+  {
+    id: 'atlas',
+    title: { es: 'Enciclopedia de la historia', en: 'Encyclopedia of history' },
+    blurb: {
+      es: 'Cientos de clases sobre los temas esenciales de la historia, contadas con frases de Wikipedia, fotos y vídeos libres.',
+      en: 'Hundreds of lessons on the essential topics of history, told with Wikipedia sentences and free photos and videos.',
+    },
+    units: atlas as Unit[],
+  },
+  // Un curso sin clases todavía no se enseña.
+].filter((c) => c.units.length);
 
 /** Curso y número de una clase (para el rótulo «Ciencia · clase 3»). */
 export function lessonPlace(id: string) {

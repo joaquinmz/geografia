@@ -1,0 +1,193 @@
+{
+ "id": "a-history-of-china",
+ "title": {
+  "es": "Historia de China",
+  "en": "History of China"
+ },
+ "era": {
+  "year": [
+   1911,
+   1912
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:History of China",
+  "es:Historia de China"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia de China",
+    "en": "History of China"
+   },
+   "year": 1911,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La historia de China, una de las civilizaciones más antiguas del mundo con continuidad hasta la actualidad, tiene sus orígenes en la cuenca del río Huang y Yangtsé donde surgieron las primeras dinastías Xia, Shang y Zhou. La existencia de documentos escritos hace cerca de 3500 años ha permitido el desarrollo en China de una…",
+    "en": "The history of China spans several millennia across a wide geographical area. Chinese civilization originated in the Yellow and Yangtze river basins, evolving into one of the world's oldest cradles of civilization."
+   },
+   "photo": "Territories_of_Dynasties_in_China.gif",
+   "videoQuery": [
+    "History of China"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia de China",
+    "en": "Prehistory"
+   },
+   "year": 1911,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La cultura china, según el mito, se inaugura con los tres emperadores originarios: Fuxi, Shennong y finalmente el Emperador amarillo Huang, este último considerado como el verdadero creador de la cultura china.",
+    "en": "The archaic human species of Homo erectus arrived in Eurasia sometime between 1.3 and 1.8 million years ago and numerous remains of its subspecies have been found in what is now China."
+   },
+   "videoQuery": [
+    "History of China Prehistory",
+    "History of China"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antigua China",
+    "en": "Ancient China"
+   },
+   "year": 1911,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El territorio que actualmente ocupa la República Popular China ha estado poblado desde hace miles de años. Se han encontrado restos de homínidos, que constituyen los antepasados más remotos del ser humano.",
+    "en": "Chinese historians in later periods were accustomed to the notion of one dynasty succeeding another, but the political situation in early China was much more complicated. Hence, as some scholars of China suggest, the Xia and the Shang can refer to political entities that existed concurrently, just as the early Zhou existed at the same time as the Shang."
+   },
+   "videoQuery": [
+    "History of China Ancient China",
+    "History of China"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antigua China",
+    "en": "Prehistory"
+   },
+   "year": 1911,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Así lo demuestran los restos hallados pertenecientes al hombre de Renzidong, el hombre de Yuanmou, el hombre de Nihewan, el hombre de Lantian, el hombre de Nankín o el hombre de Pekín. Posteriormente surgirían otras culturas, como el hombre de Dali, el hombre de Maba, el hombre de Fujian o el hombre de Dingcun.",
+    "en": "The oldest of these is the southwestern Yuanmou Man, dated to c. 1.7 Ma, which lived in a mixed bushland-forest environment alongside chalicotheres, deer, the elephant Stegodon, rhinos, cattle, pigs, and the giant short-faced hyena."
+   },
+   "videoQuery": [
+    "History of China Prehistory",
+    "History of China"
+   ]
+  },
+  {
+   "title": {
+    "es": "Era Moderna",
+    "en": "Imperial China"
+   },
+   "year": 1911,
+   "card": {
+    "es": "1911",
+    "en": "1911"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 10 de octubre de 1911 se produce el Levantamiento de Wuchang, rebelión contra la dinastía Qing en la actual ciudad de Wuhan, que provoca la Revolución de Xinhai, que acabará con el derrocamiento definitivo del último emperador Qing, Puyi, en 1912 dando así fin al periodo conocido como 'antigua China'.",
+    "en": "To emphasise his sole rule, Zheng proclaimed himself Shi Huangdi; the Huangdi title, derived from Chinese mythology, became the standard for subsequent rulers. Based in Xianyang, the empire was a centralized bureaucratic monarchy, a governing scheme which dominated the future of Imperial China."
+   },
+   "videoQuery": [
+    "History of China Imperial China",
+    "History of China"
+   ]
+  },
+  {
+   "title": {
+    "es": "Era Moderna",
+    "en": "Modern period"
+   },
+   "year": 1912,
+   "card": {
+    "es": "1912",
+    "en": "1912"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El líder revolucionario chino Sun Yat-sen, al tener noticia del levantamiento de Wuchang, vuelve a China desde Estados Unidos.",
+    "en": "The provisional government of the Republic of China was formed in Nanjing on 12 March 1912. Sun Yat-sen became President of the Republic of China, but he turned power over to Yuan Shikai, who commanded the New Army."
+   },
+   "videoQuery": [
+    "History of China Modern period",
+    "History of China"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La historia de China, una de las civilizaciones más antiguas del mundo con continuidad hasta la actualidad, tiene sus orígenes en la cuenca del río Huang y Yangtsé donde surgieron las primeras dinastías Xia, Shang y Zhou.",
+   "El territorio que actualmente ocupa la República Popular China ha estado poblado desde hace miles de años. Se han encontrado restos de homínidos, que constituyen los antepasados más remotos del ser humano.",
+   "El 10 de octubre de 1911 se produce el Levantamiento de Wuchang, rebelión contra la dinastía Qing en la actual ciudad de Wuhan, que provoca la Revolución de Xinhai, que acabará con el derrocamiento definitivo del último emperador Qing, Puyi, en 1912 dando así fin al periodo conocido como 'antigua China'.",
+   "El líder revolucionario chino Sun Yat-sen, al tener noticia del levantamiento de Wuchang, vuelve a China desde Estados Unidos."
+  ],
+  "en": [
+   "The history of China spans several millennia across a wide geographical area.",
+   "Chinese historians in later periods were accustomed to the notion of one dynasty succeeding another, but the political situation in early China was much more complicated.",
+   "To emphasise his sole rule, Zheng proclaimed himself Shi Huangdi; the Huangdi title, derived from Chinese mythology, became the standard for subsequent rulers.",
+   "The provisional government of the Republic of China was formed in Nanjing on 12 March 1912."
+  ]
+ }
+}

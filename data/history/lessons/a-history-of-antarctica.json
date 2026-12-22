@@ -1,0 +1,269 @@
+{
+ "id": "a-history-of-antarctica",
+ "title": {
+  "es": "Historia de la Antártida",
+  "en": "History of Antarctica"
+ },
+ "era": {
+  "year": [
+   1418,
+   1959
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:History of Antarctica",
+  "es:Historia de la Antártida"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia de la Antártida",
+    "en": "History of Antarctica"
+   },
+   "year": 1418,
+   "camera": {
+    "center": [
+     39.5833,
+     -67.25
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:History of Antarctica",
+     "label": {
+      "es": "Historia de la Antártida",
+      "en": "History of Antarctica"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La Antártida no cuenta con población nativa originaria, por lo tanto su historia humana no comienza sino hasta el siglo XIX, cuando el continente fue comprobadamente descubierto.",
+    "en": "The history of Antarctica emerges from early Western theories of a vast continent, known as Terra Australis, believed to exist in the far south of the globe. The term Antarctic, referring to the opposite of the Arctic Circle, was coined by Marinus of Tyre in the 2nd century AD."
+   },
+   "photo": "James_Weddell_Expedition.jpg",
+   "videoQuery": [
+    "History of Antarctica"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia de la Antártida",
+    "en": "Early exploration"
+   },
+   "year": 1821,
+   "card": {
+    "es": "1821",
+    "en": "1821"
+   },
+   "camera": {
+    "center": [
+     39.5833,
+     -67.25
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El crédito por su descubrimiento entre los años 1820/1821 se disputa entre un mercader británico, un explorador y científico ruso, y un cazador de focas estadounidense. Este último la avistó en el año 1821 cuando observó desde lejos las montañas de la península Antártica que se extienden hacia Tierra del Fuego. Mientras que Andrew MacFarlane…",
+    "en": "Aristotle speculated, \"Now since there must be a region bearing the same relation to the southern pole as the place we live in bears to our pole...\"."
+   },
+   "videoQuery": [
+    "History of Antarctica Early exploration",
+    "History of Antarctica"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antiguas teorías",
+    "en": "History of Antarctica"
+   },
+   "year": 1821,
+   "camera": {
+    "center": [
+     39.5833,
+     -67.25
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el Mundo occidental, la creencia en una Terra Australis —un vasto continente localizado en el extremo sur del globo para «equilibrar» a las vastas tierras del norte: Europa, Asia y América del Norte— ha existido por siglos.",
+    "en": "The rounding of the Cape of Good Hope and Cape Horn in the 15th and 16th centuries proved that Terra Australis Incognita, if it existed, was a continent in its own right."
+   },
+   "videoQuery": [
+    "History of Antarctica",
+    "History of Antarctica"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antiguas teorías",
+    "en": "Heroic Age of Antarctic Exploration"
+   },
+   "year": 1772,
+   "card": {
+    "es": "1772",
+    "en": "1772"
+   },
+   "camera": {
+    "center": [
+     39.5833,
+     -67.25
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los mapas europeos continuaron mostrando esta tierra hipotética hasta que el Capitán James Cook y las tripulaciones de sus barcos Resolution y Adventure cruzaron tres veces el círculo polar antártico entre 1772 y 1775 desacreditando el mito.",
+    "en": "During this period the Antarctic continent became the focus of an international effort that resulted in intensive scientific and geographical exploration and in which 17 major Antarctic expeditions were launched from ten countries."
+   },
+   "videoQuery": [
+    "History of Antarctica Heroic Age of Antarctic Exploration",
+    "History of Antarctica"
+   ]
+  },
+  {
+   "title": {
+    "es": "Descubrimiento y exploración de las regiones australes",
+    "en": "Early exploration"
+   },
+   "year": 1418,
+   "card": {
+    "es": "1418",
+    "en": "1418"
+   },
+   "camera": {
+    "center": [
+     39.5833,
+     -67.25
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "No fue hasta que el príncipe Enrique el navegante comienza en 1418 incentivando la penetración en la zona tórrida en un esfuerzo por alcanzar la India circunnavegando África cuando la exploración del hemisferio sur comienza.",
+    "en": "It was not until Prince Henry the Navigator began in 1418 to encourage the penetration of the torrid zone in the effort to reach India by circumnavigating Africa that European exploration of the southern hemisphere began."
+   },
+   "videoQuery": [
+    "History of Antarctica Early exploration",
+    "History of Antarctica"
+   ]
+  },
+  {
+   "title": {
+    "es": "Tensión política",
+    "en": "Political history"
+   },
+   "year": 1539,
+   "card": {
+    "es": "1539",
+    "en": "1539"
+   },
+   "camera": {
+    "center": [
+     39.5833,
+     -67.25
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Antes del inicio de la Segunda Guerra Mundial, un avión alemán dejó caer marcadores con esvásticas a través de la Tierra de la Reina Maud en una tentativa de crear una reclamación territorial.",
+    "en": "The capitulación granted to the conquistador Pedro Sánchez de la Hoz in 1539 by the King of Spain, Charles V, explicitly included all lands south of the Straits of Magellan, and to the East and West the borders were the ones specified in the Treaty of Tordesillas and Zaragoza, respectively, thus creating the Governorate of Terra Australis."
+   },
+   "videoQuery": [
+    "History of Antarctica Political history",
+    "History of Antarctica"
+   ]
+  },
+  {
+   "title": {
+    "es": "Más expediciones",
+    "en": "Recent history"
+   },
+   "year": 1956,
+   "card": {
+    "es": "1956",
+    "en": "1956"
+   },
+   "camera": {
+    "center": [
+     39.5833,
+     -67.25
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "No fue hasta el 31 de octubre de 1956 que alguien puso pie sobre el polo sur otra vez; aquel día el Contraalmirante George J. Dufek de la marina estadounidense aterriza exitosamente un avión R4D Skytrain.",
+    "en": "In May 1965, the American physicist Carl R. Disch went missing during the course of his routine research near Byrd Station, Antarctica. His body was never found. A baby, named Emilio Marcos de Palma, was born near Hope Bay on 7 January 1978, becoming the first baby born on the continent."
+   },
+   "videoQuery": [
+    "History of Antarctica Recent history",
+    "History of Antarctica"
+   ]
+  },
+  {
+   "title": {
+    "es": "El Tratado Antártico y la historia reciente",
+    "en": "Women in Antarctica"
+   },
+   "year": 1959,
+   "card": {
+    "es": "1959",
+    "en": "1959"
+   },
+   "camera": {
+    "center": [
+     39.5833,
+     -67.25
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Tratado Antártico fue firmado el 1 de diciembre de 1959 y entró en vigencia el 23 de junio de 1961. Entre otras medidas, este tratado limita la actividad militar en la Antártida al apoyo de la actividad científica.",
+    "en": "Women did not explore Antarctica until well into the 1950s. A few pioneering women visited the Antarctic land and waters prior to the 1950s and many women requested to go on early expeditions, but were turned away."
+   },
+   "videoQuery": [
+    "History of Antarctica Women in Antarctica",
+    "History of Antarctica"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Antártida no cuenta con población nativa originaria, por lo tanto su historia humana no comienza sino hasta el siglo XIX, cuando el continente fue comprobadamente descubierto.",
+   "En el Mundo occidental, la creencia en una Terra Australis —un vasto continente localizado en el extremo sur del globo para «equilibrar» a las vastas tierras del norte: Europa, Asia y América del Norte— ha existido por siglos.",
+   "Antes del inicio de la Segunda Guerra Mundial, un avión alemán dejó caer marcadores con esvásticas a través de la Tierra de la Reina Maud en una tentativa de crear una reclamación territorial.",
+   "El Tratado Antártico fue firmado el 1 de diciembre de 1959 y entró en vigencia el 23 de junio de 1961."
+  ],
+  "en": [
+   "The history of Antarctica emerges from early Western theories of a vast continent, known as Terra Australis, believed to exist in the far south of the globe.",
+   "The rounding of the Cape of Good Hope and Cape Horn in the 15th and 16th centuries proved that Terra Australis Incognita, if it existed, was a continent in its own right.",
+   "The capitulación granted to the conquistador Pedro Sánchez de la Hoz in 1539 by the King of Spain, Charles V, explicitly included all lands south of the Straits of Magellan, and to the East and West the borders were the ones specified in the Treaty of Tordesillas and Zaragoza, respectively, thus creating the Governorate of Terra Australis.",
+   "Women did not explore Antarctica until well into the 1950s."
+  ]
+ }
+}

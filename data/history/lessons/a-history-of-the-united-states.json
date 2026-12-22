@@ -1,0 +1,258 @@
+{
+ "id": "a-history-of-the-united-states",
+ "title": {
+  "es": "Historia de los Estados Unidos",
+  "en": "History of the United States"
+ },
+ "era": {
+  "year": [
+   1000,
+   1861
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:History of the United States",
+  "es:Historia de los Estados Unidos"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia de los Estados Unidos",
+    "en": "History of the United States"
+   },
+   "year": 1492,
+   "card": {
+    "es": "1492",
+    "en": "1492"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "840"
+   ],
+   "text": {
+    "es": "La fecha de comienzo de la historia de Estados Unidos es tema de debate entre los historiadores. Los libros de texto más antiguos comienzan con la llegada de Cristóbal Colón el 12 de octubre de 1492 o alrededor de 1600, con la llegada del navío Mayflower.",
+    "en": "The history of the United States spans tens of thousands of years of Indigenous civilization; their descendants include but may not be limited to 575 federally recognized tribes."
+   },
+   "photo": "Greater_coat_of_arms_of_the_United_States.svg",
+   "videoQuery": [
+    "History of the United States"
+   ]
+  },
+  {
+   "title": {
+    "es": "Civilizaciones precolombinas",
+    "en": "Indigenous period"
+   },
+   "year": 1492,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los Anasazi eran un conjunto de tribus amerindias de la superárea cultural de Oasisamérica. Ocupaban, en varios grupos, la superficie de los estados actuales de Colorado, Utah, Arizona y Nuevo México.",
+    "en": "It is not definitively known how or when Native Americans first settled the Americas. The prevailing theory proposes that people from Eurasia followed game across Beringia, a land bridge that connected Siberia to present-day Alaska during the Ice Age, and then spread southward, perhaps as early as 30,000 years ago."
+   },
+   "videoQuery": [
+    "History of the United States Indigenous period",
+    "History of the United States"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primeros europeos en territorio norteamericano",
+    "en": "European colonization (1075–1754)"
+   },
+   "year": 1000,
+   "card": {
+    "es": "1000",
+    "en": "1000"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se sabe que alrededor del año 1000, un grupo de vikingos establecidos en Groenlandia navegaron hacia la costa oriental de América del Norte bajo el mando de Leif Eriksson, arribando a un lugar que llamaron Vinland.",
+    "en": "The earliest recorded European mention of America is in a treatise by the medieval chronicler Adam of Bremen, circa 1075, where it is referred to as Vinland. It is also extensively referred to in the Norse Vinland sagas."
+   },
+   "videoQuery": [
+    "History of the United States European colonization (1075–1754)",
+    "History of the United States"
+   ]
+  },
+  {
+   "title": {
+    "es": "Colonización británica en Norteamérica",
+    "en": "European colonization (1075–1754)"
+   },
+   "year": 1000,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Estados Unidos surgió a partir de la colonización británica de América, protagonizada por oleadas de inmigrantes británicos entre los siglos XVII y XVIII. Estos fundaron las Trece Colonias en la costa atlántica del subcontinente norteamericano, al este de los montes Apalaches.",
+    "en": "The strongest archaeological evidence of the existence of Norse settlements in America is located in Canada; there is significant scholarly debate as to whether Norse explorers also made landfall in New England."
+   },
+   "videoQuery": [
+    "History of the United States European colonization (1075–1754)",
+    "History of the United States"
+   ]
+  },
+  {
+   "title": {
+    "es": "Colonización no británica y la guerra franco-india",
+    "en": "Indigenous period"
+   },
+   "year": 1619,
+   "card": {
+    "es": "1619",
+    "en": "1619"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Con el paso del tiempo, las colonias británicas de América del Norte fueron ocupadas también por muchos grupos de origen no británico: agricultores alemanes se establecieron en Pensilvania; los suecos fundaron la colonia de Delaware; y los primeros esclavos africanos llegaron a Virginia en 1619.",
+    "en": "These early inhabitants, called Paleo-Indians, soon diversified into hundreds of culturally distinct groups. By 10,000 BCE, humans had already been well-established throughout North America. Originally, Paleo-Americans hunted Ice Age megafauna like mammoths, but as they began to go extinct, people turned instead to bison as a food source, and later foraging for berries and seeds."
+   },
+   "videoQuery": [
+    "History of the United States Indigenous period",
+    "History of the United States"
+   ]
+  },
+  {
+   "title": {
+    "es": "La Independencia",
+    "en": "Early republic (1793–1830)"
+   },
+   "year": 1619,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La ayuda dada a los británicos por parte de los colonos norteamericanos no fue recompensada por el gobierno de Londres.",
+    "en": "The major accomplishment of the Washington Administration was the creation of a strong national government that was recognized by all Americans."
+   },
+   "videoQuery": [
+    "History of the United States Early republic (1793–1830)",
+    "History of the United States"
+   ]
+  },
+  {
+   "title": {
+    "es": "Estados Unidos entre 1789 y 1861",
+    "en": "Early republic (1793–1830)"
+   },
+   "year": 1797,
+   "card": {
+    "es": "1797",
+    "en": "1797"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1797, a George Washington le sucedió otro federalista, John Adams, quien se vio envuelto en una guerra naval no declarada contra la Francia de Napoleón, la Cuasi-Guerra.",
+    "en": "The United States Electoral College chose George Washington as the first President in 1789. The national capital moved from New York to Philadelphia in 1790 and finally, in 1800, to Washington, D.C."
+   },
+   "videoQuery": [
+    "History of the United States Early republic (1793–1830)",
+    "History of the United States"
+   ]
+  },
+  {
+   "title": {
+    "es": "La Guerra de Secesión (1861-1865)",
+    "en": "Civil War and Reconstruction (1848–1877)"
+   },
+   "year": 1861,
+   "card": {
+    "es": "1861",
+    "en": "1861"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "De los treinta y cuatro estados de Estados Unidos en febrero de 1861, siete estados esclavistas del sur individualmente declararon su secesión de los Estados Unidos para formar los Estados Confederados de América, o el Sur.",
+    "en": "The central issue after 1848 was the expansion of slavery, with the anti-slavery elements in the North pitted against the pro-slavery elements in the South. By 1860, there were four million slaves in the South."
+   },
+   "videoQuery": [
+    "History of the United States Civil War and Reconstruction (1848–1877)",
+    "History of the United States"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La fecha de comienzo de la historia de Estados Unidos es tema de debate entre los historiadores.",
+   "Se sabe que alrededor del año 1000, un grupo de vikingos establecidos en Groenlandia navegaron hacia la costa oriental de América del Norte bajo el mando de Leif Eriksson, arribando a un lugar que llamaron Vinland.",
+   "La ayuda dada a los británicos por parte de los colonos norteamericanos no fue recompensada por el gobierno de Londres.",
+   "De los treinta y cuatro estados de Estados Unidos en febrero de 1861, siete estados esclavistas del sur individualmente declararon su secesión de los Estados Unidos para formar los Estados Confederados de América, o el Sur."
+  ],
+  "en": [
+   "The history of the United States spans tens of thousands of years of Indigenous civilization; their descendants include but may not be limited to 575 federally recognized tribes.",
+   "The earliest recorded European mention of America is in a treatise by the medieval chronicler Adam of Bremen, circa 1075, where it is referred to as Vinland.",
+   "The major accomplishment of the Washington Administration was the creation of a strong national government that was recognized by all Americans.",
+   "The central issue after 1848 was the expansion of slavery, with the anti-slavery elements in the North pitted against the pro-slavery elements in the South."
+  ]
+ }
+}

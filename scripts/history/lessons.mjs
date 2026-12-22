@@ -5,11 +5,14 @@
 //   node scripts/history/lessons.mjs build     → public/history/lessons/<id>.json + index.json
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { getJson } from './lib/http.mjs';
 import { getMediaInfos, getPhotoInfos } from './lib/commons.mjs';
 import { checkLessonText } from './lib/lessons.mjs';
 
 const DIR = 'data/history/lessons';
+// Marca para la Action: un paso se paró por tiempo y hay que volver a lanzarla para seguir.
+const MORE = process.env.MORE_FILE ?? '/tmp/history-more';
 const OUT = 'public/history/lessons';
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const ids = (sub) => (existsSync(join(DIR, sub)) ? readdirSync(join(DIR, sub)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)) : []);
@@ -86,7 +89,7 @@ async function fetchMedia() {
   const stopAt = Date.now() + Number(process.env.MEDIA_MAX_SECONDS ?? 1500) * 1000;
   for (const id of ids('raw')) {
     if (only && id !== only) continue;
-    if (Date.now() > stopAt) { console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
+    if (Date.now() > stopAt) { writeFileSync(MORE, 'more\n'); console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
     if (!only && existsSync(join(DIR, 'media', `${id}.json`))) continue;
     const raw = readJson(join(DIR, 'raw', `${id}.json`));
     const found = new Map(); // archivo → { caption: {es?, en?}, from }
@@ -180,7 +183,7 @@ async function fetchMediaExtra() {
   const stopAt = Date.now() + Number(process.env.MEDIA_MAX_SECONDS ?? 1500) * 1000;
   for (const id of ids('')) {
     if (id === 'curriculum' || (only && id !== only)) continue;
-    if (Date.now() > stopAt) { console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
+    if (Date.now() > stopAt) { writeFileSync(MORE, 'more\n'); console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
     const path = join(DIR, 'media', `${id}.json`);
     if (!existsSync(path)) continue;
     const lesson = readJson(join(DIR, `${id}.json`));
@@ -245,19 +248,21 @@ async function fetchVideos() {
     if (id === 'curriculum' || (only && id !== only)) continue;
     const path = join(DIR, 'video', `${id}.json`);
     if (!only && existsSync(path)) continue;
-    if (Date.now() > stopAt) { console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
+    if (Date.now() > stopAt) { writeFileSync(MORE, 'more\n'); console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
     const lesson = readJson(join(DIR, `${id}.json`));
     const [y0, y1] = lesson.era.year ?? [-1e9, -1e9];
     const have = new Set();
     const items = [];
     for (const [i, s] of lesson.scenes.entries()) {
+      // Clases automáticas: vídeo en una de cada tres escenas y una sola búsqueda (ahorra minutos de la Action).
+      if (lesson.auto && i % 3) continue;
       let got = 0;
-      for (const q of videoQueries(s)) {
+      for (const q of lesson.auto ? videoQueries(s).slice(0, 1) : videoQueries(s)) {
         if (got >= 3) break;
         const found = [];
         found.push(...(await commonsVideos(q, have)));
         if (NASA_LESSONS.has(id)) found.push(...(await nasaItems({ scenes: [{ title: { en: q } }] })).filter((x) => x.type === 'video'));
-        if (y1 >= 1895) found.push(...(await archiveItems({ era: lesson.era, scenes: [{ title: { en: q } }] })));
+        if (y1 >= 1895 && !(lesson.auto && i)) found.push(...(await archiveItems({ era: lesson.era, scenes: [{ title: { en: q } }] })));
         for (const it of found) {
           const key = it.file;
           if (have.has(key) || got >= 3) continue;
@@ -442,9 +447,72 @@ function buildAll() {
     console.log(`✓ ${id}: ${scenes.length} escenas, ${extra.flat().length} fotos/vídeos extra`);
   }
   writeFileSync(join(OUT, 'index.json'), JSON.stringify({ ready, covers }));
+  writeAtlas(ready);
 }
 
-const cmd = process.argv[2];
+// ---------- Curso «Enciclopedia de la historia»: las clases automáticas (scripts/history/auto.mjs) ----------
+const fmtY = (y, lang) => (y < 0 ? `${-y} ${lang === 'es' ? 'a. C.' : 'BC'}` : String(y));
+const span = ([a, b], lang) => (a === b - 1 || a === b ? fmtY(a, lang) : `${fmtY(a, lang)}–${fmtY(b, lang)}`);
+// Las listas de nivel 4 y 5 nombran sus secciones de forma distinta: se unifican y se traducen.
+const H2 = {
+  Prehistory: ['Prehistoria', 1], Ancient: ['Antigüedad', 2], 'Post-classical': ['Edad Media', 3], 'Early modern': ['Edad Moderna', 4],
+  Modern: ['Mundo moderno', 5], Contemporary: ['Mundo actual', 6], 'History by continent and region': ['Historia por continentes', 7],
+  'History by country': ['Historia por países', 8], 'Historical cities': ['Ciudades históricas', 9], 'History by topic': ['Historia por temas', 10],
+  'History by ethnicity': ['Historia por pueblos', 11], Basics: ['Fundamentos', 12], 'Auxiliary historical sciences': ['Ciencias auxiliares de la historia', 13],
+};
+const H2_ALIAS = {
+  'History by country, small region and city': 'History by country', 'Historical cities, towns and archaeological sites': 'Historical cities',
+  'History by subject matter': 'History by topic', 'History by continent and large region': 'History by continent and region', History: 'Basics',
+};
+const H3 = {
+  General: 'General', Africa: 'África', Americas: 'América', Asia: 'Asia', Europe: 'Europa', Oceania: 'Oceanía', 'Colonial empires': 'Imperios coloniales',
+  'World War I': 'Primera Guerra Mundial', 'World War II': 'Segunda Guerra Mundial', 'History of art': 'Arte', 'History of philosophy and religion': 'Filosofía y religión',
+  'History of science and technology': 'Ciencia y tecnología', 'History of society': 'Sociedad', 'History of games and sport': 'Juegos y deporte',
+  'History of everyday life': 'Vida cotidiana', 'History of Eurasia': 'Eurasia', 'History of other continents': 'Otros continentes', 'North America': 'Norteamérica',
+  'South America': 'Sudamérica', 'Paleolithic and Mesolithic': 'Paleolítico y Mesolítico', Neolithic: 'Neolítico', Archaeology: 'Arqueología',
+  'Auxiliary sciences of history': 'Ciencias auxiliares',
+};
+export function unitOf(raw) {
+  let [h2, h3] = raw.replace(/\s+:\s*/g, ': ').split(' · ');
+  h2 = H2_ALIAS[h2] ?? h2;
+  if (h3) {
+    h3 = h3.replace(/^(Ancient|Medieval|Post-classical|Early modern|Modern)\s+(?!:)/, '').replace(/^.*:\s*General$/, 'General');
+    if (h3 === 'History of society and the social sciences') h3 = 'History of society';
+  }
+  if (h2 === 'Basics' && h3 === 'General') h3 = undefined;
+  const key = [h2, h3].filter(Boolean).join(' · ');
+  const es = [H2[h2]?.[0] ?? h2, h3 ? H3[h3] ?? h3 : null].filter(Boolean).join(' · ');
+  return { key, es, rank: H2[h2]?.[1] ?? 20 };
+}
+/** Temario del curso, por unidades (las secciones de la lista de Wikipedia), en src para que entre en la app. */
+function writeAtlas(ready) {
+  const topicsPath = 'data/history/auto/topics.json';
+  const topics = existsSync(topicsPath) ? readJson(topicsPath) : [];
+  const units = new Map();
+  for (const t of topics) {
+    if (!ready.includes(t.id)) continue;
+    const L = readJson(join(DIR, `${t.id}.json`));
+    const u = unitOf(t.unit);
+    if (!units.has(u.key)) units.set(u.key, Object.assign([], { meta: u }));
+    units.get(u.key).push({ id: t.id, title: L.title, region: { es: span(L.era.year, 'es'), en: span(L.era.year, 'en') }, y: L.era.year[0], y1: L.era.year[1] });
+  }
+  const out = [...units.entries()].sort((a, b) => a[1].meta.rank - b[1].meta.rank).map(([name, list], i) => {
+    list.sort((a, b) => a.y - b.y);
+    const y0 = Math.min(...list.map((l) => l.y));
+    const y1 = Math.max(...list.map((l) => l.y1));
+    return {
+      id: `at${i + 1}`,
+      title: { es: list.meta.es, en: name },
+      period: { es: span([y0, y1], 'es'), en: span([y0, y1], 'en') },
+      lessons: list.map(({ y, y1: _y1, ...l }) => l),
+    };
+  });
+  writeFileSync('src/components/history/lessons/atlas.json', JSON.stringify(out));
+  console.log(`Enciclopedia: ${out.reduce((n, u) => n + u.lessons.length, 0)} clases en ${out.length} unidades`);
+}
+
+// Solo como programa (al importarlo desde otro script no hace nada).
+const cmd = import.meta.url === pathToFileURL(process.argv[1] ?? '').href ? process.argv[2] : null;
 if (cmd === 'fetch') await fetchAll();
 else if (cmd === 'media') await fetchMedia();
 else if (cmd === 'media-extra') await fetchMediaExtra();

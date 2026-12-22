@@ -1,0 +1,239 @@
+{
+ "id": "a-history-of-mexico",
+ "title": {
+  "es": "Historia de México",
+  "en": "History of Mexico"
+ },
+ "era": {
+  "year": [
+   1740,
+   1741
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:History of Mexico",
+  "es:Historia de México"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia de México",
+    "en": "History of Mexico"
+   },
+   "year": 1740,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La historia de México es el conjunto de procesos y acontecimientos del territorio que actualmente ocupa México, país ubicado al norte de América, así como la narración e interpretación de este pasado.",
+    "en": "The history of Mexico encompasses over 13,000 years between the initial migration of indigenous peoples and the modern day. Central and southern Mexico saw the rise and fall of complex indigenous civilizations such as the Olmecs, Mayas and Aztecs."
+   },
+   "photo": "Mayan_Frieze_from_Classic_Era_-_Palenque_Archaeological_Site_Museum_-_Chiapas_-_Mexico_-_01_(15057686313).jpg",
+   "videoQuery": [
+    "History of Mexico"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia de México",
+    "en": "Pre-Columbian civilizations"
+   },
+   "year": 1740,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Para organizarlo, se recurre a la periodización, mediante la cual se establecen divisiones cronológicas a partir de aspectos políticos, económicos, sociales o culturales. Estas divisiones son más bien convenciones que facilitan su estudio.",
+    "en": "Large and complex civilizations developed in the center and southern regions of Mexico in what has come to be known as Mesoamerica. The civilizations that rose and declined over millennia were characterized by:"
+   },
+   "videoQuery": [
+    "History of Mexico Pre-Columbian civilizations",
+    "History of Mexico"
+   ]
+  },
+  {
+   "title": {
+    "es": "Periodización",
+    "en": "Major civilizations"
+   },
+   "year": 1740,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La periodización es un recurso narrativo y metodológico que consiste en dividir el tiempo histórico en distintas etapas que facilitan su estudio y la explicación de los procesos del pasado.",
+    "en": "During the pre-Columbian period, many city-states, kingdoms, and empires competed for power and prestige. Ancient Mexico can be said to have produced five major civilizations: the Olmec, Maya, Teotihuacan, Toltec, and Aztec."
+   },
+   "videoQuery": [
+    "History of Mexico Major civilizations",
+    "History of Mexico"
+   ]
+  },
+  {
+   "title": {
+    "es": "Etapa lítica",
+    "en": "The Age of Santa Anna (1829–1854)"
+   },
+   "year": 1740,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El periodo lítico o periodo arcaico a un nivel más global puede situarse dentro del Paleoamericano, periodo historiográfico de la historia de América; toma su nombre de «lítico»: \"relacionado con las piedras\", en referencia a los primeros instrumentos utilizados.",
+    "en": "In much of Spanish America, soon after its independence, military strongmen or caudillos dominated politics, and this period is often called \"The Age of Caudillismo.\" In Mexico, from the late 1820s to the mid-1850s, the period is often called the \"Age of Santa Anna,\" named for the general and politician Antonio López de Santa Anna."
+   },
+   "videoQuery": [
+    "History of Mexico The Age of Santa Anna (1829–1854)",
+    "History of Mexico"
+   ]
+  },
+  {
+   "title": {
+    "es": "Era prehispánica",
+    "en": "New Spain"
+   },
+   "year": 1740,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se considera la última área cultural en desarrollarse, provocado por la carencia de agua en la región. Sus vestigios más antiguos se estiman entre los 5000 y 3500 años. Se ubica en el corazón de Aridoamérica abarcando los actuales territorios mexicanos de Chihuahua y Sonora; y los territorios estadounidenses de Arizona, Nuevo México, Nevada, Colorado…",
+    "en": "Colonial Mexico had key elements to attract Spanish immigrants: dense and politically complex indigenous populations that could be compelled to work and vast mineral wealth, especially major silver deposits. This wealth made Spain a dominant power in Europe."
+   },
+   "videoQuery": [
+    "History of Mexico New Spain",
+    "History of Mexico"
+   ]
+  },
+  {
+   "title": {
+    "es": "Conquista",
+    "en": "Independence era (1808–1829)"
+   },
+   "year": 1740,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A finales del siglo XV y principios del XVI, el Reino de España, al igual que otras potencias europeas como Portugal, buscaba intensamente nuevas rutas comerciales hacia Asia. El objetivo era acceder directamente a productos valiosos como la seda, el oro y, especialmente, las especias, evitando los intermediarios comerciales tradicionales.",
+    "en": "Later, Mexico would see the return of the Spanish monarchy and a later stalemate with insurgent guerrilla forces. Events in Spain during the Peninsular War and the Trienio Liberal upended the situation in New Spain."
+   },
+   "videoQuery": [
+    "History of Mexico Independence era (1808–1829)",
+    "History of Mexico"
+   ]
+  },
+  {
+   "title": {
+    "es": "Virreinato de Nueva España",
+    "en": "Struggle between liberals and conservatives, 1855–1876"
+   },
+   "year": 1740,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La época colonial fue la base del mosaico cultural y racial del actual México. En su seno se fusionaron a lo largo de los 300 años las culturas indígenas y europeas.",
+    "en": "Mexico experienced civil war and foreign intervention that established a monarchy with the support of Mexican conservatives. The fall of the empire of Maximilian of Mexico and his execution in 1867 ushered in a period of relative peace but economic stagnation during the Restored Republic."
+   },
+   "videoQuery": [
+    "History of Mexico Struggle between liberals and conservatives, 1855–1876",
+    "History of Mexico"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra de Independencia",
+    "en": "Porfiriato (1876–1910)"
+   },
+   "year": 1740,
+   "card": {
+    "es": "1740",
+    "en": "1740"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las reformas borbónicas que el gobierno de la metrópoli comenzó a implementar en las colonias del Imperio español en América, a partir de la década de 1740, con el fin de revitalizar la influencia y poderío español, perdidos luego de las guerras de principio de siglo, iniciaron un proceso de degradación del orden político, económico…",
+    "en": "The rule of Porfirio Díaz was dedicated to the rule by law, suppression of violence and modernization of the country. Diaz was a military commander on the liberal side in the 1860s who seized power in a coup in 1876, established a dictatorship, and ruled in collaboration with the landed oligarchy."
+   },
+   "videoQuery": [
+    "History of Mexico Porfiriato (1876–1910)",
+    "History of Mexico"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La historia de México es el conjunto de procesos y acontecimientos del territorio que actualmente ocupa México, país ubicado al norte de América, así como la narración e interpretación de este pasado.",
+   "La periodización es un recurso narrativo y metodológico que consiste en dividir el tiempo histórico en distintas etapas que facilitan su estudio y la explicación de los procesos del pasado.",
+   "A finales del siglo XV y principios del XVI, el Reino de España, al igual que otras potencias europeas como Portugal, buscaba intensamente nuevas rutas comerciales hacia Asia.",
+   "Las reformas borbónicas que el gobierno de la metrópoli comenzó a implementar en las colonias del Imperio español en América, a partir de la década de 1740, con el fin de revitalizar la influencia y poderío español, perdidos luego de las guerras de principio de siglo, iniciaron un proceso de degradación del orden político, económico…"
+  ],
+  "en": [
+   "The history of Mexico encompasses over 13,000 years between the initial migration of indigenous peoples and the modern day.",
+   "During the pre-Columbian period, many city-states, kingdoms, and empires competed for power and prestige.",
+   "Later, Mexico would see the return of the Spanish monarchy and a later stalemate with insurgent guerrilla forces.",
+   "The rule of Porfirio Díaz was dedicated to the rule by law, suppression of violence and modernization of the country."
+  ]
+ }
+}
