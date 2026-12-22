@@ -1,0 +1,184 @@
+{
+  "id": "r03-latam-siglo-xx",
+  "title": {
+    "es": "América Latina en el siglo XX: revoluciones y democracia",
+    "en": "20th-century Latin America: revolutions and democracy"
+  },
+  "era": {
+    "year": [1952, 1990]
+  },
+  "style": "night",
+  "books": [
+    { "title": "Historia contemporánea de América Latina", "author": "Tulio Halperin Donghi", "year": 1969 },
+    { "title": "Born in Blood and Fire", "author": "John Charles Chasteen", "year": 2001 }
+  ],
+  "aliases": {
+    "Cuba": "Cuba",
+    "Habana": "Havana",
+    "Fidel": "Fidel",
+    "Castro": "Castro",
+    "Batista": "Batista",
+    "Estados": "United",
+    "Unidos": "States",
+    "Unión": "Soviet",
+    "Soviética": "Union",
+    "Brasil": "Brazil",
+    "Brasilia": "Brasília",
+    "Chile": "Chile",
+    "Santiago": "Santiago",
+    "Salvador": "Salvador",
+    "Allende": "Allende",
+    "Argentina": "Argentina",
+    "Buenos": "Buenos",
+    "Aires": "Aires",
+    "Videla": "Videla",
+    "Madres": "Mothers",
+    "Plaza": "Plaza",
+    "Mayo": "Mayo",
+    "América": "Latin",
+    "Latina": "America"
+  },
+  "sources": [
+    "es:Revolución cubana",
+    "es:Crisis de los misiles de Cuba",
+    "es:Golpe de Estado en Chile de 1973",
+    "es:Madres de Plaza de Mayo",
+    "es:Salvador Allende",
+    "en:Cuban Revolution",
+    "en:Cuban Missile Crisis",
+    "en:1973 Chilean coup d'état",
+    "en:Mothers of Plaza de Mayo",
+    "en:Salvador Allende",
+    "en:Havana",
+    "en:Santiago",
+    "en:Buenos Aires",
+    "en:Brasília"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "1959: la Revolución cubana", "en": "1959: the Cuban Revolution" },
+      "year": 1959,
+      "card": { "es": "1959 · La Habana", "en": "1959 · Havana" },
+      "camera": { "center": [-79.5, 22.0], "zoom": 5.8, "duration": 4200 },
+      "zones": [
+        { "ids": ["192"], "color": "#ef4444", "label": { "es": "Revolución cubana (1959)", "en": "Cuban Revolution (1959)" } }
+      ],
+      "markers": [
+        { "label": { "es": "La Habana", "en": "Havana" }, "place": "en:Havana", "kind": "star" }
+      ],
+      "text": {
+        "es": "En enero de 1959 el movimiento guerrillero liderado por Fidel Castro derrocó a la dictadura de Fulgencio Batista en Cuba. La Revolución cubana transformó radicalmente la política latinoamericana en plena Guerra Fría.",
+        "en": "In 1959, the revolutionary movement led by Fidel Castro overthrew dictator Fulgencio Batista in Cuba. The Cuban Revolution reshaped Cold War politics across all of Latin America."
+      },
+      "photo": "Fidel_Castro_and_his_men_in_the_Sierra_Maestra.jpg"
+    },
+    {
+      "title": { "es": "Octubre de 1962: 13 días al borde de la guerra nuclear", "en": "October 1962: 13 days on the nuclear brink" },
+      "year": 1962,
+      "card": { "es": "13 días · Octubre de 1962", "en": "13 days · October 1962" },
+      "camera": { "center": [-82.3885, 23.1166], "zoom": 5.0, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Crisis de los misiles", "en": "Cuban Missile Crisis" }, "place": "es:Crisis de los misiles de Cuba", "kind": "battle" }
+      ],
+      "text": {
+        "es": "En octubre de 1962 el despliegue de misiles nucleares soviéticos en Cuba desató una crisis de 13 días entre Estados Unidos y la Unión Soviética: fue el momento en que el mundo estuvo más cerca de una guerra atómica.",
+        "en": "In October 1962, Soviet nuclear missiles deployed in Cuba sparked a tense 13-day standoff between the United States and the Soviet Union, bringing the world closer than ever to nuclear war."
+      },
+      "stat": {
+        "value": 13,
+        "unit": { "es": "días", "en": "days" },
+        "label": { "es": "mantuvo en vilo al planeta la crisis de los misiles", "en": "of nuclear brinkmanship during the Cuban Missile Crisis" }
+      },
+      "photo": "PGM-19A_Jupiter_missile-02.jpg"
+    },
+    {
+      "title": { "es": "Modernización y utopías: Brasilia en 1960", "en": "Modernization: Brasília in 1960" },
+      "year": 1960,
+      "camera": { "center": [-47.8828, -15.7939], "zoom": 5.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["076"], "color": "#34d399", "label": { "es": "Brasil", "en": "Brazil" } }
+      ],
+      "markers": [
+        { "label": { "es": "Brasilia (1960)", "en": "Brasília (1960)" }, "place": "en:Brasília", "kind": "star" }
+      ],
+      "text": {
+        "es": "Al mismo tiempo América Latina vivió un intenso impulso modernizador y urbano. El 21 de abril de 1960 Brasil inauguró en el interior del país su nueva capital planificada, Brasilia, símbolo de progreso arquitectónico y económico.",
+        "en": "At the same time, Latin America experienced bold urbanization and modernization. On 21 April 1960, Brazil inaugurated its newly built inland capital, Brasília, an icon of modernist ambition."
+      },
+      "photo": "Planalto_Central_(cropped).jpg"
+    },
+    {
+      "title": { "es": "11 de septiembre de 1973: golpe en Chile", "en": "11 September 1973: coup in Chile" },
+      "year": 1973,
+      "card": { "es": "11 de septiembre de 1973", "en": "11 September 1973" },
+      "clear": true,
+      "camera": { "center": [-70.65, -33.4375], "zoom": 5.8, "duration": 4200 },
+      "zones": [
+        { "ids": ["152"], "color": "#ef4444", "label": { "es": "Golpe en Chile (1973)", "en": "Chilean coup (1973)" } }
+      ],
+      "markers": [
+        { "label": { "es": "Santiago de Chile", "en": "Santiago, Chile" }, "place": "en:Santiago", "kind": "battle" }
+      ],
+      "text": {
+        "es": "En los años setenta una oleada de dictaduras militares golpeó el Cono Sur. El 11 de septiembre de 1973, las fuerzas armadas derrocaron en Santiago al presidente democrático Salvador Allende (elegido en 1970), instaurando un duro régimen militar.",
+        "en": "During the 1970s military dictatorships spread across the Southern Cone. On 11 September 1973, Chile's armed forces overthrew democratically elected President Salvador Allende in Santiago, opening years of authoritarian rule."
+      },
+      "ask": {
+        "q": { "es": "¿Cuántos días duró la crisis de los misiles de Cuba entre Estados Unidos y la Unión Soviética en 1962?", "en": "How many days did the 1962 Cuban Missile Crisis standoff last?" },
+        "options": [
+          { "es": "13 días", "en": "13 days" },
+          { "es": "60 días", "en": "60 days" },
+          { "es": "73 días", "en": "73 days" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "13 días en octubre de 1962, que llevaron al acuerdo de retirada de los misiles.",
+          "en": "13 days in October 1962, ending with a diplomatic agreement to remove the missiles."
+        }
+      },
+      "photo": "Golpe_de_Estado_1973.jpg"
+    },
+    {
+      "title": { "es": "Las Madres de Plaza de Mayo y el retorno a la democracia", "en": "Mothers of Plaza de Mayo and democratic renewal" },
+      "year": 1977,
+      "card": { "es": "1977 · Derechos humanos", "en": "1977 · Human rights" },
+      "camera": { "center": [-58.3814, -34.6039], "zoom": 5.8, "duration": 4200 },
+      "zones": [
+        { "ids": ["032"], "color": "#38bdf8", "label": { "es": "Argentina", "en": "Argentina" } }
+      ],
+      "markers": [
+        { "label": { "es": "Buenos Aires", "en": "Buenos Aires" }, "place": "en:Buenos Aires", "kind": "star" }
+      ],
+      "text": {
+        "es": "En Argentina, bajo la dictadura de Jorge Rafael Videla, las Madres de Plaza de Mayo comenzaron a reunirse en 1977 en Buenos Aires para reclamar verdad y justicia por los detenidos desaparecidos. Su coraje inspiró el regreso de la democracia a toda la región en los años ochenta.",
+        "en": "In Argentina under Jorge Rafael Videla's military dictatorship, the Mothers of Plaza de Mayo began organizing in 1977 in Buenos Aires to demand truth and justice for the disappeared, inspiring Latin America's democratic revival."
+      },
+      "ask": {
+        "q": { "es": "¿Qué asociación argentina formada en 1977 en Buenos Aires reclamó justicia por los desaparecidos durante la dictadura?", "en": "Which Argentine human rights movement organized in 1977 to seek truth and justice for the disappeared?" },
+        "options": [
+          { "es": "Las Madres de Plaza de Mayo", "en": "The Mothers of Plaza de Mayo" },
+          { "es": "La Unidad Popular", "en": "Popular Unity" },
+          { "es": "El Movimiento 26 de Julio", "en": "The Cuban Revolution" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Las Madres de Plaza de Mayo, referente internacional de la defensa pacífica de los derechos humanos.",
+          "en": "The Mothers of Plaza de Mayo, a global symbol of peaceful human rights advocacy."
+        }
+      },
+      "photo": "2ª_Marcha_de_la_Resistencia_9_y_10_diciembre_1982.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La Revolución cubana (1959) y la crisis de los misiles (1962) situaron a América Latina en el centro de la Guerra Fría.",
+      "Mientras ciudades como Brasilia (1960) simbolizaban la modernización, golpes militares como el de Chile en 1973 quebraron democracias.",
+      "Movimientos cívicos como las Madres de Plaza de Mayo impulsaron los derechos humanos y la recuperación democrática."
+    ],
+    "en": [
+      "The Cuban Revolution (1959) and the 13-day Cuban Missile Crisis (1962) placed Latin America at the center of the Cold War.",
+      "Alongside bold modernization like Brasília (1960), military coups such as Chile's in 1973 overthrew democratic governments.",
+      "Human rights movements like Argentina's Mothers of Plaza de Mayo helped lead Latin America's return to democracy."
+    ]
+  }
+}

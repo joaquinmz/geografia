@@ -1,0 +1,169 @@
+{
+  "id": "r05-europa-posguerra",
+  "title": {
+    "es": "Postguerra: reconstrucción, Mayo del 68 y la UE",
+    "en": "Postwar Europe: rebuilding, 1968 and the EU"
+  },
+  "era": {
+    "year": [1945, 1993]
+  },
+  "style": "parchment",
+  "books": [
+    { "title": "Postguerra: una historia de Europa desde 1945", "author": "Tony Judt", "year": 2005 }
+  ],
+  "aliases": {
+    "Europa": "Europe",
+    "Occidental": "Western",
+    "Estados": "United",
+    "Unidos": "States",
+    "Plan": "Plan",
+    "Marshall": "Marshall",
+    "George": "George",
+    "Roma": "Rome",
+    "Tratados": "Treaty",
+    "Comunidad": "Community",
+    "Económica": "Economic",
+    "Europea": "European",
+    "Unión": "Union",
+    "Bélgica": "Belgium",
+    "Bruselas": "Brussels",
+    "Francia": "France",
+    "París": "Paris",
+    "Mayo": "May",
+    "Praga": "Prague",
+    "Primavera": "Spring",
+    "Checoslovaquia": "Czechoslovakia",
+    "Dubček": "Dubček",
+    "Alexander": "Alexander",
+    "Estado": "State"
+  },
+  "sources": [
+    "es:Plan Marshall",
+    "es:Tratados de Roma",
+    "es:Mayo de 1968 en Francia",
+    "es:Primavera de Praga",
+    "es:Estado del bienestar",
+    "en:Marshall Plan",
+    "en:Treaty of Rome",
+    "en:May 68",
+    "en:Prague Spring",
+    "en:Welfare state",
+    "en:Paris",
+    "en:Rome",
+    "en:Prague",
+    "en:Brussels"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "1948: el Plan Marshall y la reconstrucción", "en": "1948: the Marshall Plan and recovery" },
+      "year": 1948,
+      "card": { "es": "1948 · 17 países", "en": "1948 · 17 countries" },
+      "camera": { "center": [8, 49], "zoom": 4.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["250", "276", "380", "826", "056", "528"], "color": "#38bdf8", "label": { "es": "Europa Occidental en reconstrucción", "en": "Rebuilding Western Europe" } }
+      ],
+      "text": {
+        "es": "Tras las ruinas de 1945, Estados Unidos lanzó en 1948 el Plan Marshall, impulsado por George Marshall: transfirió 13,3 miles de millones de dólares a 17 países de Europa Occidental para reactivar fábricas, infraestructuras y democracias estables.",
+        "en": "From the ruins of 1945, the United States enacted the Marshall Plan in 1948, transferring 13.3 billion dollars to 17 Western European countries to rebuild industry, infrastructure and democratic stability."
+      },
+      "stat": {
+        "value": 17,
+        "unit": { "es": "países", "en": "countries" },
+        "label": { "es": "europeos recibieron ayuda del Plan Marshall", "en": "received Western European recovery aid" }
+      },
+      "photo": "Marshallplanhilfe.gif"
+    },
+    {
+      "title": { "es": "1957: los Tratados de Roma", "en": "1957: the Treaty of Rome" },
+      "year": 1957,
+      "card": { "es": "25 de marzo de 1957", "en": "25 March 1957" },
+      "camera": { "center": [12.4828, 41.8933], "zoom": 5.2, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Roma (1957)", "en": "Rome (1957)" }, "place": "en:Rome", "kind": "star" },
+        { "label": { "es": "Bruselas", "en": "Brussels" }, "place": "en:Brussels", "kind": "city" }
+      ],
+      "text": {
+        "es": "Para impedir nuevas guerras europeas, el 25 de marzo de 1957 se firmaron los Tratados de Roma, creando la Comunidad Económica Europea (CEE), semilla de la actual Unión Europea, mientras se consolidaba el Estado del bienestar en todo el continente.",
+        "en": "To make another European war unthinkable, nations signed the Treaty of Rome on 25 March 1957, establishing the European Economic Community (EEC) alongside the postwar welfare state across Western Europe."
+      },
+      "photo": "Римський_договір.jpg"
+    },
+    {
+      "title": { "es": "Mayo del 68 en París", "en": "May 68 in Paris" },
+      "year": 1968,
+      "card": { "es": "Mayo–junio de 1968", "en": "May 1968" },
+      "camera": { "center": [2.3522, 48.8567], "zoom": 6.4, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "París", "en": "Paris" }, "place": "en:Paris", "kind": "star" }
+      ],
+      "text": {
+        "es": "En mayo de 1968, una generación criada en la paz de posguerra sacudió Francia: protestas universitarias en París derivaron en huelgas masivas que cuestionaron jerarquías tradicionales y transformaron la cultura y las costumbres europeas.",
+        "en": "In May 1968, a postwar generation rocked France: student demonstrations in Paris grew into massive strikes and civil unrest, becoming one of modern Europe's defining cultural turning points."
+      },
+      "ask": {
+        "q": { "es": "¿Qué tratado firmado el 25 de marzo de 1957 creó la Comunidad Económica Europea?", "en": "Which treaty signed on 25 March 1957 established the European Economic Community?" },
+        "options": [
+          { "es": "Los Tratados de Roma", "en": "The Treaty of Rome" },
+          { "es": "El Plan Marshall", "en": "The Marshall Plan" },
+          { "es": "La Primavera de Praga", "en": "The Prague Spring" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Los Tratados de Roma (25 de marzo de 1957), piedra angular de la actual Unión Europea.",
+          "en": "The Treaty of Rome (25 March 1957), foundational cornerstone of European integration."
+        }
+      },
+      "photo": "11-12.06.68_Mai_68._Nuit_d'émeutes._Manif._Barricades.Dégâts_(1968)_-_53Fi1037.jpg"
+    },
+    {
+      "title": { "es": "1968: la Primavera de Praga", "en": "1968: the Prague Spring" },
+      "year": 1968,
+      "card": { "es": "Enero–agosto de 1968", "en": "1968 · Prague" },
+      "camera": { "center": [14.4214, 50.0875], "zoom": 6.0, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Praga", "en": "Prague" }, "place": "en:Prague", "kind": "battle" }
+      ],
+      "text": {
+        "es": "Al otro lado del telón de acero, el 5 de enero de 1968 Alexander Dubček inició la Primavera de Praga en Checoslovaquia, abriendo reformas políticas y libertad de prensa que fueron aplastadas meses después por la intervención militar soviética.",
+        "en": "In Czechoslovakia, reformist leader Alexander Dubček launched the Prague Spring on 5 January 1968, pursuing political liberalization and press freedom until military intervention ended the movement."
+      },
+      "photo": "10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg"
+    },
+    {
+      "title": { "es": "El Estado del bienestar y la Europa unida", "en": "The welfare state and a united Europe" },
+      "year": 1990,
+      "clear": true,
+      "camera": { "center": [6, 50], "zoom": 4.2, "duration": 4200 },
+      "text": {
+        "es": "La combinación de Estado del bienestar —sanidad, educación y protección social— e integración supranacional convirtió a Europa Occidental en un espacio inédito de paz y prosperidad que, tras 1989, atraería también al este del continente.",
+        "en": "Combining the welfare state —universal public services and social protection— with supranational integration forged unprecedented peace and prosperity, inspiring Europe's wider unification after 1989."
+      },
+      "ask": {
+        "q": { "es": "¿Qué dirigente reformista encabezó en 1968 el intento de apertura conocido como la Primavera de Praga?", "en": "Which reformist leader spearheaded the 1968 political opening known as the Prague Spring?" },
+        "options": [
+          { "es": "Alexander Dubček", "en": "Alexander Dubček" },
+          { "es": "George Marshall", "en": "George Marshall" },
+          { "es": "El alcalde de Bruselas", "en": "The mayor of Brussels" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Alexander Dubček, elegido primer secretario en Checoslovaquia el 5 de enero de 1968.",
+          "en": "Alexander Dubček, elected First Secretary of the Communist Party of Czechoslovakia on 5 January 1968."
+        }
+      },
+      "photo": "Flag_of_Europe.svg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "El Plan Marshall (1948) y el Estado del bienestar impulsaron la reconstrucción económica y social de Europa Occidental.",
+      "Los Tratados de Roma (1957) crearon la Comunidad Económica Europea, origen de la Unión Europea.",
+      "El año 1968 marcó una divisoria cultural y política entre Mayo del 68 en París y la Primavera de Praga."
+    ],
+    "en": [
+      "The 1948 Marshall Plan and the welfare state anchored Western Europe's postwar recovery.",
+      "The 1957 Treaty of Rome created the European Economic Community, laying the foundations of the EU.",
+      "1968 stood as a watershed across both halves of Europe, from May 68 in Paris to the Prague Spring."
+    ]
+  }
+}

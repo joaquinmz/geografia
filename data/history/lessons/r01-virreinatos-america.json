@@ -1,0 +1,174 @@
+{
+  "id": "r01-virreinatos-america",
+  "title": {
+    "es": "Los virreinatos americanos y el mestizaje",
+    "en": "American viceroyalties and mestizaje"
+  },
+  "era": {
+    "year": [1535, 1824]
+  },
+  "style": "parchment",
+  "books": [
+    { "title": "Born in Blood and Fire: A Concise History of Latin America", "author": "John Charles Chasteen", "year": 2001 },
+    { "title": "La España imperial, 1469–1716", "author": "John H. Elliott", "year": 1963 }
+  ],
+  "aliases": {
+    "América": "America",
+    "Nueva": "New",
+    "España": "Spain",
+    "México": "Mexico",
+    "Perú": "Peru",
+    "Lima": "Lima",
+    "Potosí": "Potosí",
+    "Bolivia": "Bolivia",
+    "Acapulco": "Acapulco",
+    "Manila": "Manila",
+    "Filipinas": "Philippines",
+    "Cartagena": "Cartagena",
+    "Colombia": "Colombia",
+    "Caribe": "Caribbean",
+    "Pacífico": "Pacific",
+    "Galeón": "Galleon",
+    "Virreinato": "Viceroyalty",
+    "Mestizaje": "Mestizaje"
+  },
+  "sources": [
+    "es:Virreinato de Nueva España",
+    "es:Virreinato del Perú",
+    "es:Potosí",
+    "es:Galeón de Manila",
+    "es:Mestizaje en América",
+    "en:Viceroyalty of New Spain",
+    "en:Viceroyalty of Peru",
+    "en:Potosí",
+    "en:Manila galleon",
+    "en:Mexico City",
+    "en:Lima",
+    "en:Acapulco",
+    "en:Cartagena, Colombia"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Nueva España: de México al Caribe", "en": "New Spain: from Mexico to the Caribbean" },
+      "year": 1535,
+      "card": { "es": "Virreinato de Nueva España", "en": "Viceroyalty of New Spain" },
+      "camera": { "center": [-96, 20], "zoom": 4.4, "duration": 4200 },
+      "zones": [
+        { "ids": ["484"], "color": "#f59e0b", "label": { "es": "Virreinato de Nueva España", "en": "Viceroyalty of New Spain" } }
+      ],
+      "markers": [
+        { "label": { "es": "Ciudad de México", "en": "Mexico City" }, "place": "en:Mexico City", "kind": "star" },
+        { "label": { "es": "Acapulco", "en": "Acapulco" }, "place": "en:Acapulco", "kind": "city" }
+      ],
+      "text": {
+        "es": "Tras la conquista, la monarquía hispánica organizó América en grandes virreinatos. El Virreinato de Nueva España, con capital en Ciudad de México, abarcó gran parte de América del Norte, Centroamérica, el Caribe y hasta Filipinas.",
+        "en": "After the conquest, the Spanish Empire organized its American territories into vast viceroyalties. Centered on Mexico City, the Viceroyalty of New Spain spanned much of North America, Central America and the Caribbean."
+      },
+      "photo": "Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg"
+    },
+    {
+      "title": { "es": "El Virreinato del Perú y Lima", "en": "The Viceroyalty of Peru and Lima" },
+      "year": 1542,
+      "card": { "es": "1542–1824 · Lima", "en": "1542–1824 · Lima" },
+      "camera": { "center": [-75, -14], "zoom": 4.4, "duration": 4200 },
+      "zones": [
+        { "ids": ["604", "068"], "color": "#38bdf8", "label": { "es": "Virreinato del Perú", "en": "Viceroyalty of Peru" } }
+      ],
+      "markers": [
+        { "label": { "es": "Lima", "en": "Lima" }, "place": "en:Lima", "kind": "star" }
+      ],
+      "text": {
+        "es": "Creado en 1542 y vigente hasta 1824, el Virreinato del Perú gobernó durante siglos casi toda la Sudamérica hispana desde Lima, levantando universidades, catedrales y un complejo aparato judicial y comercial.",
+        "en": "Created in 1542 and lasting until 1824, the Viceroyalty of Peru governed most of Spanish South America from Lima, building grand colonial institutions, cathedrals and maritime trade links along the Pacific."
+      },
+      "photo": "Basílica_Catedral_Metropolitana_de_Lima_(cropped).jpg"
+    },
+    {
+      "title": { "es": "Potosí: la montaña de plata a 4067 metros", "en": "Potosí: the silver mountain at 4,067 meters" },
+      "year": 1545,
+      "card": { "es": "1545 · 4067 m", "en": "1545 · 4,067 m" },
+      "camera": { "center": [-65.7533, -19.5892], "zoom": 6.4, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Villa Imperial de Potosí", "en": "Potosí" }, "place": "en:Potosí", "kind": "star" }
+      ],
+      "text": {
+        "es": "Fundada en 1545 en la actual Bolivia a 4067 metros de altitud, la Villa Imperial de Potosí se convirtió en uno de los mayores centros mineros del planeta. Su plata impulsó el comercio mundial a costa de durísimas condiciones laborales indígenas.",
+        "en": "Founded in 1545 in Bolivia at 4,067 meters altitude, Potosí became one of the world's greatest colonial silver mining centers, fueling global trade while relying heavily on harsh indigenous labor."
+      },
+      "stat": {
+        "value": 4067,
+        "unit": { "es": "metros", "en": "meters" },
+        "label": { "es": "de altitud tiene la ciudad minera de Potosí", "en": "elevation of the silver city of Potosí" }
+      },
+      "photo": "Vista_de_la_Villa_Imperial_de_Potosí.jpg"
+    },
+    {
+      "title": { "es": "El Galeón de Manila: la primera ruta transpacífica", "en": "The Manila Galleon: linking Asia and America" },
+      "year": 1565,
+      "card": { "es": "1565–1815", "en": "1565–1815" },
+      "camera": { "center": [-140, 17], "zoom": 2.2, "duration": 4400 },
+      "arrows": [
+        { "path": [[121, 14.6], [160, 32], [-130, 28], [-99.88, 16.86]], "color": "#fbbf24", "icon": "⛵", "ms": 4000 },
+        { "path": [[-99.88, 16.86], [-75.5, 10.4], [-35, 25], [-6, 36.5]], "color": "#38bdf8", "delay": 700, "dashed": true, "ms": 3800 }
+      ],
+      "markers": [
+        { "label": { "es": "Acapulco", "en": "Acapulco" }, "place": "en:Acapulco", "kind": "star" },
+        { "label": { "es": "Cartagena de Indias", "en": "Cartagena de Indias" }, "place": "en:Cartagena, Colombia", "kind": "city" }
+      ],
+      "text": {
+        "es": "Entre 1565 y 1815, el Galeón de Manila cruzó el Pacífico cada año entre Manila y Acapulco, intercambiando plata americana por sedas y porcelanas asiáticas. Desde puertos como Cartagena de Indias, el comercio enlazaba América, Asia y Europa.",
+        "en": "From 1565 to 1815, the Manila galleon crossed the Pacific between Manila and Acapulco, exchanging American silver for Asian goods, while fortified ports like Cartagena de Indias linked the Americas to Europe."
+      },
+      "ask": {
+        "q": { "es": "¿Qué dos puertos del Pacífico conectaba cada año el Galeón de Manila entre 1565 y 1815?", "en": "Which two Pacific ports were linked annually by the Manila galleon from 1565 to 1815?" },
+        "options": [
+          { "es": "Manila y Acapulco", "en": "Manila and Acapulco" },
+          { "es": "Lima y Cartagena", "en": "Lima and Cartagena" },
+          { "es": "Potosí y Ciudad de México", "en": "Potosí and Mexico City" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Manila (Filipinas) y Acapulco (Nueva España), tejiendo durante 250 años el primer gran comercio global transpacífico.",
+          "en": "Manila in the Philippines and Acapulco in New Spain, sustaining 250 years of trans-Pacific trade."
+        }
+      },
+      "photo": "Manilajf9742_16.JPG"
+    },
+    {
+      "title": { "es": "El mestizaje: nacimiento de una cultura nueva", "en": "Mestizaje: birth of a new society" },
+      "year": 1750,
+      "clear": true,
+      "camera": { "center": [-78, 4], "zoom": 3.4, "duration": 4200 },
+      "text": {
+        "es": "Más allá de las fronteras y la economía, durante tres siglos se produjo en América un profundo mestizaje biológico y cultural entre pueblos indígenas, europeos y africanos, forjando lenguas, músicas, cocinas e identidades propias de América Latina.",
+        "en": "Across three centuries, deep biological and cultural mixing among indigenous peoples, Europeans and Africans reshaped colonial societies, forging the distinctive identities, arts and traditions of Latin America."
+      },
+      "ask": {
+        "q": { "es": "¿En qué año se creó el Virreinato del Perú, que gobernó gran parte de Sudamérica desde Lima?", "en": "In which year was the Viceroyalty of Peru created with Lima as its capital?" },
+        "options": [
+          { "es": "1542", "en": "1542" },
+          { "es": "1824", "en": "1824" },
+          { "es": "1815", "en": "1815" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En 1542, manteniéndose como eje político de Sudamérica hasta 1824.",
+          "en": "In 1542, serving as the center of Spanish South America until 1824."
+        }
+      },
+      "photo": "Cabrera_15_Coyote.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Los virreinatos de Nueva España (México) y del Perú (Lima, 1542) vertebraron la América hispana durante tres siglos.",
+      "La plata de Potosí y el Galeón de Manila (1565–1815) conectaron por primera vez América, Asia y Europa.",
+      "El mestizaje entre pueblos indígenas, europeos y africanos dio forma a la cultura latinoamericana."
+    ],
+    "en": [
+      "The Viceroyalties of New Spain and Peru (1542) structured Spanish America for three centuries.",
+      "Potosí's silver and the Manila galleon (1565–1815) forged the first sustained trade network linking Asia, the Americas and Europe.",
+      "Cultural and biological mixing among indigenous, European and African peoples shaped modern Latin America."
+    ]
+  }
+}

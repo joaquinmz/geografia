@@ -1,0 +1,169 @@
+{
+  "id": "r04-europa-medieval-ciudades",
+  "title": {
+    "es": "Catedrales, universidades y ligas comerciales",
+    "en": "Cathedrals, universities and trade leagues"
+  },
+  "era": {
+    "year": [1088, 1500]
+  },
+  "style": "parchment",
+  "books": [
+    { "title": "Europa: una historia", "author": "Norman Davies", "year": 1996 }
+  ],
+  "aliases": {
+    "Europa": "Europe",
+    "Italia": "Italy",
+    "Bolonia": "Bologna",
+    "Universidad": "University",
+    "Francia": "France",
+    "París": "Paris",
+    "Notre-Dame": "Notre-Dame",
+    "Inglaterra": "England",
+    "Juan": "John",
+    "Runnymede": "Runnymede",
+    "Carta": "Charter",
+    "Magna": "Magna",
+    "Alemania": "German",
+    "Báltico": "Baltic",
+    "Lübeck": "Lübeck",
+    "Liga": "League",
+    "Hanseática": "Hanseatic",
+    "Hansa": "Hansa",
+    "Venecia": "Venice",
+    "Adriático": "Adriatic",
+    "República": "Republic",
+    "Renacimiento": "Renaissance"
+  },
+  "sources": [
+    "es:Liga Hanseática",
+    "es:Universidad de Bolonia",
+    "es:Arquitectura gótica",
+    "es:Carta Magna",
+    "es:República de Venecia",
+    "en:Hanseatic League",
+    "en:University of Bologna",
+    "en:Gothic architecture",
+    "en:Magna Carta",
+    "en:Republic of Venice",
+    "en:Bologna",
+    "en:Lübeck",
+    "en:Venice",
+    "en:Notre-Dame de Paris",
+    "en:Runnymede"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "1088: nace la Universidad de Bolonia", "en": "1088: the University of Bologna" },
+      "year": 1088,
+      "card": { "es": "1088 · Bolonia", "en": "1088 · Bologna" },
+      "camera": { "center": [11.3428, 44.4939], "zoom": 6.2, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Universidad de Bolonia (1088)", "en": "University of Bologna (1088)" }, "place": "en:University of Bologna", "kind": "star" }
+      ],
+      "text": {
+        "es": "En la Baja Edad Media las ciudades europeas despertaron con fuerza. En 1088 se fundó en Italia la Universidad de Bolonia, la más antigua de Europa en funcionamiento continuo, atrayendo a estudiantes de todo el continente para estudiar derecho y ciencias.",
+        "en": "During the High Middle Ages, European cities surged with new life. Founded around 1088 in Italy, the University of Bologna became the oldest university in continuous operation, pioneering higher learning across Europe."
+      },
+      "photo": "Torri_di_Bologna,_Bologna.jpg"
+    },
+    {
+      "title": { "es": "Catedrales góticas hacia el cielo", "en": "Gothic cathedrals rising skyward" },
+      "year": 1200,
+      "card": { "es": "Siglos XII al XVI · Gótico", "en": "12th to 16th c. · Gothic" },
+      "camera": { "center": [2.35, 48.8531], "zoom": 6.4, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Notre-Dame de París", "en": "Notre-Dame de Paris" }, "place": "en:Notre-Dame de Paris", "kind": "star" }
+      ],
+      "text": {
+        "es": "Nacida en el norte de Francia a finales del siglo XII y extendida por toda Europa Occidental hasta el siglo XVI, la arquitectura gótica levantó catedrales luminosas de bóvedas altas y vidrieras, como Notre-Dame de París, símbolos del orgullo urbano.",
+        "en": "Emerging in northern France in the late 12th century and spreading across Western Europe, Gothic architecture raised soaring cathedrals filled with light, exemplified by Notre-Dame de Paris."
+      },
+      "photo": "Notre-Dame_de_Paris,_4_October_2017.jpg"
+    },
+    {
+      "title": { "es": "1215: la Carta Magna en Runnymede", "en": "1215: Magna Carta at Runnymede" },
+      "year": 1215,
+      "card": { "es": "15 de junio de 1215", "en": "15 June 1215" },
+      "camera": { "center": [-0.5653, 51.4444], "zoom": 6.5, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Runnymede", "en": "Runnymede" }, "place": "en:Runnymede", "kind": "star" }
+      ],
+      "text": {
+        "es": "El 15 de junio de 1215, el rey Juan de Inglaterra selló la Carta Magna en Runnymede, cerca de Londres. Aquel pacto limitó el poder arbitrario del monarca y se convirtió en un hito fundacional del gobierno sujeto a la ley.",
+        "en": "On 15 June 1215, King John of England sealed Magna Carta at Runnymede west of London. Limiting royal power under law, the Great Charter became a cornerstone of constitutional rights."
+      },
+      "ask": {
+        "q": { "es": "¿En qué año se fundó la Universidad de Bolonia, la más antigua de Europa en funcionamiento continuo?", "en": "In which year was the University of Bologna founded, Europe's oldest continuously operating university?" },
+        "options": [
+          { "es": "1088", "en": "1088" },
+          { "es": "1215", "en": "1215" },
+          { "es": "1400", "en": "1400" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En 1088, abriendo el florecimiento de las grandes universidades medievales europeas.",
+          "en": "In 1088, inaugurating the rise of Europe's medieval universities."
+        }
+      },
+      "photo": "Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg"
+    },
+    {
+      "title": { "es": "La Liga Hanseática en el mar Báltico", "en": "The Hanseatic League on the Baltic" },
+      "year": 1350,
+      "card": { "es": "Lübeck y el norte", "en": "Lübeck and the North" },
+      "camera": { "center": [10.6864, 53.8697], "zoom": 5.2, "duration": 4200 },
+      "arrows": [
+        { "path": [[10.68, 53.87], [18.6, 54.4], [24.7, 59.4]], "color": "#38bdf8", "icon": "⛵", "ms": 3400 },
+        { "path": [[10.68, 53.87], [5.3, 60.4]], "color": "#38bdf8", "delay": 500, "icon": "⛵", "ms": 3000 }
+      ],
+      "markers": [
+        { "label": { "es": "Lübeck · La Hansa", "en": "Lübeck · The Hansa" }, "place": "en:Lübeck", "kind": "star" }
+      ],
+      "text": {
+        "es": "En el norte, la Liga Hanseática tejió desde Lübeck una poderosa red comercial y defensiva de ciudades mercantiles a través del mar Báltico y el mar del Norte, dominando el tráfico de grano, madera y pescado entre los siglos XIII y XV.",
+        "en": "Growing from Lübeck in Northern Germany, the Hanseatic League forged a vast commercial and defensive network of merchant towns across the Baltic and North Seas between the 13th and 15th centuries."
+      },
+      "photo": "Ausbreitung_der_Hanse_um_das_Jahr_1400-Droysens_28.jpg"
+    },
+    {
+      "title": { "es": "Venecia, señora del Adriático", "en": "Venice, queen of the Adriatic" },
+      "year": 1420,
+      "clear": true,
+      "camera": { "center": [12.3358, 45.4375], "zoom": 6.0, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "República de Venecia", "en": "Republic of Venice" }, "place": "en:Venice", "kind": "star" }
+      ],
+      "text": {
+        "es": "En el sur, construida sobre 126 islas unidas por 472 puentes, la República de Venecia dominó el mar Adriático y el comercio mediterráneo durante más de un milenio, conectando las especias de Oriente con los mercados de toda Europa.",
+        "en": "To the south, built across 126 islands linked by 472 bridges, the Republic of Venice ruled Adriatic and Mediterranean trade for over a millennium, bridging Eastern luxuries and European markets."
+      },
+      "ask": {
+        "q": { "es": "¿Qué federación comercial de ciudades mercantiles liderada desde Lübeck dominó el comercio del mar Báltico en la Edad Media?", "en": "Which commercial network of merchant towns growing from Lübeck dominated medieval Baltic trade?" },
+        "options": [
+          { "es": "La Liga Hanseática", "en": "The Hanseatic League" },
+          { "es": "La República de Venecia", "en": "The Republic of Venice" },
+          { "es": "La Carta Magna", "en": "Magna Carta" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "La Liga Hanseática (la Hansa), una poderosa alianza comercial del norte de Europa.",
+          "en": "The Hanseatic League (The Hansa), connecting northern European merchant ports."
+        }
+      },
+      "photo": "Venezia_aerial_view.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La Universidad de Bolonia (1088) y las catedrales góticas como Notre-Dame reflejaron el renacer urbano medieval.",
+      "La Carta Magna (1215) en Inglaterra estableció un precedente histórico de límites legales al poder real.",
+      "La Liga Hanseática en el norte y la República de Venecia en el Mediterráneo tejieron redes comerciales por toda Europa."
+    ],
+    "en": [
+      "The University of Bologna (1088) and Gothic cathedrals like Notre-Dame reflected Europe's medieval urban revival.",
+      "Magna Carta (1215) set a foundational precedent limiting royal power under law.",
+      "The Hanseatic League in the Baltic and the Republic of Venice in the Mediterranean knitted Europe together through trade."
+    ]
+  }
+}
