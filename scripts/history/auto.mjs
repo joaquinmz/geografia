@@ -17,11 +17,11 @@ import { getEntities, parseTime } from './lib/wikidata.mjs';
 const DIR = 'data/history/lessons';
 const AUTO = 'data/history/auto';
 const TOPICS = join(AUTO, 'topics.json');
-// Prefijos de las listas (espacio de nombres Wikipedia:, n.º 4): la página principal y sus subpáginas.
-const PAGES = [
-  { prefix: 'Vital articles/Level/4/History', level: 4 },
-  { prefix: 'Vital articles/Expanded/History', level: 4 },
-  { prefix: 'Vital articles/Level/5/History', level: 5 },
+// Listas de artículos esenciales de historia (espacio de nombres Wikipedia:, n.º 4). Los nombres de estas
+// páginas cambian con los años, así que se buscan entre todas las «Vital articles…».
+const LISTS = [
+  { re: /^Wikipedia:Vital articles\/(Level\/?\s?4|Expanded)\/History/i, level: 4 },
+  { re: /^Wikipedia:Vital articles\/Level\/?\s?5\/History/i, level: 5 },
 ];
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 // Si un paso se para por tiempo, deja esta marca y la Action se vuelve a lanzar sola para seguir.
@@ -264,14 +264,18 @@ async function api(lang, params) {
 /** Lista de temas: enlaces de las páginas de artículos esenciales, con su sección como unidad. */
 async function fetchTopics() {
   const seen = new Map();
-  for (const { prefix, level } of PAGES) {
-    let found = [];
-    try {
-      const d = await api('en', { action: 'query', list: 'allpages', apnamespace: '4', apprefix: prefix, aplimit: '100', apfilterredir: 'nonredirects' });
-      found = (d.query?.allpages ?? []).map((x) => x.title);
-      if (!found.length) console.log('  respuesta:', JSON.stringify(d).slice(0, 400));
-    } catch (e) { console.log(`No se pudo listar ${prefix}: ${e.message}`); }
-    console.log(`${prefix}: ${found.length} páginas`);
+  const allPages = [];
+  let cont = {};
+  for (let k = 0; k < 20; k++) {
+    const d = await api('en', { action: 'query', list: 'allpages', apnamespace: '4', apprefix: 'Vital articles', aplimit: '500', apfilterredir: 'nonredirects', ...cont });
+    allPages.push(...(d.query?.allpages ?? []).map((x) => x.title));
+    if (!d.continue) break;
+    cont = { apcontinue: d.continue.apcontinue };
+  }
+  console.log(`Páginas «Vital articles»: ${allPages.length}; de historia: ${allPages.filter((t) => /History/i.test(t)).slice(0, 40).join(' | ')}`);
+  for (const { re, level } of LISTS) {
+    const found = allPages.filter((t) => re.test(t) && !/talk|archive|\/(Nominations|Removed)/i.test(t));
+    console.log(`Nivel ${level}: ${found.length} páginas`);
     const queue = found;
     const done = new Set();
     while (queue.length) {
