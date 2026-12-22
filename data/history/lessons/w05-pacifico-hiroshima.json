@@ -1,0 +1,184 @@
+{
+  "id": "w05-pacifico-hiroshima",
+  "title": {
+    "es": "De Midway e Iwo Jima a Hiroshima",
+    "en": "From Midway and Iwo Jima to Hiroshima"
+  },
+  "era": {
+    "year": [1941, 1945]
+  },
+  "style": "night",
+  "books": [
+    { "title": "La Segunda Guerra Mundial", "author": "Antony Beevor", "year": 2012 },
+    { "title": "A Modern History of Japan", "author": "Andrew Gordon", "year": 2003 }
+  ],
+  "aliases": {
+    "Japón": "Japan",
+    "Estados": "United",
+    "Unidos": "States",
+    "Pacífico": "Pacific",
+    "Pearl": "Pearl",
+    "Harbor": "Harbor",
+    "Hawái": "Hawaii",
+    "Midway": "Midway",
+    "Yamamoto": "Yamamoto",
+    "Guadalcanal": "Guadalcanal",
+    "Salomón": "Solomon",
+    "Iwo": "Iwo",
+    "Jima": "Jima",
+    "Okinawa": "Okinawa",
+    "Hiroshima": "Hiroshima",
+    "Nagasaki": "Nagasaki",
+    "Tokio": "Tokyo",
+    "Truman": "Truman",
+    "Harry": "Harry"
+  },
+  "sources": [
+    "es:Ataque a Pearl Harbor",
+    "es:Batalla de Midway",
+    "es:Batalla de Iwo Jima",
+    "es:Batalla de Okinawa",
+    "es:Bombardeos atómicos de Hiroshima y Nagasaki",
+    "en:Attack on Pearl Harbor",
+    "en:Battle of Midway",
+    "en:Guadalcanal campaign",
+    "en:Battle of Iwo Jima",
+    "en:Battle of Okinawa",
+    "en:Atomic bombings of Hiroshima and Nagasaki",
+    "en:Pearl Harbor",
+    "en:Midway Atoll",
+    "en:Iwo Jima",
+    "en:Hiroshima",
+    "en:Nagasaki",
+    "en:Tokyo Bay"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "7 de diciembre de 1941: Pearl Harbor", "en": "7 December 1941: Pearl Harbor" },
+      "year": 1941,
+      "card": { "es": "7 de diciembre de 1941", "en": "7 December 1941" },
+      "camera": { "center": [-157.95, 21.365], "zoom": 5.5, "duration": 4200 },
+      "arrows": [
+        { "path": [[144, 38], [-170, 32], [-157.95, 21.36]], "color": "#ef4444", "icon": "✈️", "ms": 3800 }
+      ],
+      "markers": [
+        { "label": { "es": "Pearl Harbor (Hawái)", "en": "Pearl Harbor (Hawaii)" }, "place": "es:Ataque a Pearl Harbor", "kind": "battle" }
+      ],
+      "text": {
+        "es": "La mañana del domingo 7 de diciembre de 1941, aviones lanzados desde portaaviones japoneses atacaron por sorpresa la base estadounidense de Pearl Harbor en Hawái. Al día siguiente, Estados Unidos declaró la guerra a Japón y entró de lleno en el conflicto mundial.",
+        "en": "On Sunday morning, 7 December 1941, carrier-launched aircraft of the Empire of Japan struck the US Pacific Fleet at Pearl Harbor in Hawaii. The next day, the United States declared war on Japan, turning the conflict truly global."
+      },
+      "photo": "Attack_on_Pearl_Harbor_Japanese_planes_view.jpg"
+    },
+    {
+      "title": { "es": "Midway: el giro aeronaval del Pacífico", "en": "Midway: turning point of the Pacific" },
+      "year": 1942,
+      "card": { "es": "4–7 de junio de 1942", "en": "4–7 June 1942" },
+      "clear": true,
+      "camera": { "center": [-177.35, 28.2075], "zoom": 5.2, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Batalla de Midway", "en": "Battle of Midway" }, "place": "en:Midway Atoll", "kind": "battle" }
+      ],
+      "text": {
+        "es": "Seis meses después, del 4 al 7 de junio de 1942, se libró la decisiva batalla de Midway. La flota combinada de Isoroku Yamamoto sufrió una derrota fulminante ante los portaaviones estadounidenses, perdiendo Japón la superioridad aeronaval en el Pacífico.",
+        "en": "Six months later, from 4 to 7 June 1942, the Battle of Midway delivered a decisive blow to Admiral Isoroku Yamamoto's Combined Fleet, breaking Japan's carrier supremacy across the Pacific."
+      },
+      "photo": "USS_Yorktown_(CV-5)_is_hit_by_a_torpedo_on_4_June_1942.jpg"
+    },
+    {
+      "title": { "es": "Guadalcanal y la estrategia del salto de islas", "en": "Guadalcanal and island-hopping" },
+      "year": 1942,
+      "card": { "es": "1942–1943 · Salomón", "en": "1942–1943 · Solomon Islands" },
+      "camera": { "center": [160.0203, -9.4456], "zoom": 5.6, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Guadalcanal", "en": "Guadalcanal" }, "place": "en:Guadalcanal campaign", "kind": "battle" }
+      ],
+      "text": {
+        "es": "Entre agosto de 1942 y febrero de 1943, la dura campaña de Guadalcanal en las islas Salomón marcó la primera gran ofensiva aliada por tierra y mar, iniciando el lento avance isla por isla hacia el archipiélago japonés.",
+        "en": "From August 1942 to February 1943, the grueling Guadalcanal campaign in the Solomon Islands marked the Allies' first major land and naval offensive, launching the hard-fought drive across the Pacific toward Japan."
+      },
+      "ask": {
+        "q": { "es": "¿Qué batalla aeronaval de junio de 1942 supuso el gran punto de inflexión a favor de Estados Unidos en el Pacífico?", "en": "Which June 1942 naval battle marked the decisive turning point of the Pacific War?" },
+        "options": [
+          { "es": "La batalla de Midway", "en": "The Battle of Midway" },
+          { "es": "El ataque a Pearl Harbor", "en": "The attack on Pearl Harbor" },
+          { "es": "La batalla de Okinawa", "en": "The Battle of Okinawa" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "La batalla de Midway (4–7 de junio de 1942), que infligió una derrota decisiva a la flota japonesa de Yamamoto.",
+          "en": "The Battle of Midway (4–7 June 1942), crippling Admiral Yamamoto's carrier force."
+        }
+      },
+      "photo": "Marines_rest_in_the_field_on_Guadalcanal.jpg"
+    },
+    {
+      "title": { "es": "Iwo Jima y Okinawa: a las puertas de Japón", "en": "Iwo Jima and Okinawa: at Japan's doorstep" },
+      "year": 1945,
+      "card": { "es": "Febrero–junio de 1945 · 82 días", "en": "February to June 1945 · 82 days" },
+      "camera": { "center": [135, 26], "zoom": 4.8, "duration": 4200 },
+      "arrows": [
+        { "path": [[145, 16], [141.32, 24.78], [128, 26.5]], "color": "#38bdf8", "icon": "⛵", "ms": 3600 }
+      ],
+      "markers": [
+        { "label": { "es": "Iwo Jima", "en": "Iwo Jima" }, "place": "en:Iwo Jima", "kind": "battle" },
+        { "label": { "es": "Okinawa", "en": "Okinawa" }, "place": "en:Battle of Okinawa", "kind": "battle" }
+      ],
+      "text": {
+        "es": "En 1945 los combates alcanzaron una ferocidad extrema en la isla volcánica de Iwo Jima (febrero-marzo) y durante los 82 días de la batalla de Okinawa (abril-junio), el mayor asalto anfibio del Pacífico, que anticipó el enorme coste de invadir Japón.",
+        "en": "In 1945 fighting grew ferocious on volcanic Iwo Jima (February to March) and across 82 days on Okinawa (April to June), the Pacific's largest amphibious assault, underscoring the staggering human cost of invading mainland Japan."
+      },
+      "stat": {
+        "value": 82,
+        "unit": { "es": "días", "en": "days" },
+        "label": { "es": "duró la batalla de Okinawa en 1945", "en": "of fierce fighting during the Battle of Okinawa" }
+      },
+      "photo": "Raising_the_Flag_on_Iwo_Jima,_larger_-_edit1.jpg"
+    },
+    {
+      "title": { "es": "Hiroshima y Nagasaki: nace la era nuclear", "en": "Hiroshima and Nagasaki: the nuclear age" },
+      "year": 1945,
+      "card": { "es": "6 y 9 de agosto de 1945", "en": "6 and 9 August 1945" },
+      "clear": true,
+      "camera": { "center": [132.45, 33.8], "zoom": 6.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["392"], "color": "#f59e0b", "label": { "es": "Japón en agosto de 1945", "en": "Japan in August 1945" } }
+      ],
+      "markers": [
+        { "label": { "es": "Hiroshima (6 de agosto)", "en": "Hiroshima (6 August)" }, "place": "en:Hiroshima", "kind": "star" },
+        { "label": { "es": "Nagasaki (9 de agosto)", "en": "Nagasaki (9 August)" }, "place": "en:Nagasaki", "kind": "star" },
+        { "label": { "es": "Bahía de Tokio", "en": "Tokyo Bay" }, "place": "en:Tokyo Bay", "kind": "city" }
+      ],
+      "text": {
+        "es": "El 6 y el 9 de agosto de 1945, por orden del presidente Harry S. Truman, Estados Unidos lanzó dos bombas atómicas sobre Hiroshima y Nagasaki, causando entre 150 000 y 246 000 muertos, en su mayoría civiles. Días después Japón se rindió, cerrando la Segunda Guerra Mundial.",
+        "en": "On 6 and 9 August 1945, under President Harry S. Truman, the United States dropped two atomic bombs on Hiroshima and Nagasaki, killing between 150,000 and 246,000 people, mostly civilians. Japan's surrender days later ended World War II and inaugurated the nuclear era."
+      },
+      "ask": {
+        "q": { "es": "¿En qué fechas de agosto de 1945 fueron bombardeadas con armas atómicas Hiroshima y Nagasaki?", "en": "On which dates in August 1945 were atomic bombs detonated over Hiroshima and Nagasaki?" },
+        "options": [
+          { "es": "6 y 9 de agosto de 1945", "en": "6 and 9 August 1945" },
+          { "es": "4 y 7 de junio de 1942", "en": "4 and 7 June 1942" },
+          { "es": "1 de abril de 1945", "en": "1 April 1945" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El 6 de agosto en Hiroshima y el 9 de agosto en Nagasaki, único uso de armas nucleares en un conflicto armado.",
+          "en": "6 August in Hiroshima and 9 August in Nagasaki, the only uses of nuclear weapons in armed conflict."
+        }
+      },
+      "photo": "Atomic_Bomb_Dome_and_Motoyaso_River,_Hiroshima,_Northwest_view_20190417_1.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "El ataque a Pearl Harbor (7 de diciembre de 1941) llevó a Estados Unidos a la Segunda Guerra Mundial.",
+      "Midway (1942), Guadalcanal, Iwo Jima y Okinawa (1945) jalonaron el duro avance aliado por el Pacífico.",
+      "Los bombardeos atómicos sobre Hiroshima y Nagasaki (6 y 9 de agosto de 1945) precipitaron la rendición de Japón y abrieron la era nuclear."
+    ],
+    "en": [
+      "The 7 December 1941 attack on Pearl Harbor brought the United States fully into World War II.",
+      "Midway (1942), Guadalcanal, Iwo Jima and Okinawa (1945) marked the hard-fought Allied advance across the Pacific.",
+      "The atomic bombings of Hiroshima and Nagasaki (6 and 9 August 1945) precipitated Japan's surrender and opened the nuclear age."
+    ]
+  }
+}
