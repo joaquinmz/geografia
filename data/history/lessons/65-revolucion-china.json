@@ -1,118 +1,454 @@
 {
-  "id": "65-revolucion-china",
-  "title": {
-    "es": "La revolución china",
-    "en": "The Chinese Revolution"
-  },
-  "era": {
-    "year": [1911, 1989]
-  },
-  "style": "night",
-  "aliases": {
-    "China": "China",
-    "República": "Republic",
-    "Popular": "People's",
-    "Kuomintang": "Kuomintang",
-    "Mao": "Mao",
-    "Zedong": "Zedong",
-    "Larga": "Long",
-    "Marcha": "March",
-    "Pekín": "Beijing",
-    "Shanghái": "Shanghai",
-    "Taiwán": "Taiwan",
-    "Deng": "Deng",
-    "Xiaoping": "Xiaoping",
-    "Jiangxi": "Jiangxi",
-    "Rojo": "Red"
-  },
-  "sources": [
-    "es:Revolución china",
-    "es:Guerra civil china",
-    "es:Mao Zedong",
-    "en:Chinese Civil War",
-    "en:Chinese Communist Revolution",
-    "en:Mao Zedong",
-    "en:Long March",
-    "en:Beijing",
-    "en:Shanghai",
-    "en:Deng Xiaoping"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "Del fin del imperio a la guerra civil", "en": "From empire's end to civil war" },
-      "year": 1927,
-      "card": { "es": "1911–1949", "en": "1911–1949" },
-      "camera": { "center": [116, 31], "zoom": 4.2, "duration": 4200 },
-      "zones": [
-        { "ids": ["156"], "color": "#ef4444", "label": { "es": "China en revolución", "en": "Revolutionary China" } }
-      ],
-      "markers": [
-        { "label": { "es": "Shanghái", "en": "Shanghai" }, "place": "en:Shanghai", "kind": "battle" }
-      ],
-      "text": {
-        "es": "Tras la revolución de 1911 que derrocó al emperador y creó la República en 1912, China entró en una larga guerra civil desde 1927 entre los nacionalistas del Kuomintang y el Partido Comunista Chino.",
-        "en": "After the 1911 revolution ended imperial rule and founded the Republic in 1912, civil war erupted in 1927 between the Nationalist Kuomintang and the Chinese Communist Party."
-      },
-      "photo": "Communists_Being_Arrested_in_the_Shanghai_Massacre.jpg"
-    },
-    {
-      "title": { "es": "La Larga Marcha", "en": "The Long March" },
-      "year": 1934,
-      "card": { "es": "1934–1935", "en": "1934–1935" },
-      "camera": { "center": [108, 30], "zoom": 4.2, "duration": 4200 },
-      "arrows": [
-        { "path": [[116, 26], [107, 27.5], [103, 30], [109.5, 36.6]], "color": "#ef4444", "icon": "⚔️", "ms": 3800 }
-      ],
-      "text": {
-        "es": "Entre octubre de 1934 y octubre de 1935, unos 100 000 combatientes del Ejército Rojo emprendieron la Larga Marcha desde Jiangxi para escapar del cerco del Kuomintang, consolidando el liderazgo de Mao Zedong.",
-        "en": "Between October 1934 and October 1935, about 100,000 Red Army troops embarked on the Long March retreating from Jiangxi to escape the Kuomintang, cementing Mao Zedong's leadership."
-      },
-      "stat": {
-        "value": 100000,
-        "unit": { "es": "tropas", "en": "troops" },
-        "label": { "es": "iniciaron la Larga Marcha en 1934", "en": "began the Long March in 1934" }
-      },
-      "photo": "Map_of_the_Long_March_1934-1935-en.svg"
-    },
-    {
-      "title": { "es": "1949 y las reformas de Deng Xiaoping", "en": "1949 and Deng Xiaoping's era" },
-      "year": 1949,
-      "card": { "es": "1949", "en": "1949" },
-      "clear": true,
-      "camera": { "center": [116.3975, 39.9067], "zoom": 5.2, "duration": 4200 },
-      "markers": [
-        { "label": { "es": "Pekín", "en": "Beijing" }, "place": "en:Beijing", "kind": "star" }
-      ],
-      "text": {
-        "es": "En 1949 Mao Zedong proclamó la República Popular China desde Pekín y el Kuomintang se retiró a Taiwán. Tras la muerte de Mao en 1976, Deng Xiaoping (1978–1989) guió la profunda transformación del país.",
-        "en": "In 1949 Mao Zedong proclaimed the People's Republic of China in Beijing as the Kuomintang retreated to Taiwan. After Mao's death in 1976, Deng Xiaoping (1978–1989) guided China's new direction."
-      },
-      "ask": {
-        "q": { "es": "¿En qué año proclamó Mao Zedong la República Popular China?", "en": "In which year did Mao Zedong proclaim the People's Republic of China?" },
-        "options": [
-          { "es": "1949", "en": "1949" },
-          { "es": "1911", "en": "1911" },
-          { "es": "1976", "en": "1976" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "En 1949, tras vencer el Partido Comunista en la guerra civil china.",
-          "en": "In 1949, following the Chinese Communist Party's victory in the civil war."
-        }
-      },
-      "photo": "Mao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "La guerra civil china (1927–1949) enfrentó al Kuomintang y al Partido Comunista.",
-      "La Larga Marcha (1934–1935) consolidó a Mao Zedong al frente de los comunistas.",
-      "En 1949 nació la República Popular China y tras 1978 Deng Xiaoping abrió una nueva etapa."
+ "id": "65-revolucion-china",
+ "title": {
+  "es": "La revolución china",
+  "en": "The Chinese Revolution"
+ },
+ "era": {
+  "year": [
+   1911,
+   1976
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "China": "China",
+  "Qing": "Qing",
+  "República de China": "Republic of China",
+  "Sun Yat-sen": "Sun Yat-sen",
+  "Wuchang": "Wuchang",
+  "Nankín": "Nanjing",
+  "Yuan Shikai": "Yuan Shikai",
+  "Kuomintang": "Kuomintang",
+  "Partido Comunista Chino": "Chinese Communist Party",
+  "Chiang Kai-shek": "Chiang Kai-shek",
+  "Mao Zedong": "Mao Zedong",
+  "Mao": "Mao",
+  "Japón": "Japan",
+  "Taiwán": "Taiwan",
+  "Larga Marcha": "Long March",
+  "Jiangxi": "Jiangxi",
+  "Yan'an": "Yan'an",
+  "Shaanxi": "Shaanxi",
+  "Ruijin": "Ruijin",
+  "Ejército Rojo": "Red Army",
+  "Pekín": "Beijing",
+  "Tiananmen": "Tiananmen",
+  "Plaza de Tiananmen": "Tiananmen Square",
+  "República Popular China": "People's Republic of China",
+  "Gran Salto Adelante": "Great Leap Forward",
+  "Revolución Cultural": "Cultural Revolution",
+  "Guardias Rojos": "Red Guards",
+  "Hunan": "Hunan",
+  "Shaoshan": "Shaoshan",
+  "Hawái": "Hawaii",
+  "Hong Kong": "Hong Kong",
+  "Aliados": "Allies",
+  "Segunda Guerra Mundial": "World War II",
+  "Xuantong": "Xuantong",
+  "Puyi": "Puyi",
+  "Ciudad Prohibida": "Forbidden City",
+  "Nuevo Ejército": "New Army",
+  "Zunyi": "Zunyi"
+ },
+ "sources": [
+  "es:Revolución china",
+  "en:Xinhai Revolution",
+  "en:Sun Yat-sen",
+  "en:Chinese Civil War",
+  "en:Long March",
+  "en:Mao Zedong",
+  "en:Proclamation of the People's Republic of China",
+  "en:Great Leap Forward",
+  "en:Cultural Revolution",
+  "en:Tiananmen Square"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "El último emperador",
+    "en": "The last emperor"
+   },
+   "year": 1911,
+   "card": {
+    "es": "10 de octubre de 1911",
+    "en": "10 October 1911"
+   },
+   "camera": {
+    "center": [
+     114.3,
+     30.55
     ],
-    "en": [
-      "The Chinese Civil War (1927–1949) pitted the Kuomintang against the Communist Party.",
-      "The Long March (1934–1935) cemented Mao Zedong's leadership.",
-      "The People's Republic of China was proclaimed in 1949, followed later by Deng Xiaoping's reforms."
-    ]
+    "zoom": 6.5,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "156"
+   ],
+   "text": {
+    "es": "El 10 de octubre de 1911, soldados del Nuevo Ejército se sublevaron en Wuchang. Las revueltas se extendieron por todo el país. El 12 de febrero de 1912 abdicó el emperador Xuantong, un niño de seis años: acababan más de dos mil años de imperio en China.",
+    "en": "On 10 October 1911, members of the New Army rebelled in the Wuchang Uprising. Similar revolts broke out across the country. On 12 February 1912 the six-year-old Xuantong Emperor abdicated, ending over two millennia of imperial rule in China."
+   },
+   "photo": "Opstanden,_revolutie,_SFA022823302.jpg"
+  },
+  {
+   "title": {
+    "es": "Nace la república",
+    "en": "The republic is born"
+   },
+   "year": 1912,
+   "card": {
+    "es": "1 de enero de 1912",
+    "en": "1 January 1912"
+   },
+   "camera": {
+    "center": [
+     118.78,
+     32.06
+    ],
+    "zoom": 7,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 1 de enero de 1912 se proclamó en Nankín la República de China, con Sun Yat-sen como presidente provisional. Sun, médico educado en Hawái y Hong Kong, había fundado el partido nacionalista, el Kuomintang.",
+    "en": "On 1 January 1912 the Republic of China was declared in Nanjing, with Sun Yat-sen as provisional president. Sun, a physician educated in Hawaii and Hong Kong, founded the Kuomintang."
+   },
+   "photo": "孙中山肖像.jpg"
+  },
+  {
+   "title": {
+    "es": "Nacionalistas contra comunistas",
+    "en": "Nationalists against Communists"
+   },
+   "year": 1927,
+   "card": {
+    "es": "1 de agosto de 1927",
+    "en": "1 August 1927"
+   },
+   "camera": {
+    "center": [
+     112.0,
+     32.0
+    ],
+    "zoom": 4.2,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "156"
+     ],
+     "color": "#f87171"
+    }
+   ],
+   "text": {
+    "es": "Nacionalistas y comunistas empezaron aliados, pero el 1 de agosto de 1927 estalló la guerra civil entre el Kuomintang de Chiang Kai-shek y el Partido Comunista Chino. Iba a durar, con pausas, hasta 1949.",
+    "en": "The Kuomintang and the Communists began as allies, but on 1 August 1927 war broke out between Chiang Kai-shek's Kuomintang and the Chinese Communist Party. With an interlude, it lasted until 1949."
+   },
+   "photo": "Battle_of_Siping03.jpg"
+  },
+  {
+   "title": {
+    "es": "La Larga Marcha",
+    "en": "The Long March"
+   },
+   "year": 1934,
+   "card": {
+    "es": "Octubre de 1934 – octubre de 1935",
+    "en": "October 1934 – October 1935"
+   },
+   "camera": {
+    "center": [
+     108.0,
+     30.5
+    ],
+    "zoom": 4.6,
+    "pitch": 30,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       116.03,
+       25.89
+      ],
+      [
+       111.0,
+       25.5
+      ],
+      [
+       106.93,
+       27.7
+      ],
+      [
+       103.0,
+       26.5
+      ],
+      [
+       102.23,
+       29.91
+      ],
+      [
+       102.5,
+       33.0
+      ],
+      [
+       105.0,
+       35.5
+      ],
+      [
+       109.49,
+       36.6
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🚩",
+     "ms": 6000
+    }
+   ],
+   "text": {
+    "es": "Cercados por el Kuomintang, unos 100.000 soldados comunistas abandonaron su base de Jiangxi en octubre de 1934. Caminaron unos 10.000 kilómetros durante un año hasta Yan'an, en el norte. Solo llegaron unos 8.000. Por el camino, en Zunyi, Mao Zedong se convirtió en el líder de hecho.",
+    "en": "Encircled by the Kuomintang, about 100,000 Communist troops abandoned their base in Jiangxi in October 1934. They travelled approximately 10,000 kilometres over a year to a new headquarters in Yan'an. About 8,000 troops ultimately survived. On the way, the Zunyi Conference established Mao's position as de facto leader."
+   },
+   "stat": {
+    "value": 10000,
+    "unit": {
+     "es": "km",
+     "en": "km"
+    },
+    "label": {
+     "es": "a pie durante un año",
+     "en": "on foot in a year"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "De los 100.000 que empezaron la Larga Marcha, ¿cuántos llegaron?",
+     "en": "Of the 100,000 who began the Long March, how many made it?"
+    },
+    "options": [
+     {
+      "es": "Unos 8.000",
+      "en": "About 8,000"
+     },
+     {
+      "es": "Unos 50.000",
+      "en": "About 50,000"
+     },
+     {
+      "es": "Casi todos",
+      "en": "Almost all"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Unos 8.000. Pero la marcha se convirtió en una leyenda para el Partido Comunista.",
+     "en": "About 8,000 troops survived the Long March."
+    }
+   },
+   "photo": "Map_of_the_Long_March_1934-1935-en.svg"
+  },
+  {
+   "title": {
+    "es": "Contra Japón, y otra vez entre sí",
+    "en": "Against Japan, then each other again"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1937–1949",
+    "en": "1937–1949"
+   },
+   "camera": {
+    "center": [
+     117.0,
+     30.0
+    ],
+    "zoom": 3.8,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "392"
+     ],
+     "color": "#fbbf24",
+     "label": {
+      "es": "Japón",
+      "en": "Japan"
+     }
+    }
+   ],
+   "text": {
+    "es": "De 1937 a 1945, nacionalistas y comunistas pararon su guerra para luchar juntos contra la invasión japonesa. Al terminar la Segunda Guerra Mundial volvieron a enfrentarse, y esta vez ganaron los comunistas.",
+    "en": "From 1937 to 1945 hostilities were mostly put on hold as the Second United Front fought the Japanese invasion of China, with eventual help from the Allies of World War II. After the war fighting resumed, ending in Communist victory."
+   },
+   "photo": "Battle_of_Siping03.jpg"
+  },
+  {
+   "title": {
+    "es": "Mao en Tiananmen",
+    "en": "Mao at Tiananmen"
+   },
+   "year": 1949,
+   "card": {
+    "es": "1 de octubre de 1949",
+    "en": "1 October 1949"
+   },
+   "camera": {
+    "center": [
+     116.3917,
+     39.9033
+    ],
+    "zoom": 14,
+    "pitch": 55,
+    "duration": 6000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Plaza de Tiananmen",
+      "en": "Tiananmen Square"
+     },
+     "place": "en:Tiananmen Square",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El 1 de octubre de 1949, Mao Zedong proclamó la República Popular China en la plaza de Tiananmen de Pekín. El 7 de diciembre, el gobierno de Chiang Kai-shek se retiró a la isla de Taiwán.",
+    "en": "On 1 October 1949 Mao Zedong proclaimed the People's Republic of China in Tiananmen Square in Beijing. On 7 December the Kuomintang government retreated to Taiwan."
+   },
+   "photo": "Mao_Proclaiming_New_China.JPG",
+   "ask": {
+    "q": {
+     "es": "¿Dónde se refugió el gobierno nacionalista en 1949?",
+     "en": "Where did the Nationalist government retreat in 1949?"
+    },
+    "options": [
+     {
+      "es": "En Taiwán",
+      "en": "To Taiwan"
+     },
+     {
+      "es": "En Hong Kong",
+      "en": "To Hong Kong"
+     },
+     {
+      "es": "En Japón",
+      "en": "To Japan"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "En la isla de Taiwán, donde sigue la República de China.",
+     "en": "To the island of Taiwan."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "El Gran Salto Adelante",
+    "en": "The Great Leap Forward"
+   },
+   "year": 1958,
+   "card": {
+    "es": "1958–1962",
+    "en": "1958–1962"
+   },
+   "camera": {
+    "center": [
+     110.0,
+     33.0
+    ],
+    "zoom": 4,
+    "duration": 5000
+   },
+   "highlight": [
+    "156"
+   ],
+   "text": {
+    "es": "En 1958, Mao lanzó el Gran Salto Adelante para convertir China en un país industrial en pocos años, con comunas populares. Fue un desastre: provocó una gran hambruna entre 1959 y 1961, con entre 15 y 55 millones de muertos.",
+    "en": "In 1958 Mao launched the Great Leap Forward to transform China into an industrialized society through people's communes. It caused the Great Chinese Famine of 1959–1961, with between 15 and 55 million deaths."
+   },
+   "stat": {
+    "value": 55,
+    "unit": {
+     "es": "millones",
+     "en": "million"
+    },
+    "label": {
+     "es": "de muertos en la hambruna, según el cálculo más alto",
+     "en": "famine deaths at the highest estimate"
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "La Revolución Cultural",
+    "en": "The Cultural Revolution"
+   },
+   "year": 1966,
+   "card": {
+    "es": "1966–1976",
+    "en": "1966–1976"
+   },
+   "camera": {
+    "center": [
+     116.3917,
+     39.9033
+    ],
+    "zoom": 11,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1966, Mao lanzó la Revolución Cultural para purgar los restos «capitalistas» y tradicionales. Llamó a los jóvenes a «bombardear el cuartel general». Duró hasta su muerte, el 9 de septiembre de 1976.",
+    "en": "In 1966 Mao launched the Cultural Revolution to purge remnants of capitalist and traditional elements from Chinese society. He called on young people to Bombard the Headquarters. It lasted until his death on 9 September 1976."
+   },
+   "photo": "Mao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg",
+   "ask": {
+    "q": {
+     "es": "¿Quién lanzó la Revolución Cultural?",
+     "en": "Who launched the Cultural Revolution?"
+    },
+    "options": [
+     {
+      "es": "Mao Zedong",
+      "en": "Mao Zedong"
+     },
+     {
+      "es": "Sun Yat-sen",
+      "en": "Sun Yat-sen"
+     },
+     {
+      "es": "Chiang Kai-shek",
+      "en": "Chiang Kai-shek"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Mao Zedong, en 1966. Duró hasta su muerte en 1976.",
+     "en": "Mao Zedong, in 1966. It lasted until his death in 1976."
+    }
+   }
   }
+ ],
+ "summary": {
+  "es": [
+   "La revolución de 1911 acabó con el último imperio chino.",
+   "Sun Yat-sen fundó la República de China en 1912.",
+   "Nacionalistas y comunistas lucharon en una larga guerra civil; la Larga Marcha hizo líder a Mao.",
+   "Mao proclamó la República Popular el 1 de octubre de 1949.",
+   "El Gran Salto Adelante y la Revolución Cultural causaron enormes sufrimientos."
+  ],
+  "en": [
+   "The 1911 Revolution ended China's last imperial dynasty.",
+   "Sun Yat-sen founded the Republic of China in 1912.",
+   "Nationalists and Communists fought a long civil war; the Long March made Mao leader.",
+   "Mao proclaimed the People's Republic on 1 October 1949.",
+   "The Great Leap Forward and the Cultural Revolution caused immense suffering."
+  ]
+ }
 }

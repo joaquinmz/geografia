@@ -1,121 +1,472 @@
 {
-  "id": "67-descolonizacion-africa",
-  "title": {
-    "es": "Descolonización de África y fin del apartheid",
-    "en": "African decolonization and the end of apartheid"
-  },
-  "era": {
-    "year": [1948, 1999]
-  },
-  "style": "parchment",
-  "aliases": {
-    "África": "Africa",
-    "Ghana": "Ghana",
-    "Acra": "Accra",
-    "Reino": "United",
-    "Unido": "Kingdom",
-    "Kwame": "Kwame",
-    "Nkrumah": "Nkrumah",
-    "Argelia": "Algeria",
-    "Argel": "Algiers",
-    "Francia": "France",
-    "Sudáfrica": "South Africa",
-    "Namibia": "Namibia",
-    "Johannesburgo": "Johannesburg",
-    "Nelson": "Nelson",
-    "Mandela": "Mandela",
-    "Apartheid": "Apartheid"
-  },
-  "sources": [
-    "es:Descolonización de África",
-    "es:Apartheid",
-    "es:Nelson Mandela",
-    "en:Decolonisation of Africa",
-    "en:Kwame Nkrumah",
-    "en:Accra",
-    "en:Algerian War",
-    "en:Algiers",
-    "en:Apartheid",
-    "en:Nelson Mandela",
-    "en:Johannesburg"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "Ghana abre el camino", "en": "Ghana leads the way" },
-      "year": 1957,
-      "card": { "es": "1957 · Accra", "en": "1957 · Accra" },
-      "camera": { "center": [-0.2, 7.5], "zoom": 5.2, "duration": 4200 },
-      "zones": [
-        { "ids": ["288"], "color": "#34d399", "label": { "es": "Ghana independiente", "en": "Independent Ghana" } }
-      ],
-      "markers": [
-        { "label": { "es": "Acra", "en": "Accra" }, "place": "en:Accra", "kind": "star" }
-      ],
-      "text": {
-        "es": "Entre mediados de la década de 1950 y 1975 se desplomaron los gobiernos coloniales en África. En 1957, Ghana logró la independencia del Reino Unido con Kwame Nkrumah como primer ministro en Acra.",
-        "en": "From the mid-1950s to 1976, colonial governments across Africa collapsed into sovereign states. In 1957, Ghana gained independence from the United Kingdom with Kwame Nkrumah as its first prime minister."
-      },
-      "photo": "Acca.jpg"
-    },
-    {
-      "title": { "es": "La guerra de Argelia", "en": "The Algerian War" },
-      "year": 1962,
-      "card": { "es": "1954–1962", "en": "1954–1962" },
-      "camera": { "center": [3.0872, 34.5], "zoom": 4.7, "duration": 4200 },
-      "zones": [
-        { "ids": ["012"], "color": "#f59e0b", "label": { "es": "Argelia", "en": "Algeria" } }
-      ],
-      "markers": [
-        { "label": { "es": "Argel", "en": "Algiers" }, "place": "en:Algiers", "kind": "star" }
-      ],
-      "text": {
-        "es": "En el norte del continente, la guerra de Argelia (1954–1962) enfrentó a Francia con el movimiento independentista argelino en un duro conflicto armado que desembocó en la independencia de Argelia.",
-        "en": "In North Africa, the Algerian War (1954–1962) pitted France against the Algerian National Liberation Front in a bitter decolonization conflict that culminated in Algerian independence."
-      },
-      "photo": "La_baie_d'Alger_(cropped).jpg"
-    },
-    {
-      "title": { "es": "Nelson Mandela y el fin del apartheid", "en": "Nelson Mandela and the end of apartheid" },
-      "year": 1994,
-      "card": { "es": "1994 · Sudáfrica", "en": "1994 · South Africa" },
-      "clear": true,
-      "camera": { "center": [25, -28], "zoom": 4.4, "duration": 4200 },
-      "zones": [
-        { "ids": ["710"], "color": "#38bdf8", "label": { "es": "Sudáfrica democrática", "en": "Democratic South Africa" } }
-      ],
-      "markers": [
-        { "label": { "es": "Johannesburgo", "en": "Johannesburg" }, "place": "en:Johannesburg", "kind": "star" }
-      ],
-      "text": {
-        "es": "En Sudáfrica y Namibia el sistema de segregación racial del apartheid rigió desde 1948. Tras su desmantelamiento, Nelson Mandela fue elegido por sufragio universal y presidió Sudáfrica de 1994 a 1999.",
-        "en": "In South Africa and Namibia, institutionalized racial segregation under apartheid lasted from 1948 to 1994. Dismantling its legacy, Nelson Mandela became South Africa's first democratically elected president from 1994 to 1999."
-      },
-      "ask": {
-        "q": { "es": "¿Quién presidió Sudáfrica de 1994 a 1999 tras el fin del apartheid?", "en": "Who served as president of South Africa from 1994 to 1999 after the end of apartheid?" },
-        "options": [
-          { "es": "Nelson Mandela", "en": "Nelson Mandela" },
-          { "es": "Kwame Nkrumah", "en": "Kwame Nkrumah" },
-          { "es": "El primer ministro de Argelia", "en": "The prime minister of Algeria" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "Nelson Mandela (1918–2013), activista contra el apartheid y primer presidente elegido por sufragio universal en Sudáfrica.",
-          "en": "Nelson Mandela (1918–2013), anti-apartheid leader and South Africa's first democratically elected president."
-        }
-      },
-      "photo": "Nelson_Mandela_1994.jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "Entre 1950 y 1975 la mayoría de las colonias africanas pasaron a ser estados soberanos.",
-      "Ghana se independizó en 1957 con Kwame Nkrumah y Argelia obtuvo su independencia en 1962.",
-      "Nelson Mandela presidió Sudáfrica (1994–1999) tras el desmantelamiento del apartheid."
+ "id": "67-descolonizacion-africa",
+ "title": {
+  "es": "La descolonización de África",
+  "en": "The decolonization of Africa"
+ },
+ "era": {
+  "year": [
+   1948,
+   1994
+  ]
+ },
+ "style": "slate",
+ "aliases": {
+  "África": "Africa",
+  "Ghana": "Ghana",
+  "Costa de Oro": "Gold Coast",
+  "Kwame Nkrumah": "Kwame Nkrumah",
+  "Nkrumah": "Nkrumah",
+  "Reino Unido": "United Kingdom",
+  "Argelia": "Algeria",
+  "Francia": "France",
+  "FLN": "FLN",
+  "Évian": "Évian",
+  "Congo": "Congo",
+  "Bélgica": "Belgium",
+  "Patrice Lumumba": "Patrice Lumumba",
+  "Lumumba": "Lumumba",
+  "Mobutu": "Mobutu",
+  "Unión Soviética": "Soviet Union",
+  "Estados Unidos": "United States",
+  "Guerra Fría": "Cold War",
+  "Naciones Unidas": "United Nations",
+  "Año de África": "Year of Africa",
+  "Kenia": "Kenya",
+  "Mau Mau": "Mau Mau",
+  "Jomo Kenyatta": "Jomo Kenyatta",
+  "Addis Abeba": "Addis Ababa",
+  "Etiopía": "Ethiopia",
+  "Organización para la Unidad Africana": "Organisation of African Unity",
+  "Angola": "Angola",
+  "Mozambique": "Mozambique",
+  "Portugal": "Portugal",
+  "Sudáfrica": "South Africa",
+  "Nelson Mandela": "Nelson Mandela",
+  "Mandela": "Mandela",
+  "Robben Island": "Robben Island",
+  "De Klerk": "de Klerk",
+  "Congreso Nacional Africano": "African National Congress",
+  "Rodesia": "Rhodesia",
+  "Nigeria": "Nigeria",
+  "Biafra": "Biafra",
+  "Senegal": "Senegal",
+  "Tanzania": "Tanzania",
+  "Accra": "Accra",
+  "Argel": "Algiers",
+  "Frente de Liberación Nacional": "National Liberation Front",
+  "Londres": "London",
+  "Ciudad del Cabo": "Cape Town"
+ },
+ "sources": [
+  "es:Descolonización de África",
+  "en:Decolonisation of Africa",
+  "en:Kwame Nkrumah",
+  "en:Year of Africa",
+  "en:Algerian War",
+  "en:Congo Crisis",
+  "en:Organisation of African Unity",
+  "en:Nelson Mandela",
+  "en:Apartheid"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "La guerra de Argelia",
+    "en": "The Algerian War"
+   },
+   "year": 1954,
+   "card": {
+    "es": "1954–1962",
+    "en": "1954–1962"
+   },
+   "camera": {
+    "center": [
+     3.0,
+     33.0
     ],
-    "en": [
-      "Between the mid-1950s and 1976 most African colonies became independent states.",
-      "Ghana gained independence in 1957 under Kwame Nkrumah, and Algeria in 1962.",
-      "Nelson Mandela became president of South Africa (1994–1999) as apartheid ended."
-    ]
+    "zoom": 4.6,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "012"
+     ],
+     "color": "#34d399",
+     "label": {
+      "es": "Argelia",
+      "en": "Algeria"
+     }
+    },
+    {
+     "ids": [
+      "250"
+     ],
+     "color": "#60a5fa",
+     "label": {
+      "es": "Francia",
+      "en": "France"
+     }
+    }
+   ],
+   "text": {
+    "es": "En Argelia, el Frente de Liberación Nacional (FLN) luchó contra Francia de 1954 a 1962. Fue una guerra de guerrillas muy dura, con crímenes de guerra. Tras los Acuerdos de Évian, Argelia declaró su independencia el 5 de julio de 1962.",
+    "en": "In Algeria the National Liberation Front (FLN) fought France from 1954 to 1962, in a conflict characterized by guerrilla warfare and war crimes. After the Évian Accords, Algeria declared independence on 5 July 1962."
+   },
+   "photo": "National_Liberation_Army_Soldiers_(7).jpg"
+  },
+  {
+   "title": {
+    "es": "Ghana abre el camino",
+    "en": "Ghana leads the way"
+   },
+   "year": 1957,
+   "card": {
+    "es": "6 de marzo de 1957",
+    "en": "6 March 1957"
+   },
+   "camera": {
+    "center": [
+     -1.0,
+     7.9
+    ],
+    "zoom": 5.6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "highlight": [
+    "288"
+   ],
+   "text": {
+    "es": "El 6 de marzo de 1957, la Costa de Oro británica se independizó con un nombre nuevo: Ghana. Fue el primer país del África subsahariana en liberarse del dominio colonial. Su líder, Kwame Nkrumah, defendía el panafricanismo: la unión de los pueblos de África.",
+    "en": "On 6 March 1957 the British Gold Coast became independent under a new name: Ghana. It was the first sub-Saharan African country to gain independence from European colonisation. Its leader, Kwame Nkrumah, was an influential advocate of Pan-Africanism."
+   },
+   "photo": "Colonization_1945_Spanish_script.png"
+  },
+  {
+   "title": {
+    "es": "El Año de África",
+    "en": "The Year of Africa"
+   },
+   "year": 1960,
+   "card": {
+    "es": "1960",
+    "en": "1960"
+   },
+   "camera": {
+    "center": [
+     15.0,
+     5.0
+    ],
+    "zoom": 2.7,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "120",
+      "768",
+      "204",
+      "466",
+      "686",
+      "562",
+      "450",
+      "180",
+      "706",
+      "140",
+      "148",
+      "178",
+      "266",
+      "384",
+      "854",
+      "566",
+      "478"
+     ],
+     "color": "#34d399",
+     "label": {
+      "es": "Independientes en 1960",
+      "en": "Independent in 1960"
+     }
+    }
+   ],
+   "text": {
+    "es": "En un solo año, 1960, se independizaron diecisiete países africanos, catorce de ellos antiguas colonias francesas. Se le llamó el Año de África, y el continente se convirtió en una gran fuerza dentro de las Naciones Unidas.",
+    "en": "In 1960 alone, seventeen African nations gained independence, fourteen of them from the French colonial empire. It became known as the Year of Africa, and Africa emerged as a major force in the United Nations."
+   },
+   "stat": {
+    "value": 17,
+    "unit": {
+     "es": "países",
+     "en": "nations"
+    },
+    "label": {
+     "es": "independientes en 1960",
+     "en": "independent in 1960"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cuántos países africanos se independizaron en 1960?",
+     "en": "How many African nations became independent in 1960?"
+    },
+    "options": [
+     {
+      "es": "Diecisiete",
+      "en": "Seventeen"
+     },
+     {
+      "es": "Tres",
+      "en": "Three"
+     },
+     {
+      "es": "Cuarenta",
+      "en": "Forty"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Diecisiete. Por eso a 1960 se le llama el Año de África.",
+     "en": "Seventeen, which is why 1960 is called the Year of Africa."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "La crisis del Congo",
+    "en": "The Congo Crisis"
+   },
+   "year": 1960,
+   "camera": {
+    "center": [
+     23.0,
+     -3.0
+    ],
+    "zoom": 4.4,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "180"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "Congo",
+      "en": "Congo"
+     }
+    }
+   ],
+   "text": {
+    "es": "El Congo se independizó de Bélgica en 1960, pero enseguida estalló la violencia. Su primer ministro, Patrice Lumumba, fue depuesto, torturado y ejecutado. La Unión Soviética y Estados Unidos apoyaron a bandos distintos: la Guerra Fría llegaba a África. Murieron unas 100.000 personas.",
+    "en": "The Congo became independent from Belgium in 1960 and was soon in turmoil. Prime Minister Patrice Lumumba was deposed, tortured and executed. The Soviet Union and the United States supported opposing factions in a Cold War proxy conflict. Around 100,000 people are believed to have been killed."
+   },
+   "photo": "UN_Baluba_camp.jpg"
+  },
+  {
+   "title": {
+    "es": "Unidad africana",
+    "en": "African unity"
+   },
+   "year": 1963,
+   "card": {
+    "es": "25 de mayo de 1963",
+    "en": "25 May 1963"
+   },
+   "camera": {
+    "center": [
+     38.75,
+     9.0
+    ],
+    "zoom": 6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "highlight": [
+    "231"
+   ],
+   "text": {
+    "es": "El 25 de mayo de 1963, 33 gobiernos fundaron en Addis Abeba, Etiopía, la Organización para la Unidad Africana. Querían acabar con el colonialismo en todo el continente.",
+    "en": "On 25 May 1963 the Organisation of African Unity was established in Addis Ababa, Ethiopia, with 33 signatory governments. One of its key aims was to eradicate colonialism from the African continent."
+   },
+   "stat": {
+    "value": 33,
+    "unit": {
+     "es": "gobiernos",
+     "en": "governments"
+    },
+    "label": {
+     "es": "fundaron la OUA",
+     "en": "founded the OAU"
+    }
+   },
+   "photo": "Flag_of_the_Organization_of_African_Unity_(1970–2002);_Flag_of_the_African_Union_(2004–2010).svg"
+  },
+  {
+   "title": {
+    "es": "Las últimas colonias",
+    "en": "The last colonies"
+   },
+   "year": 1975,
+   "card": {
+    "es": "1975",
+    "en": "1975"
+   },
+   "camera": {
+    "center": [
+     25.0,
+     -14.0
+    ],
+    "zoom": 3.4,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "024",
+      "508"
+     ],
+     "color": "#fb923c",
+     "label": {
+      "es": "Antiguas colonias portuguesas",
+      "en": "Former Portuguese colonies"
+     }
+    }
+   ],
+   "text": {
+    "es": "Portugal fue el último en irse. Tras años de guerra colonial, desde 1961, Angola y Mozambique se independizaron en 1975. Así terminaba la gran ola de la descolonización africana.",
+    "en": "Portugal was the last to leave. After the Portuguese colonial war, which began in 1961, Angola and Mozambique became independent in 1975."
+   }
+  },
+  {
+   "title": {
+    "es": "Apartheid",
+    "en": "Apartheid"
+   },
+   "year": 1948,
+   "card": {
+    "es": "1948–1994",
+    "en": "1948–1994"
+   },
+   "camera": {
+    "center": [
+     25.0,
+     -29.0
+    ],
+    "zoom": 4.6,
+    "duration": 5000
+   },
+   "highlight": [
+    "710"
+   ],
+   "text": {
+    "es": "En Sudáfrica, ya independiente, la minoría blanca impuso en 1948 el apartheid: un sistema de segregación racial que dejaba a la mayoría negra sin derechos políticos.",
+    "en": "In South Africa, apartheid was a system of institutionalised racial segregation from 1948 to 1994, under which the minority white population dominated the country politically, socially and economically."
+   }
+  },
+  {
+   "title": {
+    "es": "27 años en prisión",
+    "en": "27 years in prison"
+   },
+   "year": 1990,
+   "card": {
+    "es": "1990",
+    "en": "1990"
+   },
+   "camera": {
+    "center": [
+     18.37,
+     -33.8
+    ],
+    "zoom": 10,
+    "pitch": 45,
+    "duration": 5500
+   },
+   "text": {
+    "es": "Nelson Mandela, líder contra el apartheid, fue condenado a cadena perpetua y pasó 27 años en prisión, primero en Robben Island. En 1990, el presidente De Klerk lo liberó, y juntos negociaron el fin del apartheid.",
+    "en": "Nelson Mandela, an anti-apartheid revolutionary, was sentenced to life imprisonment and served 27 years in prison, initially on Robben Island. President F. W. de Klerk released him in 1990, and together they negotiated an end to apartheid."
+   },
+   "stat": {
+    "value": 27,
+    "unit": {
+     "es": "años",
+     "en": "years"
+    },
+    "label": {
+     "es": "de Mandela en prisión",
+     "en": "Mandela spent in prison"
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Mandela presidente",
+    "en": "President Mandela"
+   },
+   "year": 1994,
+   "card": {
+    "es": "1994",
+    "en": "1994"
+   },
+   "camera": {
+    "center": [
+     28.19,
+     -25.75
+    ],
+    "zoom": 6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "highlight": [
+    "710"
+   ],
+   "text": {
+    "es": "En 1994 se celebraron las primeras elecciones en las que votaron todas las razas. Mandela ganó y fue el primer presidente negro de Sudáfrica, hasta 1999. Su gobierno buscó la reconciliación racial.",
+    "en": "In 1994 the multiracial general election was held. Mandela led the ANC to victory and became South Africa's first black president, serving until 1999. His government fostered racial reconciliation."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Dónde pasó Mandela gran parte de su condena?",
+     "en": "Where did Mandela serve much of his sentence?"
+    },
+    "options": [
+     {
+      "es": "En Robben Island",
+      "en": "On Robben Island"
+     },
+     {
+      "es": "En Londres",
+      "en": "In London"
+     },
+     {
+      "es": "En Accra",
+      "en": "In Accra"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Primero en Robben Island, y después en otras dos prisiones.",
+     "en": "Initially on Robben Island, and later in two other prisons."
+    }
+   },
+   "photo": "Nelson_Mandela_1994.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "Ghana fue el primer país del África subsahariana en independizarse (1957).",
+   "Argelia ganó su independencia de Francia tras una guerra durísima (1954-1962).",
+   "En 1960, el Año de África, se liberaron diecisiete países.",
+   "Angola y Mozambique, en 1975, cerraron la gran ola.",
+   "Mandela salió de prisión en 1990 y fue presidente en 1994: fin del apartheid."
+  ],
+  "en": [
+   "Ghana was the first sub-Saharan country to win independence (1957).",
+   "Algeria won independence from France after a brutal war (1954–1962).",
+   "In 1960, the Year of Africa, seventeen nations became independent.",
+   "Angola and Mozambique closed the great wave in 1975.",
+   "Mandela left prison in 1990 and became president in 1994: the end of apartheid."
+  ]
+ }
 }

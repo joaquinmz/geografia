@@ -1,126 +1,573 @@
 {
-  "id": "69-oriente-proximo",
-  "title": {
-    "es": "Oriente Próximo en el siglo XX",
-    "en": "The Middle East in the 20th century"
-  },
-  "era": {
-    "year": [1916, 1979]
-  },
-  "style": "night",
-  "aliases": {
-    "Oriente": "Middle",
-    "Próximo": "East",
-    "Reino": "United",
-    "Unido": "Kingdom",
-    "Francia": "France",
-    "Otomano": "Ottoman",
-    "Imperio": "Empire",
-    "Sykes-Picot": "Sykes–Picot",
-    "Sykes": "Sykes",
-    "Picot": "Picot",
-    "Jerusalén": "Jerusalem",
-    "Israel": "Israel",
-    "Palestina": "Palestine",
-    "Egipto": "Egypt",
-    "Suez": "Suez",
-    "Siria": "Syria",
-    "Jordania": "Jordan",
-    "Sinaí": "Sinai",
-    "Irán": "Iran",
-    "Teherán": "Tehran",
-    "Pahlavi": "Pahlavi",
-    "Jomeini": "Khomeini",
-    "Sadat": "Sadat",
-    "Begin": "Begin",
-    "Carter": "Carter",
-    "Camp": "Camp",
-    "David": "David"
-  },
-  "sources": [
-    "es:Conflicto árabe-israelí",
-    "es:Canal de Suez",
-    "en:History of the Middle East",
-    "en:Sykes–Picot Agreement",
-    "en:Jerusalem",
-    "en:Suez Crisis",
-    "en:Six-Day War",
-    "en:Iranian Revolution",
-    "en:Tehran",
-    "en:Camp David Accords"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "Fronteras tras el Imperio otomano", "en": "Borders after the Ottoman Empire" },
-      "year": 1916,
-      "card": { "es": "1916 · Sykes-Picot", "en": "1916 · Sykes–Picot" },
-      "camera": { "center": [37, 32], "zoom": 4.6, "duration": 4200 },
-      "markers": [
-        { "label": { "es": "Jerusalén", "en": "Jerusalem" }, "place": "en:Jerusalem", "kind": "star" }
-      ],
-      "text": {
-        "es": "En 1916 el acuerdo secreto Sykes-Picot entre Reino Unido y Francia proyectó el reparto del Imperio otomano. En el centro de la región, Jerusalén siguió siendo ciudad sagrada para el judaísmo, el cristianismo y el islam.",
-        "en": "In 1916, the secret Sykes–Picot Agreement between the United Kingdom and France mapped spheres of influence in a partitioned Ottoman Empire. At the region's heart, Jerusalem remained sacred to Judaism, Christianity and Islam."
-      },
-      "photo": "MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg"
-    },
-    {
-      "title": { "es": "Suez y las guerras árabe-israelíes", "en": "Suez and the Arab–Israeli wars" },
-      "year": 1967,
-      "card": { "es": "1956 y 1967", "en": "1956 and 1967" },
-      "camera": { "center": [33.5, 31], "zoom": 5.5, "duration": 4200 },
-      "markers": [
-        { "label": { "es": "Canal de Suez", "en": "Suez Canal" }, "place": "es:Canal de Suez", "kind": "star" },
-        { "label": { "es": "Jerusalén", "en": "Jerusalem" }, "place": "en:Jerusalem", "kind": "city" }
-      ],
-      "text": {
-        "es": "El conflicto árabe-israelí marcó la región: en 1956 estalló la crisis del Canal de Suez en Egipto, y en junio de 1967 una guerra de seis días enfrentó a Israel con Egipto, Siria y Jordania, alterando el mapa de Oriente Próximo.",
-        "en": "The Arab–Israeli conflict reshaped regional politics: in 1956 the Suez Crisis erupted over Egypt, and in June 1967 the Six-Day War pitted Israel against Egypt, Syria and Jordan, transforming the Middle East map."
-      },
-      "photo": "Suez_Canal_Bridge.jpg"
-    },
-    {
-      "title": { "es": "Camp David y la revolución en Irán", "en": "Camp David and revolution in Iran" },
-      "year": 1979,
-      "card": { "es": "1978–1979", "en": "1978–1979" },
-      "clear": true,
-      "camera": { "center": [46, 33], "zoom": 4.2, "duration": 4200 },
-      "zones": [
-        { "ids": ["364"], "color": "#f59e0b", "label": { "es": "Irán", "en": "Iran" } }
-      ],
-      "markers": [
-        { "label": { "es": "Teherán", "en": "Tehran" }, "place": "en:Tehran", "kind": "star" }
-      ],
-      "text": {
-        "es": "En septiembre de 1978, Anwar Sadat y Menachem Begin firmaron los acuerdos de Camp David con Jimmy Carter para la paz entre Egipto e Israel. En 1979, en Irán, el derrocamiento de la dinastía Pahlavi instauró una república islámica liderada por Jomeini.",
-        "en": "In September 1978, Anwar Sadat and Menachem Begin signed the Camp David Accords witnessed by Jimmy Carter, paving the way for peace between Egypt and Israel. In 1979, the Iranian Revolution overthrew the Pahlavi monarchy under Khomeini."
-      },
-      "ask": {
-        "q": { "es": "¿Qué dos países abrieron el camino a un tratado de paz con los acuerdos de Camp David en 1978?", "en": "Which two countries paved the way for a peace treaty with the 1978 Camp David Accords?" },
-        "options": [
-          { "es": "Egipto e Israel", "en": "Egypt and Israel" },
-          { "es": "Irán y Siria", "en": "Iran and Syria" },
-          { "es": "Francia y Reino Unido", "en": "France and the United Kingdom" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "Egipto e Israel, mediante el acuerdo entre Anwar Sadat y Menachem Begin con la mediación de Jimmy Carter.",
-          "en": "Egypt and Israel, through the framework signed by Anwar Sadat and Menachem Begin with Jimmy Carter."
-        }
-      },
-      "photo": "Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "El acuerdo Sykes-Picot (1916) marcó el reparto de zonas de influencia tras el Imperio otomano.",
-      "La crisis de Suez (1956) y la guerra de junio de 1967 redefinieron la geopolítica regional.",
-      "Los acuerdos de Camp David (1978) y el cambio político en Irán (1979) abrieron una nueva etapa."
+ "id": "69-oriente-proximo",
+ "title": {
+  "es": "Oriente Próximo en el siglo XX",
+  "en": "The Middle East in the 20th century"
+ },
+ "era": {
+  "year": [
+   1916,
+   1995
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "Oriente Próximo": "Middle East",
+  "Imperio otomano": "Ottoman Empire",
+  "Reino Unido": "United Kingdom",
+  "Francia": "France",
+  "Rusia": "Russia",
+  "Italia": "Italy",
+  "Sykes-Picot": "Sykes–Picot",
+  "Primera Guerra Mundial": "First World War",
+  "Declaración Balfour": "Balfour Declaration",
+  "Balfour": "Balfour",
+  "Palestina": "Palestine",
+  "Israel": "Israel",
+  "Egipto": "Egypt",
+  "Siria": "Syria",
+  "Jordania": "Jordan",
+  "Líbano": "Lebanon",
+  "Irak": "Iraq",
+  "Irán": "Iran",
+  "Kuwait": "Kuwait",
+  "Nakba": "Nakba",
+  "Nasser": "Nasser",
+  "Canal de Suez": "Suez Canal",
+  "Sinaí": "Sinai",
+  "Gaza": "Gaza",
+  "Cisjordania": "West Bank",
+  "Jerusalén": "Jerusalem",
+  "Jerusalén Este": "East Jerusalem",
+  "Altos del Golán": "Golan Heights",
+  "Golán": "Golan",
+  "Jordán": "Jordan",
+  "Camp David": "Camp David",
+  "Sadat": "Sadat",
+  "Anwar el-Sadat": "Anwar Sadat",
+  "Begin": "Begin",
+  "Menájem Begin": "Menachem Begin",
+  "Jimmy Carter": "Jimmy Carter",
+  "Carter": "Carter",
+  "Maryland": "Maryland",
+  "Casa Blanca": "White House",
+  "Jomeini": "Khomeini",
+  "Sha": "Shah",
+  "Pahlaví": "Pahlavi",
+  "República Islámica": "Islamic Republic",
+  "Estados Unidos": "United States",
+  "Tormenta del Desierto": "Desert Storm",
+  "Oslo": "Oslo",
+  "OLP": "PLO",
+  "Washington": "Washington",
+  "Rabin": "Rabin",
+  "Arafat": "Arafat",
+  "Golfo Pérsico": "Persian Gulf",
+  "Tel Aviv": "Tel Aviv",
+  "Liga Árabe": "Liga Árabe"
+ },
+ "sources": [
+  "es:Conflicto árabe-israelí",
+  "en:Sykes–Picot Agreement",
+  "en:Balfour Declaration",
+  "en:1948 Arab–Israeli War",
+  "en:Suez Crisis",
+  "en:Six-Day War",
+  "en:Iranian Revolution",
+  "en:Camp David Accords",
+  "en:Gulf War",
+  "en:Oslo Accords"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Repartir un imperio en secreto",
+    "en": "Dividing an empire in secret"
+   },
+   "year": 1916,
+   "card": {
+    "es": "1916",
+    "en": "1916"
+   },
+   "camera": {
+    "center": [
+     40.0,
+     32.0
     ],
-    "en": [
-      "The 1916 Sykes–Picot Agreement shaped post-Ottoman spheres of influence.",
-      "The 1956 Suez Crisis and the 1967 Six-Day War transformed the region's strategic map.",
-      "The 1978 Camp David Accords and the 1979 Iranian Revolution opened a new regional era."
-    ]
+    "zoom": 4.2,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "760",
+      "422"
+     ],
+     "color": "#60a5fa",
+     "label": {
+      "es": "Zona francesa",
+      "en": "French zone"
+     }
+    },
+    {
+     "ids": [
+      "368",
+      "400"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "Zona británica",
+      "en": "British zone"
+     }
+    }
+   ],
+   "text": {
+    "es": "En plena Primera Guerra Mundial, en 1916, el Reino Unido y Francia firmaron en secreto el acuerdo Sykes-Picot: si vencían al Imperio otomano, se repartirían sus tierras árabes en zonas de influencia.",
+    "en": "In 1916, during the First World War, the United Kingdom and France signed the secret Sykes–Picot Agreement, defining their spheres of influence in an eventual partition of the Ottoman Empire."
+   },
+   "photo": "MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg"
+  },
+  {
+   "title": {
+    "es": "Una carta con una promesa",
+    "en": "A letter with a promise"
+   },
+   "year": 1917,
+   "card": {
+    "es": "2 de noviembre de 1917",
+    "en": "2 November 1917"
+   },
+   "camera": {
+    "center": [
+     35.0,
+     31.6
+    ],
+    "zoom": 6.5,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 2 de noviembre de 1917, el gobierno británico anunció en la Declaración Balfour su apoyo a un «hogar nacional para el pueblo judío» en Palestina. Allí vivía entonces una pequeña minoría judía y una gran mayoría árabe.",
+    "en": "On 2 November 1917 the British Government announced in the Balfour Declaration its support for a national home for the Jewish people in Palestine, then an Ottoman region with a small Jewish minority among an overwhelming Arab majority."
+   },
+   "photo": "Balfour_declaration_unmarked.jpg"
+  },
+  {
+   "title": {
+    "es": "Israel y la Nakba",
+    "en": "Israel and the Nakba"
+   },
+   "year": 1948,
+   "card": {
+    "es": "14 de mayo de 1948",
+    "en": "14 May 1948"
+   },
+   "camera": {
+    "center": [
+     35.0,
+     31.8
+    ],
+    "zoom": 7,
+    "pitch": 30,
+    "duration": 5500
+   },
+   "zones": [
+    {
+     "ids": [
+      "376"
+     ],
+     "color": "#60a5fa",
+     "label": {
+      "es": "Israel",
+      "en": "Israel"
+     }
+    },
+    {
+     "ids": [
+      "818",
+      "760",
+      "400",
+      "368"
+     ],
+     "color": "#f87171"
+    }
+   ],
+   "text": {
+    "es": "El 14 de mayo de 1948, al terminar el mandato británico, se proclamó el Estado de Israel. Al día siguiente lo invadió una coalición de países árabes. Unos 750.000 árabes palestinos huyeron o fueron expulsados de sus casas: los palestinos lo llaman la Nakba, «la catástrofe».",
+    "en": "On 14 May 1948, as the British Mandate ended, the Israeli Declaration of Independence was issued, followed by the invasion of a coalition of Arab states. Around 750,000 Palestinian Arabs fled or were expelled from their homes, a displacement known to Palestinians as the Nakba, the catastrophe."
+   },
+   "stat": {
+    "value": 750000,
+    "unit": {
+     "es": "palestinos",
+     "en": "Palestinians"
+    },
+    "label": {
+     "es": "huyeron o fueron expulsados",
+     "en": "fled or were expelled"
+    }
+   },
+   "photo": "Tel_Aviv-Yafo_(997008136796005171).jpg"
+  },
+  {
+   "title": {
+    "es": "La crisis de Suez",
+    "en": "The Suez Crisis"
+   },
+   "year": 1956,
+   "card": {
+    "es": "1956",
+    "en": "1956"
+   },
+   "camera": {
+    "center": [
+     32.6,
+     30.2
+    ],
+    "zoom": 6.5,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       34.5,
+       31.3
+      ],
+      [
+       33.6,
+       30.5
+      ],
+      [
+       32.6,
+       30.3
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "🪖",
+     "ms": 3200
+    },
+    {
+     "path": [
+      [
+       30.0,
+       33.5
+      ],
+      [
+       32.3,
+       31.26
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚓",
+     "delay": 1200,
+     "ms": 2600
+    }
+   ],
+   "text": {
+    "es": "En julio de 1956, el presidente egipcio Nasser nacionalizó el canal de Suez. En octubre, Israel, el Reino Unido y Francia invadieron Egipto, pero la presión internacional les obligó a retirarse. Nasser salió reforzado.",
+    "en": "In July 1956 Egyptian President Gamal Abdel Nasser nationalised the Suez Canal. In October Israel, Britain and France invaded Egypt, but came under heavy political pressure and withdrew. The crisis strengthened Nasser's standing."
+   },
+   "photo": "Port_Said_from_air.jpg"
+  },
+  {
+   "title": {
+    "es": "Seis días",
+    "en": "Six days"
+   },
+   "year": 1967,
+   "card": {
+    "es": "5–10 de junio de 1967",
+    "en": "5–10 June 1967"
+   },
+   "camera": {
+    "center": [
+     34.5,
+     31.0
+    ],
+    "zoom": 5.8,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "376"
+     ],
+     "color": "#60a5fa",
+     "label": {
+      "es": "Israel",
+      "en": "Israel"
+     }
+    }
+   ],
+   "text": {
+    "es": "Del 5 al 10 de junio de 1967, Israel luchó contra Egipto, Siria y Jordania. En seis días conquistó y ocupó la península del Sinaí, la franja de Gaza, Cisjordania, Jerusalén Este y los Altos del Golán.",
+    "en": "On 5–10 June 1967 Israel fought a coalition of Arab states, primarily Egypt, Syria and Jordan. It conquered and occupied the Sinai Peninsula, the Gaza Strip, the West Bank, East Jerusalem and the Golan Heights."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cuánto duró la guerra de 1967?",
+     "en": "How long did the 1967 war last?"
+    },
+    "options": [
+     {
+      "es": "Seis días",
+      "en": "Six days"
+     },
+     {
+      "es": "Seis meses",
+      "en": "Six months"
+     },
+     {
+      "es": "Seis años",
+      "en": "Six years"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Seis días, del 5 al 10 de junio. Por eso se llama la guerra de los Seis Días.",
+     "en": "Six days, 5–10 June: the Six-Day War."
+    }
+   },
+   "photo": "6DayWarEnglish.png"
+  },
+  {
+   "title": {
+    "es": "Paz en Camp David",
+    "en": "Peace at Camp David"
+   },
+   "year": 1978,
+   "card": {
+    "es": "17 de septiembre de 1978",
+    "en": "17 September 1978"
+   },
+   "camera": {
+    "center": [
+     32.0,
+     30.5
+    ],
+    "zoom": 5,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "818"
+     ],
+     "color": "#34d399",
+     "label": {
+      "es": "Egipto",
+      "en": "Egypt"
+     }
+    },
+    {
+     "ids": [
+      "376"
+     ],
+     "color": "#60a5fa",
+     "label": {
+      "es": "Israel",
+      "en": "Israel"
+     }
+    }
+   ],
+   "text": {
+    "es": "Tras doce días de negociaciones secretas en Camp David, en Estados Unidos, el presidente egipcio Anwar el-Sadat y el primer ministro israelí Menájem Begin firmaron el 17 de septiembre de 1978 unos acuerdos, con Jimmy Carter como testigo. Llevaron al tratado de paz entre Egipto e Israel de 1979.",
+    "en": "After twelve days of secret negotiations at Camp David, Egyptian president Anwar Sadat and Israeli prime minister Menachem Begin signed the Camp David Accords on 17 September 1978, witnessed by President Jimmy Carter. They led directly to the 1979 Egypt–Israel peace treaty."
+   },
+   "photo": "Close_up_of_Menahem_Begin,_Jimmy_Carter_and_Anwar_Sadat_at_Camp_David.,_09-07-1978_-_NARA_-_181133.tif"
+  },
+  {
+   "title": {
+    "es": "La revolución de Irán",
+    "en": "The Iranian Revolution"
+   },
+   "year": 1979,
+   "card": {
+    "es": "1979",
+    "en": "1979"
+   },
+   "camera": {
+    "center": [
+     51.39,
+     35.69
+    ],
+    "zoom": 5.6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "highlight": [
+    "364"
+   ],
+   "text": {
+    "es": "En 1979, una revolución derrocó al sha de Irán, Mohammad Reza Pahlaví. Su lugar lo ocupó el clérigo Ruhollah Jomeini, que convirtió el país en una República Islámica y fue su líder supremo.",
+    "en": "In 1979 a revolution overthrew Shah Mohammad Reza Pahlavi. The monarchy was replaced by the Islamic Republic of Iran, and the cleric Ruhollah Khomeini became the country's supreme leader."
+   },
+   "photo": "Mass_demonstration_in_Iran,_date_unknown.jpg"
+  },
+  {
+   "title": {
+    "es": "Tormenta del Desierto",
+    "en": "Desert Storm"
+   },
+   "year": 1991,
+   "card": {
+    "es": "1990–1991",
+    "en": "1990–1991"
+   },
+   "camera": {
+    "center": [
+     46.0,
+     30.0
+    ],
+    "zoom": 5.4,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "368"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "Irak",
+      "en": "Iraq"
+     }
+    },
+    {
+     "ids": [
+      "414"
+     ],
+     "color": "#fbbf24",
+     "label": {
+      "es": "Kuwait",
+      "en": "Kuwait"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       44.4,
+       33.3
+      ],
+      [
+       46.5,
+       31.0
+      ],
+      [
+       47.98,
+       29.37
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🪖",
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       46.7,
+       24.7
+      ],
+      [
+       47.5,
+       28.0
+      ],
+      [
+       47.98,
+       29.37
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "✈️",
+     "delay": 1600,
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "El 2 de agosto de 1990, Irak invadió Kuwait. Una coalición de 42 países encabezada por Estados Unidos respondió: en enero de 1991 empezó la operación Tormenta del Desierto, que expulsó a los iraquíes de Kuwait.",
+    "en": "On 2 August 1990 Iraq invaded Kuwait. A 42-country coalition led by the United States responded: Operation Desert Storm began in January 1991 and drove Iraqi forces out of Kuwait."
+   },
+   "stat": {
+    "value": 42,
+    "unit": {
+     "es": "países",
+     "en": "countries"
+    },
+    "label": {
+     "es": "en la coalición",
+     "en": "in the coalition"
+    }
+   },
+   "photo": "USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg"
+  },
+  {
+   "title": {
+    "es": "Un apretón de manos",
+    "en": "A handshake"
+   },
+   "year": 1993,
+   "card": {
+    "es": "1993",
+    "en": "1993"
+   },
+   "camera": {
+    "center": [
+     35.2,
+     31.8
+    ],
+    "zoom": 7.5,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1993, Israel y la Organización para la Liberación de Palestina (OLP) firmaron en Washington los Acuerdos de Oslo, el comienzo de un proceso de paz. En 1995 llegó un segundo acuerdo.",
+    "en": "In 1993 Israel and the Palestine Liberation Organization (PLO) signed the Oslo I Accord in Washington, D.C., the start of a peace process. The Oslo II Accord followed in 1995."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué país invadió Kuwait en 1990?",
+     "en": "Which country invaded Kuwait in 1990?"
+    },
+    "options": [
+     {
+      "es": "Irak",
+      "en": "Iraq"
+     },
+     {
+      "es": "Irán",
+      "en": "Iran"
+     },
+     {
+      "es": "Egipto",
+      "en": "Egypt"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Irak. Una coalición de 42 países lo expulsó en 1991.",
+     "en": "Iraq. A 42-country coalition drove it out in 1991."
+    }
+   },
+   "photo": "Bill_Clinton,_Yitzhak_Rabin,_Yasser_Arafat_at_the_White_House_1993-09-13.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "Reino Unido y Francia se repartieron en secreto las tierras otomanas (1916).",
+   "Israel nació en 1948; unos 750.000 palestinos perdieron su hogar.",
+   "Israel ocupó Sinaí, Gaza, Cisjordania y el Golán en 1967.",
+   "En 1979, Egipto e Israel firmaron la paz e Irán se hizo república islámica.",
+   "La guerra del Golfo (1991) y Oslo (1993) cerraron el siglo."
+  ],
+  "en": [
+   "Britain and France secretly divided Ottoman lands (1916).",
+   "Israel was founded in 1948; about 750,000 Palestinians lost their homes.",
+   "Israel occupied Sinai, Gaza, the West Bank and the Golan in 1967.",
+   "In 1979 Egypt and Israel made peace and Iran became an Islamic Republic.",
+   "The Gulf War (1991) and Oslo (1993) closed the century."
+  ]
+ }
 }

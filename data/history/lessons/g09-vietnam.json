@@ -1,123 +1,495 @@
 {
-  "id": "g09-vietnam",
-  "title": {
-    "es": "La guerra de Vietnam",
-    "en": "The Vietnam War"
-  },
-  "era": {
-    "year": [1954, 1976]
-  },
-  "style": "night",
-  "aliases": {
-    "Vietnam": "Vietnam",
-    "Norte": "North",
-    "Sur": "South",
-    "Indochina": "Indochina",
-    "Hanói": "Hanoi",
-    "Saigón": "Saigon",
-    "Ho": "Ho",
-    "Chi": "Chi",
-    "Minh": "Minh",
-    "Dien": "Điện",
-    "Bien": "Biên",
-    "Phu": "Phủ",
-    "Tonkín": "Tonkin",
-    "Tet": "Tet",
-    "Francia": "French",
-    "Estados": "United",
-    "Unidos": "States",
-    "China": "China",
-    "Unión": "Union",
-    "Soviética": "Soviet",
-    "Laos": "Laos",
-    "Camboya": "Cambodia"
-  },
-  "sources": [
-    "es:Guerra de Vietnam",
-    "en:Vietnam War",
-    "en:Hanoi",
-    "en:Ho Chi Minh City",
-    "en:Battle of Dien Bien Phu",
-    "en:Gulf of Tonkin incident",
-    "en:Tet Offensive",
-    "en:Fall of Saigon"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "De Dien Bien Phu a la escalada", "en": "From Dien Bien Phu to escalation" },
-      "year": 1954,
-      "card": { "es": "1954–1964", "en": "1954–1964" },
-      "camera": { "center": [105.5, 20.5], "zoom": 5.5, "duration": 4200 },
-      "zones": [
-        { "ids": ["704"], "color": "#ef4444", "label": { "es": "Vietnam", "en": "Vietnam" } }
-      ],
-      "markers": [
-        { "label": { "es": "Dien Bien Phu (1954)", "en": "Dien Bien Phu (1954)" }, "place": "en:Battle of Dien Bien Phu", "kind": "battle" },
-        { "label": { "es": "Hanói", "en": "Hanoi" }, "place": "en:Hanoi", "kind": "city" },
-        { "label": { "es": "Golfo de Tonkín (1964)", "en": "Gulf of Tonkin (1964)" }, "place": "en:Gulf of Tonkin incident", "kind": "battle" }
-      ],
-      "text": {
-        "es": "En mayo de 1954, la derrota francesa en Dien Bien Phu cerró el dominio colonial. Pronto estalló la guerra entre Vietnam del Norte (apoyado por China y la Unión Soviética) y Vietnam del Sur, respaldado por Estados Unidos, cuya implicación directa creció tras el incidente del golfo de Tonkín en agosto de 1964.",
-        "en": "In May 1954, French defeat at Dien Bien Phu ended colonial rule. War soon pitted North Vietnam, backed by China and the Soviet Union, against South Vietnam and the United States, whose direct involvement escalated after the August 1964 Gulf of Tonkin incident."
-      },
-      "photo": "Victory_in_Battle_of_Dien_Bien_Phu.jpg"
-    },
-    {
-      "title": { "es": "La ofensiva del Tet", "en": "The Tet Offensive" },
-      "year": 1968,
-      "card": { "es": "30–31 de enero de 1968", "en": "30–31 January 1968" },
-      "camera": { "center": [106.8, 13.5], "zoom": 5.3, "duration": 4200 },
-      "arrows": [
-        { "path": [[105.85, 21], [105.5, 16.5], [107, 11]], "color": "#ef4444", "icon": "⚔️", "ms": 3600 }
-      ],
-      "markers": [
-        { "label": { "es": "Ofensiva del Tet", "en": "Tet Offensive" }, "place": "en:Tet Offensive", "kind": "battle" }
-      ],
-      "text": {
-        "es": "Los días 30 y 31 de enero de 1968, Vietnam del Norte y el Viet Cong lanzaron la ofensiva del Tet: un ataque sorpresa a gran escala contra centros militares y civiles de todo Vietnam del Sur que conmocionó a la opinión pública mundial.",
-        "en": "On 30 and 31 January 1968, North Vietnamese forces and the Viet Cong launched the Tet Offensive, a sweeping surprise campaign across South Vietnam that marked a major turning point in the war."
-      },
-      "photo": "Tet_Offensive_map.png"
-    },
-    {
-      "title": { "es": "1975: caída de Saigón y reunificación", "en": "1975: fall of Saigon and reunification" },
-      "year": 1975,
-      "card": { "es": "30 de abril de 1975", "en": "30 April 1975" },
-      "clear": true,
-      "camera": { "center": [106.7019, 10.7756], "zoom": 6.4, "duration": 4200 },
-      "markers": [
-        { "label": { "es": "Saigón (Ho Chi Minh)", "en": "Saigon (Ho Chi Minh City)" }, "place": "en:Fall of Saigon", "kind": "star" }
-      ],
-      "text": {
-        "es": "El 30 de abril de 1975 las fuerzas de Vietnam del Norte tomaron Saigón (hoy Ho Chi Minh), provocando una gran evacuación y poniendo fin a la guerra. En 1976 Vietnam quedó formalmente reunificado.",
-        "en": "On 30 April 1975, North Vietnamese forces captured Saigon (today Ho Chi Minh City), triggering mass evacuations and ending the Vietnam War, followed by formal reunification in 1976."
-      },
-      "ask": {
-        "q": { "es": "¿Qué gran ataque sorpresa de enero de 1968 supuso un punto de inflexión en la guerra de Vietnam?", "en": "Which major surprise campaign in January 1968 marked a turning point in the Vietnam War?" },
-        "options": [
-          { "es": "La ofensiva del Tet", "en": "The Tet Offensive" },
-          { "es": "La batalla de Dien Bien Phu", "en": "The Battle of Dien Bien Phu" },
-          { "es": "El incidente del golfo de Tonkín", "en": "The Gulf of Tonkin incident" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "La ofensiva del Tet, lanzada el 30 y 31 de enero de 1968 en todo Vietnam del Sur.",
-          "en": "The Tet Offensive, launched on 30–31 January 1968 across South Vietnam."
-        }
-      },
-      "photo": "Helicopter_evacuation_of_Saigon_atop_22_Gia_Long_Street.webp"
-    }
-  ],
-  "summary": {
-    "es": [
-      "Tras la batalla de Dien Bien Phu (1954), el conflicto dividió Vietnam del Norte y Vietnam del Sur.",
-      "La implicación estadounidense escaló en 1964 y dio un giro tras la ofensiva del Tet en 1968.",
-      "La caída de Saigón el 30 de abril de 1975 puso fin a la guerra y abrió paso a la reunificación de 1976."
+ "id": "g09-vietnam",
+ "title": {
+  "es": "La guerra de Vietnam",
+  "en": "The Vietnam War"
+ },
+ "era": {
+  "year": [
+   1954,
+   1976
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "Vietnam": "Vietnam",
+  "Vietnam del Norte": "North Vietnam",
+  "Vietnam del Sur": "South Vietnam",
+  "Francia": "France",
+  "Viet Minh": "Viet Minh",
+  "Dien Bien Phu": "Dien Bien Phu",
+  "Giap": "Giáp",
+  "Ginebra": "Geneva",
+  "Suiza": "Switzerland",
+  "Ho Chi Minh": "Ho Chi Minh",
+  "Laos": "Laos",
+  "Camboya": "Cambodia",
+  "China": "China",
+  "Unión Soviética": "Soviet Union",
+  "Estados Unidos": "United States",
+  "Golfo de Tonkín": "Gulf of Tonkin",
+  "Congreso": "Congress",
+  "Ofensiva del Tet": "Tet Offensive",
+  "Tet": "Tet",
+  "Viet Cong": "Viet Cong",
+  "Khe Sanh": "Khe Sanh",
+  "Hue": "Huế",
+  "Saigón": "Saigon",
+  "París": "Paris",
+  "Acuerdos de Paz de París": "Paris Peace Accords",
+  "Nixon": "Nixon",
+  "Guerra Fría": "Cold War",
+  "Sendero de Ho Chi Minh": "Ho Chi Minh Trail",
+  "Indochina": "Indochina",
+  "Tío Ho": "Uncle Ho"
+ },
+ "sources": [
+  "es:Guerra de Vietnam",
+  "en:Vietnam War",
+  "en:Battle of Dien Bien Phu",
+  "en:Geneva Conference (1954)",
+  "en:Ho Chi Minh trail",
+  "en:Gulf of Tonkin incident",
+  "en:Tet Offensive",
+  "en:Fall of Saigon",
+  "en:Ho Chi Minh"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Dien Bien Phu",
+    "en": "Dien Bien Phu"
+   },
+   "year": 1954,
+   "card": {
+    "es": "13 de marzo – 7 de mayo de 1954",
+    "en": "13 March – 7 May 1954"
+   },
+   "camera": {
+    "center": [
+     103.0156,
+     21.3869
     ],
-    "en": [
-      "After Dien Bien Phu (1954), conflict split North and South Vietnam with Cold War backing.",
-      "Direct US involvement grew after 1964, while the 1968 Tet Offensive shifted the war's trajectory.",
-      "The fall of Saigon on 30 April 1975 ended the war and led to reunification in 1976."
-    ]
+    "zoom": 9,
+    "pitch": 50,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Dien Bien Phu",
+      "en": "Dien Bien Phu"
+     },
+     "place": "en:Battle of Dien Bien Phu",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "Francia luchaba por conservar su colonia de Indochina. En el valle de Dien Bien Phu, el Viet Minh del general Giap rodeó a las tropas francesas. El 7 de mayo de 1954 lanzó el ataque final y los franceses tuvieron que rendirse.",
+    "en": "France was fighting to keep its colony of Indochina. In the valley of Điện Biên Phủ, the Viet Minh under General Giáp surrounded the French Union forces. On 7 May 1954 Giáp ordered an all-out attack and the surviving French forces were forced to surrender."
+   },
+   "photo": "Victory_in_Battle_of_Dien_Bien_Phu.jpg"
+  },
+  {
+   "title": {
+    "es": "Un país partido en dos",
+    "en": "A country split in two"
+   },
+   "year": 1954,
+   "card": {
+    "es": "Ginebra, 1954",
+    "en": "Geneva, 1954"
+   },
+   "camera": {
+    "center": [
+     106.0,
+     16.0
+    ],
+    "zoom": 4.8,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "704"
+     ],
+     "color": "#fbbf24"
+    }
+   ],
+   "text": {
+    "es": "En la conferencia de Ginebra de 1954, Vietnam quedó dividido por el paralelo 17. El Norte, comunista, lo gobernaba Ho Chi Minh, apoyado por China y la Unión Soviética. El Sur tenía el apoyo de Estados Unidos.",
+    "en": "At the 1954 Geneva Conference Vietnam was divided at the 17th parallel. The communist North was led by Ho Chi Minh and supported by China and the Soviet Union; South Vietnam was supported by the United States."
+   },
+   "photo": "1954_Geneva_Conference.jpg"
+  },
+  {
+   "title": {
+    "es": "El sendero de Ho Chi Minh",
+    "en": "The Ho Chi Minh Trail"
+   },
+   "year": 1959,
+   "camera": {
+    "center": [
+     106.0,
+     16.0
+    ],
+    "zoom": 5,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       105.8,
+       20.5
+      ],
+      [
+       105.0,
+       18.5
+      ],
+      [
+       106.0,
+       16.5
+      ],
+      [
+       106.6,
+       14.5
+      ],
+      [
+       106.5,
+       12.5
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🚲",
+     "ms": 4500,
+     "dashed": true
+    }
+   ],
+   "text": {
+    "es": "El Norte enviaba soldados y material al Sur por el sendero de Ho Chi Minh, una red de caminos y pistas que atravesaba Laos y Camboya por la selva.",
+    "en": "The North sent manpower and materiel south along the Ho Chi Minh Trail, a logistical network of roads and trails running through the kingdoms of Laos and Cambodia."
+   },
+   "photo": "HoCMT.png"
+  },
+  {
+   "title": {
+    "es": "El golfo de Tonkín",
+    "en": "The Gulf of Tonkin"
+   },
+   "year": 1964,
+   "card": {
+    "es": "2 de agosto de 1964",
+    "en": "2 August 1964"
+   },
+   "camera": {
+    "center": [
+     106.5183,
+     19.7833
+    ],
+    "zoom": 7,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Golfo de Tonkín",
+      "en": "Gulf of Tonkin"
+     },
+     "place": "en:Gulf of Tonkin incident",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El 2 de agosto de 1964, un destructor estadounidense se enfrentó a lanchas norvietnamitas en el golfo de Tonkín. El 7 de agosto, el Congreso de Estados Unidos aprobó una resolución que dio al presidente poder para entrar de lleno en la guerra.",
+    "en": "On 2 August 1964 a United States Navy destroyer clashed with North Vietnamese boats in the Gulf of Tonkin. On 7 August Congress approved the Gulf of Tonkin Resolution, which led the United States to engage more directly in the war."
+   },
+   "photo": "Tonkingunboats.jpg"
+  },
+  {
+   "title": {
+    "es": "La ofensiva del Tet",
+    "en": "The Tet Offensive"
+   },
+   "year": 1968,
+   "card": {
+    "es": "30–31 de enero de 1968",
+    "en": "30–31 January 1968"
+   },
+   "camera": {
+    "center": [
+     107.0,
+     13.5
+    ],
+    "zoom": 5.4,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Vietnam del Sur",
+      "en": "South Vietnam"
+     },
+     "place": "en:Tet Offensive",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El 30 y el 31 de enero de 1968, el Norte y el Viet Cong atacaron por sorpresa por todo el Sur. Militarmente fue una derrota para el Norte, pero impresionó muchísimo al público estadounidense, al que le habían dicho que la guerra se estaba ganando.",
+    "en": "On 30 and 31 January 1968 the North Vietnamese army and the Viet Cong launched a surprise attack across the South. The offensive was a military defeat for North Vietnam, but it shocked the American public, which had been led to believe the war was being won."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué efecto tuvo la ofensiva del Tet en Estados Unidos?",
+     "en": "What effect did the Tet Offensive have in the United States?"
+    },
+    "options": [
+     {
+      "es": "Conmocionó a la opinión pública",
+      "en": "It shocked the public"
+     },
+     {
+      "es": "Aumentó el apoyo a la guerra",
+      "en": "It increased support for the war"
+     },
+     {
+      "es": "Nadie se enteró",
+      "en": "Nobody heard of it"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Conmocionó al público y al gobierno, aunque en el campo de batalla el Norte perdió.",
+     "en": "It shocked the American public and government, even though the North lost on the battlefield."
+    }
+   },
+   "photo": "Tet_Offensive_map.png"
+  },
+  {
+   "title": {
+    "es": "Medio millón de soldados",
+    "en": "Half a million soldiers"
+   },
+   "year": 1969,
+   "card": {
+    "es": "1965–1969",
+    "en": "1965–1969"
+   },
+   "camera": {
+    "center": [
+     106.5,
+     13.0
+    ],
+    "zoom": 5.4,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -122.0,
+       37.0
+      ],
+      [
+       -160.0,
+       25.0
+      ],
+      [
+       170.0,
+       18.0
+      ],
+      [
+       140.0,
+       14.0
+      ],
+      [
+       109.2,
+       12.2
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "✈️",
+     "ms": 5000
+    }
+   ],
+   "text": {
+    "es": "Desde 1965, Estados Unidos mandó cada vez más tropas: 184.000 en 1966 y 536.000 en 1969, el punto más alto. Su ejército confiaba en dominar el aire y en una enorme potencia de fuego.",
+    "en": "US involvement escalated from 1965: 184,000 troops by 1966 and 536,000 by 1969, when it peaked. US forces relied on air supremacy and overwhelming firepower."
+   },
+   "stat": {
+    "value": 536000,
+    "unit": {
+     "es": "soldados",
+     "en": "troops"
+    },
+    "label": {
+     "es": "de Estados Unidos en 1969",
+     "en": "US troops in 1969"
+    }
+   },
+   "photo": "U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Khâm_Đức,_Vietnam,_12_July_1970_(79431435).jpg"
+  },
+  {
+   "title": {
+    "es": "La paz de París",
+    "en": "Peace in Paris"
+   },
+   "year": 1973,
+   "card": {
+    "es": "27 de enero de 1973",
+    "en": "27 January 1973"
+   },
+   "camera": {
+    "center": [
+     2.35,
+     48.86
+    ],
+    "zoom": 8,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 27 de enero de 1973 se firmaron los Acuerdos de Paz de París, que acabaron con la participación directa de Estados Unidos. Las últimas tropas estadounidenses se marcharon ese mismo año. Pero la guerra entre vietnamitas siguió.",
+    "en": "The Paris Peace Accords were signed on 27 January 1973, ending direct US involvement. The last American forces left that year, but the fighting between North and South went on."
+   }
+  },
+  {
+   "title": {
+    "es": "La caída de Saigón",
+    "en": "The fall of Saigon"
+   },
+   "year": 1975,
+   "card": {
+    "es": "30 de abril de 1975",
+    "en": "30 April 1975"
+   },
+   "camera": {
+    "center": [
+     106.6961,
+     10.7781
+    ],
+    "zoom": 12,
+    "pitch": 50,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Saigón",
+      "en": "Saigon"
+     },
+     "place": "en:Fall of Saigon",
+     "kind": "star"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       107.5,
+       16.5
+      ],
+      [
+       108.2,
+       14.0
+      ],
+      [
+       107.5,
+       12.0
+      ],
+      [
+       106.7,
+       10.8
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🪖",
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "El 30 de abril de 1975, el ejército del Norte tomó Saigón, la capital del Sur. Miles de civiles y de estadounidenses fueron evacuados y la guerra terminó. En 1976 Vietnam volvió a ser un solo país.",
+    "en": "On 30 April 1975 North Vietnam captured Saigon, the capital of South Vietnam. Thousands of civilians and US personnel were evacuated, and the war ended. North and South were officially reunified in 1976."
+   },
+   "photo": "Helicopter_evacuation_of_Saigon_atop_22_Gia_Long_Street.webp"
+  },
+  {
+   "title": {
+    "es": "El precio",
+    "en": "The cost"
+   },
+   "year": 1976,
+   "camera": {
+    "center": [
+     106.0,
+     15.0
+    ],
+    "zoom": 4.6,
+    "duration": 5000
+   },
+   "highlight": [
+    "704",
+    "418",
+    "116"
+   ],
+   "text": {
+    "es": "La guerra costó carísima: murieron entre 970.000 y 3 millones de vietnamitas, entre soldados y civiles, además de muchos camboyanos y laosianos y 58.220 militares estadounidenses.",
+    "en": "The war exacted an enormous cost: estimates of Vietnamese soldiers and civilians killed range from 970,000 to 3 million, along with many Cambodians and Laotians and 58,220 US service members."
+   },
+   "stat": {
+    "value": 58220,
+    "unit": {
+     "es": "militares",
+     "en": "service members"
+    },
+    "label": {
+     "es": "estadounidenses muertos",
+     "en": "US deaths"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué ciudad cayó el 30 de abril de 1975?",
+     "en": "Which city fell on 30 April 1975?"
+    },
+    "options": [
+     {
+      "es": "Saigón",
+      "en": "Saigon"
+     },
+     {
+      "es": "Hanói",
+      "en": "Hanoi"
+     },
+     {
+      "es": "París",
+      "en": "Paris"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Saigón, la capital de Vietnam del Sur. Con su caída acabó la guerra.",
+     "en": "Saigon, capital of South Vietnam. Its fall ended the war."
+    }
+   },
+   "photo": "VietnamMural.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "Francia perdió Indochina en Dien Bien Phu (1954).",
+   "Vietnam se partió por el paralelo 17: Norte comunista y Sur apoyado por Estados Unidos.",
+   "Estados Unidos llegó a tener 536.000 soldados en 1969.",
+   "La ofensiva del Tet (1968) conmocionó a la opinión pública estadounidense.",
+   "Saigón cayó el 30 de abril de 1975 y Vietnam se reunificó en 1976."
+  ],
+  "en": [
+   "France lost Indochina at Dien Bien Phu (1954).",
+   "Vietnam split at the 17th parallel: communist North, US-backed South.",
+   "The US had 536,000 troops there by 1969.",
+   "The Tet Offensive (1968) shocked the American public.",
+   "Saigon fell on 30 April 1975 and Vietnam reunified in 1976."
+  ]
+ }
 }

@@ -121,10 +121,11 @@ function visualsOf(s: LessonScene): Visual[] {
     m.type === 'video'
       ? { kind: 'video', url: m.src!, poster: m.thumb ?? undefined, author: m.author, license: m.license, caption: m.caption, from: m.from }
       : { kind: 'image', url: m.thumb!, author: m.author, license: m.license, caption: m.caption, from: m.from };
-  if (vids[0]) out.push(asV(vids[0]));
+  // Documental: hasta dos vídeos seguidos a pantalla completa al empezar la escena.
+  vids.slice(0, 2).forEach((m) => out.push(asV(m)));
   if (s.photo) out.push({ kind: 'image', url: s.photo.thumb, author: s.photo.author, license: s.photo.license });
   imgs.forEach((m) => out.push(asV(m)));
-  vids.slice(1).forEach((m) => out.push(asV(m)));
+  vids.slice(2).forEach((m) => out.push(asV(m)));
   return out;
 }
 
@@ -133,7 +134,7 @@ interface Slot {
   start: number;
   end: number;
 }
-const VIDEO_MS = 6500;
+const VIDEO_MS = 9000;
 const IMG_MS = 3400;
 const INSET_MS = 4600;
 const closeUp = (s: LessonScene) =>
@@ -143,7 +144,11 @@ function planOf(s: LessonScene, speed: number) {
   const vs = visualsOf(s);
   const total = sceneMs(s, 'es', speed);
   const whole = closeUp(s);
-  const budget = whole ? Infinity : Math.max(IMG_MS / speed, Math.min(10500 / speed, total * 0.52));
+  // Si la escena tiene metraje, el vídeo manda: más tiempo a pantalla completa antes del mapa.
+  const hasVideo = vs[0]?.kind === 'video';
+  const budget = whole
+    ? Infinity
+    : Math.max(IMG_MS / speed, Math.min((hasVideo ? 16000 : 10500) / speed, total * (hasVideo ? 0.7 : 0.52)));
   const full: Slot[] = [];
   const insets: Slot[] = [];
   let t = 0;

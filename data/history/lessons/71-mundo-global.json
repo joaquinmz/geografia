@@ -1,112 +1,434 @@
 {
-  "id": "71-mundo-global",
-  "title": {
-    "es": "El mundo global y el siglo XXI",
-    "en": "The globalized world and the 21st century"
-  },
-  "era": {
-    "year": [1945, 2026]
-  },
-  "style": "parchment",
-  "aliases": {
-    "Europa": "Europe",
-    "Unión": "Union",
-    "Europea": "European",
-    "Maastricht": "Maastricht",
-    "Bruselas": "Brussels",
-    "Bélgica": "Belgium",
-    "Ginebra": "Geneva",
-    "Suiza": "Switzerland",
-    "Francia": "France",
-    "París": "Paris",
-    "Tim": "Tim",
-    "Berners": "Berners",
-    "Lee": "Lee",
-    "Web": "Web",
-    "Naciones": "United",
-    "Unidas": "Nations",
-    "Acuerdo": "Agreement"
-  },
-  "sources": [
-    "es:Globalización",
-    "es:Unión Europea",
-    "es:Cambio climático",
-    "en:Globalization",
-    "en:European Union",
-    "en:Brussels",
-    "en:World Wide Web",
-    "en:CERN",
-    "en:Paris Agreement",
-    "en:United Nations"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "La integración europea", "en": "European integration" },
-      "year": 1993,
-      "card": { "es": "1993 · 27 Estados", "en": "1993 · 27 states" },
-      "camera": { "center": [10, 50], "zoom": 4.2, "duration": 4200 },
-      "zones": [
-        { "ids": ["250", "276", "380", "724", "056", "528", "616"], "color": "#38bdf8", "label": { "es": "Unión Europea", "en": "European Union" } }
-      ],
-      "markers": [
-        { "label": { "es": "Bruselas", "en": "Brussels" }, "place": "en:Brussels", "kind": "star" }
-      ],
-      "text": {
-        "es": "Establecida con el Tratado de Maastricht el 1 de noviembre de 1993 sobre los cimientos de 1951, la Unión Europea reúne hoy a 27 Estados europeos con cerca de 452 millones de habitantes, con Bruselas como uno de sus centros clave.",
-        "en": "Established by the Maastricht Treaty on 1 November 1993 atop roots from 1951, the European Union unites 27 member states and nearly 452 million people, with Brussels in Belgium as a core institutional hub."
-      },
-      "photo": "Flag_of_Europe.svg"
-    },
-    {
-      "title": { "es": "La Web y la interdependencia global", "en": "The Web and global interdependence" },
-      "year": 1989,
-      "card": { "es": "1989 · CERN", "en": "1989 · CERN" },
-      "camera": { "center": [6.0556, 46.233], "zoom": 5.8, "duration": 4000 },
-      "markers": [
-        { "label": { "es": "CERN (Ginebra)", "en": "CERN (Geneva)" }, "place": "en:CERN", "kind": "star" }
-      ],
-      "text": {
-        "es": "La globalización aceleró la conexión entre economías, culturas y tecnologías. Un hito decisivo ocurrió en 1989 en el CERN, junto a Ginebra, donde Tim Berners-Lee inventó la World Wide Web, abierta al público en 1993.",
-        "en": "Globalization accelerated economic, cultural and technological integration worldwide. A turning point came at CERN near Geneva in 1989, when Tim Berners-Lee invented the World Wide Web, opened to the public in 1993."
-      },
-      "photo": "CERN_logo_badge.svg"
-    },
-    {
-      "title": { "es": "El desafío climático y la cooperación", "en": "Climate change and global cooperation" },
-      "year": 2016,
-      "card": { "es": "2016 · París", "en": "2016 · Paris" },
-      "clear": true,
-      "camera": { "center": [2.35, 48.85], "zoom": 3.5, "duration": 4200 },
-      "text": {
-        "es": "En un planeta interconectado, retos como el cambio climático exigen cooperación internacional. Bajo el marco de las Naciones Unidas, fundada en 1945, 196 partes negociaron en 2015 el Acuerdo de París, firmado en 2016.",
-        "en": "In an interconnected world, shared challenges like climate change demand global cooperation. Under the United Nations, founded in 1945, 196 parties negotiated the Paris Agreement in 2015, signed in 2016."
-      },
-      "ask": {
-        "q": { "es": "¿Dónde inventó Tim Berners-Lee la World Wide Web en 1989?", "en": "Where did Tim Berners-Lee invent the World Wide Web in 1989?" },
-        "options": [
-          { "es": "En el CERN, cerca de Ginebra", "en": "At CERN, near Geneva" },
-          { "es": "En Bruselas", "en": "In Brussels" },
-          { "es": "En París", "en": "In Paris" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "En el CERN, laboratorio europeo de física de partículas cerca de Ginebra, en 1989.",
-          "en": "At CERN, the particle physics laboratory near Geneva, in 1989."
-        }
-      },
-      "photo": "ParisAgreement.svg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "La Unión Europea, creada con el Tratado de Maastricht en 1993, integra hoy a 27 países.",
-      "La World Wide Web, inventada por Tim Berners-Lee en el CERN en 1989, impulsó la globalización.",
-      "El Acuerdo de París (firmado en 2016) coordina la respuesta internacional al cambio climático."
+ "id": "71-mundo-global",
+ "title": {
+  "es": "El mundo globalizado",
+  "en": "The globalized world"
+ },
+ "era": {
+  "year": [
+   1956,
+   2020
+  ]
+ },
+ "style": "slate",
+ "aliases": {
+  "Tim Berners-Lee": "Tim Berners-Lee",
+  "Berners-Lee": "Berners-Lee",
+  "CERN": "CERN",
+  "World Wide Web": "World Wide Web",
+  "Web": "Web",
+  "Unión Europea": "European Union",
+  "Maastricht": "Maastricht",
+  "Madrid": "Madrid",
+  "Nueva York": "New York",
+  "Torres Gemelas": "Twin Towers",
+  "World Trade Center": "World Trade Center",
+  "Pentágono": "Pentagon",
+  "Al Qaeda": "al-Qaeda",
+  "Estados Unidos": "United States",
+  "Lehman Brothers": "Lehman Brothers",
+  "París": "Paris",
+  "Acuerdo de París": "Paris Agreement",
+  "Wuhan": "Wuhan",
+  "China": "China",
+  "OMS": "WHO",
+  "Organización Mundial de la Salud": "World Health Organization",
+  "Ginebra": "Geneva",
+  "Europa": "Europe",
+  "Asia": "Asia",
+  "Suiza": "Switzerland"
+ },
+ "sources": [
+  "es:Globalización",
+  "en:Globalization",
+  "en:World Wide Web",
+  "en:European Union",
+  "en:Euro",
+  "en:September 11 attacks",
+  "en:2008 financial crisis",
+  "en:Paris Agreement",
+  "en:COVID-19 pandemic",
+  "en:Smartphone"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Una caja que cambió el mundo",
+    "en": "A box that changed the world"
+   },
+   "year": 1956,
+   "card": {
+    "es": "1956",
+    "en": "1956"
+   },
+   "camera": {
+    "center": [
+     60.0,
+     20.0
     ],
-    "en": [
-      "Established in 1993, the European Union integrates 27 European member states.",
-      "Invented by Tim Berners-Lee at CERN in 1989, the World Wide Web accelerated globalization.",
-      "Signed in 2016, the Paris Agreement coordinates international action on climate change."
-    ]
+    "zoom": 1.8,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       121.5,
+       31.2
+      ],
+      [
+       105.0,
+       8.0
+      ],
+      [
+       80.0,
+       6.0
+      ],
+      [
+       55.0,
+       13.0
+      ],
+      [
+       32.5,
+       30.0
+      ],
+      [
+       10.0,
+       38.0
+      ],
+      [
+       -5.6,
+       36.0
+      ],
+      [
+       4.4,
+       51.9
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "🚢",
+     "ms": 6000
+    }
+   ],
+   "text": {
+    "es": "La globalización es la creciente conexión entre las economías y las culturas de todo el planeta. Un invento sencillo la impulsó: el contenedor de mercancías, de 1956, que abarató muchísimo el transporte.",
+    "en": "Globalization is the increasing interdependence of economies, markets and cultures worldwide. The invention of shipping containers in 1956 helped advance it: containerization dramatically reduced the costs of transportation."
+   },
+   "photo": "Geokeys.jpg"
+  },
+  {
+   "title": {
+    "es": "Nace la Web",
+    "en": "The Web is born"
+   },
+   "year": 1989,
+   "card": {
+    "es": "1989",
+    "en": "1989"
+   },
+   "camera": {
+    "center": [
+     6.05,
+     46.23
+    ],
+    "zoom": 10,
+    "pitch": 45,
+    "duration": 5500
+   },
+   "text": {
+    "es": "En 1989, el informático inglés Tim Berners-Lee inventó la World Wide Web en el CERN, en Suiza. En 1993 se abrió al público, y la información empezó a circular por todo el mundo en segundos.",
+    "en": "The World Wide Web was invented by English computer scientist Tim Berners-Lee at CERN in 1989 and opened to the public in 1993."
+   },
+   "photo": "Chrome_on_Linux.png"
+  },
+  {
+   "title": {
+    "es": "Europa se une",
+    "en": "Europe unites"
+   },
+   "year": 1993,
+   "card": {
+    "es": "1993",
+    "en": "1993"
+   },
+   "camera": {
+    "center": [
+     12.0,
+     50.0
+    ],
+    "zoom": 3.6,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "040",
+      "056",
+      "100",
+      "191",
+      "196",
+      "203",
+      "208",
+      "233",
+      "246",
+      "250",
+      "276",
+      "300",
+      "348",
+      "372",
+      "380",
+      "428",
+      "440",
+      "442",
+      "470",
+      "528",
+      "616",
+      "620",
+      "642",
+      "703",
+      "705",
+      "724",
+      "752"
+     ],
+     "color": "#60a5fa",
+     "label": {
+      "es": "Unión Europea",
+      "en": "European Union"
+     }
+    }
+   ],
+   "text": {
+    "es": "En 1993 entró en vigor el Tratado de Maastricht y nació la Unión Europea. Hoy la forman 27 países. El 1 de enero de 2002 llegaron los billetes y monedas de euro, que hoy usan 21 de esos países.",
+    "en": "The European Union was formally established when the Maastricht Treaty came into force in 1993. It now has 27 member states. Euro notes and coins were introduced on 1 January 2002; the euro is now the currency of 21 of the 27 members."
+   },
+   "stat": {
+    "value": 27,
+    "unit": {
+     "es": "países",
+     "en": "member states"
+    },
+    "label": {
+     "es": "en la Unión Europea",
+     "en": "in the European Union"
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "El 11 de septiembre",
+    "en": "September 11"
+   },
+   "year": 2001,
+   "card": {
+    "es": "11 de septiembre de 2001",
+    "en": "11 September 2001"
+   },
+   "camera": {
+    "center": [
+     -74.0134,
+     40.7115
+    ],
+    "zoom": 13.5,
+    "pitch": 55,
+    "duration": 5500
+   },
+   "text": {
+    "es": "El 11 de septiembre de 2001, 19 terroristas de Al Qaeda secuestraron cuatro aviones en Estados Unidos. Dos se estrellaron contra las Torres Gemelas de Nueva York y otro contra el Pentágono. Murieron 2.977 personas.",
+    "en": "On 11 September 2001, 19 al-Qaeda hijackers commandeered four airliners in the United States. Two were flown into the Twin Towers of the World Trade Center in New York City and a third into the Pentagon. The attacks killed 2,977 people."
+   },
+   "photo": "WTC_smoking_on_9-11.jpeg"
+  },
+  {
+   "title": {
+    "es": "La gran crisis",
+    "en": "The great crisis"
+   },
+   "year": 2008,
+   "card": {
+    "es": "Septiembre de 2008",
+    "en": "September 2008"
+   },
+   "camera": {
+    "center": [
+     -73.98,
+     40.76
+    ],
+    "zoom": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 2007 estalló en Estados Unidos una crisis de hipotecas basura. En septiembre de 2008 quebró el banco Lehman Brothers y la crisis se extendió a todo el mundo.",
+    "en": "The 2008 financial crisis started in the United States with the subprime mortgage crisis of 2007. It climaxed with the bankruptcy of Lehman Brothers in September 2008 and became a major worldwide financial crisis."
+   },
+   "photo": "Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+  },
+  {
+   "title": {
+    "es": "Un teléfono en cada bolsillo",
+    "en": "A phone in every pocket"
+   },
+   "year": 2014,
+   "camera": {
+    "center": [
+     20.0,
+     20.0
+    ],
+    "zoom": 1.6,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los teléfonos inteligentes llevaron internet a todas partes. Desde 2014 se venden más de mil millones al año en todo el mundo.",
+    "en": "Smartphones put the internet everywhere. As of 2014, over a billion smartphones are sold globally every year."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Cuántos teléfonos inteligentes se venden cada año, desde 2014?",
+     "en": "How many smartphones are sold each year, since 2014?"
+    },
+    "options": [
+     {
+      "es": "Más de mil millones",
+      "en": "Over a billion"
+     },
+     {
+      "es": "Un millón",
+      "en": "One million"
+     },
+     {
+      "es": "Cien millones",
+      "en": "A hundred million"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Más de mil millones al año.",
+     "en": "Over a billion a year."
+    }
+   },
+   "photo": "Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg"
+  },
+  {
+   "title": {
+    "es": "El Acuerdo de París",
+    "en": "The Paris Agreement"
+   },
+   "year": 2015,
+   "card": {
+    "es": "2015",
+    "en": "2015"
+   },
+   "camera": {
+    "center": [
+     2.35,
+     48.86
+    ],
+    "zoom": 9,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 2015, 196 partes negociaron en París un tratado sobre el cambio climático. El objetivo: que la temperatura media no suba más de 2 °C sobre la época preindustrial, y a ser posible no más de 1,5 °C.",
+    "en": "In 2015, 196 parties negotiated the Paris Agreement on climate change. Its goal is to keep the rise in global temperature well below 2 °C above pre-industrial levels, and preferably to 1.5 °C."
+   },
+   "stat": {
+    "value": 196,
+    "unit": {
+     "es": "partes",
+     "en": "parties"
+    },
+    "label": {
+     "es": "negociaron el acuerdo",
+     "en": "negotiated the agreement"
+    }
+   },
+   "photo": "ParisAgreement.svg"
+  },
+  {
+   "title": {
+    "es": "Una pandemia mundial",
+    "en": "A global pandemic"
+   },
+   "year": 2020,
+   "card": {
+    "es": "11 de marzo de 2020",
+    "en": "11 March 2020"
+   },
+   "camera": {
+    "center": [
+     114.3,
+     30.6
+    ],
+    "zoom": 4,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       114.3,
+       30.6
+      ],
+      [
+       60.0,
+       40.0
+      ],
+      [
+       10.0,
+       45.0
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🦠",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "En diciembre de 2019 apareció en Wuhan, China, un nuevo coronavirus. En pocas semanas viajó por todo el planeta, y el 11 de marzo de 2020 la Organización Mundial de la Salud declaró la pandemia de COVID-19. Ha causado más de 7 millones de muertes confirmadas.",
+    "en": "The COVID-19 pandemic began with an outbreak in Wuhan, China, in December 2019 and spread worldwide in early 2020. The World Health Organization assessed it as a pandemic on 11 March. It has caused over 7 million confirmed deaths."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Dónde empezó la pandemia de COVID-19?",
+     "en": "Where did the COVID-19 pandemic begin?"
+    },
+    "options": [
+     {
+      "es": "En Wuhan, China",
+      "en": "In Wuhan, China"
+     },
+     {
+      "es": "En Nueva York",
+      "en": "In New York"
+     },
+     {
+      "es": "En París",
+      "en": "In Paris"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "En Wuhan, China, en diciembre de 2019.",
+     "en": "In Wuhan, China, in December 2019."
+    }
+   },
+   "photo": "Covid-19_SP_-_UTI_V._Nova_Cachoeirinha.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "El contenedor (1956) abarató el comercio mundial.",
+   "La Web nació en el CERN en 1989 y conectó el planeta.",
+   "La Unión Europea nació en 1993 y el euro llegó al bolsillo en 2002.",
+   "El 11-S (2001) y la crisis de 2008 sacudieron el mundo entero.",
+   "En 2015 llegó el Acuerdo de París sobre el clima, y en 2020 la pandemia de COVID-19."
+  ],
+  "en": [
+   "The shipping container (1956) made world trade cheap.",
+   "The Web was born at CERN in 1989 and connected the planet.",
+   "The EU was founded in 1993 and euro cash arrived in 2002.",
+   "9/11 (2001) and the 2008 crisis shook the whole world.",
+   "The Paris climate agreement came in 2015, and the COVID-19 pandemic in 2020."
+  ]
+ }
 }

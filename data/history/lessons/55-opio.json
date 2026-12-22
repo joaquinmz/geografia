@@ -1,114 +1,511 @@
 {
-  "id": "55-opio",
-  "title": {
-    "es": "Las guerras del opio",
-    "en": "The Opium Wars"
-  },
-  "era": {
-    "year": [1839, 1860]
-  },
-  "style": "night",
-  "aliases": {
-    "China": "China",
-    "Qing": "Qing",
-    "Gran": "Great",
-    "Bretaña": "Britain",
-    "Francia": "France",
-    "Cantón": "Canton",
-    "Guangzhou": "Guangzhou",
-    "Nankín": "Nanjing",
-    "Hong": "Hong",
-    "Kong": "Kong",
-    "Opio": "Opium",
-    "Tratado": "Treaty"
-  },
-  "sources": [
-    "es:Guerras del Opio",
-    "es:Tratado de Nankín",
-    "en:Opium Wars",
-    "en:First Opium War",
-    "en:Second Opium War",
-    "en:Guangzhou",
-    "en:Treaty of Nanking",
-    "en:Nanjing",
-    "en:Hong Kong",
-    "en:Old Summer Palace"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "La primera guerra del Opio", "en": "The First Opium War" },
-      "year": 1839,
-      "card": { "es": "1839–1842", "en": "1839–1842" },
-      "camera": { "center": [114.2, 23.1], "zoom": 5.5, "duration": 4200 },
-      "zones": [
-        { "ids": ["156"], "color": "#ef4444", "label": { "es": "China Qing", "en": "Qing China" } }
-      ],
-      "arrows": [
-        { "path": [[108, 17], [114.2, 22.3], [113.26, 23.13]], "color": "#ef4444", "icon": "⛵", "ms": 3400 }
-      ],
-      "markers": [
-        { "label": { "es": "Guangzhou (Cantón)", "en": "Guangzhou (Canton)" }, "place": "en:Guangzhou", "kind": "battle" },
-        { "label": { "es": "Hong Kong", "en": "Hong Kong" }, "place": "en:Hong Kong", "kind": "star" }
-      ],
-      "text": {
-        "es": "Entre 1839 y 1842 se enfrentaron la China de los Qing y el Imperio británico cuando el gobierno chino confiscó y destruyó cargamentos británicos para hacer cumplir su prohibición del comercio de opio.",
-        "en": "From 1839 to 1842, Qing China and the British Empire fought the First Opium War after China enforced its ban on opium by seizing and destroying British opium stocks."
-      },
-      "photo": "Destroying_Chinese_war_junks,_by_E._Duncan_(1843).jpg"
-    },
-    {
-      "title": { "es": "El Tratado de Nankín", "en": "The Treaty of Nanjing" },
-      "year": 1842,
-      "card": { "es": "29 de agosto de 1842", "en": "29 August 1842" },
-      "camera": { "center": [118.7789, 32.0608], "zoom": 5.8, "duration": 4000 },
-      "markers": [
-        { "label": { "es": "Nankín", "en": "Nanjing" }, "place": "en:Nanjing", "kind": "star" }
-      ],
-      "text": {
-        "es": "Tras la derrota china, el 29 de agosto de 1842 se firmó el Tratado de Nankín, uno de los tratados que China llamó desiguales, abriendo una era de fuerte presión de las potencias occidentales.",
-        "en": "After China's defeat, the Treaty of Nanjing was signed on 29 August 1842, inaugurating what the Chinese later called the unequal treaties with Western powers."
-      },
-      "photo": "The_Signing_of_the_Treaty_of_Nanking.jpg"
-    },
-    {
-      "title": { "es": "La segunda guerra del Opio", "en": "The Second Opium War" },
-      "year": 1858,
-      "card": { "es": "1856–1860", "en": "1856–1860" },
-      "clear": true,
-      "camera": { "center": [116.2925, 40.0072], "zoom": 5.4, "duration": 4200 },
-      "markers": [
-        { "label": { "es": "Antiguo Palacio de Verano", "en": "Old Summer Palace" }, "place": "en:Old Summer Palace", "kind": "battle" }
-      ],
-      "text": {
-        "es": "Entre 1856 y 1860, Gran Bretaña y Francia libraron la segunda guerra del Opio contra la dinastía Qing, debilitando aún más al imperio chino durante el siglo XIX.",
-        "en": "From 1856 to 1860, Britain and France waged the Second Opium War against the Qing dynasty, further weakening imperial China in the 19th century."
-      },
-      "ask": {
-        "q": { "es": "¿Qué tratado firmado el 29 de agosto de 1842 puso fin a la primera guerra del Opio?", "en": "Which treaty signed on 29 August 1842 ended the First Opium War?" },
-        "options": [
-          { "es": "El Tratado de Nankín", "en": "The Treaty of Nanjing" },
-          { "es": "El Tratado de Cantón", "en": "The Treaty of Canton" },
-          { "es": "El Tratado de Hong Kong", "en": "The Treaty of Hong Kong" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "El Tratado de Nankín, negociado a bordo de un buque de guerra británico.",
-          "en": "The Treaty of Nanjing, signed between Great Britain and Qing China."
-        }
-      },
-      "photo": "Second_Opium_War-guangzhou.jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "Las guerras del Opio (1839–1842 y 1856–1860) enfrentaron a la China Qing con potencias occidentales.",
-      "El Tratado de Nankín (1842) marcó el inicio de los tratados desiguales.",
-      "Los conflictos debilitaron profundamente a la dinastía Qing."
+ "id": "55-opio",
+ "title": {
+  "es": "Las guerras del opio",
+  "en": "The Opium Wars"
+ },
+ "era": {
+  "year": [
+   1757,
+   1860
+  ]
+ },
+ "style": "night",
+ "aliases": {
+  "Cantón": "Canton",
+  "Nankín": "Nanking",
+  "Pekín": "Peking",
+  "Gran Bretaña": "Great Britain",
+  "Francia": "France",
+  "Shanghái": "Shanghai",
+  "Compañía de las Indias Orientales": "East India Company",
+  "Palacio de Verano": "Summer Palace",
+  "Antiguo Palacio de Verano": "Old Summer Palace",
+  "Reino Unido": "United Kingdom",
+  "Victoria": "Victoria",
+  "India": "India",
+  "Europa": "Europe",
+  "Río de las Perlas": "Pearl River",
+  "británicos": "British",
+  "chinos": "Chinese",
+  "China": "China",
+  "Tratado de Nankín": "Treaty of Nanking",
+  "Tratado de Tianjin": "Treaty of Tientsin",
+  "Convención de Pekín": "Convention of Peking",
+  "Hong Kong": "Hong Kong",
+  "Kowloon": "Kowloon",
+  "Nemesis": "Nemesis",
+  "Lin Zexu": "Lin Zexu",
+  "Humen": "Humen",
+  "Qing": "Qing",
+  "Daoguang": "Daoguang",
+  "Arrow": "Arrow",
+  "Taku": "Taku",
+  "Tianjin": "Tianjin",
+  "Elgin": "Elgin",
+  "Rusia": "Russia",
+  "Vladivostok": "Vladivostok",
+  "Calcuta": "Calcutta",
+  "Yangtsé": "Yangtze"
+ },
+ "sources": [
+  "es:Guerras del Opio",
+  "en:First Opium War",
+  "en:Lin Zexu",
+  "en:Destruction of opium at Humen",
+  "en:Treaty of Nanking",
+  "en:British Hong Kong",
+  "en:Second Opium War",
+  "en:Old Summer Palace",
+  "en:Canton System"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un solo puerto",
+    "en": "A single port"
+   },
+   "year": 1757,
+   "card": {
+    "es": "Cantón, 1757",
+    "en": "Canton, 1757"
+   },
+   "camera": {
+    "center": [
+     113.26,
+     23.1
     ],
-    "en": [
-      "The Opium Wars (1839–1842 and 1856–1860) pitted Qing China against Britain and France.",
-      "The Treaty of Nanjing (1842) began the era of unequal treaties.",
-      "Both conflicts deeply weakened imperial China."
-    ]
+    "zoom": 6.2,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "highlight": [
+    "156"
+   ],
+   "text": {
+    "es": "Desde 1757, la China de los Qing solo dejaba comerciar a los europeos en un puerto del sur: Cantón, la actual Guangzhou. Allí compraban té, porcelana y seda, y China solo aceptaba plata a cambio.",
+    "en": "From 1757, Qing China focused all trade with the West on a single southern port: Canton, now Guangzhou. Europeans bought tea, porcelain and silk there, and Chinese goods could only be exported in exchange for silver."
+   },
+   "photo": "Canton_c1850.jpg"
+  },
+  {
+   "title": {
+    "es": "El negocio del opio",
+    "en": "The opium business"
+   },
+   "year": 1793,
+   "camera": {
+    "center": [
+     101.0,
+     19.0
+    ],
+    "zoom": 3.4,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       88.36,
+       22.57
+      ],
+      [
+       92.0,
+       15.0
+      ],
+      [
+       104.0,
+       8.0
+      ],
+      [
+       110.0,
+       16.0
+      ],
+      [
+       113.5,
+       22.4
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 4200
+    }
+   ],
+   "text": {
+    "es": "Gran Bretaña bebía tanto té chino que se quedaba sin plata. En 1793, la Compañía de las Indias Orientales se hizo con el monopolio del opio de la India. Lo vendían en Calcuta y comerciantes privados lo pasaban de contrabando a China, donde estaba prohibido.",
+    "en": "Britain's demand for Chinese tea caused a huge silver deficit. In 1793 the East India Company acquired a monopoly on opium production in India. Consignments were auctioned in Calcutta, and private traders smuggled the opium into China, where it was illegal."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué compraban los británicos en China con el dinero del opio?",
+     "en": "What did the British buy in China with the opium money?"
+    },
+    "options": [
+     {
+      "es": "Té",
+      "en": "Tea"
+     },
+     {
+      "es": "Petróleo",
+      "en": "Oil"
+     },
+     {
+      "es": "Caballos",
+      "en": "Horses"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Té, sobre todo. Con la plata del opio compraban más productos chinos, y así el comercio les salía rentable.",
+     "en": "Tea above all. The silver from opium paid for more Chinese goods, which kept the trade profitable."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Lin Zexu dice basta",
+    "en": "Lin Zexu says no"
+   },
+   "year": 1839,
+   "card": {
+    "es": "3 de junio de 1839",
+    "en": "3 June 1839"
+   },
+   "camera": {
+    "center": [
+     113.67,
+     22.82
+    ],
+    "zoom": 9,
+    "pitch": 45,
+    "duration": 5500
+   },
+   "text": {
+    "es": "En 1839, el emperador Daoguang envió a Lin Zexu a Cantón para acabar con el opio. Lin escribió a la reina Victoria, obligó a los comerciantes británicos a entregar su opio y, desde el 3 de junio, lo destruyó en la playa de Humen durante 23 días.",
+    "en": "In 1839 the Daoguang Emperor sent Lin Zexu to Guangzhou to halt the opium trade. Lin wrote an open letter to Queen Victoria, forced British dealers to hand over their opium, and from 3 June destroyed it on Humen Beach, an operation that lasted for 23 days."
+   },
+   "stat": {
+    "value": 23,
+    "unit": {
+     "es": "días",
+     "en": "days"
+    },
+    "label": {
+     "es": "quemando opio en Humen",
+     "en": "destroying opium at Humen"
+    }
+   },
+   "photo": "Portrait_of_Lin_Zexu.jpeg"
+  },
+  {
+   "title": {
+    "es": "Barcos de vapor contra juncos",
+    "en": "Steamships against junks"
+   },
+   "year": 1840,
+   "card": {
+    "es": "1840",
+    "en": "1840"
+   },
+   "camera": {
+    "center": [
+     113.8,
+     22.4
+    ],
+    "zoom": 7,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       103.8,
+       1.3
+      ],
+      [
+       108.0,
+       10.0
+      ],
+      [
+       112.0,
+       18.0
+      ],
+      [
+       113.6,
+       22.2
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⚓",
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "Gran Bretaña mandó una flota desde Singapur. Llevaba barcos de vapor como el Nemesis, de hierro, que se movía contra el viento y la corriente en los ríos chinos. Los juncos de guerra chinos no tenían nada con qué responder.",
+    "en": "Britain sent an expedition with Singapore as its rendezvous point. It included steamships such as the iron Nemesis, which could move against winds and tides in Chinese rivers. The Chinese war junks had no effective counter."
+   },
+   "photo": "Destroying_Chinese_war_junks,_by_E._Duncan_(1843).jpg"
+  },
+  {
+   "title": {
+    "es": "La flota sube por la costa",
+    "en": "The fleet sails north"
+   },
+   "year": 1842,
+   "camera": {
+    "center": [
+     119.0,
+     27.5
+    ],
+    "zoom": 4.6,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       113.6,
+       22.2
+      ],
+      [
+       118.1,
+       24.5
+      ],
+      [
+       121.6,
+       29.9
+      ],
+      [
+       121.5,
+       31.3
+      ],
+      [
+       118.78,
+       32.06
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⚓",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "En 1842 los británicos tomaron Shanghái y llegaron con sus barcos de guerra hasta Nankín, en el río Yangtsé. La caída de Shanghái había dejado Nankín sin defensa, y el gobierno Qing pidió la paz.",
+    "en": "In 1842 the British occupied Shanghai and their warships reached Nanjing on the Yangtze. The fall of Shanghai left the vital city of Nanjing vulnerable, and the Qing sought peace."
+   },
+   "photo": "Second_Opium_War-guangzhou.jpg"
+  },
+  {
+   "title": {
+    "es": "El Tratado de Nankín",
+    "en": "The Treaty of Nanking"
+   },
+   "year": 1842,
+   "card": {
+    "es": "29 de agosto de 1842",
+    "en": "29 August 1842"
+   },
+   "camera": {
+    "center": [
+     114.16,
+     22.28
+    ],
+    "zoom": 9.5,
+    "pitch": 45,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Hong Kong",
+      "en": "Hong Kong"
+     },
+     "place": "en:British Hong Kong",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El 29 de agosto de 1842 se firmó el Tratado de Nankín: China pagaba una indemnización, abría cinco puertos al comercio y cedía la isla de Hong Kong a los británicos para siempre. Los nacionalistas chinos lo llamaron después el comienzo del «siglo de humillación».",
+    "en": "The Treaty of Nanking was signed on 29 August 1842: China paid an indemnity, opened five treaty ports and ceded Hong Kong Island to the British in perpetuity. Later Chinese nationalists called it the start of the \"century of humiliation\"."
+   },
+   "photo": "The_Signing_of_the_Treaty_of_Nanking.jpg"
+  },
+  {
+   "title": {
+    "es": "La segunda guerra",
+    "en": "The second war"
+   },
+   "year": 1856,
+   "card": {
+    "es": "1856–1860",
+    "en": "1856–1860"
+   },
+   "clear": true,
+   "camera": {
+    "center": [
+     117.5,
+     35.0
+    ],
+    "zoom": 4.4,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "156"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "China Qing",
+      "en": "Qing China"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       114.16,
+       22.28
+      ],
+      [
+       120.0,
+       28.0
+      ],
+      [
+       122.5,
+       35.0
+      ],
+      [
+       117.7,
+       38.97
+      ],
+      [
+       116.4,
+       39.9
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⚓",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "En 1856, las autoridades chinas apresaron el Arrow, un barco con registro británico. Gran Bretaña y Francia atacaron juntas: tomaron Cantón, después los fuertes de Taku y Tianjin, y amenazaron Pekín.",
+    "en": "On 8 October 1856, Qing officials seized the Arrow, a British-registered ship. The United Kingdom and France fought together: they stormed Canton, then captured the Taku Forts, stormed Tianjin and threatened the capital Beijing."
+   },
+   "photo": "La_bataille_de_Palikiao.jpg"
+  },
+  {
+   "title": {
+    "es": "El palacio en llamas",
+    "en": "The palace in flames"
+   },
+   "year": 1860,
+   "card": {
+    "es": "Octubre de 1860",
+    "en": "October 1860"
+   },
+   "camera": {
+    "center": [
+     116.2925,
+     40.0072
+    ],
+    "zoom": 13,
+    "pitch": 50,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Antiguo Palacio de Verano",
+      "en": "Old Summer Palace"
+     },
+     "place": "en:Old Summer Palace",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En octubre de 1860, tropas francesas y británicas tomaron el Antiguo Palacio de Verano, a las afueras de Pekín, y saquearon sus tesoros. Después, lord Elgin ordenó destruirlo por completo. Hoy solo quedan sus ruinas.",
+    "en": "In October 1860, French and British troops captured the Old Summer Palace outside Beijing, looting the imperial collections. Lord Elgin then ordered the complete destruction of the palace. Today only ruins remain."
+   },
+   "photo": "Yuanmingyuan_Ruins_of_Dashuifa_20120715.JPG"
+  },
+  {
+   "title": {
+    "es": "Un siglo difícil",
+    "en": "A hard century"
+   },
+   "year": 1860,
+   "card": {
+    "es": "24 de octubre de 1860",
+    "en": "24 October 1860"
+   },
+   "camera": {
+    "center": [
+     114.17,
+     22.32
+    ],
+    "zoom": 10,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Hong Kong",
+      "en": "Hong Kong"
+     },
+     "place": "en:British Hong Kong",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La Convención de Pekín, del 24 de octubre de 1860, cerró la guerra: el comercio de opio quedó legalizado y Hong Kong creció con la península de Kowloon. Hong Kong fue británica hasta 1997.",
+    "en": "The Convention of Peking of 24 October 1860 ended the war: the opium trade was legalised, and the British expanded Hong Kong with the Kowloon Peninsula. British rule in Hong Kong lasted until 1997."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Hasta qué año fue británica Hong Kong?",
+     "en": "Until what year was Hong Kong British?"
+    },
+    "options": [
+     {
+      "es": "1997",
+      "en": "1997"
+     },
+     {
+      "es": "1860",
+      "en": "1860"
+     },
+     {
+      "es": "1945",
+      "en": "1945"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Hasta 1997. Ese año el Reino Unido la devolvió a China.",
+     "en": "Until 1997, when the United Kingdom handed it over to China."
+    }
+   }
   }
+ ],
+ "summary": {
+  "es": [
+   "China solo dejaba comerciar en Cantón y cobraba en plata.",
+   "Los británicos pagaron el té con opio de la India, de contrabando.",
+   "Lin Zexu destruyó el opio en Humen en 1839 y estalló la guerra.",
+   "Tratado de Nankín (1842): cinco puertos abiertos y Hong Kong para los británicos.",
+   "En 1860 ardió el Antiguo Palacio de Verano y el opio quedó legal."
+  ],
+  "en": [
+   "China only allowed trade at Canton and wanted silver.",
+   "The British paid for tea with smuggled opium from India.",
+   "Lin Zexu destroyed the opium at Humen in 1839 and war broke out.",
+   "Treaty of Nanking (1842): five ports opened and Hong Kong ceded.",
+   "In 1860 the Old Summer Palace burned and opium was legalised."
+  ]
+ }
 }

@@ -1,113 +1,350 @@
 {
-  "id": "c07-medicina",
-  "title": {
-    "es": "De Vesalio a Pasteur: la medicina moderna",
-    "en": "From Vesalius to Pasteur: modern medicine"
-  },
-  "era": {
-    "year": [1514, 1910]
-  },
-  "style": "parchment",
-  "aliases": {
-    "Vesalio": "Vesalius",
-    "Andrés": "Andreas",
-    "Bruselas": "Brussels",
-    "Padua": "Padua",
-    "Galeno": "Galen",
-    "William": "William",
-    "Harvey": "Harvey",
-    "Edward": "Edward",
-    "Jenner": "Jenner",
-    "Louis": "Louis",
-    "Pasteur": "Pasteur",
-    "París": "Paris",
-    "Robert": "Robert",
-    "Koch": "Koch",
-    "Nobel": "Nobel",
-    "Francia": "France",
-    "Italia": "Italy"
-  },
-  "sources": [
-    "es:Andrés Vesalio",
-    "es:Edward Jenner",
-    "es:Louis Pasteur",
-    "en:Andreas Vesalius",
-    "en:William Harvey",
-    "en:Edward Jenner",
-    "en:Smallpox vaccine",
-    "en:Louis Pasteur",
-    "en:Robert Koch",
-    "en:Padua",
-    "en:Paris"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "Anatomía y circulación sanguínea", "en": "Anatomy and blood circulation" },
-      "year": 1543,
-      "card": { "es": "Vesalio y Harvey", "en": "Vesalius and Harvey" },
-      "camera": { "center": [11.8733, 45.4078], "zoom": 5.5, "duration": 4200 },
-      "markers": [
-        { "label": { "es": "Padua", "en": "Padua" }, "place": "en:Padua", "kind": "star" }
-      ],
-      "text": {
-        "es": "La medicina moderna nació al observar el cuerpo con rigor. Andrés Vesalio (1514–1564) renovó la anatomía humana superando a Galeno, y más tarde el médico inglés William Harvey (1578–1657) describió cómo el corazón bombea la circulación de la sangre.",
-        "en": "Modern medicine grew from direct observation. Andreas Vesalius (1514–1564) founded modern human anatomy beyond Galen, and English physician William Harvey (1578–1657) completely described how the heart pumps blood circulation."
-      },
-      "photo": "Vesalius_Fabrica_portrait.jpg"
-    },
-    {
-      "title": { "es": "Edward Jenner y la primera vacuna", "en": "Edward Jenner and the first vaccine" },
-      "year": 1796,
-      "card": { "es": "1796–1798", "en": "1796–1798" },
-      "camera": { "center": [-2, 52], "zoom": 5.2, "duration": 4000 },
-      "zones": [
-        { "ids": ["826"], "color": "#34d399", "label": { "es": "Origen de la primera vacuna", "en": "Birthplace of vaccination" } }
-      ],
-      "text": {
-        "es": "En 1796 el médico inglés Edward Jenner (1749–1823) demostró que la viruela bovina confería inmunidad frente a la mortal viruela humana, publicando su hallazgo en 1798 y creando la primera vacuna del mundo.",
-        "en": "In 1796 English physician Edward Jenner (1749–1823) showed that mild cowpox protected against deadly smallpox, publishing his work in 1798 and pioneering the world's first vaccine."
-      },
-      "photo": "Edward_Jenner.jpg"
-    },
-    {
-      "title": { "es": "Pasteur, Koch y los microbios", "en": "Pasteur, Koch and microbes" },
-      "year": 1885,
-      "card": { "es": "Microbiología moderna", "en": "Modern microbiology" },
-      "clear": true,
-      "camera": { "center": [5, 49.5], "zoom": 5.0, "duration": 4200 },
-      "markers": [
-        { "label": { "es": "París", "en": "Paris" }, "place": "en:Paris", "kind": "star" }
-      ],
-      "text": {
-        "es": "En Francia, Louis Pasteur (1822–1895) demostró el papel de los microbios en enfermedades y fermentaciones, creando vacunas como la de la rabia. Robert Koch (1843–1910) identificó los agentes de la tuberculosis y el cólera, ganando el Nobel en 1905.",
-        "en": "In France, Louis Pasteur (1822–1895) uncovered microbial causes of disease and developed pasteurization and vaccines. German physician Robert Koch (1843–1910) identified the causes of tuberculosis and cholera, winning the 1905 Nobel Prize."
-      },
-      "ask": {
-        "q": { "es": "¿Qué médico inglés creó en 1796 la primera vacuna del mundo contra la viruela?", "en": "Which English physician pioneered the world's first vaccine against smallpox in 1796?" },
-        "options": [
-          { "es": "Edward Jenner", "en": "Edward Jenner" },
-          { "es": "William Harvey", "en": "William Harvey" },
-          { "es": "Robert Koch", "en": "Robert Koch" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "Edward Jenner, cuyo término vacuna procede de variolae vaccinae (viruela bovina).",
-          "en": "Edward Jenner, whose term vaccine comes from Variolae vaccinae (cowpox)."
-        }
-      },
-      "photo": "Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "Andrés Vesalio fundó la anatomía moderna y William Harvey describió la circulación sanguínea.",
-      "Edward Jenner demostró en 1796 la primera vacuna contra la viruela.",
-      "Louis Pasteur y Robert Koch sentaron las bases científicas de la microbiología y la higiene."
+ "id": "c07-medicina",
+ "title": {
+  "es": "De Vesalio a las vacunas",
+  "en": "From Vesalius to vaccines"
+ },
+ "era": {
+  "year": [
+   1543,
+   1977
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Vesalio": "Vesalius",
+  "Andrés Vesalio": "Andreas Vesalius",
+  "Bruselas": "Brussels",
+  "Padua": "Padua",
+  "Galeno": "Galen",
+  "De humani corporis fabrica": "De Humani Corporis Fabrica",
+  "William Harvey": "William Harvey",
+  "Harvey": "Harvey",
+  "Fráncfort": "Frankfurt",
+  "De motu cordis": "De Motu Cordis",
+  "Inglaterra": "England",
+  "Leeuwenhoek": "Leeuwenhoek",
+  "Antonie van Leeuwenhoek": "Antonie van Leeuwenhoek",
+  "Delft": "Delft",
+  "Edward Jenner": "Edward Jenner",
+  "Jenner": "Jenner",
+  "James Phipps": "James Phipps",
+  "Louis Pasteur": "Louis Pasteur",
+  "Pasteur": "Pasteur",
+  "Joseph Meister": "Joseph Meister",
+  "Robert Koch": "Robert Koch",
+  "Koch": "Koch",
+  "Alexander Fleming": "Alexander Fleming",
+  "Fleming": "Fleming",
+  "Londres": "London",
+  "Florey": "Florey",
+  "Chain": "Chain",
+  "Premio Nobel": "Nobel Prize",
+  "Organización Mundial de la Salud": "World Health Organization",
+  "OMS": "WHO",
+  "Europa": "Europe",
+  "Italia": "Italy",
+  "Penicillium": "Penicillium",
+  "Holanda": "Dutch"
+ },
+ "sources": [
+  "es:Historia de la medicina",
+  "en:Andreas Vesalius",
+  "en:De humani corporis fabrica",
+  "en:William Harvey",
+  "en:Antonie van Leeuwenhoek",
+  "en:Edward Jenner",
+  "en:Smallpox vaccine",
+  "en:Louis Pasteur",
+  "en:Robert Koch",
+  "en:Alexander Fleming",
+  "en:Penicillin"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Abrir el cuerpo humano",
+    "en": "Opening the human body"
+   },
+   "year": 1543,
+   "card": {
+    "es": "1543",
+    "en": "1543"
+   },
+   "camera": {
+    "center": [
+     11.88,
+     45.41
     ],
-    "en": [
-      "Andreas Vesalius transformed human anatomy and William Harvey described blood circulation.",
-      "Edward Jenner pioneered the world's first smallpox vaccine in 1796.",
-      "Louis Pasteur and Robert Koch established modern microbiology and bacteriology."
-    ]
+    "zoom": 10,
+    "pitch": 45,
+    "duration": 5500
+   },
+   "text": {
+    "es": "Durante siglos, la medicina europea siguió los libros de Galeno. En Padua, el profesor Andrés Vesalio diseccionaba cadáveres en sus clases para ver el cuerpo con sus propios ojos. En 1543 publicó De humani corporis fabrica, con 28 años: nacía la anatomía moderna.",
+    "en": "For centuries European medicine followed the long-dominant work of Galen. In Padua, Professor Andreas Vesalius dissected corpses during his lectures. In 1543, at the age of 28, he published De Humani Corporis Fabrica: he is often called the founder of modern human anatomy."
+   },
+   "photo": "Vesalius_Fabrica_fronticepiece.jpg"
+  },
+  {
+   "title": {
+    "es": "El corazón es una bomba",
+    "en": "The heart is a pump"
+   },
+   "year": 1628,
+   "card": {
+    "es": "1628",
+    "en": "1628"
+   },
+   "camera": {
+    "center": [
+     8.68,
+     50.11
+    ],
+    "zoom": 5,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       11.88,
+       45.41
+      ],
+      [
+       9.0,
+       48.0
+      ],
+      [
+       2.0,
+       50.5
+      ],
+      [
+       -0.13,
+       51.51
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "❤️",
+     "ms": 3800
+    }
+   ],
+   "text": {
+    "es": "El inglés William Harvey estudió en Padua. En 1628 publicó en Fráncfort De motu cordis, donde describió por primera vez de forma completa cómo el corazón bombea la sangre y la hace circular por todo el cuerpo. Corregía así un error de Galeno.",
+    "en": "The English physician William Harvey studied at Padua. In 1628 he published in Frankfurt De Motu Cordis, the first complete description of how blood is pumped by the heart around the body, correcting a misconception of Galen's."
+   },
+   "photo": "William_Harvey_2.jpg"
+  },
+  {
+   "title": {
+    "es": "Un mundo diminuto",
+    "en": "A tiny world"
+   },
+   "year": 1670,
+   "card": {
+    "es": "Década de 1670",
+    "en": "1670s"
+   },
+   "camera": {
+    "center": [
+     4.36,
+     52.01
+    ],
+    "zoom": 11,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En Delft, en Holanda, un comerciante de telas llamado Antonie van Leeuwenhoek fabricaba sus propios microscopios de una sola lente. En la década de 1670 empezó a observar seres vivos diminutos. Hoy le llaman el padre de la microbiología.",
+    "en": "In Delft, Antonie van Leeuwenhoek, who worked as a draper, built single-lensed microscopes of his own design. In the 1670s he started to explore microbial life. He is commonly known as the Father of Microbiology."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué instrumento usaba Leeuwenhoek?",
+     "en": "What instrument did Leeuwenhoek use?"
+    },
+    "options": [
+     {
+      "es": "El microscopio",
+      "en": "The microscope"
+     },
+     {
+      "es": "El telescopio",
+      "en": "The telescope"
+     },
+     {
+      "es": "El termómetro",
+      "en": "The thermometer"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Microscopios de una sola lente, que fabricaba él mismo.",
+     "en": "Single-lensed microscopes of his own design."
+    }
+   },
+   "photo": "Anthonie_van_Leeuwenhoek_(1632-1723)._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg"
+  },
+  {
+   "title": {
+    "es": "La primera vacuna",
+    "en": "The first vaccine"
+   },
+   "year": 1796,
+   "card": {
+    "es": "14 de mayo de 1796",
+    "en": "14 May 1796"
+   },
+   "camera": {
+    "center": [
+     -2.46,
+     51.69
+    ],
+    "zoom": 9,
+    "pitch": 40,
+    "duration": 5500
+   },
+   "text": {
+    "es": "Edward Jenner, médico inglés, notó que quien había pasado la viruela de las vacas no cogía la viruela humana. El 14 de mayo de 1796 inoculó a James Phipps, el hijo de ocho años de su jardinero. Había creado la primera vacuna; la palabra viene de «vaca».",
+    "en": "Edward Jenner, an English physician, noticed that cowpox protected people from smallpox. On 14 May 1796 he inoculated James Phipps, the eight-year-old son of his gardener. He had created the world's first vaccine; the word comes from Variolae vaccinae, pustules of the cow."
+   },
+   "photo": "Edward_Jenner_by_James_Northcote.jpg"
+  },
+  {
+   "title": {
+    "es": "Cazador de bacterias",
+    "en": "Bacteria hunter"
+   },
+   "year": 1876,
+   "card": {
+    "es": "1876",
+    "en": "1876"
+   },
+   "camera": {
+    "center": [
+     13.4,
+     52.52
+    ],
+    "zoom": 8,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En Alemania, Robert Koch descubrió en 1876 la bacteria del carbunco. Después identificó las de la tuberculosis y el cólera. Es uno de los fundadores de la bacteriología moderna y ganó el Premio Nobel en 1905.",
+    "en": "In Germany, Robert Koch discovered the anthrax bacterium in 1876, considered the birth of modern bacteriology. He went on to identify the agents of tuberculosis and cholera, and won the 1905 Nobel Prize."
+   },
+   "photo": "RobertKoch_cropped.jpg"
+  },
+  {
+   "title": {
+    "es": "Pasteur y la rabia",
+    "en": "Pasteur and rabies"
+   },
+   "year": 1885,
+   "card": {
+    "es": "6 de julio de 1885",
+    "en": "6 July 1885"
+   },
+   "camera": {
+    "center": [
+     2.35,
+     48.86
+    ],
+    "zoom": 9,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El químico francés Louis Pasteur descubrió que muchos males los causan microbios, e inventó la pasteurización. El 6 de julio de 1885 probó su vacuna contra la rabia en Joseph Meister, un niño de nueve años mordido por un perro rabioso. El niño sobrevivió.",
+    "en": "The French chemist Louis Pasteur made breakthroughs in understanding the causes of diseases and gave his name to pasteurization. On 6 July 1885 his rabies vaccine was used on nine-year-old Joseph Meister, who had been badly mauled by a rabid dog."
+   },
+   "photo": "Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg"
+  },
+  {
+   "title": {
+    "es": "Un moho milagroso",
+    "en": "A miracle mould"
+   },
+   "year": 1928,
+   "card": {
+    "es": "28 de septiembre de 1928",
+    "en": "28 September 1928"
+   },
+   "camera": {
+    "center": [
+     -0.17,
+     51.52
+    ],
+    "zoom": 12,
+    "pitch": 45,
+    "duration": 5500
+   },
+   "text": {
+    "es": "En 1928, en Londres, el escocés Alexander Fleming descubrió que un moho, el Penicillium, mataba bacterias. Era la penicilina, el primer antibiótico. En 1945 compartió el Premio Nobel con Florey y Chain.",
+    "en": "In 1928 in London the Scottish physician Alexander Fleming discovered penicillin, from the mould Penicillium, the first antibiotic substance. In 1945 he shared the Nobel Prize with Howard Florey and Ernst Chain."
+   },
+   "photo": "Synthetic_Production_of_Penicillin_TR1468.jpg"
+  },
+  {
+   "title": {
+    "es": "Adiós a la viruela",
+    "en": "Goodbye smallpox"
+   },
+   "year": 1977,
+   "camera": {
+    "center": [
+     20.0,
+     15.0
+    ],
+    "zoom": 1.8,
+    "duration": 5000
+   },
+   "text": {
+    "es": "De 1958 a 1977, la Organización Mundial de la Salud hizo una campaña de vacunación por todo el planeta y acabó con la viruela. Es la única enfermedad humana que se ha erradicado, y todo empezó con la vacuna de Jenner.",
+    "en": "From 1958 to 1977 the World Health Organization conducted a global vaccination campaign that eradicated smallpox, the only human disease to be eradicated."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué enfermedad humana se ha erradicado del todo gracias a las vacunas?",
+     "en": "Which human disease has been eradicated by vaccination?"
+    },
+    "options": [
+     {
+      "es": "La viruela",
+      "en": "Smallpox"
+     },
+     {
+      "es": "La gripe",
+      "en": "Flu"
+     },
+     {
+      "es": "La tuberculosis",
+      "en": "Tuberculosis"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La viruela: es la única enfermedad humana erradicada.",
+     "en": "Smallpox: the only human disease to be eradicated."
+    }
+   },
+   "photo": "Smallpox_vaccine.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "Vesalio (1543) fundó la anatomía moderna diseccionando cuerpos.",
+   "Harvey explicó la circulación de la sangre en 1628.",
+   "Leeuwenhoek vio microbios con sus microscopios.",
+   "Jenner creó la primera vacuna (1796); Pasteur y Koch probaron que los microbios causan enfermedades.",
+   "Fleming descubrió la penicilina (1928) y la viruela fue erradicada."
+  ],
+  "en": [
+   "Vesalius (1543) founded modern anatomy through dissection.",
+   "Harvey explained blood circulation in 1628.",
+   "Leeuwenhoek saw microbes with his microscopes.",
+   "Jenner made the first vaccine (1796); Pasteur and Koch showed germs cause disease.",
+   "Fleming discovered penicillin (1928) and smallpox was eradicated."
+  ]
+ }
 }

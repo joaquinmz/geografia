@@ -193,6 +193,85 @@ async function fetchMediaExtra() {
   }
 }
 
+// ---------- Vídeos por escena: el «documental» ----------
+// Para cada escena busca metraje libre: Wikimedia Commons (noticiarios del Archivo Nacional de EE. UU.,
+// filmaciones históricas, tomas de dron de yacimientos…), NASA (ciencia y espacio) e Internet Archive
+// (desde 1895). Se guarda en video/<id>.json con la escena a la que va cada vídeo.
+// Una escena puede llevar "videoQuery": ["Battle of Midway", …] para afinar la búsqueda a mano.
+const JUNK_VIDEO = /(minecraft|roblox|gameplay|video ?game|let'?s play|tutorial|lecture|conference|interview|wikimania|wikipedia|editathon|trailer|karaoke|unboxing|webinar|podcast|slideshow|presentation|screencast|lyrics)/i;
+const VSTOP = new Set('the and of in on at to a an from with for by its de la el los las del y en'.split(' '));
+const cleanQuery = (q) => (q ?? '').replace(/^[^:]*\d[^:]*:\s*/, '').replace(/[«»"“”:()]/g, ' ').replace(/\s+/g, ' ').trim();
+function videoQueries(s) {
+  if (s.videoQuery?.length) return s.videoQuery;
+  return [...new Set([cleanQuery(s.title?.en), cleanQuery(s.card?.en)].filter((q) => q && q.split(' ').length <= 7 && /[A-Za-z]{4}/.test(q)))].slice(0, 2);
+}
+/** Palabras «fuertes» de la consulta (las que tiene que llevar el vídeo en su nombre o descripción). */
+const keyWords = (q) => q.split(/[\s,.;'’-]+/).map(norm).filter((w) => w.length >= 4 && !VSTOP.has(w) && !STOP.has(w));
+
+async function commonsVideos(q, have) {
+  let d;
+  try {
+    d = await getJson(`https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=12&srsearch=${encodeURIComponent(`filetype:video ${q}`)}`);
+  } catch { return []; }
+  const keys = keyWords(q);
+  const hits = (d.query?.search ?? [])
+    .map((x) => ({ file: x.title.replace(/^File:/, ''), snip: (x.snippet ?? '').replace(/<[^>]*>/g, ' ') }))
+    .filter((x) => !have.has(x.file) && !JUNK_VIDEO.test(x.file + ' ' + x.snip) && /\.(webm|ogv)$/i.test(x.file))
+    // Que el vídeo hable de lo mismo: al menos la mitad de las palabras fuertes (mín. 1) en su nombre o descripción.
+    .filter((x) => {
+      const t = norm(x.file + ' ' + x.snip);
+      const n = keys.filter((k) => t.includes(k)).length;
+      return n >= Math.max(1, Math.ceil(keys.length / 2));
+    });
+  if (!hits.length) return [];
+  const infos = await getMediaInfos(hits.slice(0, 6).map((x) => x.file));
+  return Object.values(infos)
+    .filter((x) => x.allowed && x.type === 'video' && x.src)
+    .map((x) => ({
+      ...x,
+      // Películas largas: empezar pasado el rótulo inicial.
+      src: x.duration > 90 ? `${x.src}#t=${Math.round(x.duration * 0.1)}` : x.src,
+      desc: hits.find((h) => h.file === x.file)?.snip.slice(0, 300) ?? '',
+      caption: {},
+      source: 'commons',
+    }));
+}
+
+async function fetchVideos() {
+  const only = process.argv[3];
+  mkdirSync(join(DIR, 'video'), { recursive: true });
+  const stopAt = Date.now() + Number(process.env.MEDIA_MAX_SECONDS ?? 1500) * 1000;
+  for (const id of ids('')) {
+    if (id === 'curriculum' || (only && id !== only)) continue;
+    const path = join(DIR, 'video', `${id}.json`);
+    if (!only && existsSync(path)) continue;
+    if (Date.now() > stopAt) { console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
+    const lesson = readJson(join(DIR, `${id}.json`));
+    const [y0, y1] = lesson.era.year ?? [-1e9, -1e9];
+    const have = new Set();
+    const items = [];
+    for (const [i, s] of lesson.scenes.entries()) {
+      let got = 0;
+      for (const q of videoQueries(s)) {
+        if (got >= 3) break;
+        const found = [];
+        found.push(...(await commonsVideos(q, have)));
+        if (NASA_LESSONS.has(id)) found.push(...(await nasaItems({ scenes: [{ title: { en: q } }] })).filter((x) => x.type === 'video'));
+        if (y1 >= 1895) found.push(...(await archiveItems({ era: lesson.era, scenes: [{ title: { en: q } }] })));
+        for (const it of found) {
+          const key = it.file;
+          if (have.has(key) || got >= 3) continue;
+          have.add(key);
+          items.push({ ...it, scene: i, query: q });
+          got++;
+        }
+      }
+    }
+    writeFileSync(path, JSON.stringify({ id, fetched: new Date().toISOString(), items }, null, 1));
+    console.log(`${id}: ${items.length} vídeos (${lesson.scenes.filter((_, i) => items.some((x) => x.scene === i)).length}/${lesson.scenes.length} escenas)`);
+  }
+}
+
 /** Devuelve la lista de problemas de una clase. */
 export function validateLesson(lesson, raw) {
   const problems = [];
@@ -283,16 +362,19 @@ function cleanCaption(c) {
 }
 
 /** Reparte los archivos entre escenas: cada uno va a la escena con la que más palabras comparte (mín. 3 puntos). */
-function assignMedia(lesson, media, raw) {
+function assignMedia(lesson, media, raw, videos) {
   const per = lesson.scenes.map(() => []);
-  if (!media?.items?.length) return per;
+  // Vídeos buscados para cada escena: van delante de todo.
+  for (const it of videos?.items ?? []) if (per[it.scene]) per[it.scene].push({ it, sc: 100 - per[it.scene].length });
+  if (!media?.items?.length) return finish(per);
   const own = new Set(lesson.scenes.map((s) => s.photo?.replace(/_/g, ' ')).filter(Boolean));
   const sw = lesson.scenes.map(sceneWords);
   // Una palabra que sale en muchas escenas («Egipto») apenas distingue: su peso se divide entre esas escenas.
   const df = new Map();
   for (const w of sw) for (const k of w.keys()) df.set(k, (df.get(k) ?? 0) + 1);
+  const vset = new Set((videos?.items ?? []).map((x) => x.file));
   for (const it of media.items) {
-    if (own.has(it.file)) continue;
+    if (own.has(it.file) || vset.has(it.file)) continue;
     const words = itemWords(it);
     let best = -1, bestScore = 0;
     sw.forEach((w, i) => {
@@ -302,9 +384,12 @@ function assignMedia(lesson, media, raw) {
     });
     if (best >= 0 && bestScore >= 2.5) per[best].push({ it, sc: bestScore + (it.type === 'video' ? 2 : 0) });
   }
-  // Hasta 4 por escena, los que más encajan primero (los vídeos ganan en el empate).
+  return finish(per);
+}
+/** Hasta 6 por escena, los que más encajan primero (los vídeos ganan en el empate). */
+function finish(per) {
   return per.map((list) =>
-    list.sort((a, b) => b.sc - a.sc).slice(0, 4).map(({ it }) => ({
+    list.sort((a, b) => b.sc - a.sc).slice(0, 6).map(({ it }) => ({
       type: it.type, thumb: it.thumb, src: it.src ?? undefined, author: it.author, license: it.license, pageUrl: it.pageUrl,
       from: it.source === 'nasa' ? 'NASA' : it.source === 'archive' ? 'Internet Archive' : 'Wikimedia Commons',
       caption: cleanCaption(it.caption),
@@ -323,8 +408,9 @@ function buildAll() {
     if (problems.length) { console.log(`✗ ${id} no se publica (${problems.length} problemas)`); continue; }
     const usedSources = new Map();
     const mediaPath = join(DIR, 'media', `${id}.json`);
-    const extra = assignMedia(lesson, existsSync(mediaPath) ? readJson(mediaPath) : null, raw);
-    const scenes = lesson.scenes.map((s, i) => ({
+    const videoPath = join(DIR, 'video', `${id}.json`);
+    const extra = assignMedia(lesson, existsSync(mediaPath) ? readJson(mediaPath) : null, raw, existsSync(videoPath) ? readJson(videoPath) : null);
+    const scenes = lesson.scenes.map(({ videoQuery, ...s }, i) => ({
       ...s,
       markers: s.markers?.map((m) => {
         const a = m.place ? raw.articles[m.place] : null;
@@ -362,6 +448,7 @@ const cmd = process.argv[2];
 if (cmd === 'fetch') await fetchAll();
 else if (cmd === 'media') await fetchMedia();
 else if (cmd === 'media-extra') await fetchMediaExtra();
+else if (cmd === 'video') await fetchVideos();
 else if (cmd === 'validate') validateAll();
 else if (cmd === 'build') buildAll();
 else if (cmd) { console.error('Uso: lessons.mjs fetch|media|validate|build'); process.exit(1); }
