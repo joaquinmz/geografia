@@ -1,120 +1,492 @@
 {
-  "id": "g04-cien-anos",
-  "title": {
-    "es": "La Guerra de los Cien Años y Juana de Arco",
-    "en": "The Hundred Years' War and Joan of Arc"
-  },
-  "era": {
-    "year": [1337, 1453]
-  },
-  "style": "night",
-  "aliases": {
-    "Francia": "France",
-    "Inglaterra": "England",
-    "Aquitania": "Aquitaine",
-    "Eduardo": "Edward",
-    "Felipe": "Philip",
-    "Crécy": "Crécy",
-    "Agincourt": "Agincourt",
-    "Orleans": "Orléans",
-    "Juana": "Joan",
-    "Arco": "Arc",
-    "Carlos": "Charles",
-    "Ruan": "Ruan",
-    "Castillon": "Castillon",
-    "Europa": "Europe"
-  },
-  "sources": [
-    "es:Guerra de los Cien Años",
-    "es:Juana de Arco",
-    "en:Hundred Years' War",
-    "en:Battle of Crécy",
-    "en:Battle of Agincourt",
-    "en:Joan of Arc",
-    "en:Orléans",
-    "en:Siege of Orléans",
-    "en:Battle of Castillon"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "116 años entre Francia e Inglaterra", "en": "116 years between France and England" },
-      "year": 1346,
-      "card": { "es": "1337–1453", "en": "1337–1453" },
-      "camera": { "center": [1.5, 49.5], "zoom": 5.3, "duration": 4200 },
-      "zones": [
-        { "ids": ["250", "826"], "color": "#ef4444", "label": { "es": "Francia e Inglaterra en guerra", "en": "France and England at war" } }
-      ],
-      "markers": [
-        { "label": { "es": "Crécy (1346)", "en": "Crécy (1346)" }, "place": "en:Battle of Crécy", "kind": "battle" },
-        { "label": { "es": "Agincourt (1415)", "en": "Agincourt (1415)" }, "place": "en:Battle of Agincourt", "kind": "battle" }
-      ],
-      "text": {
-        "es": "Del 24 de mayo de 1337 al 19 de octubre de 1453 —116 años intermitentes— los reinos de Francia e Inglaterra disputaron el trono francés y Aquitania. Grandes victorias inglesas como Crécy (1346) y Agincourt (1415) pusieron a Francia contra las cuerdas.",
-        "en": "From 1337 to 1453, the Hundred Years' War pitted England and France over feudal Aquitaine and the French crown. Stunning English victories at Crécy (1346) and Agincourt (1415) crippled France."
-      },
-      "stat": {
-        "value": 116,
-        "unit": { "es": "años", "en": "years" },
-        "label": { "es": "duró de forma intermitente la guerra", "en": "spanned the intermittent conflict" }
-      },
-      "photo": "Battle_of_crecy_froissart.jpg"
-    },
-    {
-      "title": { "es": "Juana de Arco libera Orleans", "en": "Joan of Arc lifts the siege of Orléans" },
-      "year": 1429,
-      "card": { "es": "1429 · Orleans", "en": "1429 · Orléans" },
-      "camera": { "center": [1.909, 47.9025], "zoom": 6.1, "duration": 4200 },
-      "arrows": [
-        { "path": [[5.6, 48.4], [3.5, 48.1], [1.91, 47.9]], "color": "#38bdf8", "icon": "⚔️", "ms": 3400 }
-      ],
-      "markers": [
-        { "label": { "es": "Orleans", "en": "Orléans" }, "place": "en:Orléans", "kind": "star" }
-      ],
-      "text": {
-        "es": "En 1429 cambió el rumbo: la joven campesina Juana de Arco lideró el auxilio en el asedio de Orleans y aseguró la coronación de Carlos VII. Capturada después, murió en la hoguera en Ruan el 30 de mayo de 1431 a los 19 años.",
-        "en": "In 1429 the tide turned: peasant-born Joan of Arc led the relief of the Siege of Orléans and secured the coronation of Charles VII of France. Later captured, she died on 30 May 1431 at age 19."
-      },
-      "photo": "Joan_of_Arc_miniature_graded.jpg"
-    },
-    {
-      "title": { "es": "Castillon y el fin de la guerra", "en": "Castillon and the war's end" },
-      "year": 1453,
-      "card": { "es": "17 de julio de 1453", "en": "17 July 1453" },
-      "clear": true,
-      "camera": { "center": [-0.0189, 44.8517], "zoom": 6.0, "duration": 4200 },
-      "markers": [
-        { "label": { "es": "Batalla de Castillon", "en": "Battle of Castillon" }, "place": "en:Battle of Castillon", "kind": "battle" }
-      ],
-      "text": {
-        "es": "El 17 de julio de 1453, la victoria francesa en la batalla de Castillon puso fin a las grandes operaciones del conflicto. Francia consolidó su unidad nacional y Europa dejó atrás la guerra medieval.",
-        "en": "On 17 July 1453, French forces won the Battle of Castillon, the final major engagement of the Hundred Years' War, strengthening French unity and reshaping Western Europe."
-      },
-      "ask": {
-        "q": { "es": "¿Qué batalla de 1429 cambió el curso de la guerra bajo el liderazgo de Juana de Arco?", "en": "Which 1429 engagement turned the tide of the war under Joan of Arc?" },
-        "options": [
-          { "es": "El asedio de Orleans", "en": "The Siege of Orléans" },
-          { "es": "La batalla de Crécy", "en": "The Battle of Crécy" },
-          { "es": "La batalla de Agincourt", "en": "The Battle of Agincourt" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "El asedio de Orleans (1429), primera gran victoria de Juana de Arco que abrió paso a la coronación de Carlos VII.",
-          "en": "The Siege of Orléans (1429), Joan of Arc's breakthrough victory paving the way for Charles VII."
-        }
-      },
-      "photo": "Français_5054,_fol._229v,_Bataille_de_Castillon_1453_-_détail.jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "La guerra de los Cien Años (1337–1453) enfrentó a Francia e Inglaterra durante 116 años.",
-      "Tras las victorias inglesas de Crécy y Agincourt, Juana de Arco dio un giro al conflicto en Orleans (1429).",
-      "La batalla de Castillon (1453) puso fin al conflicto y afianzó el reino francés."
+ "id": "g04-cien-anos",
+ "title": {
+  "es": "La guerra de los Cien Años",
+  "en": "The Hundred Years' War"
+ },
+ "era": {
+  "year": [
+   1337,
+   1453
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Francia": "France",
+  "Inglaterra": "England",
+  "Eduardo III": "Edward III",
+  "Felipe VI": "Philip VI",
+  "Aquitania": "Aquitaine",
+  "Sluys": "Sluys",
+  "Canal de la Mancha": "English Channel",
+  "Crécy": "Crécy",
+  "Peste Negra": "Black Death",
+  "Europa": "Europe",
+  "Enrique V": "Henry V",
+  "Carlos VI": "Charles VI",
+  "Carlos VII": "Charles VII",
+  "Azincourt": "Azincourt",
+  "Agincourt": "Agincourt",
+  "San Crispín": "Saint Crispin",
+  "Normandía": "Normandy",
+  "Ruan": "Rouen",
+  "Juana de Arco": "Joan of Arc",
+  "Orleans": "Orléans",
+  "Reims": "Reims",
+  "Castillon": "Castillon",
+  "Gascuña": "Gascony",
+  "Talbot": "Talbot",
+  "Calais": "Calais",
+  "Edad Media": "Middle Ages",
+  "Oriente Medio": "Middle Eastern",
+  "Yersinia pestis": "Yersinia pestis",
+  "borgoñones": "Burgundian"
+ },
+ "sources": [
+  "es:Guerra de los Cien Años",
+  "en:Hundred Years' War",
+  "en:Edward III of England",
+  "en:Battle of Crécy",
+  "en:Black Death",
+  "en:Battle of Agincourt",
+  "en:Joan of Arc",
+  "en:Battle of Castillon"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Un rey quiere dos coronas",
+    "en": "One king, two crowns"
+   },
+   "year": 1337,
+   "card": {
+    "es": "24 de mayo de 1337",
+    "en": "24 May 1337"
+   },
+   "camera": {
+    "center": [
+     0.0,
+     48.0
     ],
-    "en": [
-      "The Hundred Years' War (1337–1453) pitted England and France over the French crown and Aquitaine.",
-      "After English victories at Crécy and Agincourt, Joan of Arc turned the tide at Orléans in 1429.",
-      "The Battle of Castillon in 1453 ended the final major engagement of the war."
-    ]
+    "zoom": 4.8,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "826"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "Inglaterra",
+      "en": "England"
+     }
+    },
+    {
+     "ids": [
+      "250"
+     ],
+     "color": "#60a5fa",
+     "label": {
+      "es": "Francia",
+      "en": "France"
+     }
+    }
+   ],
+   "text": {
+    "es": "En 1337, el rey Felipe VI de Francia confiscó las tierras inglesas de Aquitania, y Eduardo III de Inglaterra reclamó para sí la corona francesa. Empezaba una guerra que duraría, con pausas, 116 años: hasta 1453.",
+    "en": "In 1337 Philip VI of France confiscated the English lands in Aquitaine, and Edward III of England claimed the French throne. The war that followed lasted, on and off, until 1453."
+   },
+   "stat": {
+    "value": 116,
+    "unit": {
+     "es": "años",
+     "en": "years"
+    },
+    "label": {
+     "es": "de guerra, con pausas",
+     "en": "of on-and-off war"
+    }
+   },
+   "photo": "Edward_III_of_England_(Order_of_the_Garter).jpg"
+  },
+  {
+   "title": {
+    "es": "Sluys: el mar es inglés",
+    "en": "Sluys: the sea is English"
+   },
+   "year": 1340,
+   "card": {
+    "es": "1340",
+    "en": "1340"
+   },
+   "camera": {
+    "center": [
+     3.4,
+     51.3
+    ],
+    "zoom": 7,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       1.2,
+       51.6
+      ],
+      [
+       2.5,
+       51.5
+      ],
+      [
+       3.4,
+       51.31
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "En la batalla naval de Sluys, en 1340, la flota francesa quedó casi destruida. Desde entonces Inglaterra dominó el canal de la Mancha durante el resto de la guerra.",
+    "en": "At the Battle of Sluys in 1340 the French fleet was almost destroyed. England dominated the English Channel for the rest of the war."
+   }
+  },
+  {
+   "title": {
+    "es": "Los arqueros de Crécy",
+    "en": "The archers of Crécy"
+   },
+   "year": 1346,
+   "card": {
+    "es": "26 de agosto de 1346",
+    "en": "26 August 1346"
+   },
+   "camera": {
+    "center": [
+     1.8878,
+     50.2564
+    ],
+    "zoom": 10,
+    "pitch": 50,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Crécy",
+      "en": "Crécy"
+     },
+     "place": "en:Battle of Crécy",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       -1.3,
+       49.6
+      ],
+      [
+       0.2,
+       49.4
+      ],
+      [
+       1.0,
+       49.9
+      ],
+      [
+       1.85,
+       50.24
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🏹",
+     "ms": 3800
+    }
+   ],
+   "text": {
+    "es": "El 26 de agosto de 1346, el ejército de Eduardo III, que avanzaba por el norte de Francia, venció al de Felipe VI en Crécy. La victoria se debió sobre todo a los arqueros ingleses con arco largo. Murieron muchísimos franceses.",
+    "en": "On 26 August 1346 Edward III's army, traversing northern France, defeated Philip VI at Crécy. The disaster for the French was largely credited to the English longbowmen, and there was heavy loss of life among the French."
+   },
+   "photo": "Battle_of_crecy_froissart.jpg"
+  },
+  {
+   "title": {
+    "es": "La Peste Negra",
+    "en": "The Black Death"
+   },
+   "year": 1348,
+   "card": {
+    "es": "1346–1353",
+    "en": "1346–1353"
+   },
+   "camera": {
+    "center": [
+     10.0,
+     48.0
+    ],
+    "zoom": 3.4,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "250",
+      "826",
+      "380",
+      "724",
+      "276"
+     ],
+     "color": "#9ca3af"
+    }
+   ],
+   "text": {
+    "es": "En plena guerra llegó la Peste Negra, de 1346 a 1353. Fue una de las peores pandemias de la historia: mató a hasta 50 millones de personas, entre el 30 y el 60 % de la población de Europa.",
+    "en": "In the middle of the war came the Black Death, from 1346 to 1353, one of the most fatal pandemics in human history: up to 50 million people died, around 30% to 60% of the European population."
+   },
+   "stat": {
+    "value": 50,
+    "unit": {
+     "es": "millones",
+     "en": "million"
+    },
+    "label": {
+     "es": "de muertos, según el cálculo más alto",
+     "en": "deaths at the highest estimate"
+    }
+   },
+   "photo": "1346-1353_spread_of_the_Black_Death_in_Europe_map.svg"
+  },
+  {
+   "title": {
+    "es": "Azincourt",
+    "en": "Agincourt"
+   },
+   "year": 1415,
+   "card": {
+    "es": "25 de octubre de 1415",
+    "en": "25 October 1415"
+   },
+   "camera": {
+    "center": [
+     2.1417,
+     50.4636
+    ],
+    "zoom": 10,
+    "pitch": 50,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Azincourt",
+      "en": "Agincourt"
+     },
+     "place": "en:Battle of Agincourt",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El rey Enrique V aprovechó la enfermedad mental del rey francés Carlos VI. El 25 de octubre de 1415, día de San Crispín, su pequeño ejército, en gran inferioridad numérica, derrotó a los franceses en Azincourt.",
+    "en": "King Henry V seized the opportunity presented by the mental illness of Charles VI of France. On 25 October 1415, Saint Crispin's Day, his vastly outnumbered troops defeated the French army near Azincourt."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué tenían los ingleses en Azincourt?",
+     "en": "What was the English situation at Agincourt?"
+    },
+    "options": [
+     {
+      "es": "Muchos menos soldados",
+      "en": "Far fewer soldiers"
+     },
+     {
+      "es": "Cañones modernos",
+      "en": "Modern cannons"
+     },
+     {
+      "es": "Elefantes",
+      "en": "Elephants"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Muchos menos soldados: por eso su victoria fue tan inesperada.",
+     "en": "They were vastly outnumbered, which made the victory so unexpected."
+    }
+   },
+   "photo": "Schlacht_von_Azincourt.jpg"
+  },
+  {
+   "title": {
+    "es": "Juana de Arco",
+    "en": "Joan of Arc"
+   },
+   "year": 1429,
+   "card": {
+    "es": "Abril de 1429",
+    "en": "April 1429"
+   },
+   "camera": {
+    "center": [
+     1.9,
+     47.9
+    ],
+    "zoom": 9,
+    "pitch": 45,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       0.4,
+       47.3
+      ],
+      [
+       1.3,
+       47.6
+      ],
+      [
+       1.9,
+       47.9
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "🚩",
+     "ms": 3000
+    },
+    {
+     "path": [
+      [
+       1.9,
+       47.9
+      ],
+      [
+       3.0,
+       48.6
+      ],
+      [
+       4.03,
+       49.26
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "👑",
+     "delay": 2200,
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "Con Francia casi perdida, una joven campesina de unos diecisiete años, Juana de Arco, dijo actuar por orden divina. En abril de 1429 llegó a Orleans, sitiada por los ingleses, y la liberó. Después llevó a Carlos VII a coronarse en Reims.",
+    "en": "With France on the brink, Joan of Arc, about seventeen years old, claimed to be acting under divine guidance. In April 1429 she arrived at besieged Orléans with a relief army, and then secured the coronation of Charles VII at Reims."
+   },
+   "photo": "Joan_of_Arc_miniature_graded.jpg"
+  },
+  {
+   "title": {
+    "es": "La hoguera de Ruan",
+    "en": "The pyre at Rouen"
+   },
+   "year": 1431,
+   "card": {
+    "es": "30 de mayo de 1431",
+    "en": "30 May 1431"
+   },
+   "camera": {
+    "center": [
+     1.1,
+     49.44
+    ],
+    "zoom": 10,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1430 la capturaron los borgoñones, aliados de los ingleses. La juzgaron en Ruan y el 30 de mayo de 1431 murió en la hoguera. Hoy es patrona de Francia.",
+    "en": "In 1430 she was captured by Burgundian troops, French allies of the English. She was tried in Rouen, convicted and burned at the stake on 30 May 1431. She is a patron saint of France."
+   }
+  },
+  {
+   "title": {
+    "es": "Castillon, el final",
+    "en": "Castillon, the end"
+   },
+   "year": 1453,
+   "card": {
+    "es": "17 de julio de 1453",
+    "en": "17 July 1453"
+   },
+   "camera": {
+    "center": [
+     -0.0189,
+     44.8517
+    ],
+    "zoom": 10,
+    "pitch": 50,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Castillon",
+      "en": "Castillon"
+     },
+     "place": "en:Battle of Castillon",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "El 17 de julio de 1453, en Castillon, en Gascuña, los franceses vencieron en la última gran batalla de la guerra. Inglaterra perdió casi todo lo que tenía en el continente: solo conservó Calais, hasta 1558.",
+    "en": "On 17 July 1453 the French won at Castillon in Gascony, the final major engagement of the Hundred Years' War. England lost most of its continental possessions, with only the Pale of Calais remaining under its control until 1558."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué ciudad francesa siguió siendo inglesa hasta 1558?",
+     "en": "Which French town stayed English until 1558?"
+    },
+    "options": [
+     {
+      "es": "Calais",
+      "en": "Calais"
+     },
+     {
+      "es": "Orleans",
+      "en": "Orléans"
+     },
+     {
+      "es": "Reims",
+      "en": "Reims"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Calais, la única posesión inglesa que quedó en el continente.",
+     "en": "Calais, England's last foothold on the continent."
+    }
+   },
+   "photo": "Français_5054,_fol._229v,_Bataille_de_Castillon_1453_-_détail.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "En 1337 Eduardo III reclamó la corona de Francia: empezó una guerra de 116 años.",
+   "Los arqueros ingleses ganaron en Crécy (1346) y Azincourt (1415).",
+   "La Peste Negra mató a una gran parte de Europa en plena guerra.",
+   "Juana de Arco liberó Orleans en 1429 y murió en la hoguera en 1431.",
+   "Francia ganó en Castillon (1453); Inglaterra solo conservó Calais."
+  ],
+  "en": [
+   "In 1337 Edward III claimed the French crown, starting a 116-year war.",
+   "English archers won at Crécy (1346) and Agincourt (1415).",
+   "The Black Death killed a huge share of Europe mid-war.",
+   "Joan of Arc relieved Orléans in 1429 and was burned in 1431.",
+   "France won at Castillon (1453); England kept only Calais."
+  ]
+ }
 }

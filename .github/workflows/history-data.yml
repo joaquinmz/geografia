@@ -53,7 +53,10 @@ jobs:
         env:
           STEP: ${{ steps.req.outputs.step }}
           CAT: ${{ steps.req.outputs.cat }}
+        # Varios pasos seguidos separados por comas: "lessons-fetch,lessons-media,lessons-video".
         run: |
+          for STEP in ${STEP//,/ }; do
+          echo "== Paso: $STEP"
           case "$STEP" in
             candidates) npm run history:candidates -- $CAT ;;
             resolve)    npm run history:resolve -- $CAT ;;
@@ -69,6 +72,7 @@ jobs:
             lessons-video) npm run history:lessons -- video $CAT ;;
             *) echo "Paso desconocido: $STEP"; exit 1 ;;
           esac
+          done
         continue-on-error: true
       - name: Guardar resultados en la rama
         run: |

@@ -1,125 +1,517 @@
 {
-  "id": "52-independencias-latam",
-  "title": {
-    "es": "Las independencias de América Latina",
-    "en": "Latin American independence"
-  },
-  "era": {
-    "year": [1808, 1830]
-  },
-  "style": "parchment",
-  "aliases": {
-    "México": "Mexico",
-    "Venezuela": "Venezuela",
-    "Colombia": "Colombia",
-    "Ecuador": "Ecuador",
-    "Perú": "Peru",
-    "Bolivia": "Bolivia",
-    "Argentina": "Argentina",
-    "Chile": "Chile",
-    "Brasil": "Brazil",
-    "Portugal": "Portugal",
-    "España": "Spanish",
-    "Bolívar": "Bolívar",
-    "Simón": "Simón",
-    "San": "San",
-    "Martín": "Martín",
-    "Caracas": "Caracas",
-    "Buenos": "Buenos",
-    "Aires": "Aires",
-    "Ayacucho": "Ayacucho",
-    "Pedro": "Pedro",
-    "Ipiranga": "Ipiranga",
-    "Libertador": "Liberator"
-  },
-  "sources": [
-    "es:Guerras de independencia hispanoamericanas",
-    "es:Simón Bolívar",
-    "es:José de San Martín",
-    "en:Spanish American wars of independence",
-    "en:Simón Bolívar",
-    "en:José de San Martín",
-    "en:Caracas",
-    "en:Buenos Aires",
-    "en:Battle of Ayacucho",
-    "en:Mexican War of Independence",
-    "en:Independence of Brazil"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "El despertar de un continente", "en": "A continent awakens" },
-      "year": 1810,
-      "card": { "es": "1809–1829", "en": "1809–1829" },
-      "camera": { "center": [-72, 2], "zoom": 2.7, "duration": 4200 },
-      "zones": [
-        { "ids": ["484", "862", "170", "032", "152", "604"], "color": "#f59e0b", "label": { "es": "Nuevas repúblicas", "en": "New republics" } }
-      ],
-      "text": {
-        "es": "Entre 1809 y 1829 una oleada de movimientos independentistas recorrió Hispanoamérica. En México la lucha se inició el 16 de septiembre de 1810 y culminó el 27 de septiembre de 1821.",
-        "en": "In the early 19th century, wars of independence swept across Spanish America. In Mexico, the independence struggle began on 16 September 1810 and ended on 27 September 1821."
-      },
-      "photo": "Collage_Independencia.jpg"
-    },
-    {
-      "title": { "es": "Bolívar y San Martín", "en": "Bolívar and San Martín" },
-      "year": 1820,
-      "camera": { "center": [-68, -14], "zoom": 3.1, "duration": 4200 },
-      "arrows": [
-        { "path": [[-66.91, 10.5], [-74, 4.6], [-78.5, -0.2], [-74.13, -13.04]], "color": "#fbbf24", "icon": "⚔️", "ms": 3800 },
-        { "path": [[-58.38, -34.6], [-70.6, -33.4], [-77, -12]], "color": "#38bdf8", "delay": 600, "icon": "⚔️", "ms": 3600 }
-      ],
-      "markers": [
-        { "label": { "es": "Caracas", "en": "Caracas" }, "place": "en:Caracas", "kind": "star" },
-        { "label": { "es": "Buenos Aires", "en": "Buenos Aires" }, "place": "en:Buenos Aires", "kind": "star" }
-      ],
-      "text": {
-        "es": "Desde Caracas al norte, Simón Bolívar («el Libertador») impulsó la independencia de Venezuela, Colombia, Ecuador, Perú y Bolivia. Desde el sur, José de San Martín liberó Argentina, Chile y parte de Perú.",
-        "en": "From Caracas in the north, Simón Bolívar, known as El Libertador, led Venezuela, Colombia, Ecuador, Peru and Bolivia to independence. From the south, José de San Martín led the liberation of Argentina, Chile and Peru."
-      },
-      "photo": "Simón_Bolívar._Toro_Moreno,_Luis._1922,_Legislative_Palace,_La_Paz.png"
-    },
-    {
-      "title": { "es": "Ayacucho y la independencia de Brasil", "en": "Ayacucho and Brazilian independence" },
-      "year": 1824,
-      "card": { "es": "1822 y 1824", "en": "1822 and 1824" },
-      "clear": true,
-      "camera": { "center": [-60, -16], "zoom": 3.5, "duration": 4200 },
-      "zones": [
-        { "ids": ["076"], "color": "#34d399", "label": { "es": "Brasil independiente", "en": "Independent Brazil" } }
-      ],
-      "markers": [
-        { "label": { "es": "Ayacucho", "en": "Ayacucho" }, "place": "en:Battle of Ayacucho", "kind": "battle" }
-      ],
-      "text": {
-        "es": "La decisiva batalla de Ayacucho aseguró la independencia de Perú y el fin del dominio español en Sudamérica. En paralelo, el 7 de septiembre de 1822, el príncipe Pedro proclamó la independencia de Brasil junto al arroyo Ipiranga.",
-        "en": "The decisive Battle of Ayacucho secured Peruvian and South American independence from Spain. Meanwhile, on 7 September 1822, Prince Pedro declared Brazil's independence from Portugal beside the Ipiranga brook."
-      },
-      "ask": {
-        "q": { "es": "¿Qué batalla decisiva selló la independencia de Perú y el fin del dominio español en Sudamérica?", "en": "Which decisive battle secured Peruvian and South American independence from Spain?" },
-        "options": [
-          { "es": "La batalla de Ayacucho", "en": "The Battle of Ayacucho" },
-          { "es": "La batalla de Caracas", "en": "The Battle of Caracas" },
-          { "es": "La batalla de Buenos Aires", "en": "The Battle of Buenos Aires" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "La batalla de Ayacucho, considerada en Perú el final de las guerras de independencia hispanoamericanas.",
-          "en": "The Battle of Ayacucho, seen as the decisive end of the Spanish American wars of independence."
-        }
-      },
-      "photo": "Batalla_de_Ayacucho_by_Martín_Tovar_y_Tovar_(1827_-_1902).jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "Entre 1809 y 1829 nacieron las repúblicas independientes de Hispanoamérica.",
-      "Simón Bolívar y José de San Martín lideraron las campañas del norte y del sur.",
-      "Ayacucho selló la independencia sudamericana y Brasil se separó de Portugal en 1822."
+ "id": "52-independencias-latam",
+ "title": {
+  "es": "Las independencias de América Latina",
+  "en": "Latin American independence"
+ },
+ "era": {
+  "year": [
+   1791,
+   1829
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Haití": "Haiti",
+  "Francia": "France",
+  "España": "Spain",
+  "Napoleón": "Napoleon",
+  "Napoleón Bonaparte": "Napoleón Bonaparte",
+  "Bayona": "Bayona",
+  "José I": "José I",
+  "México": "Mexico",
+  "Dolores": "Dolores",
+  "Miguel Hidalgo": "Miguel Hidalgo",
+  "Grito de Dolores": "Grito de Dolores",
+  "Simón Bolívar": "Simón Bolívar",
+  "Bolívar": "Bolívar",
+  "Caracas": "Caracas",
+  "Venezuela": "Venezuela",
+  "Bolivia": "Bolivia",
+  "Colombia": "Colombia",
+  "Ecuador": "Ecuador",
+  "Panamá": "Panama",
+  "Perú": "Peru",
+  "Libertador": "Libertador",
+  "Roma": "Rome",
+  "San Martín": "San Martín",
+  "José de San Martín": "José de San Martín",
+  "Andes": "Andes",
+  "Mendoza": "Mendoza",
+  "Chile": "Chile",
+  "Argentina": "Argentina",
+  "Aníbal": "Hannibal",
+  "Alpes": "Alps",
+  "Boyacá": "Boyacá",
+  "Nueva Granada": "New Granada",
+  "Brasil": "Brazil",
+  "Portugal": "Portugal",
+  "Pedro": "Pedro",
+  "Ipiranga": "Ipiranga",
+  "Río de Janeiro": "Rio de Janeiro",
+  "Ayacucho": "Ayacucho",
+  "Sucre": "Sucre",
+  "Antonio José de Sucre": "Antonio José de Sucre",
+  "Toussaint Louverture": "Toussaint Louverture",
+  "Saint-Domingue": "Saint-Domingue",
+  "Tampico": "Tampico",
+  "América": "America",
+  "Lima": "Lima",
+  "Ilustración": "Enlightenment",
+  "Imperio español": "Imperio español",
+  "Guerra de la Independencia": "Peninsular War",
+  "Bloqueo Continental": "Bloqueo Continental",
+  "Fernando VII": "Fernando VII"
+ },
+ "sources": [
+  "es:Independencia hispanoamericana",
+  "en:Spanish American wars of independence",
+  "en:Simón Bolívar",
+  "en:José de San Martín",
+  "en:Crossing of the Andes",
+  "en:Battle of Boyacá",
+  "en:Battle of Ayacucho",
+  "en:Miguel Hidalgo y Costilla",
+  "en:Independence of Brazil",
+  "en:Haitian Revolution"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Haití, la primera",
+    "en": "Haiti, the first"
+   },
+   "year": 1804,
+   "card": {
+    "es": "1 de enero de 1804",
+    "en": "1 January 1804"
+   },
+   "camera": {
+    "center": [
+     -72.3,
+     19.0
     ],
-    "en": [
-      "Between 1809 and 1829 new independent nations emerged across Spanish America.",
-      "Simón Bolívar and José de San Martín led the northern and southern campaigns.",
-      "Ayacucho sealed South American independence while Brazil broke from Portugal in 1822."
-    ]
+    "zoom": 6.5,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "highlight": [
+    "332"
+   ],
+   "text": {
+    "es": "En 1791, las personas esclavizadas de Saint-Domingue, colonia francesa, se rebelaron. Con Toussaint Louverture como gran general, la colonia logró su independencia el 1 de enero de 1804: nacía Haití, un Estado libre de esclavitud y gobernado por antiguos esclavos.",
+    "en": "In 1791 the enslaved people of Saint-Domingue, a French colony, revolted. With Toussaint Louverture as its most prominent general, the colony won independence on 1 January 1804: Haiti was born, a state free from slavery and ruled by former enslaved captives."
+   },
+   "photo": "Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_révoltés._France_militaire._Martinet_et_Masson.jpg"
+  },
+  {
+   "title": {
+    "es": "España sin rey",
+    "en": "Spain without a king"
+   },
+   "year": 1808,
+   "card": {
+    "es": "1808",
+    "en": "1808"
+   },
+   "camera": {
+    "center": [
+     -35.0,
+     20.0
+    ],
+    "zoom": 2.2,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "724"
+     ],
+     "color": "#fbbf24",
+     "label": {
+      "es": "España",
+      "en": "Spain"
+     }
+    }
+   ],
+   "text": {
+    "es": "En 1808, Napoleón obligó a los reyes de España a renunciar a la corona en Bayona y puso en el trono a su hermano, José I. Entre 1808 y 1810 se formaron en América muchas juntas de gobierno que gobernaban en nombre de Fernando VII, el rey legítimo.",
+    "en": "In 1808 Napoleon forced the Spanish monarchs to renounce the Crown at Bayona and made his brother José I king of Spain. The struggles in both hemispheres began shortly after the outbreak of the Peninsular War."
+   },
+   "photo": "Acción_militar_en_Pueblo_Viejo.jpg"
+  },
+  {
+   "title": {
+    "es": "El grito de Dolores",
+    "en": "The Cry of Dolores"
+   },
+   "year": 1810,
+   "card": {
+    "es": "16 de septiembre de 1810",
+    "en": "16 September 1810"
+   },
+   "camera": {
+    "center": [
+     -100.93,
+     21.16
+    ],
+    "zoom": 7.5,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "484"
+   ],
+   "text": {
+    "es": "En la noche del 15 al 16 de septiembre de 1810, el cura Miguel Hidalgo tocó las campanas de su iglesia en Dolores y llamó al pueblo a las armas contra el dominio español. Empezaba la guerra de independencia de México.",
+    "en": "On the night of 15–16 September 1810, the priest Miguel Hidalgo rang the parish church bells in Dolores and called the population to arms against Spanish colonial rule. The Mexican War of Independence had begun."
+   },
+   "photo": "Generalísimo_Miguel_Hidalgo_y_Costilla.png"
+  },
+  {
+   "title": {
+    "es": "El Libertador",
+    "en": "The Liberator"
+   },
+   "year": 1813,
+   "camera": {
+    "center": [
+     -70.0,
+     2.0
+    ],
+    "zoom": 3.6,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "862",
+      "170",
+      "218",
+      "591",
+      "604",
+      "068"
+     ],
+     "color": "#34d399"
+    }
+   ],
+   "text": {
+    "es": "Simón Bolívar había nacido en Caracas en una familia criolla rica. En Roma juró acabar con el dominio español en América. Acabó guiando a la independencia a los actuales Venezuela, Colombia, Ecuador, Panamá, Perú y Bolivia. Por eso le llaman el Libertador.",
+    "en": "Simón Bolívar was born in Caracas into a wealthy criollo family. In Rome he swore to end Spanish rule in the Americas. He led what are now Venezuela, Colombia, Ecuador, Panama, Peru and Bolivia to independence, and is known as El Libertador, the Liberator."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué país lleva el nombre de Bolívar?",
+     "en": "Which country is named after Bolívar?"
+    },
+    "options": [
+     {
+      "es": "Bolivia",
+      "en": "Bolivia"
+     },
+     {
+      "es": "Venezuela",
+      "en": "Venezuela"
+     },
+     {
+      "es": "Chile",
+      "en": "Chile"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Bolivia. Bolívar la ayudó a independizarse, igual que a otros cinco países actuales.",
+     "en": "Bolivia. Bolívar led it to independence, along with five other present-day countries."
+    }
+   },
+   "photo": "Simón_Bolívar._Toro_Moreno,_Luis._1922,_Legislative_Palace,_La_Paz.png"
+  },
+  {
+   "title": {
+    "es": "Cruzar los Andes",
+    "en": "Crossing the Andes"
+   },
+   "year": 1817,
+   "card": {
+    "es": "Enero de 1817",
+    "en": "January 1817"
+   },
+   "camera": {
+    "center": [
+     -69.7,
+     -33.0
+    ],
+    "zoom": 7,
+    "pitch": 55,
+    "bearing": -40,
+    "duration": 6000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       -68.83,
+       -32.89
+      ],
+      [
+       -69.5,
+       -32.8
+      ],
+      [
+       -70.1,
+       -32.85
+      ],
+      [
+       -70.65,
+       -33.45
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "🐴",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "En enero de 1817, el general José de San Martín salió de Mendoza con un ejército de argentinos y chilenos exiliados y cruzó los Andes para liberar Chile. Tardaron 21 días, a alturas de unos 3.000 metros. Se compara con el paso de los Alpes de Aníbal.",
+    "en": "In January 1817 General José de San Martín left Mendoza with an army of Argentine soldiers and Chilean exiles and crossed the Andes to invade Chile. The crossing took 21 days, at heights averaging 3,000 meters. It has been compared to Hannibal's crossing of the Alps."
+   },
+   "stat": {
+    "value": 21,
+    "unit": {
+     "es": "días",
+     "en": "days"
+    },
+    "label": {
+     "es": "para cruzar los Andes",
+     "en": "to cross the Andes"
+    }
+   },
+   "photo": "El_cruce_de_los_Andes_por_el_Gral._San_Martín.JPG"
+  },
+  {
+   "title": {
+    "es": "Boyacá",
+    "en": "Boyacá"
+   },
+   "year": 1819,
+   "card": {
+    "es": "1819",
+    "en": "1819"
+   },
+   "camera": {
+    "center": [
+     -73.4292,
+     5.45
+    ],
+    "zoom": 9,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Boyacá",
+      "en": "Boyacá"
+     },
+     "place": "en:Battle of Boyacá",
+     "kind": "battle"
+    }
+   ],
+   "text": {
+    "es": "En 1819, el ejército de Bolívar, con soldados venezolanos, neogranadinos y una legión británica, venció a los realistas en el puente de Boyacá en solo dos horas. Nueva Granada, la actual Colombia, quedó libre.",
+    "en": "In 1819 Bolívar's army of Venezuelan and New Granadan troops, with a British Legion, defeated the Spanish Royalist forces at Boyacá Bridge in two hours. New Granada acquired its definitive independence."
+   },
+   "photo": "Batalla_de_Boyaca_de_Martin_Tovar_y_Tovar.jpg"
+  },
+  {
+   "title": {
+    "es": "¡Independencia o muerte!",
+    "en": "Independence or death!"
+   },
+   "year": 1822,
+   "card": {
+    "es": "7 de septiembre de 1822",
+    "en": "7 September 1822"
+   },
+   "camera": {
+    "center": [
+     -46.61,
+     -23.58
+    ],
+    "zoom": 6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "highlight": [
+    "076"
+   ],
+   "text": {
+    "es": "Brasil siguió otro camino. En 1807 la familia real portuguesa huyó de Napoleón a Río de Janeiro. El 7 de septiembre de 1822, el príncipe Pedro proclamó junto al arroyo Ipiranga la independencia de Brasil de Portugal: el Grito de Ipiranga.",
+    "en": "Brazil took a different path. In 1807 the Portuguese royal family fled the French invasion to Brazil. On 7 September 1822, prince regent Pedro, beside the Ipiranga brook, declared independence from Portugal: the Cry of Ipiranga."
+   },
+   "photo": "Pedro_Américo_-_Independência_ou_Morte_-_Google_Art_Project.jpg"
+  },
+  {
+   "title": {
+    "es": "Ayacucho",
+    "en": "Ayacucho"
+   },
+   "year": 1824,
+   "card": {
+    "es": "9 de diciembre de 1824",
+    "en": "9 December 1824"
+   },
+   "camera": {
+    "center": [
+     -74.1317,
+     -13.0425
+    ],
+    "zoom": 9,
+    "pitch": 50,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Ayacucho",
+      "en": "Ayacucho"
+     },
+     "place": "en:Battle of Ayacucho",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       -79.5,
+       -1.0
+      ],
+      [
+       -78.0,
+       -7.0
+      ],
+      [
+       -76.5,
+       -10.5
+      ],
+      [
+       -74.2,
+       -13.0
+      ]
+     ],
+     "color": "#34d399",
+     "icon": "🪖",
+     "ms": 4000
+    }
+   ],
+   "text": {
+    "es": "El 9 de diciembre de 1824, las tropas de Antonio José de Sucre, lugarteniente de Bolívar, vencieron a los realistas en Ayacucho, en Perú. El virrey quedó herido. En Perú se considera el final de las guerras de independencia.",
+    "en": "On 9 December 1824, independentist forces led by Bolívar's lieutenant Antonio José de Sucre defeated the Royalists at Ayacucho, Peru. The Viceroy was wounded. In Peru it is considered the end of the Spanish American wars of independence."
+   },
+   "photo": "Batalla_de_Ayacucho_by_Martín_Tovar_y_Tovar_(1827_-_1902).jpg"
+  },
+  {
+   "title": {
+    "es": "Un continente de repúblicas",
+    "en": "A continent of republics"
+   },
+   "year": 1829,
+   "card": {
+    "es": "1809–1829",
+    "en": "1809–1829"
+   },
+   "camera": {
+    "center": [
+     -70.0,
+     -5.0
+    ],
+    "zoom": 2.4,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "484",
+      "320",
+      "340",
+      "222",
+      "558",
+      "188",
+      "591",
+      "170",
+      "862",
+      "218",
+      "604",
+      "068",
+      "152",
+      "032",
+      "600",
+      "858"
+     ],
+     "color": "#34d399",
+     "label": {
+      "es": "Antigua América española",
+      "en": "Former Spanish America"
+     }
+    },
+    {
+     "ids": [
+      "076"
+     ],
+     "color": "#fbbf24",
+     "label": {
+      "es": "Brasil",
+      "en": "Brazil"
+     }
+    }
+   ],
+   "text": {
+    "es": "Entre 1809 y 1829, casi toda la América española se independizó. El imperio se partió en muchos estados nuevos que, en gran parte, conservaron las viejas fronteras administrativas españolas.",
+    "en": "Between 1809 and 1829 most of Spanish America became independent. The Spanish Empire in the Americas fragmented into multiple states that largely reconstituted the old Spanish administrative boundaries."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Qué país se independizó de Portugal y no de España?",
+     "en": "Which country became independent from Portugal, not Spain?"
+    },
+    "options": [
+     {
+      "es": "Brasil",
+      "en": "Brazil"
+     },
+     {
+      "es": "Perú",
+      "en": "Peru"
+     },
+     {
+      "es": "México",
+      "en": "Mexico"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Brasil. Su independencia la proclamó un príncipe portugués, Pedro, en 1822.",
+     "en": "Brazil. A Portuguese prince, Pedro, declared its independence in 1822."
+    }
+   },
+   "photo": "Congreso_de_Cúcuta.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "Haití fue la primera en independizarse, en 1804, tras una rebelión de esclavos.",
+   "La invasión de España por Napoleón en 1808 encendió la mecha en América.",
+   "Hidalgo lanzó el grito de Dolores en México en 1810.",
+   "Bolívar liberó el norte de Sudamérica y San Martín cruzó los Andes.",
+   "Ayacucho (1824) selló el final; Brasil se separó de Portugal en 1822."
+  ],
+  "en": [
+   "Haiti came first, in 1804, after a slave revolt.",
+   "Napoleon's takeover of Spain in 1808 sparked the struggle in America.",
+   "Hidalgo issued the Cry of Dolores in Mexico in 1810.",
+   "Bolívar freed the north of South America and San Martín crossed the Andes.",
+   "Ayacucho (1824) sealed the end; Brazil split from Portugal in 1822."
+  ]
+ }
 }

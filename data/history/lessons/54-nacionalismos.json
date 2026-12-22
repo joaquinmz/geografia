@@ -1,114 +1,578 @@
 {
-  "id": "54-nacionalismos",
-  "title": {
-    "es": "Revoluciones y nacionalismos: Italia y Alemania",
-    "en": "Revolutions and nationalism: Italy and Germany"
-  },
-  "era": {
-    "year": [1848, 1890]
-  },
-  "style": "parchment",
-  "aliases": {
-    "Europa": "Europe",
-    "Italia": "Italy",
-    "Roma": "Rome",
-    "Garibaldi": "Garibaldi",
-    "Giuseppe": "Giuseppe",
-    "Cavour": "Cavour",
-    "Alemania": "Germany",
-    "Prusia": "Prusia",
-    "Bismarck": "Bismarck",
-    "Otto": "Otto",
-    "Berlín": "Berlin",
-    "Versalles": "Versailles",
-    "Francia": "France",
-    "Risorgimento": "Risorgimento",
-    "Canciller": "Chancellor",
-    "Hierro": "Iron"
-  },
-  "sources": [
-    "es:Unificación de Italia",
-    "es:Unificación de Alemania",
-    "en:Revolutions of 1848",
-    "en:Unification of Italy",
-    "en:Giuseppe Garibaldi",
-    "en:Unification of Germany",
-    "en:Otto von Bismarck",
-    "en:Berlin",
-    "en:Rome",
-    "en:Palace of Versailles"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "La primavera de los pueblos", "en": "The springtime of the peoples" },
-      "year": 1848,
-      "card": { "es": "1848–1849", "en": "1848–1849" },
-      "camera": { "center": [10, 48], "zoom": 4.2, "duration": 4200 },
-      "text": {
-        "es": "Entre enero de 1848 y octubre de 1849 estalló la mayor oleada revolucionaria de la historia europea, conocida como la primavera de los pueblos, desafiando a los regímenes conservadores e impulsando los nacionalismos.",
-        "en": "Between January 1848 and October 1849, the most widespread revolutionary wave in European history swept the continent as the springtime of the peoples, challenging conservative regimes."
-      },
-      "photo": "Horace_Vernet-Barricade_rue_Soufflot.jpg"
-    },
-    {
-      "title": { "es": "La unificación de Italia", "en": "The unification of Italy" },
-      "year": 1861,
-      "card": { "es": "1861 · Risorgimento", "en": "1861 · Risorgimento" },
-      "camera": { "center": [12.4828, 41.8933], "zoom": 5.3, "duration": 4200 },
-      "zones": [
-        { "ids": ["380"], "color": "#34d399", "label": { "es": "Reino de Italia", "en": "Kingdom of Italy" } }
-      ],
-      "markers": [
-        { "label": { "es": "Roma", "en": "Rome" }, "place": "en:Rome", "kind": "star" }
-      ],
-      "text": {
-        "es": "Durante el Risorgimento, figuras como Giuseppe Garibaldi y Cavour unieron los estados divididos de la península itálica, culminando en la creación del Reino de Italia en 1861.",
-        "en": "Through the Risorgimento, leaders including Giuseppe Garibaldi and Cavour unified the divided states of the Italian peninsula, forming the Kingdom of Italy in 1861."
-      },
-      "photo": "Garibaldi_(1866).jpg"
-    },
-    {
-      "title": { "es": "Bismarck y el Imperio alemán", "en": "Bismarck and the German Empire" },
-      "year": 1871,
-      "card": { "es": "18 de enero de 1871", "en": "18 January 1871" },
-      "camera": { "center": [10.5, 51.5], "zoom": 4.8, "duration": 4200 },
-      "zones": [
-        { "ids": ["276"], "color": "#38bdf8", "label": { "es": "Imperio alemán", "en": "German Empire" } }
-      ],
-      "markers": [
-        { "label": { "es": "Berlín", "en": "Berlin" }, "place": "en:Berlin", "kind": "star" },
-        { "label": { "es": "Versalles", "en": "Versailles" }, "place": "en:Palace of Versailles", "kind": "city" }
-      ],
-      "text": {
-        "es": "Bajo la dirección diplomática de Otto von Bismarck, primer canciller de 1871 a 1890, los estados alemanes como Prusia, Baviera y Sajonia se unieron proclamando el Imperio alemán el 18 de enero de 1871.",
-        "en": "Guided by Otto von Bismarck, Germany's first chancellor from 1871 to 1890, German states united into the German Empire on 18 January 1871, transforming European power."
-      },
-      "ask": {
-        "q": { "es": "¿Qué estadista dirigió la unificación alemana y fue su primer canciller de 1871 a 1890?", "en": "Which statesman oversaw German unification and served as its first chancellor from 1871 to 1890?" },
-        "options": [
-          { "es": "Otto von Bismarck", "en": "Otto von Bismarck" },
-          { "es": "Giuseppe Garibaldi", "en": "Giuseppe Garibaldi" },
-          { "es": "Camillo Benso di Cavour", "en": "Camillo Benso di Cavour" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "Otto von Bismarck, conocido como el Canciller de Hierro.",
-          "en": "Otto von Bismarck, nicknamed the Iron Chancellor."
-        }
-      },
-      "photo": "A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "Las revoluciones de 1848 sacudieron Europa y dieron fuerza a los movimientos nacionales.",
-      "El Risorgimento unificó Italia en 1861 con figuras como Garibaldi y Cavour.",
-      "Otto von Bismarck impulsó el nacimiento del Imperio alemán en 1871."
+ "id": "54-nacionalismos",
+ "title": {
+  "es": "Revoluciones y nacionalismos: Italia y Alemania",
+  "en": "Revolutions and nationalism: Italy and Germany"
+ },
+ "era": {
+  "year": [
+   1848,
+   1871
+  ]
+ },
+ "style": "parchment",
+ "aliases": {
+  "Europa": "Europe",
+  "Francia": "France",
+  "Sicilia": "Sicily",
+  "Italia": "Italy",
+  "Alemania": "Germany",
+  "Prusia": "Prussia",
+  "Austria": "Austria",
+  "Dinamarca": "Denmark",
+  "Primavera de los Pueblos": "Primavera de los Pueblos",
+  "Garibaldi": "Garibaldi",
+  "Giuseppe Garibaldi": "Giuseppe Garibaldi",
+  "Cavour": "Cavour",
+  "Víctor Manuel": "Victor Emmanuel",
+  "Víctor Manuel II": "Victor Emmanuel II",
+  "Mazzini": "Mazzini",
+  "Cerdeña": "Sardinia",
+  "Reino de Cerdeña": "Kingdom of Sardinia",
+  "Génova": "Genoa",
+  "Quarto": "Quarto",
+  "Marsala": "Marsala",
+  "Nápoles": "Naples",
+  "Teano": "Teano",
+  "Dos Sicilias": "Two Sicilies",
+  "Turín": "Turin",
+  "Roma": "Rome",
+  "Porta Pia": "Porta Pia",
+  "Pío IX": "Pius IX",
+  "Napoleón III": "Napoleon III",
+  "Risorgimento": "Risorgimento",
+  "Bismarck": "Bismarck",
+  "Otto von Bismarck": "Otto von Bismarck",
+  "Guillermo I": "Wilhelm I",
+  "Sadowa": "Sadowa",
+  "Moltke": "Moltke",
+  "Sedán": "Sedan",
+  "Versalles": "Versailles",
+  "Imperio alemán": "German Empire",
+  "Canciller de Hierro": "Iron Chancellor",
+  "Confederación Alemana del Norte": "North German Confederation",
+  "Los Mil": "Mille",
+  "Mil": "Thousand",
+  "París": "Paris",
+  "Viena": "Vienna",
+  "Congreso de Viena": "Congress of Vienna",
+  "Baviera": "Bavaria",
+  "Sajonia": "Sajonia",
+  "Sacro Imperio": "Sacro Imperio",
+  "Muralla Aureliana": "Aurelian Walls",
+  "Héroe de los Dos Mundos": "Hero of the Two Worlds",
+  "Sur": "South",
+  "América": "America",
+  "Sudamérica": "South America",
+  "Galería de los Espejos": "Galería de los Espejos"
+ },
+ "sources": [
+  "es:Revolución de 1848",
+  "es:Unificación de Italia",
+  "es:Unificación de Alemania",
+  "en:Revolutions of 1848",
+  "en:Italian unification",
+  "en:Giuseppe Garibaldi",
+  "en:Expedition of the Thousand",
+  "en:Unification of Germany",
+  "en:Otto von Bismarck",
+  "en:Franco-Prussian War",
+  "en:Proclamation of the German Empire"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "La primavera de los pueblos",
+    "en": "The springtime of the peoples"
+   },
+   "year": 1848,
+   "card": {
+    "es": "1848",
+    "en": "1848"
+   },
+   "camera": {
+    "center": [
+     10.0,
+     48.0
     ],
-    "en": [
-      "The 1848 revolutions swept Europe and propelled nationalist movements.",
-      "The Risorgimento unified Italy in 1861 with leaders like Garibaldi and Cavour.",
-      "Otto von Bismarck oversaw the founding of the German Empire in 1871."
-    ]
+    "zoom": 3.8,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "250",
+      "380",
+      "276",
+      "040",
+      "348"
+     ],
+     "color": "#f87171"
+    }
+   ],
+   "text": {
+    "es": "En 1848 estalló una ola de revoluciones por toda Europa. Empezó en Sicilia en enero y se extendió tras la revolución de febrero en Francia. Se pedían constituciones, libertades y estados nación. Todas acabaron en fracaso.",
+    "en": "In 1848 a wave of revolutions swept Europe. It began in Sicily in January and spread after the revolution in France in February. They sought constitutions, popular sovereignty and nation states. Many of the revolutions were quickly suppressed."
+   },
+   "photo": "Horace_Vernet-Barricade_rue_Soufflot.jpg"
+  },
+  {
+   "title": {
+    "es": "Una península dividida",
+    "en": "A divided peninsula"
+   },
+   "year": 1849,
+   "camera": {
+    "center": [
+     12.5,
+     42.5
+    ],
+    "zoom": 5,
+    "duration": 5000
+   },
+   "highlight": [
+    "380"
+   ],
+   "text": {
+    "es": "Italia estaba partida en varios estados, muchos gobernados por dinastías extranjeras como los Habsburgo o los Borbones. El movimiento para unirla se llamó Risorgimento, «resurgimiento». Lo encabezó el Reino de Cerdeña, con su rey Víctor Manuel II y su ministro Cavour.",
+    "en": "Italy was divided into several states, many tied to dynasties seen as non-Italian, such as the Habsburgs or the Bourbons. The movement to unite it was called the Risorgimento, resurgence. It was led by the Kingdom of Sardinia, with King Victor Emmanuel II and his minister Cavour."
+   },
+   "photo": "Episodio_delle_cinque_giornate_(Baldassare_Verazzi).jpg"
+  },
+  {
+   "title": {
+    "es": "Los Mil de Garibaldi",
+    "en": "Garibaldi's Thousand"
+   },
+   "year": 1860,
+   "card": {
+    "es": "11 de mayo de 1860",
+    "en": "11 May 1860"
+   },
+   "camera": {
+    "center": [
+     11.5,
+     40.5
+    ],
+    "zoom": 5.4,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       8.95,
+       44.41
+      ],
+      [
+       9.8,
+       42.5
+      ],
+      [
+       11.15,
+       42.45
+      ],
+      [
+       12.0,
+       39.5
+      ],
+      [
+       12.44,
+       37.8
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⛵",
+     "ms": 4500
+    }
+   ],
+   "text": {
+    "es": "En mayo de 1860, Giuseppe Garibaldi salió de Quarto, cerca de Génova, con unos 1.000 voluntarios de camisa roja. El 11 de mayo desembarcó en Marsala, en Sicilia, y en pocos meses conquistó todo el Reino de las Dos Sicilias.",
+    "en": "In May 1860 Giuseppe Garibaldi sailed from Quarto near Genoa with around 1,000 volunteers. On 11 May he landed at Marsala in Sicily, and within a few months his men conquered the entire Kingdom of the Two Sicilies."
+   },
+   "stat": {
+    "value": 1000,
+    "unit": {
+     "es": "voluntarios",
+     "en": "volunteers"
+    },
+    "label": {
+     "es": "salieron con Garibaldi",
+     "en": "sailed with Garibaldi"
+    }
+   },
+   "photo": "Partenza_da_Quarto.jpg"
+  },
+  {
+   "title": {
+    "es": "El apretón de manos de Teano",
+    "en": "The handshake of Teano"
+   },
+   "year": 1860,
+   "card": {
+    "es": "26 de octubre de 1860",
+    "en": "26 October 1860"
+   },
+   "camera": {
+    "center": [
+     14.07,
+     41.25
+    ],
+    "zoom": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       15.65,
+       38.1
+      ],
+      [
+       16.0,
+       39.5
+      ],
+      [
+       15.0,
+       40.6
+      ],
+      [
+       14.26,
+       40.85
+      ],
+      [
+       14.07,
+       41.25
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🪖",
+     "ms": 3800
+    }
+   ],
+   "text": {
+    "es": "Garibaldi era republicano, pero entregó lo conquistado al rey. El 26 de octubre de 1860 se encontró con Víctor Manuel en Teano, lo saludó como rey de Italia y le estrechó la mano. El 17 de marzo de 1861 nació el Reino de Italia.",
+    "en": "Garibaldi was a republican, but he handed his conquests to the king. On 26 October 1860 he met Victor Emmanuel at Teano, greeted him as King of Italy and shook his hand. The Kingdom of Italy was proclaimed on 17 March 1861."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Por qué a Garibaldi le llaman «el héroe de los dos mundos»?",
+     "en": "Why is Garibaldi called the “Hero of the Two Worlds”?"
+    },
+    "options": [
+     {
+      "es": "Luchó en Sudamérica y en Europa",
+      "en": "He fought in South America and Europe"
+     },
+     {
+      "es": "Fundó dos ciudades",
+      "en": "He founded two cities"
+     },
+     {
+      "es": "Fue rey de dos países",
+      "en": "He was king of two countries"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Porque combatió en Sudamérica y en Europa.",
+     "en": "Because of his military enterprises in South America and Europe."
+    }
+   },
+   "photo": "Garibaldi_(1866).jpg"
+  },
+  {
+   "title": {
+    "es": "Sangre y hierro",
+    "en": "Blood and iron"
+   },
+   "year": 1862,
+   "card": {
+    "es": "30 de septiembre de 1862",
+    "en": "30 September 1862"
+   },
+   "camera": {
+    "center": [
+     13.4,
+     52.52
+    ],
+    "zoom": 5.6,
+    "duration": 5000
+   },
+   "highlight": [
+    "276"
+   ],
+   "text": {
+    "es": "Alemania era un mosaico de 39 estados. En 1862, Otto von Bismarck, jefe del gobierno de Prusia, dijo que las grandes cuestiones no se resolverían con discursos, sino «con hierro y sangre». Prusia ganó tres guerras cortas: contra Dinamarca, Austria y Francia.",
+    "en": "Germany was a political mosaic of 39 states. In 1862 Otto von Bismarck, minister president of Prussia, said the great questions would be decided not by speeches but by iron and blood. Prussia provoked three short, decisive wars against Denmark, Austria and France."
+   },
+   "stat": {
+    "value": 39,
+    "unit": {
+     "es": "estados",
+     "en": "states"
+    },
+    "label": {
+     "es": "formaban la Alemania dividida",
+     "en": "made up divided Germany"
+    }
+   },
+   "photo": "Otto_von_Bismarck_1885_(cropped).jpg"
+  },
+  {
+   "title": {
+    "es": "Sadowa",
+    "en": "Sadowa"
+   },
+   "year": 1866,
+   "card": {
+    "es": "3 de julio de 1866",
+    "en": "3 July 1866"
+   },
+   "camera": {
+    "center": [
+     14.5,
+     50.5
+    ],
+    "zoom": 5.6,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "276"
+     ],
+     "color": "#60a5fa",
+     "label": {
+      "es": "Prusia y aliados",
+      "en": "Prussia and allies"
+     }
+    },
+    {
+     "ids": [
+      "040"
+     ],
+     "color": "#fbbf24",
+     "label": {
+      "es": "Austria",
+      "en": "Austria"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       13.4,
+       52.5
+      ],
+      [
+       14.5,
+       51.2
+      ],
+      [
+       15.8,
+       50.29
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "🪖",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "El 3 de julio de 1866, el ejército prusiano del general Moltke venció a Austria en Sadowa. Austria quedó fuera de Alemania y Bismarck creó la Confederación Alemana del Norte, dominada por Prusia.",
+    "en": "On 3 July 1866 the Prussian army under General Moltke defeated Austria at Sadowa. After Austria's defeat, Bismarck replaced the German Confederation with the North German Confederation, dominated by Prussia."
+   }
+  },
+  {
+   "title": {
+    "es": "Sedán",
+    "en": "Sedan"
+   },
+   "year": 1870,
+   "card": {
+    "es": "1870",
+    "en": "1870"
+   },
+   "camera": {
+    "center": [
+     4.94,
+     49.7
+    ],
+    "zoom": 6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "276"
+     ],
+     "color": "#60a5fa",
+     "label": {
+      "es": "Alemania",
+      "en": "Germany"
+     }
+    },
+    {
+     "ids": [
+      "250"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "Francia",
+      "en": "France"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       7.5,
+       49.8
+      ],
+      [
+       6.2,
+       49.7
+      ],
+      [
+       4.94,
+       49.7
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "🪖",
+     "ms": 3500
+    },
+    {
+     "path": [
+      [
+       4.94,
+       49.7
+      ],
+      [
+       3.5,
+       49.2
+      ],
+      [
+       2.35,
+       48.86
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "🪖",
+     "delay": 1800,
+     "ms": 3000
+    }
+   ],
+   "text": {
+    "es": "En julio de 1870 estalló la guerra entre Francia y los estados alemanes guiados por Prusia. En Sedán, el emperador Napoleón III cayó prisionero y su imperio se hundió. Los alemanes siguieron hasta París.",
+    "en": "In July 1870 war broke out between France and the German states led by Prussia. At Sedan, Emperor Napoleon III was captured and the Second French Empire collapsed. The Germans marched on to Paris."
+   }
+  },
+  {
+   "title": {
+    "es": "Roma, capital",
+    "en": "Rome, the capital"
+   },
+   "year": 1870,
+   "card": {
+    "es": "20 de septiembre de 1870",
+    "en": "20 September 1870"
+   },
+   "camera": {
+    "center": [
+     12.5,
+     41.91
+    ],
+    "zoom": 12,
+    "pitch": 50,
+    "duration": 5500
+   },
+   "text": {
+    "es": "Con Francia derrotada, sus soldados ya no protegían al papa Pío IX. El 20 de septiembre de 1870, tras tres horas de cañonazos contra la Muralla Aureliana en Porta Pia, las tropas italianas entraron en Roma. En 1871 Roma fue declarada capital de Italia.",
+    "en": "With France defeated, French troops no longer protected Pope Pius IX. On 20 September 1870, after a cannonade of three hours breached the Aurelian Walls at Porta Pia, Italian troops entered Rome. In 1871 Rome was officially designated capital of Italy."
+   }
+  },
+  {
+   "title": {
+    "es": "Un emperador en Versalles",
+    "en": "An emperor at Versailles"
+   },
+   "year": 1871,
+   "card": {
+    "es": "18 de enero de 1871",
+    "en": "18 January 1871"
+   },
+   "camera": {
+    "center": [
+     2.135,
+     48.8053
+    ],
+    "zoom": 13,
+    "pitch": 50,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Versalles",
+      "en": "Versailles"
+     },
+     "place": "en:Proclamation of the German Empire",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El 18 de enero de 1871, en la Galería de los Espejos del palacio de Versalles, a las afueras de París, el rey Guillermo I de Prusia fue proclamado emperador de Alemania. Había nacido el Imperio alemán, con Bismarck como canciller: el «Canciller de Hierro».",
+    "en": "On 18 January 1871, at the Palace of Versailles outside Paris, King Wilhelm I of Prussia was proclaimed German Emperor. The German Empire was born, with Bismarck as its first chancellor: the Iron Chancellor."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Dónde se proclamó el Imperio alemán?",
+     "en": "Where was the German Empire proclaimed?"
+    },
+    "options": [
+     {
+      "es": "En Versalles, Francia",
+      "en": "At Versailles, France"
+     },
+     {
+      "es": "En Berlín",
+      "en": "In Berlin"
+     },
+     {
+      "es": "En Viena",
+      "en": "In Vienna"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "En el palacio de Versalles, en la Francia derrotada.",
+     "en": "At the Palace of Versailles, in defeated France."
+    }
+   },
+   "photo": "A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "En 1848 una ola de revoluciones recorrió Europa pidiendo libertad y naciones.",
+   "Garibaldi y sus Mil conquistaron el sur de Italia en 1860.",
+   "El Reino de Italia nació en 1861 y Roma fue su capital desde 1871.",
+   "Bismarck unió Alemania tras vencer a Dinamarca, Austria y Francia.",
+   "El Imperio alemán se proclamó en Versalles el 18 de enero de 1871."
+  ],
+  "en": [
+   "In 1848 a wave of revolutions swept Europe demanding freedom and nations.",
+   "Garibaldi and his Thousand conquered southern Italy in 1860.",
+   "The Kingdom of Italy was born in 1861, with Rome as capital from 1871.",
+   "Bismarck united Germany after defeating Denmark, Austria and France.",
+   "The German Empire was proclaimed at Versailles on 18 January 1871."
+  ]
+ }
 }

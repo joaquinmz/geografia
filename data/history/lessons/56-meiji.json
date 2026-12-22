@@ -1,122 +1,514 @@
 {
-  "id": "56-meiji",
-  "title": {
-    "es": "La Restauración Meiji",
-    "en": "The Meiji Restoration"
-  },
-  "era": {
-    "year": [1854, 1912]
-  },
-  "style": "parchment",
-  "aliases": {
-    "Japón": "Japan",
-    "Meiji": "Meiji",
-    "Mutsuhito": "Mutsuhito",
-    "Perry": "Perry",
-    "Matthew": "Matthew",
-    "Kanagawa": "Kanagawa",
-    "Estados": "United",
-    "Unidos": "States",
-    "Tokio": "Tokyo",
-    "Kioto": "Kyoto",
-    "Tokugawa": "Tokugawa",
-    "Rusia": "Russian",
-    "Manchuria": "Manchuria",
-    "Corea": "Korean",
-    "Convención": "Convention",
-    "Imperio": "Empire"
-  },
-  "sources": [
-    "es:Restauración Meiji",
-    "es:Era Meiji",
-    "en:Meiji Restoration",
-    "en:Meiji (era)",
-    "en:Emperor Meiji",
-    "en:Matthew C. Perry",
-    "en:Tokyo",
-    "en:Kyoto",
-    "en:Russo-Japanese War"
-  ],
-  "scenes": [
-    {
-      "title": { "es": "El fin del aislamiento", "en": "The end of isolation" },
-      "year": 1854,
-      "card": { "es": "1854", "en": "1854" },
-      "camera": { "center": [139.6922, 35.6897], "zoom": 5.5, "duration": 4200 },
-      "arrows": [
-        { "path": [[148, 30], [142, 34], [139.7, 35.4]], "color": "#38bdf8", "icon": "⛵", "ms": 3400 }
-      ],
-      "markers": [
-        { "label": { "es": "Tokio", "en": "Tokyo" }, "place": "en:Tokyo", "kind": "star" }
-      ],
-      "text": {
-        "es": "En 1854 la expedición naval estadounidense de Matthew Perry puso fin al aislamiento de Japón con la Convención de Kanagawa. El país feudal comprendió que debía modernizarse para evitar ser colonizado.",
-        "en": "In 1854, US naval officer Matthew Perry ended Japan's isolationism with the Convention of Kanagawa, confronting feudal Japan with the risk of Western domination."
-      },
-      "photo": "Commodore_Matthew_Calbraith_Perry.png"
-    },
-    {
-      "title": { "es": "1868: comienza la era Meiji", "en": "1868: the Meiji era begins" },
-      "year": 1868,
-      "card": { "es": "1868–1912", "en": "1868–1912" },
-      "clear": true,
-      "camera": { "center": [137.5, 35.3], "zoom": 5.8, "duration": 4000 },
-      "zones": [
-        { "ids": ["392"], "color": "#f59e0b", "label": { "es": "Imperio de Japón", "en": "Empire of Japan" } }
-      ],
-      "markers": [
-        { "label": { "es": "Kioto", "en": "Kyoto" }, "place": "en:Kyoto", "kind": "city" },
-        { "label": { "es": "Tokio", "en": "Tokyo" }, "place": "en:Tokyo", "kind": "star" }
-      ],
-      "text": {
-        "es": "En 1868 la Restauración Meiji devolvió el poder al emperador Meiji (Mutsuhito), poniendo fin al shogunato Tokugawa. En 45 años (1868–1912), Japón pasó de sociedad feudal aislada a potencia industrial moderna.",
-        "en": "In 1868 the Meiji Restoration restored imperial power under Emperor Meiji, ending the Tokugawa shogunate. Over 45 years (1868–1912), Japan transformed from an isolated feudal society into a modern industrial power."
-      },
-      "stat": {
-        "value": 45,
-        "unit": { "es": "años", "en": "years" },
-        "label": { "es": "de transformación acelerada en la era Meiji", "en": "of rapid modernization during the Meiji era" }
-      },
-      "photo": "Mutsuhito-Emperor-Meiji-1873.png"
-    },
-    {
-      "title": { "es": "Nueva potencia en Asia", "en": "A new power in Asia" },
-      "year": 1905,
-      "card": { "es": "1904–1905", "en": "1904–1905" },
-      "camera": { "center": [128, 39], "zoom": 4.5, "duration": 4200 },
-      "arrows": [
-        { "path": [[135.7, 35], [129, 35.1], [123.4, 41.8]], "color": "#ef4444", "icon": "⚔️", "ms": 3400 }
-      ],
-      "text": {
-        "es": "El nuevo poderío japonés quedó demostrado en la guerra ruso-japonesa (1904–1905), disputada en Manchuria y Corea frente al Imperio ruso, consolidando a Japón entre las grandes potencias mundiales.",
-        "en": "Japan's new strength was shown in the Russo-Japanese War (1904–1905) against the Russian Empire over Manchuria and Korea, establishing Japan as a major world power."
-      },
-      "ask": {
-        "q": { "es": "¿En qué año comenzó la Restauración Meiji que modernizó e industrializó Japón?", "en": "In which year did the Meiji Restoration begin Japan's rapid modernization?" },
-        "options": [
-          { "es": "1868", "en": "1868" },
-          { "es": "1854", "en": "1854" },
-          { "es": "1912", "en": "1912" }
-        ],
-        "answer": 0,
-        "reveal": {
-          "es": "En 1868, iniciando los 45 años de la era Meiji hasta 1912.",
-          "en": "In 1868, inaugurating the 45-year Meiji era through 1912."
-        }
-      },
-      "photo": "RUSSOJAPANESEWARIMAGE.jpg"
-    }
-  ],
-  "summary": {
-    "es": [
-      "La llegada de Matthew Perry en 1854 puso fin al aislamiento japonés.",
-      "La Restauración Meiji de 1868 industrializó y modernizó Japón en pocas décadas.",
-      "Tras la guerra ruso-japonesa (1904–1905), Japón emergió como gran potencia."
+ "id": "56-meiji",
+ "title": {
+  "es": "La Restauración Meiji",
+  "en": "The Meiji Restoration"
+ },
+ "era": {
+  "year": [
+   1853,
+   1905
+  ]
+ },
+ "style": "slate",
+ "aliases": {
+  "Japón": "Japan",
+  "Estados Unidos": "United States",
+  "Tokio": "Tokyo",
+  "Kioto": "Kyoto",
+  "Rusia": "Russia",
+  "Alemania": "Germany",
+  "Gran Bretaña": "Britain",
+  "China": "China",
+  "Mar Báltico": "Baltic Sea",
+  "Báltico": "Baltic",
+  "Corea": "Korea",
+  "Manchuria": "Manchuria",
+  "Port Arthur": "Port Arthur",
+  "Edo": "Edo",
+  "Perry": "Perry",
+  "Matthew Perry": "Matthew Perry",
+  "Kanagawa": "Kanagawa",
+  "Shimoda": "Shimoda",
+  "Hakodate": "Hakodate",
+  "Uraga": "Uraga",
+  "Meiji": "Meiji",
+  "Mutsuhito": "Mutsuhito",
+  "Tokugawa": "Tokugawa",
+  "Satsuma": "Satsuma",
+  "Chōshū": "Chōshū",
+  "Boshin": "Boshin",
+  "Tsushima": "Tsushima",
+  "Tōgō": "Tōgō",
+  "Vladivostok": "Vladivostok",
+  "Trafalgar": "Trafalgar",
+  "Juramento": "Oath",
+  "Constitución Meiji": "Meiji Constitution",
+  "Universidad de Tokio": "Universidad de Tokio",
+  "Occidente": "West",
+  "Shimonoseki": "Shimonoseki",
+  "Barcos Negros": "Black Ships",
+  "Millard Fillmore": "Millard Fillmore",
+  "Pacífico": "Pacific"
+ },
+ "sources": [
+  "es:Restauración Meiji",
+  "en:Meiji Restoration",
+  "en:Perry Expedition",
+  "en:Emperor Meiji",
+  "en:Boshin War",
+  "en:Tokyo",
+  "en:Meiji Constitution",
+  "en:Russo-Japanese War",
+  "en:Battle of Tsushima"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Llegan los Barcos Negros",
+    "en": "The Black Ships arrive"
+   },
+   "year": 1853,
+   "card": {
+    "es": "1853",
+    "en": "1853"
+   },
+   "camera": {
+    "center": [
+     139.72,
+     35.2
     ],
-    "en": [
-      "Matthew Perry's 1854 expedition ended Japan's long isolation.",
-      "The 1868 Meiji Restoration rapidly modernized and industrialized Japan.",
-      "By the Russo-Japanese War (1904–1905), Japan stood as a major world power."
-    ]
+    "zoom": 8.5,
+    "pitch": 40,
+    "duration": 5500
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       150.0,
+       28.0
+      ],
+      [
+       142.0,
+       33.0
+      ],
+      [
+       139.72,
+       35.24
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⚓",
+     "ms": 3800
+    }
+   ],
+   "text": {
+    "es": "En 1853 llegó a la bahía de Tokio una flota de guerra de Estados Unidos mandada por Matthew Perry, por orden del presidente Millard Fillmore. Japón llevaba 220 años casi aislado del mundo. Los japoneses llamaron a aquellos barcos los «Barcos Negros».",
+    "en": "In 1853 a United States Navy squadron under Commodore Matthew Perry, sent by President Millard Fillmore, entered Tokyo Bay. Perry's goal was to end Japan's 220-year-old policy of isolation. The Japanese called it the arrival of the Black Ships."
+   },
+   "stat": {
+    "value": 220,
+    "unit": {
+     "es": "años",
+     "en": "years"
+    },
+    "label": {
+     "es": "de aislamiento que Perry quería romper",
+     "en": "of isolation Perry set out to end"
+    }
+   },
+   "photo": "Japanese_1854_print_Commodore_Perry.jpg"
+  },
+  {
+   "title": {
+    "es": "Puertos abiertos a la fuerza",
+    "en": "Ports opened by force"
+   },
+   "year": 1854,
+   "card": {
+    "es": "1854",
+    "en": "1854"
+   },
+   "camera": {
+    "center": [
+     139.5,
+     38.0
+    ],
+    "zoom": 4.6,
+    "duration": 5000
+   },
+   "highlight": [
+    "392"
+   ],
+   "text": {
+    "es": "En 1854 se firmó el Tratado de Kanagawa, que abrió los puertos de Shimoda y Hakodate a los barcos estadounidenses. En 1858 llegaron más tratados desiguales con las potencias occidentales. Muchos samuráis culparon al shogun por ceder.",
+    "en": "In 1854 the Convention of Kanagawa was signed, opening two treaty ports, Shimoda and Hakodate. In 1858 came further unequal treaties with the West. Many samurai blamed the shōgun for the concessions."
+   },
+   "ask": {
+    "q": {
+     "es": "¿Quién gobernaba de verdad Japón antes de 1868?",
+     "en": "Who really ruled Japan before 1868?"
+    },
+    "options": [
+     {
+      "es": "El shogun Tokugawa",
+      "en": "The Tokugawa shōgun"
+     },
+     {
+      "es": "El emperador",
+      "en": "The emperor"
+     },
+     {
+      "es": "Un parlamento",
+      "en": "A parliament"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El shogun. El emperador tenía un papel sobre todo simbólico hasta la Restauración Meiji.",
+     "en": "The shōgun. The emperor's role was mostly symbolic until the Meiji Restoration."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Samuráis contra el shogun",
+    "en": "Samurai against the shōgun"
+   },
+   "year": 1868,
+   "card": {
+    "es": "1868–1869",
+    "en": "1868–1869"
+   },
+   "camera": {
+    "center": [
+     135.77,
+     35.01
+    ],
+    "zoom": 7,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "arrows": [
+    {
+     "path": [
+      [
+       131.4,
+       34.2
+      ],
+      [
+       133.5,
+       34.6
+      ],
+      [
+       135.77,
+       35.01
+      ],
+      [
+       137.5,
+       35.2
+      ],
+      [
+       139.69,
+       35.69
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "🪖",
+     "ms": 4200
+    }
+   ],
+   "text": {
+    "es": "En la guerra Boshin, de 1868 a 1869, samuráis de los dominios de Satsuma y Chōshū derrotaron al shogunato Tokugawa y devolvieron el poder al emperador, un joven llamado Mutsuhito. Empezaba la era Meiji.",
+    "en": "In the Boshin War of 1868 to 1869, samurai mostly from the Chōshū and Satsuma Domains defeated the Tokugawa shogunate and restored power in the name of the young emperor, Mutsuhito. The Meiji era had begun."
+   },
+   "photo": "UenoSenso.jpg"
+  },
+  {
+   "title": {
+    "es": "Edo pasa a llamarse Tokio",
+    "en": "Edo becomes Tokyo"
+   },
+   "year": 1868,
+   "camera": {
+    "center": [
+     139.69,
+     35.69
+    ],
+    "zoom": 10,
+    "pitch": 45,
+    "duration": 5500
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Tokio",
+      "en": "Tokyo"
+     },
+     "place": "en:Tokyo",
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La capital imperial dejó Kioto, donde estaba desde el año 794, y se trasladó a Edo, que recibió un nombre nuevo: Tokio, «la capital del este».",
+    "en": "The imperial capital left Kyoto, where it had been since 794, and moved to Edo, and the city was renamed Tokyo, the Eastern Capital."
+   },
+   "photo": "Emperor_Meiji_by_Takahashi_Yuichi.jpg"
+  },
+  {
+   "title": {
+    "es": "Adiós a los samuráis",
+    "en": "Farewell to the samurai"
+   },
+   "year": 1871,
+   "camera": {
+    "center": [
+     138.5,
+     36.5
+    ],
+    "zoom": 5.2,
+    "duration": 5000
+   },
+   "highlight": [
+    "392"
+   ],
+   "text": {
+    "es": "El nuevo gobierno lo cambió casi todo: acabó con los dominios feudales, con la vieja moneda y con la clase de los samuráis. Construyó astilleros, acerías y fábricas textiles con técnicas occidentales, y en 1877 fundó la Universidad de Tokio.",
+    "en": "The new government reorganised whole strata of society, abolishing the old currency, the domain system, and eventually the class position of the samurai. Japan rapidly industrialised and adopted Western ideas, production methods and technology."
+   },
+   "photo": "MeijiJoukyou.jpg"
+  },
+  {
+   "title": {
+    "es": "Una constitución",
+    "en": "A constitution"
+   },
+   "year": 1889,
+   "card": {
+    "es": "11 de febrero de 1889",
+    "en": "11 February 1889"
+   },
+   "camera": {
+    "center": [
+     139.75,
+     35.68
+    ],
+    "zoom": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 11 de febrero de 1889 se proclamó la Constitución Meiji, inspirada sobre todo en el modelo alemán. El emperador seguía siendo el jefe del Estado y del ejército. Estuvo en vigor hasta 1947.",
+    "en": "The Meiji Constitution was proclaimed on February 11, 1889, primarily based on the German model. The Emperor was the head of state and the commander-in-chief. It remained in force until 1947."
+   },
+   "photo": "Meiji-Constitution-Empire-of-Japan.png"
+  },
+  {
+   "title": {
+    "es": "Japón contra Rusia",
+    "en": "Japan against Russia"
+   },
+   "year": 1904,
+   "card": {
+    "es": "1904–1905",
+    "en": "1904–1905"
+   },
+   "camera": {
+    "center": [
+     126.0,
+     39.0
+    ],
+    "zoom": 4.4,
+    "duration": 5000
+   },
+   "zones": [
+    {
+     "ids": [
+      "392"
+     ],
+     "color": "#f87171",
+     "label": {
+      "es": "Japón",
+      "en": "Japan"
+     }
+    },
+    {
+     "ids": [
+      "643"
+     ],
+     "color": "#60a5fa",
+     "label": {
+      "es": "Rusia",
+      "en": "Russia"
+     }
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       130.4,
+       33.6
+      ],
+      [
+       126.5,
+       36.5
+      ],
+      [
+       121.25,
+       38.8
+      ]
+     ],
+     "color": "#f87171",
+     "icon": "⚓",
+     "ms": 3500
+    }
+   ],
+   "text": {
+    "es": "Japón y Rusia chocaron por Corea y Manchuria. En febrero de 1904, Japón atacó por sorpresa a la flota rusa del Pacífico en Port Arthur. Las grandes batallas en tierra se libraron en el sur de Manchuria.",
+    "en": "Japan and Russia clashed over rival ambitions in Manchuria and Korea. In February 1904, Japan launched a surprise attack on the Russian Pacific Fleet at Port Arthur. The major land battles were fought in Southern Manchuria."
+   },
+   "photo": "RUSSOJAPANESEWARIMAGE.jpg"
+  },
+  {
+   "title": {
+    "es": "Tsushima",
+    "en": "Tsushima"
+   },
+   "year": 1905,
+   "card": {
+    "es": "27 de mayo de 1905",
+    "en": "27 May 1905"
+   },
+   "camera": {
+    "center": [
+     60.0,
+     25.0
+    ],
+    "zoom": 1.6,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "label": {
+      "es": "Tsushima",
+      "en": "Tsushima"
+     },
+     "place": "en:Battle of Tsushima",
+     "kind": "battle"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       20.0,
+       57.0
+      ],
+      [
+       5.0,
+       50.0
+      ],
+      [
+       -10.0,
+       35.0
+      ],
+      [
+       -15.0,
+       10.0
+      ],
+      [
+       10.0,
+       -20.0
+      ],
+      [
+       20.0,
+       -36.0
+      ],
+      [
+       45.0,
+       -25.0
+      ],
+      [
+       80.0,
+       -5.0
+      ],
+      [
+       105.0,
+       5.0
+      ],
+      [
+       120.0,
+       20.0
+      ],
+      [
+       130.15,
+       34.45
+      ]
+     ],
+     "color": "#60a5fa",
+     "icon": "⚓",
+     "ms": 6000
+    }
+   ],
+   "text": {
+    "es": "Rusia envió su flota desde el mar Báltico: navegó más de siete meses y 18.000 millas náuticas. El 27 y 28 de mayo de 1905, la flota del almirante Tōgō la destruyó en el estrecho de Tsushima.",
+    "en": "Russia sent its fleet from the Baltic Sea: it sailed over seven months and 18,000 nautical miles. On 27–28 May 1905, Admiral Tōgō's fleet destroyed it in the Tsushima Strait, a devastating defeat for the Imperial Russian Navy."
+   },
+   "stat": {
+    "value": 18000,
+    "unit": {
+     "es": "millas náuticas",
+     "en": "nautical miles"
+    },
+    "label": {
+     "es": "navegó la flota rusa para nada",
+     "en": "sailed by the Russian fleet in vain"
+    }
+   },
+   "ask": {
+    "q": {
+     "es": "¿Quién ganó la batalla de Tsushima?",
+     "en": "Who won the Battle of Tsushima?"
+    },
+    "options": [
+     {
+      "es": "Japón",
+      "en": "Japan"
+     },
+     {
+      "es": "Rusia",
+      "en": "Russia"
+     },
+     {
+      "es": "Gran Bretaña",
+      "en": "Britain"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Japón. La victoria convirtió a Japón en una gran potencia, solo medio siglo después de la llegada de Perry.",
+     "en": "Japan. Only half a century after Perry's arrival, Japan had become a major imperial power."
+    }
+   },
+   "photo": "Battle_of_Tsushima,_1905_by_Tōjō_Shōtarō.jpg"
   }
+ ],
+ "summary": {
+  "es": [
+   "En 1853 los barcos de Perry obligaron a Japón a abrirse.",
+   "En 1868 los samuráis derrocaron al shogun y devolvieron el poder al emperador Meiji.",
+   "Edo pasó a llamarse Tokio y se convirtió en la capital.",
+   "Japón se industrializó con técnicas de Occidente y acabó con los samuráis.",
+   "En 1905 venció a Rusia en Tsushima y se convirtió en una gran potencia."
+  ],
+  "en": [
+   "In 1853 Perry's ships forced Japan to open up.",
+   "In 1868 samurai overthrew the shōgun and restored power to Emperor Meiji.",
+   "Edo was renamed Tokyo and became the capital.",
+   "Japan industrialised with Western technology and abolished the samurai class.",
+   "In 1905 it defeated Russia at Tsushima and became a great power."
+  ]
+ }
 }
