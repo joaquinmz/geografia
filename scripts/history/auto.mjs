@@ -17,9 +17,11 @@ import { getEntities, parseTime } from './lib/wikidata.mjs';
 const DIR = 'data/history/lessons';
 const AUTO = 'data/history/auto';
 const TOPICS = join(AUTO, 'topics.json');
+// Prefijos de las listas (espacio de nombres Wikipedia:, n.º 4): la página principal y sus subpáginas.
 const PAGES = [
-  { page: 'Wikipedia:Vital articles/Level/4/History', level: 4 },
-  { page: 'Wikipedia:Vital articles/Level/5/History', level: 5 },
+  { prefix: 'Vital articles/Level/4/History', level: 4 },
+  { prefix: 'Vital articles/Expanded/History', level: 4 },
+  { prefix: 'Vital articles/Level/5/History', level: 5 },
 ];
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 // Si un paso se para por tiempo, deja esta marca y la Action se vuelve a lanzar sola para seguir.
@@ -262,15 +264,22 @@ async function api(lang, params) {
 /** Lista de temas: enlaces de las páginas de artículos esenciales, con su sección como unidad. */
 async function fetchTopics() {
   const seen = new Map();
-  for (const { page, level } of PAGES) {
-    const queue = [page];
+  for (const { prefix, level } of PAGES) {
+    let found = [];
+    try {
+      const d = await api('en', { action: 'query', list: 'allpages', apnamespace: '4', apprefix: prefix, aplimit: '100', apfilterredir: 'nonredirects' });
+      found = (d.query?.allpages ?? []).map((x) => x.title);
+    } catch (e) { console.log(`No se pudo listar ${prefix}: ${e.message}`); }
+    console.log(`${prefix}: ${found.length} páginas`);
+    const queue = found;
     const done = new Set();
     while (queue.length) {
       const p = queue.shift();
       if (done.has(p)) continue;
       done.add(p);
       let d;
-      try { d = await api('en', { action: 'parse', page: p, prop: 'wikitext' }); } catch (e) { console.log(`No se pudo leer ${p}: ${e.message}`); continue; }
+      try { d = await api('en', { action: 'parse', page: p, prop: 'wikitext', redirects: '1' }); } catch (e) { console.log(`No se pudo leer ${p}: ${e.message}`); continue; }
+      if (d.error) { console.log(`${p}: ${d.error.info}`); continue; }
       const wt = d.parse?.wikitext ?? '';
       let h2 = null, h3 = null;
       for (const line of wt.split('\n')) {
@@ -280,9 +289,13 @@ async function fetchTopics() {
           if (h[1].length === 2) { h2 = name; h3 = null; } else if (h[1].length === 3) h3 = name;
           continue;
         }
-        // Subpáginas del nivel 5 («…/History/…»).
-        for (const m of line.matchAll(/\[\[(Wikipedia:Vital articles\/Level\/\d\/History\/[^\]|#]+)/g)) queue.push(m[1]);
         if (!/^[#*]/.test(line)) continue;
+        if (seen.size < 3) console.log('  ejemplo:', line.slice(0, 120));
+        // Enlaces normales y plantillas de enlace ({{VA link|…}}, {{va|…}}).
+        for (const m of line.matchAll(/\{\{\s*(?:va link|va|vital article link)\s*\|\s*([^}|]+)/gi)) {
+          const t = m[1].trim();
+          if (!seen.has(t)) seen.set(t, { en: t, level, unit: [h2, h3].filter(Boolean).join(' · ') || 'History', order: seen.size });
+        }
         for (const m of line.matchAll(/\[\[([^\]|#:]+)(?:\|[^\]]*)?\]\]/g)) {
           const t = m[1].trim();
           if (!seen.has(t)) seen.set(t, { en: t, level, unit: [h2, h3].filter(Boolean).join(' · ') || 'History', order: seen.size });
