@@ -61,6 +61,7 @@ jobs:
           # Cada paso largo se para a los 20 min; si queda trabajo, la Action se relanza sola (abajo).
           MEDIA_MAX_SECONDS: 1200
           AUTO_MAX_SECONDS: 1200
+          AUTO_LIMIT: 1000
           MORE_FILE: ${{ runner.temp }}/history-more
         # Varios pasos seguidos separados por comas: "lessons-fetch,lessons-media,lessons-video".
         run: |
@@ -106,7 +107,7 @@ jobs:
           CAT: ${{ steps.req.outputs.cat }}
           CHAIN: ${{ inputs.chain || '0' }}
         run: |
-          if [ -f "$RUNNER_TEMP/history-more" ] && [ "$CHAIN" -lt 60 ]; then
+          if [ -f "$RUNNER_TEMP/history-more" ] && [ "$CHAIN" -lt 5 ]; then
             echo "Queda trabajo: relanzo ($((CHAIN + 1)))"
             gh workflow run history-data.yml --ref "$GITHUB_REF_NAME" -f step="$STEP" -f cat="$CAT" -f chain=$((CHAIN + 1))
           fi

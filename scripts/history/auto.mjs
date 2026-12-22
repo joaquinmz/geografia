@@ -384,8 +384,11 @@ async function fetchLessons() {
   const skipped = existsSync(join(AUTO, 'skipped.json')) ? readJson(join(AUTO, 'skipped.json')) : {};
   mkdirSync(join(DIR, 'raw'), { recursive: true });
   let made = 0;
+  // Tope total de clases automáticas (para no gastar de golpe los minutos gratis de GitHub Actions).
+  const limit = Number(process.env.AUTO_LIMIT ?? 1000);
+  let have = readdirSync(DIR).filter((f) => f.startsWith('a-') && f.endsWith('.json')).length;
   for (const t of topics) {
-    if (made >= max) break;
+    if (made >= max || have >= limit) break;
     if (existsSync(join(DIR, `${t.id}.json`)) || skipped[t.id]) continue;
     if (Date.now() > stopAt) { writeFileSync(MORE, 'auto-fetch\n'); console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
     let en, es;
@@ -400,6 +403,7 @@ async function fetchLessons() {
     writeFileSync(join(DIR, 'raw', `${t.id}.json`), JSON.stringify(raw));
     writeFileSync(join(DIR, `${t.id}.json`), JSON.stringify(lesson, null, 1));
     made++;
+    have++;
     console.log(`✓ ${t.id}: ${lesson.scenes.length} escenas, ${lesson.scenes.filter((s) => s.ask).length} preguntas`);
   }
   writeFileSync(join(AUTO, 'skipped.json'), JSON.stringify(skipped, null, 1));
