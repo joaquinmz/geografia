@@ -5,11 +5,14 @@
 //   node scripts/history/lessons.mjs build     → public/history/lessons/<id>.json + index.json
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { getJson } from './lib/http.mjs';
 import { getMediaInfos, getPhotoInfos } from './lib/commons.mjs';
 import { checkLessonText } from './lib/lessons.mjs';
 
 const DIR = 'data/history/lessons';
+// Marca para la Action: un paso se paró por tiempo y hay que volver a lanzarla para seguir.
+const MORE = process.env.MORE_FILE ?? '/tmp/history-more';
 const OUT = 'public/history/lessons';
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const ids = (sub) => (existsSync(join(DIR, sub)) ? readdirSync(join(DIR, sub)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)) : []);
@@ -86,7 +89,7 @@ async function fetchMedia() {
   const stopAt = Date.now() + Number(process.env.MEDIA_MAX_SECONDS ?? 1500) * 1000;
   for (const id of ids('raw')) {
     if (only && id !== only) continue;
-    if (Date.now() > stopAt) { console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
+    if (Date.now() > stopAt) { writeFileSync(MORE, 'more\n'); console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
     if (!only && existsSync(join(DIR, 'media', `${id}.json`))) continue;
     const raw = readJson(join(DIR, 'raw', `${id}.json`));
     const found = new Map(); // archivo → { caption: {es?, en?}, from }
@@ -180,7 +183,7 @@ async function fetchMediaExtra() {
   const stopAt = Date.now() + Number(process.env.MEDIA_MAX_SECONDS ?? 1500) * 1000;
   for (const id of ids('')) {
     if (id === 'curriculum' || (only && id !== only)) continue;
-    if (Date.now() > stopAt) { console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
+    if (Date.now() > stopAt) { writeFileSync(MORE, 'more\n'); console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
     const path = join(DIR, 'media', `${id}.json`);
     if (!existsSync(path)) continue;
     const lesson = readJson(join(DIR, `${id}.json`));
@@ -245,7 +248,7 @@ async function fetchVideos() {
     if (id === 'curriculum' || (only && id !== only)) continue;
     const path = join(DIR, 'video', `${id}.json`);
     if (!only && existsSync(path)) continue;
-    if (Date.now() > stopAt) { console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
+    if (Date.now() > stopAt) { writeFileSync(MORE, 'more\n'); console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
     const lesson = readJson(join(DIR, `${id}.json`));
     const [y0, y1] = lesson.era.year ?? [-1e9, -1e9];
     const have = new Set();
@@ -442,9 +445,41 @@ function buildAll() {
     console.log(`✓ ${id}: ${scenes.length} escenas, ${extra.flat().length} fotos/vídeos extra`);
   }
   writeFileSync(join(OUT, 'index.json'), JSON.stringify({ ready, covers }));
+  writeAtlas(ready);
 }
 
-const cmd = process.argv[2];
+// ---------- Curso «Enciclopedia de la historia»: las clases automáticas (scripts/history/auto.mjs) ----------
+const fmtY = (y, lang) => (y < 0 ? `${-y} ${lang === 'es' ? 'a. C.' : 'BC'}` : String(y));
+const span = ([a, b], lang) => (a === b - 1 || a === b ? fmtY(a, lang) : `${fmtY(a, lang)}–${fmtY(b, lang)}`);
+/** Temario del curso, por unidades (las secciones de la lista de Wikipedia), en src para que entre en la app. */
+function writeAtlas(ready) {
+  const topicsPath = 'data/history/auto/topics.json';
+  const topics = existsSync(topicsPath) ? readJson(topicsPath) : [];
+  const unitEs = existsSync('data/history/auto/units-es.json') ? readJson('data/history/auto/units-es.json') : {};
+  const units = new Map();
+  for (const t of topics) {
+    if (!ready.includes(t.id)) continue;
+    const L = readJson(join(DIR, `${t.id}.json`));
+    if (!units.has(t.unit)) units.set(t.unit, []);
+    units.get(t.unit).push({ id: t.id, title: L.title, region: { es: span(L.era.year, 'es'), en: span(L.era.year, 'en') }, y: L.era.year[0], y1: L.era.year[1] });
+  }
+  const out = [...units.entries()].map(([name, list], i) => {
+    list.sort((a, b) => a.y - b.y);
+    const y0 = Math.min(...list.map((l) => l.y));
+    const y1 = Math.max(...list.map((l) => l.y1));
+    return {
+      id: `at${i + 1}`,
+      title: { es: unitEs[name] ?? name, en: name },
+      period: { es: span([y0, y1], 'es'), en: span([y0, y1], 'en') },
+      lessons: list.map(({ y, y1: _y1, ...l }) => l),
+    };
+  });
+  writeFileSync('src/components/history/lessons/atlas.json', JSON.stringify(out));
+  console.log(`Enciclopedia: ${out.reduce((n, u) => n + u.lessons.length, 0)} clases en ${out.length} unidades`);
+}
+
+// Solo como programa (al importarlo desde otro script no hace nada).
+const cmd = import.meta.url === pathToFileURL(process.argv[1] ?? '').href ? process.argv[2] : null;
 if (cmd === 'fetch') await fetchAll();
 else if (cmd === 'media') await fetchMedia();
 else if (cmd === 'media-extra') await fetchMediaExtra();

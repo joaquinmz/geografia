@@ -93,6 +93,7 @@ export const LessonsMenu: React.FC<Props> = ({
     regiones: <Compass size={16} aria-hidden="true" />,
     mundo: <Globe2 size={16} aria-hidden="true" />,
     ciencia: <Atom size={16} aria-hidden="true" />,
+    atlas: <BookOpen size={16} aria-hidden="true" />,
   };
 
   const q = search.trim().toLowerCase();
