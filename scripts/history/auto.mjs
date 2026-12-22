@@ -269,6 +269,7 @@ async function fetchTopics() {
     try {
       const d = await api('en', { action: 'query', list: 'allpages', apnamespace: '4', apprefix: prefix, aplimit: '100', apfilterredir: 'nonredirects' });
       found = (d.query?.allpages ?? []).map((x) => x.title);
+      if (!found.length) console.log('  respuesta:', JSON.stringify(d).slice(0, 400));
     } catch (e) { console.log(`No se pudo listar ${prefix}: ${e.message}`); }
     console.log(`${prefix}: ${found.length} páginas`);
     const queue = found;
