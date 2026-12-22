@@ -35,6 +35,7 @@ const ABBR = /(?:\b(?:[A-Za-zÁÉÍÓÚáéíóú]{1,2}|St|Sta|Sto|Mr|Mrs|Dr|Jr|
 export function clean(t) {
   return t
     .replace(/[\u200b\u200e\u200f]/g, '')
+    .replace(/(\p{Ll})\.(\p{Lu})/gu, '$1. $2')
     .replace(/\(\s*[;,:]?\s*\)/g, '')
     .replace(/\(\s*[;,]\s*/g, '(')
     .replace(/\s+([,.;:])/g, '$1')
@@ -172,6 +173,8 @@ export function buildLesson(topic, raw) {
       if (i === 0 && j === 0) sc += 5; // las dos entradas van juntas
       if (sc > bestSc) { bestSc = sc; best = j; }
     });
+    // Si ya se usaron todos los trozos ingleses, se repite el más parecido.
+    if (best < 0) best = Math.min(i, ce.length - 1);
     used.add(best);
     return ce[best];
   });
@@ -398,7 +401,8 @@ async function fetchLessons() {
     if (es) articles[`es:${t.es}`] = es;
     const files = [...new Set([en?.image, es?.image, t.wd?.image].filter(Boolean))];
     const raw = { id: t.id, fetched: new Date().toISOString(), missing: [], articles, photos: files.length ? await getPhotoInfos(files) : {} };
-    const lesson = buildLesson(t, raw);
+    let lesson = null;
+    try { lesson = buildLesson(t, raw); } catch (e) { console.log(`${t.id}: ${e.message}`); }
     if (!lesson) { skipped[t.id] = 'poco texto o sin fechas'; console.log(`· ${t.id}: no da para una clase`); continue; }
     writeFileSync(join(DIR, 'raw', `${t.id}.json`), JSON.stringify(raw));
     writeFileSync(join(DIR, `${t.id}.json`), JSON.stringify(lesson, null, 1));
