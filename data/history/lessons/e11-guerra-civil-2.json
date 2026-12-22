@@ -1,0 +1,194 @@
+{
+  "id": "e11-guerra-civil-2",
+  "title": {
+    "es": "Guerra Civil II: Guernica, el frente norte y Teruel",
+    "en": "Civil War II: Guernica, the northern front and Teruel"
+  },
+  "era": {
+    "year": [1937, 1938]
+  },
+  "style": "night",
+  "books": [
+    { "title": "La Guerra Civil española", "author": "Antony Beevor", "year": 2005 },
+    { "title": "El holocausto español", "author": "Paul Preston", "year": 2011 }
+  ],
+  "aliases": {
+    "España": "Spain",
+    "País": "Basque",
+    "Vasco": "Country",
+    "Vizcaya": "Biscay",
+    "Bilbao": "Bilbao",
+    "Santander": "Santander",
+    "Cantabria": "Cantabria",
+    "Asturias": "Asturias",
+    "Guernica": "Guernica",
+    "Legión": "Condor",
+    "Cóndor": "Legion",
+    "Alemania": "Germany",
+    "Italia": "Italian",
+    "Franco": "Franco",
+    "Hitler": "Hitler",
+    "Picasso": "Picasso",
+    "Pablo": "Pablo",
+    "París": "Paris",
+    "Museo": "Museo",
+    "Reina": "Reina",
+    "Sofía": "Sofía",
+    "Madrid": "Madrid",
+    "Belchite": "Belchite",
+    "Zaragoza": "Zaragoza",
+    "Teruel": "Teruel",
+    "Aragón": "Aragon",
+    "Valencia": "Valencia",
+    "Mediterráneo": "Mediterranean",
+    "República": "Republic",
+    "Segunda": "Second",
+    "Guerra": "War",
+    "Mundial": "World"
+  },
+  "sources": [
+    "es:Bombardeo de Guernica",
+    "es:Guernica (cuadro)",
+    "es:Legión Cóndor",
+    "es:Batalla de Belchite",
+    "es:Batalla de Teruel",
+    "es:Ofensiva del Norte",
+    "en:Bombing of Guernica",
+    "en:Guernica (Picasso)",
+    "en:Condor Legion",
+    "en:War in the North",
+    "en:Battle of Belchite",
+    "en:Battle of Teruel",
+    "en:Guernica",
+    "en:Bilbao",
+    "en:Teruel",
+    "en:Valencia"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "La ofensiva del Norte", "en": "The War in the North" },
+      "year": 1937,
+      "card": { "es": "Marzo–octubre de 1937", "en": "March to October 1937" },
+      "camera": { "center": [-3.8, 43.2], "zoom": 6.2, "duration": 4200 },
+      "arrows": [
+        { "path": [[-2.0, 42.9], [-2.92, 43.26], [-3.8, 43.45], [-5.84, 43.36]], "color": "#ef4444", "icon": "⚔️", "ms": 3800 }
+      ],
+      "markers": [
+        { "label": { "es": "Bilbao", "en": "Bilbao" }, "place": "en:Bilbao", "kind": "battle" },
+        { "label": { "es": "Guernica", "en": "Guernica" }, "place": "en:Guernica", "kind": "star" }
+      ],
+      "text": {
+        "es": "Tras frenarse ante Madrid, Franco lanzó la ofensiva del Norte entre el 31 de marzo y el 21 de octubre de 1937. El objetivo era conquistar la franja industrial y minera cantábrica: País Vasco, Cantabria y Asturias, aisladas del resto de la zona republicana.",
+        "en": "Blocked before Madrid, Franco pivoted north from 31 March to 21 October 1937, aiming to seize the isolated industrial and mining belt of the Basque Country, Santander and Asturias."
+      },
+      "photo": "Frente_del_Norte_-_Spanish_Civil_War_(March-Sept_1937).svg"
+    },
+    {
+      "title": { "es": "26 de abril de 1937: el bombardeo de Guernica", "en": "26 April 1937: the bombing of Guernica" },
+      "year": 1937,
+      "card": { "es": "26 de abril de 1937", "en": "26 April 1937" },
+      "camera": { "center": [-2.6667, 43.3167], "zoom": 7.6, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Guernica (Gernika)", "en": "Guernica (Gernika)" }, "place": "es:Bombardeo de Guernica", "kind": "battle" }
+      ],
+      "text": {
+        "es": "La tarde del lunes 26 de abril de 1937, la Legión Cóndor alemana y la aviación italiana bombardearon durante más de tres horas a la población civil de Guernica. El ataque aéreo sobre una ciudad indefensa conmocionó al mundo entero.",
+        "en": "On 26 April 1937, Nazi Germany's Condor Legion and Fascist Italy's air force bombed the Basque town of Guernica for hours, devastating its civilian population and shocking international public opinion."
+      },
+      "photo": "Bundesarchiv_Bild_183-H25224,_Guernica,_Ruinen.jpg"
+    },
+    {
+      "title": { "es": "La Legión Cóndor y el ensayo de Europa", "en": "The Condor Legion: rehearsal for world war" },
+      "year": 1937,
+      "card": { "es": "Guerra aérea moderna", "en": "Modern aerial warfare" },
+      "camera": { "center": [-3.0, 43.0], "zoom": 6.0, "duration": 4000 },
+      "text": {
+        "es": "Enviada por Alemania para apoyar a Franco, la Legión Cóndor ensayó en los cielos de España tácticas de bombardeo aéreo y cooperación con fuerzas de tierra que poco después arrasarían Europa durante la Segunda Guerra Mundial.",
+        "en": "Sent by Nazi Germany to aid Franco, the Condor Legion tested strategic bombing methods and close air support over Spain that would soon be unleashed across Europe in the Second World War."
+      },
+      "photo": "Bundesarchiv_Bild_183-C0214-0007-013,_Spanien,_Flugzeug_der_Legion_Condor.jpg"
+    },
+    {
+      "title": { "es": "El Guernica de Pablo Picasso", "en": "Pablo Picasso's Guernica" },
+      "year": 1937,
+      "card": { "es": "París · 1937", "en": "Paris · 1937" },
+      "camera": { "center": [2.35, 48.85], "zoom": 5.2, "duration": 4200 },
+      "text": {
+        "es": "Horrorizado por las noticias del bombardeo, Pablo Picasso pintó en París entre mayo y junio de 1937 su célebre lienzo Guernica en blanco, negro y gris. Hoy expuesto en el Museo Reina Sofía de Madrid, es el mayor símbolo universal contra la guerra.",
+        "en": "Appalled by the bombing, Spanish painter Pablo Picasso created his monumental grey, black and white canvas Guernica in 1937. Exhibited today in Madrid's Museo Reina Sofía, it stands as history's most iconic anti-war painting."
+      },
+      "ask": {
+        "q": { "es": "¿En qué fecha ocurrió el bombardeo aéreo de Guernica que inspiró el célebre cuadro de Picasso?", "en": "On what date did the aerial bombing of Guernica take place, inspiring Picasso's famous painting?" },
+        "options": [
+          { "es": "26 de abril de 1937", "en": "26 April 1937" },
+          { "es": "18 de julio de 1936", "en": "15 December 1937" },
+          { "es": "22 de febrero de 1938", "en": "22 February 1938" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El 26 de abril de 1937, ejecutado por la Legión Cóndor alemana y la aviación italiana.",
+          "en": "On 26 April 1937, carried out by the German Condor Legion and Italian aircraft."
+        }
+      },
+      "photo": "Mural_réplica_del_Guernica_en_Santiago_de_Chile_(Costado_Liceo_7_de_Ñuñoa)2.jpg"
+    },
+    {
+      "title": { "es": "Belchite: maniobras de distracción en Aragón", "en": "Belchite: diversion in Aragon" },
+      "year": 1937,
+      "card": { "es": "Agosto–septiembre de 1937", "en": "August to September 1937" },
+      "clear": true,
+      "camera": { "center": [-0.75, 41.3], "zoom": 7.0, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Belchite", "en": "Belchite" }, "place": "es:Batalla de Belchite", "kind": "battle" }
+      ],
+      "text": {
+        "es": "Para aliviar la presión sobre el norte, el Ejército Popular atacó Aragón y libró la durísima batalla de Belchite entre el 24 de agosto y el 6 de septiembre de 1937. Pese al esfuerzo, el frente norte cayó entero en octubre, inclinando la balanza industrial a favor de Franco.",
+        "en": "To relieve pressure on the north, Republican forces attacked in Aragon at Belchite in August and September 1937. Yet the entire northern front fell by October, shifting Spain's heavy industry into Nationalist hands."
+      },
+      "photo": "Al_pie_del_cañon.jpg"
+    },
+    {
+      "title": { "es": "Teruel: la batalla del invierno helado", "en": "Teruel: battle in a brutal winter" },
+      "year": 1938,
+      "card": { "es": "Diciembre de 1937 – febrero de 1938", "en": "December 1937 to February 1938" },
+      "camera": { "center": [-0.8, 40.1], "zoom": 6.8, "duration": 4200 },
+      "arrows": [
+        { "path": [[-1.1, 40.35], [-0.37, 39.47]], "color": "#ef4444", "icon": "⚔️", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Teruel", "en": "Teruel" }, "place": "en:Teruel", "kind": "battle" },
+        { "label": { "es": "Valencia", "en": "Valencia" }, "place": "en:Valencia", "kind": "city" }
+      ],
+      "text": {
+        "es": "Entre el 15 de diciembre de 1937 y el 22 de febrero de 1938, bajo el invierno más gélido en 20 años, Teruel cambió de manos tras combates feroces. La contraofensiva de Franco recuperó la ciudad y abrió paso hacia el Mediterráneo, partiendo en dos el territorio republicano.",
+        "en": "Between December 1937 and February 1938, during the harshest Spanish winter in 20 years, Teruel was captured by the Republic and then retaken in a devastating Nationalist counteroffensive that opened the road toward the Mediterranean."
+      },
+      "ask": {
+        "q": { "es": "¿Qué ciudad aragonesa fue escenario de una sangrienta batalla bajo temperaturas extremas entre diciembre de 1937 y febrero de 1938?", "en": "Which city in Aragon saw one of the war's bloodiest battles during the harshest winter in 20 years (1937–1938)?" },
+        "options": [
+          { "es": "Teruel", "en": "Teruel" },
+          { "es": "Bilbao", "en": "Bilbao" },
+          { "es": "Valencia", "en": "Valencia" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Teruel, donde ambos ejércitos sufrieron pérdidas enormes antes de la ofensiva nacional hacia el mar.",
+          "en": "Teruel, where bitter winter fighting drained Republican reserves before Franco drove toward the Mediterranean."
+        }
+      },
+      "photo": "T26batallateruel.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "En 1937 la ofensiva del Norte entregó a Franco la industria y la minería del País Vasco, Cantabria y Asturias.",
+      "El bombardeo de Guernica (26 de abril de 1937) por la Legión Cóndor inspiró el universal cuadro de Pablo Picasso.",
+      "Las batallas de desgaste de Belchite y Teruel (1937–1938) agotaron a la República y abrieron a Franco el camino hacia el Mediterráneo."
+    ],
+    "en": [
+      "The 1937 northern campaign handed Franco the industrial belt of the Basque Country, Santander and Asturias.",
+      "The 26 April 1937 bombing of Guernica by the Condor Legion inspired Pablo Picasso's enduring anti-war masterpiece.",
+      "Costly battles at Belchite and Teruel (1937–1938) exhausted Republican forces and opened the Nationalist drive to the sea."
+    ]
+  }
+}

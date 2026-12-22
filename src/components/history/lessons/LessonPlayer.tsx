@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import maplibregl from 'maplibre-gl';
 import {
   ArrowRight,
+  BookOpen,
   Check,
   ChevronLeft,
   ChevronRight,
@@ -218,6 +219,7 @@ interface Props {
 const COURSE_MASCOT: Record<string, MascotSpecies> = {
   mundo: 'guacamayo',
   espana: 'guacamayo',
+  regiones: 'camaleon',
   ciencia: 'pinguino',
   guerras: 'rinoceronte',
 };
@@ -1404,6 +1406,23 @@ export const LessonPlayer: React.FC<Props> = ({
                       <li key={i} className="flex gap-2">
                         <span className="font-bold text-amber-400">•</span>
                         <span>{k}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {lesson.books && lesson.books.length > 0 && (
+                <div className="mt-3 rounded-2xl border border-amber-400/20 bg-amber-500/5 p-3">
+                  <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-300">
+                    <BookOpen size={13} aria-hidden="true" />
+                    {lang === 'es' ? 'Libros de referencia' : 'Reference books'}
+                  </p>
+                  <ul className="mt-1.5 space-y-1 text-xs text-slate-200">
+                    {lesson.books.map((b, i) => (
+                      <li key={i}>
+                        <span className="font-serif font-semibold text-white">{b.title}</span> — {b.author}
+                        {b.year ? ` (${b.year})` : ''}
                       </li>
                     ))}
                   </ul>

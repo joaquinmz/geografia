@@ -57,6 +57,12 @@ export interface LessonMedia {
   caption?: { es?: string; en?: string };
 }
 
+export interface LessonBook {
+  title: string;
+  author: string;
+  year?: number;
+}
+
 export interface Lesson {
   id: string;
   title: Text;
@@ -65,5 +71,6 @@ export interface Lesson {
   style?: 'slate' | 'parchment' | 'night';
   scenes: LessonScene[];
   sources: { lang: string; title: string; url: string; rev: number | null }[];
+  books?: LessonBook[];
   summary?: { es: string[]; en: string[] };
 }

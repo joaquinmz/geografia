@@ -1,8 +1,10 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   Atom,
+  BookOpen,
   CheckCircle2,
   ChevronDown,
+  Compass,
   Flame,
   Globe2,
   Landmark,
@@ -86,10 +88,11 @@ export const LessonsMenu: React.FC<Props> = ({
   };
 
   const ICONS: Record<string, React.ReactNode> = {
-    mundo: <Globe2 size={16} aria-hidden="true" />,
     espana: <Landmark size={16} aria-hidden="true" />,
-    ciencia: <Atom size={16} aria-hidden="true" />,
     guerras: <Swords size={16} aria-hidden="true" />,
+    regiones: <Compass size={16} aria-hidden="true" />,
+    mundo: <Globe2 size={16} aria-hidden="true" />,
+    ciencia: <Atom size={16} aria-hidden="true" />,
   };
 
   const q = search.trim().toLowerCase();
@@ -190,7 +193,7 @@ export const LessonsMenu: React.FC<Props> = ({
           />
         </div>
 
-        {/* Selector de los 4 cursos */}
+        {/* Selector de cursos */}
         <div className="mt-4 flex gap-2 overflow-x-auto pb-1" role="tablist">
           {COURSES.map((c) => {
             const cLessons = c.units.flatMap((u) => u.lessons);
@@ -221,6 +224,29 @@ export const LessonsMenu: React.FC<Props> = ({
             );
           })}
         </div>
+
+        {/* Libros de referencia del curso */}
+        {course.books && course.books.length > 0 && (
+          <details className="mt-3 rounded-2xl border border-white/10 bg-surface-raised/70 px-3.5 py-2.5 text-xs text-slate-300">
+            <summary className="flex cursor-pointer list-none items-center gap-2 font-semibold text-amber-200">
+              <BookOpen size={14} className="shrink-0 text-amber-400" aria-hidden="true" />
+              <span>
+                {lang === 'es'
+                  ? `Libros de referencia de este curso (${course.books.length})`
+                  : `Reference books for this course (${course.books.length})`}
+              </span>
+              <ChevronDown size={14} className="ml-auto text-slate-400" aria-hidden="true" />
+            </summary>
+            <ul className="mt-2.5 grid gap-1.5 border-t border-white/10 pt-2.5 sm:grid-cols-2">
+              {course.books.map((b, i) => (
+                <li key={i} className="rounded-lg bg-surface-base/70 px-2.5 py-1.5">
+                  <p className="font-serif text-xs font-semibold text-white">{b.title}</p>
+                  <p className="text-xs text-slate-400">{b.author}</p>
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
 
         {/* Carrusel de portadas grandes */}
         {!q && filter === 'all' && featured.length > 0 && (

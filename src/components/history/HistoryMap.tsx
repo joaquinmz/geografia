@@ -4,6 +4,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import {
   Atom,
   BookOpen,
+  Compass,
   Flame,
   Gamepad2,
   Globe2,
@@ -82,10 +83,11 @@ const inTime = (p: HistoryPoint, year: number | null) =>
   year == null || (p.y0 != null && p.y0 <= year && (LASTING.includes(p.c) || p.y0 >= year - eventWindow(year)));
 
 const COURSE_ICONS: Record<string, React.ReactNode> = {
-  mundo: <Globe2 size={16} aria-hidden="true" />,
   espana: <Landmark size={16} aria-hidden="true" />,
-  ciencia: <Atom size={16} aria-hidden="true" />,
   guerras: <Swords size={16} aria-hidden="true" />,
+  regiones: <Compass size={16} aria-hidden="true" />,
+  mundo: <Globe2 size={16} aria-hidden="true" />,
+  ciencia: <Atom size={16} aria-hidden="true" />,
 };
 
 /** Mapa de la sección Historia: hub protagonista de Clases sobre el globo 3D vivo con miles de lugares. */

@@ -1,0 +1,184 @@
+{
+  "id": "e12-guerra-civil-3",
+  "title": {
+    "es": "Guerra Civil III: el Ebro, el exilio y 1939",
+    "en": "Civil War III: the Ebro, exile and 1939"
+  },
+  "era": {
+    "year": [1938, 1940]
+  },
+  "style": "night",
+  "books": [
+    { "title": "La Guerra Civil española", "author": "Hugh Thomas", "year": 1961 },
+    { "title": "La Guerra Civil española", "author": "Antony Beevor", "year": 2005 },
+    { "title": "El holocausto español", "author": "Paul Preston", "year": 2011 }
+  ],
+  "aliases": {
+    "España": "Spain",
+    "Ebro": "Ebro",
+    "Tarragona": "Tarragona",
+    "Cataluña": "Catalonia",
+    "Barcelona": "Barcelona",
+    "Pirineos": "Pyrenees",
+    "Francia": "France",
+    "Madrid": "Madrid",
+    "Alicante": "Alicante",
+    "México": "Mexico",
+    "Franco": "Franco",
+    "Negrín": "Negrín",
+    "Juan": "Juan",
+    "Casado": "Casado",
+    "Besteiro": "Besteiro",
+    "República": "Republic",
+    "Segunda": "Second"
+  },
+  "sources": [
+    "es:Batalla del Ebro",
+    "es:Ofensiva de Cataluña",
+    "es:Exilio republicano español",
+    "en:Battle of the Ebro",
+    "en:Catalonia Offensive",
+    "en:Spanish Republican exile",
+    "en:Final offensive of the Spanish Civil War",
+    "en:Ebro",
+    "en:Barcelona",
+    "en:Madrid",
+    "en:Alicante",
+    "en:Mexico City"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "El cruce nocturno del Ebro", "en": "Crossing the Ebro" },
+      "year": 1938,
+      "card": { "es": "Julio–noviembre de 1938", "en": "July to November 1938" },
+      "camera": { "center": [0.475, 41.1639], "zoom": 7.6, "duration": 4200 },
+      "arrows": [
+        { "path": [[0.86, 41.15], [0.475, 41.1639]], "color": "#38bdf8", "icon": "⚔️", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Batalla del Ebro", "en": "Battle of the Ebro" }, "place": "es:Batalla del Ebro", "kind": "battle" }
+      ],
+      "text": {
+        "es": "Entre julio y noviembre de 1938 se libró la batalla del Ebro, la más larga y sangrienta de toda la guerra y la de mayor despliegue de combatientes en suelo español. El Ejército Republicano cruzó el río por sorpresa para volver a unir su territorio dividido.",
+        "en": "Between July and November 1938, the Battle of the Ebro became the longest and largest battle of the Spanish Civil War. Republican forces crossed the river by surprise in a desperate bid to reconnect their split territory."
+      },
+      "photo": "Forces_of_the_Spanish_Government_Crossing_the_Ebro_-_Google_Art_Project.jpg"
+    },
+    {
+      "title": { "es": "Cuatro meses de desgaste decisivo", "en": "Four months of decisive attrition" },
+      "year": 1938,
+      "card": { "es": "Noviembre de 1938", "en": "November 1938" },
+      "camera": { "center": [0.6, 41.2], "zoom": 6.4, "duration": 4000 },
+      "text": {
+        "es": "Durante casi cuatro meses de combates durísimos en las sierras de Tarragona, la superioridad en artillería y aviación de Franco doblegó el empeño republicano. Al retirarse de nuevo tras el Ebro en noviembre de 1938, la República perdió sus mejores unidades.",
+        "en": "Over nearly four grueling months along the Ebro valley, overwhelming Nationalist artillery and air superiority wore down the Republican army. When Republican troops withdrew back across the river in November 1938, their best reserves were spent."
+      },
+      "photo": "GCE-Frente_en_nov_1938.svg"
+    },
+    {
+      "title": { "es": "La caída de Cataluña y Barcelona", "en": "The fall of Catalonia and Barcelona" },
+      "year": 1939,
+      "card": { "es": "Diciembre de 1938 – febrero de 1939", "en": "December 1938 to February 1939" },
+      "clear": true,
+      "camera": { "center": [1.8, 41.6], "zoom": 6.6, "duration": 4200 },
+      "arrows": [
+        { "path": [[0.47, 41.16], [1.4, 41.3], [2.18, 41.38], [2.9, 42.45]], "color": "#ef4444", "icon": "⚔️", "ms": 3800 }
+      ],
+      "markers": [
+        { "label": { "es": "Barcelona", "en": "Barcelona" }, "place": "en:Barcelona", "kind": "star" }
+      ],
+      "text": {
+        "es": "El 23 de diciembre de 1938 comenzó la ofensiva sobre Cataluña. Sin apenas medios defensivos, Barcelona —capital de la República desde octubre de 1937— cayó en enero de 1939 y en febrero todo el territorio catalán pasó a manos de Franco.",
+        "en": "On 23 December 1938, the Nationalist Catalonia Offensive swept rapidly eastward. Barcelona —the Republic's capital since October 1937— fell in January 1939, and by February all of Catalonia was lost."
+      },
+      "ask": {
+        "q": { "es": "¿Qué batalla de 1938 fue la más larga y de mayor número de combatientes de toda la Guerra Civil española?", "en": "Which 1938 battle was the longest and largest of the entire Spanish Civil War?" },
+        "options": [
+          { "es": "La batalla del Ebro", "en": "The Battle of the Ebro" },
+          { "es": "La caída de Alicante", "en": "The fall of Alicante" },
+          { "es": "El cruce de Madrid", "en": "The march on Madrid" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "La batalla del Ebro (julio-noviembre de 1938), cuyo desenlace abrió la puerta a la conquista de Cataluña.",
+          "en": "The Battle of the Ebro (July to November 1938), whose outcome left Catalonia exposed to rapid conquest."
+        }
+      },
+      "photo": "GCE_frente_en_feb_1939.svg"
+    },
+    {
+      "title": { "es": "La Retirada: medio millón cruza los Pirineos", "en": "The exodus across the Pyrenees" },
+      "year": 1939,
+      "card": { "es": "Invierno de 1939", "en": "Winter 1939" },
+      "camera": { "center": [2.8, 42.6], "zoom": 6.4, "duration": 4200 },
+      "arrows": [
+        { "path": [[2.18, 41.38], [2.85, 42.45], [3.0, 42.8]], "color": "#f59e0b", "ms": 3400 }
+      ],
+      "text": {
+        "es": "En pleno invierno de 1939, cientos de miles de soldados y familias civiles emprendieron el éxodo a pie hacia Francia cruzando los Pirineos bajo la nieve y los bombardeos. Muchos fueron internados en campos improvisados en las playas del sur francés.",
+        "en": "In the freezing winter of 1939, hundreds of thousands of Republican soldiers and civilians trekked across the Pyrenees into France, where many were held in makeshift camps along the southern coast."
+      },
+      "photo": "El_exilio_espa_ol_en_el_Centro_Cultural_Palacio_de_la_Moneda,_en_Santiago.jpg"
+    },
+    {
+      "title": { "es": "1 de abril de 1939: el final de la guerra", "en": "1 April 1939: the war ends" },
+      "year": 1939,
+      "card": { "es": "1 de abril de 1939", "en": "1 April 1939" },
+      "clear": true,
+      "camera": { "center": [-2.0, 39.4], "zoom": 5.8, "duration": 4200 },
+      "zones": [
+        { "ids": ["724"], "color": "#ef4444", "label": { "es": "Fin de la guerra (1 de abril de 1939)", "en": "End of the war (1 April 1939)" } }
+      ],
+      "markers": [
+        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "star" },
+        { "label": { "es": "Alicante", "en": "Alicante" }, "place": "en:Alicante", "kind": "city" }
+      ],
+      "text": {
+        "es": "Tras el golpe interno de marzo de 1939 en Madrid contra el presidente del gobierno Juan Negrín, la ofensiva final (26 de marzo al 1 de abril) ocupó Madrid y el puerto de Alicante. El 1 de abril de 1939 Franco anunció el final de la guerra.",
+        "en": "After an internal coup in Madrid in March 1939 against Prime Minister Juan Negrín, the final offensive (26 March to 1 April) took Madrid and the port of Alicante. On 1 April 1939 Franco declared the war over."
+      },
+      "photo": "Alicante,_Spain.jpg"
+    },
+    {
+      "title": { "es": "El exilio republicano en el mundo", "en": "The Spanish Republican exile" },
+      "year": 1940,
+      "camera": { "center": [-45, 28], "zoom": 2.4, "duration": 4400 },
+      "arrows": [
+        { "path": [[2.5, 43.0], [-40, 30], [-99.13, 19.43]], "color": "#fbbf24", "icon": "⛵", "ms": 4000 }
+      ],
+      "markers": [
+        { "label": { "es": "Ciudad de México", "en": "Mexico City" }, "place": "en:Mexico City", "kind": "star" }
+      ],
+      "text": {
+        "es": "La derrota dejó una España devastada y abrió un vasto exilio republicano hacia Francia, México y otros países de América. Científicos, escritores, artistas y familias enteras enriquecieron la cultura de sus países de acogida durante décadas.",
+        "en": "Defeat left Spain devastated and launched a lasting Republican diaspora to France, Mexico and across the Americas. Scientists, writers, artists and families enriched their host nations for decades."
+      },
+      "ask": {
+        "q": { "es": "¿En qué fecha terminó oficialmente la Guerra Civil española?", "en": "On what date did the Spanish Civil War officially end?" },
+        "options": [
+          { "es": "1 de abril de 1939", "en": "1 April 1939" },
+          { "es": "23 de diciembre de 1938", "en": "23 December 1938" },
+          { "es": "14 de abril de 1931", "en": "5 March 1939" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El 1 de abril de 1939, tras la caída de Madrid y Alicante, iniciándose casi cuatro décadas de dictadura.",
+          "en": "On 1 April 1939, after the fall of Madrid and Alicante, beginning nearly four decades of dictatorship."
+        }
+      },
+      "photo": "Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La batalla del Ebro (julio-noviembre de 1938) fue la mayor y más larga de la Guerra Civil y agotó las reservas republicanas.",
+      "La ofensiva de Cataluña (1938–1939) provocó la caída de Barcelona y un inmenso éxodo a través de los Pirineos hacia Francia.",
+      "La guerra concluyó el 1 de abril de 1939, dando paso a la dictadura y al gran exilio republicano hacia Europa y América."
+    ],
+    "en": [
+      "The Battle of the Ebro (July to November 1938) was the war's largest battle and exhausted Republican reserves.",
+      "The Catalonia Offensive (1938–1939) captured Barcelona and triggered a mass exodus across the Pyrenees into France.",
+      "The war ended on 1 April 1939, opening decades of dictatorship and a wide Spanish Republican diaspora."
+    ]
+  }
+}

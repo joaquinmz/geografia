@@ -1,0 +1,193 @@
+{
+  "id": "e08-siglo-xix-98",
+  "title": {
+    "es": "El convulso siglo XIX y la crisis del 98",
+    "en": "The turbulent 19th century and 1898"
+  },
+  "era": {
+    "year": [1833, 1902]
+  },
+  "style": "night",
+  "books": [
+    { "title": "España 1808–2008", "author": "Raymond Carr", "year": 1966 },
+    { "title": "Historia de España", "author": "Joseph Pérez", "year": 1999 }
+  ],
+  "aliases": {
+    "España": "Spain",
+    "Carlos": "Carlos",
+    "Bilbao": "Bilbao",
+    "Madrid": "Madrid",
+    "Valencia": "Valencia",
+    "Amadeo": "Amadeo",
+    "Primera": "First",
+    "República": "Republic",
+    "Martínez": "Martínez",
+    "Campos": "Campos",
+    "Restauración": "Restoration",
+    "Cánovas": "Cánovas",
+    "Castillo": "Castillo",
+    "Cuba": "Cuba",
+    "Habana": "Havana",
+    "Santiago": "Santiago",
+    "Filipinas": "Philippines",
+    "Manila": "Manila",
+    "Puerto": "Puerto",
+    "Rico": "Rico",
+    "Guam": "Guam",
+    "Estados": "United",
+    "Unidos": "States",
+    "Maine": "Maine",
+    "Generación": "Generation"
+  },
+  "sources": [
+    "es:Guerras carlistas",
+    "es:Primera República española",
+    "es:Restauración borbónica en España",
+    "es:Guerra hispano-estadounidense",
+    "es:Generación del 98",
+    "es:Antonio Cánovas del Castillo",
+    "en:Carlist Wars",
+    "en:First Spanish Republic",
+    "en:Restoration (Spain)",
+    "en:Spanish–American War",
+    "en:Generation of '98",
+    "en:Battle of Santiago de Cuba",
+    "en:Havana",
+    "en:Manila",
+    "en:Madrid",
+    "en:Bilbao"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Las guerras carlistas", "en": "The Carlist Wars" },
+      "year": 1833,
+      "card": { "es": "1833–1876", "en": "1833–1876" },
+      "camera": { "center": [-2.9, 42.5], "zoom": 5.8, "duration": 4200 },
+      "zones": [
+        { "ids": ["724"], "color": "#ef4444", "label": { "es": "España dividida en el siglo XIX", "en": "19th-century divided Spain" } }
+      ],
+      "markers": [
+        { "label": { "es": "Bilbao", "en": "Bilbao" }, "place": "en:Bilbao", "kind": "battle" },
+        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "city" }
+      ],
+      "text": {
+        "es": "El siglo XIX español estuvo marcado por el choque entre absolutismo y liberalismo. Entre 1833 y 1876 estallaron las guerras carlistas, contiendas civiles por la sucesión al trono y el modelo de Estado, con fuertes focos en el norte como Bilbao.",
+        "en": "Nineteenth-century Spain was torn between liberalism and traditionalism. Between 1833 and 1876, the Carlist Wars pitted rival claimants to the throne and competing political visions in recurring civil wars across northern Spain."
+      },
+      "photo": "Cuadro_-Calderote-_Primera_Guerra_Carlistas_by_Ferrer_Dalmau.jpg"
+    },
+    {
+      "title": { "es": "La breve Primera República", "en": "The brief First Republic" },
+      "year": 1873,
+      "card": { "es": "1873–1874", "en": "1873–1874" },
+      "camera": { "center": [-3.7033, 40.4169], "zoom": 6.0, "duration": 4000 },
+      "text": {
+        "es": "Tras la abdicación del rey Amadeo el 10 de febrero de 1873, las Cortes proclamaron al día siguiente la Primera República española. Asediada por guerras simultáneas y una gran inestabilidad, concluyó el 29 de diciembre de 1874 tras el pronunciamiento de Martínez Campos.",
+        "en": "After King Amadeo abdicated on 10 February 1873, parliament proclaimed the First Spanish Republic the next day. Beset by simultaneous conflicts and deep instability, it ended on 29 December 1874 after General Martínez Campos's pronunciamento."
+      },
+      "photo": "Flag_of_Spain_(1873–1874).svg"
+    },
+    {
+      "title": { "es": "La Restauración de Cánovas", "en": "The Bourbon Restoration" },
+      "year": 1875,
+      "card": { "es": "1874–1931", "en": "1874–1931" },
+      "camera": { "center": [-3.5, 40.2], "zoom": 5.4, "duration": 4200 },
+      "zones": [
+        { "ids": ["724"], "color": "#f59e0b", "label": { "es": "Restauración borbónica", "en": "Bourbon Restoration" } }
+      ],
+      "text": {
+        "es": "Con la Restauración borbónica (1874–1931), el político e historiador Antonio Cánovas del Castillo diseñó un sistema parlamentario basado en la alternancia pacífica de dos partidos para poner fin a décadas de pronunciamientos militares.",
+        "en": "During the Bourbon Restoration (1874–1931), statesman Antonio Cánovas del Castillo forged a constitutional monarchy built on peaceful alternation between two main parties, seeking to stabilize Spain after decades of upheaval."
+      },
+      "ask": {
+        "q": { "es": "¿En qué año se proclamó la Primera República española?", "en": "In which year was the First Spanish Republic proclaimed?" },
+        "options": [
+          { "es": "1873", "en": "1873" },
+          { "es": "1833", "en": "1833" },
+          { "es": "1898", "en": "1898" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El 11 de febrero de 1873, tras la abdicación de Amadeo I, manteniéndose hasta diciembre de 1874.",
+          "en": "On 11 February 1873, the day after King Amadeo abdicated, lasting until December 1874."
+        }
+      },
+      "photo": "Antonio_Canovas_del_Castillo_(1828-1897).jpg"
+    },
+    {
+      "title": { "es": "1898: guerra en Cuba y el Caribe", "en": "1898: war in Cuba and the Caribbean" },
+      "year": 1898,
+      "card": { "es": "Abril–agosto de 1898", "en": "April–August 1898" },
+      "clear": true,
+      "camera": { "center": [-78, 21], "zoom": 5.0, "duration": 4400 },
+      "zones": [
+        { "ids": ["192"], "color": "#ef4444", "label": { "es": "Guerra en Cuba (1898)", "en": "War in Cuba (1898)" } }
+      ],
+      "arrows": [
+        { "path": [[-75, 36], [-80, 26], [-75.87, 19.96]], "color": "#38bdf8", "icon": "⛵", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "La Habana", "en": "Havana" }, "place": "en:Havana", "kind": "city" },
+        { "label": { "es": "Santiago de Cuba", "en": "Santiago de Cuba" }, "place": "en:Battle of Santiago de Cuba", "kind": "battle" }
+      ],
+      "text": {
+        "es": "En 1898 estalló la guerra hispano-estadounidense tras el hundimiento del acorazado Maine en La Habana. Entre abril y agosto, la superioridad naval de Estados Unidos decidió el conflicto en escenarios clave como Santiago de Cuba.",
+        "en": "In 1898, following the sinking of the USS Maine in Havana Harbor, the Spanish–American War erupted from April to August. Overwhelming United States naval strength proved decisive at Santiago de Cuba."
+      },
+      "photo": "Combate_en_Santiago_de_Cuba,_1898.jpg"
+    },
+    {
+      "title": { "es": "El fin del imperio de ultramar", "en": "The end of the overseas empire" },
+      "year": 1898,
+      "card": { "es": "Cuba, Puerto Rico y Filipinas", "en": "Cuba, Puerto Rico and the Philippines" },
+      "camera": { "center": [120.9772, 14.5958], "zoom": 5.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["608"], "color": "#f59e0b", "label": { "es": "Filipinas (Manila)", "en": "Philippines (Manila)" } }
+      ],
+      "markers": [
+        { "label": { "es": "Manila", "en": "Manila" }, "place": "en:Manila", "kind": "battle" }
+      ],
+      "text": {
+        "es": "La derrota supuso la pérdida de las últimas posesiones españolas en América y Asia: Cuba, Puerto Rico, Filipinas y Guam. El impacto moral fue enorme en una España que se descubría rezagada respecto a las potencias industriales.",
+        "en": "Defeat cost Spain its remaining overseas territories in the Americas and Asia: Cuba, Puerto Rico, the Philippines and Guam. The shock forced a painful national reckoning inside Spain."
+      },
+      "photo": "Collage_infobox_for_Spanish-American_War.jpg"
+    },
+    {
+      "title": { "es": "La Generación del 98", "en": "The Generation of '98" },
+      "year": 1899,
+      "clear": true,
+      "camera": { "center": [-3.7033, 40.4169], "zoom": 5.5, "duration": 4200 },
+      "text": {
+        "es": "De aquella crisis nació una brillante renovación cultural: la Generación del 98. Escritores, poetas y ensayistas reflexionaron con hondura sobre la identidad y el futuro de España, devolviendo a las letras españolas un esplendor internacional.",
+        "en": "Out of the crisis emerged the Generation of '98: novelists, poets and essayists who examined Spain's identity and future with striking honesty, inaugurating a dazzling cultural renewal in Spanish literature."
+      },
+      "ask": {
+        "q": { "es": "¿Qué conflicto de 1898 supuso la pérdida de Cuba, Puerto Rico y Filipinas para España?", "en": "Which 1898 conflict led to Spain losing Cuba, Puerto Rico and the Philippines?" },
+        "options": [
+          { "es": "La guerra hispano-estadounidense", "en": "The Spanish–American War" },
+          { "es": "La Primera Guerra Carlista", "en": "The First Carlist War" },
+          { "es": "La guerra de sucesión", "en": "The First Republic" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "La guerra hispano-estadounidense (abril-agosto de 1898), que inspiró la profunda reflexión de la Generación del 98.",
+          "en": "The Spanish–American War (April to August 1898), which triggered the cultural renewal of the Generation of '98."
+        }
+      },
+      "photo": "Cuban_soldiers,_1898.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Las guerras carlistas (1833–1876) y la breve Primera República (1873–1874) reflejaron la inestabilidad política del siglo XIX.",
+      "La Restauración borbónica (1874–1931), diseñada por Cánovas, estabilizó el sistema mediante la alternancia de partidos.",
+      "La derrota de 1898 puso fin al imperio ultramarino en Cuba, Puerto Rico y Filipinas e impulsó a la Generación del 98."
+    ],
+    "en": [
+      "The Carlist Wars (1833–1876) and brief First Republic (1873–1874) marked Spain's turbulent 19th century.",
+      "Cánovas del Castillo shaped the Bourbon Restoration (1874–1931) to end military coups through party alternation.",
+      "Defeat in 1898 ended Spain's overseas empire in Cuba, Puerto Rico and the Philippines and sparked the Generation of '98."
+    ]
+  }
+}

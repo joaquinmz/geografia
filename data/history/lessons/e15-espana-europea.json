@@ -1,0 +1,178 @@
+{
+  "id": "e15-espana-europea",
+  "title": {
+    "es": "España en Europa y el siglo XXI",
+    "en": "Spain in Europe and the 21st century"
+  },
+  "era": {
+    "year": [1978, 2026]
+  },
+  "style": "parchment",
+  "books": [
+    { "title": "España 1808–2008", "author": "Raymond Carr", "year": 1966 },
+    { "title": "Historia de España", "author": "Joseph Pérez", "year": 1999 }
+  ],
+  "aliases": {
+    "España": "Spain",
+    "Portugal": "Portugal",
+    "Europa": "Europe",
+    "Unión": "Union",
+    "Europea": "European",
+    "Comunidades": "Communities",
+    "Europeas": "European",
+    "Madrid": "Madrid",
+    "Bruselas": "Brussels",
+    "Sevilla": "Seville",
+    "Córdoba": "Córdoba",
+    "Barcelona": "Barcelona",
+    "Palacio": "Palacio",
+    "Real": "Real",
+    "AVE": "AVE",
+    "Expo": "Expo",
+    "Cartuja": "Cartuja",
+    "Colón": "Columbus",
+    "Constitución": "Constitution",
+    "Renfe": "Renfe",
+    "Francia": "France"
+  },
+  "sources": [
+    "es:Adhesión de España a las Comunidades Europeas",
+    "es:Exposición Universal de Sevilla de 1992",
+    "es:Alta Velocidad Española",
+    "es:Estado de las autonomías",
+    "en:Spain",
+    "en:1986 enlargement of the European Communities",
+    "en:Seville Expo '92",
+    "en:AVE",
+    "en:Autonomous communities of Spain",
+    "en:Seville",
+    "en:Madrid",
+    "en:Barcelona",
+    "en:Brussels"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "1 de enero de 1986: España entra en Europa", "en": "1 January 1986: Spain joins Europe" },
+      "year": 1986,
+      "card": { "es": "1 de enero de 1986", "en": "1 January 1986" },
+      "camera": { "center": [1, 45.5], "zoom": 4.3, "duration": 4200 },
+      "zones": [
+        { "ids": ["724", "620"], "color": "#38bdf8", "label": { "es": "Ampliación de 1986 (España y Portugal)", "en": "1986 enlargement (Spain and Portugal)" } }
+      ],
+      "arrows": [
+        { "path": [[-3.7, 40.42], [2.35, 48.85], [4.35, 50.85]], "color": "#38bdf8", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "star" },
+        { "label": { "es": "Bruselas", "en": "Brussels" }, "place": "en:Brussels", "kind": "star" }
+      ],
+      "text": {
+        "es": "Tras firmar el tratado de adhesión el 12 de junio de 1985 en el Palacio Real de Madrid, España ingresó junto a Portugal en las Comunidades Europeas el 1 de enero de 1986. Culminaba así el anhelo de regresar plenamente a la Europa democrática.",
+        "en": "On 1 January 1986, Spain and Portugal acceded together to the European Communities —today the European Union— crowning Spain's democratic return and launching decades of economic and social modernization."
+      },
+      "photo": "EC12-1986_European_Community_map_enlargement.svg"
+    },
+    {
+      "title": { "es": "El Estado de las autonomías", "en": "The state of autonomous communities" },
+      "year": 1983,
+      "card": { "es": "17 comunidades autónomas", "en": "17 autonomous communities" },
+      "clear": true,
+      "camera": { "center": [-3.5, 40.0], "zoom": 5.4, "duration": 4200 },
+      "text": {
+        "es": "Al amparo de la Constitución de 1978, España se descentralizó en 17 comunidades autónomas y dos ciudades autónomas, con parlamentos, gobiernos y competencias propias en sanidad, educación y cultura.",
+        "en": "Under the 1978 Constitution, Spain decentralized into 17 autonomous communities and two autonomous cities, each with self-government and regional institutions reflecting Spain's rich cultural and linguistic diversity."
+      },
+      "stat": {
+        "value": 17,
+        "unit": { "es": "comunidades", "en": "communities" },
+        "label": { "es": "y dos ciudades autónomas integran la España constitucional", "en": "plus two autonomous cities form constitutional Spain" }
+      },
+      "photo": "Autonomous_communities_of_Spain_no_names.svg"
+    },
+    {
+      "title": { "es": "1992: la Expo de Sevilla", "en": "1992: Seville Expo '92" },
+      "year": 1992,
+      "card": { "es": "20 de abril – 12 de octubre de 1992", "en": "20 April to 12 October 1992" },
+      "camera": { "center": [-5.995, 37.3886], "zoom": 6.8, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Sevilla · Expo '92", "en": "Seville · Expo '92" }, "place": "en:Seville", "kind": "star" }
+      ],
+      "text": {
+        "es": "El año 1992 simbolizó la proyección global de la España moderna: junto a los Juegos Olímpicos de Barcelona, Sevilla acogió del 20 de abril al 12 de octubre la Exposición Universal en la Isla de la Cartuja bajo el lema de la Era de los Descubrimientos.",
+        "en": "1992 became a milestone of modern Spain: alongside Barcelona's Olympics, Seville hosted the Universal Exhibition Expo '92 from 20 April to 12 October at La Cartuja, marking 500 years since 1492."
+      },
+      "photo": "Expo_92_03.jpg"
+    },
+    {
+      "title": { "es": "Nace el AVE: alta velocidad sobre raíles", "en": "Birth of the AVE high-speed rail" },
+      "year": 1992,
+      "card": { "es": "Hasta 310 km/h", "en": "Up to 310 km/h" },
+      "camera": { "center": [-4.8, 38.9], "zoom": 6.3, "duration": 4200 },
+      "arrows": [
+        { "path": [[-3.7, 40.42], [-4.78, 37.88], [-5.99, 37.39]], "color": "#f59e0b", "ms": 3000 }
+      ],
+      "markers": [
+        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "city" },
+        { "label": { "es": "Sevilla", "en": "Seville" }, "place": "en:Seville", "kind": "city" }
+      ],
+      "text": {
+        "es": "Con motivo de 1992 se inauguró el primer servicio AVE (Alta Velocidad Española) entre Madrid, Córdoba y Sevilla. Capaz de alcanzar hasta 310 km/h, revolucionó las comunicaciones del país y tejió una de las redes ferroviarias más extensas de Europa.",
+        "en": "Inaugurated in 1992 linking Madrid, Córdoba and Seville, Renfe's AVE high-speed rail network transformed Spanish transport, connecting major cities across the peninsula and into France."
+      },
+      "ask": {
+        "q": { "es": "¿En qué año ingresaron España y Portugal en las Comunidades Europeas (actual Unión Europea)?", "en": "In which year did Spain and Portugal join the European Communities (today the European Union)?" },
+        "options": [
+          { "es": "1986", "en": "1986" },
+          { "es": "1992", "en": "1992" },
+          { "es": "1978", "en": "1978" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El 1 de enero de 1986, tras firmarse el tratado de adhesión en Madrid el 12 de junio de 1985.",
+          "en": "On 1 January 1986, as part of the Mediterranean enlargement of the European Communities."
+        }
+      },
+      "photo": "AVE_in_spain.jpg"
+    },
+    {
+      "title": { "es": "Ciudades globales del siglo XXI", "en": "21st-century global cities" },
+      "year": 2020,
+      "clear": true,
+      "camera": { "center": [-1.5, 40.8], "zoom": 5.5, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "star" },
+        { "label": { "es": "Barcelona", "en": "Barcelona" }, "place": "en:Barcelona", "kind": "star" }
+      ],
+      "text": {
+        "es": "Hoy España es el cuarto Estado más poblado de la Unión Europea y sus grandes áreas metropolitanas (con Madrid y Barcelona entre las mayores de Europa) conectan ciencia, turismo, cultura y lengua española con todo el planeta.",
+        "en": "Today Spain is the fourth-most populous member state of the European Union, with vibrant metropolitan hubs like Madrid and Barcelona linking European integration with the wider Spanish-speaking world."
+      },
+      "ask": {
+        "q": { "es": "¿Qué ciudades conectó la primera línea del tren de alta velocidad AVE inaugurada en 1992?", "en": "Which cities were linked by Spain's first AVE high-speed railway opened in 1992?" },
+        "options": [
+          { "es": "Madrid, Córdoba y Sevilla", "en": "Madrid, Córdoba and Seville" },
+          { "es": "Madrid y Bruselas", "en": "Madrid and Brussels" },
+          { "es": "Barcelona y Sevilla", "en": "Barcelona and Brussels" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Madrid, Córdoba y Sevilla, estrenada coincidiendo con la Expo '92 de Sevilla.",
+          "en": "Madrid, Córdoba and Seville, opened in 1992 alongside Seville's Expo '92."
+        }
+      },
+      "photo": "Madrid_-_Sky_Bar_360º_(Hotel_Riu_Plaza_España),_vistas_19.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "España y Portugal ingresaron en las Comunidades Europeas el 1 de enero de 1986.",
+      "La España constitucional se organiza en 17 comunidades autónomas y dos ciudades autónomas.",
+      "Hitos como 1992 (Expo de Sevilla, Juegos de Barcelona y el primer AVE) impulsaron la modernización del país en Europa."
+    ],
+    "en": [
+      "Spain and Portugal joined the European Communities on 1 January 1986.",
+      "Constitutional Spain is organized into 17 autonomous communities and two autonomous cities.",
+      "Milestones like 1992 (Seville Expo '92, Barcelona Olympics and the first AVE) propelled Spain's modern European era."
+    ]
+  }
+}

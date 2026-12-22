@@ -166,12 +166,22 @@ export const WARS: Unit[] = [
     ],
   },
   {
-    id: 'g-u3', title: { es: 'Las guerras del siglo XX', en: 'The wars of the 20th century' }, period: { es: 'desde 1914', en: 'since 1914' },
+    id: 'g-u3', title: { es: 'Segunda Guerra Mundial a fondo', en: 'World War II in depth' }, period: { es: '1939–1945', en: '1939–1945' },
+    lessons: [
+      find('62-segunda-guerra-europa'),
+      L('w01-inglaterra-blitz', 'Dunkerque, Batalla de Inglaterra y el Blitz', 'Dunkirk, Battle of Britain and the Blitz', 'Europa occidental', 'Western Europe'),
+      L('w02-barbarroja-stalingrado', 'Operación Barbarroja, Leningrado y Stalingrado', 'Operation Barbarossa, Leningrad and Stalingrad', 'Frente oriental', 'Eastern Front'),
+      L('w03-holocausto-resistencia', 'El Holocausto y la resistencia europea', 'The Holocaust and European resistance', 'Europa', 'Europe'),
+      L('w04-dia-d-berlin', 'El Día D, la liberación y la caída de Berlín', 'D-Day, liberation and the fall of Berlin', 'Europa', 'Europe'),
+      find('63-guerra-pacifico'),
+      L('w05-pacifico-hiroshima', 'De Midway e Iwo Jima a Hiroshima', 'From Midway and Iwo Jima to Hiroshima', 'Pacífico', 'Pacific'),
+    ],
+  },
+  {
+    id: 'g-u4', title: { es: 'Otras guerras del siglo XX', en: 'Other 20th-century wars' }, period: { es: 'desde 1914', en: 'since 1914' },
     lessons: [
       find('59-primera-guerra'),
       find('61-entreguerras'),
-      find('62-segunda-guerra-europa'),
-      find('63-guerra-pacifico'),
       L('g08-corea', 'La guerra de Corea', 'The Korean War', 'Corea', 'Korea'),
       L('g09-vietnam', 'La guerra de Vietnam', 'The Vietnam War', 'Sudeste asiático', 'Southeast Asia'),
       find('64-guerra-fria'),
@@ -179,10 +189,10 @@ export const WARS: Unit[] = [
   },
 ];
 
-/** Curso de historia de España: de los íberos a la España actual. */
+/** Curso de historia de España: de los íberos a la España actual en profundidad. */
 export const SPAIN: Unit[] = [
   {
-    id: 'e-u1', title: { es: 'De la Antigüedad a la Edad Media', en: 'From Antiquity to the Middle Ages' }, period: { es: 'hasta 1492', en: 'to 1492' },
+    id: 'e-u1', title: { es: 'Raíces, Roma y Edad Media', en: 'Roots, Rome and Middle Ages' }, period: { es: 'hasta 1492', en: 'to 1492' },
     lessons: [
       L('e01-tartessos-iberos', 'Íberos, celtas y Tartessos', 'Iberians, Celts and Tartessos', 'Península ibérica', 'Iberian Peninsula'),
       L('e02-hispania-romana', 'Hispania romana', 'Roman Hispania', 'Hispania', 'Hispania'),
@@ -191,23 +201,129 @@ export const SPAIN: Unit[] = [
     ],
   },
   {
-    id: 'e-u2', title: { es: 'Del Siglo de Oro a la democracia', en: 'From the Golden Age to democracy' }, period: { es: 'desde 1500', en: 'since 1500' },
+    id: 'e-u2', title: { es: 'Imperio, Siglo de Oro y siglo XIX', en: 'Empire, Golden Age and 19th century' }, period: { es: '1492–1931', en: '1492–1931' },
     lessons: [
       find('40-imperio-espanol'),
       L('e04-siglo-de-oro', 'El Siglo de Oro español', 'The Spanish Golden Age', 'España', 'Spain'),
+      L('e07-borbones-ilustracion', 'Los Borbones y la España ilustrada', 'The Bourbons and Enlightened Spain', 'España', 'Spain'),
       L('e05-constitucion-1812', '1808 y la Pepa: la Constitución de Cádiz', '1808 and the Constitution of Cadiz', 'España', 'Spain'),
-      L('e06-transicion-espana', 'La Transición y la España actual', 'The Spanish Transition and modern Spain', 'España', 'Spain'),
+      L('e08-siglo-xix-98', 'El convulso siglo XIX y la crisis del 98', 'The turbulent 19th century and 1898', 'España, Cuba y Filipinas', 'Spain, Cuba and Philippines'),
+    ],
+  },
+  {
+    id: 'e-u3', title: { es: 'República, Guerra Civil y Lorca', en: 'Republic, Civil War and Lorca' }, period: { es: '1931–1939', en: '1931–1939' },
+    lessons: [
+      L('e09-segunda-republica', 'La Segunda República española', 'The Second Spanish Republic', 'España', 'Spain'),
+      L('e10-guerra-civil-1', 'Guerra Civil I: el golpe, las dos Españas y Madrid', 'Civil War I: the coup, two Spains and Madrid', 'España', 'Spain'),
+      L('e11-guerra-civil-2', 'Guerra Civil II: Guernica, el frente norte y Teruel', 'Civil War II: Guernica, the northern front and Teruel', 'España', 'Spain'),
+      L('e12-guerra-civil-3', 'Guerra Civil III: el Ebro, el exilio y 1939', 'Civil War III: the Ebro, exile and 1939', 'España y Francia', 'Spain and France'),
+      L('e13-lorca-27', 'Federico García Lorca y la Generación del 27', 'Federico García Lorca and the Generation of ’27', 'Granada, Madrid y Nueva York', 'Granada, Madrid and New York'),
+    ],
+  },
+  {
+    id: 'e-u4', title: { es: 'Franquismo, Transición y España europea', en: 'Francoism, Transition and European Spain' }, period: { es: 'desde 1939', en: 'since 1939' },
+    lessons: [
+      L('e14-franquismo', 'Posguerra y dictadura franquista', 'Postwar and Francoist dictatorship', 'España', 'Spain'),
+      L('e06-transicion-espana', 'La Transición y la Constitución de 1978', 'The Spanish Transition and 1978 Constitution', 'España', 'Spain'),
+      L('e15-espana-europea', 'España en Europa y el siglo XXI', 'Spain in Europe and the 21st century', 'España y Europa', 'Spain and Europe'),
     ],
   },
 ];
 
-export interface Course { id: string; title: Text; blurb: Text; units: Unit[] }
+/** Curso de historias regionales del mundo basadas en libros de referencia. */
+export const REGIONS: Unit[] = [
+  {
+    id: 'r-u1', title: { es: 'Historia de América Latina', en: 'History of Latin America' }, period: { es: 'siglos XVI–XXI', en: '16th–21st c.' },
+    lessons: [
+      L('r01-virreinatos-america', 'Los virreinatos americanos y el mestizaje', 'American viceroyalties and mestizaje', 'América Latina', 'Latin America'),
+      find('52-independencias-latam'),
+      L('r02-revolucion-mexicana', 'La Revolución mexicana', 'The Mexican Revolution', 'México', 'Mexico'),
+      L('r03-latam-siglo-xx', 'América Latina en el siglo XX: revoluciones y democracia', '20th-century Latin America: revolutions and democracy', 'América Latina', 'Latin America'),
+    ],
+  },
+  {
+    id: 'r-u2', title: { es: 'Historia de Europa', en: 'History of Europe' }, period: { es: 'siglos XII–XXI', en: '12th–21st c.' },
+    lessons: [
+      L('r04-europa-medieval-ciudades', 'Catedrales, universidades y ligas comerciales', 'Cathedrals, universities and trade leagues', 'Europa', 'Europe'),
+      L('r05-europa-posguerra', 'Postguerra: reconstrucción, Mayo del 68 y la UE', 'Postwar Europe: rebuilding, 1968 and the EU', 'Europa', 'Europe'),
+      L('r06-balcanes-europa-este', 'Europa del Este y los Balcanes', 'Eastern Europe and the Balkans', 'Europa del Este', 'Eastern Europe'),
+    ],
+  },
+  {
+    id: 'r-u3', title: { es: 'Historia de Asia y Eurasia', en: 'History of Asia and Eurasia' }, period: { es: 'de la Ruta de la Seda a hoy', en: 'Silk Road to today' },
+    lessons: [
+      L('r07-ruta-seda-eurasia', 'La Ruta de la Seda: puentes de Eurasia', 'The Silk Roads: bridges of Eurasia', 'Eurasia', 'Eurasia'),
+      L('r08-china-moderna', 'China moderna: de los Qing al siglo XXI', 'Modern China: from the Qing to the 21st century', 'China', 'China'),
+      L('r09-japon-moderno', 'Japón contemporáneo: de 1945 al siglo XXI', 'Modern Japan: from 1945 to the 21st century', 'Japón', 'Japan'),
+      L('r10-india-contemporanea', 'India tras Gandhi: partición y democracia', 'India after Gandhi: partition and democracy', 'India', 'India'),
+    ],
+  },
+  {
+    id: 'r-u4', title: { es: 'África y Oriente Próximo', en: 'Africa and the Middle East' }, period: { es: 'de los grandes reinos a hoy', en: 'great kingdoms to today' },
+    lessons: [
+      L('r11-africa-reinos-comercio', 'Grandes reinos de África: Etiopía, Benín y Tombuctú', 'Great kingdoms of Africa: Ethiopia, Benin and Timbuktu', 'África', 'Africa'),
+      L('r12-mundo-arabe-clasico', 'El mundo árabe clásico: Damasco, El Cairo y Córdoba', 'The classical Arab world: Damascus, Cairo and Córdoba', 'Mundo árabe', 'Arab world'),
+      L('r13-egipto-moderno-nasser', 'Egipto moderno y el despertar árabe', 'Modern Egypt and the Arab awakening', 'Egipto y Oriente Próximo', 'Egypt and Middle East'),
+    ],
+  },
+];
+
+export interface CourseBook { title: string; author: string }
+export interface Course { id: string; title: Text; blurb: Text; books?: CourseBook[]; units: Unit[] }
 
 export const COURSES: Course[] = [
-  { id: 'mundo', title: { es: 'Historia del mundo', en: 'World history' }, blurb: { es: 'De los primeros humanos a hoy, por todo el planeta.', en: 'From the first humans to today, all around the planet.' }, units: CURRICULUM },
-  { id: 'espana', title: { es: 'Historia de España', en: 'History of Spain' }, blurb: { es: 'De Tartessos e Hispania al Siglo de Oro y la democracia.', en: 'From Tartessos and Hispania to the Golden Age and democracy.' }, units: SPAIN },
-  { id: 'ciencia', title: { es: 'Historia de la ciencia', en: 'History of science' }, blurb: { es: 'Las ideas que cambiaron cómo entendemos el mundo.', en: 'The ideas that changed how we understand the world.' }, units: SCIENCE },
-  { id: 'guerras', title: { es: 'Grandes guerras', en: 'Great wars' }, blurb: { es: 'Batallas y campañas, con los ejércitos moviéndose sobre el mapa.', en: 'Battles and campaigns, with armies moving across the map.' }, units: WARS },
+  {
+    id: 'espana',
+    title: { es: 'Historia de España', en: 'History of Spain' },
+    blurb: { es: 'De Tartessos e Hispania al Siglo de Oro, República, Guerra Civil, Lorca y la España europea.', en: 'From Tartessos and Hispania to the Golden Age, Republic, Civil War, Lorca and modern Spain.' },
+    books: [
+      { title: 'La Guerra Civil española', author: 'Antony Beevor' },
+      { title: 'La Guerra Civil española', author: 'Hugh Thomas' },
+      { title: 'El holocausto español', author: 'Paul Preston' },
+      { title: 'Federico García Lorca: una vida', author: 'Ian Gibson' },
+      { title: 'España 1808–2008', author: 'Raymond Carr' },
+      { title: 'La España imperial / Historia de España', author: 'J. H. Elliott · J. Pérez' },
+    ],
+    units: SPAIN,
+  },
+  {
+    id: 'guerras',
+    title: { es: 'Grandes guerras y II GM', en: 'Great wars & WWII' },
+    blurb: { es: 'Bloque a fondo sobre la Segunda Guerra Mundial y campañas decisivas sobre el mapa.', en: 'In-depth World War II series plus decisive campaigns across the map.' },
+    books: [
+      { title: 'La Segunda Guerra Mundial · Stalingrado · El Día D', author: 'Antony Beevor' },
+      { title: 'Tierras de sangre', author: 'Timothy Snyder' },
+      { title: 'Auge y caída del Tercer Reich', author: 'William L. Shirer' },
+      { title: 'Descenso a los infiernos', author: 'Ian Kershaw' },
+    ],
+    units: WARS,
+  },
+  {
+    id: 'regiones',
+    title: { es: 'Historias por regiones', en: 'Regional histories' },
+    blurb: { es: 'América Latina, Europa, Asia, África y Oriente Próximo basados en grandes libros de historia.', en: 'Latin America, Europe, Asia, Africa and the Middle East grounded in acclaimed history books.' },
+    books: [
+      { title: 'Born in Blood and Fire', author: 'John Charles Chasteen' },
+      { title: 'Historia contemporánea de América Latina', author: 'Tulio Halperin Donghi' },
+      { title: 'Postguerra · Europa: una historia', author: 'Tony Judt · Norman Davies' },
+      { title: 'El corazón del mundo · En busca de la China moderna', author: 'P. Frankopan · J. Spence' },
+      { title: 'A Modern History of Japan · India After Gandhi', author: 'A. Gordon · R. Guha' },
+      { title: 'África · La historia de los árabes', author: 'John Iliffe · Albert Hourani' },
+    ],
+    units: REGIONS,
+  },
+  {
+    id: 'mundo',
+    title: { es: 'Historia del mundo', en: 'World history' },
+    blurb: { es: 'De los primeros humanos a hoy, por todo el planeta.', en: 'From the first humans to today, all around the planet.' },
+    units: CURRICULUM,
+  },
+  {
+    id: 'ciencia',
+    title: { es: 'Historia de la ciencia', en: 'History of science' },
+    blurb: { es: 'Las ideas que cambiaron cómo entendemos el mundo.', en: 'The ideas that changed how we understand the world.' },
+    units: SCIENCE,
+  },
 ];
 
 /** Curso y número de una clase (para el rótulo «Ciencia · clase 3»). */

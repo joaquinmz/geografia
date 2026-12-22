@@ -336,7 +336,19 @@ function buildAll() {
     }));
     for (const k of lesson.sources ?? []) if (raw.articles[k]) usedSources.set(k, raw.articles[k]);
     const sources = [...usedSources.values()].map(({ lang, title, url, rev }) => ({ lang, title, url, rev }));
-    writeFileSync(join(OUT, `${id}.json`), JSON.stringify({ id, title: lesson.title, era: lesson.era, style: lesson.style, scenes, sources, summary: lesson.summary }));
+    writeFileSync(
+      join(OUT, `${id}.json`),
+      JSON.stringify({
+        id,
+        title: lesson.title,
+        era: lesson.era,
+        style: lesson.style,
+        scenes,
+        sources,
+        ...(lesson.books?.length ? { books: lesson.books } : {}),
+        summary: lesson.summary,
+      }),
+    );
     ready.push(id);
     // Portada para el menú: la primera foto de la clase.
     const cover = scenes.find((x) => x.photo)?.photo?.thumb;

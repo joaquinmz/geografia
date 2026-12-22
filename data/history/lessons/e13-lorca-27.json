@@ -1,0 +1,209 @@
+{
+  "id": "e13-lorca-27",
+  "title": {
+    "es": "Federico García Lorca y la Generación del 27",
+    "en": "Federico García Lorca and the Generation of '27"
+  },
+  "era": {
+    "year": [1898, 1945]
+  },
+  "style": "parchment",
+  "books": [
+    { "title": "Federico García Lorca: una vida", "author": "Ian Gibson", "year": 1985 },
+    { "title": "Historia de España", "author": "Joseph Pérez", "year": 1999 }
+  ],
+  "aliases": {
+    "España": "Spain",
+    "Federico": "Federico",
+    "García": "García",
+    "Lorca": "Lorca",
+    "Fuente": "Fuente",
+    "Vaqueros": "Vaqueros",
+    "Granada": "Granada",
+    "Madrid": "Madrid",
+    "Residencia": "Residencia",
+    "Estudiantes": "Estudiantes",
+    "Sevilla": "Seville",
+    "Góngora": "Góngora",
+    "Generación": "Generation",
+    "Romancero": "Romancero",
+    "Nueva": "New",
+    "York": "York",
+    "Columbia": "Columbia",
+    "Cuba": "Cuba",
+    "Barraca": "Barraca",
+    "Bernarda": "Bernarda",
+    "Alba": "Alba",
+    "Yerma": "Yerma",
+    "Bodas": "Blood",
+    "Buenos": "Buenos",
+    "Aires": "Aires",
+    "Margarita": "Margarita",
+    "Xirgu": "Xirgu",
+    "Víznar": "Víznar",
+    "Alfacar": "Alfacar",
+    "Dalí": "Dalí",
+    "Buñuel": "Buñuel",
+    "Europa": "European"
+  },
+  "sources": [
+    "es:Federico García Lorca",
+    "es:Generación del 27",
+    "es:Residencia de Estudiantes",
+    "es:Romancero gitano",
+    "es:Poeta en Nueva York",
+    "es:La casa de Bernarda Alba",
+    "es:Bodas de sangre",
+    "en:Federico García Lorca",
+    "en:Generation of '27",
+    "en:Residencia de Estudiantes",
+    "en:Poet in New York",
+    "en:The House of Bernarda Alba",
+    "en:Fuente Vaqueros",
+    "en:Granada",
+    "en:Madrid",
+    "en:New York City",
+    "en:Víznar"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Fuente Vaqueros y la vega de Granada", "en": "Fuente Vaqueros and Granada" },
+      "year": 1898,
+      "card": { "es": "5 de junio de 1898", "en": "5 June 1898" },
+      "camera": { "center": [-3.7, 37.2], "zoom": 7.4, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Fuente Vaqueros", "en": "Fuente Vaqueros" }, "place": "en:Fuente Vaqueros", "kind": "star" },
+        { "label": { "es": "Granada", "en": "Granada" }, "place": "en:Granada", "kind": "city" }
+      ],
+      "text": {
+        "es": "Federico García Lorca nació el 5 de junio de 1898 en Fuente Vaqueros, un pueblo agrícola de la vega de Granada. Desde niño absorbió la música popular, el paisaje andaluz y el romancero tradicional que marcarían toda su poesía y su teatro.",
+        "en": "Federico García Lorca was born on 5 June 1898 in Fuente Vaqueros, a village 17 km west of Granada. Andalusian music, folklore and the rural landscape of Granada shaped the imagery of his poetry and drama."
+      },
+      "photo": "Federico_García_Lorca._Huerta_de_San_Vicente,_Granada.jpg"
+    },
+    {
+      "title": { "es": "La Residencia de Estudiantes en Madrid", "en": "The Residencia de Estudiantes in Madrid" },
+      "year": 1919,
+      "card": { "es": "Madrid · Años 20", "en": "Madrid · 1920s" },
+      "camera": { "center": [-3.6881, 40.4408], "zoom": 7.6, "duration": 4200 },
+      "arrows": [
+        { "path": [[-3.6, 37.18], [-3.69, 40.44]], "color": "#fbbf24", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Residencia de Estudiantes", "en": "Residencia de Estudiantes" }, "place": "en:Residencia de Estudiantes", "kind": "star" }
+      ],
+      "text": {
+        "es": "En Madrid, Lorca vivió en la Residencia de Estudiantes, fundada en 1910 como foco intelectual abierto a Europa. Allí forjó amistades decisivas con jóvenes creadores como Dalí y Buñuel, mezclando vanguardia europea y tradición española.",
+        "en": "In Madrid, Lorca lived at the Residencia de Estudiantes, Spain's vibrant cultural hub. There he met artists and thinkers like Dalí and Buñuel, blending European avant-garde movements such as surrealism with Spanish roots."
+      },
+      "photo": "Residencia_de_Estudiantes—Fachada.jpg"
+    },
+    {
+      "title": { "es": "1927: la Generación del 27 y el Romancero gitano", "en": "1927: Generation of '27 and Romancero gitano" },
+      "year": 1928,
+      "card": { "es": "1927–1928", "en": "1927–1928" },
+      "camera": { "center": [-5.0, 38.0], "zoom": 5.8, "duration": 4200 },
+      "text": {
+        "es": "En 1927 un grupo de jóvenes poetas se reunió en Sevilla para homenajear a Luis de Góngora en el tercer centenario de su muerte: nacía la Generación del 27. En 1928 Lorca alcanzó fama inmensa con los dieciocho poemas del Romancero gitano.",
+        "en": "In 1927 a brilliant circle of poets gathered in Seville to mark the 300th anniversary of baroque poet Góngora, becoming the Generation of '27. In 1928 Lorca won acclaim with Romancero gitano, steeped in symbolism of moon, night and fate."
+      },
+      "ask": {
+        "q": { "es": "¿Qué homenaje de 1927 en Sevilla dio nombre a la Generación del 27?", "en": "Which 1927 tribute in Seville gave the Generation of '27 its name?" },
+        "options": [
+          { "es": "El tercer centenario de la muerte de Luis de Góngora", "en": "The 300th anniversary of the death of Góngora" },
+          { "es": "El estreno de La casa de Bernarda Alba", "en": "The premiere of The House of Bernarda Alba" },
+          { "es": "La fundación de la Residencia de Estudiantes", "en": "The founding of Columbia University" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El homenaje a Luis de Góngora en Sevilla en 1927 reunió a la generación poética más brillante del siglo XX español.",
+          "en": "The 1927 Seville tribute to baroque poet Góngora brought together Spain's landmark avant-garde poets."
+        }
+      },
+      "photo": "Primer_romancero_gitano_1924-1927_Lorca.jpg"
+    },
+    {
+      "title": { "es": "Poeta en Nueva York", "en": "Poet in New York" },
+      "year": 1929,
+      "card": { "es": "1929–1930 · Nueva York", "en": "1929–1930 · New York" },
+      "clear": true,
+      "camera": { "center": [-74.0061, 40.7128], "zoom": 5.5, "duration": 4400 },
+      "arrows": [
+        { "path": [[-3.7, 40.42], [-38, 41], [-74.0, 40.71]], "color": "#38bdf8", "icon": "⛵", "ms": 3800 }
+      ],
+      "markers": [
+        { "label": { "es": "Nueva York", "en": "New York City" }, "place": "en:New York City", "kind": "star" }
+      ],
+      "text": {
+        "es": "Entre 1929 y 1930, durante su estancia en la Universidad de Columbia en Nueva York, Lorca presenció el crac bursátil de octubre de 1929. De aquella experiencia deslumbrada y crítica nació Poeta en Nueva York, obra cumbre del surrealismo, publicada póstumamente en 1940.",
+        "en": "From 1929 to 1930 at Columbia University in New York, Lorca witnessed the October 1929 stock market crash. That shock inspired Poet in New York, a visionary surrealist critique of urban alienation published posthumously in 1940."
+      },
+      "photo": "Autorretrato_Poeta_NY.jpg"
+    },
+    {
+      "title": { "es": "Teatro para el pueblo y grandes tragedias", "en": "Theater for the people and great tragedies" },
+      "year": 1933,
+      "card": { "es": "1931–1936 · Teatro universal", "en": "1931–1936 · Great plays" },
+      "clear": true,
+      "camera": { "center": [-3.7033, 40.4169], "zoom": 6.2, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "star" }
+      ],
+      "text": {
+        "es": "Durante la Segunda República, Lorca dirigió el teatro universitario ambulante La Barraca para llevar clásicos españoles a los pueblos. Al mismo tiempo escribió tragedias universales: Bodas de sangre (estrenada en 1933), Yerma y La casa de Bernarda Alba (1936).",
+        "en": "During the Republic, Lorca brought classical drama to rural towns while writing towering tragedies: Blood Wedding, Yerma and The House of Bernarda Alba, exploring passion, repression and women's longing for freedom."
+      },
+      "photo": "The_House_Of_Bernarda_Alba_by_Hamazkayin_Arek.jpg"
+    },
+    {
+      "title": { "es": "Agosto de 1936: Víznar y Alfacar", "en": "August 1936: Víznar and Alfacar" },
+      "year": 1936,
+      "card": { "es": "18 de agosto de 1936", "en": "18 August 1936" },
+      "camera": { "center": [-3.5833, 37.14], "zoom": 7.8, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Víznar · Granada", "en": "Víznar · Granada" }, "place": "en:Víznar", "kind": "star" },
+        { "label": { "es": "Granada", "en": "Granada" }, "place": "en:Granada", "kind": "city" }
+      ],
+      "text": {
+        "es": "En julio de 1936 Lorca había regresado a Granada. Al estallar la guerra civil fue detenido en la ciudad y asesinado el 18 de agosto de 1936 en el camino entre Víznar y Alfacar, a los 38 años. Su muerte se convirtió en emblema de la tragedia cultural de la guerra.",
+        "en": "Returning to Granada in July 1936, Lorca was arrested after the coup and murdered on 18 August 1936 near Víznar and Alfacar at age 38. His assassination became a lasting symbol of the war's cultural tragedy."
+      },
+      "photo": "Parque_National_Sierra_de_HuetorBarranco_de_Viznar_AlfacarRoute21_crossbill_7.jpg"
+    },
+    {
+      "title": { "es": "Una voz universal que nunca se apagó", "en": "A universal voice" },
+      "year": 1945,
+      "camera": { "center": [-3.6, 37.18], "zoom": 5.5, "duration": 4200 },
+      "text": {
+        "es": "Aunque sus obras fueron censuradas durante años en España, la actriz Margarita Xirgu estrenó La casa de Bernarda Alba en Buenos Aires en 1945. Hoy Lorca es uno de los poetas y dramaturgos españoles más traducidos y representados en todo el mundo.",
+        "en": "Although censored for years in Spain, actress Margarita Xirgu premiered The House of Bernarda Alba in Buenos Aires in 1945. Today Federico García Lorca stands among the most translated and performed Spanish writers in world literature."
+      },
+      "ask": {
+        "q": { "es": "¿Qué poemario escribió Lorca entre 1929 y 1930 durante su estancia en la Universidad de Columbia?", "en": "Which landmark poetry collection did Lorca compose in 1929–1930 while at Columbia University?" },
+        "options": [
+          { "es": "Poeta en Nueva York", "en": "Poet in New York" },
+          { "es": "Romancero gitano", "en": "Blood Wedding" },
+          { "es": "La casa de Bernarda Alba", "en": "The House of Bernarda Alba" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Poeta en Nueva York, marcado por el crac de 1929 y publicado en 1940.",
+          "en": "Poet in New York, shaped by the 1929 crash and published posthumously in 1940."
+        }
+      },
+      "photo": "Fuente_de_Sevilla_a_los_Poetas_de_la_Generación_del_27.JPG"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Federico García Lorca (1898–1936) unió la tradición popular andaluza con la vanguardia de la Generación del 27.",
+      "De la Residencia de Estudiantes a Nueva York y La Barraca, dejó obras universales como Romancero gitano, Poeta en Nueva York y La casa de Bernarda Alba.",
+      "Fue asesinado en agosto de 1936 entre Víznar y Alfacar, convirtiéndose en símbolo universal de la poesía y la libertad creativa."
+    ],
+    "en": [
+      "Federico García Lorca (1898–1936) fused Andalusian folklore with the avant-garde spirit of the Generation of '27.",
+      "From Madrid's Residencia de Estudiantes to Columbia University, he wrote classics like Poet in New York, Blood Wedding and The House of Bernarda Alba.",
+      "Murdered in August 1936 near Granada, he remains one of world literature's most celebrated poets and playwrights."
+    ]
+  }
+}

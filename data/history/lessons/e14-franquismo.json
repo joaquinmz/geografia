@@ -1,0 +1,173 @@
+{
+  "id": "e14-franquismo",
+  "title": {
+    "es": "Posguerra y dictadura franquista",
+    "en": "Postwar and Francoist dictatorship"
+  },
+  "era": {
+    "year": [1939, 1975]
+  },
+  "style": "night",
+  "books": [
+    { "title": "España 1808–2008", "author": "Raymond Carr", "year": 1966 },
+    { "title": "El holocausto español", "author": "Paul Preston", "year": 2011 }
+  ],
+  "aliases": {
+    "España": "Spain",
+    "Franco": "Franco",
+    "Francisco": "Francisco",
+    "Madrid": "Madrid",
+    "Barcelona": "Barcelona",
+    "Benidorm": "Benidorm",
+    "Estados": "United",
+    "Unidos": "States",
+    "Pactos": "Pacts",
+    "Plan": "Plan",
+    "Estabilización": "Stabilization",
+    "Mediterráneo": "Mediterranean",
+    "Europa": "Europe",
+    "Guerra": "War",
+    "Fría": "Cold",
+    "PIB": "GDP"
+  },
+  "sources": [
+    "es:Dictadura de Francisco Franco",
+    "es:Plan de Estabilización de 1959",
+    "es:Milagro económico español",
+    "es:Pactos de Madrid de 1953",
+    "es:Posguerra española",
+    "en:Francoist Spain",
+    "en:Francisco Franco",
+    "en:Spanish miracle",
+    "en:Pact of Madrid",
+    "en:Stabilization Plan of 1959",
+    "en:Madrid",
+    "en:Barcelona",
+    "en:Benidorm"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "1939–1959: posguerra y autarquía", "en": "1939–1959: postwar hardship and autarky" },
+      "year": 1940,
+      "card": { "es": "1939–1959", "en": "1939–1959" },
+      "camera": { "center": [-3.7033, 40.4169], "zoom": 5.5, "duration": 4200 },
+      "zones": [
+        { "ids": ["724"], "color": "#64748b", "label": { "es": "Dictadura de Franco (1939–1975)", "en": "Francoist Spain (1939–1975)" } }
+      ],
+      "markers": [
+        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "star" }
+      ],
+      "text": {
+        "es": "Tras la Guerra Civil, Francisco Franco concentró el poder absoluto desde 1939 hasta su muerte en 1975. La posguerra estuvo marcada por la represión política, el aislamiento internacional y una política económica de autarquía que sumió al país en años de escasez.",
+        "en": "After the Civil War, General Francisco Franco ruled Spain as dictator from 1939 until his death in 1975. The first two decades were shaped by political repression, diplomatic isolation and autarkic policies that prolonged economic hardship."
+      },
+      "photo": "Flag_of_Spain_(1945–1977).svg"
+    },
+    {
+      "title": { "es": "1953: los Pactos de Madrid y la Guerra Fría", "en": "1953: the Pacts of Madrid and the Cold War" },
+      "year": 1953,
+      "card": { "es": "23 de septiembre de 1953", "en": "23 September 1953" },
+      "camera": { "center": [-35, 39], "zoom": 2.7, "duration": 4400 },
+      "arrows": [
+        { "path": [[-77, 38.9], [-35, 40], [-3.7, 40.42]], "color": "#38bdf8", "ms": 3600 }
+      ],
+      "text": {
+        "es": "En plena Guerra Fría, el régimen rompió su aislamiento exterior con los Pactos de Madrid del 23 de septiembre de 1953: España permitió instalar bases militares de Estados Unidos en su territorio a cambio de ayuda económica y militar.",
+        "en": "Amid the Cold War, the regime ended its diplomatic isolation through the Pacts of Madrid on 23 September 1953, allowing five U.S. military bases on Spanish soil in exchange for economic and military aid."
+      },
+      "photo": "Franco_eisenhower_1959_madrid.jpg"
+    },
+    {
+      "title": { "es": "El Plan de Estabilización de 1959", "en": "The Stabilization Plan of 1959" },
+      "year": 1959,
+      "card": { "es": "1959 · Apertura económica", "en": "1959 · Economic opening" },
+      "clear": true,
+      "camera": { "center": [-3.7033, 40.4169], "zoom": 6.2, "duration": 4200 },
+      "text": {
+        "es": "Al borde de la quiebra, el gobierno aprobó en 1959 el Plan de Estabilización Económica. Abandonó la autarquía, liberalizó los mercados y abrió España a la inversión extranjera, dando paso a la etapa del segundo franquismo.",
+        "en": "Facing economic exhaustion, the government launched the Stabilization Plan of 1959, abandoning autarky, liberalizing markets and opening Spain to foreign investment and international trade."
+      },
+      "ask": {
+        "q": { "es": "¿Qué plan de 1959 puso fin a la autarquía económica del primer franquismo?", "en": "Which 1959 reform ended autarky and opened the Spanish economy?" },
+        "options": [
+          { "es": "El Plan de Estabilización de 1959", "en": "The Stabilization Plan of 1959" },
+          { "es": "Los Pactos de Madrid de 1953", "en": "The Pacts of Madrid of 1953" },
+          { "es": "La Constitución de 1931", "en": "The Spanish miracle of 1975" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El Plan de Estabilización de 1959, que liberalizó la economía y dio inicio al rápido crecimiento de los años 60.",
+          "en": "The Stabilization Plan of 1959, which liberalized markets and launched Spain's rapid 1960s growth."
+        }
+      },
+      "photo": "Torre_de_Madrid_01.jpg"
+    },
+    {
+      "title": { "es": "El desarrollismo y el auge del turismo", "en": "The economic boom and mass tourism" },
+      "year": 1965,
+      "card": { "es": "1959–1973 · 6,5 % anual", "en": "1959–1974 · 6.5% annual GDP growth" },
+      "camera": { "center": [0.5, 40.0], "zoom": 6.0, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Barcelona", "en": "Barcelona" }, "place": "en:Barcelona", "kind": "city" },
+        { "label": { "es": "Benidorm", "en": "Benidorm" }, "place": "en:Benidorm", "kind": "star" }
+      ],
+      "text": {
+        "es": "Entre 1959 y 1973 España vivió un acelerado crecimiento económico con un promedio del 6,5 % anual del PIB. Millones de personas migraron del campo a ciudades como Madrid y Barcelona o emigraron a Europa, mientras la costa mediterránea —con Benidorm como icono— se abría al turismo masivo.",
+        "en": "From 1959 to 1974, Spain experienced rapid economic growth averaging 6.5 percent annual GDP expansion. Millions moved from rural areas to cities like Madrid and Barcelona, while Mediterranean resorts like Benidorm boomed with international tourism."
+      },
+      "stat": {
+        "value": 6.5,
+        "unit": { "es": "% anual", "en": "% per year" },
+        "label": { "es": "creció de media el PIB entre 1959 y 1974", "en": "average annual GDP growth from 1959 to 1974" }
+      },
+      "photo": "Benidorm-pano-160410.jpg"
+    },
+    {
+      "title": { "es": "Una sociedad nueva bajo una dictadura vieja", "en": "A modernizing society under an aging dictatorship" },
+      "year": 1973,
+      "camera": { "center": [-3.5, 40.2], "zoom": 5.5, "duration": 4200 },
+      "text": {
+        "es": "El cambio económico transformó España en una sociedad urbana y moderna que chocaba cada vez más con la falta de libertades. La crisis del petróleo de 1973 frenó el auge y multiplicó las protestas obreras y universitarias.",
+        "en": "Rapid modernization produced an urban, educated society increasingly out of step with authoritarian rule. The 1973 oil crisis slowed the boom as labor and university opposition intensified."
+      },
+      "photo": "Torre_de_Madrid_-_09.jpg"
+    },
+    {
+      "title": { "es": "20 de noviembre de 1975: fin de una era", "en": "20 November 1975: end of an era" },
+      "year": 1975,
+      "card": { "es": "20 de noviembre de 1975", "en": "20 November 1975" },
+      "clear": true,
+      "camera": { "center": [-3.7033, 40.4169], "zoom": 5.8, "duration": 4200 },
+      "text": {
+        "es": "El 20 de noviembre de 1975 falleció Francisco Franco tras 36 años en el poder. España cerraba el capítulo de la dictadura y se preparaba para el gran desafío de la Transición hacia la democracia.",
+        "en": "On 20 November 1975, Francisco Franco died after nearly four decades in power. Spain closed the chapter of dictatorship and stood on the threshold of its democratic transition."
+      },
+      "ask": {
+        "q": { "es": "¿Con qué país firmó España los Pactos de Madrid de 1953 que rompieron el aislamiento exterior del régimen?", "en": "With which country did Spain sign the 1953 Pacts of Madrid ending its postwar isolation?" },
+        "options": [
+          { "es": "Estados Unidos", "en": "The United States" },
+          { "es": "Francia", "en": "France" },
+          { "es": "Reino Unido", "en": "The United Kingdom" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Con Estados Unidos, acordando bases militares a cambio de ayuda económica y militar en el contexto de la Guerra Fría.",
+          "en": "With the United States, trading five military bases for economic and military aid during the Cold War."
+        }
+      },
+      "photo": "Francisco_Franco_posed_portrait_photograph.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Entre 1939 y 1959 el primer franquismo estuvo marcado por la represión, el aislamiento y la autarquía.",
+      "Los Pactos de Madrid (1953) y el Plan de Estabilización (1959) abrieron paso al rápido crecimiento económico y al turismo de los años 60.",
+      "Tras la muerte de Franco el 20 de noviembre de 1975, una sociedad ya urbana y moderna emprendió la Transición democrática."
+    ],
+    "en": [
+      "From 1939 to 1959, early Francoism was marked by repression, diplomatic isolation and economic autarky.",
+      "The 1953 Pacts of Madrid and 1959 Stabilization Plan triggered rapid 1960s industrial and tourist growth.",
+      "Following Franco's death on 20 November 1975, a modernized society moved toward democratic transition."
+    ]
+  }
+}

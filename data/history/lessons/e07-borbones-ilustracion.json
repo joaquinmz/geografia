@@ -1,0 +1,196 @@
+{
+  "id": "e07-borbones-ilustracion",
+  "title": {
+    "es": "Los Borbones y la España ilustrada",
+    "en": "The Bourbons and Enlightened Spain"
+  },
+  "era": {
+    "year": [1700, 1788]
+  },
+  "style": "parchment",
+  "books": [
+    { "title": "La España imperial, 1469–1716", "author": "John H. Elliott", "year": 1963 },
+    { "title": "Historia de España", "author": "Joseph Pérez", "year": 1999 }
+  ],
+  "aliases": {
+    "España": "Spain",
+    "Carlos": "Charles",
+    "Felipe": "Philip",
+    "Luis": "Louis",
+    "Francia": "France",
+    "Austria": "Austria",
+    "Anjou": "Anjou",
+    "Habsburgo": "Habsburg",
+    "Borbón": "Bourbon",
+    "Utrecht": "Utrecht",
+    "Gibraltar": "Gibraltar",
+    "Barcelona": "Barcelona",
+    "Cataluña": "Catalonia",
+    "Aragón": "Aragon",
+    "Valencia": "Valencia",
+    "Mallorca": "Mallorca",
+    "Madrid": "Madrid",
+    "Palacio": "Palace",
+    "Real": "Royal",
+    "Puerta": "Puerta",
+    "Alcalá": "Alcalá",
+    "Ilustración": "Enlightenment",
+    "Europa": "Europe",
+    "Nápoles": "Naples",
+    "Sicilia": "Sicily",
+    "Goya": "Goya"
+  },
+  "sources": [
+    "es:Guerra de sucesión española",
+    "es:Felipe V de España",
+    "es:Carlos III de España",
+    "es:Ilustración en España",
+    "es:Decretos de Nueva Planta",
+    "es:Tratado de Utrecht",
+    "en:War of the Spanish Succession",
+    "en:Philip V of Spain",
+    "en:Charles III of Spain",
+    "en:Age of Enlightenment in Spain",
+    "en:Peace of Utrecht",
+    "en:Royal Palace of Madrid",
+    "en:Puerta de Alcalá",
+    "en:Madrid",
+    "en:Barcelona",
+    "en:Gibraltar"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "1700: el fin de los Habsburgo", "en": "1700: the end of the Habsburgs" },
+      "year": 1701,
+      "card": { "es": "1701–1714", "en": "1701–1714" },
+      "camera": { "center": [2, 43], "zoom": 4.2, "duration": 4200 },
+      "zones": [
+        { "ids": ["724", "250"], "color": "#38bdf8", "label": { "es": "Bando borbónico", "en": "Bourbon side" } },
+        { "ids": ["040", "826", "528"], "color": "#ef4444", "label": { "es": "Gran Alianza", "en": "Grand Alliance" } }
+      ],
+      "arrows": [
+        { "path": [[2.35, 48.85], [-1.5, 44.5], [-3.7, 40.42]], "color": "#38bdf8", "ms": 3400 }
+      ],
+      "text": {
+        "es": "La muerte sin herederos de Carlos II en noviembre de 1700 cerró dos siglos de Casa de Habsburgo y desató la guerra de sucesión española (1701–1714), una contienda europea y civil entre Felipe de Anjou, nieto de Luis XIV de Francia, y el candidato de Austria.",
+        "en": "The death of childless King Charles II in November 1700 ended Habsburg rule and ignited the War of the Spanish Succession (1701–1714), a European and civil conflict between Philip of Anjou, backed by Louis XIV of France, and Charles of Austria."
+      },
+      "photo": "Final_War_of_the_Spanish_Succession_Collage.jpg"
+    },
+    {
+      "title": { "es": "La Paz de Utrecht y un nuevo mapa", "en": "The Peace of Utrecht and a new map" },
+      "year": 1713,
+      "card": { "es": "1713 · Utrecht", "en": "1713 · Utrecht" },
+      "clear": true,
+      "camera": { "center": [-3.5, 38.5], "zoom": 5.3, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Gibraltar", "en": "Gibraltar" }, "place": "en:Gibraltar", "kind": "star" },
+        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "city" }
+      ],
+      "text": {
+        "es": "Los tratados de Utrecht (1713–1715) confirmaron a Felipe V como rey de España, pero obligaron a ceder sus territorios europeos y enclaves estratégicos como Gibraltar. Nacía una monarquía centrada en la península y en América.",
+        "en": "The Peace of Utrecht treaties (1713–1715) recognized Philip V as King of Spain while stripping away European holdings and ceding strategic points such as Gibraltar, reshaping the Spanish monarchy around Iberia and the Americas."
+      },
+      "photo": "The_Treaty_of_Utrecht_(clean).jpg"
+    },
+    {
+      "title": { "es": "Felipe V y los Decretos de Nueva Planta", "en": "Philip V and the Nueva Planta decrees" },
+      "year": 1716,
+      "card": { "es": "1707–1716", "en": "1707–1716" },
+      "camera": { "center": [-1.2, 40.8], "zoom": 5.8, "duration": 4200 },
+      "zones": [
+        { "ids": ["724"], "color": "#f59e0b", "label": { "es": "Estado borbónico centralizado", "en": "Centralized Bourbon Spain" } }
+      ],
+      "markers": [
+        { "label": { "es": "Barcelona", "en": "Barcelona" }, "place": "en:Barcelona", "kind": "star" }
+      ],
+      "text": {
+        "es": "Entre 1707 y 1716, Felipe V promulgó los Decretos de Nueva Planta, suprimiendo las leyes e instituciones propias de Valencia, Aragón, Mallorca y Cataluña tras la caída de Barcelona. España pasó de una unión de reinos a un Estado centralizado.",
+        "en": "Following victory, Philip V —whose reign of 45 years remains the longest in Spanish history— reorganized Spain on a centralized administrative model, abolishing the traditional regional institutions of the Crown of Aragon after Barcelona fell."
+      },
+      "ask": {
+        "q": { "es": "¿Qué tratado internacional puso fin a la guerra de sucesión española y reconoció a Felipe V?", "en": "Which peace treaties ended the War of the Spanish Succession and confirmed Philip V on the Spanish throne?" },
+        "options": [
+          { "es": "El Tratado de Utrecht", "en": "The Peace of Utrecht" },
+          { "es": "Los Decretos de Nueva Planta", "en": "The Nueva Planta decrees" },
+          { "es": "La Constitución de Cádiz", "en": "The Constitution of Cadiz" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El Tratado de Utrecht (1713–1715), que asentó a la casa de Borbón en España y reordenó el equilibrio europeo.",
+          "en": "The Peace of Utrecht (1713–1715), establishing the Bourbon dynasty in Spain while redrawing Europe's balance."
+        }
+      },
+      "photo": "Nova_planta_Catalunya_1.jpg"
+    },
+    {
+      "title": { "es": "Carlos III, el rey reformador", "en": "Charles III, the reforming monarch" },
+      "year": 1759,
+      "card": { "es": "1759–1788", "en": "1759–1788" },
+      "camera": { "center": [-3.7033, 40.4169], "zoom": 6.4, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Palacio Real de Madrid", "en": "Royal Palace of Madrid" }, "place": "en:Royal Palace of Madrid", "kind": "star" }
+      ],
+      "text": {
+        "es": "Tras reinar en Nápoles y Sicilia desde 1734, Carlos III accedió al trono español en 1759 y gobernó hasta 1788. Encarnó el reformismo ilustrado: impulsó carreteras, comercio, ciencia, academias y una administración moderna.",
+        "en": "After ruling Naples and Sicily from 1735, Charles III took the Spanish throne in 1759 and reigned until 1788. He championed enlightened despotism, modernizing trade, infrastructure, science and administration across the realm."
+      },
+      "photo": "Portrait_of_King_Charles_III_of_Spain_(by_Anton_Raphael_Mengs).jpg"
+    },
+    {
+      "title": { "es": "El mejor alcalde de Madrid", "en": "The transformation of Madrid" },
+      "year": 1778,
+      "card": { "es": "Madrid ilustrado", "en": "Enlightened Madrid" },
+      "camera": { "center": [-3.6889, 40.42], "zoom": 7.4, "duration": 4000 },
+      "markers": [
+        { "label": { "es": "Puerta de Alcalá", "en": "Puerta de Alcalá" }, "place": "en:Puerta de Alcalá", "kind": "star" }
+      ],
+      "text": {
+        "es": "Conocido popularmente como el Mejor Alcalde de Madrid, Carlos III transformó la capital con alcantarillado, alumbrado, paseos y monumentos neoclásicos como la Puerta de Alcalá y el inmenso Palacio Real, con 3418 estancias.",
+        "en": "Transforming Madrid's urban landscape, Bourbon kings built neoclassical landmarks including the Puerta de Alcalá and the vast Royal Palace of Madrid, the largest royal palace in Western Europe with 3,418 rooms."
+      },
+      "stat": {
+        "value": 3418,
+        "unit": { "es": "estancias", "en": "rooms" },
+        "label": { "es": "tiene el Palacio Real de Madrid", "en": "inside the Royal Palace of Madrid" }
+      },
+      "photo": "2026._La_Puerta_de_Alcalá_(Madrid)._España._Spain.jpg"
+    },
+    {
+      "title": { "es": "Luces y límites de la Ilustración española", "en": "Lights and limits of Spain's Enlightenment" },
+      "year": 1788,
+      "clear": true,
+      "camera": { "center": [-3.5, 40.0], "zoom": 5.2, "duration": 4200 },
+      "text": {
+        "es": "La Ilustración española renovó la cultura, la economía y el pensamiento a lo largo del siglo XVIII, pero tropezó con la resistencia de los privilegios tradicionales y, tras la muerte de Carlos III en 1788, con la sacudida de Europa.",
+        "en": "The Spanish Enlightenment revitalized 18th-century scholarship, culture and state reform, yet collided with entrenched privileges and, after Charles III's death in 1788, with the storm sweeping across Europe."
+      },
+      "ask": {
+        "q": { "es": "¿Qué monarca borbónico (1759–1788) protagonizó el reformismo ilustrado y la gran renovación urbana de Madrid?", "en": "Which Bourbon monarch (1759–1788) led Spain's enlightened reforms and Madrid's urban renewal?" },
+        "options": [
+          { "es": "Carlos III", "en": "Charles III" },
+          { "es": "Carlos II", "en": "Charles II" },
+          { "es": "Luis I", "en": "Philip V" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Carlos III, antes rey de Nápoles y Sicilia, figura central de la Ilustración en España.",
+          "en": "Charles III, former King of Naples and Sicily and the central monarch of the Spanish Enlightenment."
+        }
+      },
+      "photo": "Francisco_José_de_Goya_y_Lucientes_-_The_sleep_of_reason_produces_monsters_(No._43),_from_Los_Caprichos_-_Google_Art_Project.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La guerra de sucesión (1701–1714) y el Tratado de Utrecht instauraron a los Borbones en España con Felipe V.",
+      "Los Decretos de Nueva Planta (1707–1716) centralizaron la administración de la monarquía.",
+      "Carlos III (1759–1788) impulsó la Ilustración española y transformó Madrid con monumentos como la Puerta de Alcalá."
+    ],
+    "en": [
+      "The War of the Spanish Succession (1701–1714) and Peace of Utrecht brought the Bourbon dynasty to Spain under Philip V.",
+      "Centralizing reforms reshaped the Spanish monarchy after victory in Barcelona.",
+      "Charles III (1759–1788) led the Spanish Enlightenment and transformed Madrid's civic architecture."
+    ]
+  }
+}

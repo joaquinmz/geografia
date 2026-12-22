@@ -1,0 +1,212 @@
+{
+  "id": "e10-guerra-civil-1",
+  "title": {
+    "es": "Guerra Civil I: el golpe, las dos Españas y Madrid",
+    "en": "Civil War I: the coup, two Spains and Madrid"
+  },
+  "era": {
+    "year": [1936, 1939]
+  },
+  "style": "night",
+  "books": [
+    { "title": "La Guerra Civil española", "author": "Antony Beevor", "year": 2005 },
+    { "title": "La Guerra Civil española", "author": "Hugh Thomas", "year": 1961 }
+  ],
+  "aliases": {
+    "España": "Spain",
+    "Melilla": "Melilla",
+    "Marruecos": "Morocco",
+    "Sevilla": "Seville",
+    "Toledo": "Toledo",
+    "Madrid": "Madrid",
+    "Barcelona": "Barcelona",
+    "Jarama": "Jarama",
+    "Guadalajara": "Guadalajara",
+    "Zaragoza": "Zaragoza",
+    "Franco": "Franco",
+    "Francisco": "Francisco",
+    "Segunda": "Second",
+    "República": "Republic",
+    "Brigadas": "Brigades",
+    "Internacionales": "International",
+    "Alemania": "Germany",
+    "Italia": "Italy",
+    "Unión": "Soviet",
+    "Soviética": "Union",
+    "Europa": "Europe"
+  },
+  "sources": [
+    "es:Guerra civil española",
+    "es:Golpe de Estado en España de julio de 1936",
+    "es:Batalla de Madrid",
+    "es:Brigadas Internacionales",
+    "es:Batalla del Jarama",
+    "es:Batalla de Guadalajara (1937)",
+    "en:Spanish Civil War",
+    "en:Spanish coup of July 1936",
+    "en:Siege of Madrid",
+    "en:International Brigades",
+    "en:Battle of Jarama",
+    "en:Battle of Guadalajara",
+    "en:Francisco Franco",
+    "en:Madrid",
+    "en:Seville",
+    "en:Toledo, Spain",
+    "en:Melilla"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "17 y 18 de julio de 1936: el golpe", "en": "17–18 July 1936: the military coup" },
+      "year": 1936,
+      "card": { "es": "17–18 de julio de 1936", "en": "17–18 July 1936" },
+      "camera": { "center": [-3.5, 38.5], "zoom": 5.3, "duration": 4200 },
+      "arrows": [
+        { "path": [[-2.94, 35.29], [-5.35, 36.1], [-5.99, 37.39]], "color": "#ef4444", "icon": "✈️", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Melilla", "en": "Melilla" }, "place": "en:Melilla", "kind": "battle" },
+        { "label": { "es": "Sevilla", "en": "Seville" }, "place": "en:Seville", "kind": "star" }
+      ],
+      "text": {
+        "es": "Entre el 17 y el 18 de julio de 1936, una coalición de militares se sublevó contra el gobierno constitucional de la Segunda República, comenzando en Melilla y el norte de África. El golpe triunfó en zonas agrarias y en Sevilla, pero fracasó en las grandes capitales.",
+        "en": "On 17–18 July 1936, rebel officers launched a military coup against the constitutional government of the Second Spanish Republic, beginning in Melilla. It succeeded in parts of the north and in Seville, but failed in Spain's largest cities."
+      },
+      "photo": "Spanish_Civil_War_front_July_1936_(Spanish).svg"
+    },
+    {
+      "title": { "es": "Dos Españas partidas por la mitad", "en": "Spain split in two" },
+      "year": 1936,
+      "card": { "es": "Julio de 1936", "en": "July 1936" },
+      "camera": { "center": [-2.5, 40.2], "zoom": 5.4, "duration": 4200 },
+      "zones": [
+        { "ids": ["724"], "color": "#a855f7", "label": { "es": "España dividida en dos bandos", "en": "Spain divided between two sides" } }
+      ],
+      "markers": [
+        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "star" }
+      ],
+      "text": {
+        "es": "El fracaso parcial de la sublevación convirtió el golpe en una guerra civil total (1936–1939). En Madrid y Barcelona la resistencia obrera y leal sostuvo a la República, mientras los sublevados consolidaban un ejército profesional en torno al general Francisco Franco.",
+        "en": "The coup's partial failure plunged Spain into total civil war (1936–1939). Loyalists held Madrid and Barcelona for the Republic, while Nationalist rebels forged a unified command under General Francisco Franco."
+      },
+      "photo": "Republican_troops_during_the_July_1936_uprising_in_Barcelona.jpg"
+    },
+    {
+      "title": { "es": "La marcha hacia Toledo y Madrid", "en": "The drive toward Toledo and Madrid" },
+      "year": 1936,
+      "card": { "es": "Otoño de 1936", "en": "Autumn 1936" },
+      "camera": { "center": [-4.5, 39.2], "zoom": 6.0, "duration": 4200 },
+      "arrows": [
+        { "path": [[-5.99, 37.39], [-6.33, 38.9], [-4.02, 39.86], [-3.7, 40.42]], "color": "#ef4444", "icon": "⚔️", "ms": 3800 }
+      ],
+      "markers": [
+        { "label": { "es": "Toledo", "en": "Toledo" }, "place": "en:Toledo, Spain", "kind": "battle" },
+        { "label": { "es": "Madrid", "en": "Madrid" }, "place": "en:Madrid", "kind": "battle" }
+      ],
+      "text": {
+        "es": "Con apoyo aéreo decisivo de Alemania e Italia para cruzar el estrecho, las columnas de Franco avanzaron desde Sevilla hacia el norte, tomaron Toledo y llegaron a las puertas de Madrid en octubre de 1936 convencidas de una victoria rápida.",
+        "en": "Airlifted across the strait with German and Italian help, Franco's columns drove north from Seville, relieved Toledo and reached the outskirts of Madrid in October 1936 expecting rapid victory."
+      },
+      "photo": "Francisco_Franco_posed_portrait_photograph.jpg"
+    },
+    {
+      "title": { "es": "El mundo en España: las Brigadas Internacionales", "en": "The world in Spain: the International Brigades" },
+      "year": 1936,
+      "card": { "es": "Más de 50 países", "en": "Over 50 nations" },
+      "camera": { "center": [4, 45], "zoom": 3.8, "duration": 4200 },
+      "arrows": [
+        { "path": [[2.35, 48.85], [2.17, 41.38], [-3.7, 40.42]], "color": "#38bdf8", "ms": 3400 },
+        { "path": [[13.4, 52.5], [12.5, 41.9], [-5.99, 37.39]], "color": "#ef4444", "delay": 500, "dashed": true, "ms": 3400 }
+      ],
+      "text": {
+        "es": "La guerra se internacionalizó de inmediato: Alemania e Italia enviaron tropas y aviones a Franco; la Unión Soviética suministró armas a la República, y voluntarios de más de cincuenta países llegaron para luchar en las Brigadas Internacionales.",
+        "en": "Foreign powers rapidly intervened: Germany and Italy sent aircraft and troops to Franco, the Soviet Union supplied weapons to the Republic, and foreign volunteers organized into the International Brigades arrived to defend the Republic."
+      },
+      "ask": {
+        "q": { "es": "¿Qué unidades formadas por voluntarios extranjeros acudieron a defender a la Segunda República?", "en": "Which units of foreign volunteers came to Spain to fight for the Second Spanish Republic?" },
+        "options": [
+          { "es": "Las Brigadas Internacionales", "en": "The International Brigades" },
+          { "es": "Los carlistas", "en": "The Nationalists" },
+          { "es": "El ejército de Melilla", "en": "The Seville column" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Las Brigadas Internacionales, integradas por voluntarios de más de cincuenta países.",
+          "en": "The International Brigades, volunteer forces from across the globe defending the Spanish Republic."
+        }
+      },
+      "photo": "Dabrowszczacy_przysiegaja_wiernosc_sprawie_Republiki.jpg"
+    },
+    {
+      "title": { "es": "La defensa de Madrid", "en": "The defense of Madrid" },
+      "year": 1936,
+      "card": { "es": "Noviembre de 1936", "en": "November 1936" },
+      "clear": true,
+      "camera": { "center": [-3.6919, 40.4189], "zoom": 7.5, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Batalla de Madrid", "en": "Siege of Madrid" }, "place": "es:Batalla de Madrid", "kind": "battle" }
+      ],
+      "text": {
+        "es": "En noviembre de 1936, el asalto frontal a Madrid chocó contra una defensa desesperada calle por calle. Aunque el gobierno se trasladó fuera de la capital, Madrid resistió un asedio de más de dos años hasta el final de la guerra.",
+        "en": "In November 1936, the direct assault on Madrid stalled in fierce street-by-street resistance. Although besieged from October 1936 onward, the Republican capital held out for two and a half years."
+      },
+      "photo": "Nationalist_soldiers_raiding_Madrid,_March_1937.jpg"
+    },
+    {
+      "title": { "es": "La batalla del Jarama", "en": "The Battle of Jarama" },
+      "year": 1937,
+      "card": { "es": "6–27 de febrero de 1937", "en": "6–27 February 1937" },
+      "camera": { "center": [-3.504, 40.2179], "zoom": 8.0, "duration": 4000 },
+      "markers": [
+        { "label": { "es": "Río Jarama", "en": "Jarama River" }, "place": "es:Batalla del Jarama", "kind": "battle" }
+      ],
+      "text": {
+        "es": "Al no poder tomar Madrid de frente, Franco intentó cortar sus comunicaciones por el este en la batalla del Jarama, del 6 al 27 de febrero de 1937. El frente quedó sangrientamente estancado sin lograr aislar la capital.",
+        "en": "Unable to take Madrid head-on, Franco's forces sought to sever its eastern communications along the Jarama River from 6 to 27 February 1937. Costly fighting ended in stalemate, leaving Madrid's lifeline open."
+      },
+      "photo": "Nido_Ametralladoras_en_el_Rio_Jarama_(Madrid)_-_panoramio.jpg"
+    },
+    {
+      "title": { "es": "Guadalajara: la guerra se alarga", "en": "Guadalajara: a long war ahead" },
+      "year": 1937,
+      "card": { "es": "8–23 de marzo de 1937", "en": "8–23 March 1937" },
+      "camera": { "center": [-3.1667, 40.6333], "zoom": 7.6, "duration": 4200 },
+      "arrows": [
+        { "path": [[-2.7, 41.1], [-3.16, 40.63]], "color": "#ef4444", "icon": "⚔️", "ms": 3000 },
+        { "path": [[-3.7, 40.42], [-3.16, 40.63]], "color": "#38bdf8", "delay": 500, "icon": "⚔️", "ms": 3000 }
+      ],
+      "markers": [
+        { "label": { "es": "Batalla de Guadalajara", "en": "Battle of Guadalajara" }, "place": "es:Batalla de Guadalajara (1937)", "kind": "battle" }
+      ],
+      "text": {
+        "es": "Del 8 al 23 de marzo de 1937, el Ejército Popular Republicano, reforzado por las Brigadas Internacionales, derrotó en Guadalajara a las fuerzas italianas y sublevadas que buscaban cercar Madrid. Franco cambió entonces de estrategia y miró hacia el norte.",
+        "en": "From 8 to 23 March 1937, the Spanish Republican Army and International Brigades defeated Italian and Nationalist troops at Guadalajara attempting to encircle Madrid. Franco then shifted his main offensive to northern Spain."
+      },
+      "ask": {
+        "q": { "es": "¿Qué batalla de marzo de 1937 supuso una importante victoria defensiva republicana al noreste de Madrid?", "en": "Which March 1937 battle delivered a major Republican defensive victory northeast of Madrid?" },
+        "options": [
+          { "es": "La batalla de Guadalajara", "en": "The Battle of Guadalajara" },
+          { "es": "La toma de Melilla", "en": "The capture of Melilla" },
+          { "es": "La caída de Sevilla", "en": "The capture of Seville" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "La batalla de Guadalajara (8–23 de marzo de 1937), que frenó el cerco sobre Madrid y prolongó la guerra.",
+          "en": "The Battle of Guadalajara (8–23 March 1937), halting the encirclement of Madrid and forcing Franco to pivot north."
+        }
+      },
+      "photo": "Bundesarchiv_Bild_183-2006-1204-514,_Spanien,_Schlacht_um_Guadalajara.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "El golpe militar del 17–18 de julio de 1936 fracasó parcialmente y dividió a España en una guerra civil total.",
+      "El conflicto se internacionalizó con apoyo alemán e italiano a Franco y ayuda soviética y Brigadas Internacionales a la República.",
+      "La defensa de Madrid, el Jarama y la victoria republicana en Guadalajara (1937) impidieron una caída rápida de la capital."
+    ],
+    "en": [
+      "The military coup of 17–18 July 1936 failed partially and plunged Spain into a three-year civil war.",
+      "Germany and Italy backed Franco while Soviet aid and the International Brigades supported the Republic.",
+      "Madrid's fierce defense alongside Jarama and Guadalajara (1937) frustrated Nationalist hopes of a swift victory."
+    ]
+  }
+}
