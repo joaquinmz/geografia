@@ -1,0 +1,287 @@
+{
+ "id": "a-history-of-egypt",
+ "title": {
+  "es": "Historia de Egipto",
+  "en": "History of Egypt"
+ },
+ "era": {
+  "year": [
+   -6000,
+   1798
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:History of Egypt",
+  "es:Historia de Egipto"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia de Egipto",
+    "en": "History of Egypt"
+   },
+   "year": -3150,
+   "card": {
+    "es": "3150 a. C.",
+    "en": "3150 BC"
+   },
+   "camera": {
+    "center": [
+     29,
+     27
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "818"
+   ],
+   "text": {
+    "es": "Los primeros pobladores de Egipto alcanzaron las riberas del río Nilo, por entonces un conglomerado de marismas foco de paludismo, escapando de la desertización del Sahara. Las comunidades originales hicieron habitable el país y se estructuraron en regiones llamadas nomos.",
+    "en": "Egypt, one of the world's oldest civilizations, was unified around 3150 BC by King Narmer. It later came under Persian, Greek, Roman, and Arab rule before being joined to the Ottoman Empire in 1517."
+   },
+   "photo": "All_Gizah_Pyramids.jpg",
+   "videoQuery": [
+    "History of Egypt"
+   ]
+  },
+  {
+   "title": {
+    "es": "Prehistoria",
+    "en": "Predynastic Egypt (pre-3150 BC)"
+   },
+   "year": -6000,
+   "card": {
+    "es": "6000 a. C.",
+    "en": "6000 BC"
+   },
+   "camera": {
+    "center": [
+     29,
+     27
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la progresiva retirada de las glaciaciones, se incrementaron los pastizales y las diversas poblaciones indígenas fueron concentrándose empujadas por el proceso de desertización del Sahara. Existían diversas culturas indígenas identificables por sus diferentes utensilios, objetos cerámicos y ritos funerarios.",
+    "en": "Climate changes and/or overgrazing around 6000 BC began to desiccate the pastoral lands of Egypt, forming the Sahara. Early tribal peoples migrated to the Nile River, where they developed a settled agricultural economy and more centralized society."
+   },
+   "videoQuery": [
+    "History of Egypt Predynastic Egypt (pre-3150 BC)",
+    "History of Egypt"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia Antigua: el Imperio faraónico",
+    "en": "Dynastic Egypt (3150–332 BC)"
+   },
+   "year": -3150,
+   "card": {
+    "es": "3150 a. C.",
+    "en": "3150 BC"
+   },
+   "camera": {
+    "center": [
+     29,
+     27
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el denominado Imperio Antiguo, durante la tercera dinastía, con Dyeser, encontramos un dominio del arte y la arquitectura monumental en piedra.",
+    "en": "A unified kingdom was formed in 3150 BC by King Menes, leading to a series of dynasties that ruled Egypt for the next three millennia. Egyptian culture flourished during this long period and remained distinctively Egyptian in its religion, arts, language and customs."
+   },
+   "videoQuery": [
+    "History of Egypt Dynastic Egypt (3150–332 BC)",
+    "History of Egypt"
+   ]
+  },
+  {
+   "title": {
+    "es": "La dominación griega y romana",
+    "en": "Greek rule"
+   },
+   "year": -305,
+   "card": {
+    "es": "305 a. C.",
+    "en": "305 BC"
+   },
+   "camera": {
+    "center": [
+     29,
+     27
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Egipto cayó bajo la influencia de la cultura griega con la mera presencia durante menos de un año de Alejandro Magno que modificó completamente la organización persa y se hizo nombrar faraón. Muerto Alejandro, el general macedonio Ptolomeo I Sóter, que ya era gobernador según un reparto realizado por los propios generales alejandrinos, se proclama rey en el 305 a. C.",
+    "en": "To gain recognition by the native Egyptian populace, they named themselves as the successors to the Pharaohs. The later Ptolemies took on Egyptian traditions, had themselves portrayed on public monuments in Egyptian style and dress, and participated in Egyptian religious life."
+   },
+   "videoQuery": [
+    "History of Egypt Greek rule",
+    "History of Egypt"
+   ]
+  },
+  {
+   "title": {
+    "es": "Egipto islámico",
+    "en": "Roman Egypt"
+   },
+   "year": -305,
+   "camera": {
+    "center": [
+     29,
+     27
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A la muerte de Teodosio, el Imperio queda dividido hasta que en el año 476 Odoacro depone al último emperador del Imperio romano de Occidente, Rómulo Augústulo. El Oriental, con capital en Constantinopla, consiguió mantenerse con las provincias de Grecia, Balcanes, Asia Menor, Palestina, Siria y Egipto, estas tres últimas las más ricas que abastecían al resto.",
+    "en": "Shipping from Egypt regularly reached India and Ethiopia among other international destinations. It was also a leading scientific and technological center of the Empire. Scholars such as Ptolemy, Hypatia, and Heron broke new ground in astronomy, mathematics, and other disciplines."
+   },
+   "videoQuery": [
+    "History of Egypt Roman Egypt",
+    "History of Egypt"
+   ]
+  },
+  {
+   "title": {
+    "es": "Egipto medieval",
+    "en": "Early Islamic Egypt"
+   },
+   "year": -305,
+   "camera": {
+    "center": [
+     29,
+     27
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En los momentos finales del califato fatimí el país estaba en crisis, por una parte amenazado por los cruzados, que habían ocupado Ascalón y amenazaban la frontera aliados con los bizantinos, y por otra en guerra civil entre los diversos aspirantes al cargo de visir.",
+    "en": "The final loss of Egypt was of incalculable significance to the Byzantine Empire, which had relied on Egypt for many agricultural and manufactured goods. When they defeated the Byzantine armies in Egypt, the Arabs brought Sunni Islam to the country."
+   },
+   "videoQuery": [
+    "History of Egypt Early Islamic Egypt",
+    "History of Egypt"
+   ]
+  },
+  {
+   "title": {
+    "es": "Edad Moderna",
+    "en": "Late Medieval Egypt"
+   },
+   "year": 1516,
+   "card": {
+    "es": "1516",
+    "en": "1516"
+   },
+   "camera": {
+    "center": [
+     29,
+     27
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el 1516, el sultán otomano Selim I derrotó a los mamelucos en Alepo y en El Cairo en 1517. Egipto fue considerado Estado vasallo, no provincia, y será gobernado en este tiempo por los bajás y los beyes.",
+    "en": "Muslim rulers nominated by the Islamic Caliphate remained in control of Egypt for the next six centuries, with Cairo as the seat of the Caliphate under the Fatimids. With the end of the Kurdish Ayyubid dynasty, the Mamluks, a Turco-Circassian military caste, took control about 1250."
+   },
+   "videoQuery": [
+    "History of Egypt Late Medieval Egypt",
+    "History of Egypt"
+   ]
+  },
+  {
+   "title": {
+    "es": "Egipto moderno",
+    "en": "Ottoman Egypt"
+   },
+   "year": 1798,
+   "card": {
+    "es": "1798",
+    "en": "1798"
+   },
+   "camera": {
+    "center": [
+     29,
+     27
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la ocupación francesa de Egipto en 1798 por Napoleón, se reconoce por el Imperio otomano en la persona de Mehmet Alí como la dinastía heredera del trono del país en 1805.",
+    "en": "Portuguese traders took over their trade. Egypt suffered six famines between 1687 and 1731. The 1784 famine cost it roughly one-sixth of its population. The brief French invasion of Egypt led by Napoleon Bonaparte began in 1798."
+   },
+   "videoQuery": [
+    "History of Egypt Ottoman Egypt",
+    "History of Egypt"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Tras la ocupación francesa de Egipto en ____ por Napoleón, se reconoce por el Imperio otomano en la persona de Mehmet Alí como la dinastía heredera del trono del país en 1805.»",
+     "en": "Which year is missing? “The brief French invasion of Egypt led by Napoleon Bonaparte began in ____.”"
+    },
+    "options": [
+     {
+      "es": "1801",
+      "en": "1801"
+     },
+     {
+      "es": "1805",
+      "en": "1805"
+     },
+     {
+      "es": "1798",
+      "en": "1798"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Tras la ocupación francesa de Egipto en 1798 por Napoleón, se reconoce por el Imperio otomano en la persona de Mehmet Alí como la dinastía heredera del trono del país en 1805.",
+     "en": "The brief French invasion of Egypt led by Napoleon Bonaparte began in 1798."
+    }
+   }
+  }
+ ],
+ "summary": {
+  "es": [
+   "Los primeros pobladores de Egipto alcanzaron las riberas del río Nilo, por entonces un conglomerado de marismas foco de paludismo, escapando de la desertización del Sahara.",
+   "En el denominado Imperio Antiguo, durante la tercera dinastía, con Dyeser, encontramos un dominio del arte y la arquitectura monumental en piedra.",
+   "En los momentos finales del califato fatimí el país estaba en crisis, por una parte amenazado por los cruzados, que habían ocupado Ascalón y amenazaban la frontera aliados con los bizantinos, y por otra en guerra civil entre los diversos aspirantes al cargo de visir.",
+   "Tras la ocupación francesa de Egipto en 1798 por Napoleón, se reconoce por el Imperio otomano en la persona de Mehmet Alí como la dinastía heredera del trono del país en 1805."
+  ],
+  "en": [
+   "Egypt, one of the world's oldest civilizations, was unified around 3150 BC by King Narmer.",
+   "A unified kingdom was formed in 3150 BC by King Menes, leading to a series of dynasties that ruled Egypt for the next three millennia.",
+   "The final loss of Egypt was of incalculable significance to the Byzantine Empire, which had relied on Egypt for many agricultural and manufactured goods.",
+   "Portuguese traders took over their trade."
+  ]
+ }
+}

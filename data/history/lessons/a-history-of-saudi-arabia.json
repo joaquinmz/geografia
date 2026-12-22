@@ -1,0 +1,283 @@
+{
+ "id": "a-history-of-saudi-arabia",
+ "title": {
+  "es": "Historia de Arabia Saudita",
+  "en": "History of Saudi Arabia"
+ },
+ "era": {
+  "year": [
+   570,
+   1916
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:History of Saudi Arabia",
+  "es:Historia de Arabia Saudita"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia de Arabia Saudita",
+    "en": "History of Saudi Arabia"
+   },
+   "year": 1727,
+   "card": {
+    "es": "1727",
+    "en": "1727"
+   },
+   "camera": {
+    "center": [
+     44.12,
+     23.72
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "682"
+   ],
+   "text": {
+    "es": "La historia de Arabia Saudita cubre muchos miles de años y habitantes de diferentes culturas. Entre ellas están la civilización Al Maqar, que ya sabía domar caballos hace 9.000 años, y la antigua cultura Dilmun, que se extendió a lo largo del golfo Pérsico y que coexistió con civilizaciones tan arcanas como la de los sumerios o los egipcios.",
+    "en": "The history of Saudi Arabia as a nation state began with the emergence of the Al Saud dynasty in central Arabia in 1727 and the subsequent establishment of the Emirate of Diriyah."
+   },
+   "photo": "Ikhwan_(cropped).jpg",
+   "videoQuery": [
+    "History of Saudi Arabia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia de Arabia Saudita",
+    "en": "Prehistoric Arabia"
+   },
+   "year": 1727,
+   "camera": {
+    "center": [
+     44.12,
+     23.72
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Arabia Saudita tuvo relaciones comerciales con muchas partes del mundo antiguo, pero el cálido y duro clima hizo difíciles los asentamientos durante largos períodos de tiempo, aunque existieron algunos asentamientos prolongados alrededor de oasis.",
+    "en": "There is evidence that human habitation in the Arabian Peninsula dates back to about 63,000 years ago. Nevertheless, stone tools from the Middle Paleolithic age, along with fossils of other animals discovered at Ti's al Ghadah, in northwestern Saudi Arabia, might imply that hominids migrated through a \"Green Arabia\" between 300,000 and 500,000 years ago."
+   },
+   "videoQuery": [
+    "History of Saudi Arabia Prehistoric Arabia",
+    "History of Saudi Arabia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Arabia preislámica",
+    "en": "Antiquity and pre-Islamic period"
+   },
+   "year": 1727,
+   "camera": {
+    "center": [
+     44.12,
+     23.72
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Hay evidencia de que la habitación humana en la península arábiga se remonta a hace unos 63 000 años. Sin embargo, las herramientas de piedra de la edad del Paleolítico Medio, junto con los fósiles de otros animales descubiertos en Ti's al Ghadah, en el noroeste de Arabia Saudita, podrían implicar que los homínidos emigraron…",
+    "en": "Archaeological and literary evidence indicates that the Arabian Peninsula was home to a variety of cultures and polities long before the rise of Islam. Ancient Greek and Roman geographers divided the region into three zones: Arabia Petraea, Arabia Deserta, and Arabia Felix."
+   },
+   "videoQuery": [
+    "History of Saudi Arabia Antiquity and pre-Islamic period",
+    "History of Saudi Arabia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Arabia preislámica",
+    "en": "Prehistoric Arabia"
+   },
+   "year": 1727,
+   "camera": {
+    "center": [
+     44.12,
+     23.72
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La arqueología ha revelado algunas de las primeras civilizaciones asentadas: la civilización Dilmun en el este de la península arábiga, la Zamūd al norte de Hejaz, el Reino de Kinda en el centro, y la civilización Al-Magar en el suroeste de la península arábiga.",
+    "en": "Archaeology has revealed some early settled civilizations: the Dilmun civilization on the east of the Arabian Peninsula, the Thamūd north of the Hejaz, the Kingdom of Kinda in the centre, and the Al-Magar civilization in the southwest of the Arabian Peninsula."
+   },
+   "videoQuery": [
+    "History of Saudi Arabia Prehistoric Arabia",
+    "History of Saudi Arabia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Difusión del Islam",
+    "en": "Spread of Islam"
+   },
+   "year": 570,
+   "card": {
+    "es": "570",
+    "en": "570"
+   },
+   "camera": {
+    "center": [
+     44.12,
+     23.72
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Mahoma, el profeta del Islam, nació en La Meca alrededor de 570 y comenzó a predicar en la ciudad en 610, antes de migrar a Medina en 622. A partir de ahí, él y sus compañeros unieron las tribus de Arabia bajo el estandarte del Islam y crearon un único sistema de gobierno religioso árabe musulmán en la península arábiga.",
+    "en": "Muhammad, the Prophet of Islam, was born in Mecca in about 570 and first began preaching in the city in 610, before migrating to Medina in 622. From there, he and his companions united the tribes of Arabia under the banner of Islam and created a single Arab Muslim religious polity in the Arabian Peninsula."
+   },
+   "videoQuery": [
+    "History of Saudi Arabia Spread of Islam",
+    "History of Saudi Arabia"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Mahoma, el profeta del Islam, nació en La Meca alrededor de ____ y comenzó a predicar en la ciudad en 610, antes de migrar a Medina en 622.»",
+     "en": "Which year is missing? “Muhammad, the Prophet of Islam, was born in Mecca in about ____ and first began preaching in the city in 610, before migrating to Medina in 622.”"
+    },
+    "options": [
+     {
+      "es": "570",
+      "en": "570"
+     },
+     {
+      "es": "610",
+      "en": "610"
+     },
+     {
+      "es": "620",
+      "en": "620"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Mahoma, el profeta del Islam, nació en La Meca alrededor de 570 y comenzó a predicar en la ciudad en 610, antes de migrar a Medina en 622.",
+     "en": "Muhammad, the Prophet of Islam, was born in Mecca in about 570 and first began preaching in the city in 610, before migrating to Medina in 622."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Difusión del Islam",
+    "en": "Spread of Islam"
+   },
+   "year": 632,
+   "card": {
+    "es": "632",
+    "en": "632"
+   },
+   "camera": {
+    "center": [
+     44.12,
+     23.72
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la muerte de Mahoma en 632, Abu Bakr se convirtió en líder de los musulmanes como el primer califa. Después de sofocar una rebelión de las tribus árabes, Abu Bakr atacó el Imperio Bizantino.",
+    "en": "Following Muhammad's death in 632, Abu Bakr became leader of the Muslims as the first caliph. After putting down a rebellion by the Arab tribes, Abu Bakr attacked the Byzantine Empire."
+   },
+   "videoQuery": [
+    "History of Saudi Arabia Spread of Islam",
+    "History of Saudi Arabia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia moderna",
+    "en": "Unification"
+   },
+   "year": 1744,
+   "card": {
+    "es": "1744",
+    "en": "1744"
+   },
+   "camera": {
+    "center": [
+     44.12,
+     23.72
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La historia moderna de Arabia Saudita comienza con un reformador islámico llamado Muhammad ibn Abd-al-Wahhab y un gobernante local llamado Muhammad bin Saud, quienes fundaron el Emirato de Diriyah, también es conocido como Primer Estado saudí en el año 1744, en la parte central de Arabia.",
+    "en": "In 1902, Abdul-Aziz Al Saud, leader of the Al Saud, returned from exile in Kuwait to resume the conflict with the Al Rashid, and seized Riyadh—the first of a series of conquests creating the Third Saudi State, and ultimately leading to the creation of the modern state of Saudi Arabia in 1930."
+   },
+   "videoQuery": [
+    "History of Saudi Arabia Unification",
+    "History of Saudi Arabia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Para más información",
+    "en": "Modern history"
+   },
+   "year": 1916,
+   "card": {
+    "es": "1916",
+    "en": "1916"
+   },
+   "camera": {
+    "center": [
+     44.12,
+     23.72
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Bowen, Wayne H. The History of Saudi Arabia Determann, Jörg. Historiography in Saudi Arabia: Globalization and the State in the Middle East The Making of Saudi Arabia, 1916–1936: From Chieftaincy to Monarchical State",
+    "en": "In February 1945, Abdulaziz and U.S. President Franklin D. Roosevelt met aboard the USS Quincy in the Suez Canal. There they made a historic handshake agreement, whereby Saudi Arabia would supply oil to the United States in exchange for American military protection of the Saudi regime."
+   },
+   "videoQuery": [
+    "History of Saudi Arabia Modern history",
+    "History of Saudi Arabia"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La historia de Arabia Saudita cubre muchos miles de años y habitantes de diferentes culturas.",
+   "Hay evidencia de que la habitación humana en la península arábiga se remonta a hace unos 63 000 años. Sin embargo, las herramientas de piedra de la edad del Paleolítico Medio, junto con los fósiles de otros animales descubiertos en Ti's al Ghadah, en el noroeste de Arabia Saudita, podrían implicar que los homínidos emigraron…",
+   "Tras la muerte de Mahoma en 632, Abu Bakr se convirtió en líder de los musulmanes como el primer califa.",
+   "Bowen, Wayne H. The History of Saudi Arabia Determann, Jörg. Historiography in Saudi Arabia: Globalization and the State in the Middle East The Making of Saudi Arabia, 1916–1936: From Chieftaincy to Monarchical State"
+  ],
+  "en": [
+   "The history of Saudi Arabia as a nation state began with the emergence of the Al Saud dynasty in central Arabia in 1727 and the subsequent establishment of the Emirate of Diriyah.",
+   "Archaeological and literary evidence indicates that the Arabian Peninsula was home to a variety of cultures and polities long before the rise of Islam.",
+   "Following Muhammad's death in 632, Abu Bakr became leader of the Muslims as the first caliph.",
+   "In February 1945, Abdulaziz and U.S. President Franklin D. Roosevelt met aboard the USS Quincy in the Suez Canal."
+  ]
+ }
+}

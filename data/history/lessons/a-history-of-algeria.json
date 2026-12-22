@@ -1,0 +1,312 @@
+{
+ "id": "a-history-of-algeria",
+ "title": {
+  "es": "Historia de Argelia",
+  "en": "History of Algeria"
+ },
+ "era": {
+  "year": [
+   -4000,
+   1992
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:History of Algeria",
+  "es:Historia de Argelia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia de Argelia",
+    "en": "History of Algeria"
+   },
+   "year": -4000,
+   "camera": {
+    "center": [
+     1,
+     28
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "012"
+   ],
+   "text": {
+    "es": "Gran parte de la historia de Argelia toma lugar en la planicie costera del norte de África, frecuentemente llamada Magreb. Esta fue una región transitada por poblaciones con rumbo hacia Europa o el Oriente Medio, por lo que los habitantes de la región se han visto influenciados por poblaciones de otras áreas, como los cartagineses, los romanos y los vándalos.",
+    "en": "Algeria's history has been shaped by its position between the Mediterranean, the Maghreb, and the Sahara. While much of its political life developed along the northern coastal plains, the region's deeper foundations lie in indigenous Amazigh societies, including the Numidians, who formed one of the earliest known states in the area."
+   },
+   "photo": "Side_face_(2).jpg",
+   "videoQuery": [
+    "History of Algeria"
+   ]
+  },
+  {
+   "title": {
+    "es": "Prehistoria",
+    "en": "Prehistory"
+   },
+   "year": 1992,
+   "card": {
+    "es": "1992",
+    "en": "1992"
+   },
+   "camera": {
+    "center": [
+     1,
+     28
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se ha demostrado evidencia de ocupación humana en Argelia con el descubrimiento de unas herramientas de piedra de 1.8 millones de años de antigüedad en Ain Hanech en 1992. En 1954, C. Arambourg descubrió fósiles de Homo erectus que databan de hace 700 000 años. Se desarrolló una civilización neolítica en el Magreb, entre el…",
+    "en": "Evidence of the early human occupation of Algeria is demonstrated by the discovery of 1.8 million year old Oldowan stone tools found at Ain Hanech in 1992. In 1954 fossilised Homo erectus bones were discovered by C. Arambourg at Ternefine that are 700,000 years old."
+   },
+   "videoQuery": [
+    "History of Algeria Prehistory",
+    "History of Algeria"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Se ha demostrado evidencia de ocupación humana en Argelia con el descubrimiento de unas herramientas de piedra de 1.8 millones de años de antigüedad en Ain Hanech en ____.»",
+     "en": "Which year is missing? “Evidence of the early human occupation of Algeria is demonstrated by the discovery of 1.8 million year old Oldowan stone tools found at Ain Hanech in ____.”"
+    },
+    "options": [
+     {
+      "es": "1992",
+      "en": "1992"
+     },
+     {
+      "es": "1990",
+      "en": "1990"
+     },
+     {
+      "es": "1963",
+      "en": "1963"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Se ha demostrado evidencia de ocupación humana en Argelia con el descubrimiento de unas herramientas de piedra de 1.8 millones de años de antigüedad en Ain Hanech en 1992.",
+     "en": "Evidence of the early human occupation of Algeria is demonstrated by the discovery of 1.8 million year old Oldowan stone tools found at Ain Hanech in 1992."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Edad Antigua",
+    "en": "Numidia"
+   },
+   "year": -4000,
+   "card": {
+    "es": "4000 a. C.",
+    "en": "4000 BC"
+   },
+   "camera": {
+    "center": [
+     1,
+     28
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde el 4000 a. C. los pueblos nativos del norte de África, identificados por los romanos como bereberes, resistieron eficazmente a los invasores fenicios, romanos, vándalos, bizantinos y turcos, aunque sucumbieron finalmente ante las conquistas del islam, por lo que ahora la lengua más hablada es el árabe.",
+    "en": "Numidia was the ancient kingdom of the Numidians located in northwest Africa, initially comprising the territory that now makes up modern-day Algeria, but later expanding across what is today known as Tunisia, Libya, and some parts of Morocco."
+   },
+   "videoQuery": [
+    "History of Algeria Numidia",
+    "History of Algeria"
+   ]
+  },
+  {
+   "title": {
+    "es": "Edad Media",
+    "en": "Roman Empire"
+   },
+   "year": -4000,
+   "camera": {
+    "center": [
+     1,
+     28
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "De acuerdo con los historiadores de la Edad Media, los bereberes se dividieron en dos ramas, Al-Butr y Barnès, también divididas en tribus. Cada región del Magreb está formada por varias tribus.",
+    "en": "Christianity arrived in the 2nd century. By the end of the 4th century, the settled areas had become Christianized, and some Berber tribes had converted en masse. After the fall of the Western Roman Empire, Algeria came under the control of the Vandal Kingdom."
+   },
+   "videoQuery": [
+    "History of Algeria Roman Empire",
+    "History of Algeria"
+   ]
+  },
+  {
+   "title": {
+    "es": "Enclaves españoles",
+    "en": "Medieval Muslim Algeria"
+   },
+   "year": 1529,
+   "card": {
+    "es": "1529",
+    "en": "1529"
+   },
+   "camera": {
+    "center": [
+     1,
+     28
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La política expansionista española en el Norte de África comenzó con los Reyes Católicos y el regente Francisco Jiménez de Cisneros, una vez terminada la Reconquista. De esta forma, varios pueblos y avanzadas en la costa argelina fueron conquistados y ocupados: Mazalquivir, Orán, Argel y Bugía. Los españoles dejaron Argel en 1529, Bugía en 1554 y Mazalquivir y Orán en 1708.",
+    "en": "From the 8th century Umayyad conquest of North Africa led by Musa bin Nusayr, Arab conquest started. The 11th century invasion of migrants from the Arabian peninsula brought oriental tribal customs."
+   },
+   "videoQuery": [
+    "History of Algeria Medieval Muslim Algeria",
+    "History of Algeria"
+   ]
+  },
+  {
+   "title": {
+    "es": "Argelia otomana",
+    "en": "Regency of Algiers"
+   },
+   "year": 1516,
+   "card": {
+    "es": "1516",
+    "en": "1516"
+   },
+   "camera": {
+    "center": [
+     1,
+     28
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Bajo la regencia de Khair ad Din, Argelia se convirtió en el centro de la autoridad otomana en el Magreb. Durante 300 años, Argelia fue una provincia del Imperio Otomano, con Argel como su capital.",
+    "en": "The Regency of Algiers was a state in North Africa lasting from 1516 to 1830, until it was conquered by the French."
+   },
+   "videoQuery": [
+    "History of Algeria Regency of Algiers",
+    "History of Algeria"
+   ]
+  },
+  {
+   "title": {
+    "es": "Argelia francesa (1830-1962)",
+    "en": "French rule"
+   },
+   "year": 1830,
+   "card": {
+    "es": "1830",
+    "en": "1830"
+   },
+   "camera": {
+    "center": [
+     1,
+     28
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los límites del Norte de África han cambiado durante diversas etapas de las conquistas. Las fronteras de la Argelia moderna fueron creadas por los franceses, quienes comenzaron a colonizar en 1830.",
+    "en": "North African boundaries have shifted during various stages of the conquests. The borders of modern Algeria were expanded by the French, whose colonization began in 1830, though it was not fully conquered and pacified until 1903."
+   },
+   "videoQuery": [
+    "History of Algeria French rule",
+    "History of Algeria"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Las fronteras de la Argelia moderna fueron creadas por los franceses, quienes comenzaron a colonizar en ____.»",
+     "en": "Which year is missing? “The borders of modern Algeria were expanded by the French, whose colonization began in ____, though it was not fully conquered and pacified until 1903.”"
+    },
+    "options": [
+     {
+      "es": "1830",
+      "en": "1830"
+     },
+     {
+      "es": "1827",
+      "en": "1827"
+     },
+     {
+      "es": "1815",
+      "en": "1815"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Las fronteras de la Argelia moderna fueron creadas por los franceses, quienes comenzaron a colonizar en 1830.",
+     "en": "The borders of modern Algeria were expanded by the French, whose colonization began in 1830, though it was not fully conquered and pacified until 1903."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Argelia independiente (desde 1962)",
+    "en": "Independent Algeria"
+   },
+   "year": 1962,
+   "card": {
+    "es": "1962",
+    "en": "1962"
+   },
+   "camera": {
+    "center": [
+     1,
+     28
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras décadas de demanda para una mayor autonomía, se desencadenó la guerra de independencia que se libró entre los ejércitos Francia y el Frente de Liberación Nacional de Argelia durante 7 años y culminó con la victoria de Argelia y la subsecuente independencia de la colonia.",
+    "en": "The Algerian independence referendum was held in French Algeria on 1 July 1962, passing with 99.72% of the vote. As a result, France declared Algeria independent on 3 July. On 8 September 1963, the first Algerian constitution was adopted by nationwide referendum under close supervision by the National Liberation Front."
+   },
+   "videoQuery": [
+    "History of Algeria Independent Algeria",
+    "History of Algeria"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Gran parte de la historia de Argelia toma lugar en la planicie costera del norte de África, frecuentemente llamada Magreb.",
+   "Desde el 4000 a. C. los pueblos nativos del norte de África, identificados por los romanos como bereberes, resistieron eficazmente a los invasores fenicios, romanos, vándalos, bizantinos y turcos, aunque sucumbieron finalmente ante las conquistas del islam, por lo que ahora la lengua más hablada es el árabe.",
+   "Bajo la regencia de Khair ad Din, Argelia se convirtió en el centro de la autoridad otomana en el Magreb.",
+   "Tras décadas de demanda para una mayor autonomía, se desencadenó la guerra de independencia que se libró entre los ejércitos Francia y el Frente de Liberación Nacional de Argelia durante 7 años y culminó con la victoria de Argelia y la subsecuente independencia de la colonia."
+  ],
+  "en": [
+   "Algeria's history has been shaped by its position between the Mediterranean, the Maghreb, and the Sahara.",
+   "Numidia was the ancient kingdom of the Numidians located in northwest Africa, initially comprising the territory that now makes up modern-day Algeria, but later expanding across what is today known as Tunisia, Libya, and some parts of Morocco.",
+   "The Regency of Algiers was a state in North Africa lasting from 1516 to 1830, until it was conquered by the French.",
+   "The Algerian independence referendum was held in French Algeria on 1 July 1962, passing with 99.72% of the vote."
+  ]
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "id": "a-history-of-thailand",
+ "title": {
+  "es": "Historia de Tailandia",
+  "en": "History of Thailand"
+ },
+ "era": {
+  "year": [
+   -3600,
+   1973
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:History of Thailand",
+  "es:Historia de Tailandia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia de Tailandia",
+    "en": "History of Thailand"
+   },
+   "year": -1500,
+   "card": {
+    "es": "1500 a. C.",
+    "en": "1500 BC"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Historia de Tailandia comienza con la migración de los tailandeses en lo que hoy se conoce como Tailandia durante el primer milenio de nuestra era. Anteriormente a esto, habían existido civilizaciones en la edad de bronce y edad de hierro por varios miles de años, y posteriormente reinos Mon, Malayo y Jemer.",
+    "en": "The History of Thailand begins with the earliest Bronze and Iron Age sites such as Ban Chiang around 1500 BCE. The region of present-day Thailand was inhabited by the main indigenous groups: Mon, Lawa, Khmer, and Malay in the 1st millennium."
+   },
+   "photo": "Carte_des_Royaumes_de_Siam,_Tunquin,_Pegu_(Kingdoms_Map)_1770_Bellin_Schley.jpg",
+   "videoQuery": [
+    "History of Thailand"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia antigua",
+    "en": "Etymology"
+   },
+   "year": -3600,
+   "card": {
+    "es": "3600 a. C.",
+    "en": "3600 BC"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El yacimiento arqueológico más grande en Tailandia es Ban Chiang. Fechar objetos de este sitio es controvertido, pero se acepta que al menos hacia el 3600 a. C. Los habitantes habían desarrollado herramientas de bronce y habían comenzado a cultivar arroz húmedo, dando ímpetu a la organización social y política.",
+    "en": "The name Siam may have originated from Pali, Sanskrit श्याम, or Mon ရာမည, with likely the same root as Shan and Ahom. The Thai country name has mostly been Mueang Thai."
+   },
+   "videoQuery": [
+    "History of Thailand Etymology",
+    "History of Thailand"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sukhothai y Lannathai",
+    "en": "Prehistory"
+   },
+   "year": -3600,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los tailandeses creen que la fundación de su nación fue en el siglo XIII.",
+    "en": "Mainland Southeast Asia was home to various indigenous communities for up to 100,000 years. The discovery of Homo erectus fossils such as Lampang man is an example of archaic hominids."
+   },
+   "videoQuery": [
+    "History of Thailand Prehistory",
+    "History of Thailand"
+   ]
+  },
+  {
+   "title": {
+    "es": "Ayutthaya",
+    "en": "Etymology"
+   },
+   "year": 1455,
+   "card": {
+    "es": "1455",
+    "en": "1455"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El primer monarca del reino de Ayutthaya, Ramathibodi I, hizo dos contribuciones importantes a la historia tailandesa: estableció y fomentó el budismo theravada como religión oficial, para diferenciarse del reino hindú de Angkor, y recopiló el Dharmashastra, un código legal basado en fuentes hindúes y costumbres tailandesas.",
+    "en": "The country's designation as Siam by Westerners likely came from the Portuguese. Portuguese chronicles noted that Borommatrailokkanat, king of Ayutthaya, sent an expedition to the Malacca Sultanate, at the southern tip of the Malay Peninsula, in 1455."
+   },
+   "videoQuery": [
+    "History of Thailand Etymology",
+    "History of Thailand"
+   ]
+  },
+  {
+   "title": {
+    "es": "Periodo de Bangkok",
+    "en": "Thonburi period (1767–1782)"
+   },
+   "year": 1767,
+   "card": {
+    "es": "1767",
+    "en": "1767"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de más de 400 años de dominio en 1767, el reino de Ayutthaya cayó ante la invasión del ejército birmano. Su capital fue incendiada y el territorio fue dividido.",
+    "en": "After more than 400 years of power, in 1767, the Kingdom of Ayutthaya was brought down by invading Burmese armies, its capital destroyed, and the territory split. Despite its complete defeat and occupation by Burma, Siam made a rapid recovery."
+   },
+   "videoQuery": [
+    "History of Thailand Thonburi period (1767–1782)",
+    "History of Thailand"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Después de más de 400 años de dominio en ____, el reino de Ayutthaya cayó ante la invasión del ejército birmano.»",
+     "en": "Which year is missing? “After more than 400 years of power, in ____, the Kingdom of Ayutthaya was brought down by invading Burmese armies, its capital destroyed, and the territory split.”"
+    },
+    "options": [
+     {
+      "es": "1767",
+      "en": "1767"
+     },
+     {
+      "es": "1769",
+      "en": "1769"
+     },
+     {
+      "es": "1774",
+      "en": "1774"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Después de más de 400 años de dominio en 1767, el reino de Ayutthaya cayó ante la invasión del ejército birmano.",
+     "en": "After more than 400 years of power, in 1767, the Kingdom of Ayutthaya was brought down by invading Burmese armies, its capital destroyed, and the territory split."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Fin de la Monarquía Absoluta (1932) y sus consecuencias",
+    "en": "Sukhothai period (1238–1438)"
+   },
+   "year": 1238,
+   "card": {
+    "es": "1238",
+    "en": "1238"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El golpe de Estado siamés de 1932 transformó el gobierno de Tailandia de una monarquía absoluta a una monarquía constitucional. El Rey Prajadhipok inicialmente aceptó este cambio pero luego abdicó a favor de su sobrino de diez años Ananda Mahidol, quien reinó como Rama VIII de Tailandia.",
+    "en": "Multiple Thai city-states gradually became independent of the weakened Khmer Empire. Sukhothai was established as a strong sovereign kingdom by Si Inthrathit in 1238 CE. A political feature which \"classic\" Thai historians call \"father governs children\" existed at this time."
+   },
+   "videoQuery": [
+    "History of Thailand Sukhothai period (1238–1438)",
+    "History of Thailand"
+   ]
+  },
+  {
+   "title": {
+    "es": "Tailandia, desde 1945 hasta la revolución del 73",
+    "en": "Ayutthaya period (1351–1767)"
+   },
+   "year": 1946,
+   "card": {
+    "es": "1946",
+    "en": "1946"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1946 el rey Mahidol fallece y su hermano Bhumidol se corona como Rama IX. En 1947 el nuevo rey firma y promulga una nueva constitución por lo que se crea un nuevo parlamento de 2 cámaras: 100 senadores y 240 de la Casa de Representantes.",
+    "en": "Ayutthaya was founded as a port city on a small island at the confluence of the Chao Phraya, the Pa Sak, and the Lopburi river. The name Ayutthaya is derived from the legendary Indian city Ayodhya in Sanskrit texts."
+   },
+   "videoQuery": [
+    "History of Thailand Ayutthaya period (1351–1767)",
+    "History of Thailand"
+   ]
+  },
+  {
+   "title": {
+    "es": "La Historia de Tailandia tras 1973",
+    "en": "Ayutthaya period (1351–1767)"
+   },
+   "year": 1973,
+   "card": {
+    "es": "1973",
+    "en": "1973"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Historia de Tailandia desde 1973 ha sido una serie de transiciones difíciles y, en ocasiones, sangrientas, entre el poder militar y el civil. La revolución de 1973 fue seguida de una breve e inestable democracia, a su vez seguida del retorno a un régimen militar llevado al poder por un golpe de Estado en 1976.",
+    "en": "Due to its strategic and defensible location, Ayutthaya quickly became powerful, politically, and economically. The Kingdom of Ayutthaya was established in 1351 by King Uthong when he centralized power and integrated the Lavo Kingdom, Suphannaphum, and Ayutthaya City."
+   },
+   "videoQuery": [
+    "History of Thailand Ayutthaya period (1351–1767)",
+    "History of Thailand"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Historia de Tailandia comienza con la migración de los tailandeses en lo que hoy se conoce como Tailandia durante el primer milenio de nuestra era.",
+   "Los tailandeses creen que la fundación de su nación fue en el siglo XIII.",
+   "El golpe de Estado siamés de 1932 transformó el gobierno de Tailandia de una monarquía absoluta a una monarquía constitucional.",
+   "La Historia de Tailandia desde 1973 ha sido una serie de transiciones difíciles y, en ocasiones, sangrientas, entre el poder militar y el civil."
+  ],
+  "en": [
+   "The History of Thailand begins with the earliest Bronze and Iron Age sites such as Ban Chiang around 1500 BCE.",
+   "Mainland Southeast Asia was home to various indigenous communities for up to 100,000 years.",
+   "Multiple Thai city-states gradually became independent of the weakened Khmer Empire.",
+   "Due to its strategic and defensible location, Ayutthaya quickly became powerful, politically, and economically."
+  ]
+ }
+}

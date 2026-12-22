@@ -1,0 +1,292 @@
+{
+ "id": "a-history-of-the-united-kingdom",
+ "title": {
+  "es": "Historia del Reino Unido",
+  "en": "History of the United Kingdom"
+ },
+ "era": {
+  "year": [
+   1707,
+   2020
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:History of the United Kingdom",
+  "es:Historia del Reino Unido"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia del Reino Unido",
+    "en": "History of the United Kingdom"
+   },
+   "year": 1707,
+   "card": {
+    "es": "1707",
+    "en": "1707"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Para periodos anteriores a 1707 ver Historia de Inglaterra, Historia de Irlanda, Historia de Gales e Historia de Escocia. Entre 1707 y 1801, consultar Historia de Gran Bretaña",
+    "en": "The history of the United Kingdom begins in 1707 with the Treaty of Union and Acts of Union. The core of the United Kingdom as a unified state came into being with the political union of the kingdoms of England and Scotland, into a new unitary state called Great Britain."
+   },
+   "photo": "Articles_of_Union.jpg",
+   "videoQuery": [
+    "History of the United Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Siglo XVIII",
+    "en": "18th century"
+   },
+   "year": 1707,
+   "card": {
+    "es": "1707",
+    "en": "1707"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Reino de Gran Bretaña se creó el 1 de mayo de 1707, como resultado de la unión política del Reino de Inglaterra y del Reino de Escocia según el Tratado de la Unión. Permitió que los dos reinos fueran combinados en un solo reino, uniendo los dos parlamentos en uno solo, el Parlamento de…",
+    "en": "The Kingdom of Great Britain came into being on 1 May 1707, as a result of the political union of the Kingdom of England and the Kingdom of Scotland under the Treaty of Union."
+   },
+   "videoQuery": [
+    "History of the United Kingdom 18th century",
+    "History of the United Kingdom"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El Reino de Gran Bretaña se creó el 1 de mayo de ____, como resultado de la unión política del Reino de Inglaterra y del Reino de Escocia según el Tratado de la Unión. Permitió que los dos reinos fueran combinados en un solo reino, uniendo los dos parlamentos en uno solo, el Parlamento de…»",
+     "en": "Which year is missing? “The Kingdom of Great Britain came into being on 1 May ____, as a result of the political union of the Kingdom of England and the Kingdom of Scotland under the Treaty of Union.”"
+    },
+    "options": [
+     {
+      "es": "1707",
+      "en": "1707"
+     },
+     {
+      "es": "1701",
+      "en": "1701"
+     },
+     {
+      "es": "1713",
+      "en": "1713"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El Reino de Gran Bretaña se creó el 1 de mayo de 1707, como resultado de la unión política del Reino de Inglaterra y del Reino de Escocia según el Tratado de la Unión. Permitió que los dos reinos fueran combinados en un solo reino, uniendo los dos parlamentos en uno solo, el Parlamento de…",
+     "en": "The Kingdom of Great Britain came into being on 1 May 1707, as a result of the political union of the Kingdom of England and the Kingdom of Scotland under the Treaty of Union."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Siglo XVIII",
+    "en": "18th century"
+   },
+   "year": 1713,
+   "card": {
+    "es": "1713",
+    "en": "1713"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Inglaterra y Escocia también continuaron con su propio sistema de educación. Mientras tanto, la larga Guerra de Sucesión española estaba en marcha con Francia. Tras los Tratados de Utrecht y Rastadt en 1713, y 1714, la guerra terminó.",
+    "en": "This combined the two kingdoms into a single kingdom and merged the two parliaments into a single parliament of Great Britain. Queen Anne became the first monarch of the new Great Britain."
+   },
+   "videoQuery": [
+    "History of the United Kingdom 18th century",
+    "History of the United Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución industrial",
+    "en": "1800 to 1837"
+   },
+   "year": 1801,
+   "card": {
+    "es": "1801",
+    "en": "1801"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución industrial se desarrolló en Inglaterra antes que en cualquier otra nación europea, con nuevos inventos: hiladora Jenny, hilares hidráulicos, máquinas de vapor, arado de hierro, locomotoras, vacunas, etc, transformando la forma de vida medieval.",
+    "en": "On 1 January 1801, the Great Britain and Ireland joined to form the United Kingdom of Great Britain and Ireland. The legislative union of Great Britain and Ireland was brought about by the Act of Union 1800, creating the \"United Kingdom of Great Britain and Ireland\"."
+   },
+   "videoQuery": [
+    "History of the United Kingdom 1800 to 1837",
+    "History of the United Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución industrial",
+    "en": "Victorian era"
+   },
+   "year": 1837,
+   "card": {
+    "es": "1837",
+    "en": "1837"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "No obstante, los grupos sociales se vieron influidos por dicha revolución de forma desigual. La vieja élite nobiliaria continuaba siendo el grupo más poderoso. Fue el grupo menos afectado por los cambios.",
+    "en": "Queen Victoria ascended the throne in 1837, aged 18. Her long reign until 1901 saw Britain reach the zenith of its economic and political power. Exciting new technologies such as steam ships, railways, photography, and telegraphs appeared, making the world faster-paced."
+   },
+   "videoQuery": [
+    "History of the United Kingdom Victorian era",
+    "History of the United Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Auge y caída del Imperio británico (1800-1997)",
+    "en": "Victorian era"
+   },
+   "year": 1801,
+   "card": {
+    "es": "1801",
+    "en": "1801"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1801, Gran Bretaña e Irlanda se unifican en un solo reino, el Reino Unido de Gran Bretaña e Irlanda. Las guerras napoleónicas fueron una serie de conflictos librados entre el Primer Imperio Francés bajo Napoleón y una serie fluctuante de coaliciones europeas.",
+    "en": "Britain remained mostly inactive in Continental politics, and it was not affected by the wave of revolutions in 1848. The Victorian era saw the fleshing out of the second British Empire."
+   },
+   "videoQuery": [
+    "History of the United Kingdom Victorian era",
+    "History of the United Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Auge y caída del Imperio británico (1800-1997)",
+    "en": "Early 20th century (1901–1918)"
+   },
+   "year": 1914,
+   "card": {
+    "es": "1914",
+    "en": "1914"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las guerras se originaron en las fuerzas políticas surgidas de la Revolución Francesa y de las Guerras Revolucionarias Francesas, y produjeron un periodo de dominación francesa de la Europa Continental.",
+    "en": "In 1914 it apparently \"solved\" the problem of Irish Home Rule, but when the war broke out the solution was shelved. H. H. Asquith was Liberal Prime Minister between 1908 and 1916, followed by David Lloyd George, 1916–1922."
+   },
+   "videoQuery": [
+    "History of the United Kingdom Early 20th century (1901–1918)",
+    "History of the United Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Comienzos del siglo XXI (2001-presente)",
+    "en": "Interwar era 1918–1939"
+   },
+   "year": 2020,
+   "card": {
+    "es": "2020",
+    "en": "2020"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 1 de enero de 2020 se hizo efectivo el Brexit, la salida del Reino Unido de la Unión Europea. El 8 de septiembre de 2022 falleció la reina Isabel II, convirtiéndose en rey Carlos III.",
+    "en": "Historian Arthur Marwick sees a radical transformation of British society resulting from the Great War, that swept away many old attitudes and brought in a more equalitarian society. He sees the famous literary pessimism of the 1920s as misplaced, arguing there were major positive long-term consequences of the war to British society."
+   },
+   "videoQuery": [
+    "History of the United Kingdom Interwar era 1918–1939",
+    "History of the United Kingdom"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Para periodos anteriores a 1707 ver Historia de Inglaterra, Historia de Irlanda, Historia de Gales e Historia de Escocia.",
+   "Inglaterra y Escocia también continuaron con su propio sistema de educación. Mientras tanto, la larga Guerra de Sucesión española estaba en marcha con Francia.",
+   "En 1801, Gran Bretaña e Irlanda se unifican en un solo reino, el Reino Unido de Gran Bretaña e Irlanda.",
+   "El 1 de enero de 2020 se hizo efectivo el Brexit, la salida del Reino Unido de la Unión Europea."
+  ],
+  "en": [
+   "The history of the United Kingdom begins in 1707 with the Treaty of Union and Acts of Union.",
+   "This combined the two kingdoms into a single kingdom and merged the two parliaments into a single parliament of Great Britain.",
+   "Britain remained mostly inactive in Continental politics, and it was not affected by the wave of revolutions in 1848.",
+   "Historian Arthur Marwick sees a radical transformation of British society resulting from the Great War, that swept away many old attitudes and brought in a more equalitarian society."
+  ]
+ }
+}

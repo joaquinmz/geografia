@@ -1,0 +1,266 @@
+{
+ "id": "a-history-of-peru",
+ "title": {
+  "es": "Historia del Perú",
+  "en": "History of Peru"
+ },
+ "era": {
+  "year": [
+   -3500,
+   1780
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:History of Peru",
+  "es:Historia del Perú"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia del Perú",
+    "en": "History of Peru"
+   },
+   "year": -3500,
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "604"
+   ],
+   "text": {
+    "es": "La historia del Perú es la historia de los diferentes pobladores del actual territorio peruano, desde los vestigios más antiguos de ocupación humana hasta nuestros días. Los primeros grupos humanos llegaron hacia fines de la glaciación wisconsiense como cazadores-recolectores.",
+    "en": "The history of Peru spans 15 millennia, extending back through several stages of cultural development along the country's desert coastline and in the Andes mountains. Peru's coast was home to the Norte Chico civilization, the oldest civilization in the Americas and one of the six cradles of civilization in the world."
+   },
+   "photo": "CHAPITRE_VII_Perou_(cropped).jpg",
+   "videoQuery": [
+    "History of Peru"
+   ]
+  },
+  {
+   "title": {
+    "es": "División tradicional",
+    "en": "History of Peru"
+   },
+   "year": 1532,
+   "card": {
+    "es": "1532",
+    "en": "1532"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tradicionalmente, la historia del Perú ha sido dividida de la siguiente manera: Época Prehispánica: Es el periodo más largo de la historia peruana, ya que abarca desde la llegada del primer habitante, hacia 11 000 a. C., hasta la conquista española en 1532.",
+    "en": "When the Spanish arrived in the sixteenth century, the highlands of southern Peru were the center of the Inca Empire, the largest and most advanced state in pre-Columbian America. After the conquest of the Incas, the Spanish Empire established a Viceroyalty with jurisdiction over most of its South American domains."
+   },
+   "videoQuery": [
+    "History of Peru",
+    "History of Peru"
+   ]
+  },
+  {
+   "title": {
+    "es": "Periodo Lítico",
+    "en": "Spanish era"
+   },
+   "year": 1522,
+   "card": {
+    "es": "1522",
+    "en": "1522"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La etapa más extensa de la historia peruana es la que precede a la conquista española del siglo XVI. Las evidencias más antiguas de seres humanos en el Perú permiten suponer que el hombre llegó hace trece mil años procedente de otros continentes, a finales de la última edad glacial, en el Pleistoceno para ser exactos.",
+    "en": "The word Peru may be derived from Birú, the name of a local ruler who lived near the Bay of San Miguel, Panama, in the early 16th century. When his possessions were visited by Spanish explorers in 1522, they were the southernmost part of the New World yet known to Europeans."
+   },
+   "videoQuery": [
+    "History of Peru Spanish era",
+    "History of Peru"
+   ]
+  },
+  {
+   "title": {
+    "es": "Periodo Arcaico",
+    "en": "Pre-Hispanic era"
+   },
+   "year": -3500,
+   "card": {
+    "es": "3500 a. C.",
+    "en": "3500 BC"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La primera parte del Arcaico, conocido como Arcaico Temprano, se extiende de 8000 a 3500 a.C. Luego del retiro progresivo de los glaciares, los cazadores de camélidos y cérvidos colonizaron las punas y los valles alto-andinos.",
+    "en": "Over the next three thousand years, inhabitants switched from nomadic lifestyles to cultivating land, as evidenced from sites such as Jiskairumoko, Kotosh, and Huaca Prieta."
+   },
+   "videoQuery": [
+    "History of Peru Pre-Hispanic era",
+    "History of Peru"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antiguo Perú",
+    "en": "Spanish era"
+   },
+   "year": -1800,
+   "card": {
+    "es": "1800 a. C.",
+    "en": "1800 BC"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En la tercera parte del Precerámico, conocido como Precerámico Tardío o Arcaico, que se extiende de 4000 a 1800 a. C., se caracteriza principalmente por la aparición de la arquitectura monumental con los primeros centros administrativos-ceremoniales o templos.",
+    "en": "Thus, when Francisco Pizarro explored the regions farther south, they came to be designated Birú or Peru. An alternative history is provided by the contemporary writer Inca Garcilasco de la Vega, son of an Inca princess and a conquistador."
+   },
+   "videoQuery": [
+    "History of Peru Spanish era",
+    "History of Peru"
+   ]
+  },
+  {
+   "title": {
+    "es": "Conquista española",
+    "en": "Republican era"
+   },
+   "year": 1532,
+   "card": {
+    "es": "1532",
+    "en": "1532"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 16 de noviembre de 1532, el triunfador de la guerra de sucesión incaica, Atahualpa, se encontró con los conquistadores españoles en la plaza de Cajamarca.",
+    "en": "The republican era of Peru is usually considered to begin after the declaration of independence or the Battle of Ayacucho in 1824, and its periods are modelled after Jorge Basadre's work, Historia de la República del Perú."
+   },
+   "videoQuery": [
+    "History of Peru Republican era",
+    "History of Peru"
+   ]
+  },
+  {
+   "title": {
+    "es": "Virreinato",
+    "en": "Republican era"
+   },
+   "year": 1542,
+   "card": {
+    "es": "1542",
+    "en": "1542"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1542, la Corona Española creó el Virreinato del Perú, que se reorganizó después de la llegada del virrey Francisco de Toledo en 1572. Él puso fin al Estado neoincaico y ejecutó a Túpac Amaru I en la Plaza de Armas del Cusco.",
+    "en": "After the Battle of Ayacucho, Spanish General José de Canterac signed the final capitulation of the Royalist Army in Peru. Despite the Spanish capitulation, relations between both states would not be established until 1879."
+   },
+   "videoQuery": [
+    "History of Peru Republican era",
+    "History of Peru"
+   ]
+  },
+  {
+   "title": {
+    "es": "Independencia",
+    "en": "Pre-Hispanic era"
+   },
+   "year": 1780,
+   "card": {
+    "es": "1780",
+    "en": "1780"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de la rebelión de Túpac Amaru II en 1780, muchos pueblos indígenas buscaban como independizarse de la Corona española, ya que se quejaban de sus abusos, exportación de la minería y mayor influencia de las Reformas Borbónicas.",
+    "en": "Hunting tools dating back to more than 11,000 years ago have been found inside the caves of Pachacamac, Telarmachay, Junin, and Lauricocha. Some of the oldest civilizations appeared circa 6000 BC in the coastal provinces of Chilca and Paracas, and in the highland province of Callejón de Huaylas."
+   },
+   "videoQuery": [
+    "History of Peru Pre-Hispanic era",
+    "History of Peru"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La historia del Perú es la historia de los diferentes pobladores del actual territorio peruano, desde los vestigios más antiguos de ocupación humana hasta nuestros días. Los primeros grupos humanos llegaron hacia fines de la glaciación wisconsiense como cazadores-recolectores.",
+   "La etapa más extensa de la historia peruana es la que precede a la conquista española del siglo XVI.",
+   "El 16 de noviembre de 1532, el triunfador de la guerra de sucesión incaica, Atahualpa, se encontró con los conquistadores españoles en la plaza de Cajamarca.",
+   "Después de la rebelión de Túpac Amaru II en 1780, muchos pueblos indígenas buscaban como independizarse de la Corona española, ya que se quejaban de sus abusos, exportación de la minería y mayor influencia de las Reformas Borbónicas."
+  ],
+  "en": [
+   "The history of Peru spans 15 millennia, extending back through several stages of cultural development along the country's desert coastline and in the Andes mountains.",
+   "The word Peru may be derived from Birú, the name of a local ruler who lived near the Bay of San Miguel, Panama, in the early 16th century.",
+   "The republican era of Peru is usually considered to begin after the declaration of independence or the Battle of Ayacucho in 1824, and its periods are modelled after Jorge Basadre's work, Historia de la República del Perú.",
+   "Hunting tools dating back to more than 11,000 years ago have been found inside the caves of Pachacamac, Telarmachay, Junin, and Lauricocha."
+  ]
+ }
+}
