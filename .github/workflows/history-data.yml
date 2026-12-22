@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: 'candidates | resolve | fetch | further | extra-en | bulk-candidates | bulk-thin | bulk-fetch | lessons-fetch | lessons-media | lessons-media-extra'
+        description: 'candidates | resolve | fetch | further | extra-en | bulk-candidates | bulk-thin | bulk-fetch | lessons-fetch | lessons-media | lessons-media-extra | lessons-video'
         required: true
         default: candidates
       cat:
@@ -66,6 +66,7 @@ jobs:
             lessons-fetch) npm run history:lessons -- fetch $CAT ;;
             lessons-media) npm run history:lessons -- media $CAT ;;
             lessons-media-extra) npm run history:lessons -- media-extra $CAT ;;
+            lessons-video) npm run history:lessons -- video $CAT ;;
             *) echo "Paso desconocido: $STEP"; exit 1 ;;
           esac
         continue-on-error: true

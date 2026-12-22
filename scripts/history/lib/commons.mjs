@@ -97,6 +97,7 @@ export async function getMediaInfos(fileNames) {
         type: video ? 'video' : 'image',
         w: info.width ?? null,
         h: info.height ?? null,
+        duration: info.duration ?? null,
         author: stripHtml(md.Artist?.value) || 'Autor desconocido',
         license,
         licenseUrl: md.LicenseUrl?.value ?? null,
