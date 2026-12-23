@@ -1,0 +1,285 @@
+{
+ "id": "a-mamluk-sultanate",
+ "title": {
+  "es": "Sultanato mameluco de Egipto",
+  "en": "Mamluk Sultanate"
+ },
+ "era": {
+  "year": [
+   1200,
+   1517
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Mamluk Sultanate",
+  "es:Sultanato mameluco de Egipto"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Sultanato mameluco de Egipto",
+    "en": "Mamluk Sultanate"
+   },
+   "year": 1250,
+   "camera": {
+    "center": [
+     31.3667,
+     30.0833
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "818"
+   ],
+   "markers": [
+    {
+     "place": "es:Sultanato mameluco de Egipto",
+     "label": {
+      "es": "Sultanato mameluco de Egipto",
+      "en": "Mamluk Sultanate"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Sultanato mameluco de Egipto, también conocido como Egipto mameluco o Imperio mameluco, fue un reino medieval en Egipto que se extendía por el Levante mediterráneo y el Heyaz.",
+    "en": "The Mamluk Sultanate, also known as Mamluk Egypt or the Mamluk Empire, was a state that ruled Egypt, the Levant and the Hejaz from the mid-13th to early 16th centuries, with Cairo as its capital."
+   },
+   "photo": "Mamluk_Sultanate_of_Cairo_1317_AD.jpg",
+   "videoQuery": [
+    "Mamluk Sultanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sultanato mameluco de Egipto",
+    "en": "Mamluk Sultanate"
+   },
+   "year": 1250,
+   "card": {
+    "es": "1250",
+    "en": "1250"
+   },
+   "camera": {
+    "center": [
+     31.3667,
+     30.0833
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Estaba gobernado por una casta militar de mamelucos encabezada por un sultán. El sultanato se estableció tras el derrocamiento de la dinastía ayubí en Egipto en 1250 y perduró durante más de dos siglos y medio.",
+    "en": "It was ruled by a military caste of mamluks headed by a sultan. The sultanate was established with the overthrow of the Ayyubid dynasty in Egypt in 1250 and was conquered by the Ottoman Empire in 1517."
+   },
+   "videoQuery": [
+    "Mamluk Sultanate",
+    "Mamluk Sultanate"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Estaba gobernado por una casta militar de mamelucos encabezada por un sultán. El sultanato se estableció tras el derrocamiento de la dinastía ayubí en Egipto en ____ y perduró durante más de dos siglos y medio.»",
+     "en": "Which year is missing? “The sultanate was established with the overthrow of the Ayyubid dynasty in Egypt in ____ and was conquered by the Ottoman Empire in 1517.”"
+    },
+    "options": [
+     {
+      "es": "1240",
+      "en": "1240"
+     },
+     {
+      "es": "1250",
+      "en": "1250"
+     },
+     {
+      "es": "1249",
+      "en": "1249"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Estaba gobernado por una casta militar de mamelucos encabezada por un sultán. El sultanato se estableció tras el derrocamiento de la dinastía ayubí en Egipto en 1250 y perduró durante más de dos siglos y medio.",
+     "en": "The sultanate was established with the overthrow of the Ayyubid dynasty in Egypt in 1250 and was conquered by the Ottoman Empire in 1517."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Name"
+   },
+   "year": 1200,
+   "card": {
+    "es": "1200",
+    "en": "1200"
+   },
+   "camera": {
+    "center": [
+     31.3667,
+     30.0833
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Bajo el sultán Saladino y sus sucesores de la dinastía ayubí de Egipto, el poder de los mamelucos de origen turco iría en aumento paulatinamente. Para el año 1200, el hermano de Saladino, Al-Adil I, consiguió controlar todo el sultanato derrotando, matando o encarcelando a sus hermanos y sobrinos.",
+    "en": "During Burji rule, it was also referred to as the 'State of the Circassians'. These names emphasized the ethnic origin of the rulers, and Mamluk writers did not explicitly highlight their status as slaves, except on rare occasions during the Circassian period."
+   },
+   "videoQuery": [
+    "Mamluk Sultanate Name",
+    "Mamluk Sultanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1218,
+   "card": {
+    "es": "1218",
+    "en": "1218"
+   },
+   "camera": {
+    "center": [
+     31.3667,
+     30.0833
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Con cada victoria Al-Adil incorporó el séquito de mamelucos derrotado al suyo. Este proceso se repitió a la muerte del sultán Al-Adil I, en 1218, y a la muerte de su hijo y sucesor, Al-Kamil en 1238.",
+    "en": "The mamluk was a manumitted slave, distinguished from the ghulam, or household slave. After thorough training in martial arts, court etiquette and Islamic sciences, these slaves were freed but expected to remain loyal to their master and serve his household."
+   },
+   "videoQuery": [
+    "Mamluk Sultanate History",
+    "Mamluk Sultanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Gobierno",
+    "en": "Society"
+   },
+   "year": 1218,
+   "camera": {
+    "center": [
+     31.3667,
+     30.0833
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los mamelucos no alteraron significativamente los sistemas administrativos, legales y económicos que heredaron del estado ayubí. El dominio territorial mameluco era prácticamente el mismo que el del estado ayubí, es decir, Egipto, Levante e Hijaz. Sin embargo, a diferencia de la soberanía colectiva de los ayubíes, donde el territorio estaba dividido entre los miembros de…",
+    "en": "By the time the Mamluks took power, Arabic had already been established as the language of religion, culture and the bureaucracy in Egypt, and was widespread among non-Muslim communities there as well."
+   },
+   "videoQuery": [
+    "Mamluk Sultanate Society",
+    "Mamluk Sultanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Gobierno",
+    "en": "Society"
+   },
+   "year": 1218,
+   "camera": {
+    "center": [
+     31.3667,
+     30.0833
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La base de la organización y la unidad de las facciones mamelucas se basó en los principios de la khushdashiyya, definidos por la historiadora Amalia Levanoni como \"el fomento de un vínculo común entre los mamelucos que pertenecían a la familia de un solo maestro y su lealtad hacia él\". La Khushdashiyya también fue un…",
+    "en": "Arabic's wide usage among Muslim and non-Muslim commoners had likely been motivated by their aspiration to learn the language of the ruling and scholarly elite. Another contributing factor was the wave of Arab tribal migration to Egypt and subsequent intermarriage between Arabs and the indigenous population."
+   },
+   "videoQuery": [
+    "Mamluk Sultanate Society",
+    "Mamluk Sultanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "Government"
+   },
+   "year": 1218,
+   "camera": {
+    "center": [
+     31.3667,
+     30.0833
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La economía mameluca constaba esencialmente de dos esferas: por un lado, la economía estatal, organizada siguiendo el modelo de la casa del sultán y de las élites gobernantes, y controlada por un gobierno de castas encabezado por el sultán; por otro, la economía de libre mercado, que constituía el ámbito de actividad de la sociedad…",
+    "en": "Unlike the collective sovereignty of the Ayyubids, where territory was divided among members of the royal family, the Mamluk state was unitary. Under many Ayyubid sultans, Egypt had paramountcy over the Syrian provinces, but under the Mamluks this paramountcy was consistent and absolute."
+   },
+   "videoQuery": [
+    "Mamluk Sultanate Government",
+    "Mamluk Sultanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "Economy"
+   },
+   "year": 1218,
+   "camera": {
+    "center": [
+     31.3667,
+     30.0833
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La mayor circulación de monedas de cobre y el mayor uso de cobre en dirhams a menudo condujeron a la inflación. Los mamelucos crearon un organismo administrativo llamado hisbah para supervisar el mercado, con un muhtasib a cargo del organismo.",
+    "en": "The Mamluk economy essentially consisted of two spheres: the state economy, which was organized like an elite household and controlled by the caste government headed by the sultan, and the free market economy, which was the domain of society and associated with the local subjects, in contrast to the ethnic outsiders of the ruling elite."
+   },
+   "videoQuery": [
+    "Mamluk Sultanate Economy",
+    "Mamluk Sultanate"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Sultanato mameluco de Egipto, también conocido como Egipto mameluco o Imperio mameluco, fue un reino medieval en Egipto que se extendía por el Levante mediterráneo y el Heyaz.",
+   "Bajo el sultán Saladino y sus sucesores de la dinastía ayubí de Egipto, el poder de los mamelucos de origen turco iría en aumento paulatinamente.",
+   "La base de la organización y la unidad de las facciones mamelucas se basó en los principios de la khushdashiyya, definidos por la historiadora Amalia Levanoni como \"el fomento de un vínculo común entre los mamelucos que pertenecían a la familia de un solo maestro y su lealtad hacia él\".",
+   "La mayor circulación de monedas de cobre y el mayor uso de cobre en dirhams a menudo condujeron a la inflación. Los mamelucos crearon un organismo administrativo llamado hisbah para supervisar el mercado, con un muhtasib a cargo del organismo."
+  ],
+  "en": [
+   "The Mamluk Sultanate, also known as Mamluk Egypt or the Mamluk Empire, was a state that ruled Egypt, the Levant and the Hejaz from the mid-13th to early 16th centuries, with Cairo as its capital.",
+   "During Burji rule, it was also referred to as the 'State of the Circassians'.",
+   "Arabic's wide usage among Muslim and non-Muslim commoners had likely been motivated by their aspiration to learn the language of the ruling and scholarly elite.",
+   "The Mamluk economy essentially consisted of two spheres: the state economy, which was organized like an elite household and controlled by the caste government headed by the sultan, and the free market economy, which was the domain of society and associated with the local subjects, in contrast to the ethnic outsiders of the ruling elite."
+  ]
+ }
+}

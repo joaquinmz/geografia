@@ -1,0 +1,245 @@
+{
+ "id": "a-roman-empire",
+ "title": {
+  "es": "Imperio romano",
+  "en": "Roman Empire"
+ },
+ "era": {
+  "year": [
+   -27,
+   395
+  ]
+ },
+ "style": "parchment",
+ "auto": true,
+ "sources": [
+  "en:Roman Empire",
+  "es:Imperio romano"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio romano",
+    "en": "Roman Empire"
+   },
+   "year": -27,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Imperio romano",
+     "label": {
+      "es": "Imperio romano",
+      "en": "Roman Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio romano fue el periodo de la civilización romana posterior a la República y caracterizado por una forma de gobierno autocrática.",
+    "en": "The Roman Empire was a state that dominated the Mediterranean Sea and much of Europe, Western Asia, and North Africa during the classical period."
+   },
+   "photo": "Roman_Empire_Trajan_117AD.png",
+   "videoQuery": [
+    "Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio romano",
+    "en": "History"
+   },
+   "year": -27,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En su apogeo controló un territorio que abarcaba desde el océano Atlántico al oeste hasta las orillas del mar Caspio y Rojo al este, y desde el desierto del Sahara al sur hasta las orillas de los ríos Rin y Danubio y la frontera con Caledonia al norte.",
+    "en": "Rome had begun expanding shortly after the founding of the Roman Republic in the 6th century BC, though not outside the Italian Peninsula until the 3rd century BC. The Republic was not a nation-state in the modern sense, but a network of self-ruled towns and provinces administered by military commanders."
+   },
+   "videoQuery": [
+    "Roman Empire History",
+    "Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Geography and demography"
+   },
+   "year": -27,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La expansión romana tiene inicio durante el siglo VI a. C. poco después de la fundación de la república.",
+    "en": "The Roman Empire was one of the largest in history, with contiguous territories throughout Europe, North Africa, and the Middle East. The Latin phrase imperium sine fine expressed the ideology that neither time nor space limited the Empire."
+   },
+   "videoQuery": [
+    "Roman Empire Geography and demography",
+    "Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Geografía y demografía",
+    "en": "Geography and demography"
+   },
+   "year": -27,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio romano fue uno de los más grandes de la historia.",
+    "en": "In Virgil's Aeneid, limitless empire is said to be granted to the Romans by Jupiter. This claim of universal dominion was renewed when the Empire came under Christian rule in the 4th century."
+   },
+   "videoQuery": [
+    "Roman Empire Geography and demography",
+    "Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Idioma",
+    "en": "Languages"
+   },
+   "year": -27,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los idiomas de los romanos eran el latín, que Virgilio destacó como fuente de unidad y tradición romana. Aunque el latín fuera el idioma principal en los tribunales y la administración pública del Imperio Occidental y del ejército de todo el imperio, no se impuso oficialmente a los pueblos bajo el dominio romano. Al conquistar…",
+    "en": "At the start of the Empire, knowledge of Greek was useful to pass as educated nobility and knowledge of Latin was useful for a career in the military, government, or law."
+   },
+   "videoQuery": [
+    "Roman Empire Languages",
+    "Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Ejército romano",
+    "en": "Society"
+   },
+   "year": -27,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El mando supremo del ejército correspondía al emperador. Fuera de Italia, en los territorios provinciales, el mando correspondía al gobernador provincial, pudiendo también asumirlo temporalmente el emperador. El número de legiones osciló en toda la época imperial, con un número máximo cercano a la treintena.",
+    "en": "Roman society had multiple, overlapping social hierarchies. The civil war preceding Augustus caused upheaval, but did not effect an immediate redistribution of wealth and social power. From the perspective of the lower classes, a peak was merely added to the social pyramid."
+   },
+   "videoQuery": [
+    "Roman Empire Society",
+    "Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Armada romana",
+    "en": "Government and military"
+   },
+   "year": -27,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Armada romana comprendió las fuerzas navales del antiguo Estado romano. A pesar de desempeñar un papel decisivo en la expansión romana por el Mediterráneo, la armada nunca tuvo el prestigio de las legiones romanas.",
+    "en": "The three major elements of the Imperial state were the central government, the military, and the provincial government. The military established control of a territory through war, but after a city or people was brought under treaty, the mission turned to policing: protecting Roman citizens, agricultural fields, and religious sites."
+   },
+   "videoQuery": [
+    "Roman Empire Government and military",
+    "Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "Economy"
+   },
+   "year": -27,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La economía del Imperio se basaba en una red de economías regionales, en las que el Estado intervenía y regulaba el comercio para asegurarse sus propios ingresos. La expansión territorial permitió que se reorganizara el uso de la tierra, lo que condujo a la producción de excedentes agrícolas y una progresiva división del trabajo, particularmente en el norte de África.",
+    "en": "Economic growth, though not comparable to modern economies, was greater than that of most other societies prior to industrialization. Territorial conquests permitted a large-scale reorganization of land use that resulted in agricultural surplus and specialization, particularly in north Africa."
+   },
+   "videoQuery": [
+    "Roman Empire Economy",
+    "Roman Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio romano fue el periodo de la civilización romana posterior a la República y caracterizado por una forma de gobierno autocrática.",
+   "La expansión romana tiene inicio durante el siglo VI a. C. poco después de la fundación de la república.",
+   "El mando supremo del ejército correspondía al emperador.",
+   "La economía del Imperio se basaba en una red de economías regionales, en las que el Estado intervenía y regulaba el comercio para asegurarse sus propios ingresos."
+  ],
+  "en": [
+   "The Roman Empire was a state that dominated the Mediterranean Sea and much of Europe, Western Asia, and North Africa during the classical period.",
+   "The Roman Empire was one of the largest in history, with contiguous territories throughout Europe, North Africa, and the Middle East.",
+   "Roman society had multiple, overlapping social hierarchies.",
+   "Economic growth, though not comparable to modern economies, was greater than that of most other societies prior to industrialization."
+  ]
+ }
+}

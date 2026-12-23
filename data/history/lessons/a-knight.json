@@ -1,0 +1,239 @@
+{
+ "id": "a-knight",
+ "title": {
+  "es": "Caballero",
+  "en": "Knight"
+ },
+ "era": {
+  "year": [
+   1200,
+   1201
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Knight",
+  "es:Caballero"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Caballero",
+    "en": "Knight"
+   },
+   "year": 1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Un caballero es, según la acepción primitiva de la palabra, un caballista jinete o persona que monta a caballo o, más generalmente, una persona de origen noble o, en época actual, simplemente distinguida o poseedora de un código de conducta gentil, atento y solidario.",
+    "en": "A knight is a person granted an honorary title of a knighthood by a head of state or representative for service to the monarch, the church, or the country, especially in a military capacity."
+   },
+   "photo": "Codex_Manesse_Hartmann_von_Aue.jpg",
+   "videoQuery": [
+    "Knight"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Etymology"
+   },
+   "year": 1200,
+   "card": {
+    "es": "1200",
+    "en": "1200"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Para las tribus nómadas de Asia Central existía una relación muy estrecha entre hombre y caballo, pues este último era no solo un medio de transporte, sino también una poderosa fuente de riqueza al facilitar la caza, la agricultura, el comercio con o sin carro y los viajes, contribuyendo además a la guerra y los rituales mágicos religiosos.",
+    "en": "The word knight, from Old English cniht, is a cognate of the German word Knecht. This meaning, of unknown origin, is common among West Germanic languages. Middle High German had the phrase guoter kneht, which also meant knight; but this meaning was in decline by about 1200."
+   },
+   "videoQuery": [
+    "Knight Etymology",
+    "Knight"
+   ]
+  },
+  {
+   "title": {
+    "es": "Etimología",
+    "en": "History and evolution of medieval knighthood"
+   },
+   "year": 1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En latín se llamaba caballus –i a los caballos que eran especialmente de trabajo, pero usaban el término equus –i para el resto de los caballos, especialmente para los utilizados en la guerra.",
+    "en": "In ancient Rome, there was a knightly class Ordo Equestris. Some portions of the armies of Germanic peoples who occupied Europe from the 3rd century CE onward had been mounted, and some armies, such as those of the Ostrogoths, were mainly cavalry."
+   },
+   "videoQuery": [
+    "Knight History and evolution of medieval knighthood",
+    "Knight"
+   ]
+  },
+  {
+   "title": {
+    "es": "Caballero como conducta",
+    "en": "History and evolution of medieval knighthood"
+   },
+   "year": 1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los más grandes caballeros de la historia se acogían bajo la denominación de los Nueve de la Fama. Caballeroso, dicho de un hombre, se refiere a quien se comporta con distinción, nobleza y generosidad.",
+    "en": "However, it was the Franks who generally fielded armies composed of large masses of infantry, with an infantry elite, the comitatus, which often rode to battle on horseback rather than marching on foot."
+   },
+   "videoQuery": [
+    "Knight History and evolution of medieval knighthood",
+    "Knight"
+   ]
+  },
+  {
+   "title": {
+    "es": "Los tratados de caballería",
+    "en": "Knightly culture in the Middle Ages"
+   },
+   "year": 1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante la Alta Edad Media, el guerrero dominaba sobre el caballero y solamente en el curso del siglo undécimo nació una nueva caballería independiente, llamada \"caballería de afiliación\".",
+    "en": "The higher nobles grant the vassals their portions of land in return for their loyalty, protection, and service. The nobles also provided their knights with necessities, such as lodging, food, armour, weapons, horses, and money."
+   },
+   "videoQuery": [
+    "Knight Knightly culture in the Middle Ages",
+    "Knight"
+   ]
+  },
+  {
+   "title": {
+    "es": "Caballeros según etapas históricas",
+    "en": "Medieval and Renaissance chivalric literature"
+   },
+   "year": 1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Caballero en la Persia preislámica. Caballero en la Antigua Roma. Caballero de cualquiera de las órdenes de caballería.",
+    "en": "While chivalric romances abound, particularly notable literary portrayals of knighthood include The Song of Roland, Cantar de Mio Cid, The Twelve of England, Geoffrey Chaucer's The Knight's Tale, Baldassare Castiglione's The Book of the Courtier, and Miguel de Cervantes' Don Quixote, as well as Sir Thomas Malory's Le Morte d'Arthur and other Arthurian tales."
+   },
+   "videoQuery": [
+    "Knight Medieval and Renaissance chivalric literature",
+    "Knight"
+   ]
+  },
+  {
+   "title": {
+    "es": "Armamento o panoplia",
+    "en": "Decline"
+   },
+   "year": 1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El armamento del caballero dependía de si participaba en la caballería ligera o la caballería pesada. La ligera prescindía de las armas más pesadas porque tenía que moverse a gran velocidad: usaba venablos, espadas, arcos, ballestas y, posteriormente, incluso pistolas.",
+    "en": "By the mid to late 16th century, knights were quickly becoming obsolete as countries started creating their own standing armies that were faster to train, cheaper to equip, and easier to mobilize."
+   },
+   "videoQuery": [
+    "Knight Decline",
+    "Knight"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reyes caballeros",
+    "en": "Types of knighthood"
+   },
+   "year": 1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante los siglos X, XII, XIII y XIV, en el período heroico de la caballería, uno de los fenómenos más resaltantes sería la aparición de los reyes caballeros. Ellos portaban los ideales de honor, religiosidad cristiana, valor, justicia y, por lo general, serían recordados como figuras míticas e idealizadas, que conducían infaliblemente Estados medievales.",
+    "en": "In continental Europe different systems of hereditary knighthood have existed or do exist. In the Kingdom of Spain, the Royal House of Spain grants titles of knighthood to the successor of the throne."
+   },
+   "videoQuery": [
+    "Knight Types of knighthood",
+    "Knight"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Un caballero es, según la acepción primitiva de la palabra, un caballista jinete o persona que monta a caballo o, más generalmente, una persona de origen noble o, en época actual, simplemente distinguida o poseedora de un código de conducta gentil, atento y solidario.",
+   "En latín se llamaba caballus –i a los caballos que eran especialmente de trabajo, pero usaban el término equus –i para el resto de los caballos, especialmente para los utilizados en la guerra.",
+   "Caballero en la Persia preislámica.",
+   "Durante los siglos X, XII, XIII y XIV, en el período heroico de la caballería, uno de los fenómenos más resaltantes sería la aparición de los reyes caballeros."
+  ],
+  "en": [
+   "A knight is a person granted an honorary title of a knighthood by a head of state or representative for service to the monarch, the church, or the country, especially in a military capacity.",
+   "In ancient Rome, there was a knightly class Ordo Equestris.",
+   "While chivalric romances abound, particularly notable literary portrayals of knighthood include The Song of Roland, Cantar de Mio Cid, The Twelve of England, Geoffrey Chaucer's The Knight's Tale, Baldassare Castiglione's The Book of the Courtier, and Miguel de Cervantes' Don Quixote, as well as Sir Thomas Malory's Le Morte d'Arthur and other Arthurian tales.",
+   "In continental Europe different systems of hereditary knighthood have existed or do exist."
+  ]
+ }
+}

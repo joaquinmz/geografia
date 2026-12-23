@@ -1,0 +1,257 @@
+{
+ "id": "a-ottoman-empire",
+ "title": {
+  "es": "Imperio otomano",
+  "en": "Ottoman Empire"
+ },
+ "era": {
+  "year": [
+   1299,
+   1922
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Ottoman Empire",
+  "es:Imperio otomano"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio otomano",
+    "en": "Ottoman Empire"
+   },
+   "year": 1299,
+   "camera": {
+    "center": [
+     29,
+     41
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Imperio otomano",
+     "label": {
+      "es": "Imperio otomano",
+      "en": "Ottoman Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio otomano, oficialmente el Sublime Estado Otomano, fue un Estado multiétnico gobernado por la dinastía osmanlí. Era conocido como el Imperio turco por sus contemporáneos, aunque los gobernantes osmanlíes jamás utilizaron ese nombre para referirse a su Estado.",
+    "en": "The Ottoman Empire, also known historically as Turkey or the Turkish Empire, was a state that spanned much of Southeastern Europe, West Asia, and North Africa from the 14th century to the early 20th century, centred in modern-day Turkey."
+   },
+   "photo": "Flag_of_the_Ottoman_Empire_(1844–1922).svg",
+   "videoQuery": [
+    "Ottoman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio otomano",
+    "en": "Ottoman Empire"
+   },
+   "year": 1299,
+   "card": {
+    "es": "1299",
+    "en": "1299"
+   },
+   "camera": {
+    "center": [
+     29,
+     41
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio otomano comenzó siendo uno más de los pequeños Estados turcos que surgieron en la península de Anatolia durante la decadencia del Imperio turco selyúcida. Los turcos otomanos fueron controlando paulatinamente a los demás estados turcos, sobrevivieron a las invasiones mongolas y bajo el reinado de Mehmed II acabaron con lo que quedaba del Imperio bizantino.",
+    "en": "It also controlled parts of southeastern Central Europe between the early 16th and early 18th centuries. The empire emerged from a beylik, or principality, founded in northwestern Anatolia in c. 1299 by the Turkoman tribal leader Osman I. His successors conquered much of Anatolia and expanded into the Balkans by the mid-14th century, transforming their petty kingdom into a transcontinental empire."
+   },
+   "videoQuery": [
+    "Ottoman Empire",
+    "Ottoman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Origen",
+    "en": "History"
+   },
+   "year": 1299,
+   "camera": {
+    "center": [
+     29,
+     41
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El origen de los turcos se halla en las estepas de Asia Central, en el Turquestán, en una etnia dedicada a la ganadería trashumante, en especial de caballos, y al comercio, con prácticas seminómadas.",
+    "en": "As the Rum Sultanate declined in the 13th century, Anatolia was a patchwork of independent Turkish principalities known as the Anatolian Beyliks. One of these, in the Bithynia region on the Byzantine frontier, was led by Osman I, a figure of obscure origin from whom the name Ottoman is derived."
+   },
+   "videoQuery": [
+    "Ottoman Empire History",
+    "Ottoman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Origen",
+    "en": "History"
+   },
+   "year": 1299,
+   "camera": {
+    "center": [
+     29,
+     41
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los turcos se relacionan pronto con las culturas musulmanas de su entorno, entablan con ellas relaciones comerciales y adoptan el islam en su rama suní. Este contacto se podría deber a la Ruta de la Seda, pues los mercaderes musulmanes transitaban seguramente por los territorios donde habitaban los otomanos.",
+    "en": "Osman's early followers were Turkish tribal groups and Byzantine renegades, not all of them Muslim. Osman extended his principality by conquering Byzantine towns along the Sakarya River, and a Byzantine defeat at the Battle of Bapheus in 1302 contributed to his rise."
+   },
+   "videoQuery": [
+    "Ottoman Empire History",
+    "Ottoman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Expansión",
+    "en": "Etymology"
+   },
+   "year": 1331,
+   "card": {
+    "es": "1331",
+    "en": "1331"
+   },
+   "camera": {
+    "center": [
+     29,
+     41
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los otomanos no consiguieron poder suficiente como para eliminar a sus enemigos inmediatos y establecer un verdadero Estado hasta el gobierno del hijo y sucesor de Osmán, Orhan I. La clave de su reinado fue la conquista de Nicea en 1331 y Bursa.",
+    "en": "'Sublime Ottoman State', or simply Devlet-i ʿOsmānīye, lit. 'Ottoman State', and in Arabic, it was referred to as al-Dawla al-ʕaliyya al-ʕuṯmāniyya. The Turkish word for Ottoman originally referred to the tribal followers of Osman in the 14th century."
+   },
+   "videoQuery": [
+    "Ottoman Empire Etymology",
+    "Ottoman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Edad Clásica (1453-1566)",
+    "en": "Government"
+   },
+   "year": 1331,
+   "camera": {
+    "center": [
+     29,
+     41
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Mehmed murió envenenado por su médico Yakup Paşa, que llevaba trabajando para los venecianos bastante tiempo y que fue linchado por los jenízaros.",
+    "en": "The Sultan was in the highest position in the system. The civil system was based on local administrative units based on the region's characteristics. The state had control over the clergy."
+   },
+   "videoQuery": [
+    "Ottoman Empire Government",
+    "Ottoman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Intermediación entre Oriente y Occidente",
+    "en": "Administrative divisions"
+   },
+   "year": 1331,
+   "camera": {
+    "center": [
+     29,
+     41
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La \"amenaza turca\" fue muy evidente en el siglo XVI, sobre todo después del primer sitio de Viena.",
+    "en": "The Ottoman Empire was first subdivided into provinces, in the sense of fixed territorial units with governors appointed by the sultan, in the late 14th century. The eyalet was the territory of office of a beylerbey, and was further subdivided into Sanjaks."
+   },
+   "videoQuery": [
+    "Ottoman Empire Administrative divisions",
+    "Ottoman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Transformación (1566-1700)",
+    "en": "Economy"
+   },
+   "year": 1566,
+   "card": {
+    "es": "1566",
+    "en": "1566"
+   },
+   "camera": {
+    "center": [
+     29,
+     41
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La decadencia otomana comenzó después de la muerte de Solimán el Magnífico y el inicio del reinado de Selim II el Borracho, en 1566. A partir de aquí, una serie de gobernantes ineptos hicieron florecer las intrigas de palacio, hasta que la acción combinada del sultán Murad IV y de la Casa de Koprulu motivó una intensa reforma administrativa.",
+    "en": "The Ottoman government deliberately pursued a policy for the development of Bursa, Edirne, and Istanbul, successive Ottoman capitals, into major commercial and industrial centres, considering that merchants and artisans were indispensable in creating a new metropolis."
+   },
+   "videoQuery": [
+    "Ottoman Empire Economy",
+    "Ottoman Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio otomano, oficialmente el Sublime Estado Otomano, fue un Estado multiétnico gobernado por la dinastía osmanlí. Era conocido como el Imperio turco por sus contemporáneos, aunque los gobernantes osmanlíes jamás utilizaron ese nombre para referirse a su Estado.",
+   "El origen de los turcos se halla en las estepas de Asia Central, en el Turquestán, en una etnia dedicada a la ganadería trashumante, en especial de caballos, y al comercio, con prácticas seminómadas.",
+   "Mehmed murió envenenado por su médico Yakup Paşa, que llevaba trabajando para los venecianos bastante tiempo y que fue linchado por los jenízaros.",
+   "La decadencia otomana comenzó después de la muerte de Solimán el Magnífico y el inicio del reinado de Selim II el Borracho, en 1566."
+  ],
+  "en": [
+   "The Ottoman Empire, also known historically as Turkey or the Turkish Empire, was a state that spanned much of Southeastern Europe, West Asia, and North Africa from the 14th century to the early 20th century, centred in modern-day Turkey.",
+   "As the Rum Sultanate declined in the 13th century, Anatolia was a patchwork of independent Turkish principalities known as the Anatolian Beyliks.",
+   "The Sultan was in the highest position in the system.",
+   "The Ottoman government deliberately pursued a policy for the development of Bursa, Edirne, and Istanbul, successive Ottoman capitals, into major commercial and industrial centres, considering that merchants and artisans were indispensable in creating a new metropolis."
+  ]
+ }
+}

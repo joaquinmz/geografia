@@ -1,0 +1,178 @@
+{
+ "id": "a-tran-dynasty",
+ "title": {
+  "es": "Dinastía Trần",
+  "en": "Trần dynasty"
+ },
+ "era": {
+  "year": [
+   1225,
+   1400
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Trần dynasty",
+  "es:Dinastía Trần"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Dinastía Trần",
+    "en": "Trần dynasty"
+   },
+   "year": 1225,
+   "card": {
+    "es": "1225",
+    "en": "1225"
+   },
+   "camera": {
+    "center": [
+     105.8386,
+     21.0375
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Trần dynasty",
+     "label": {
+      "es": "Dinastía Trần",
+      "en": "Trần dynasty"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La dinastía Trần, también conocida como la Casa de Trần, fue un clan real medieval vietnamita que gobernó el Reino de Đại Việt desde 1225 hasta 1400. La dinastía se fundó cuando el emperador Trần Thái Tông ascendió al trono después de que su tío Trần Thủ Độ orquestó el derrocamiento de la dinastía Lý.",
+    "en": "The Trần dynasty was a Vietnamese dynasty that ruled Đại Việt from 1225 to 1400. The dynasty was founded when emperor Trần Thái Tông ascended to the throne after his uncle Trần Thủ Độ orchestrated the overthrow of the Lý dynasty."
+   },
+   "photo": "VietNam(1226-1400).png",
+   "videoQuery": [
+    "Trần dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Dinastía Trần",
+    "en": "Trần dynasty"
+   },
+   "year": 1288,
+   "card": {
+    "es": "1288",
+    "en": "1288"
+   },
+   "camera": {
+    "center": [
+     105.8386,
+     21.0375
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El último emperador de la dinastía fue Thiếu Đế, quien a la edad de cinco años se vio obligado a abdicar del trono en favor de su abuelo materno, Hồ Quý Ly. La dinastía Trần derrotó dos invasiones mongolas, sobre todo en la decisiva batalla del río Bạch Đằng.en 1288.",
+    "en": "The Trần dynasty defeated three Mongol invasions, most notably during the decisive Battle of Bạch Đằng River in 1288. During its final decades, several succession crises and invasions from Champa severely weakened the dynasty."
+   },
+   "videoQuery": [
+    "Trần dynasty",
+    "Trần dynasty"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El último emperador de la dinastía fue Thiếu Đế, quien a la edad de cinco años se vio obligado a abdicar del trono en favor de su abuelo materno, Hồ Quý Ly. La dinastía Trần derrotó dos invasiones mongolas, sobre todo en la decisiva batalla del río Bạch Đằng.en ____.»",
+     "en": "Which year is missing? “The Trần dynasty defeated three Mongol invasions, most notably during the decisive Battle of Bạch Đằng River in ____.”"
+    },
+    "options": [
+     {
+      "es": "1253",
+      "en": "1253"
+     },
+     {
+      "es": "1248",
+      "en": "1248"
+     },
+     {
+      "es": "1288",
+      "en": "1288"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "El último emperador de la dinastía fue Thiếu Đế, quien a la edad de cinco años se vio obligado a abdicar del trono en favor de su abuelo materno, Hồ Quý Ly. La dinastía Trần derrotó dos invasiones mongolas, sobre todo en la decisiva batalla del río Bạch Đằng.en 1288.",
+     "en": "The Trần dynasty defeated three Mongol invasions, most notably during the decisive Battle of Bạch Đằng River in 1288."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1288,
+   "camera": {
+    "center": [
+     105.8386,
+     21.0375
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los antepasados del clan Trần, Trần Kinh emigraron de la provincia de Fujian a Đại Việt a principios del siglo XII.",
+    "en": "The ancestor of the Trần clan, Trần Kinh, migrated from the modern province of Fujian to Đại Việt during the early 12th century. He settled in Tức Mặc village and lived by fishing."
+   },
+   "videoQuery": [
+    "Trần dynasty History",
+    "Trần dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1288,
+   "camera": {
+    "center": [
+     105.8386,
+     21.0375
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se instalaron en la aldea de Tức Mặc y vivieron de la pesca. Su nieto Trần Lý, se convirtió en un rico terrateniente de la zona. El nieto de Trần Lý, Trần Cảnh, estableció más tarde la dinastía Trần. Desde Trần Lý en adelante, el clan Trần se relacionó con el clan Lý mediante matrimonios…",
+    "en": "His grandson Trần Lý became a wealthy landowner in the area. Trần Lý's grandson, Trần Cảnh, later established the Trần dynasty. From Trần Lý onwards, the Trần clan became related to the Lý clan by intermarriages with several members of the imperial Lý dynasty."
+   },
+   "videoQuery": [
+    "Trần dynasty History",
+    "Trần dynasty"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La dinastía Trần, también conocida como la Casa de Trần, fue un clan real medieval vietnamita que gobernó el Reino de Đại Việt desde 1225 hasta 1400.",
+   "El último emperador de la dinastía fue Thiếu Đế, quien a la edad de cinco años se vio obligado a abdicar del trono en favor de su abuelo materno, Hồ Quý Ly. La dinastía Trần derrotó dos invasiones mongolas, sobre todo en la decisiva batalla del río Bạch Đằng.en 1288.",
+   "Los antepasados del clan Trần, Trần Kinh emigraron de la provincia de Fujian a Đại Việt a principios del siglo XII.",
+   "Se instalaron en la aldea de Tức Mặc y vivieron de la pesca."
+  ],
+  "en": [
+   "The Trần dynasty was a Vietnamese dynasty that ruled Đại Việt from 1225 to 1400.",
+   "The Trần dynasty defeated three Mongol invasions, most notably during the decisive Battle of Bạch Đằng River in 1288.",
+   "The ancestor of the Trần clan, Trần Kinh, migrated from the modern province of Fujian to Đại Việt during the early 12th century.",
+   "His grandson Trần Lý became a wealthy landowner in the area."
+  ]
+ }
+}

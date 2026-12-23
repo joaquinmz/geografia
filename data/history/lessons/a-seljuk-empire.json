@@ -1,0 +1,178 @@
+{
+ "id": "a-seljuk-empire",
+ "title": {
+  "es": "Imperio selyúcida",
+  "en": "Seljuk Empire"
+ },
+ "era": {
+  "year": [
+   985,
+   1194
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Seljuk Empire",
+  "es:Imperio selyúcida"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio selyúcida",
+    "en": "Seljuk Empire"
+   },
+   "year": 1037,
+   "camera": {
+    "center": [
+     58.8,
+     36.2
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Imperio selyúcida",
+     "label": {
+      "es": "Imperio selyúcida",
+      "en": "Seljuk Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Sultanato selyúcida, también conocido en Occidente como Imperio selyúcida, fue un Estado musulmán suní túrquico-persa de la Plena Edad Media, originario de la rama Qiniq de los turcos oguz. Llegaron a Anatolia procedentes del Asia Central a finales del siglo X dirigidos por Selyuq, que dio su nombre tanto al sultanato como a la…",
+    "en": "The Seljuk Empire, also known as the Great Seljuq Empire, was a high medieval, culturally Turco-Persian empire established and ruled by the Qïnïq branch of Oghuz Turks."
+   },
+   "photo": "Flag_of_Seljuk_Empire_(16_Great_Turkic_Empires)_2.svg",
+   "videoQuery": [
+    "Seljuk Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio selyúcida",
+    "en": "Seljuk Empire"
+   },
+   "year": 1037,
+   "card": {
+    "es": "1037",
+    "en": "1037"
+   },
+   "camera": {
+    "center": [
+     58.8,
+     36.2
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El sultanato fue fundado en 1037 por Tugrïl Beg y su hermano Chaghri Beg. Desde sus tierras natales cerca del mar de Aral, los selyúcidas avanzaron primero hacia Jorasán y luego entraron la Persia continental.",
+    "en": "The empire spanned a total area of 3.9 million square kilometres from Anatolia and the Levant in the west to the Hindu Kush in the east, and from Central Asia in the north to the Persian Gulf in the south, and covered the time period 1037–1308, though Seljuk rule beyond the Anatolian peninsula ended in 1194."
+   },
+   "videoQuery": [
+    "Seljuk Empire",
+    "Seljuk Empire"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El sultanato fue fundado en ____ por Tugrïl Beg y su hermano Chaghri Beg.»",
+     "en": "Which year is missing? “The empire spanned a total area of 3.9 million square kilometres from Anatolia and the Levant in the west to the Hindu Kush in the east, and from Central Asia in the north to the Persian Gulf in the south, and covered the time period ____–1308, though Seljuk rule beyond the Anatolian peninsula ended in 1194.”"
+    },
+    "options": [
+     {
+      "es": "1040",
+      "en": "1040"
+     },
+     {
+      "es": "1037",
+      "en": "1037"
+     },
+     {
+      "es": "1035",
+      "en": "1035"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "El sultanato fue fundado en 1037 por Tugrïl Beg y su hermano Chaghri Beg.",
+     "en": "The empire spanned a total area of 3.9 million square kilometres from Anatolia and the Levant in the west to the Hindu Kush in the east, and from Central Asia in the north to the Persian Gulf in the south, and covered the time period 1037–1308, though Seljuk rule beyond the Anatolian peninsula ended in 1194."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 985,
+   "card": {
+    "es": "985",
+    "en": "985"
+   },
+   "camera": {
+    "center": [
+     58.8,
+     36.2
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los selyúcidas, selchucos o selyuquíes eran en origen un clan de la tribu Qiniq de turcos oguz, asentados al norte del mar de Aral. Hacia el año 985 migraron a Corasmia, cerca de la ciudad de Jend, donde se convirtieron al Islam. Iban dirigidos por un jefe llamado Selyuq ibn Duqaq o Selchuk, del que…",
+    "en": "The founder of the dynasty was Seljuk, a warlord, who belonged to the Qïnïq tribe of Oghuz Turks. He led his clan to the banks of the Syr Darya river, near city of Jend, where they converted to Islam in 985."
+   },
+   "videoQuery": [
+    "Seljuk Empire History",
+    "Seljuk Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Arts"
+   },
+   "year": 985,
+   "camera": {
+    "center": [
+     58.8,
+     36.2
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Selyuq, quien tenía fama de haber servido en el ejército jázaro, se instaló en el curso inferior del río Sir Daria, desde donde hizo incursiones al Irán oriental. Los selyúcidas se aliaron con los últimos emires samánidas contra los gaznávidas.",
+    "en": "Various art forms were popularized during the Seljuk period, as evidenced by the vast amount of surviving artifacts. Most Seljuk arts are known to have been produced in what is modern-day Iran."
+   },
+   "videoQuery": [
+    "Seljuk Empire Arts",
+    "Seljuk Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Sultanato selyúcida, también conocido en Occidente como Imperio selyúcida, fue un Estado musulmán suní túrquico-persa de la Plena Edad Media, originario de la rama Qiniq de los turcos oguz.",
+   "El sultanato fue fundado en 1037 por Tugrïl Beg y su hermano Chaghri Beg.",
+   "Los selyúcidas, selchucos o selyuquíes eran en origen un clan de la tribu Qiniq de turcos oguz, asentados al norte del mar de Aral.",
+   "Selyuq, quien tenía fama de haber servido en el ejército jázaro, se instaló en el curso inferior del río Sir Daria, desde donde hizo incursiones al Irán oriental."
+  ],
+  "en": [
+   "The Seljuk Empire, also known as the Great Seljuq Empire, was a high medieval, culturally Turco-Persian empire established and ruled by the Qïnïq branch of Oghuz Turks.",
+   "The empire spanned a total area of 3.9 million square kilometres from Anatolia and the Levant in the west to the Hindu Kush in the east, and from Central Asia in the north to the Persian Gulf in the south, and covered the time period 1037–1308, though Seljuk rule beyond the Anatolian peninsula ended in 1194.",
+   "The founder of the dynasty was Seljuk, a warlord, who belonged to the Qïnïq tribe of Oghuz Turks.",
+   "Various art forms were popularized during the Seljuk period, as evidenced by the vast amount of surviving artifacts."
+  ]
+ }
+}

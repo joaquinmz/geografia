@@ -1,0 +1,253 @@
+{
+ "id": "a-assyria",
+ "title": {
+  "es": "Asiria",
+  "en": "Assyria"
+ },
+ "era": {
+  "year": [
+   -5800,
+   -609
+  ]
+ },
+ "style": "parchment",
+ "auto": true,
+ "sources": [
+  "en:Assyria",
+  "es:Asiria"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Asiria",
+    "en": "Assyria"
+   },
+   "year": -2025,
+   "camera": {
+    "center": [
+     43.3,
+     36
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Asiria",
+     "label": {
+      "es": "Asiria",
+      "en": "Assyria"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Asiria hace referencia a una antigua región de la Alta Mesopotamia que toma su nombre de la ciudad de Aššur —del mismo nombre que Assur, su deidad tutelar—, y es también el nombre del Estado —y posterior imperio— que formó entre el milenio iii y i a. C.",
+    "en": "Assyria was a major ancient Mesopotamian civilization that existed from the 21st to the 7th century BC which conquered and administered most of West Asia from the Assyrian heartland in Upper Mesopotamia."
+   },
+   "photo": "Ashur_symbol_Nimrud.png",
+   "videoQuery": [
+    "Assyria"
+   ]
+  },
+  {
+   "title": {
+    "es": "Asiria",
+    "en": "Nomenclature"
+   },
+   "year": -2025,
+   "camera": {
+    "center": [
+     43.3,
+     36
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Fundada a orillas del río Tigris, Aššur era inicialmente una de las tantas ciudades acadias en la región. La tradición fecha su fundación en el siglo XXV a. C., aunque la mayor parte de su pasado está envuelto en misterio.",
+    "en": "In the Old Assyrian period, when Assyria was merely a city-state centered on the city of Assur, the state was typically referred to as ālu Aššur. From the time of its rise as a territorial state in the 14th century BC and onward, Assyria was referred to in official documents as māt Aššur, marking its shift to being a regional polity."
+   },
+   "videoQuery": [
+    "Assyria Nomenclature",
+    "Assyria"
+   ]
+  },
+  {
+   "title": {
+    "es": "Redescubrimiento de Asiria",
+    "en": "History"
+   },
+   "year": -5800,
+   "card": {
+    "es": "5800 a. C.",
+    "en": "5800 BC"
+   },
+   "camera": {
+    "center": [
+     43.3,
+     36
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La memoria del reino asirio perduró en la tradición occidental antes de las primeras excavaciones en los sitios de Asiria a través de varias fuentes antiguas. El primer documento que se refiere al Imperio asirio es la Biblia, que proporcionaba información sobre la historia de las relaciones entre los reinos de Israel, y de Judá…",
+    "en": "Agricultural villages in the region that would later become Assyria are known to have existed by the time of the Hassuna culture, c. 6300–5800 BC. Though the sites of some nearby cities that would later be incorporated into the Assyrian heartland, such as Nineveh, are known to have been inhabited since the Neolithic, the earliest…"
+   },
+   "videoQuery": [
+    "Assyria History",
+    "Assyria"
+   ]
+  },
+  {
+   "title": {
+    "es": "Redescubrimiento de Asiria",
+    "en": "History"
+   },
+   "year": -5800,
+   "camera": {
+    "center": [
+     43.3,
+     36
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "De esas referencias surgió una visión negativa de Asiria, percibida como una potencia brutal y opresiva. Los escritores griegos clásicos también evocaron el reino asirio, como Heródoto, Jenofonte, Ctesias y Diodoro de Sicilia.",
+    "en": "There is no evidence that early Assur was an independent settlement, and it might not have been called Assur at all initially, but rather Baltil or Baltila, used in later times to refer to the city's oldest portion."
+   },
+   "videoQuery": [
+    "Assyria History",
+    "Assyria"
+   ]
+  },
+  {
+   "title": {
+    "es": "Geografía",
+    "en": "Government and military"
+   },
+   "year": -5800,
+   "camera": {
+    "center": [
+     43.3,
+     36
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El territorio donde se asentaron los asirios era una extensa llanura aparentemente lisa pero interrumpida en algunas zonas por terrenos ondulados y por el afloramiento de algunas rocas grises.",
+    "en": "The Old Assyrian kings were not autocrats, with sole power, but rather acted as stewards on behalf of the god Ashur and presided over the meetings of the city assembly, the main Assyrian administrative body during this time."
+   },
+   "videoQuery": [
+    "Assyria Government and military",
+    "Assyria"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Culture"
+   },
+   "year": -3000,
+   "card": {
+    "es": "3000 a. C.",
+    "en": "3000 BC"
+   },
+   "camera": {
+    "center": [
+     43.3,
+     36
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Entre las cuencas fluviales de los ríos Éufrates y Tigris fueron apareciendo los primeros asentamientos de nómadas semíticos que conquistaron la región y desarrollaron una gran cultura. Hacia 3000 a. C. surgieron muchas poblaciones pequeñas que fueron evolucionando a ciudades estado, establecidas en una tierra fértil que con el tiempo se conocería como Mesopotamia.",
+    "en": "The ancient Assyrians primarily spoke and wrote the Assyrian language, a Semitic language closely related to Babylonian, spoken in southern Mesopotamia. Both Assyrian and Babylonian are generally regarded by modern scholars to be dialects of the Akkadian language."
+   },
+   "videoQuery": [
+    "Assyria Culture",
+    "Assyria"
+   ]
+  },
+  {
+   "title": {
+    "es": "El control del territorio asirio",
+    "en": "Culture"
+   },
+   "year": -3000,
+   "camera": {
+    "center": [
+     43.3,
+     36
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde el período medioasirio, Asiria se convirtió en un estado territorial que adquirió una importancia creciente, una evolución que culminó en el imperio de los Sargónidas al final del período neoasirio.",
+    "en": "This is a modern convention since contemporary ancient authors considered Assyrian and Babylonian to be two separate languages. Only Babylonian was referred to as akkadûm, with Assyrian being referred to as aššurû or aššurāyu. Though both were written with cuneiform script, the signs look quite different and can be distinguished relatively easily."
+   },
+   "videoQuery": [
+    "Assyria Culture",
+    "Assyria"
+   ]
+  },
+  {
+   "title": {
+    "es": "Los asirios: los hombres y sus actividades",
+    "en": "Religion"
+   },
+   "year": -3000,
+   "camera": {
+    "center": [
+     43.3,
+     36
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La sociedad de la Asiria antigua estaba marcada por las importantes desigualdades que no se reflejan necesariamente en la terminología atestiguada en los textos que muestran sobre todo una concepción legal o administrativa de los grupos sociales.",
+    "en": "Knowledge of the ancient polytheistic Assyrian religion, referred to as \"Ashurism\" by some modern Assyrians, is mostly limited to state cults given that little can be ascertained of the personal religious beliefs and practices of the common people of ancient Assyria."
+   },
+   "videoQuery": [
+    "Assyria Religion",
+    "Assyria"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Asiria hace referencia a una antigua región de la Alta Mesopotamia que toma su nombre de la ciudad de Aššur —del mismo nombre que Assur, su deidad tutelar—, y es también el nombre del Estado —y posterior imperio— que formó entre el milenio iii y i a. C.",
+   "La memoria del reino asirio perduró en la tradición occidental antes de las primeras excavaciones en los sitios de Asiria a través de varias fuentes antiguas.",
+   "Entre las cuencas fluviales de los ríos Éufrates y Tigris fueron apareciendo los primeros asentamientos de nómadas semíticos que conquistaron la región y desarrollaron una gran cultura.",
+   "La sociedad de la Asiria antigua estaba marcada por las importantes desigualdades que no se reflejan necesariamente en la terminología atestiguada en los textos que muestran sobre todo una concepción legal o administrativa de los grupos sociales."
+  ],
+  "en": [
+   "Assyria was a major ancient Mesopotamian civilization that existed from the 21st to the 7th century BC which conquered and administered most of West Asia from the Assyrian heartland in Upper Mesopotamia.",
+   "Agricultural villages in the region that would later become Assyria are known to have existed by the time of the Hassuna culture, c. 6300–5800 BC. Though the sites of some nearby cities that would later be incorporated into the Assyrian heartland, such as Nineveh, are known to have been inhabited since the Neolithic, the earliest…",
+   "The ancient Assyrians primarily spoke and wrote the Assyrian language, a Semitic language closely related to Babylonian, spoken in southern Mesopotamia.",
+   "Knowledge of the ancient polytheistic Assyrian religion, referred to as \"Ashurism\" by some modern Assyrians, is mostly limited to state cults given that little can be ascertained of the personal religious beliefs and practices of the common people of ancient Assyria."
+  ]
+ }
+}

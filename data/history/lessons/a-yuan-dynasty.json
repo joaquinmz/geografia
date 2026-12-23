@@ -1,0 +1,182 @@
+{
+ "id": "a-yuan-dynasty",
+ "title": {
+  "es": "Dinastía Yuan",
+  "en": "Yuan dynasty"
+ },
+ "era": {
+  "year": [
+   1206,
+   1368
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Yuan dynasty",
+  "es:Dinastía Yuan"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Dinastía Yuan",
+    "en": "Yuan dynasty"
+   },
+   "year": 1271,
+   "card": {
+    "es": "1271",
+    "en": "1271"
+   },
+   "camera": {
+    "center": [
+     116.39,
+     39.915
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Yuan dynasty",
+     "label": {
+      "es": "Dinastía Yuan",
+      "en": "Yuan dynasty"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La dinastía Yuan, oficialmente Gran Yuan o dinastía mongol, fue una dinastía china fundada por los invasores mongoles en el año 1271. Fue establecida por Kublai Kan, el nieto del conquistador Gengis Kan, y duró hasta 1368, cuando los chinos Han expulsaron a los extranjeros y establecieron la dinastía Ming.",
+    "en": "It was established by Kublai, the fifth khagan-emperor of the Mongol Empire from the Borjigin clan, and lasted from 1271 to 1368 CE. In Chinese history, the Yuan dynasty followed the Song dynasty and preceded the Ming dynasty."
+   },
+   "photo": "Yuan_Dynasty_revised.png",
+   "videoQuery": [
+    "Yuan dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1206,
+   "card": {
+    "es": "1206",
+    "en": "1206"
+   },
+   "camera": {
+    "center": [
+     116.39,
+     39.915
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Gengis Kan unificó a las tribus mongolas y turcas de las estepas y se convirtió en Gran Kan en 1206. Él y sus sucesores expandieron el Imperio mongol por toda Asia, y bajo el reinado del tercer hijo de Gengis, Ogodei, los mongoles destruyeron la debilitada dinastía Jin en 1234, conquistando la mayor parte del norte de China.",
+    "en": "Genghis Khan united the Mongol tribes of the steppes and became Great Khan in 1206. He and his successors expanded the Mongol empire across Asia. Under the reign of Genghis' third son, Ögedei Khan, the Mongols destroyed the weakened Jin dynasty in 1234, conquering most of northern China."
+   },
+   "videoQuery": [
+    "Yuan dynasty History",
+    "Yuan dynasty"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Gengis Kan unificó a las tribus mongolas y turcas de las estepas y se convirtió en Gran Kan en ____.»",
+     "en": "Which year is missing? “Genghis Khan united the Mongol tribes of the steppes and became Great Khan in ____.”"
+    },
+    "options": [
+     {
+      "es": "1206",
+      "en": "1206"
+     },
+     {
+      "es": "1234",
+      "en": "1234"
+     },
+     {
+      "es": "1249",
+      "en": "1249"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Gengis Kan unificó a las tribus mongolas y turcas de las estepas y se convirtió en Gran Kan en 1206.",
+     "en": "Genghis Khan united the Mongol tribes of the steppes and became Great Khan in 1206."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1206,
+   "camera": {
+    "center": [
+     116.39,
+     39.915
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Ögedei ofreció a su sobrino Kublai una posición en Xingzhou, Hebei. Kublai era incapaz de leer chino, pero tuvo varios profesores chinos de la tribu Han contratados por su madre Sorgaqtani; también buscó el consejo de chinos budistas y consejeros confucianos.",
+    "en": "Ögedei offered his nephew Kublai a position in Xingzhou, Hebei. Kublai was unable to read Chinese but had several Han teachers attached to him since his early years by his mother Sorghaghtani."
+   },
+   "videoQuery": [
+    "Yuan dynasty History",
+    "Yuan dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Lista de emperadores de la dinastía Yuan",
+    "en": "Government"
+   },
+   "year": 1311,
+   "card": {
+    "es": "1311",
+    "en": "1311"
+   },
+   "camera": {
+    "center": [
+     116.39,
+     39.915
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Chino convencional: \"Yuan\" + nombre de templo.",
+    "en": "Election Kurultais, during which genuine discussion on the succession would occur, were held until 1311. With the enthronement of Gegeen Khan in 1320, kurultais became a formality and real power over succession was held by empress-dowagers, guard units, or high officials."
+   },
+   "videoQuery": [
+    "Yuan dynasty Government",
+    "Yuan dynasty"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La dinastía Yuan, oficialmente Gran Yuan o dinastía mongol, fue una dinastía china fundada por los invasores mongoles en el año 1271.",
+   "Gengis Kan unificó a las tribus mongolas y turcas de las estepas y se convirtió en Gran Kan en 1206.",
+   "Ögedei ofreció a su sobrino Kublai una posición en Xingzhou, Hebei.",
+   "Chino convencional: \"Yuan\" + nombre de templo."
+  ],
+  "en": [
+   "It was established by Kublai, the fifth khagan-emperor of the Mongol Empire from the Borjigin clan, and lasted from 1271 to 1368 CE. In Chinese history, the Yuan dynasty followed the Song dynasty and preceded the Ming dynasty.",
+   "Genghis Khan united the Mongol tribes of the steppes and became Great Khan in 1206.",
+   "Ögedei offered his nephew Kublai a position in Xingzhou, Hebei.",
+   "Election Kurultais, during which genuine discussion on the succession would occur, were held until 1311."
+  ]
+ }
+}

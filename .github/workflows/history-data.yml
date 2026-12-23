@@ -108,7 +108,7 @@ jobs:
           CAT: ${{ steps.req.outputs.cat }}
           CHAIN: ${{ inputs.chain || '0' }}
         run: |
-          if [ -f "$RUNNER_TEMP/history-more" ] && [ "$CHAIN" -lt 5 ]; then
+          if [ -f "$RUNNER_TEMP/history-more" ] && [ "$CHAIN" -lt 3 ]; then
             echo "Queda trabajo: relanzo ($((CHAIN + 1)))"
             gh workflow run history-data.yml --ref "$GITHUB_REF_NAME" -f step="$STEP" -f cat="$CAT" -f chain=$((CHAIN + 1))
           fi

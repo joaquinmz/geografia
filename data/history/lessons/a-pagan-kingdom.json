@@ -1,0 +1,145 @@
+{
+ "id": "a-pagan-kingdom",
+ "title": {
+  "es": "Reino de Pagan",
+  "en": "Pagan Kingdom"
+ },
+ "era": {
+  "year": [
+   849,
+   1297
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Pagan Kingdom",
+  "es:Reino de Pagan"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Reino de Pagan",
+    "en": "Pagan Kingdom"
+   },
+   "year": 849,
+   "camera": {
+    "center": [
+     94.8603,
+     21.1722
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Pagan Kingdom",
+     "label": {
+      "es": "Reino de Pagan",
+      "en": "Pagan Kingdom"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Reino de Pagan, también conocido como dinastía Pagan o Imperio Pagan fue el primer reino que unificó los territorios que actualmente constituyen Birmania.",
+    "en": "The Pagan Kingdom, also called Bagan Empire or the First Burmese Empire, was the first Burmese kingdom to unify the regions that would later constitute modern-day Myanmar."
+   },
+   "photo": "Pagan_Empire_--_Sithu_II.PNG",
+   "videoQuery": [
+    "Pagan Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reino de Pagan",
+    "en": "Pagan Kingdom"
+   },
+   "year": 849,
+   "camera": {
+    "center": [
+     94.8603,
+     21.1722
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El gobierno de 250 años de la dinastía Pagan sobre el valle del río Irawadi y su periferia sentaron las bases para el ascenso del idioma y la cultura birmana, la propagación de la etnia Bamar en la Alta Birmania y el crecimiento del budismo Theravada en Birmania y en el sudeste asiático continental.",
+    "en": "Pagan's 250-year rule over the Irrawaddy valley and its periphery laid the foundation for the ascent of Burmese language and culture, the spread of Bamar ethnicity in Upper Myanmar, and the growth of Theravada Buddhism in Myanmar and in mainland Southeast Asia."
+   },
+   "videoQuery": [
+    "Pagan Kingdom",
+    "Pagan Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Government"
+   },
+   "year": 849,
+   "camera": {
+    "center": [
+     94.8603,
+     21.1722
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los orígenes del reino pagano se han reconstruido usando evidencia arqueológica así como la tradición de las crónicas birmanas. Existen diferencias considerables entre los puntos de vista de la erudición moderna y varias narrativas crónicas.",
+    "en": "In general, the crown's authority diffused away with the increasing distance from the capital. Each state was administered at three general levels: taing, myo, and ywa, with the high king's court at the centre."
+   },
+   "videoQuery": [
+    "Pagan Kingdom Government",
+    "Pagan Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 849,
+   "camera": {
+    "center": [
+     94.8603,
+     21.1722
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Según el mito local y las crónicas escritas en el siglo XVIII, sus orígenes se remontan al año 167 de la era cristiana, cuando Pyusawhti fundó la dinastía en Pagan.",
+    "en": "The local myths and chronicles written down in the 18th century trace its origins to 167 AD, when Pyusawhti founded the dynasty at Pagan. But the 19th-century Glass Palace Chronicle connects the dynasty's origins to the clan of the Buddha and the first Buddhist king Maha Sammata."
+   },
+   "videoQuery": [
+    "Pagan Kingdom History",
+    "Pagan Kingdom"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Reino de Pagan, también conocido como dinastía Pagan o Imperio Pagan fue el primer reino que unificó los territorios que actualmente constituyen Birmania.",
+   "El gobierno de 250 años de la dinastía Pagan sobre el valle del río Irawadi y su periferia sentaron las bases para el ascenso del idioma y la cultura birmana, la propagación de la etnia Bamar en la Alta Birmania y el crecimiento del budismo Theravada en Birmania y en el sudeste asiático continental.",
+   "Los orígenes del reino pagano se han reconstruido usando evidencia arqueológica así como la tradición de las crónicas birmanas.",
+   "Según el mito local y las crónicas escritas en el siglo XVIII, sus orígenes se remontan al año 167 de la era cristiana, cuando Pyusawhti fundó la dinastía en Pagan."
+  ],
+  "en": [
+   "The Pagan Kingdom, also called Bagan Empire or the First Burmese Empire, was the first Burmese kingdom to unify the regions that would later constitute modern-day Myanmar.",
+   "Pagan's 250-year rule over the Irrawaddy valley and its periphery laid the foundation for the ascent of Burmese language and culture, the spread of Bamar ethnicity in Upper Myanmar, and the growth of Theravada Buddhism in Myanmar and in mainland Southeast Asia.",
+   "In general, the crown's authority diffused away with the increasing distance from the capital.",
+   "The local myths and chronicles written down in the 18th century trace its origins to 167 AD, when Pyusawhti founded the dynasty at Pagan."
+  ]
+ }
+}

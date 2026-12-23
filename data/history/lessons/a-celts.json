@@ -1,0 +1,243 @@
+{
+ "id": "a-celts",
+ "title": {
+  "es": "Celta",
+  "en": "Celts"
+ },
+ "era": {
+  "year": [
+   -1200,
+   -517
+  ]
+ },
+ "style": "parchment",
+ "auto": true,
+ "sources": [
+  "en:Celts",
+  "es:Celta"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Celta",
+    "en": "Celts"
+   },
+   "year": -1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Celta es el término utilizado por lingüistas e historiadores para referirse, en un sentido amplio, al pueblo o conjunto de pueblos de la Edad del Hierro que hablaban lenguas celtas, una de las ramas de las lenguas indoeuropeas. En este sentido, el término no es por lo tanto étnico ni arqueológico, pues muchos de los…",
+    "en": "The Celts were diverse peoples who spoke related Indo-European languages. In the Iron Age, they lived across much of Europe, from the Iberian Peninsula and the islands of Britain and Ireland to central Europe."
+   },
+   "photo": "Celts_in_Europe.png",
+   "videoQuery": [
+    "Celts"
+   ]
+  },
+  {
+   "title": {
+    "es": "Celta",
+    "en": "Names and terminology"
+   },
+   "year": -517,
+   "card": {
+    "es": "517 a. C.",
+    "en": "517 BC"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Existe, sin embargo, un concepto más restringido del término, referido en este caso a los llamados celtas históricos, entendidos estos tradicionalmente como el grupo de sociedades tribales de Europa, que compartïan una cultura material iniciada en la primera Edad del Hierro en torno a los Alpes y más tarde en el Hierro tardío, y que…",
+    "en": "The first recorded use of the name 'Celts' – as Κελτοί in Ancient Greek – was by Greek geographer Hecataeus of Miletus in 517 BC, when writing about a people living near Massilia, southern Gaul."
+   },
+   "videoQuery": [
+    "Celts Names and terminology",
+    "Celts"
+   ]
+  },
+  {
+   "title": {
+    "es": "Origen de los celtas",
+    "en": "Celts"
+   },
+   "year": -517,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Hoy se considera que los celtas forman parte de los grupos indoeuropeos. Se piensa que parte de los hablantes de esta familia lingüística, procedentes de Anatolia o de las estepas entre el mar Negro y el mar Caspio, emigraron rumbo a Europa, mientras que otras ramas se desplazaron hacia Irán e India.",
+    "en": "Some settled as far east as Anatolia. Ancient Greek and Roman writers used the name for peoples such as the Gauls although its modern use is broader, and historians debate how it applies to the peoples of ancient Britain and Ireland."
+   },
+   "videoQuery": [
+    "Celts",
+    "Celts"
+   ]
+  },
+  {
+   "title": {
+    "es": "Origen de los celtas",
+    "en": "Distribution"
+   },
+   "year": -1200,
+   "card": {
+    "es": "1200 a. C.",
+    "en": "1200 BC"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La etapa en la formación de este pueblo se encuentra en los comienzos de la Edad del Hierro en la Europa central, hacia 1200 a. C., cuando se pasa de una economía pastoril a un período de predominio agrícola.",
+    "en": "Eastern Gaul became the centre of the western La Tène culture. In later Iron Age Gaul, the social organisation resembled that of the Romans, with large towns. From the 3rd century BC the Gauls adopted coinage."
+   },
+   "videoQuery": [
+    "Celts Distribution",
+    "Celts"
+   ]
+  },
+  {
+   "title": {
+    "es": "Lenguas celtas",
+    "en": "Romanisation"
+   },
+   "year": -1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Sin duda el principal rasgo definitorio de las etnicidades celtas es la lengua.",
+    "en": "The native peoples under Roman rule became Romanised and keen to adopt Roman ways. Celtic art had already incorporated classical influences, and surviving Gallo-Roman pieces interpret classical subjects or keep faith with old traditions despite a Roman overlay."
+   },
+   "videoQuery": [
+    "Celts Romanisation",
+    "Celts"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cultura celta",
+    "en": "Society"
+   },
+   "year": -1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La cultura celta está formada por tradiciones transmitidas de forma oral, destacando las historias incluidas en el Ciclo del Úlster, como el \"cuento del cerdo de Mac Datho\", la batalla de los bueyes de Cualinge o Bricriu.",
+    "en": "Patron-client relationships similar to those of Roman society are also described by Caesar and others in the Gaul of the 1st century BC. In the main, the evidence is of tribes being led by kings, although some argue that there is also evidence of oligarchical republican forms of government eventually emerging in areas which had close contact with Rome."
+   },
+   "videoQuery": [
+    "Celts Society",
+    "Celts"
+   ]
+  },
+  {
+   "title": {
+    "es": "Religión",
+    "en": "Warfare and weapons"
+   },
+   "year": -1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La religión de los antiguos celtas, particularmente la de los galos antes de la conquista romana, no es bien conocida, y los datos de que se disponen para reconstruirla son escasos y no muy precisos.",
+    "en": "The Celts were described by classical writers such as Strabo, Livy, Pausanias, and Florus as fighting like \"wild beasts\", and as hordes. Dionysius said that their: manner of fighting, being in large measure that of wild beasts and frenzied, was an erratic procedure, quite lacking in military science."
+   },
+   "videoQuery": [
+    "Celts Warfare and weapons",
+    "Celts"
+   ]
+  },
+  {
+   "title": {
+    "es": "Algunos pueblos celtas",
+    "en": "Genetics"
+   },
+   "year": -1200,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El territorio peninsular sobre el que se asientan los recién llegados estaba habitado por pueblos preíberos. Se discute mucho si se produjo un desplazamiento, una conquista, una alianza, asimilación, pacto o fusión entre celtas e íberos.",
+    "en": "Genetic studies on the limited amount of material available suggest continuity between Iron Age people from areas considered Celtic and the earlier Bell Beaker culture of Bronze Age Western Europe."
+   },
+   "videoQuery": [
+    "Celts Genetics",
+    "Celts"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Celta es el término utilizado por lingüistas e historiadores para referirse, en un sentido amplio, al pueblo o conjunto de pueblos de la Edad del Hierro que hablaban lenguas celtas, una de las ramas de las lenguas indoeuropeas.",
+   "Hoy se considera que los celtas forman parte de los grupos indoeuropeos.",
+   "La cultura celta está formada por tradiciones transmitidas de forma oral, destacando las historias incluidas en el Ciclo del Úlster, como el \"cuento del cerdo de Mac Datho\", la batalla de los bueyes de Cualinge o Bricriu.",
+   "El territorio peninsular sobre el que se asientan los recién llegados estaba habitado por pueblos preíberos."
+  ],
+  "en": [
+   "The Celts were diverse peoples who spoke related Indo-European languages.",
+   "Some settled as far east as Anatolia.",
+   "Patron-client relationships similar to those of Roman society are also described by Caesar and others in the Gaul of the 1st century BC. In the main, the evidence is of tribes being led by kings, although some argue that there is also evidence of oligarchical republican forms of government eventually emerging in areas which had close contact with Rome.",
+   "Genetic studies on the limited amount of material available suggest continuity between Iron Age people from areas considered Celtic and the earlier Bell Beaker culture of Bronze Age Western Europe."
+  ]
+ }
+}
