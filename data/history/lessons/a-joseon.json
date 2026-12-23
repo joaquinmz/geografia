@@ -1,0 +1,211 @@
+{
+ "id": "a-joseon",
+ "title": {
+  "es": "Dinastía Joseon",
+  "en": "Joseon"
+ },
+ "era": {
+  "year": [
+   500,
+   1897
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Joseon",
+  "es:Dinastía Joseon"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Dinastía Joseon",
+    "en": "Joseon"
+   },
+   "year": 1392,
+   "card": {
+    "es": "1392",
+    "en": "1392"
+   },
+   "camera": {
+    "center": [
+     126.98,
+     37.58
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Joseon",
+     "label": {
+      "es": "Dinastía Joseon",
+      "en": "Joseon"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La dinastía Joseon, oficialmente Gran Joseon o Imperio Joseon, fue un reino dinástico coreano que duró aproximadamente cinco siglos. Fue fundado por Taejo de Joseon en julio de 1392 y fue reemplazado por el Imperio de Corea en octubre de 1897. Se fundó después de la disolución de la dinastía Koryo en lo que hoy es la ciudad de Kaesong.",
+    "en": "Joseon, officially Great Joseon State, was a dynastic kingdom of Korea that existed for 505 years. It was founded by Taejo of Joseon in 1392 and replaced by the Korean Empire in 1897."
+   },
+   "photo": "Flag_of_Korea_(1882–1910).svg",
+   "videoQuery": [
+    "Joseon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Dinastía Joseon",
+    "en": "History"
+   },
+   "year": 500,
+   "card": {
+    "es": "500",
+    "en": "500"
+   },
+   "camera": {
+    "center": [
+     126.98,
+     37.58
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al principio, Corea se retituló, y la capital se reubicó en lo que hoy es Seúl. Las fronteras más septentrionales del reino se ampliaron a las fronteras naturales en los ríos de Yalu y Tumen a través del sometimiento de los Yurchen.",
+    "en": "By the late 14th century, the nearly 500-year-old Goryeo established in 918 was tottering; its foundations were collapsing from years of war spilled over from the disintegrating Yuan dynasty."
+   },
+   "videoQuery": [
+    "Joseon History",
+    "Joseon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 918,
+   "card": {
+    "es": "918",
+    "en": "918"
+   },
+   "camera": {
+    "center": [
+     126.98,
+     37.58
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A fines del siglo XIV, la dinastía Koryo, de casi 500 años de existencia, establecida en el 918, se tambaleaba y sus fundamentos colapsaron tras años de guerra y ocupación de facto del imperio mongol en desintegración. Tras la aparición de la dinastía Ming, la corte real de Koryo se dividió en dos facciones enfrentadas…",
+    "en": "Following the emergence of the Ming dynasty, the royal court in Goryeo split into two conflicting factions, one favoring neutrality and the other wanting to retake the Liaodong peninsula, which many in Goryeo believed was theirs."
+   },
+   "videoQuery": [
+    "Joseon History",
+    "Joseon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Foreign relations"
+   },
+   "year": 918,
+   "camera": {
+    "center": [
+     126.98,
+     37.58
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La dinastía Koryo afirmaba ser el sucesor del antiguo reino de Goguryeo; como tal, la restauración de Manchuria como parte del territorio coreano fue parte de su política exterior a lo largo de su historia.",
+    "en": "Joseon was a tributary state of China that was ritually subordinate to the Ming dynasty and Qing dynasty but exercised a high level of independence and sovereignty. The ruling Yi family proclaimed their indigenous legitimacy but institutionalized structures that limited Joseon monarch power, which modern scholars view as producing contradictory statuses from a modern view of sovereignty."
+   },
+   "videoQuery": [
+    "Joseon Foreign relations",
+    "Joseon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Gobierno",
+    "en": "Society"
+   },
+   "year": 1810,
+   "card": {
+    "es": "1810",
+    "en": "1810"
+   },
+   "camera": {
+    "center": [
+     126.98,
+     37.58
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La dinastía Joseon era una monarquía altamente centralizada y una burocracia neoconfuciana dirigida por el Gyeongguk daejeon, una especie de constitución de Joseon. El rey tenía autoridad absoluta, pero su poder real variaba según las circunstancias políticas.",
+    "en": "The exact population figures of Joseon-era Korea are disputed as government records of households are considered unreliable in this period. Between 1810 and 1850, the population declined approximately 10% and remained stable."
+   },
+   "videoQuery": [
+    "Joseon Society",
+    "Joseon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Gobierno",
+    "en": "Culture"
+   },
+   "year": 1810,
+   "camera": {
+    "center": [
+     126.98,
+     37.58
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Estaba obligado por la tradición, los precedentes establecidos por los reyes anteriores, el Gyeongguk daejeon y las enseñanzas confucianas. El rey ordenaba lealtad absoluta de sus oficiales y súbditos, pero también se esperaba que los oficiales persuadieran al rey por el camino correcto si se pensaba que este último estaba equivocado.",
+    "en": "The Joseon dynasty presided over two periods of great cultural growth, during which Joseon culture created the first Korean tea ceremony, Korean gardens, and extensive historic works. The royal dynasty also built several fortresses and palaces."
+   },
+   "videoQuery": [
+    "Joseon Culture",
+    "Joseon"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La dinastía Joseon, oficialmente Gran Joseon o Imperio Joseon, fue un reino dinástico coreano que duró aproximadamente cinco siglos.",
+   "A fines del siglo XIV, la dinastía Koryo, de casi 500 años de existencia, establecida en el 918, se tambaleaba y sus fundamentos colapsaron tras años de guerra y ocupación de facto del imperio mongol en desintegración. Tras la aparición de la dinastía Ming, la corte real de Koryo se dividió en dos facciones enfrentadas…",
+   "La dinastía Joseon era una monarquía altamente centralizada y una burocracia neoconfuciana dirigida por el Gyeongguk daejeon, una especie de constitución de Joseon.",
+   "Estaba obligado por la tradición, los precedentes establecidos por los reyes anteriores, el Gyeongguk daejeon y las enseñanzas confucianas."
+  ],
+  "en": [
+   "Joseon, officially Great Joseon State, was a dynastic kingdom of Korea that existed for 505 years.",
+   "Following the emergence of the Ming dynasty, the royal court in Goryeo split into two conflicting factions, one favoring neutrality and the other wanting to retake the Liaodong peninsula, which many in Goryeo believed was theirs.",
+   "The exact population figures of Joseon-era Korea are disputed as government records of households are considered unreliable in this period.",
+   "The Joseon dynasty presided over two periods of great cultural growth, during which Joseon culture created the first Korean tea ceremony, Korean gardens, and extensive historic works."
+  ]
+ }
+}

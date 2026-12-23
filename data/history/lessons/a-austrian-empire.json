@@ -1,0 +1,269 @@
+{
+ "id": "a-austrian-empire",
+ "title": {
+  "es": "Imperio austríaco",
+  "en": "Austrian Empire"
+ },
+ "era": {
+  "year": [
+   1792,
+   1867
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Austrian Empire",
+  "es:Imperio austríaco"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio austríaco",
+    "en": "Austrian Empire"
+   },
+   "year": 1804,
+   "card": {
+    "es": "1804",
+    "en": "1804"
+   },
+   "camera": {
+    "center": [
+     16.35,
+     48.2
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Imperio austríaco",
+     "label": {
+      "es": "Imperio austríaco",
+      "en": "Austrian Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio austríaco, oficialmente Imperio de Austria, fue una gran potencia europea multinacional que existió entre 1804 y 1867, creada por proclamación a partir de los reinos de los Habsburgo.",
+    "en": "The Austrian Empire, officially known as the Empire of Austria, was a multinational European great power from 1804 to 1867, created by proclamation out of the realms of the Habsburgs."
+   },
+   "photo": "Flag_of_the_Habsburg_Monarchy.svg",
+   "videoQuery": [
+    "Austrian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio austríaco",
+    "en": "Background"
+   },
+   "year": 1804,
+   "camera": {
+    "center": [
+     16.35,
+     48.2
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante su existencia, fue la tercera monarquía más poblada de Europa, después del Imperio ruso y el Reino Unido, y geográficamente, el tercer imperio más extenso de Europa, después del Imperio ruso y el Primer Imperio francés.",
+    "en": "The background of the Austrian Empire is deeply rooted in the gradual rise and consolidation of the Habsburg monarchy, which developed over centuries as one of Europe's most powerful and enduring dynastic systems."
+   },
+   "videoQuery": [
+    "Austrian Empire Background",
+    "Austrian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Background"
+   },
+   "year": 1804,
+   "camera": {
+    "center": [
+     16.35,
+     48.2
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Para el siglo XVIII, el Sacro Imperio Romano Germánico era considerado por sus contemporáneos, tanto dentro como fuera del imperio, como una monarquía sumamente «irregular» y «enfermo», con una forma de gobierno inusual. El imperio carecía tanto de un ejército permanente central como de un erario central, y sus monarcas — nominalmente electivos en lugar…",
+    "en": "The House of Habsburg began as relatively minor nobles in what is now Switzerland, but through a highly effective strategy of dynastic marriages, often summarized by the phrase \"Bella gerunt alii, tu felix Austria nube\", they expanded their influence across vast parts of Central Europe."
+   },
+   "videoQuery": [
+    "Austrian Empire Background",
+    "Austrian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1792,
+   "card": {
+    "es": "1792",
+    "en": "1792"
+   },
+   "camera": {
+    "center": [
+     16.35,
+     48.2
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Sin embargo, a partir de 1792, la Francia revolucionaria estuvo en guerra con varias partes del Sacro Imperio Romano Germánico de manera intermitente. Esto ocurrió a raíz del involucramiento del emperador Leopoldo II, hermano de la reina María Antonieta de Francia.",
+    "en": "This measure was aimed at replacing the old constitution of the Holy Roman Empire, but the actual consequence of the Imperial Recess, along with the French occupying the Electorate of Hanover in the same month and various Holy Roman states becoming allied with or against France, was the end of the empire."
+   },
+   "videoQuery": [
+    "Austrian Empire History",
+    "Austrian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Política interna",
+    "en": "Foreign policy"
+   },
+   "year": 1804,
+   "card": {
+    "es": "1804",
+    "en": "1804"
+   },
+   "camera": {
+    "center": [
+     16.35,
+     48.2
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde de su creación como consecuencias de las guerras napoleónicas y la destrucción del antiguo imperio germánico, el imperio austriaco era una monarquía absolutista opuesta radicalmente a las ideas de la revolución francesa.",
+    "en": "The Napoleonic Wars dominated Austrian foreign policy from 1804 to 1815. The Austrian army was one of the most formidable forces the French had to face. After Prussia signed a peace treaty with France on 5 April 1795, Austria was forced to carry the main burden of war with Napoleonic France for almost ten years."
+   },
+   "videoQuery": [
+    "Austrian Empire Foreign policy",
+    "Austrian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "La política exterior",
+    "en": "Constituent lands"
+   },
+   "year": 1804,
+   "card": {
+    "es": "1804",
+    "en": "1804"
+   },
+   "camera": {
+    "center": [
+     16.35,
+     48.2
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Entre los años 1804-1815 la política exterior de Austria fue determinada de manera significativa por las guerras napoleónicas.",
+    "en": "Crown lands of the Austrian Empire after the 1815 Congress of Vienna, including the local government reorganizations from the Revolutions of 1848 to the 1860 October Diploma:"
+   },
+   "videoQuery": [
+    "Austrian Empire Constituent lands",
+    "Austrian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Territorios del Imperio austríaco",
+    "en": "Economy"
+   },
+   "year": 1815,
+   "card": {
+    "es": "1815",
+    "en": "1815"
+   },
+   "camera": {
+    "center": [
+     16.35,
+     48.2
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las tierras de la corona del Imperio austriaco después del Congreso de Viena de 1815, incluidas las reorganizaciones del gobierno local derivadas de las Revoluciones de 1848 hasta el Diploma de Octubre de 1860:",
+    "en": "The war drained the Austrian economy. The Austrian foreign trade was one-third of that of France and one-fifth of Great Britain based on 1823–37 numbers. Direct net tax was 47,159,168 of which 37,599,496 were land-tax."
+   },
+   "videoQuery": [
+    "Austrian Empire Economy",
+    "Austrian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Religión",
+    "en": "Demographics"
+   },
+   "year": 1840,
+   "card": {
+    "es": "1840",
+    "en": "1840"
+   },
+   "camera": {
+    "center": [
+     16.35,
+     48.2
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La religión predominante en el Imperio austriaco era el catolicismo. Los Habsburgo, que habían gobernado desde finales del siglo XIII, apoyaron el dominio de la Iglesia católica y las comunida",
+    "en": "The Austrian Empire was multi-national and multi-ethnic, with Germans, Hungarians, Slavs and Romanians, with smaller numbers of other ethnic groups. According to Dr. Becher's statistics, the population number was 36,950,401 in 1840."
+   },
+   "videoQuery": [
+    "Austrian Empire Demographics",
+    "Austrian Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio austríaco, oficialmente Imperio de Austria, fue una gran potencia europea multinacional que existió entre 1804 y 1867, creada por proclamación a partir de los reinos de los Habsburgo.",
+   "Para el siglo XVIII, el Sacro Imperio Romano Germánico era considerado por sus contemporáneos, tanto dentro como fuera del imperio, como una monarquía sumamente «irregular» y «enfermo», con una forma de gobierno inusual.",
+   "Entre los años 1804-1815 la política exterior de Austria fue determinada de manera significativa por las guerras napoleónicas.",
+   "La religión predominante en el Imperio austriaco era el catolicismo."
+  ],
+  "en": [
+   "The Austrian Empire, officially known as the Empire of Austria, was a multinational European great power from 1804 to 1867, created by proclamation out of the realms of the Habsburgs.",
+   "The House of Habsburg began as relatively minor nobles in what is now Switzerland, but through a highly effective strategy of dynastic marriages, often summarized by the phrase \"Bella gerunt alii, tu felix Austria nube\", they expanded their influence across vast parts of Central Europe.",
+   "Crown lands of the Austrian Empire after the 1815 Congress of Vienna, including the local government reorganizations from the Revolutions of 1848 to the 1860 October Diploma:",
+   "The Austrian Empire was multi-national and multi-ethnic, with Germans, Hungarians, Slavs and Romanians, with smaller numbers of other ethnic groups."
+  ]
+ }
+}

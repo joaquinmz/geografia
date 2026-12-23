@@ -1,0 +1,160 @@
+{
+ "id": "a-dutch-east-indies",
+ "title": {
+  "es": "Indias Orientales Neerlandesas",
+  "en": "Dutch East Indies"
+ },
+ "era": {
+  "year": [
+   1292,
+   1945
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Dutch East Indies",
+  "es:Indias Orientales Neerlandesas"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Indias Orientales Neerlandesas",
+    "en": "Dutch East Indies"
+   },
+   "year": 1800,
+   "card": {
+    "es": "1800",
+    "en": "1800"
+   },
+   "camera": {
+    "center": [
+     120,
+     -5
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "528"
+   ],
+   "markers": [
+    {
+     "place": "en:Dutch East Indies",
+     "label": {
+      "es": "Indias Orientales Neerlandesas",
+      "en": "Dutch East Indies"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Las Indias Orientales Neerlandesas fue el nombre de las colonias establecidas originalmente por la Compañía Neerlandesa de las Indias Orientales, que estuvieron bajo la administración de los Países Bajos durante el siglo XIX.",
+    "en": "The Dutch East Indies was a colony of the Dutch Empire, established in 1800 when the Batavian Republic took control of the Dutch East India Company. In 1824, Dutch Malacca was ceded to Britain, and is now part of modern Malaysia, with most of the rest becoming Indonesia in August 1945."
+   },
+   "photo": "Flag_of_the_Netherlands.svg",
+   "videoQuery": [
+    "Dutch East Indies"
+   ]
+  },
+  {
+   "title": {
+    "es": "Indias Orientales Neerlandesas",
+    "en": "History"
+   },
+   "year": 1800,
+   "camera": {
+    "center": [
+     120,
+     -5
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el siglo XIX, las posesiones neerlandesas y su hegemonía se expandieron, alcanzando la mayor extensión territorial a principios del siglo XX. Las Indias Orientales Neerlandesas fueron una de las colonias más valiosas bajo el dominio europeo y contribuyó a la prominencia global neerlandesa en el comercio de especias y cultivos comerciales en el siglo…",
+    "en": "At the time when Europeans arrived, the Indonesian archipelago supported various states, including commercially oriented coastal trading states and inland agrarian states. Since centuries BCE the islands were part of migratory and commercial exchange within Southeast Asia, India, Arabian peninsula and east Africa."
+   },
+   "videoQuery": [
+    "Dutch East Indies History",
+    "Dutch East Indies"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Government"
+   },
+   "year": 1292,
+   "card": {
+    "es": "1292",
+    "en": "1292"
+   },
+   "camera": {
+    "center": [
+     120,
+     -5
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Siglos antes de la llegada de los europeos, el archipiélago indonesio sustentaba varios estados, entre ellos estados comerciales costeros y estados agrarios del interior. Los europeos conocían las islas y las visitaron esporádicamente en expediciones como la de Marco Polo en 1292 y la de su compatriota italiano Odorico de Pordenone en 1321.",
+    "en": "Until 1903 all government officials and organisations were formal agents of the governor-general and were entirely dependent on the central administration of the 'office of the governor-general' for their budgets."
+   },
+   "videoQuery": [
+    "Dutch East Indies Government",
+    "Dutch East Indies"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Demographics"
+   },
+   "year": 1512,
+   "card": {
+    "es": "1512",
+    "en": "1512"
+   },
+   "camera": {
+    "center": [
+     120,
+     -5
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los primeros europeos en establecerse en Indonesia fueron los portugueses, en 1512. Tras la interrupción del acceso neerlandés a las especias, la primera expedición neerlandesa zarpó hacia las Indias Orientales en 1595 para acceder a las especias directamente desde Asia.",
+    "en": "In 1898, the population of Java numbered 28 million with another 7 million on Indonesia's outer islands. The first half of 20th century saw large-scale immigration of Dutch and other Europeans to the colony, where they worked in either the government or private sectors."
+   },
+   "videoQuery": [
+    "Dutch East Indies Demographics",
+    "Dutch East Indies"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Las Indias Orientales Neerlandesas fue el nombre de las colonias establecidas originalmente por la Compañía Neerlandesa de las Indias Orientales, que estuvieron bajo la administración de los Países Bajos durante el siglo XIX.",
+   "Durante el siglo XIX, las posesiones neerlandesas y su hegemonía se expandieron, alcanzando la mayor extensión territorial a principios del siglo XX. Las Indias Orientales Neerlandesas fueron una de las colonias más valiosas bajo el dominio europeo y contribuyó a la prominencia global neerlandesa en el comercio de especias y cultivos comerciales en el siglo…",
+   "Siglos antes de la llegada de los europeos, el archipiélago indonesio sustentaba varios estados, entre ellos estados comerciales costeros y estados agrarios del interior.",
+   "Los primeros europeos en establecerse en Indonesia fueron los portugueses, en 1512."
+  ],
+  "en": [
+   "The Dutch East Indies was a colony of the Dutch Empire, established in 1800 when the Batavian Republic took control of the Dutch East India Company.",
+   "At the time when Europeans arrived, the Indonesian archipelago supported various states, including commercially oriented coastal trading states and inland agrarian states.",
+   "Until 1903 all government officials and organisations were formal agents of the governor-general and were entirely dependent on the central administration of the 'office of the governor-general' for their budgets.",
+   "In 1898, the population of Java numbered 28 million with another 7 million on Indonesia's outer islands."
+  ]
+ }
+}

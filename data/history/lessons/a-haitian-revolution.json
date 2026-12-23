@@ -1,0 +1,284 @@
+{
+ "id": "a-haitian-revolution",
+ "title": {
+  "es": "Revolución haitiana",
+  "en": "Haitian Revolution"
+ },
+ "era": {
+  "year": [
+   1605,
+   1804
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Haitian Revolution",
+  "es:Revolución haitiana"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución haitiana",
+    "en": "Haitian Revolution"
+   },
+   "year": 1791,
+   "card": {
+    "es": "1791",
+    "en": "1791"
+   },
+   "camera": {
+    "center": [
+     -72.33,
+     19.1
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución haitiana fue un movimiento revolucionario surgido en las colonias francesas entre 1791 y 1803 que resultó en la abolición de la esclavitud en Saint-Domingue en 1793 y la proclamación del Primer Imperio de Haití en 1804.",
+    "en": "The Haitian Revolution, also known as the Haitian War of Independence, was an armed conflict and insurrection by enslaved Black Africans against French colonial rule in Saint-Domingue, now the sovereign state of Haiti."
+   },
+   "photo": "Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_révoltés._France_militaire._Martinet_et_Masson.jpg",
+   "videoQuery": [
+    "Haitian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución haitiana",
+    "en": "1791 slave rebellion"
+   },
+   "year": 1791,
+   "card": {
+    "es": "1791",
+    "en": "1791"
+   },
+   "camera": {
+    "center": [
+     -72.33,
+     19.1
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El proceso fue precedido por la guerra de independencia de Estados Unidos y precedió a los movimientos independentistas de Hispanoamérica. La primera etapa inició con el estallido de los grandes levantamientos de esclavos negros en el norte de la colonia en 1791.",
+    "en": "One such sign was the action of the French revolutionary government to grant citizenship to wealthy free people of color in May 1791. Since white planters refused to comply with this decision, within two months isolated fighting broke out between the Mulattoes and the whites."
+   },
+   "videoQuery": [
+    "Haitian Revolution 1791 slave rebellion",
+    "Haitian Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La primera etapa inició con el estallido de los grandes levantamientos de esclavos negros en el norte de la colonia en ____.»",
+     "en": "Which year is missing? “One such sign was the action of the French revolutionary government to grant citizenship to wealthy free people of color in May ____.”"
+    },
+    "options": [
+     {
+      "es": "1791",
+      "en": "1791"
+     },
+     {
+      "es": "1790",
+      "en": "1790"
+     },
+     {
+      "es": "1792",
+      "en": "1792"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La primera etapa inició con el estallido de los grandes levantamientos de esclavos negros en el norte de la colonia en 1791.",
+     "en": "One such sign was the action of the French revolutionary government to grant citizenship to wealthy free people of color in May 1791."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1791,
+   "camera": {
+    "center": [
+     -72.33,
+     19.1
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La riqueza de la caña de azúcar gracias a la esclavitud de los franceses en las Antillas produjo una mayor competencia entre las potencias europeas por la posesión de las islas.",
+    "en": "The colony of Saint-Domingue also had extensive coffee, cocoa and indigo plantations, but these were smaller and less profitable than the sugar plantations. The commodity crops were traded in return for European goods."
+   },
+   "videoQuery": [
+    "Haitian Revolution Background",
+    "Haitian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Situation in 1789"
+   },
+   "year": 1605,
+   "card": {
+    "es": "1605",
+    "en": "1605"
+   },
+   "camera": {
+    "center": [
+     -72.33,
+     19.1
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1605 y 1606 los españoles abandonan la mitad occidental de La Española, permitiendo que veinte años más tarde comenzara la colonización francesa en la Tortuga. La concentración en el lado occidental se debió a los constantes ataques de piratas en el noroeste.",
+    "en": "The colony's white population numbered 40,000; Mulattoes and free Blacks, 28,000; and Black slaves, an estimated 452,000. This was almost half the total slave population in the Caribbean, estimated at one million that year."
+   },
+   "videoQuery": [
+    "Haitian Revolution Situation in 1789",
+    "Haitian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución",
+    "en": "Effects of the French Revolution"
+   },
+   "year": 1791,
+   "card": {
+    "es": "1791",
+    "en": "1791"
+   },
+   "camera": {
+    "center": [
+     -72.33,
+     19.1
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras varias semanas de organizarse en secreto, durante la noche del 14 y 15 de agosto de 1791, se realiza una ceremonia vudú en Bois Caïman liderada por un esclavo de origen jamaicano y houngan Dutty Boukman.",
+    "en": "After the establishment of the French First Republic, the National Assembly made radical changes to French laws and, on 26 August 1789, published the Declaration of the Rights of Man and of the Citizen, declaring all men free and equal."
+   },
+   "videoQuery": [
+    "Haitian Revolution Effects of the French Revolution",
+    "Haitian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución",
+    "en": "1791 slave rebellion"
+   },
+   "year": 1791,
+   "camera": {
+    "center": [
+     -72.33,
+     19.1
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La reunión se lleva a cabo por lo menos frente a doscientos participantes, todos ellos siervos de la plantación de Lenormand de Mézy, cuando llegó una tormenta tropical y asistido por la mambo, alta sacerdotisa vudú, Cécile Fatiman, él hace el siguiente juramento:",
+    "en": "Guillaume Raynal attacked slavery in the 1780 edition of his history of European colonization. He also predicted a general slave revolt in the colonies, saying that there were signs of \"the impending storm\"."
+   },
+   "videoQuery": [
+    "Haitian Revolution 1791 slave rebellion",
+    "Haitian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Haití independiente",
+    "en": "Leadership of Louverture"
+   },
+   "year": 1804,
+   "card": {
+    "es": "1804",
+    "en": "1804"
+   },
+   "camera": {
+    "center": [
+     -72.33,
+     19.1
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Finalmente, el Año Nuevo de 1804 se proclamó la independencia de Haití con Dessalines como gobernador vitalicio. La independencia de Haití tuvo como consecuencia la venta de Luisiana por parte de Francia a los Estados Unidos y fue el anticipo a las guerras de independencia hispanoamericanas.",
+    "en": "Toussaint Louverture, although a self-educated former domestic slave, was one of the most successful Black commanders. Like Jean François and Biassou, he initially fought for the Spanish crown. After the British had invaded Saint-Domingue, Louverture decided to fight for the French if they would agree to free all the slaves."
+   },
+   "videoQuery": [
+    "Haitian Revolution Leadership of Louverture",
+    "Haitian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Impacto en el mundo atlántico",
+    "en": "Leadership of Louverture"
+   },
+   "year": 1792,
+   "card": {
+    "es": "1792",
+    "en": "1792"
+   },
+   "camera": {
+    "center": [
+     -72.33,
+     19.1
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Haití representaba una enorme amenaza para el sistema colonial en el Nuevo Mundo. Decenas de levantamientos surgieron como resultado de la independencia de Haití. Esto incluyó a los Estados Unidos, Cuba, Jamaica, Santo Domingo, las Antillas francesas y Brasil.",
+    "en": "Sonthonax had proclaimed an end to slavery on 29 August 1792. Louverture worked with a French general, Étienne Laveaux, to ensure that all slaves would be freed. Louverture abandoned the Spanish Army in the east and brought his forces over to the French side on 6 May 1794 after the Spanish refused to take steps to end slavery."
+   },
+   "videoQuery": [
+    "Haitian Revolution Leadership of Louverture",
+    "Haitian Revolution"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Revolución haitiana fue un movimiento revolucionario surgido en las colonias francesas entre 1791 y 1803 que resultó en la abolición de la esclavitud en Saint-Domingue en 1793 y la proclamación del Primer Imperio de Haití en 1804.",
+   "La riqueza de la caña de azúcar gracias a la esclavitud de los franceses en las Antillas produjo una mayor competencia entre las potencias europeas por la posesión de las islas.",
+   "La reunión se lleva a cabo por lo menos frente a doscientos participantes, todos ellos siervos de la plantación de Lenormand de Mézy, cuando llegó una tormenta tropical y asistido por la mambo, alta sacerdotisa vudú, Cécile Fatiman, él hace el siguiente juramento:",
+   "Haití representaba una enorme amenaza para el sistema colonial en el Nuevo Mundo."
+  ],
+  "en": [
+   "The Haitian Revolution, also known as the Haitian War of Independence, was an armed conflict and insurrection by enslaved Black Africans against French colonial rule in Saint-Domingue, now the sovereign state of Haiti.",
+   "The colony of Saint-Domingue also had extensive coffee, cocoa and indigo plantations, but these were smaller and less profitable than the sugar plantations.",
+   "Guillaume Raynal attacked slavery in the 1780 edition of his history of European colonization.",
+   "Sonthonax had proclaimed an end to slavery on 29 August 1792."
+  ]
+ }
+}

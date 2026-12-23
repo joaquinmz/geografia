@@ -1,0 +1,276 @@
+{
+ "id": "a-huguenots",
+ "title": {
+  "es": "Hugonotes",
+  "en": "Huguenots"
+ },
+ "era": {
+  "year": [
+   1550,
+   1802
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Huguenots",
+  "es:Hugonotes"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Hugonotes",
+    "en": "Huguenots"
+   },
+   "year": 1550,
+   "card": {
+    "es": "1550",
+    "en": "1550"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El término hugonotes (en francés: huguenots; pronunciación en francés: /yɡ(ə)no/) es el antiguo nombre otorgado a los protestantes franceses de doctrina calvinista durante las guerras de religión. A partir del siglo XVII, los hugonotes serían denominados frecuentemente Religionnaires, ya que los decretos reales — y otros documentos oficiales — llamaban al protestantismo en forma desdeñosa como una «pretendida religión reformada».",
+    "en": "The Huguenots ( HEW-gə-nots, UK also -⁠nohz; French:) are a religious group of French Protestants who held to the Reformed tradition of Protestantism. The term was in common use by around 1550 and may be derived from the name of burgomaster Besançon Hugues, who defended Geneva from Catholic Savoy."
+   },
+   "photo": "ReformationsdenkmalGenf1.jpg",
+   "videoQuery": [
+    "Huguenots"
+   ]
+  },
+  {
+   "title": {
+    "es": "Etimología",
+    "en": "Demographics"
+   },
+   "year": 1560,
+   "card": {
+    "es": "1560",
+    "en": "1560"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El término original francés «huguenot» habría aparecido en 1560 en textos de la época y en la correspondencia de autoridades del poder real, en sustitución de «luthérien», utilizado hasta entonces. Si algunos autores señalan desconocer el origen del apodo, otros recogen distintos orígenes posibles, pero el origen etimológico de «hugonote» sigue siendo un tema de debate.",
+    "en": "The new teaching of John Calvin attracted sizeable portions of the nobility and urban bourgeoisie. After John Calvin introduced the Reformation in France, the number of French Protestants steadily swelled to ten percent of the population, or roughly 1.8 million people, in the decade between 1560 and 1570."
+   },
+   "videoQuery": [
+    "Huguenots Demographics",
+    "Huguenots"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El término original francés «huguenot» habría aparecido en ____ en textos de la época y en la correspondencia de autoridades del poder real, en sustitución de «luthérien», utilizado hasta entonces.»",
+     "en": "Which year is missing? “After John Calvin introduced the Reformation in France, the number of French Protestants steadily swelled to ten percent of the population, or roughly 1.8 million people, in the decade between ____ and 1570.”"
+    },
+    "options": [
+     {
+      "es": "1560",
+      "en": "1560"
+     },
+     {
+      "es": "1562",
+      "en": "1562"
+     },
+     {
+      "es": "1566",
+      "en": "1566"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El término original francés «huguenot» habría aparecido en 1560 en textos de la época y en la correspondencia de autoridades del poder real, en sustitución de «luthérien», utilizado hasta entonces.",
+     "en": "After John Calvin introduced the Reformation in France, the number of French Protestants steadily swelled to ten percent of the population, or roughly 1.8 million people, in the decade between 1560 and 1570."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Etimología",
+    "en": "Symbol"
+   },
+   "year": 1560,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El porqué de la denominación no es bien conocido, pero al igual que la mayoría de los apodos dados por la mayoría católica a los protestantes en diversos países, hugonote habría tenido en su origen un sentido peyorativo que el siglo XVI explicó diciendo que el término era sinónimo de «partidario del diablo». De hecho…",
+    "en": "The Huguenot cross is the distinctive emblem of the Huguenots. It is now an official symbol of the Église des Protestants réformés. Huguenot descendants sometimes display this symbol as a sign of reconnaissance between them."
+   },
+   "videoQuery": [
+    "Huguenots Symbol",
+    "Huguenots"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reforma en Francia",
+    "en": "Emigration and diaspora"
+   },
+   "year": 1560,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El verdadero organizador de los reformados franceses fue Juan Calvino, prosiguiendo el movimiento iniciado por Martín Lutero en Sajonia.",
+    "en": "As a final destination, most of the Huguenot émigrés moved to Protestant states such as the Dutch Republic, England and Wales, Protestant-controlled Ireland, the Channel Islands, Scotland, Denmark, Sweden, Switzerland, the electorates of Brandenburg and the Palatinate in the Holy Roman Empire, and the Duchy of Prussia."
+   },
+   "videoQuery": [
+    "Huguenots Emigration and diaspora",
+    "Huguenots"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reforma en Francia",
+    "en": "Emigration and diaspora"
+   },
+   "year": 1560,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las ideas de estos dos reformistas gozaron de cierto éxito en Francia, país en el que el Cisma de Occidente, el progreso del galicanismo, la Pragmática Sanción de Bourges y la guerra de Luis XII de Francia contra el papa Julio II habían debilitado de manera considerable el prestigio y la autoridad papal.",
+    "en": "Some fled as refugees to the Dutch Cape Colony, the Dutch East Indies, various Caribbean colonies, and several of the Dutch and English colonies in North America. A few families went to Orthodox Russia and Catholic Quebec."
+   },
+   "videoQuery": [
+    "Huguenots Emigration and diaspora",
+    "Huguenots"
+   ]
+  },
+  {
+   "title": {
+    "es": "Enrique IV de Francia",
+    "en": "Exodus"
+   },
+   "year": 1560,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El más célebre de los hugonotes fue, sin duda, Enrique de Navarra, hijo de la calvinista Juana de Albret y del católico Antonio de Borbón, futuro rey Enrique IV de Francia.",
+    "en": "French Protestants reacted differently to persecution and the ban of Protestantism. Some converted to the Catholic faith, while others decided to leave. Some left their elderly parents, or children who were too young to travel."
+   },
+   "videoQuery": [
+    "Huguenots Exodus",
+    "Huguenots"
+   ]
+  },
+  {
+   "title": {
+    "es": "La persecución y la iglesia del Desierto",
+    "en": "1985 apology"
+   },
+   "year": 1685,
+   "card": {
+    "es": "1685",
+    "en": "1685"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 18 de octubre de 1685, Luis XIV de Francia, el Rey Sol, decide revocar el Edicto de Nantes e iniciar la conversión sistemática de los franceses protestantes. Desde 1681 en la provincia de Poitou, y a partir de 1685 en todo el territorio de Francia menos en París, recurrió, entre otras iniciativas, a las dragonadas.",
+    "en": "In October 1985, to commemorate the tricentenary of the Revocation of the Edict of Nantes, President François Mitterrand of France announced a formal apology to the descendants of Huguenots around the world."
+   },
+   "videoQuery": [
+    "Huguenots 1985 apology",
+    "Huguenots"
+   ]
+  },
+  {
+   "title": {
+    "es": "Edad Contemporánea",
+    "en": "Legacy"
+   },
+   "year": 1802,
+   "card": {
+    "es": "1802",
+    "en": "1802"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las libertades básicas de los protestantes en ese país, incluyendo el reconocimiento legal de sus matrimonios, es decir, de sus familias, fueron admitidas nuevamente por el Estado francés en 1802.",
+    "en": "Huguenots' legacy persists both in France and abroad. The Genevan utopian tradition, rooted in French Calvinism, combined religious conviction with civic responsibility, laying early groundwork for modern capitalism and welfare economics."
+   },
+   "videoQuery": [
+    "Huguenots Legacy",
+    "Huguenots"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El término hugonotes (en francés: huguenots; pronunciación en francés: /yɡ(ə)no/) es el antiguo nombre otorgado a los protestantes franceses de doctrina calvinista durante las guerras de religión. A partir del siglo XVII, los hugonotes serían denominados frecuentemente Religionnaires, ya que los decretos reales — y otros documentos oficiales — llamaban al protestantismo en forma desdeñosa como una «pretendida religión reformada».",
+   "El porqué de la denominación no es bien conocido, pero al igual que la mayoría de los apodos dados por la mayoría católica a los protestantes en diversos países, hugonote habría tenido en su origen un sentido peyorativo que el siglo XVI explicó diciendo que el término era sinónimo de «partidario del diablo».",
+   "El más célebre de los hugonotes fue, sin duda, Enrique de Navarra, hijo de la calvinista Juana de Albret y del católico Antonio de Borbón, futuro rey Enrique IV de Francia.",
+   "Las libertades básicas de los protestantes en ese país, incluyendo el reconocimiento legal de sus matrimonios, es decir, de sus familias, fueron admitidas nuevamente por el Estado francés en 1802."
+  ],
+  "en": [
+   "The Huguenots ( HEW-gə-nots, UK also -⁠nohz; French:) are a religious group of French Protestants who held to the Reformed tradition of Protestantism.",
+   "The Huguenot cross is the distinctive emblem of the Huguenots.",
+   "French Protestants reacted differently to persecution and the ban of Protestantism.",
+   "Huguenots' legacy persists both in France and abroad."
+  ]
+ }
+}

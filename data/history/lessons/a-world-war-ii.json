@@ -1,0 +1,279 @@
+{
+ "id": "a-world-war-ii",
+ "title": {
+  "es": "Segunda Guerra Mundial",
+  "en": "World War II"
+ },
+ "era": {
+  "year": [
+   1937,
+   1945
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:World War II",
+  "es:Segunda Guerra Mundial"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Segunda Guerra Mundial",
+    "en": "World War II"
+   },
+   "year": 1939,
+   "card": {
+    "es": "1939",
+    "en": "1939"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "392"
+   ],
+   "text": {
+    "es": "La Segunda Guerra Mundial fue un conflicto militar global desarrollado entre 1939 y 1945, en el que participaron la mayoría de las naciones del mundo — incluidas todas las grandes potencias — agrupadas en dos alianzas militares opuestas: los Aliados y el Eje.",
+    "en": "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale."
+   },
+   "photo": "Bundesarchiv_Bild_101I-646-5188-17,_Flugzeuge_Junkers_Ju_87.jpg",
+   "videoQuery": [
+    "World War II"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cronología",
+    "en": "Start and end dates"
+   },
+   "year": 1939,
+   "card": {
+    "es": "1939",
+    "en": "1939"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En general se considera que la guerra comenzó en Europa el 1 de septiembre de 1939 con la invasión alemana de Polonia, que provocó la declaración de guerra de Reino Unido y Francia a Alemania dos días después, seguida por la invasión soviética de Polonia el 17 de septiembre de 1939.",
+    "en": "Most historians agree that World War II began with the German invasion of Poland on 1 September 1939 and the British and French declarations of war on Germany two days later."
+   },
+   "videoQuery": [
+    "World War II Start and end dates",
+    "World War II"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En general se considera que la guerra comenzó en Europa el 1 de septiembre de ____ con la invasión alemana de Polonia, que provocó la declaración de guerra de Reino Unido y Francia a Alemania dos días después, seguida por la invasión soviética de Polonia el 17 de septiembre de 1939.»",
+     "en": "Which year is missing? “Most historians agree that World War II began with the German invasion of Poland on 1 September ____ and the British and French declarations of war on Germany two days later.”"
+    },
+    "options": [
+     {
+      "es": "1938",
+      "en": "1938"
+     },
+     {
+      "es": "1940",
+      "en": "1940"
+     },
+     {
+      "es": "1939",
+      "en": "1939"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "En general se considera que la guerra comenzó en Europa el 1 de septiembre de 1939 con la invasión alemana de Polonia, que provocó la declaración de guerra de Reino Unido y Francia a Alemania dos días después, seguida por la invasión soviética de Polonia el 17 de septiembre de 1939.",
+     "en": "Most historians agree that World War II began with the German invasion of Poland on 1 September 1939 and the British and French declarations of war on Germany two days later."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1939,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las causas bélicas del estallido de la Segunda Guerra Mundial son, en Occidente, la invasión de Polonia por las tropas alemanas; y en Oriente, la invasión japonesa de China, las colonias británicas y neerlandesas y posteriormente el ataque a Pearl Harbor.",
+    "en": "World War I radically altered the European political map. The Central Powers each lost territory in their respective peace treaties following the war. New nation-states were created out of the dissolution of the Austro-Hungarian, Ottoman, and Russian Empires."
+   },
+   "videoQuery": [
+    "World War II Background",
+    "World War II"
+   ]
+  },
+  {
+   "title": {
+    "es": "Transcurso de la guerra",
+    "en": "Start and end dates"
+   },
+   "year": 1937,
+   "card": {
+    "es": "1937",
+    "en": "1937"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La segunda guerra sino-japonesa comenzó en julio de 1937 tras el incidente del puente de Marco Polo y dio lugar a un conflicto sostenido entre la República de China y el Imperio de Japón que se prolongó hasta 1945.",
+    "en": "Dates for the beginning of the Pacific War include the start of the Second Sino-Japanese War on 7 July 1937, or the earlier Japanese invasion of Manchuria on 18 September 1931."
+   },
+   "videoQuery": [
+    "World War II Start and end dates",
+    "World War II"
+   ]
+  },
+  {
+   "title": {
+    "es": "Medios militares de los beligerantes",
+    "en": "Pre-war events"
+   },
+   "year": 1937,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El uso generalizado de carros de combate es una primera ilustración de la tendencia a la motorización. Mientras que el Ejército francés escogió la dispersión de los blindados, al servicio de la infantería, los alemanes adoptaron una táctica basada en la agrupación de blindados y salieron victoriosos de la batalla de Francia.",
+    "en": "It resulted in the military occupation of Ethiopia and its annexation into the newly created colony of Italian East Africa; in addition it exposed the weakness of the League of Nations as a force to preserve peace."
+   },
+   "videoQuery": [
+    "World War II Pre-war events",
+    "World War II"
+   ]
+  },
+  {
+   "title": {
+    "es": "Repercusiones fuera de los países beligerantes",
+    "en": "Course of the war"
+   },
+   "year": 1941,
+   "card": {
+    "es": "1941",
+    "en": "1941"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En diciembre de 1941 tras el ataque a Pearl Harbor, Cuba fue el único país independiente antillano que le declaró la guerra a las Potencias del Eje. En el país fueron arrestados varios agentes alemanes y se convirtió en el principal proveedor de azúcar a los aliados.",
+    "en": "The United Kingdom responded with an ultimatum for Germany to cease military operations, and on 3 September, after the ultimatum was ignored, Britain and France declared war on Germany. During the Phoney War period, the alliance provided no direct military support to Poland, outside of a cautious French probe into the Saarland."
+   },
+   "videoQuery": [
+    "World War II Course of the war",
+    "World War II"
+   ]
+  },
+  {
+   "title": {
+    "es": "Genocidio",
+    "en": "Aftermath"
+   },
+   "year": 1941,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra y la dominación del continente europeo permitieron al régimen nazi de llevar al extremo su ideología racista. Según las palabras de Goebbels: La guerra nos ofrece toda clase de posibilidades que la paz nos rechazaba.",
+    "en": "The Allies established occupation administrations in Austria and Germany, both of which were initially divided between western and eastern occupation zones controlled by the Western Allies and the Soviet Union, respectively."
+   },
+   "videoQuery": [
+    "World War II Aftermath",
+    "World War II"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias históricas",
+    "en": "Impact"
+   },
+   "year": 1941,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Además de los horrores propios de toda guerra, la Segunda Guerra Mundial introdujo formas de sufrimiento no achacables a la propia escala de la misma:",
+    "en": "An estimated 60 million to more than 75 million people died in the war including at least 20 million who died from deprivation, famine and disease. Civilian deaths have been estimated to comprise 67% to 80% of all direct and indirect deaths from the war."
+   },
+   "videoQuery": [
+    "World War II Impact",
+    "World War II"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Segunda Guerra Mundial fue un conflicto militar global desarrollado entre 1939 y 1945, en el que participaron la mayoría de las naciones del mundo — incluidas todas las grandes potencias — agrupadas en dos alianzas militares opuestas: los Aliados y el Eje.",
+   "Las causas bélicas del estallido de la Segunda Guerra Mundial son, en Occidente, la invasión de Polonia por las tropas alemanas; y en Oriente, la invasión japonesa de China, las colonias británicas y neerlandesas y posteriormente el ataque a Pearl Harbor.",
+   "En diciembre de 1941 tras el ataque a Pearl Harbor, Cuba fue el único país independiente antillano que le declaró la guerra a las Potencias del Eje.",
+   "Además de los horrores propios de toda guerra, la Segunda Guerra Mundial introdujo formas de sufrimiento no achacables a la propia escala de la misma:"
+  ],
+  "en": [
+   "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers.",
+   "World War I radically altered the European political map.",
+   "The United Kingdom responded with an ultimatum for Germany to cease military operations, and on 3 September, after the ultimatum was ignored, Britain and France declared war on Germany.",
+   "An estimated 60 million to more than 75 million people died in the war including at least 20 million who died from deprivation, famine and disease."
+  ]
+ }
+}

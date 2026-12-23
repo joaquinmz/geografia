@@ -1,0 +1,312 @@
+{
+ "id": "a-new-deal",
+ "title": {
+  "es": "New Deal",
+  "en": "New Deal"
+ },
+ "era": {
+  "year": [
+   1929,
+   1939
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:New Deal",
+  "es:New Deal"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "New Deal",
+    "en": "New Deal"
+   },
+   "year": 1933,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "840"
+   ],
+   "text": {
+    "es": "New Deal es el nombre dado por el presidente de los Estados Unidos Franklin D. Roosevelt a su política intervencionista puesta en marcha para luchar contra los efectos de la Gran Depresión en Estados Unidos.",
+    "en": "The New Deal was a series of economic, social, and political reforms in response to the Great Depression in the United States under the first and second administrations of President Franklin D. Roosevelt."
+   },
+   "photo": "New_Deal_collage.jpg",
+   "videoQuery": [
+    "New Deal"
+   ]
+  },
+  {
+   "title": {
+    "es": "New Deal",
+    "en": "Origins"
+   },
+   "year": 1933,
+   "card": {
+    "es": "1933",
+    "en": "1933"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Este programa se desarrolló entre 1933 y 1938 con el objetivo de sostener a las capas más pobres de la población, reformar los mercados financieros y redinamizar una economía estadounidense herida desde el crac de 1929 por el desempleo y las quiebras en cadena.",
+    "en": "From 1929 to 1933 manufacturing output decreased by one third, which economist Milton Friedman later called the Great Contraction. Prices fell by 20%, causing deflation that made repaying debts much harder."
+   },
+   "videoQuery": [
+    "New Deal Origins",
+    "New Deal"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Este programa se desarrolló entre 1933 y 1938 con el objetivo de sostener a las capas más pobres de la población, reformar los mercados financieros y redinamizar una economía estadounidense herida desde el crac de ____ por el desempleo y las quiebras en cadena.»",
+     "en": "Which year is missing? “From ____ to 1933 manufacturing output decreased by one third, which economist Milton Friedman later called the Great Contraction.”"
+    },
+    "options": [
+     {
+      "es": "1929",
+      "en": "1929"
+     },
+     {
+      "es": "1930",
+      "en": "1930"
+     },
+     {
+      "es": "1928",
+      "en": "1928"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Este programa se desarrolló entre 1933 y 1938 con el objetivo de sostener a las capas más pobres de la población, reformar los mercados financieros y redinamizar una economía estadounidense herida desde el crac de 1929 por el desempleo y las quiebras en cadena.",
+     "en": "From 1929 to 1933 manufacturing output decreased by one third, which economist Milton Friedman later called the Great Contraction."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Orígenes del New Deal",
+    "en": "First New Deal (1933–1934)"
+   },
+   "year": 1929,
+   "card": {
+    "es": "1929",
+    "en": "1929"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Gran Depresión, considerada una de las crisis económicas más grandes del siglo XX, comenzó el jueves 24 de octubre de 1929 con el crac de la Bolsa de Nueva York, hundiendo a esta para expandirse progresivamente por todos los sectores económicos y posteriormente por la totalidad de los países industrializados, con la excepción de la Unión Soviética de Iósif Stalin.",
+    "en": "Roosevelt entered office with clear ideas for policies to address the Great Depression, though he remained open to experimentation as his presidency began implementing them. Among Roosevelt's more famous advisers was an informal \"Brain Trust\", a group that tended to view pragmatic government intervention in the economy positively."
+   },
+   "videoQuery": [
+    "New Deal First New Deal (1933–1934)",
+    "New Deal"
+   ]
+  },
+  {
+   "title": {
+    "es": "Orígenes del New Deal",
+    "en": "Second New Deal (1935–1936)"
+   },
+   "year": 1932,
+   "card": {
+    "es": "1932",
+    "en": "1932"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Estados Unidos, «país de origen» de la crisis, fue lógicamente el primer afectado tras el crac y tocó fondo en 1932, con una tasa de desempleo del 25 %. Lo cierto es que la economía estadounidense sufría diversos desequilibrios, principalmente en el reparto de la riqueza y los recursos: se estima que treinta y seis…",
+    "en": "Historians refer to them as the \"Second New Deal\" and note that it was more progressive and more controversial than the \"First New Deal\" of 1933–1934. Until 1935, only a dozen states had implemented old-age insurance, and these programs were woefully underfunded."
+   },
+   "videoQuery": [
+    "New Deal Second New Deal (1935–1936)",
+    "New Deal"
+   ]
+  },
+  {
+   "title": {
+    "es": "Las grandes líneas del New Deal",
+    "en": "Recession of 1937 and recovery"
+   },
+   "year": 1936,
+   "card": {
+    "es": "1936",
+    "en": "1936"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Algunos historiadores distinguen dos o tres New Deals. El análisis que privilegia a dos tipos de New Deals considera que el primero corresponde al primer mandato de Roosevelt y que el segundo corresponde al período 1936-1938, durante el segundo mandato.",
+    "en": "The Roosevelt administration was under assault during Roosevelt's second term, which presided over a new dip in the Great Depression in the fall of 1937 that continued through most of 1938."
+   },
+   "videoQuery": [
+    "New Deal Recession of 1937 and recovery",
+    "New Deal"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El análisis que privilegia a dos tipos de New Deals considera que el primero corresponde al primer mandato de Roosevelt y que el segundo corresponde al período 1936-____, durante el segundo mandato.»",
+     "en": "Which year is missing? “The Roosevelt administration was under assault during Roosevelt's second term, which presided over a new dip in the Great Depression in the fall of 1937 that continued through most of ____.”"
+    },
+    "options": [
+     {
+      "es": "1938",
+      "en": "1938"
+     },
+     {
+      "es": "1937",
+      "en": "1937"
+     },
+     {
+      "es": "1936",
+      "en": "1936"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El análisis que privilegia a dos tipos de New Deals considera que el primero corresponde al primer mandato de Roosevelt y que el segundo corresponde al período 1936-1938, durante el segundo mandato.",
+     "en": "The Roosevelt administration was under assault during Roosevelt's second term, which presided over a new dip in the Great Depression in the fall of 1937 that continued through most of 1938."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Los «Cien Primeros Días»",
+    "en": "Court-packing plan and jurisprudential shift"
+   },
+   "year": 1937,
+   "card": {
+    "es": "1937",
+    "en": "1937"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A menudo se hace referencia, para hablar del período inicial de New Deal, de los «Cien Días» que correspondieron a la adopción de numerosas leyes vinculadas a campos diversos de la economía estadounidense.",
+    "en": "The Judiciary Reorganization Bill of 1937 failed — it never reached a vote. In addition, Senate Majority Leader and New Deal \"marshal\" Joseph T. Robinson would die on July 14, 1937, thus depriving the Democrat controlled-Senate of an influential \"towering leader.\" Momentum in Congress and public opinion shifted to the right and very little new legislation was passed expanding the New Deal."
+   },
+   "videoQuery": [
+    "New Deal Court-packing plan and jurisprudential shift",
+    "New Deal"
+   ]
+  },
+  {
+   "title": {
+    "es": "De la política económica a la social: de un New Deal a otro",
+    "en": "Legacy"
+   },
+   "year": 1932,
+   "card": {
+    "es": "1932",
+    "en": "1932"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Mientras que los cien primeros días vieron la aplicación de medidas que apuntaban hacia la estabilización de la economía estadounidense, que tocó fondo en 1932, las diversas medidas llevadas a cabo en el transcurso del fin del primer New Deal y en el segundo New Deal correspondieron más a la voluntad de devolver la confianza…",
+    "en": "According to the Encyclopædia Britannica, \"perhaps the greatest achievement of the New Deal was to restore faith in American democracy at a time when many people believed that the only choice left was between communism and fascism\"."
+   },
+   "videoQuery": [
+    "New Deal Legacy",
+    "New Deal"
+   ]
+  },
+  {
+   "title": {
+    "es": "Hacia el fin del New Deal",
+    "en": "Historiography and evaluation of New Deal policies"
+   },
+   "year": 1932,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Ya en 1934 surgieron las primeras críticas.",
+    "en": "Historians debating the New Deal have generally been divided between progressives who support it, conservatives who oppose it, and some New Left historians who complain it was too favorable to capitalism and did too little for minorities."
+   },
+   "videoQuery": [
+    "New Deal Historiography and evaluation of New Deal policies",
+    "New Deal"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "New Deal es el nombre dado por el presidente de los Estados Unidos Franklin D. Roosevelt a su política intervencionista puesta en marcha para luchar contra los efectos de la Gran Depresión en Estados Unidos.",
+   "La Gran Depresión, considerada una de las crisis económicas más grandes del siglo XX, comenzó el jueves 24 de octubre de 1929 con el crac de la Bolsa de Nueva York, hundiendo a esta para expandirse progresivamente por todos los sectores económicos y posteriormente por la totalidad de los países industrializados, con la excepción de la Unión Soviética de Iósif Stalin.",
+   "A menudo se hace referencia, para hablar del período inicial de New Deal, de los «Cien Días» que correspondieron a la adopción de numerosas leyes vinculadas a campos diversos de la economía estadounidense.",
+   "Ya en 1934 surgieron las primeras críticas."
+  ],
+  "en": [
+   "The New Deal was a series of economic, social, and political reforms in response to the Great Depression in the United States under the first and second administrations of President Franklin D. Roosevelt.",
+   "Roosevelt entered office with clear ideas for policies to address the Great Depression, though he remained open to experimentation as his presidency began implementing them.",
+   "The Judiciary Reorganization Bill of 1937 failed — it never reached a vote.",
+   "Historians debating the New Deal have generally been divided between progressives who support it, conservatives who oppose it, and some New Left historians who complain it was too favorable to capitalism and did too little for minorities."
+  ]
+ }
+}

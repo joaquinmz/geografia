@@ -1,0 +1,276 @@
+{
+ "id": "a-safavid-dynasty",
+ "title": {
+  "es": "Dinastía safávida",
+  "en": "Safavid dynasty"
+ },
+ "era": {
+  "year": [
+   1501,
+   1736
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Safavid dynasty",
+  "es:Dinastía safávida"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Dinastía safávida",
+    "en": "Safavid dynasty"
+   },
+   "year": 1501,
+   "card": {
+    "es": "1501",
+    "en": "1501"
+   },
+   "camera": {
+    "center": [
+     50,
+     33
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La dinastía safávida fue una de las dinastías gobernantes más importantes de Irán que reinó desde 1501 hasta 1736 en el Imperio safávida. Su gobierno es a menudo considerado el comienzo de la historia iraní moderna, así como uno de los denominados imperios de la pólvora. El safávida sah Ismaíl I estableció la denominación imamí…",
+    "en": "The Safavid dynasty was the ruling dynasty of Safavid Iran, and one of Iran's most significant ruling dynasties reigning from 1501 to 1736. Their rule is often considered the beginning of modern Iranian history, as well as one of the gunpowder empires."
+   },
+   "photo": "Safavid_Flag.svg",
+   "videoQuery": [
+    "Safavid dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Dinastía safávida",
+    "en": "Genealogy"
+   },
+   "year": 1501,
+   "card": {
+    "es": "1501",
+    "en": "1501"
+   },
+   "camera": {
+    "center": [
+     50,
+     33
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los safávidas gobernaron desde 1501 hasta 1722 y, en su apogeo, controlaron todo lo que hoy es Irán, Azerbaiyán, Baréin, Armenia, este de Georgia, partes del Cáucaso septentrional incluyendo Rusia, Irak, Kuwait y Afganistán, así como partes de Turquía, Siria, Pakistán, Turkmenistán y Uzbekistán.",
+    "en": "Traditional pre-1501 Safavid manuscripts trace the lineage of the Safavids to the Kurdish dignitary, Firuz-Shah Zarrin-Kolah. According to historians, including Vladimir Minorsky and Roger Savory, the Safavids were Turkish speakers of Iranian origin:"
+   },
+   "videoQuery": [
+    "Safavid dynasty Genealogy",
+    "Safavid dynasty"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Los safávidas gobernaron desde ____ hasta 1722 y, en su apogeo, controlaron todo lo que hoy es Irán, Azerbaiyán, Baréin, Armenia, este de Georgia, partes del Cáucaso septentrional incluyendo Rusia, Irak, Kuwait y Afganistán, así como partes de Turquía, Siria, Pakistán, Turkmenistán y Uzbekistán.»",
+     "en": "Which year is missing? “Traditional pre-____ Safavid manuscripts trace the lineage of the Safavids to the Kurdish dignitary, Firuz-Shah Zarrin-Kolah.”"
+    },
+    "options": [
+     {
+      "es": "1502",
+      "en": "1502"
+     },
+     {
+      "es": "1503",
+      "en": "1503"
+     },
+     {
+      "es": "1501",
+      "en": "1501"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Los safávidas gobernaron desde 1501 hasta 1722 y, en su apogeo, controlaron todo lo que hoy es Irán, Azerbaiyán, Baréin, Armenia, este de Georgia, partes del Cáucaso septentrional incluyendo Rusia, Irak, Kuwait y Afganistán, así como partes de Turquía, Siria, Pakistán, Turkmenistán y Uzbekistán.",
+     "en": "Traditional pre-1501 Safavid manuscripts trace the lineage of the Safavids to the Kurdish dignitary, Firuz-Shah Zarrin-Kolah."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "El ascenso del estado safávida",
+    "en": "Revision of the family genealogy"
+   },
+   "year": 1501,
+   "card": {
+    "es": "1501",
+    "en": "1501"
+   },
+   "camera": {
+    "center": [
+     50,
+     33
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el siglo XV, los otomanos se expandieron por Anatolia y reforzaron su control persiguiendo al Islam chiita. Con el cambio de siglo, prohibieron esta dirección dentro del Islam.",
+    "en": "The source of legitimacy changed from the Chinggisids to the Alids when the Safavids captured the Iranian throne in 1501. The exact Alid ancestry of the Safavids had not yet been formally recorded in their genealogical tree when Ismail I declared his support to Shia Islam in 1501."
+   },
+   "videoQuery": [
+    "Safavid dynasty Revision of the family genealogy",
+    "Safavid dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "El ascenso del estado safávida",
+    "en": "Revision of the family genealogy"
+   },
+   "year": 1501,
+   "card": {
+    "es": "1501",
+    "en": "1501"
+   },
+   "camera": {
+    "center": [
+     50,
+     33
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1501, varias milicias de Azerbaiyán, llamadas colectivamente Qizilbash, se unieron con el safaviyeh de Ardebil para capturar Tabriz de la entonces gobernante alianza suní - turcomana conocida como Ak Koyunlu bajo el liderazgo de Alwand.",
+    "en": "Leaders of the Safavid order had already claimed ancestry from Muhammad's family during their revolutionary phase in 1447–1501. It was during this period that they altered the Safvat al-safa, a hagiography of Safi al-Din Ardabili composed by Ibn Bazzaz in 1350."
+   },
+   "videoQuery": [
+    "Safavid dynasty Revision of the family genealogy",
+    "Safavid dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Declive del estado safávida",
+    "en": "Culture"
+   },
+   "year": 1501,
+   "camera": {
+    "center": [
+     50,
+     33
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A diferencia de la arquitectura otomana rival, que se centraba en la escala y la grandeza, la arquitectura safávida buscaba realzar la profundidad como el Palacio de Chehel Sotún de Isfahán.",
+    "en": "After the fall of the Sasanian Empire in the 7th century, the idea of Iran as a political state ceased to exist, but it continued to shape Iranian national sentiment."
+   },
+   "videoQuery": [
+    "Safavid dynasty Culture",
+    "Safavid dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Declive del estado safávida",
+    "en": "Regnal titles"
+   },
+   "year": 1501,
+   "camera": {
+    "center": [
+     50,
+     33
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Además de luchar contra sus eternos enemigos, los otomanos y los uzbecos, a medida que avanzaba el siglo XVII, Persia tuvo que competir con el ascenso de dos nuevos vecinos.",
+    "en": "Like their Aq Qoyunlu predecessors, the Safavids used the title of Shahanshah of Iran."
+   },
+   "videoQuery": [
+    "Safavid dynasty Regnal titles",
+    "Safavid dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cultura",
+    "en": "Legacy and assessment"
+   },
+   "year": 1501,
+   "camera": {
+    "center": [
+     50,
+     33
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La familia safávida fue una familia letrada desde sus orígenes. Existen poesías en tati y persa de Shaykh Safi ad-din Ardabili, así como poesías persas de Shaykh Sadr ad-din.",
+    "en": "Iran's modern period is often linked to the Safavid dynasty, which also laid the groundwork for the Iranian nation-state. Under them, Iran became a unified political entity, while its largely tribal and nomadic population became settled, relying on agriculture and trade for revenue."
+   },
+   "videoQuery": [
+    "Safavid dynasty Legacy and assessment",
+    "Safavid dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cultura",
+    "en": "Cadet branches"
+   },
+   "year": 1501,
+   "camera": {
+    "center": [
+     50,
+     33
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La mayor parte de la poesía existente de Shah Ismail I está en Azerbaijani seudónimo de Khatai. Sam Mirza, el hijo del Sha Ismail así como algunos autores posteriores afirman que Ismail compuso poemas tanto en turco como en persa pero sólo han sobrevivido unos pocos ejemplares de sus versos persas. Una colección de sus poemas en azerí fueron publicados como Divan.",
+    "en": "They were the descendants of Bahram Mirza Safavi, son of Ismail I, and among their principal members were Rustam Mirza Safavi, an influential subahdar and courtier, and two wives of the Mughal emperors, Dilras Banu Begum and Kandahari Begum."
+   },
+   "videoQuery": [
+    "Safavid dynasty Cadet branches",
+    "Safavid dynasty"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La dinastía safávida fue una de las dinastías gobernantes más importantes de Irán que reinó desde 1501 hasta 1736 en el Imperio safávida.",
+   "Durante el siglo XV, los otomanos se expandieron por Anatolia y reforzaron su control persiguiendo al Islam chiita.",
+   "Además de luchar contra sus eternos enemigos, los otomanos y los uzbecos, a medida que avanzaba el siglo XVII, Persia tuvo que competir con el ascenso de dos nuevos vecinos.",
+   "La mayor parte de la poesía existente de Shah Ismail I está en Azerbaijani seudónimo de Khatai."
+  ],
+  "en": [
+   "The Safavid dynasty was the ruling dynasty of Safavid Iran, and one of Iran's most significant ruling dynasties reigning from 1501 to 1736.",
+   "The source of legitimacy changed from the Chinggisids to the Alids when the Safavids captured the Iranian throne in 1501.",
+   "Like their Aq Qoyunlu predecessors, the Safavids used the title of Shahanshah of Iran.",
+   "They were the descendants of Bahram Mirza Safavi, son of Ismail I, and among their principal members were Rustam Mirza Safavi, an influential subahdar and courtier, and two wives of the Mughal emperors, Dilras Banu Begum and Kandahari Begum."
+  ]
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "id": "a-scientific-revolution",
+ "title": {
+  "es": "Revolución científica",
+  "en": "Scientific Revolution"
+ },
+ "era": {
+  "year": [
+   1482,
+   1747
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Scientific Revolution",
+  "es:Revolución científica"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución científica",
+    "en": "Scientific Revolution"
+   },
+   "year": 1543,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La revolución científica es un término usado para describir el surgimiento de la ciencia moderna durante el comienzo de la Edad Moderna asociado con los siglos XVI y XVII en los que nuevas ideas y conocimientos en matemáticas, física, astronomía, biología y química, transformaron las visiones antiguas sobre la realidad y sentaron las bases de…",
+    "en": "The Scientific Revolution of the 16th and 17th centuries in Europe was an irreversible break with the natural philosophy that had preceded it, fundamentally changing how the natural world was investigated and understood."
+   },
+   "photo": "Portrait_of_Sir_Isaac_Newton,_1689_(head_shot_crop).jpg",
+   "videoQuery": [
+    "Scientific Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Introducción",
+    "en": "Terminology and periodisation"
+   },
+   "year": 1747,
+   "card": {
+    "es": "1747",
+    "en": "1747"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los avances en la ciencia han sido llamados \"revoluciones\" desde el siglo XVIII. En 1747, Clairaut escribió que «se decía que Newton en vida había creado una revolución». La palabra también fue usada en 1789 en el prefacio de la obra de Antoine Lavoisier anunciando el descubrimiento del oxígeno.",
+    "en": "The word \"revolution\" has been used to describe scientific upheaval since at least the 18th century. In 1747, the French mathematician Alexis Clairaut applied it to Isaac Newton."
+   },
+   "videoQuery": [
+    "Scientific Revolution Terminology and periodisation",
+    "Scientific Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En ____, Clairaut escribió que «se decía que Newton en vida había creado una revolución».»",
+     "en": "Which year is missing? “In ____, the French mathematician Alexis Clairaut applied it to Isaac Newton.”"
+    },
+    "options": [
+     {
+      "es": "1789",
+      "en": "1789"
+     },
+     {
+      "es": "1687",
+      "en": "1687"
+     },
+     {
+      "es": "1747",
+      "en": "1747"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "En 1747, Clairaut escribió que «se decía que Newton en vida había creado una revolución».",
+     "en": "In 1747, the French mathematician Alexis Clairaut applied it to Isaac Newton."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes antiguos y medievales",
+    "en": "Significance"
+   },
+   "year": 1747,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La revolución científica fue construida sobre la base del aprendizaje de la Grecia clásica; la ciencia medieval, que había sido elaborada y desarrollada a partir de la ciencia de Roma/Bizancio; y la ciencia islámica medieval. La tradición aristotélica seguía siendo un importante contexto intelectual en el siglo XVII, aunque para esa época los filósofos naturales…",
+    "en": "The period saw a fundamental transformation in scientific ideas across mathematics, physics, astronomy, and biology in institutions supporting scientific investigation and in the more widely held picture of the universe."
+   },
+   "videoQuery": [
+    "Scientific Revolution Significance",
+    "Scientific Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Método científico",
+    "en": "Ancient, medieval and Renaissance background"
+   },
+   "year": 1747,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Bajo el método científico que se definió y aplicó en el siglo XVII, fueron abandonadas las circunstancias naturales y artificiales, y lentamente se fue aceptando una tradición de investigación de la experimentación sistemática a través de la comunidad científica.",
+    "en": "Grant calls this \"probably the greatest intellectual expropriation of knowledge\" in human history. By the 16th century, the Aristotelian framework dominated Europe's intellectual landscape, though historians like James Hannam argue it was already fading and partly discredited."
+   },
+   "videoQuery": [
+    "Scientific Revolution Ancient, medieval and Renaissance background",
+    "Scientific Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Ideas nuevas",
+    "en": "Astronomy, the first modern science"
+   },
+   "year": 1747,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La revolución científica no se caracterizó por un solo cambio. Las siguientes ideas nuevas contribuyeron a lo que se denomina revolución científica. Muchos de ellos eran revoluciones en sus propios campos.",
+    "en": "\"Last year, on the eleventh of November, in the evening after sunset, while gazing at the stars in a clear sky, as per my custom, I noticed a new and unusual star shining brightly just above my head."
+   },
+   "videoQuery": [
+    "Scientific Revolution Astronomy, the first modern science",
+    "Scientific Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Nuevos dispositivos mecánicos",
+    "en": "Mechanical devices"
+   },
+   "year": 1747,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En este período como una ayuda a la investigación científica, fueron desarrolladas varias herramientas, ayudas de medición y dispositivos de cálculo. John Napier introdujo los logaritmos como una poderosa herramienta matemática.",
+    "en": "As an aid to scientific investigation, various tools, measuring aids and calculating devices were developed in this period. John Napier introduced logarithms as a powerful mathematical tool. With the help of Henry Briggs their logarithmic tables embodied a computational advance that made calculations by hand much quicker."
+   },
+   "videoQuery": [
+    "Scientific Revolution Mechanical devices",
+    "Scientific Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Las grandes revoluciones científicas",
+    "en": "New ideas"
+   },
+   "year": 1747,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Son cada uno de los periodos históricos en que se ha producido uno de esos cambios. Cada una de ellas surgió y se concentró especialmente en determinadas disciplinas científicas, aunque también trajeron consecuencias para las demás.",
+    "en": "Harvey made a detailed analysis of the overall structure of the heart, going on to an analysis of the arteries, showing how their pulsation depends upon the contraction of the left ventricle, while the contraction of the right ventricle propels its charge of blood into the pulmonary artery."
+   },
+   "videoQuery": [
+    "Scientific Revolution New ideas",
+    "Scientific Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollos científicos",
+    "en": "Criticism"
+   },
+   "year": 1482,
+   "card": {
+    "es": "1482",
+    "en": "1482"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Personas e ideas claves y que surgieron en los siglos XVI y XVII: tercera edición impresa de los Elementos de Euclides en 1482. Nicolás Copérnico publicó Sobre el movimiento de las esferas celestiales en 1543, que propuso la teoría heliocéntrica de la cosmología.",
+    "en": "Historians continue to debate whether the Scientific Revolution was a radical break or a continuation of earlier trends. Champions of the continuity thesis, such as Pierre Duhem, John Hermann Randall, Alistair Crombie and William A. Wallace, argue that the scientific \"revolution\" is a myth."
+   },
+   "videoQuery": [
+    "Scientific Revolution Criticism",
+    "Scientific Revolution"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La revolución científica es un término usado para describir el surgimiento de la ciencia moderna durante el comienzo de la Edad Moderna asociado con los siglos XVI y XVII en los que nuevas ideas y conocimientos en matemáticas, física, astronomía, biología y química, transformaron las visiones antiguas sobre la realidad y sentaron las bases de…",
+   "La revolución científica fue construida sobre la base del aprendizaje de la Grecia clásica; la ciencia medieval, que había sido elaborada y desarrollada a partir de la ciencia de Roma/Bizancio; y la ciencia islámica medieval.",
+   "En este período como una ayuda a la investigación científica, fueron desarrolladas varias herramientas, ayudas de medición y dispositivos de cálculo.",
+   "Personas e ideas claves y que surgieron en los siglos XVI y XVII: tercera edición impresa de los Elementos de Euclides en 1482."
+  ],
+  "en": [
+   "The Scientific Revolution of the 16th and 17th centuries in Europe was an irreversible break with the natural philosophy that had preceded it, fundamentally changing how the natural world was investigated and understood.",
+   "The period saw a fundamental transformation in scientific ideas across mathematics, physics, astronomy, and biology in institutions supporting scientific investigation and in the more widely held picture of the universe.",
+   "As an aid to scientific investigation, various tools, measuring aids and calculating devices were developed in this period.",
+   "Historians continue to debate whether the Scientific Revolution was a radical break or a continuation of earlier trends."
+  ]
+ }
+}

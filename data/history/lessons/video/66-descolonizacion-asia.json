@@ -1,6 +1,7 @@
 {
  "id": "66-descolonizacion-asia",
- "fetched": "2026-12-23T02:09:01.564Z",
+ "v": 3,
+ "fetched": "2026-12-23T16:30:01.084Z",
  "items": [
   {
    "file": "Salt March.ogv",
@@ -39,6 +40,61 @@
    "source": "commons",
    "scene": 6,
    "query": "Partition"
+  },
+  {
+   "file": "1947-01-16 New Head Of Church Installed.ogv",
+   "type": "video",
+   "w": 590,
+   "h": 430,
+   "duration": 71.23783333333334,
+   "author": "Universal Newsreel",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:1947-01-16_New_Head_Of_Church_Installed.ogv",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/1947-01-16_New_Head_Of_Church_Installed.ogv/500px-1947-01-16_New_Head_Of_Church_Installed.ogv.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/1947-01-16_New_Head_Of_Church_Installed.ogv/1947-01-16_New_Head_Of_Church_Installed.ogv.240p.vp9.webm",
+   "desc": "New Head Of Church Installed, 1947/01/16 (1947): \"Envoys probe Indo-China rebellion\".",
+   "date": "1947-01-16",
+   "cats": [
+    "First Indochina War",
+    "French Foreign Legion",
+    "Battle of Hanoi (1946)",
+    "Video display resolution 400 x 300",
+    "Universal Newsreel",
+    "Universal Newsreel, 1947",
+    "First Indochina War in 1947"
+   ],
+   "allowed": true,
+   "caption": {},
+   "source": "commons",
+   "via": "First Indochina War"
+  },
+  {
+   "file": "1960-10-03 khrushchev threatens dag un.ogg",
+   "type": "video",
+   "w": 400,
+   "h": 300,
+   "duration": 377.6493424036281,
+   "author": "Universal Studios",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:1960-10-03_khrushchev_threatens_dag_un.ogg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/1960-10-03_khrushchev_threatens_dag_un.ogg/330px-1960-10-03_khrushchev_threatens_dag_un.ogg.jpg",
+   "src": null,
+   "desc": "Newsreel covering Soviet Premier Nikita Khrushchev's demand that Dag Hammarskjold resign as Secretary General of the UN, King Hussein of Jordan and Jawaharlal Nehru of India offer their support to Hammarskjold, Hammarskjold defends himself while Soviet delegation bangs their fists",
+   "date": "1960-10",
+   "cats": [
+    "Dag Hammarskjöld",
+    "Hussein I of Jordan",
+    "United Nations in 1960",
+    "Jawaharlal Nehru",
+    "Nikita Khrushchev in 1960",
+    "Universal Newsreel, 1960"
+   ],
+   "allowed": true,
+   "caption": {},
+   "source": "commons",
+   "via": "Jawaharlal Nehru"
   }
  ]
 }

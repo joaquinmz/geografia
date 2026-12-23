@@ -1,0 +1,319 @@
+{
+ "id": "a-nanjing-massacre",
+ "title": {
+  "es": "Masacre de Nankín",
+  "en": "Nanjing Massacre"
+ },
+ "era": {
+  "year": [
+   1910,
+   1995
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Nanjing Massacre",
+  "es:Masacre de Nankín"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Masacre de Nankín",
+    "en": "Nanjing Massacre"
+   },
+   "year": 1937,
+   "card": {
+    "es": "1937",
+    "en": "1937"
+   },
+   "camera": {
+    "center": [
+     118.7375,
+     32.0375
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Nanjing Massacre",
+     "label": {
+      "es": "Masacre de Nankín",
+      "en": "Nanjing Massacre"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La masacre de Nankín, o la violación de Nankín, se refiere a los crímenes cometidos entre finales de 1937 e inicios de 1938 por el Ejército Imperial Japonés en la ciudad de Nankín, entonces capital de la República de China, durante la segunda guerra sino-japonesa.",
+    "en": "The Nanjing Massacre or the Rape of Nanjing was the mass rape and murder, between December 1937 and March 1938, of Chinese civilians, noncombatants, and prisoners of war by the Imperial Japanese Army in Nanjing, the capital of the Republic of China."
+   },
+   "photo": "Nanking_bodies_1937.jpg",
+   "videoQuery": [
+    "Nanjing Massacre"
+   ]
+  },
+  {
+   "title": {
+    "es": "Masacre de Nankín",
+    "en": "Nanjing Massacre"
+   },
+   "year": 1937,
+   "card": {
+    "es": "1937",
+    "en": "1937"
+   },
+   "camera": {
+    "center": [
+     118.7375,
+     32.0375
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Luego de capturar Shanghái en octubre de 1937, el Ejército japonés se trasladó aguas arriba de Río Yangtsé, hacia el noroeste, y conquistaron Nankín en la batalla de Nankín, el 13 de diciembre de 1937.",
+    "en": "It took place immediately after the Battle of Nanjing and retreat of the National Revolutionary Army during the Second Sino-Japanese War. After the outbreak of the war in July 1937, the Japanese had pushed quickly through China after capturing Shanghai in November."
+   },
+   "videoQuery": [
+    "Nanjing Massacre",
+    "Nanjing Massacre"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Luego de capturar Shanghái en octubre de ____, el Ejército japonés se trasladó aguas arriba de Río Yangtsé, hacia el noroeste, y conquistaron Nankín en la batalla de Nankín, el 13 de diciembre de 1937.»",
+     "en": "Which year is missing? “After the outbreak of the war in July ____, the Japanese had pushed quickly through China after capturing Shanghai in November.”"
+    },
+    "options": [
+     {
+      "es": "1939",
+      "en": "1939"
+     },
+     {
+      "es": "1937",
+      "en": "1937"
+     },
+     {
+      "es": "1938",
+      "en": "1938"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Luego de capturar Shanghái en octubre de 1937, el Ejército japonés se trasladó aguas arriba de Río Yangtsé, hacia el noroeste, y conquistaron Nankín en la batalla de Nankín, el 13 de diciembre de 1937.",
+     "en": "After the outbreak of the war in July 1937, the Japanese had pushed quickly through China after capturing Shanghai in November."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Marco",
+    "en": "Military situation"
+   },
+   "year": 1937,
+   "card": {
+    "es": "1937",
+    "en": "1937"
+   },
+   "camera": {
+    "center": [
+     118.7375,
+     32.0375
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La masacre sucedió tras la caída ante el Ejército Imperial Japonés el 13 de diciembre de 1937. Su duración no está definida, aunque la violencia se prolongó hasta bien entradas las seis semanas llegando a principios de febrero de 1938.",
+    "en": "The Second Sino-Japanese War commenced on July 7, 1937, following the Marco Polo Bridge incident, and rapidly escalated into a full-scale war in northern China between the Chinese and Japanese armies."
+   },
+   "videoQuery": [
+    "Nanjing Massacre Military situation",
+    "Nanjing Massacre"
+   ]
+  },
+  {
+   "title": {
+    "es": "Trasfondo histórico",
+    "en": "Matsui's reaction to the massacre"
+   },
+   "year": 1910,
+   "card": {
+    "es": "1910",
+    "en": "1910"
+   },
+   "camera": {
+    "center": [
+     118.7375,
+     32.0375
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1910 Japón había invadido Corea y en 1931 invadió Manchuria. El 7 de julio de 1937, luego del Incidente del Puente de Marco Polo, se inició la segunda guerra sino-japonesa.",
+    "en": "On December 18, 1937, as General Iwane Matsui began to comprehend the full extent of the rape, torture, murder, and looting in the city, he grew increasingly dismayed. He reportedly told one of his civilian aides:"
+   },
+   "videoQuery": [
+    "Nanjing Massacre Matsui's reaction to the massacre",
+    "Nanjing Massacre"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia y hechos",
+    "en": "\"Plan B\": the intended use of poison gas and incendiary bombing in Nanjing"
+   },
+   "year": 1910,
+   "camera": {
+    "center": [
+     118.7375,
+     32.0375
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Según el Tribunal de Guerra de Tokio, las estimaciones realizadas en una fecha posterior para indicar el número total de civiles y prisioneros asesinados en Nankín y sus alrededores durante las primeras seis semanas de la ocupación japonesa arrojaban una cifra de más de doscientos mil.",
+    "en": "Specifically, Plan B read: Surround Nanking completely and bomb it from the air thoroughly for about a week — with special attention to incendiary bombs and mustard-gas canisters — to reduce the city to rubble."
+   },
+   "videoQuery": [
+    "Nanjing Massacre \"Plan B\": the intended use of poison gas and incendiary bombing in Nanjing",
+    "Nanjing Massacre"
+   ]
+  },
+  {
+   "title": {
+    "es": "Masacre",
+    "en": "The Nanjing Massacre"
+   },
+   "year": 1910,
+   "camera": {
+    "center": [
+     118.7375,
+     32.0375
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Relatos de testigos presenciales tanto occidentales como chinos en Nankín registran que, en el transcurso de seis semanas después de la caída de la ciudad, las tropas japonesas participaron en una ola de violaciones, asesinatos, robos, saqueos, incendios y otros crímenes de guerra.",
+    "en": "As early as December 4, the Japanese Army had been engaging in random murder, torture, wartime rape, looting, arson, and other war crimes in the Nanjing area. These crimes skyrocketed after the Nanjing's capture on December 13, and continued for several weeks depending on the types of crime."
+   },
+   "videoQuery": [
+    "Nanjing Massacre The Nanjing Massacre",
+    "Nanjing Massacre"
+   ]
+  },
+  {
+   "title": {
+    "es": "Fin de la masacre",
+    "en": "Recall of Matsui and Asaka"
+   },
+   "year": 1938,
+   "card": {
+    "es": "1938",
+    "en": "1938"
+   },
+   "camera": {
+    "center": [
+     118.7375,
+     32.0375
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Retiro de Matsui y Asaka A finales de enero de 1938, el ejército japonés obligó a todos los refugiados en la zona de seguridad a volver a sus casas, para afirmar haber \"restaurado el orden\".",
+    "en": "In February 1938, both Prince Asaka and General Matsui were recalled to Japan. Matsui returned to retirement, but Prince Asaka remained on the Supreme War Council until the end of the war in August 1945."
+   },
+   "videoQuery": [
+    "Nanjing Massacre Recall of Matsui and Asaka",
+    "Nanjing Massacre"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Retiro de Matsui y Asaka A finales de enero de ____, el ejército japonés obligó a todos los refugiados en la zona de seguridad a volver a sus casas, para afirmar haber \"restaurado el orden\".»",
+     "en": "Which year is missing? “In February ____, both Prince Asaka and General Matsui were recalled to Japan.”"
+    },
+    "options": [
+     {
+      "es": "1938",
+      "en": "1938"
+     },
+     {
+      "es": "1937",
+      "en": "1937"
+     },
+     {
+      "es": "1939",
+      "en": "1939"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Retiro de Matsui y Asaka A finales de enero de 1938, el ejército japonés obligó a todos los refugiados en la zona de seguridad a volver a sus casas, para afirmar haber \"restaurado el orden\".",
+     "en": "In February 1938, both Prince Asaka and General Matsui were recalled to Japan."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Películas sobre la Masacre de Nankín",
+    "en": "Evidence collection"
+   },
+   "year": 1995,
+   "card": {
+    "es": "1995",
+    "en": "1995"
+   },
+   "camera": {
+    "center": [
+     118.7375,
+     32.0375
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "1995, El Sol Negro de Mou Tun Fei. 1995, No llores Nankín de Wu Ziniu. 2007, Nanking de Bill Guttentag y Dan Sturman.",
+    "en": "The Japanese either destroyed or concealed important documents, severely reducing the amount of evidence available for confiscation. Between the declaration of a ceasefire on August 15, 1945, and the arrival of American troops in Japan on August 28, \"the Japanese military and civil authorities systematically destroyed military, naval, and"
+   },
+   "videoQuery": [
+    "Nanjing Massacre Evidence collection",
+    "Nanjing Massacre"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La masacre de Nankín, o la violación de Nankín, se refiere a los crímenes cometidos entre finales de 1937 e inicios de 1938 por el Ejército Imperial Japonés en la ciudad de Nankín, entonces capital de la República de China, durante la segunda guerra sino-japonesa.",
+   "La masacre sucedió tras la caída ante el Ejército Imperial Japonés el 13 de diciembre de 1937.",
+   "Relatos de testigos presenciales tanto occidentales como chinos en Nankín registran que, en el transcurso de seis semanas después de la caída de la ciudad, las tropas japonesas participaron en una ola de violaciones, asesinatos, robos, saqueos, incendios y otros crímenes de guerra.",
+   "1995, El Sol Negro de Mou Tun Fei."
+  ],
+  "en": [
+   "The Nanjing Massacre or the Rape of Nanjing was the mass rape and murder, between December 1937 and March 1938, of Chinese civilians, noncombatants, and prisoners of war by the Imperial Japanese Army in Nanjing, the capital of the Republic of China.",
+   "The Second Sino-Japanese War commenced on July 7, 1937, following the Marco Polo Bridge incident, and rapidly escalated into a full-scale war in northern China between the Chinese and Japanese armies.",
+   "As early as December 4, the Japanese Army had been engaging in random murder, torture, wartime rape, looting, arson, and other war crimes in the Nanjing area.",
+   "The Japanese either destroyed or concealed important documents, severely reducing the amount of evidence available for confiscation."
+  ]
+ }
+}

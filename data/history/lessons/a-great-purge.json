@@ -1,0 +1,312 @@
+{
+ "id": "a-great-purge",
+ "title": {
+  "es": "Gran Purga",
+  "en": "Great Purge"
+ },
+ "era": {
+  "year": [
+   1930,
+   2015
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Great Purge",
+  "es:Gran Purga"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Gran Purga",
+    "en": "Great Purge"
+   },
+   "year": 1930,
+   "card": {
+    "es": "1930",
+    "en": "1930"
+   },
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "810"
+   ],
+   "text": {
+    "es": "La Gran Purga, también conocida como Gran Terror, o más específicamente conocida en la URSS como Yezhóvschina, fue el nombre dado a la serie de campañas de represión y persecución políticas llevadas a cabo en la Unión Soviética a finales de la década de 1930.",
+    "en": "The Great Purge or Great Terror, also known as the Year of '37 and the Yezhovshchina (ежовщина, lit. 'period of Yezhov'), was a political purge in the Soviet Union from 1936 to 1939."
+   },
+   "photo": "Vinnycia16.jpg",
+   "videoQuery": [
+    "Great Purge"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1933,
+   "card": {
+    "es": "1933",
+    "en": "1933"
+   },
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Antes de la Gran Purga, el término «purga» era utilizado para expresar la expulsión masiva de miembros del Partido Comunista de la Unión Soviética; la purga más grande de este tipo había ocurrido en 1933 con 400 000 personas expulsadas.",
+    "en": "A power vacuum developed in the Communist Party, the ruling party in the Soviet Union, after Vladimir Lenin's death in 1924; established figures in Lenin's government attempted to succeed him."
+   },
+   "videoQuery": [
+    "Great Purge Background",
+    "Great Purge"
+   ]
+  },
+  {
+   "title": {
+    "es": "La Gran Purga",
+    "en": "Moscow trials"
+   },
+   "year": 1936,
+   "card": {
+    "es": "1936",
+    "en": "1936"
+   },
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Para combatir a los enemigos del Estado con rapidez pero sin arbitrariedad excesiva, se implementaron las troikas, que de poco sirvieron. Los Primeros Secretarios, decididos a eliminar competencias de cara a futuras elecciones, llevaron a cabo miles de ejecuciones sumarias.",
+    "en": "Between 1936 and 1938, three large Moscow trials of former senior Communist Party leaders were held in which they were accused of conspiring with fascist and capitalist powers to assassinate Stalin and other Soviet leaders, dismember the Soviet Union and restore capitalism."
+   },
+   "videoQuery": [
+    "Great Purge Moscow trials",
+    "Great Purge"
+   ]
+  },
+  {
+   "title": {
+    "es": "Caída de Yezhov y Consecuencias",
+    "en": "End"
+   },
+   "year": 1938,
+   "card": {
+    "es": "1938",
+    "en": "1938"
+   },
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Yezhov dimitió el 23 de septiembre de 1938, y en noviembre de 1938 fue sustituido por orden de Stalin por Lavrenti Beria, con el encargo de poner orden. El 17 de noviembre de ese mismo año, el Sovmin y el Comité Central del PCUS emitieron un decreto, que fue firmado por Beria, que puso fin a las persecuciones masivas.",
+    "en": "In the summer of 1938, Yezhov was relieved from his post as head of the NKVD and was eventually tried and executed. Lavrentiy Beria succeeded him as head."
+   },
+   "videoQuery": [
+    "Great Purge End",
+    "Great Purge"
+   ]
+  },
+  {
+   "title": {
+    "es": "Procesos de Moscú",
+    "en": "Timeline"
+   },
+   "year": 1936,
+   "card": {
+    "es": "1936",
+    "en": "1936"
+   },
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Entre 1936 y 1938, se llevaron a cabo tres juicios en Moscú donde fueron juzgados exmiembros del Partido Comunista, que fueron acusados de conspirar con las naciones occidentales para asesinar a Stalin y a otros líderes soviéticos, así como para desintegrar la Unión Soviética y restaurar el capitalismo en Rusia.",
+    "en": "The Great Purge of 1936–1938 can be divided into four periods: October 1936 – February 1937: Reforming the security organizations, adopting official plans to purge the elite March – June 1937: Purging the elites; adopting plans for mass repressions against the \"social base\" of the potential aggressors, starting with purging the \"elites\" from the opposition"
+   },
+   "videoQuery": [
+    "Great Purge Timeline",
+    "Great Purge"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Entre ____ y 1938, se llevaron a cabo tres juicios en Moscú donde fueron juzgados exmiembros del Partido Comunista, que fueron acusados de conspirar con las naciones occidentales para asesinar a Stalin y a otros líderes soviéticos, así como para desintegrar la Unión Soviética y restaurar el capitalismo en Rusia.»",
+     "en": "Which year is missing? “The Great Purge of ____–1938 can be divided into four periods: October 1936 – February 1937: Reforming the security organizations, adopting official plans to purge the elite March – June 1937: Purging the elites; adopting plans for mass repressions against the \"social base\" of the potential aggressors, starting with purging the \"elites\" from the opposition”"
+    },
+    "options": [
+     {
+      "es": "1937",
+      "en": "1937"
+     },
+     {
+      "es": "1935",
+      "en": "1935"
+     },
+     {
+      "es": "1936",
+      "en": "1936"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Entre 1936 y 1938, se llevaron a cabo tres juicios en Moscú donde fueron juzgados exmiembros del Partido Comunista, que fueron acusados de conspirar con las naciones occidentales para asesinar a Stalin y a otros líderes soviéticos, así como para desintegrar la Unión Soviética y restaurar el capitalismo en Rusia.",
+     "en": "The Great Purge of 1936–1938 can be divided into four periods: October 1936 – February 1937: Reforming the security organizations, adopting official plans to purge the elite March – June 1937: Purging the elites; adopting plans for mass repressions against the \"social base\" of the potential aggressors, starting with purging the \"elites\" from the opposition"
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Purga del Ejército",
+    "en": "Purge of the army and navy"
+   },
+   "year": 1936,
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La purga del Ejército Rojo se inició con la aparición de documentos que evidenciaban la existencia de correspondencia entre el Mariscal Mijaíl Tujachevski y miembros del OKW. Actualmente se maneja la hipótesis de que dichos documentos fueron falsificados por orden de Reinhard Heydrich.",
+    "en": "It was first thought that 25 to 50 percent of Red Army officers had been purged, but the true figure is 3.7 to 7.7 percent."
+   },
+   "videoQuery": [
+    "Great Purge Purge of the army and navy",
+    "Great Purge"
+   ]
+  },
+  {
+   "title": {
+    "es": "Purga en el Komintern",
+    "en": "Wider purge"
+   },
+   "year": 1936,
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Otro grupo que fue objeto prioritario de la represión estalinista fue el constituido por los numerosos dirigentes y simples miembros de partidos comunistas extranjeros refugiados en la URSS, así como los cuadros del Komintern.",
+    "en": "Rogovin also noted that sixteen members of the central committee of the Communist Party of Germany were victims of Stalinist terror. Repressive measures were also imposed on the Hungarian, Yugoslav and other Polish Communist parties."
+   },
+   "videoQuery": [
+    "Great Purge Wider purge",
+    "Great Purge"
+   ]
+  },
+  {
+   "title": {
+    "es": "Purga de refugiados",
+    "en": "End"
+   },
+   "year": 2015,
+   "card": {
+    "es": "2015",
+    "en": "2015"
+   },
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Según los archivos de la filial del NKVD y KGB en la RSS de Ucrania, desclasificados por el gobierno de Ucrania en 2015, el inicio de la colaboración del NKVD con la Gestapo data de 1938, es decir antes de la firma del Pacto Ribbentrop-Mólotov.",
+    "en": "On 17 November 1938, a joint decree by the Council of People's Commissars and the Communist Party central committee and a subsequent NKVD order signed by Beria cancelled most of the NKVD orders of systematic repression and suspended the implementation of death sentences."
+   },
+   "videoQuery": [
+    "Great Purge End",
+    "Great Purge"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Según los archivos de la filial del NKVD y KGB en la RSS de Ucrania, desclasificados por el gobierno de Ucrania en 2015, el inicio de la colaboración del NKVD con la Gestapo data de ____, es decir antes de la firma del Pacto Ribbentrop-Mólotov.»",
+     "en": "Which year is missing? “On 17 November ____, a joint decree by the Council of People's Commissars and the Communist Party central committee and a subsequent NKVD order signed by Beria cancelled most of the NKVD orders of systematic repression and suspended the implementation of death sentences.”"
+    },
+    "options": [
+     {
+      "es": "1938",
+      "en": "1938"
+     },
+     {
+      "es": "1939",
+      "en": "1939"
+     },
+     {
+      "es": "1937",
+      "en": "1937"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Según los archivos de la filial del NKVD y KGB en la RSS de Ucrania, desclasificados por el gobierno de Ucrania en 2015, el inicio de la colaboración del NKVD con la Gestapo data de 1938, es decir antes de la firma del Pacto Ribbentrop-Mólotov.",
+     "en": "On 17 November 1938, a joint decree by the Council of People's Commissars and the Communist Party central committee and a subsequent NKVD order signed by Beria cancelled most of the NKVD orders of systematic repression and suspended the implementation of death sentences."
+    }
+   }
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Gran Purga, también conocida como Gran Terror, o más específicamente conocida en la URSS como Yezhóvschina, fue el nombre dado a la serie de campañas de represión y persecución políticas llevadas a cabo en la Unión Soviética a finales de la década de 1930.",
+   "Para combatir a los enemigos del Estado con rapidez pero sin arbitrariedad excesiva, se implementaron las troikas, que de poco sirvieron.",
+   "La purga del Ejército Rojo se inició con la aparición de documentos que evidenciaban la existencia de correspondencia entre el Mariscal Mijaíl Tujachevski y miembros del OKW.",
+   "Según los archivos de la filial del NKVD y KGB en la RSS de Ucrania, desclasificados por el gobierno de Ucrania en 2015, el inicio de la colaboración del NKVD con la Gestapo data de 1938, es decir antes de la firma del Pacto Ribbentrop-Mólotov."
+  ],
+  "en": [
+   "The Great Purge or Great Terror, also known as the Year of '37 and the Yezhovshchina (ежовщина, lit.",
+   "Between 1936 and 1938, three large Moscow trials of former senior Communist Party leaders were held in which they were accused of conspiring with fascist and capitalist powers to assassinate Stalin and other Soviet leaders, dismember the Soviet Union and restore capitalism.",
+   "It was first thought that 25 to 50 percent of Red Army officers had been purged, but the true figure is 3.7 to 7.7 percent.",
+   "On 17 November 1938, a joint decree by the Council of People's Commissars and the Communist Party central committee and a subsequent NKVD order signed by Beria cancelled most of the NKVD orders of systematic repression and suspended the implementation of death sentences."
+  ]
+ }
+}

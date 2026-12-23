@@ -1,0 +1,272 @@
+{
+ "id": "a-nuclear-arms-race",
+ "title": {
+  "es": "Carrera armamentista nuclear",
+  "en": "Nuclear arms race"
+ },
+ "era": {
+  "year": [
+   1959,
+   1980
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Nuclear arms race",
+  "es:Carrera armamentista nuclear"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Carrera armamentista nuclear",
+    "en": "Nuclear arms race"
+   },
+   "year": 1959,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La carrera armamentista nuclear fue una competencia de carrera armamentista por la supremacía en la guerra nuclear entre Estados Unidos, la Unión Soviética y sus respectivos aliados durante la Guerra Fría. Durante ese mismo periodo, además de los arsenales nucleares estadounidense y soviético, otros países desarrollaron armas nucleares, aunque ningún otro país produjo ojivas a…",
+    "en": "The nuclear arms race was an arms race competition for supremacy in nuclear warfare between the United States, the Soviet Union, and their respective allies during the Cold War."
+   },
+   "photo": "Hammond_Collection_Moscow_Unlabeled_32.jpg",
+   "videoQuery": [
+    "Nuclear arms race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Segunda Guerra Mundial",
+    "en": "World War II"
+   },
+   "year": 1959,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante la Segunda Guerra Mundial existieron cuatro programas de investigación de armas nucleares.",
+    "en": "During World War II, four nuclear weapons research programs existed. The industrial Manhattan Project, directed by the US military and coordinated with the UK and Canada, developed the first nuclear weapons."
+   },
+   "videoQuery": [
+    "Nuclear arms race World War II",
+    "Nuclear arms race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primeros años de la Guerra Fría",
+    "en": "Early Cold War"
+   },
+   "year": 1959,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En los años inmediatamente posteriores a la Segunda Guerra Mundial, Estados Unidos tenía el monopolio del conocimiento específico y de las materias primas para las armas nucleares. Los dirigentes estadounidenses esperaban que su posesión exclusiva de armas nucleares bastara para arrancar concesiones a la Unión Soviética, pero esto resultó ineficaz.",
+    "en": "In the years immediately after the Second World War, the United States had a monopoly on specific knowledge of and raw materials for nuclear weaponry. American leaders hoped that their exclusive ownership of nuclear weapons would be enough to draw concessions from the Soviet Union, but this proved ineffective."
+   },
+   "videoQuery": [
+    "Nuclear arms race Early Cold War",
+    "Nuclear arms race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Proliferación nuclear inicial",
+    "en": "Initial nuclear proliferation"
+   },
+   "year": 1959,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Además de Estados Unidos y la Unión Soviética, otras tres naciones, el Reino Unido, la República Popular China y Francia desarrollaron armas nucleares durante los primeros años de la Guerra Fría.",
+    "en": "In addition to the United States and the Soviet Union, three other nations, the United Kingdom, the People's Republic of China, and France developed nuclear weapons during the early cold war years."
+   },
+   "videoQuery": [
+    "Nuclear arms race Initial nuclear proliferation",
+    "Nuclear arms race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Crisis de los misiles de Cuba",
+    "en": "Cuban Missile Crisis"
+   },
+   "year": 1959,
+   "card": {
+    "es": "1959",
+    "en": "1959"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 1 de enero de 1959, el gobierno cubano cayó ante los revolucionarios comunistas, que llevaron al poder a Fidel Castro. La comunista Unión Soviética apoyó y elogió a Castro y su resistencia, y el gobierno revolucionario fue reconocido por la Unión Soviética el 10 de enero.",
+    "en": "On January 1, 1959, the Cuban government fell to communist revolutionaries, propelling Fidel Castro into power. The communist Soviet Union supported and praised Castro and his resistance, and the revolutionary government was recognized by the Soviet Union on January 10."
+   },
+   "videoQuery": [
+    "Nuclear arms race Cuban Missile Crisis",
+    "Nuclear arms race"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El 1 de enero de ____, el gobierno cubano cayó ante los revolucionarios comunistas, que llevaron al poder a Fidel Castro.»",
+     "en": "Which year is missing? “On January 1, ____, the Cuban government fell to communist revolutionaries, propelling Fidel Castro into power.”"
+    },
+    "options": [
+     {
+      "es": "1959",
+      "en": "1959"
+     },
+     {
+      "es": "1960",
+      "en": "1960"
+     },
+     {
+      "es": "1961",
+      "en": "1961"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El 1 de enero de 1959, el gobierno cubano cayó ante los revolucionarios comunistas, que llevaron al poder a Fidel Castro.",
+     "en": "On January 1, 1959, the Cuban government fell to communist revolutionaries, propelling Fidel Castro into power."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Distensión",
+    "en": "Reagan and the Strategic Defense Initiative"
+   },
+   "year": 1970,
+   "card": {
+    "es": "1970",
+    "en": "1970"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En la década de 1970, cuando la Guerra Fría entraba en su trigésimo año sin conflicto directo entre Estados Unidos y la Unión Soviética, las superpotencias entraron en un periodo de menor conflicto, en el que ambas potencias comerciaban e intercambiaban entre sí. Este periodo se conoció como distensión.",
+    "en": "Despite détente, both sides continued to develop and introduce not only more accurate weapons, but weapons with more warheads. The presidency of Ronald Reagan proposed a missile defense programme tagged the Strategic Defense Initiative, a space-based anti-ballistic missile system derided as \"Star Wars\" by its critics; simultaneously, missile defense was also being researched in the Soviet Union."
+   },
+   "videoQuery": [
+    "Nuclear arms race Reagan and the Strategic Defense Initiative",
+    "Nuclear arms race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reagan y la Iniciativa de Defensa Estratégica",
+    "en": "Reagan and the Strategic Defense Initiative"
+   },
+   "year": 1970,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A pesar de la distensión, ambos bandos continuaron desarrollando e introduciendo no solo armas más precisas, sino armas con más ojivas.",
+    "en": "However, the SDI would require technology that had not yet been developed, or even researched. This system proposed both space- and earth-based laser battle stations. It would also need sensors on the ground, in the air, and in space with radar, optical, and infrared technology to detect incoming missiles."
+   },
+   "videoQuery": [
+    "Nuclear arms race Reagan and the Strategic Defense Initiative",
+    "Nuclear arms race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Final de la Guerra Fría",
+    "en": "The end of the Cold War"
+   },
+   "year": 1980,
+   "card": {
+    "es": "1980",
+    "en": "1980"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A mediados de la década de 1980, las relaciones entre Estados Unidos y la Unión Soviética mejoraron de forma significativa: Mijaíl Gorbachov asumió el control de la Unión Soviética tras la muerte de varios líderes soviéticos anteriores y anunció una nueva era de «perestroika» y «glasnost», es decir, reestructuración y apertura, respectivamente.",
+    "en": "Gorbachev proposed a 50% reduction of nuclear weapons for both the U.S. and Soviet Union at the meeting in Reykjavik, Iceland in October 1986. However, the proposal was refused due to disagreements over Reagan's SDI."
+   },
+   "videoQuery": [
+    "Nuclear arms race The end of the Cold War",
+    "Nuclear arms race"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La carrera armamentista nuclear fue una competencia de carrera armamentista por la supremacía en la guerra nuclear entre Estados Unidos, la Unión Soviética y sus respectivos aliados durante la Guerra Fría. Durante ese mismo periodo, además de los arsenales nucleares estadounidense y soviético, otros países desarrollaron armas nucleares, aunque ningún otro país produjo ojivas a…",
+   "En los años inmediatamente posteriores a la Segunda Guerra Mundial, Estados Unidos tenía el monopolio del conocimiento específico y de las materias primas para las armas nucleares.",
+   "En la década de 1970, cuando la Guerra Fría entraba en su trigésimo año sin conflicto directo entre Estados Unidos y la Unión Soviética, las superpotencias entraron en un periodo de menor conflicto, en el que ambas potencias comerciaban e intercambiaban entre sí. Este periodo se conoció como distensión.",
+   "A mediados de la década de 1980, las relaciones entre Estados Unidos y la Unión Soviética mejoraron de forma significativa: Mijaíl Gorbachov asumió el control de la Unión Soviética tras la muerte de varios líderes soviéticos anteriores y anunció una nueva era de «perestroika» y «glasnost», es decir, reestructuración y apertura, respectivamente."
+  ],
+  "en": [
+   "The nuclear arms race was an arms race competition for supremacy in nuclear warfare between the United States, the Soviet Union, and their respective allies during the Cold War.",
+   "In the years immediately after the Second World War, the United States had a monopoly on specific knowledge of and raw materials for nuclear weaponry.",
+   "Despite détente, both sides continued to develop and introduce not only more accurate weapons, but weapons with more warheads.",
+   "Gorbachev proposed a 50% reduction of nuclear weapons for both the U.S. and Soviet Union at the meeting in Reykjavik, Iceland in October 1986."
+  ]
+ }
+}

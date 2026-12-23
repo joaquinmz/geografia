@@ -1,0 +1,312 @@
+{
+ "id": "a-pacific-war",
+ "title": {
+  "es": "Guerra del Pacífico (1937-1945)",
+  "en": "Pacific War"
+ },
+ "era": {
+  "year": [
+   1937,
+   1945
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Pacific War",
+  "es:Guerra del Pacífico (1937-1945)"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra del Pacífico (1937-1945)",
+    "en": "Pacific War"
+   },
+   "year": 1941,
+   "card": {
+    "es": "1941",
+    "en": "1941"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "392"
+   ],
+   "text": {
+    "es": "El teatro de operaciones del Pacífico de la Segunda Guerra Mundial tuvo lugar en el océano Pacífico, sus islas y en Asia Oriental, entre 1941 y 1945. En la actualidad, muchos japoneses usan el término guerra del Pacífico, mientras que otros emplean Gran Guerra de Asia Oriental.",
+    "en": "The Pacific War, sometimes called the Asia–Pacific War or the Pacific Theater, was the theater of World War II fought between the Empire of Japan and the Allies in East and Southeast Asia, the Pacific and Indian Oceans, and Oceania."
+   },
+   "photo": "Raising_the_Flag_on_Iwo_Jima,_larger_-_edit1.jpg",
+   "videoQuery": [
+    "Pacific War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Causas de la guerra",
+    "en": "Names of the war"
+   },
+   "year": 1941,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Japón vivió un proceso de modernización acelerado a partir de la Era Meiji que le llevó de ser un país feudal de economía agraria durante el Shogunato Tokugawa a convertirse en la mayor potencia industrial de Extremo Oriente, en apenas sesenta años. Este ritmo brutal creó un desfase entre el nivel tecnológico del país y…",
+    "en": "In Allied countries during the war, the \"Pacific War\" was not usually distinguished from World War II, or was known simply as the War against Japan. In the United States, the term Pacific theater was widely used."
+   },
+   "videoQuery": [
+    "Pacific War Names of the war",
+    "Pacific War"
+   ]
+  },
+  {
+   "title": {
+    "es": "La expansión japonesa",
+    "en": "Historical background"
+   },
+   "year": 1937,
+   "card": {
+    "es": "1937",
+    "en": "1937"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Esta tensión creciente se convertiría en una guerra abierta el 7 de julio de 1937, cuando tropas japonesas estacionadas en Manchuria se enfrentaron al ejército de la República de China en las cercanías del Puente de Marco Polo, unos veinte kilómetros al oeste de Pekín. Esta batalla comenzó porque las tropas japonesas creían erróneamente que…",
+    "en": "By 1937, Japan controlled Manchuria and was prepared to move deeper into China. The Marco Polo Bridge Incident on 7 July 1937 provoked full-scale war between China and Japan."
+   },
+   "videoQuery": [
+    "Pacific War Historical background",
+    "Pacific War"
+   ]
+  },
+  {
+   "title": {
+    "es": "El ataque a Pearl Harbor",
+    "en": "Participants"
+   },
+   "year": 1941,
+   "card": {
+    "es": "1941",
+    "en": "1941"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el año 1941 las relaciones diplomáticas entre Japón y Estados Unidos eran tensas, ya que el presidente Franklin Delano Roosevelt había bloqueado los suministros petrolíferos a Japón y había congelado todos los créditos japoneses en los Estados Unidos.",
+    "en": "The US and its territories, including the Philippine Commonwealth, entered the war after the Japanese attack on Pearl Harbor in 1941, which was followed by declarations of war by Japan on Australia, Canada, New Zealand and the United Kingdom, as well as the Dutch government-in-exile which retained control of the Dutch East Indies."
+   },
+   "videoQuery": [
+    "Pacific War Participants",
+    "Pacific War"
+   ]
+  },
+  {
+   "title": {
+    "es": "El avance de Japón por el Pacífico",
+    "en": "Names of the war"
+   },
+   "year": 1941,
+   "card": {
+    "es": "1941",
+    "en": "1941"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 8 de diciembre de 1941, pocas horas después del ataque a Pearl Harbor, Japón exigió el derecho de trasladar tropas a través de Tailandia a la frontera malaya.",
+    "en": "The US Armed Forces considered the China Burma India theater to be distinct from the Asiatic-Pacific theater during the conflict. Japan used the name Greater East Asia War, as chosen by a cabinet decision on 10 December 1941, to refer to both the war with the Western Allies and the ongoing war in China."
+   },
+   "videoQuery": [
+    "Pacific War Names of the war",
+    "Pacific War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El 8 de diciembre de ____, pocas horas después del ataque a Pearl Harbor, Japón exigió el derecho de trasladar tropas a través de Tailandia a la frontera malaya.»",
+     "en": "Which year is missing? “Japan used the name Greater East Asia War, as chosen by a cabinet decision on 10 December ____, to refer to both the war with the Western Allies and the ongoing war in China.”"
+    },
+    "options": [
+     {
+      "es": "1941",
+      "en": "1941"
+     },
+     {
+      "es": "1940",
+      "en": "1940"
+     },
+     {
+      "es": "1942",
+      "en": "1942"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El 8 de diciembre de 1941, pocas horas después del ataque a Pearl Harbor, Japón exigió el derecho de trasladar tropas a través de Tailandia a la frontera malaya.",
+     "en": "Japan used the name Greater East Asia War, as chosen by a cabinet decision on 10 December 1941, to refer to both the war with the Western Allies and the ongoing war in China."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "El reagrupamiento aliado",
+    "en": "Allies re-group, 1942–1943"
+   },
+   "year": 1942,
+   "card": {
+    "es": "1942",
+    "en": "1942"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de invadir Tailandia, los japoneses continuaron expandiéndose. Conquistaron muchas islas del Pacífico e invadieron Malasia, en ese entonces colonia británica. El 15 de febrero de 1942 Japón ocupó la gran base naval de Singapur.",
+    "en": "In early 1942, the governments of smaller Allied powers began to push for an inter-governmental Asia-Pacific war council. The Pacific War Council was formed in Washington DC on 1 April 1942, with President Franklin D. Roosevelt, his key advisor Harry Hopkins, and representatives from Britain, China, Australia, the Netherlands, New Zealand, and Canada."
+   },
+   "videoQuery": [
+    "Pacific War Allies re-group, 1942–1943",
+    "Pacific War"
+   ]
+  },
+  {
+   "title": {
+    "es": "La guerra en Birmania",
+    "en": "Stalemate in China and Southeast Asia"
+   },
+   "year": 1942,
+   "card": {
+    "es": "1942",
+    "en": "1942"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los japoneses invadieron Birmania en 1942 e hicieron acuerdos con Aung San y su ejército Birmano, que creció espectacularmente y cambió varias veces de nombre por intereses japoneses, que además adiestraron muchas unidades de este.",
+    "en": "In early 1942 in mainland China, the Japanese 3rd, 6th, and 40th Divisions, a total of around 120,000 troops, massed at Yueyang and advanced southward in three columns, attempting again to cross the Miluo River to reach Changsha."
+   },
+   "videoQuery": [
+    "Pacific War Stalemate in China and Southeast Asia",
+    "Pacific War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Los japoneses invadieron Birmania en ____ e hicieron acuerdos con Aung San y su ejército Birmano, que creció espectacularmente y cambió varias veces de nombre por intereses japoneses, que además adiestraron muchas unidades de este.»",
+     "en": "Which year is missing? “In early ____ in mainland China, the Japanese 3rd, 6th, and 40th Divisions, a total of around 120,000 troops, massed at Yueyang and advanced southward in three columns, attempting again to cross the Miluo River to reach Changsha.”"
+    },
+    "options": [
+     {
+      "es": "1941",
+      "en": "1941"
+     },
+     {
+      "es": "1943",
+      "en": "1943"
+     },
+     {
+      "es": "1942",
+      "en": "1942"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Los japoneses invadieron Birmania en 1942 e hicieron acuerdos con Aung San y su ejército Birmano, que creció espectacularmente y cambió varias veces de nombre por intereses japoneses, que además adiestraron muchas unidades de este.",
+     "en": "In early 1942 in mainland China, the Japanese 3rd, 6th, and 40th Divisions, a total of around 120,000 troops, massed at Yueyang and advanced southward in three columns, attempting again to cross the Miluo River to reach Changsha."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "El principio del fin",
+    "en": "Allies re-group, 1942–1943"
+   },
+   "year": 1942,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Estados Unidos continuó avanzando por las Filipinas hasta llegar a la isla de Leyte. Allí encontraron a la flota japonesa que intentó repeler o destruir la flota aliada que se disponía a invadirla.",
+    "en": "Representatives from India and the Philippines were later added. The council never had any direct operational control, and any decisions it made were referred to the US-UK Combined Chiefs of Staff."
+   },
+   "videoQuery": [
+    "Pacific War Allies re-group, 1942–1943",
+    "Pacific War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El teatro de operaciones del Pacífico de la Segunda Guerra Mundial tuvo lugar en el océano Pacífico, sus islas y en Asia Oriental, entre 1941 y 1945.",
+   "Esta tensión creciente se convertiría en una guerra abierta el 7 de julio de 1937, cuando tropas japonesas estacionadas en Manchuria se enfrentaron al ejército de la República de China en las cercanías del Puente de Marco Polo, unos veinte kilómetros al oeste de Pekín. Esta batalla comenzó porque las tropas japonesas creían erróneamente que…",
+   "Después de invadir Tailandia, los japoneses continuaron expandiéndose.",
+   "Estados Unidos continuó avanzando por las Filipinas hasta llegar a la isla de Leyte."
+  ],
+  "en": [
+   "The Pacific War, sometimes called the Asia–Pacific War or the Pacific Theater, was the theater of World War II fought between the Empire of Japan and the Allies in East and Southeast Asia, the Pacific and Indian Oceans, and Oceania.",
+   "By 1937, Japan controlled Manchuria and was prepared to move deeper into China.",
+   "In early 1942, the governments of smaller Allied powers began to push for an inter-governmental Asia-Pacific war council.",
+   "Representatives from India and the Philippines were later added."
+  ]
+ }
+}

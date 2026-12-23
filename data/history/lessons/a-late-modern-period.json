@@ -1,0 +1,272 @@
+{
+ "id": "a-late-modern-period",
+ "title": {
+  "es": "Edad Contemporánea",
+  "en": "Late modern period"
+ },
+ "era": {
+  "year": [
+   1789,
+   1901
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Late modern period",
+  "es:Edad Contemporánea"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Edad Contemporánea",
+    "en": "Late modern period"
+   },
+   "year": 1789,
+   "card": {
+    "es": "1789",
+    "en": "1789"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Edad Contemporánea es el nombre con el que se designa al periodo histórico comprendido entre la Declaración de Independencia de los Estados Unidos o la Revolución francesa y la actualidad.",
+    "en": "In many periodizations of human history, the late modern period followed the early modern period. It began in 1789 with the start of the French Revolution and, depending on the author, either ended with the beginning of contemporary history in 1945 with the end of World War II, or includes the contemporary history period to the present day."
+   },
+   "photo": "Crystal_Palace_-_interior.jpg",
+   "videoQuery": [
+    "Late modern period"
+   ]
+  },
+  {
+   "title": {
+    "es": "Edad Contemporánea",
+    "en": "19th century"
+   },
+   "year": 1789,
+   "card": {
+    "es": "1789",
+    "en": "1789"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Comprende, si se considera su inicio en la Revolución francesa, un total de 237 años, entre 1789 y el presente.",
+    "en": "Historians define the 19th-century historical era as stretching from 1815 to 1914. Alternatively, Eric Hobsbawm defined the \"long nineteenth century\" as spanning the years 1789 to 1914. In the 1800s and early 1900s, the great and powerful Spanish, Portuguese, Ottoman, and Mughal Empires began to break apart."
+   },
+   "videoQuery": [
+    "Late modern period 19th century",
+    "Late modern period"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Comprende, si se considera su inicio en la Revolución francesa, un total de 237 años, entre ____ y el presente.»",
+     "en": "Which year is missing? “Alternatively, Eric Hobsbawm defined the \"long nineteenth century\" as spanning the years ____ to 1914.”"
+    },
+    "options": [
+     {
+      "es": "1791",
+      "en": "1791"
+     },
+     {
+      "es": "1799",
+      "en": "1799"
+     },
+     {
+      "es": "1789",
+      "en": "1789"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Comprende, si se considera su inicio en la Revolución francesa, un total de 237 años, entre 1789 y el presente.",
+     "en": "Alternatively, Eric Hobsbawm defined the \"long nineteenth century\" as spanning the years 1789 to 1914."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Modernidad: ruptura y continuidad",
+    "en": "Definition"
+   },
+   "year": 1789,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La denominación «Edad Contemporánea» es un añadido reciente a la tradicional periodización histórica de Cristóbal Celarius, que utilizaba una división tripartita en Edad Antigua, Edad Media y Edad Moderna; y se debe al fuerte impacto que las transformaciones posteriores a la Revolución francesa tuvieron en la historiografía europea continental, que les impulsó a proponer un…",
+    "en": "There are differing approaches to defining a possible end or conclusion to the Late Modern period, or indeed whether it might be considered to have concluded at all. If that period is indeed concluded, then there are various options for how to label the subsequent era, i.e. the current contemporary era, as described below."
+   },
+   "videoQuery": [
+    "Late modern period Definition",
+    "Late modern period"
+   ]
+  },
+  {
+   "title": {
+    "es": "Modernidad: ruptura y continuidad",
+    "en": "Industrial revolutions"
+   },
+   "year": 1789,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Sin embargo, esa discontinuidad no parece tan marcada para el resto de los historiadores, como los anglosajones que prefieren utilizar el término Later o Late Modern Times o Age, contrastándolo con el término Early Modern Times o Age ya que siguen usando la periodización de Celarius; mientras que restringen el uso de Contemporary Age para…",
+    "en": "The development of the steam engine started the Industrial Revolution in Great Britain. The steam engine was created to pump water from coal mines, enabling them to be deepened beyond groundwater levels."
+   },
+   "videoQuery": [
+    "Late modern period Industrial revolutions",
+    "Late modern period"
+   ]
+  },
+  {
+   "title": {
+    "es": "La «Era de la Revolución» (1776-1848)",
+    "en": "Industrial revolutions"
+   },
+   "year": 1789,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En los años finales del siglo XVIII y los primeros del siglo XIX se derrumba el Antiguo Régimen de una forma que fue percibida por los contemporáneos como una aceleración del ritmo temporal de la historia, que trajo cambios trascendentales conseguidos tras vencer de forma violenta la oposición de las fuerzas interesadas en mantener el…",
+    "en": "The date of the Industrial Revolution is not exact, but some studies suggest it occurred after the East India Company's conquests of Mughal Bengal, Kingdom of Mysore and the rest of India, which were already observing the proto-industrialization."
+   },
+   "videoQuery": [
+    "Late modern period Industrial revolutions",
+    "Late modern period"
+   ]
+  },
+  {
+   "title": {
+    "es": "La «Era de la Revolución» (1776-1848)",
+    "en": "Definition"
+   },
+   "year": 1789,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución Industrial es la segunda de las transformaciones productivas verdaderamente decisivas que ha sufrido la humanidad, siendo la primera la Revolución Neolítica que transformó la humanidad paleolítica cazadora y recolectora en el mundo de aldeas agrícolas y tribus ganaderas que caracterizó desde entonces los siguientes milenios de prehistoria e historia.",
+    "en": "The Information Age is a historical period that began in the mid-20th century, characterized by a rapid epochal shift from traditional industry established by the Industrial Revolution to an economy primarily based upon information technology."
+   },
+   "videoQuery": [
+    "Late modern period Definition",
+    "Late modern period"
+   ]
+  },
+  {
+   "title": {
+    "es": "La «Era del Capital» y la «Era del Imperio» (1848-1914)",
+    "en": "19th century"
+   },
+   "year": 1789,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Lenin definió al imperialismo como fase superior de desarrollo del capitalismo; y John A. Hobson estudió su relación con el crecimiento demográfico y el descenso de la tasa de beneficio en los países europeos, fenómeno para el que la emigración y los imperios coloniales servía como válvula de escape para reducir tensiones sociales, cuyo estallido…",
+    "en": "Spain, which was at one time unrivaled in Europe, had been declining for a long time when it was crippled by Napoleon Bonaparte's invasion. The Ottoman Empire was wracked with a series of revolutions, resulting with the Ottoman's only holding a small region that surrounded the capital, Istanbul."
+   },
+   "videoQuery": [
+    "Late modern period 19th century",
+    "Late modern period"
+   ]
+  },
+  {
+   "title": {
+    "es": "La «crisis de los treinta años» (1914-1945)",
+    "en": "20th century"
+   },
+   "year": 1901,
+   "card": {
+    "es": "1901",
+    "en": "1901"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tal denominación, debida al historiador Arno Mayer, se refiere a las tres",
+    "en": "In 1901, the Federation of Australia was the process by which the six separate British self-governing colonies of New South Wales, Queensland, South Australia, Tasmania, Victoria and Western Australia formed one nation."
+   },
+   "videoQuery": [
+    "Late modern period 20th century",
+    "Late modern period"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Edad Contemporánea es el nombre con el que se designa al periodo histórico comprendido entre la Declaración de Independencia de los Estados Unidos o la Revolución francesa y la actualidad.",
+   "La denominación «Edad Contemporánea» es un añadido reciente a la tradicional periodización histórica de Cristóbal Celarius, que utilizaba una división tripartita en Edad Antigua, Edad Media y Edad Moderna; y se debe al fuerte impacto que las transformaciones posteriores a la Revolución francesa tuvieron en la historiografía europea continental, que les impulsó a proponer un…",
+   "La Revolución Industrial es la segunda de las transformaciones productivas verdaderamente decisivas que ha sufrido la humanidad, siendo la primera la Revolución Neolítica que transformó la humanidad paleolítica cazadora y recolectora en el mundo de aldeas agrícolas y tribus ganaderas que caracterizó desde entonces los siguientes milenios de prehistoria e historia.",
+   "Tal denominación, debida al historiador Arno Mayer, se refiere a las tres"
+  ],
+  "en": [
+   "In many periodizations of human history, the late modern period followed the early modern period.",
+   "There are differing approaches to defining a possible end or conclusion to the Late Modern period, or indeed whether it might be considered to have concluded at all.",
+   "The Information Age is a historical period that began in the mid-20th century, characterized by a rapid epochal shift from traditional industry established by the Industrial Revolution to an economy primarily based upon information technology.",
+   "In 1901, the Federation of Australia was the process by which the six separate British self-governing colonies of New South Wales, Queensland, South Australia, Tasmania, Victoria and Western Australia formed one nation."
+  ]
+ }
+}

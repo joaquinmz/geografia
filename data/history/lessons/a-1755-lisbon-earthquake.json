@@ -1,0 +1,268 @@
+{
+ "id": "a-1755-lisbon-earthquake",
+ "title": {
+  "es": "Terremoto de Lisboa de 1755",
+  "en": "1755 Lisbon earthquake"
+ },
+ "era": {
+  "year": [
+   1531,
+   1756
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:1755 Lisbon earthquake",
+  "es:Terremoto de Lisboa de 1755"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Terremoto de Lisboa de 1755",
+    "en": "1755 Lisbon earthquake"
+   },
+   "year": 1755,
+   "card": {
+    "es": "1755",
+    "en": "1755"
+   },
+   "camera": {
+    "center": [
+     -11,
+     36
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "620"
+   ],
+   "markers": [
+    {
+     "place": "en:1755 Lisbon earthquake",
+     "label": {
+      "es": "Terremoto de Lisboa de 1755",
+      "en": "1755 Lisbon earthquake"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El terremoto de Lisboa de 1755 o Gran Terremoto de Lisboa tuvo lugar a las 09:30 horas del 1 de noviembre de 1755. Se caracterizó por su gran duración, dividida en varias fases y por su violencia, y causó la muerte de entre 40 000 y 60 000 personas.",
+    "en": "The 1755 Lisbon earthquake, also known as the Great Lisbon earthquake, occurred in the Iberian Peninsula and Northwest Africa area on the morning of Saturday, 1 November, 1755; it took place at approximately 09:40 local time."
+   },
+   "photo": "1755_Lisbon_Earthquake_Location.png",
+   "videoQuery": [
+    "1755 Lisbon earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "Terremoto de Lisboa de 1755",
+    "en": "Earthquake and tsunami"
+   },
+   "year": 1755,
+   "card": {
+    "es": "1755",
+    "en": "1755"
+   },
+   "camera": {
+    "center": [
+     -11,
+     36
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los sismólogos estiman que la magnitud del terremoto de Lisboa habría sido de entre un 8,5 a 8,8 en la [[Escala sismológica de magnitud de momento |escala de magnitud de momento]], aunque quizás superó los 9,0, con su epicentro en un punto del océano Atlántico a menos de 300 km de la capital portuguesa.",
+    "en": "The earthquake struck on the morning of 1 November 1755, All Saints' Day. Contemporary reports state that the earthquake lasted from three and a half to six minutes, causing fissures 5 metres wide in the city center."
+   },
+   "videoQuery": [
+    "1755 Lisbon earthquake Earthquake and tsunami",
+    "1755 Lisbon earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "El terremoto",
+    "en": "Casualties and damage"
+   },
+   "year": 1531,
+   "card": {
+    "es": "1531",
+    "en": "1531"
+   },
+   "camera": {
+    "center": [
+     -11,
+     36
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Lisboa ya había sido devastada anteriormente por otro desastre natural, el terremoto del 26 de enero de 1531, de una magnitud en torno a 8 en la escala de magnitud de momento.",
+    "en": "Economic historian Álvaro Pereira estimated that of Lisbon's population at the time of approximately 200,000 people, 30,000–40,000 were killed. Another 10,000 may have died in Morocco. A 2009 study of contemporary reports relating to the 1 November event found them vague and difficult to separate from reports of another local series of earthquakes on 18–19 November."
+   },
+   "videoQuery": [
+    "1755 Lisbon earthquake Casualties and damage",
+    "1755 Lisbon earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "El terremoto",
+    "en": "Casualties and damage"
+   },
+   "year": 1531,
+   "camera": {
+    "center": [
+     -11,
+     36
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El de 1755 tuvo lugar la mañana del día de Todos los Santos, festivo nacional en Portugal y otros países católicos.",
+    "en": "Pereira estimated the total death toll in Portugal, Spain and Morocco from the earthquake and the resulting fires and tsunami at 40,000 to 50,000 people. 85% of Lisbon's buildings were destroyed, including famous palaces and libraries, as well as most examples of Portugal's distinctive 16th-century Manueline architecture."
+   },
+   "videoQuery": [
+    "1755 Lisbon earthquake Casualties and damage",
+    "1755 Lisbon earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "Efectos",
+    "en": "Relief and reconstruction efforts"
+   },
+   "year": 1755,
+   "card": {
+    "es": "1755",
+    "en": "1755"
+   },
+   "camera": {
+    "center": [
+     -11,
+     36
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Hay un enorme margen de estimaciones sobre el número de muertos por el desastre, principalmente porque no hay información fiable sobre la población de Lisboa antes de 1755. El historiador portugués João Pedro Ferro señala que un recuento realizado en 1755, poco antes de la catástrofe, contó en Lisboa 32 701 fogos, lo que equivaldría al menos 108 850 personas.",
+    "en": "After the catastrophe, Joseph I developed a fear of living within walls, and the court was accommodated in a huge complex of tents and pavilions in the hills of Ajuda, then on the outskirts of Lisbon."
+   },
+   "videoQuery": [
+    "1755 Lisbon earthquake Relief and reconstruction efforts",
+    "1755 Lisbon earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "Efectos",
+    "en": "Effect on society, economy, and philosophy"
+   },
+   "year": 1756,
+   "card": {
+    "es": "1756",
+    "en": "1756"
+   },
+   "camera": {
+    "center": [
+     -11,
+     36
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En uno posterior realizado entre 1756 y 1757 se contaron 15 041 fogos, es decir, 41 765 personas. Sin embargo, otros autores afirman que antes de 1755 se censaron 33 310 fogos o 148 339 personas y después de 1755 19 730 fogos o 89 782 personas. Probablemente la población de Lisboa previa al terremoto…",
+    "en": "Theologians and philosophers focused on and speculated about the religious cause and message, seeing the earthquake as a manifestation of divine judgment. A 2009 study estimated that the earthquake cost between 32-48% of Portugal's GDP."
+   },
+   "videoQuery": [
+    "1755 Lisbon earthquake Effect on society, economy, and philosophy",
+    "1755 Lisbon earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "Implicaciones sociales y filosóficas",
+    "en": "Development of seismology"
+   },
+   "year": 1756,
+   "camera": {
+    "center": [
+     -11,
+     36
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El terremoto sacudió mucho más que ciudades y edificios. Lisboa era la capital de un país devotamente católico, con una larga historia de inversiones en la Iglesia y la evangelización de las colonias.",
+    "en": "The prime minister also ordered the collection of factual data, sending a query to all parishes of the country regarding the earthquake and its effects. At what time did the earthquake begin and how long did it last?"
+   },
+   "videoQuery": [
+    "1755 Lisbon earthquake Development of seismology",
+    "1755 Lisbon earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "En cultura popular",
+    "en": "In popular culture"
+   },
+   "year": 1756,
+   "camera": {
+    "center": [
+     -11,
+     36
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el videojuego Assassin's Creed: Rogue, el terremoto de Lisboa de 1755 es un evento crucial que es causado por el personaje del jugador como parte de una de sus misiones.",
+    "en": "A fictionalised version of the earthquake is a main plot element of the 2014 video game Assassin's Creed Rogue by Ubisoft."
+   },
+   "videoQuery": [
+    "1755 Lisbon earthquake In popular culture",
+    "1755 Lisbon earthquake"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El terremoto de Lisboa de 1755 o Gran Terremoto de Lisboa tuvo lugar a las 09:30 horas del 1 de noviembre de 1755.",
+   "Lisboa ya había sido devastada anteriormente por otro desastre natural, el terremoto del 26 de enero de 1531, de una magnitud en torno a 8 en la escala de magnitud de momento.",
+   "En uno posterior realizado entre 1756 y 1757 se contaron 15 041 fogos, es decir, 41 765 personas.",
+   "En el videojuego Assassin's Creed: Rogue, el terremoto de Lisboa de 1755 es un evento crucial que es causado por el personaje del jugador como parte de una de sus misiones."
+  ],
+  "en": [
+   "The 1755 Lisbon earthquake, also known as the Great Lisbon earthquake, occurred in the Iberian Peninsula and Northwest Africa area on the morning of Saturday, 1 November, 1755; it took place at approximately 09:40 local time.",
+   "Economic historian Álvaro Pereira estimated that of Lisbon's population at the time of approximately 200,000 people, 30,000–40,000 were killed.",
+   "Theologians and philosophers focused on and speculated about the religious cause and message, seeing the earthquake as a manifestation of divine judgment.",
+   "A fictionalised version of the earthquake is a main plot element of the 2014 video game Assassin's Creed Rogue by Ubisoft."
+  ]
+ }
+}

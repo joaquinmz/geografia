@@ -1,0 +1,288 @@
+{
+ "id": "a-chinese-civil-war",
+ "title": {
+  "es": "Guerra civil china",
+  "en": "Chinese Civil War"
+ },
+ "era": {
+  "year": [
+   1916,
+   1950
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Chinese Civil War",
+  "es:Guerra civil china"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra civil china",
+    "en": "Chinese Civil War"
+   },
+   "year": 1927,
+   "card": {
+    "es": "1927",
+    "en": "1927"
+   },
+   "camera": {
+    "center": [
+     110,
+     40
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra civil china, llamada guerra de Liberación por el Partido Comunista Chino, fue el conflicto que tuvo lugar en China entre el Kuomintang o Partido Nacionalista Chino y el Partido Comunista Chino. Esta guerra civil se desarrolló en dos etapas: la primera de ellas entre 1927 y 1936, y la segunda entre 1945 y…",
+    "en": "The Chinese Civil War was fought between the government of the Republic of China, led by the Kuomintang, and the Chinese Communist Party. Armed conflict continued intermittently from 1 August 1927 until Communist victory that led to the Kuomintang's retreat to Taiwan on 7 December 1949."
+   },
+   "photo": "Battle_of_Siping03.jpg",
+   "videoQuery": [
+    "Chinese Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra civil china",
+    "en": "Background"
+   },
+   "year": 1936,
+   "card": {
+    "es": "1936",
+    "en": "1936"
+   },
+   "camera": {
+    "center": [
+     110,
+     40
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El conflicto quedó en gran medida suspendido entre 1936 y 1945, cuando ambos partidos colaboraron para enfrentar al Imperio japonés, el cual había invadido China en el marco de la segunda guerra sino-japonesa.",
+    "en": "Following the collapse of the Qing dynasty and the 1911 Revolution, Sun Yat-sen assumed the presidency of the newly formed Republic of China, and was shortly thereafter succeeded by Yuan Shikai."
+   },
+   "videoQuery": [
+    "Chinese Civil War Background",
+    "Chinese Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primer Frente Unido",
+    "en": "Background"
+   },
+   "year": 1916,
+   "card": {
+    "es": "1916",
+    "en": "1916"
+   },
+   "camera": {
+    "center": [
+     110,
+     40
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Sun Yat-sen, líder del Kuomintang o Partido Nacionalista Chino, buscó el auxilio de potencias extranjeras para vencer a los señores de la guerra que, tras la caída de la dinastía Qing en el marco de la Revolución de Xinhai, controlaban amplias zonas de China — especialmente del norte del país —.",
+    "en": "Yuan failed in a short-lived attempt to declare himself emperor, and China fell into power struggle after his death in 1916. The Kuomintang, led by Sun Yat-sen, created a new government in Guangzhou to rival the warlords who ruled over large swathes of China and prevented the formation of a solid central government."
+   },
+   "videoQuery": [
+    "Chinese Civil War Background",
+    "Chinese Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primer Frente Unido",
+    "en": "1945–1949: Second phase"
+   },
+   "year": 1921,
+   "card": {
+    "es": "1921",
+    "en": "1921"
+   },
+   "camera": {
+    "center": [
+     110,
+     40
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las democracias occidentales ignoraron los esfuerzos del líder nacionalista para ganarse su ayuda, por lo que, en 1921, recurrió a la Unión Soviética.",
+    "en": "Their \"Liberated Zone\" in 1945 contained 19 base areas, including one-quarter of the country's territory and one-third of its population; this included many important towns and cities. Moreover, the Soviet Union turned over all of its captured Japanese weapons and a substantial amount of its own supplies to the Communists, who received Northeastern China from the Soviets as well."
+   },
+   "videoQuery": [
+    "Chinese Civil War 1945–1949: Second phase",
+    "Chinese Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primera etapa (1927-1937)",
+    "en": "1927–1937: First phase"
+   },
+   "year": 1927,
+   "card": {
+    "es": "1927",
+    "en": "1927"
+   },
+   "camera": {
+    "center": [
+     110,
+     40
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1927, cuando quedó claro que el Primer Frente Unido había terminado, la Internacional alentó al PCCh a llevar a cabo insurrecciones armadas urbanas.",
+    "en": "On 1 August 1927, the CCP launched an uprising in Nanchang against the Nationalist government in Wuhan in response to the Shanghai Massacre. This conflict led to the creation of the Chinese Red Army."
+   },
+   "videoQuery": [
+    "Chinese Civil War 1927–1937: First phase",
+    "Chinese Civil War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En ____, cuando quedó claro que el Primer Frente Unido había terminado, la Internacional alentó al PCCh a llevar a cabo insurrecciones armadas urbanas.»",
+     "en": "Which year is missing? “On 1 August ____, the CCP launched an uprising in Nanchang against the Nationalist government in Wuhan in response to the Shanghai Massacre.”"
+    },
+    "options": [
+     {
+      "es": "1926",
+      "en": "1926"
+     },
+     {
+      "es": "1928",
+      "en": "1928"
+     },
+     {
+      "es": "1927",
+      "en": "1927"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "En 1927, cuando quedó claro que el Primer Frente Unido había terminado, la Internacional alentó al PCCh a llevar a cabo insurrecciones armadas urbanas.",
+     "en": "On 1 August 1927, the CCP launched an uprising in Nanchang against the Nationalist government in Wuhan in response to the Shanghai Massacre."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Segundo Frente Unido",
+    "en": "Aftermath"
+   },
+   "year": 1931,
+   "card": {
+    "es": "1931",
+    "en": "1931"
+   },
+   "camera": {
+    "center": [
+     110,
+     40
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Cuando el Imperio japonés inició la ocupación de China, al invadir la Manchuria en 1931 y crear el Estado títere de Manchukuo bajo el gobierno aparente del último emperador de China, Puyi, Chiang Kai-shek se mostró reticente a dar prioridad a la defensa del territorio y la soberanía china, para continuar su guerra de exterminio contra los comunistas.",
+    "en": "In December 1949, Chiang proclaimed Taipei as the temporary capital of the Republic of China and continued to assert his government as the sole legitimate authority in China."
+   },
+   "videoQuery": [
+    "Chinese Civil War Aftermath",
+    "Chinese Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Segunda etapa (1946-1949)",
+    "en": "1937–1945: Interlude"
+   },
+   "year": 1937,
+   "card": {
+    "es": "1937",
+    "en": "1937"
+   },
+   "camera": {
+    "center": [
+     110,
+     40
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La segunda etapa de la guerra civil se conoce en China continental y en la historiografía comunista como la \"Guerra de Liberación\".",
+    "en": "In 1937, Japan launched its full-scale invasion of China and its well-equipped troops overran KMT defenders in northern and coastal China."
+   },
+   "videoQuery": [
+    "Chinese Civil War 1937–1945: Interlude",
+    "Chinese Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias",
+    "en": "Aftermath"
+   },
+   "year": 1937,
+   "camera": {
+    "center": [
+     110,
+     40
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En general, se esperaba la caída del gobierno nacionalista como consecuencia de una invasión comunista de Taiwán. En principio, los Estados Unidos no mostraron tener un gran interés en sostener artificialmente al gobierno de Chiang Kai-shek en su trance final.",
+    "en": "Most observers expected Chiang's government to eventually fall to the imminent invasion of Taiwan by the People's Liberation Army, and the US was initially reluctant in offering full support for Chiang in their final stand."
+   },
+   "videoQuery": [
+    "Chinese Civil War Aftermath",
+    "Chinese Civil War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra civil china, llamada guerra de Liberación por el Partido Comunista Chino, fue el conflicto que tuvo lugar en China entre el Kuomintang o Partido Nacionalista Chino y el Partido Comunista Chino.",
+   "Sun Yat-sen, líder del Kuomintang o Partido Nacionalista Chino, buscó el auxilio de potencias extranjeras para vencer a los señores de la guerra que, tras la caída de la dinastía Qing en el marco de la Revolución de Xinhai, controlaban amplias zonas de China — especialmente del norte del país —.",
+   "Cuando el Imperio japonés inició la ocupación de China, al invadir la Manchuria en 1931 y crear el Estado títere de Manchukuo bajo el gobierno aparente del último emperador de China, Puyi, Chiang Kai-shek se mostró reticente a dar prioridad a la defensa del territorio y la soberanía china, para continuar su guerra de exterminio contra los comunistas.",
+   "En general, se esperaba la caída del gobierno nacionalista como consecuencia de una invasión comunista de Taiwán. En principio, los Estados Unidos no mostraron tener un gran interés en sostener artificialmente al gobierno de Chiang Kai-shek en su trance final."
+  ],
+  "en": [
+   "The Chinese Civil War was fought between the government of the Republic of China, led by the Kuomintang, and the Chinese Communist Party.",
+   "Yuan failed in a short-lived attempt to declare himself emperor, and China fell into power struggle after his death in 1916.",
+   "In December 1949, Chiang proclaimed Taipei as the temporary capital of the Republic of China and continued to assert his government as the sole legitimate authority in China.",
+   "Most observers expected Chiang's government to eventually fall to the imminent invasion of Taiwan by the People's Liberation Army, and the US was initially reluctant in offering full support for Chiang in their final stand."
+  ]
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "id": "a-cuban-revolution",
+ "title": {
+  "es": "Revolución cubana",
+  "en": "Cuban Revolution"
+ },
+ "era": {
+  "year": [
+   1952,
+   1991
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Cuban Revolution",
+  "es:Revolución cubana"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución cubana",
+    "en": "Cuban Revolution"
+   },
+   "year": 1952,
+   "card": {
+    "es": "1952",
+    "en": "1952"
+   },
+   "camera": {
+    "center": [
+     -79.5,
+     22
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "192"
+   ],
+   "text": {
+    "es": "La Revolución cubana fue un movimiento revolucionario cubano de corte nacionalista de izquierda liderado por el guerrillero Fidel Castro, por el Movimiento 26 de Julio y sus aliados en contra de la dictadura militar de Fulgencio Batista. La revolución comenzó el 26 de julio de 1953tras el Asalto al Cuartel Moncada y continuó esporádicamente hasta…",
+    "en": "The Cuban Revolution was the military and political movement that overthrew the dictatorship of Fulgencio Batista, who had ruled Cuba from 1952 to 1959. The revolution began after the 1952 Cuban coup d'état, in which Batista overthrew the emerging Cuban democracy and consolidated power."
+   },
+   "photo": "Fidel_Castro_and_his_men_in_the_Sierra_Maestra.jpg",
+   "videoQuery": [
+    "Cuban Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución cubana",
+    "en": "Cuban Revolution"
+   },
+   "year": 1953,
+   "card": {
+    "es": "1953",
+    "en": "1953"
+   },
+   "camera": {
+    "center": [
+     -79.5,
+     22
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 26 de julio de 1953 se celebra en Cuba como el Día de la Revolución. El Movimiento 26 de Julio se reformó posteriormente siguiendo las líneas marxistas-leninistas, convirtiéndose en el Partido Comunista de Cuba en octubre de 1965.",
+    "en": "Among those who opposed the coup was Fidel Castro, then a young lawyer, who initially tried to challenge the takeover through legal means in the Cuban courts. When these efforts failed, Fidel Castro and his brother Raúl led an armed assault on the Moncada Barracks, a Cuban military post, on 26 July 1953."
+   },
+   "videoQuery": [
+    "Cuban Revolution",
+    "Cuban Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El 26 de julio de ____ se celebra en Cuba como el Día de la Revolución. El Movimiento 26 de Julio se reformó posteriormente siguiendo las líneas marxistas-leninistas, convirtiéndose en el Partido Comunista de Cuba en octubre de 1965.»",
+     "en": "Which year is missing? “When these efforts failed, Fidel Castro and his brother Raúl led an armed assault on the Moncada Barracks, a Cuban military post, on 26 July ____.”"
+    },
+    "options": [
+     {
+      "es": "1953",
+      "en": "1953"
+     },
+     {
+      "es": "1952",
+      "en": "1952"
+     },
+     {
+      "es": "1955",
+      "en": "1955"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El 26 de julio de 1953 se celebra en Cuba como el Día de la Revolución. El Movimiento 26 de Julio se reformó posteriormente siguiendo las líneas marxistas-leninistas, convirtiéndose en el Partido Comunista de Cuba en octubre de 1965.",
+     "en": "When these efforts failed, Fidel Castro and his brother Raúl led an armed assault on the Moncada Barracks, a Cuban military post, on 26 July 1953."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1953,
+   "camera": {
+    "center": [
+     -79.5,
+     22
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de las tendencias reformistas y autonomistas de pensadores criollos, como José de la Luz y Caballero y Félix Varela, llegaron a la conclusión de que solamente la independencia de Cuba podría reivindicar a su población. A pesar de las advertencias de autonomistas cubanos como Domingo del Monte y Rafael Montoro o de políticos y…",
+    "en": "During the 1950s, Cuba's economic and social situation showed significant contrasts. Many macroeconomic indicators ranked the country among the most advanced in Latin America, particularly in terms of life expectancy, gross domestic product per capita, and household ownership of electrical appliances; however, these national averages masked significant social and regional disparities."
+   },
+   "videoQuery": [
+    "Cuban Revolution Background",
+    "Cuban Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "La lucha armada",
+    "en": "History"
+   },
+   "year": 1953,
+   "camera": {
+    "center": [
+     -79.5,
+     22
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 25 de noviembre de 1956 zarpó de Tuxpan, estado de Veracruz, México, el yate Granma, con 82 guerrilleros del Movimiento 26 de Julio, entre los que se encontraban Fidel Castro, Juan Manuel Márquez, Fausto Obdulio González, Raúl Castro, Juan Almeida Bosque, Camilo Cienfuegos y principalmente Ernesto \"Che\" Guevara quien fue una figura central de…",
+    "en": "In all, fourteen people were sentenced to imprisonment for the attack plot. Striking their first blow against the Batista government, Fidel and Raúl Castro gathered an upwards of 126 fighters and planned a multi-pronged attack on several military installations."
+   },
+   "videoQuery": [
+    "Cuban Revolution History",
+    "Cuban Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "La Revolución en el poder",
+    "en": "Aftermath"
+   },
+   "year": 1953,
+   "camera": {
+    "center": [
+     -79.5,
+     22
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Una vez tomado el poder, los guerrilleros formaron un nuevo gobierno. El presidente fue Manuel Urrutia Lleó y el primer ministro, José Miró Cardona. Los ministros fueron Regino Boti, Rufo López Fresquet, Roberto Agramonte, Armando Hart, Enrique Oltuski, Luis Orlando Rodríguez, Osvaldo Dorticós Torrado, Manuel Ray Rivero, Faustino Pérez y Ernesto Guevara.",
+    "en": "The forces of Guevara and Cienfuegos entered Havana at about the same time. They had met no opposition on their journey from Santa Clara to Cuba's capital. Castro himself arrived in Havana on 8 January after a long victory march."
+   },
+   "videoQuery": [
+    "Cuban Revolution Aftermath",
+    "Cuban Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Disolución de la Unión Soviética",
+    "en": "Legacy"
+   },
+   "year": 1991,
+   "card": {
+    "es": "1991",
+    "en": "1991"
+   },
+   "camera": {
+    "center": [
+     -79.5,
+     22
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al firmarse la disolución de la Unión Soviética en 1991, algunos analistas de la política internacional señalaron que la caída del gobierno cubano era inminente. Se sostenía que, frente al triunfo mundial del capitalismo y la democracia occidental, el embargo comercial y el subsiguiente deterioro de las condiciones de vida de la población cubana, sería inevitable una sublevación popular en la isla.",
+    "en": "Meanwhile, Castro's government resented the Americans for providing aid to Batista's government during the revolution. After the revolutionary government nationalized all U.S. property in Cuba in August 1960, the American Eisenhower administration froze all Cuban assets on American soil, severed diplomatic ties and tightened its embargo of Cuba in January 1961."
+   },
+   "videoQuery": [
+    "Cuban Revolution Legacy",
+    "Cuban Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Recuperación económica hasta la actualidad",
+    "en": "Historiography"
+   },
+   "year": 1991,
+   "camera": {
+    "center": [
+     -79.5,
+     22
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Gobierno tomó medidas para superar la crisis, entre las medidas se encontraba el aumento de la inversión del capital extranjero, las tiendas de divisas y el aumento de la producción agrícola a través de los mercados agrícolas, también controlados por intermediarios.",
+    "en": "At the time of the revolution various sectors of society supported the revolutionary movement from communists to business leaders and the Catholic Church. The beliefs of Fidel Castro during the revolution have been the subject of much historical debate."
+   },
+   "videoQuery": [
+    "Cuban Revolution Historiography",
+    "Cuban Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Disidentes y exiliados",
+    "en": "Related archival collections"
+   },
+   "year": 1991,
+   "camera": {
+    "center": [
+     -79.5,
+     22
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde la época de las expropiaciones y nacionalizaciones, más de un millón de cubanos han emigrado de Cuba; la gran mayoría de ellos se han establecido en el sur de Florida y Nueva Jersey, mientras otros prefirieron España y Venezuela.",
+    "en": "There were many foreign presences in Cuba during this time. Esther Brinch was a Danish translator for the Danish government in 1960s Cuba. Brinch's work covered the Cuban Revolution and Cuban Missile Crisis."
+   },
+   "videoQuery": [
+    "Cuban Revolution Related archival collections",
+    "Cuban Revolution"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Revolución cubana fue un movimiento revolucionario cubano de corte nacionalista de izquierda liderado por el guerrillero Fidel Castro, por el Movimiento 26 de Julio y sus aliados en contra de la dictadura militar de Fulgencio Batista.",
+   "Después de las tendencias reformistas y autonomistas de pensadores criollos, como José de la Luz y Caballero y Félix Varela, llegaron a la conclusión de que solamente la independencia de Cuba podría reivindicar a su población. A pesar de las advertencias de autonomistas cubanos como Domingo del Monte y Rafael Montoro o de políticos y…",
+   "Al firmarse la disolución de la Unión Soviética en 1991, algunos analistas de la política internacional señalaron que la caída del gobierno cubano era inminente.",
+   "Desde la época de las expropiaciones y nacionalizaciones, más de un millón de cubanos han emigrado de Cuba; la gran mayoría de ellos se han establecido en el sur de Florida y Nueva Jersey, mientras otros prefirieron España y Venezuela."
+  ],
+  "en": [
+   "The Cuban Revolution was the military and political movement that overthrew the dictatorship of Fulgencio Batista, who had ruled Cuba from 1952 to 1959.",
+   "During the 1950s, Cuba's economic and social situation showed significant contrasts.",
+   "Meanwhile, Castro's government resented the Americans for providing aid to Batista's government during the revolution.",
+   "There were many foreign presences in Cuba during this time."
+  ]
+ }
+}

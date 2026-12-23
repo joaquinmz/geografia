@@ -1,0 +1,254 @@
+{
+ "id": "a-iraq-war",
+ "title": {
+  "es": "Guerra de Irak",
+  "en": "Iraq War"
+ },
+ "era": {
+  "year": [
+   1991,
+   2011
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Iraq War",
+  "es:Guerra de Irak"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra de Irak",
+    "en": "Iraq War"
+   },
+   "year": 2003,
+   "card": {
+    "es": "2003",
+    "en": "2003"
+   },
+   "camera": {
+    "center": [
+     43,
+     33
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "368"
+   ],
+   "text": {
+    "es": "La guerra de Irak fue un conflicto bélico prolongado que se desarrolló en Irak entre 2003 a 2011.",
+    "en": "The Iraq War, also referred to as the Second Gulf War, was a protracted armed conflict in Iraq from 2003 to 2011. It began in March 2003 with the invasion by a United States–led coalition, which resulted in the overthrow of the Ba'athist government of Saddam Hussein."
+   },
+   "photo": "UStanks_baghdad_2003.JPEG",
+   "videoQuery": [
+    "Iraq War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1991,
+   "card": {
+    "es": "1991",
+    "en": "1991"
+   },
+   "camera": {
+    "center": [
+     43,
+     33
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la primera guerra del Golfo de 1991, la Resolución 687 del Consejo de Seguridad de las Naciones Unidas ordenó poner fin a los programas de desarrollo iraquí de armas químicas, biológicas, nucleares y de misiles de largo alcance así como que fuera destruido el arsenal existente en virtud de la Comisión Especial de Control de las Naciones Unidas.",
+    "en": "Following the Gulf War, the United Nations passed 16 Security Council resolutions calling for the complete elimination of Iraqi weapons of mass destruction. Iraqi officials harassed inspectors and obstructed their work, and in August 1998, the Iraqi government suspended cooperation with the inspectors completely, alleging that the inspectors were spying for the US. The spying allegations were later substantiated."
+   },
+   "videoQuery": [
+    "Iraq War Background",
+    "Iraq War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo",
+    "en": "Course of the war"
+   },
+   "year": 2003,
+   "card": {
+    "es": "2003",
+    "en": "2003"
+   },
+   "camera": {
+    "center": [
+     43,
+     33
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La invasión de Irak se inició el jueves 20 de marzo de 2003 cuando las fuerzas estadounidenses iniciaron los primeros bombardeos aéreos sobre los objetivos iraquíes con misiles tomahawks lanzados desde barcos y submarinos.",
+    "en": "The first CIA team entered Iraq on 10 July 2002. This team was composed of members of the CIA's Special Activities Division and was later joined by members of the US military's elite Joint Special Operations Command."
+   },
+   "videoQuery": [
+    "Iraq War Course of the war",
+    "Iraq War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Naciones participantes",
+    "en": "Aftermath"
+   },
+   "year": 2004,
+   "card": {
+    "es": "2004",
+    "en": "2004"
+   },
+   "camera": {
+    "center": [
+     43,
+     33
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Fuerza Multinacional Irak sustituyó a la anterior fuerza en mayo de 2004.",
+    "en": "By 2007 the Iraqi Red Crescent estimated 2.3 million Iraqis were internally displaced, with an estimated 2 million Iraqis fleeing to neighboring countries, mostly to Syria and Jordan. Sectarian violence continued in the first half of 2013."
+   },
+   "videoQuery": [
+    "Iraq War Aftermath",
+    "Iraq War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Grupos armados iraquíes",
+    "en": "Casualties"
+   },
+   "year": 2004,
+   "camera": {
+    "center": [
+     43,
+     33
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A la ocupación se resistieron fuerzas dentro de Irak.",
+    "en": "Casualty figures, especially Iraqi ones, are highly disputed. There have been several attempts by the media, coalition governments and others to estimate the Iraqi casualties. The table below summarizes some of these estimates and methods."
+   },
+   "videoQuery": [
+    "Iraq War Casualties",
+    "Iraq War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Pérdidas humanas",
+    "en": "Impacts"
+   },
+   "year": 2004,
+   "camera": {
+    "center": [
+     43,
+     33
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En la tabla Infobox en la parte superior derecha aparece la cifra de muertos de la coalición, que incluye el número de víctimas por naciones, los contratistas, no los civiles iraquíes, los periodistas, los medios de comunicación asistentes, trabajadores de ayuda humanitaria, heridos, etc. El artículo principal también da explicaciones para la amplia variación en…",
+    "en": "The upper ranges of these estimates include the long-term cost of disability compensation and medical care to US troops. Harvard's public finance expert, Linda J. Bilmes, estimated that these costs alone would amount to nearly $1 trillion over the next 40 years."
+   },
+   "videoQuery": [
+    "Iraq War Impacts",
+    "Iraq War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Críticas y costes",
+    "en": "Criticism"
+   },
+   "year": 2004,
+   "camera": {
+    "center": [
+     43,
+     33
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La coalición comandada por Bush no encontró ninguna de las supuestas armas de destrucción masiva que se utilizaron como pretexto para la invasión de Irak.",
+    "en": "The Bush administration's rationale for the Iraq War has faced heavy criticism from an array of popular and official sources both inside and outside the United States, with many US citizens finding many parallels with the Vietnam War."
+   },
+   "videoQuery": [
+    "Iraq War Criticism",
+    "Iraq War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Crisis humanitaria",
+    "en": "Foreign involvement"
+   },
+   "year": 2004,
+   "camera": {
+    "center": [
+     43,
+     33
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los índices de malnutrición se han disparado del 19 % previo a la invasión a una media del 28 % cuatro años después.",
+    "en": "According to studies, most of the suicide bombers in Iraq were foreigners, especially Saudis. According to two unnamed US officials, the Pentagon is examining the possibility that the Karbala provincial headquarters raid, in which insurgents managed to infiltrate an American base, kill five US soldiers, wound three, and destroy three humvees before fleeing, was supported by Iranians."
+   },
+   "videoQuery": [
+    "Iraq War Foreign involvement",
+    "Iraq War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra de Irak fue un conflicto bélico prolongado que se desarrolló en Irak entre 2003 a 2011.",
+   "La invasión de Irak se inició el jueves 20 de marzo de 2003 cuando las fuerzas estadounidenses iniciaron los primeros bombardeos aéreos sobre los objetivos iraquíes con misiles tomahawks lanzados desde barcos y submarinos.",
+   "En la tabla Infobox en la parte superior derecha aparece la cifra de muertos de la coalición, que incluye el número de víctimas por naciones, los contratistas, no los civiles iraquíes, los periodistas, los medios de comunicación asistentes, trabajadores de ayuda humanitaria, heridos, etc. El artículo principal también da explicaciones para la amplia variación en…",
+   "Los índices de malnutrición se han disparado del 19 % previo a la invasión a una media del 28 % cuatro años después."
+  ],
+  "en": [
+   "The Iraq War, also referred to as the Second Gulf War, was a protracted armed conflict in Iraq from 2003 to 2011.",
+   "The first CIA team entered Iraq on 10 July 2002.",
+   "The upper ranges of these estimates include the long-term cost of disability compensation and medical care to US troops.",
+   "According to studies, most of the suicide bombers in Iraq were foreigners, especially Saudis."
+  ]
+ }
+}

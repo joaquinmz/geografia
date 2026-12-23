@@ -1,0 +1,309 @@
+{
+ "id": "a-eastern-bloc",
+ "title": {
+  "es": "Bloque del Este",
+  "en": "Eastern Bloc"
+ },
+ "era": {
+  "year": [
+   1917,
+   1990
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Eastern Bloc",
+  "es:Bloque del Este"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Bloque del Este",
+    "en": "Eastern Bloc"
+   },
+   "year": 1944,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante la Guerra Fría, el bloque del Este, también llamado bloque soviético, bloque comunista, bloque oriental, bloque socialista y campo socialista, fue el conjunto de países socialistas en Europa Central y del Este encabezado por la Unión Soviética y enfrentado al bloque occidental, integrado principalmente por los Estados Unidos y Europa Occidental.",
+    "en": "The Eastern Bloc, also known as the Communist Bloc, the Soviet Bloc, the Socialist Bloc and the Workers Bloc, was an unofficial coalition of communist states of Central and Eastern Europe, Asia, Africa, and Latin America that were aligned with the Soviet Union and existed during the Cold War."
+   },
+   "photo": "Warsaw_Pact_Logo.svg",
+   "videoQuery": [
+    "Eastern Bloc"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Foundation history"
+   },
+   "year": 1922,
+   "card": {
+    "es": "1922",
+    "en": "1922"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1922, la República Socialista Federativa Soviética de Rusia, la República Socialista Soviética de Ucrania, la República Socialista Soviética de Bielorrusia y la República Socialista Federativa Soviética de Transcaucasia aprobaron el Tratado de Creación de la Unión Soviética y la Declaración de la Creación de la Unión Soviética, que formaron dicho país. El mandatario soviético…",
+    "en": "In 1922, the Russian SFSR, the Ukrainian SSR, the Byelorussian SSR and the Transcaucasian SFSR approved the Treaty of Creation of the USSR and the Declaration of the Creation of the USSR, forming the Soviet Union."
+   },
+   "videoQuery": [
+    "Eastern Bloc Foundation history",
+    "Eastern Bloc"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En ____, la República Socialista Federativa Soviética de Rusia, la República Socialista Soviética de Ucrania, la República Socialista Soviética de Bielorrusia y la República Socialista Federativa Soviética de Transcaucasia aprobaron el Tratado de Creación de la Unión Soviética y la Declaración de la Creación de la Unión Soviética, que formaron dicho país. El mandatario soviético…»",
+     "en": "Which year is missing? “In ____, the Russian SFSR, the Ukrainian SSR, the Byelorussian SSR and the Transcaucasian SFSR approved the Treaty of Creation of the USSR and the Declaration of the Creation of the USSR, forming the Soviet Union.”"
+    },
+    "options": [
+     {
+      "es": "1917",
+      "en": "1917"
+     },
+     {
+      "es": "1922",
+      "en": "1922"
+     },
+     {
+      "es": "1924",
+      "en": "1924"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "En 1922, la República Socialista Federativa Soviética de Rusia, la República Socialista Soviética de Ucrania, la República Socialista Soviética de Bielorrusia y la República Socialista Federativa Soviética de Transcaucasia aprobaron el Tratado de Creación de la Unión Soviética y la Declaración de la Creación de la Unión Soviética, que formaron dicho país. El mandatario soviético…",
+     "en": "In 1922, the Russian SFSR, the Ukrainian SSR, the Byelorussian SSR and the Transcaucasian SFSR approved the Treaty of Creation of the USSR and the Declaration of the Creation of the USSR, forming the Soviet Union."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Formación del bloque del Este",
+    "en": "Organizations"
+   },
+   "year": 1949,
+   "card": {
+    "es": "1949",
+    "en": "1949"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Cuando el ministro de Asuntos Exteriores soviético Viacheslav Mólotov expresó su preocupación por la redacción del Acuerdo de Yalta que podría impedir los planes de Stalin en Europa Central, este respondió: «No importa.",
+    "en": "In 1949, the Soviet Union, Bulgaria, Czechoslovakia, Hungary, Poland, and Romania founded the Comecon in accordance with Stalin's desire to enforce Soviet domination of the lesser states of Central Europe and to mollify some states that had expressed interest in the Marshall Plan, and which were now, increasingly, cut off from their traditional markets and suppliers in Western Europe."
+   },
+   "videoQuery": [
+    "Eastern Bloc Organizations",
+    "Eastern Bloc"
+   ]
+  },
+  {
+   "title": {
+    "es": "Política",
+    "en": "Foundation history"
+   },
+   "year": 1949,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A pesar del diseño institucional original del comunismo aplicado por Iósif Stalin en el Bloque del Este, el desarrollo posterior varía según los países. En los estados satélites, después de los tratados de paz que se firmaron inicialmente, la oposición fue esencialmente liquidada, los pasos fundamentales hacia el socialismo se cumplieron y los dirigentes del…",
+    "en": "Soviet leader Joseph Stalin, who viewed the Soviet Union as a \"socialist island\", stated that the Soviet Union must see that \"the present capitalist encirclement is replaced by a socialist encirclement\"."
+   },
+   "videoQuery": [
+    "Eastern Bloc Foundation history",
+    "Eastern Bloc"
+   ]
+  },
+  {
+   "title": {
+    "es": "Religión",
+    "en": "Early events prompting stricter control"
+   },
+   "year": 1947,
+   "card": {
+    "es": "1947",
+    "en": "1947"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En la mayor parte de los países del Bloque del Este se declaró el ateísmo de Estado y la religión fue activamente suprimida y perseguida.",
+    "en": "In June 1947, after the Soviets had refused to negotiate a potential lightening of restrictions on German development, the United States announced the Marshall Plan, a comprehensive program of American assistance to all European countries wanting to participate, including the Soviet Union and those of Eastern Europe."
+   },
+   "videoQuery": [
+    "Eastern Bloc Early events prompting stricter control",
+    "Eastern Bloc"
+   ]
+  },
+  {
+   "title": {
+    "es": "Organizaciones",
+    "en": "Organizations"
+   },
+   "year": 1949,
+   "card": {
+    "es": "1949",
+    "en": "1949"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1949, la Unión Soviética, Bulgaria, Checoslovaquia, Hungría, Polonia y Rumania fundaron el Comecon, de acuerdo con el deseo de Stalin de hacer cumplir la dominación soviética de los estados menores de Europa central y para apaciguar a algunos Estados que habían expresado su interés en el Plan Marshall, y que ahora estaban cada vez…",
+    "en": "The Comecon's role became ambiguous because Stalin preferred more direct links with other party chiefs than the Comecon's indirect sophistication; it played no significant role in the 1950s in economic planning."
+   },
+   "videoQuery": [
+    "Eastern Bloc Organizations",
+    "Eastern Bloc"
+   ]
+  },
+  {
+   "title": {
+    "es": "Restricciones de emigración y desertores",
+    "en": "Emigration restrictions and defectors"
+   },
+   "year": 1917,
+   "card": {
+    "es": "1917",
+    "en": "1917"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1917, Rusia restringió la emigración mediante el establecimiento de controles de pasaporte y la prohibición de abandonar el país a los nacionales beligerantes. En 1922, después del Tratado de Creación de la Unión Soviética, tanto en la República Socialista Soviética de Ucrania y la República Socialista Federativa Soviética de Rusia emitió reglas generales para…",
+    "en": "In 1917, Russia restricted emigration by instituting passport controls and forbidding the exit of belligerent nationals. In 1922, after the Treaty on the Creation of the USSR, both the Ukrainian SSR and the Russian SFSR issued general rules for travel that foreclosed virtually all departures, making legal emigration impossible."
+   },
+   "videoQuery": [
+    "Eastern Bloc Emigration restrictions and defectors",
+    "Eastern Bloc"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En ____, Rusia restringió la emigración mediante el establecimiento de controles de pasaporte y la prohibición de abandonar el país a los nacionales beligerantes.»",
+     "en": "Which year is missing? “In ____, Russia restricted emigration by instituting passport controls and forbidding the exit of belligerent nationals.”"
+    },
+    "options": [
+     {
+      "es": "1917",
+      "en": "1917"
+     },
+     {
+      "es": "1922",
+      "en": "1922"
+     },
+     {
+      "es": "1924",
+      "en": "1924"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "En 1917, Rusia restringió la emigración mediante el establecimiento de controles de pasaporte y la prohibición de abandonar el país a los nacionales beligerantes.",
+     "en": "In 1917, Russia restricted emigration by instituting passport controls and forbidding the exit of belligerent nationals."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Economías",
+    "en": "Emigration restrictions and defectors"
+   },
+   "year": 1928,
+   "card": {
+    "es": "1928",
+    "en": "1928"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Debido a la falta de señales de mercado, las economías del Bloque del Este experimentaron un mal desarrollo de los planificadores centrales resultantes en dichos países tras un camino de desarrollo extenso en lugar de intensivo. Los bienes de consumo eran carentes en relación con las economías de escasez que resultaron. El Bloque del Este…",
+    "en": "Border controls thereafter strengthened such that, by 1928, even illegal departure was effectively impossible. This later included internal passport c"
+   },
+   "videoQuery": [
+    "Eastern Bloc Emigration restrictions and defectors",
+    "Eastern Bloc"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Durante la Guerra Fría, el bloque del Este, también llamado bloque soviético, bloque comunista, bloque oriental, bloque socialista y campo socialista, fue el conjunto de países socialistas en Europa Central y del Este encabezado por la Unión Soviética y enfrentado al bloque occidental, integrado principalmente por los Estados Unidos y Europa Occidental.",
+   "Cuando el ministro de Asuntos Exteriores soviético Viacheslav Mólotov expresó su preocupación por la redacción del Acuerdo de Yalta que podría impedir los planes de Stalin en Europa Central, este respondió: «No importa.",
+   "En 1949, la Unión Soviética, Bulgaria, Checoslovaquia, Hungría, Polonia y Rumania fundaron el Comecon, de acuerdo con el deseo de Stalin de hacer cumplir la dominación soviética de los estados menores de Europa central y para apaciguar a algunos Estados que habían expresado su interés en el Plan Marshall, y que ahora estaban cada vez…",
+   "Debido a la falta de señales de mercado, las economías del Bloque del Este experimentaron un mal desarrollo de los planificadores centrales resultantes en dichos países tras un camino de desarrollo extenso en lugar de intensivo."
+  ],
+  "en": [
+   "The Eastern Bloc, also known as the Communist Bloc, the Soviet Bloc, the Socialist Bloc and the Workers Bloc, was an unofficial coalition of communist states of Central and Eastern Europe, Asia, Africa, and Latin America that were aligned with the Soviet Union and existed during the Cold War.",
+   "In 1949, the Soviet Union, Bulgaria, Czechoslovakia, Hungary, Poland, and Romania founded the Comecon in accordance with Stalin's desire to enforce Soviet domination of the lesser states of Central Europe and to mollify some states that had expressed interest in the Marshall Plan, and which were now, increasingly, cut off from their traditional markets and suppliers in Western Europe.",
+   "The Comecon's role became ambiguous because Stalin preferred more direct links with other party chiefs than the Comecon's indirect sophistication; it played no significant role in the 1950s in economic planning.",
+   "Border controls thereafter strengthened such that, by 1928, even illegal departure was effectively impossible."
+  ]
+ }
+}

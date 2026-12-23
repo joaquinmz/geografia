@@ -1,0 +1,143 @@
+{
+ "id": "a-contemporary-history",
+ "title": {
+  "es": "Historia de la era contemporánea",
+  "en": "Contemporary history"
+ },
+ "era": {
+  "year": [
+   1945,
+   1946
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Contemporary history",
+  "es:Historia de la era contemporánea"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Historia de la era contemporánea",
+    "en": "Contemporary history"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La historia de la era contemporánea describe una cierta perspectiva de la historia moderna. El término \"historia contemporánea\" ha estado en uso por lo menos desde el siglo XIX. En el contexto más amplio de su uso, la historia contemporánea es esa parte de la historia viva aún en la memoria.",
+    "en": "Contemporary history, in English-language historiography, is a subset of modern history that describes the historical period from about 1945 to the present. In the social sciences, contemporary history is also continuous with, and related to, the rise of postmodernity."
+   },
+   "photo": "A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg",
+   "videoQuery": [
+    "Contemporary history"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia de la era contemporánea",
+    "en": "Political history"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Basándonos en la vida humana, la historia contemporánea se extendería por un período de aproximadamente de 80 años. Obviamente, este concepto cambia en términos absolutos a medida que pasan las generaciones.",
+    "en": "In 1945 the Allies of World War II had defeated all significant opposition to them. They established the United Nations to govern international relations and disputes. A looming question was how to handle the defeated Axis nations and the shattered nations that the Axis had conquered."
+   },
+   "videoQuery": [
+    "Contemporary history Political history",
+    "Contemporary history"
+   ]
+  },
+  {
+   "title": {
+    "es": "Era moderna",
+    "en": "Economic history"
+   },
+   "year": 1945,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A la vuelta del siglo XX, el mundo vivió una serie de grandes conflagraciones, la Primera Guerra Mundial y la Segunda Guerra Mundial. Cerca del final de la primera gran guerra, hubo una serie de revoluciones rusas y una guerra civil rusa.",
+    "en": "The end of World War II in 1945 saw an increase in international trade and an interconnected system of treaties and agreements to ease its flow."
+   },
+   "videoQuery": [
+    "Contemporary history Economic history",
+    "Contemporary history"
+   ]
+  },
+  {
+   "title": {
+    "es": "Era moderna",
+    "en": "Social history"
+   },
+   "year": 1945,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Entre las grandes guerras, la década de 1920 vio un gran aumento de la prosperidad donde el progreso y las nuevas tecnologías se apoderaron del mundo, pero esto pronto terminó por la Gran Depresión. Durante este tiempo, se formó la Liga de las Naciones para hacer frente a los problemas mundiales, pero falló en recibir…",
+    "en": "Social changes since 1945 have been vast and disparate, affecting countries and subgroups within those countries in ways specific to each population, meaning there is not one single global story of social change."
+   },
+   "videoQuery": [
+    "Contemporary history Social history",
+    "Contemporary history"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La historia de la era contemporánea describe una cierta perspectiva de la historia moderna.",
+   "Basándonos en la vida humana, la historia contemporánea se extendería por un período de aproximadamente de 80 años. Obviamente, este concepto cambia en términos absolutos a medida que pasan las generaciones.",
+   "A la vuelta del siglo XX, el mundo vivió una serie de grandes conflagraciones, la Primera Guerra Mundial y la Segunda Guerra Mundial.",
+   "Entre las grandes guerras, la década de 1920 vio un gran aumento de la prosperidad donde el progreso y las nuevas tecnologías se apoderaron del mundo, pero esto pronto terminó por la Gran Depresión. Durante este tiempo, se formó la Liga de las Naciones para hacer frente a los problemas mundiales, pero falló en recibir…"
+  ],
+  "en": [
+   "Contemporary history, in English-language historiography, is a subset of modern history that describes the historical period from about 1945 to the present.",
+   "In 1945 the Allies of World War II had defeated all significant opposition to them.",
+   "The end of World War II in 1945 saw an increase in international trade and an interconnected system of treaties and agreements to ease its flow.",
+   "Social changes since 1945 have been vast and disparate, affecting countries and subgroups within those countries in ways specific to each population, meaning there is not one single global story of social change."
+  ]
+ }
+}

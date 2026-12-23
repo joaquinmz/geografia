@@ -1,0 +1,297 @@
+{
+ "id": "a-czechoslovakia",
+ "title": {
+  "es": "Checoslovaquia",
+  "en": "Czechoslovakia"
+ },
+ "era": {
+  "year": [
+   1918,
+   1992
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Czechoslovakia",
+  "es:Checoslovaquia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Checoslovaquia",
+    "en": "Czechoslovakia"
+   },
+   "year": 1918,
+   "card": {
+    "es": "1918",
+    "en": "1918"
+   },
+   "camera": {
+    "center": [
+     14.4167,
+     50.0833
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "200"
+   ],
+   "markers": [
+    {
+     "place": "en:Czechoslovakia",
+     "label": {
+      "es": "Checoslovaquia",
+      "en": "Czechoslovakia"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Checoslovaquia fue un Estado soberano de Europa Central que existió en dos períodos, el primero entre 1918 y 1938 y el segundo entre 1945 y 1992.",
+    "en": "1918–1938: Czechoslovak Republic, or Czechoslovakia, before the formalization of the name in 1920, also known as Czecho-Slovakia or the Czecho-Slovak state 1938–1939: Czecho-Slovak Republic, or Czecho-Slovakia 1945–1960: Czechoslovak Republic, or Czechoslovakia"
+   },
+   "photo": "Flag_of_the_Czech_Republic.svg",
+   "videoQuery": [
+    "Czechoslovakia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Nombres oficiales",
+    "en": "Characteristics"
+   },
+   "year": 1918,
+   "card": {
+    "es": "1918",
+    "en": "1918"
+   },
+   "camera": {
+    "center": [
+     14.4167,
+     50.0833
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "1918-1938: República de Checoslovaquia, conocida como la Primera República checoslovaca; 1938-1939: República Checo-Eslovaca, conocida como la Segunda República checoslovaca; 1945-1960: República Checoslovaca, conocida como la Tercera República checoslovaca;",
+    "en": "1918–1937: A democratic republic championed by Tomáš Masaryk. 1938–1939: After the annexation of Sudetenland by Nazi Germany in 1938, the region gradually turned into a state with loosened connections among the Czech, Slovak, and Ruthenian parts."
+   },
+   "videoQuery": [
+    "Czechoslovakia Characteristics",
+    "Czechoslovakia"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «____-1938: República de Checoslovaquia, conocida como la Primera República checoslovaca; 1938-1939: República Checo-Eslovaca, conocida como la Segunda República checoslovaca; 1945-1960: República Checoslovaca, conocida como la Tercera República checoslovaca;»",
+     "en": "Which year is missing? “____–1937: A democratic republic championed by Tomáš Masaryk.”"
+    },
+    "options": [
+     {
+      "es": "1919",
+      "en": "1919"
+     },
+     {
+      "es": "1920",
+      "en": "1920"
+     },
+     {
+      "es": "1918",
+      "en": "1918"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "1918-1938: República de Checoslovaquia, conocida como la Primera República checoslovaca; 1938-1939: República Checo-Eslovaca, conocida como la Segunda República checoslovaca; 1945-1960: República Checoslovaca, conocida como la Tercera República checoslovaca;",
+     "en": "1918–1937: A democratic republic championed by Tomáš Masaryk."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Geografía",
+    "en": "History"
+   },
+   "year": 1918,
+   "card": {
+    "es": "1918",
+    "en": "1918"
+   },
+   "camera": {
+    "center": [
+     14.4167,
+     50.0833
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los Estados vecinos fueron: República de Weimar / Alemania nazi",
+    "en": "The area was part of the Austro-Hungarian Empire until it collapsed at the end of World War I. The new state was founded by Tomáš Garrigue Masaryk, who served as its first president from 14 November 1918 to 14 December 1935."
+   },
+   "videoQuery": [
+    "Czechoslovakia History",
+    "Czechoslovakia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Government and politics"
+   },
+   "year": 1918,
+   "camera": {
+    "center": [
+     14.4167,
+     50.0833
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante mucho tiempo la zona formó parte del Imperio austrohúngaro hasta que se produjo su derrumbamiento a finales de la Primera Guerra Mundial. Bohemia y Moravia, bajo el dominio austriaco, eran centros industriales de habla checa, mientras que Eslovaquia, que formaba parte de Hungría, era una región agraria desarrollada.",
+    "en": "After World War II, a political monopoly was held by the Communist Party of Czechoslovakia. The leader of the KSČ was de facto the most powerful person in the country during this period."
+   },
+   "videoQuery": [
+    "Czechoslovakia Government and politics",
+    "Czechoslovakia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Política",
+    "en": "Resource base"
+   },
+   "year": 1969,
+   "card": {
+    "es": "1969",
+    "en": "1969"
+   },
+   "camera": {
+    "center": [
+     14.4167,
+     50.0833
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de la Segunda Guerra Mundial, el monopolio político estaba en manos del Partido Comunista de Checoslovaquia. Gustáv Husák fue elegido primer secretario del KSC en 1969 y presidente de Checoslovaquia en 1975.",
+    "en": "After World War II, the country was short of energy, relying on imported crude oil and natural gas from the Soviet Union, domestic brown coal, and nuclear and hydroelectric energy."
+   },
+   "videoQuery": [
+    "Czechoslovakia Resource base",
+    "Czechoslovakia"
+   ]
+  },
+  {
+   "title": {
+    "es": "División político-administrativa",
+    "en": "Transport and communications"
+   },
+   "year": 1918,
+   "card": {
+    "es": "1918",
+    "en": "1918"
+   },
+   "camera": {
+    "center": [
+     14.4167,
+     50.0833
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "1918-1923: Se mantuvieron diferentes sistemas, tanto en el antiguo territorio austríaco como en el antiguo territorio húngaro: tres tierras: Bohemia, Moravia, Silesia, más 21 condados en Eslovaquia y dos condados en Rutenia; todas las tierras y condados se dividieron en distritos.",
+    "en": "Slightly after the foundation of Czechoslovakia in 1918, there was a lack of essential infrastructure in many areas – paved roads, railways, bridges, etc. Massive improvement in the following years enabled Czechoslovakia to develop its industry."
+   },
+   "videoQuery": [
+    "Czechoslovakia Transport and communications",
+    "Czechoslovakia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Defensa",
+    "en": "Health, social welfare and housing"
+   },
+   "year": 1918,
+   "card": {
+    "es": "1918",
+    "en": "1918"
+   },
+   "camera": {
+    "center": [
+     14.4167,
+     50.0833
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El ejército checoslovaco fue el nombre de las fuerzas armadas de Checoslovaquia. Se creó en 1918, tras la independencia del país del Imperio austrohúngaro. Aunque su modelo se basó en el ejército austrohúngaro, el ejército del nuevo Estado también incorporó a antiguos miembros de la Legión Checoslovaca que habían luchado junto a la Triple Entente durante la Primera Guerra Mundial.",
+    "en": "After World War II, free health care was available to all citizens. National health planning emphasized preventive medicine; factory and local health care centres supplemented hospitals and other inpatient institutions."
+   },
+   "videoQuery": [
+    "Czechoslovakia Health, social welfare and housing",
+    "Czechoslovakia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Demografía",
+    "en": "Culture"
+   },
+   "year": 1918,
+   "camera": {
+    "center": [
+     14.4167,
+     50.0833
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La población en 1991 ascendía a los 15,6 millones, de los cuales 62,8 % eran checos, 31 % eslovacos, 3,8 % húngaros, 0,7 % gitanos, 0,3 % silesios. Rutenos, ucranianos, alemanes, polacos y judíos formaban el resto de la población.",
+    "en": "Czech Republic / Slovakia List of Czechs / List of Slovaks"
+   },
+   "videoQuery": [
+    "Czechoslovakia Culture",
+    "Czechoslovakia"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Checoslovaquia fue un Estado soberano de Europa Central que existió en dos períodos, el primero entre 1918 y 1938 y el segundo entre 1945 y 1992.",
+   "Los Estados vecinos fueron: República de Weimar / Alemania nazi",
+   "1918-1923: Se mantuvieron diferentes sistemas, tanto en el antiguo territorio austríaco como en el antiguo territorio húngaro: tres tierras: Bohemia, Moravia, Silesia, más 21 condados en Eslovaquia y dos condados en Rutenia; todas las tierras y condados se dividieron en distritos.",
+   "La población en 1991 ascendía a los 15,6 millones, de los cuales 62,8 % eran checos, 31 % eslovacos, 3,8 % húngaros, 0,7 % gitanos, 0,3 % silesios."
+  ],
+  "en": [
+   "1918–1938: Czechoslovak Republic, or Czechoslovakia, before the formalization of the name in 1920, also known as Czecho-Slovakia or the Czecho-Slovak state 1938–1939: Czecho-Slovak Republic, or Czecho-Slovakia 1945–1960: Czechoslovak Republic, or Czechoslovakia",
+   "The area was part of the Austro-Hungarian Empire until it collapsed at the end of World War I. The new state was founded by Tomáš Garrigue Masaryk, who served as its first president from 14 November 1918 to 14 December 1935.",
+   "Slightly after the foundation of Czechoslovakia in 1918, there was a lack of essential infrastructure in many areas – paved roads, railways, bridges, etc. Massive improvement in the following years enabled Czechoslovakia to develop its industry.",
+   "Czech Republic / Slovakia List of Czechs / List of Slovaks"
+  ]
+ }
+}

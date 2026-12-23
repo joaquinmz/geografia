@@ -1,0 +1,287 @@
+{
+ "id": "a-philippine-revolution",
+ "title": {
+  "es": "Revolución filipina",
+  "en": "Philippine Revolution"
+ },
+ "era": {
+  "year": [
+   1821,
+   1901
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Philippine Revolution",
+  "es:Revolución filipina"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución filipina",
+    "en": "Philippine Revolution"
+   },
+   "year": 1896,
+   "card": {
+    "es": "1896",
+    "en": "1896"
+   },
+   "camera": {
+    "center": [
+     123,
+     12
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "608"
+   ],
+   "text": {
+    "es": "La Revolución filipina fue un conflicto armado entre el gobierno metropolitano español y los insurrectos filipinos del Katipunan, fundado por Andrés Bonifacio, que, si bien terminó con el dominio español sobre el archipiélago, sirvió como inicio de la guerra filipino-estadounidense.",
+    "en": "The Philippine Revolution was a war of independence waged by the revolutionary organization Katipunan against the Spanish Empire from 1896 to 1898. It was the culmination of 333 years of Spanish colonial rule in the archipelago."
+   },
+   "photo": "UltimosFilipinas.jpg",
+   "videoQuery": [
+    "Philippine Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución filipina",
+    "en": "History"
+   },
+   "year": 1896,
+   "card": {
+    "es": "1896",
+    "en": "1896"
+   },
+   "camera": {
+    "center": [
+     123,
+     12
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución Filipina comenzó el 24 de agosto de 1896, cuando las autoridades españolas descubrieron el Katipunan, una organización secreta anticolonial. El Katipunan, dirigido por Andrés Bonifacio, comenzó a influir en gran parte de Filipinas, aprovechando los fracasos españoles contra los nacionalistas cubanos en 1895 y declarando a España un imperio debilitado.",
+    "en": "The Katipunan's existence reached Spanish authorities in August 1896 through Teodoro Patiño. One account states Patiño confided in the manager of the Diario de Manila printing shop, La Font, after a dispute with fellow Katipunero Apolonio de la Cruz, leading to a raid that uncovered Katipunan documents and the Maghiganti chapter roster."
+   },
+   "videoQuery": [
+    "Philippine Revolution History",
+    "Philippine Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La Revolución Filipina comenzó el 24 de agosto de ____, cuando las autoridades españolas descubrieron el Katipunan, una organización secreta anticolonial.»",
+     "en": "Which year is missing? “The Katipunan's existence reached Spanish authorities in August ____ through Teodoro Patiño. One account states Patiño confided in the manager of the Diario de Manila printing shop, La Font, after a dispute with fellow Katipunero Apolonio de la Cruz, leading to a raid that uncovered Katipunan documents and the Maghiganti chapter roster.”"
+    },
+    "options": [
+     {
+      "es": "1896",
+      "en": "1896"
+     },
+     {
+      "es": "1895",
+      "en": "1895"
+     },
+     {
+      "es": "1897",
+      "en": "1897"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La Revolución Filipina comenzó el 24 de agosto de 1896, cuando las autoridades españolas descubrieron el Katipunan, una organización secreta anticolonial.",
+     "en": "The Katipunan's existence reached Spanish authorities in August 1896 through Teodoro Patiño. One account states Patiño confided in the manager of the Diario de Manila printing shop, La Font, after a dispute with fellow Katipunero Apolonio de la Cruz, leading to a raid that uncovered Katipunan documents and the Maghiganti chapter roster."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Summary"
+   },
+   "year": 1821,
+   "card": {
+    "es": "1821",
+    "en": "1821"
+   },
+   "camera": {
+    "center": [
+     123,
+     12
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el siglo xix, y en plena crisis colonial española, la metrópoli miró hacia el Pacífico como la fórmula para aliviar sus males en los dominios americanos.",
+    "en": "After Mexico gained independence in 1821, Madrid governed the Philippines directly, seeking new revenue sources amid expanding foreign commerce. British firms opened in Manila in 1809, and a royal decree in 1834 formally opened the port to international trade, accelerating economic change and the spread of Enlightenment and revolutionary ideas among the principalía."
+   },
+   "videoQuery": [
+    "Philippine Revolution Summary",
+    "Philippine Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Philippine Revolution"
+   },
+   "year": 1895,
+   "card": {
+    "es": "1895",
+    "en": "1895"
+   },
+   "camera": {
+    "center": [
+     123,
+     12
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Esta situación se produjo fundamentalmente al concluir la guerra de los Diez Años en Cuba, cuando muchas inversiones se reorientaron hacia Filipinas, porque se creyó que un lugar tan lejano no podría interesar a la nueva potencia emergente en el panorama mundial, Estados Unidos.",
+    "en": "The Philippines was one of the last major colonies of the Spanish Empire, which had already suffered a massive decline in the 1820s. Cuba rebelled in 1895, and in 1898, the United States intervened and Spain soon capitulated."
+   },
+   "videoQuery": [
+    "Philippine Revolution",
+    "Philippine Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo",
+    "en": "Organizations"
+   },
+   "year": 1896,
+   "card": {
+    "es": "1896",
+    "en": "1896"
+   },
+   "camera": {
+    "center": [
+     123,
+     12
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En agosto de 1896, los independentistas tagalos se sublevaron y hostigaron a las tropas españolas a través de una guerra de guerrillas. El ejército colonial, al mando del general Polavieja, declaró el estado de guerra el día 24, con una dura respuesta.",
+    "en": "Following the 1872 repression and deportations, Filipino expatriates and students in Europe — especially in Madrid — organized the Propaganda Movement and founded the fortnightly newspaper La Solidaridad, with contributors including Graciano López Jaena, Marcelo H. del Pilar, José Rizal, Mariano Ponce, Eduardo de Lete, Antonio Luna, and Spanish liberals such as Miguel Morayta."
+   },
+   "videoQuery": [
+    "Philippine Revolution Organizations",
+    "Philippine Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo",
+    "en": "Background"
+   },
+   "year": 1896,
+   "camera": {
+    "center": [
+     123,
+     12
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Entre sus víctimas figuró José Rizal, acusado injustamente de complicidad con el Katipunan. Por ello fue detenido aquel mismo año, juzgado y fusilado por las tropas coloniales.",
+    "en": "In a letter to Father Vicente García of Ateneo Municipal de Manila, José Rizal wrote: There is, then, in the Philippines, a progress or improvement which is individual, but there is no national progress."
+   },
+   "videoQuery": [
+    "Philippine Revolution Background",
+    "Philippine Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primeros datos de la Revolución filipina",
+    "en": "History"
+   },
+   "year": 1896,
+   "camera": {
+    "center": [
+     123,
+     12
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución filipina fue un cúmulo de ideas y de exposición a la comunidad internacional, que propició el inicio de los esfuerzos nacionalistas. El auge del nacionalismo filipino fue lento, pero inevitable.",
+    "en": "A Guardia Civil Veterana report indicates Patiño spoke with his sister and a school superior before confessing to Tondo parish priest Mariano Gil, resulting in the raid; historian Rene Escalante notes this report does not corroborate the revenge motive."
+   },
+   "videoQuery": [
+    "Philippine Revolution History",
+    "Philippine Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primeros datos de la Revolución filipina",
+    "en": "End of the revolution"
+   },
+   "year": 1901,
+   "card": {
+    "es": "1901",
+    "en": "1901"
+   },
+   "camera": {
+    "center": [
+     123,
+     12
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los abusos del gobierno, el ejército y el clero españoles, frecuentes durante tres siglos de dominio colonial, y la denuncia de estos abusos por parte de los \"ilustrados\" a finales del siglo XIX, allanaron el camino para un pueblo filipino unido. Sin embargo, el crecimiento del nacionalismo fue lento debido a la dificultad de las relaciones sociales y económicas entre los filipinos.",
+    "en": "Organized resistance declined sharply after U.S. forces captured Emilio Aguinaldo on March 23, 1901. Aguinaldo took an oath of allegiance to the United States on April 1, 1901, issued a peace appeal on April 19, and was followed by President Roosevelt's July 4, 1902 amnesty proclamation."
+   },
+   "videoQuery": [
+    "Philippine Revolution End of the revolution",
+    "Philippine Revolution"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Revolución filipina fue un conflicto armado entre el gobierno metropolitano español y los insurrectos filipinos del Katipunan, fundado por Andrés Bonifacio, que, si bien terminó con el dominio español sobre el archipiélago, sirvió como inicio de la guerra filipino-estadounidense.",
+   "En el siglo xix, y en plena crisis colonial española, la metrópoli miró hacia el Pacífico como la fórmula para aliviar sus males en los dominios americanos.",
+   "Entre sus víctimas figuró José Rizal, acusado injustamente de complicidad con el Katipunan.",
+   "Los abusos del gobierno, el ejército y el clero españoles, frecuentes durante tres siglos de dominio colonial, y la denuncia de estos abusos por parte de los \"ilustrados\" a finales del siglo XIX, allanaron el camino para un pueblo filipino unido."
+  ],
+  "en": [
+   "The Philippine Revolution was a war of independence waged by the revolutionary organization Katipunan against the Spanish Empire from 1896 to 1898.",
+   "After Mexico gained independence in 1821, Madrid governed the Philippines directly, seeking new revenue sources amid expanding foreign commerce.",
+   "In a letter to Father Vicente García of Ateneo Municipal de Manila, José Rizal wrote: There is, then, in the Philippines, a progress or improvement which is individual, but there is no national progress.",
+   "Organized resistance declined sharply after U.S. forces captured Emilio Aguinaldo on March 23, 1901."
+  ]
+ }
+}

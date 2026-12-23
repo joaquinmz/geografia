@@ -1,0 +1,293 @@
+{
+ "id": "a-french-colonial-empire",
+ "title": {
+  "es": "Imperio colonial francés",
+  "en": "French colonial empire"
+ },
+ "era": {
+  "year": [
+   1524,
+   1980
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:French colonial empire",
+  "es:Imperio colonial francés"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio colonial francés",
+    "en": "French colonial empire"
+   },
+   "year": 1814,
+   "card": {
+    "es": "1814",
+    "en": "1814"
+   },
+   "camera": {
+    "center": [
+     -2.35,
+     48.85
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "250"
+   ],
+   "markers": [
+    {
+     "place": "es:Imperio colonial francés",
+     "label": {
+      "es": "Imperio colonial francés",
+      "en": "French colonial empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio colonial francés fue el conjunto de las colonias de ultramar, protectorados y territorios bajo mandato que estuvieron bajo el dominio francés desde el siglo XVI en adelante. Generalmente se hace una distinción entre el «Primer Imperio colonial», que existió hasta 1814, momento en el que la mayor parte se había perdido o vendido.",
+    "en": "The French colonial empire consisted of the overseas colonies, protectorates, and mandate territories that came under French rule from the 16th century onward."
+   },
+   "photo": "Royal_Standard_of_the_King_of_France.svg",
+   "videoQuery": [
+    "French colonial empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio colonial francés",
+    "en": "French colonial empire"
+   },
+   "year": 1830,
+   "card": {
+    "es": "1830",
+    "en": "1830"
+   },
+   "camera": {
+    "center": [
+     -2.35,
+     48.85
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En su apogeo, se extendió por más de 10 000 000 km², siendo el segundo imperio más grande del mundo en ese momento solo detrás del Imperio español. El «Segundo Imperio colonial» comenzó con la conquista de Argel en 1830.",
+    "en": "A distinction is generally made between the \"first French colonial empire\", that existed until 1814, by which time most of it had been lost or sold, and the \"second French colonial empire\", which began with the conquest of Algiers in 1830."
+   },
+   "videoQuery": [
+    "French colonial empire",
+    "French colonial empire"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En su apogeo, se extendió por más de 10 000 000 km², siendo el segundo imperio más grande del mundo en ese momento solo detrás del Imperio español. El «Segundo Imperio colonial» comenzó con la conquista de Argel en ____.»",
+     "en": "Which year is missing? “A distinction is generally made between the \"first French colonial empire\", that existed until 1814, by which time most of it had been lost or sold, and the \"second French colonial empire\", which began with the conquest of Algiers in ____.”"
+    },
+    "options": [
+     {
+      "es": "1830",
+      "en": "1830"
+     },
+     {
+      "es": "1825",
+      "en": "1825"
+     },
+     {
+      "es": "1840",
+      "en": "1840"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "En su apogeo, se extendió por más de 10 000 000 km², siendo el segundo imperio más grande del mundo en ese momento solo detrás del Imperio español. El «Segundo Imperio colonial» comenzó con la conquista de Argel en 1830.",
+     "en": "A distinction is generally made between the \"first French colonial empire\", that existed until 1814, by which time most of it had been lost or sold, and the \"second French colonial empire\", which began with the conquest of Algiers in 1830."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Primer Imperio colonial",
+    "en": "Second French colonial empire (post-1830)"
+   },
+   "year": 1830,
+   "camera": {
+    "center": [
+     -2.35,
+     48.85
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el siglo XVI, comenzó la colonización francesa de América. Los franceses llegaron al Nuevo Mundo como exploradores en busca de una ruta al océano Pacífico y riqueza.",
+    "en": "At the close of the Napoleonic Wars, most of France's colonies were restored to it by Britain, notably Guadeloupe and Martinique in the West Indies, French Guiana on the coast of South America, various trading posts in Senegal, the Île Bourbon in the Indian Ocean, and France's tiny Indian possessions; however, Britain finally annexed Saint…"
+   },
+   "videoQuery": [
+    "French colonial empire Second French colonial empire (post-1830)",
+    "French colonial empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primer Imperio colonial",
+    "en": "First French colonial empire (16th century to 1814)"
+   },
+   "year": 1524,
+   "card": {
+    "es": "1524",
+    "en": "1524"
+   },
+   "camera": {
+    "center": [
+     -2.35,
+     48.85
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las exploraciones francesas en América del Norte se iniciaron durante el reinado del rey Francisco I. En 1524, fue enviado Giovanni da Verrazzano, italiano de origen, a explorar la región entre la Florida y la isla de Terranova para hallar una ruta al océano Pacífico.",
+    "en": "During the 16th century, the French colonization of the Americas began. Excursions of Giovanni da Verrazzano and Jacques Cartier in the early 16th century, as well as the frequent voyages of French boats and fishermen to the Grand Banks of Newfoundland throughout that century, were the precursors to the story of France's colonial expansion."
+   },
+   "videoQuery": [
+    "French colonial empire First French colonial empire (16th century to 1814)",
+    "French colonial empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Segundo Imperio colonial",
+    "en": "Second French colonial empire (post-1830)"
+   },
+   "year": 1825,
+   "card": {
+    "es": "1825",
+    "en": "1825"
+   },
+   "camera": {
+    "center": [
+     -2.35,
+     48.85
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al final de las Guerras Napoleónicas la mayoría de las colonias de Francia fueron devueltas por el Imperio británico, en particular Guadalupe y Martinica en las Indias Occidentales, Guayana Francesa en la costa de América del Sur, varios puestos comerciales en Senegal, la Isla de Borbón en el océano Índico y las pequeñas posesiones Francia…",
+    "en": "In 1825 Charles X sent an expedition to Haïti, resulting in the Haiti indemnity controversy. The beginnings of the second French colonial empire were laid in 1830 with the French invasion of Algeria, which was fully conquered by 1903."
+   },
+   "videoQuery": [
+    "French colonial empire Second French colonial empire (post-1830)",
+    "French colonial empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "El colapso del Imperio colonial francés",
+    "en": "Decolonization"
+   },
+   "year": 1946,
+   "card": {
+    "es": "1946",
+    "en": "1946"
+   },
+   "camera": {
+    "center": [
+     -2.35,
+     48.85
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio colonial francés comenzó a hundirse durante la Segunda Guerra Mundial, cuando las diferentes partes de su imperio fueron ocupadas por potencias extranjeras. Pero, el control fue restablecido gradualmente por Charles de Gaulle.",
+    "en": "The French colonial empire began to fall during the Second World War, when various parts were occupied by foreign powers. However, control was gradually reestablished by Charles de Gaulle. The French Union, included in the Constitution of 1946, was effectively a mere codifafaction of the former colonial empire, but officials in Paris remained in full control."
+   },
+   "videoQuery": [
+    "French colonial empire Decolonization",
+    "French colonial empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Los colonos franceses",
+    "en": "Decolonization"
+   },
+   "year": 1946,
+   "camera": {
+    "center": [
+     -2.35,
+     48.85
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A diferencia de otros lugares de Europa, Francia experimentó niveles relativamente bajos de la emigración a las Américas, con la excepción de proyectos como las hijas del rey y de los hugonotes a las colonias británicas y neerlandesas.",
+    "en": "The colonies were renamed overseas terrtiree and given local assemblies with only limited local power and budgets. There emerged a group of elites, known as \"evolués\", who were natives of the overseas territories but lived in metropolitan France."
+   },
+   "videoQuery": [
+    "French colonial empire Decolonization",
+    "French colonial empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Territorios",
+    "en": "Demographics"
+   },
+   "year": 1946,
+   "camera": {
+    "center": [
+     -2.35,
+     48.85
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La siguiente es una lista de territorios, colonias y protectorados del Imperio colonial francés dispersos en todos los continentes habitados. Protectorado francés de Marruecos",
+    "en": "Of the total population, 16.1 million lived in North Africa, 25.5 million in sub-Saharan Africa, 3.2 million in the Middle East, 0.3 million in the Indian subcontinent, 23.2 million in East and South-East Asia, 0.15 million in the South Pacific, and 0.6 million in the Caribbean."
+   },
+   "videoQuery": [
+    "French colonial empire Demographics",
+    "French colonial empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio colonial francés fue el conjunto de las colonias de ultramar, protectorados y territorios bajo mandato que estuvieron bajo el dominio francés desde el siglo XVI en adelante.",
+   "Durante el siglo XVI, comenzó la colonización francesa de América.",
+   "El Imperio colonial francés comenzó a hundirse durante la Segunda Guerra Mundial, cuando las diferentes partes de su imperio fueron ocupadas por potencias extranjeras.",
+   "La siguiente es una lista de territorios, colonias y protectorados del Imperio colonial francés dispersos en todos los continentes habitados."
+  ],
+  "en": [
+   "The French colonial empire consisted of the overseas colonies, protectorates, and mandate territories that came under French rule from the 16th century onward.",
+   "At the close of the Napoleonic Wars, most of France's colonies were restored to it by Britain, notably Guadeloupe and Martinique in the West Indies, French Guiana on the coast of South America, various trading posts in Senegal, the Île Bourbon in the Indian Ocean, and France's tiny Indian possessions; however, Britain finally annexed Saint…",
+   "The French colonial empire began to fall during the Second World War, when various parts were occupied by foreign powers.",
+   "Of the total population, 16.1 million lived in North Africa, 25.5 million in sub-Saharan Africa, 3.2 million in the Middle East, 0.3 million in the Indian subcontinent, 23.2 million in East and South-East Asia, 0.15 million in the South Pacific, and 0.6 million in the Caribbean."
+  ]
+ }
+}

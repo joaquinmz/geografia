@@ -1,0 +1,265 @@
+{
+ "id": "a-russian-empire",
+ "title": {
+  "es": "Imperio ruso",
+  "en": "Russian Empire"
+ },
+ "era": {
+  "year": [
+   1682,
+   1917
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Russian Empire",
+  "es:Imperio ruso"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio ruso",
+    "en": "Russian Empire"
+   },
+   "year": 1721,
+   "card": {
+    "es": "1721",
+    "en": "1721"
+   },
+   "camera": {
+    "center": [
+     70.1167,
+     58.65
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Imperio ruso",
+     "label": {
+      "es": "Imperio ruso",
+      "en": "Russian Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio ruso fue un Estado soberano que existió entre los años 1721 y 1917.",
+    "en": "The Russian Empire was the final phase of the Russian monarchy. It spanned most of northern Eurasia from its establishment in 1721 until the proclamation of the Russian Republic in 1917."
+   },
+   "photo": "Flag_of_Russia.svg",
+   "videoQuery": [
+    "Russian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio ruso",
+    "en": "History"
+   },
+   "year": 1721,
+   "camera": {
+    "center": [
+     70.1167,
+     58.65
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Abarcó grandes zonas de tres continentes del planeta, el europeo, el asiático y el americano, siendo el sucesor directo del Zarato moscovita. La expresión «Rusia imperial» designa el periodo cronológico de la historia rusa que comprende desde la conquista de los territorios que se encuentran entre el mar Báltico y el océano Pacífico, iniciada por…",
+    "en": "From the 10th to 17th century, the Russian lands were dominated by a noble class known as the boyars, above whom stood the grand prince and later the tsar, an absolute monarch."
+   },
+   "videoQuery": [
+    "Russian Empire History",
+    "Russian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Etimología y génesis",
+    "en": "Territory"
+   },
+   "year": 1721,
+   "camera": {
+    "center": [
+     70.1167,
+     58.65
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El nombre de Rusia probablemente proceda del nombre del pueblo Rus. Sobre el origen de dicho término hay varias teorías, pero ninguna de ellas es aceptada por todos. Las versiones se dividen en históricas, que se basan en autores contemporáneos, lingüísticas y toponímicas.",
+    "en": "By the end of the 19th century the area of the empire reached roughly 22,800,000 square kilometers, or almost one-sixth of the Earth's landmass; its only rival in size at the time was the British Empire."
+   },
+   "videoQuery": [
+    "Russian Empire Territory",
+    "Russian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Government and administration"
+   },
+   "year": 1682,
+   "card": {
+    "es": "1682",
+    "en": "1682"
+   },
+   "camera": {
+    "center": [
+     70.1167,
+     58.65
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Pedro, hijo del segundo matrimonio del zar Alejo I, fue el primero en ser relegado al suelo político. Como varias facciones de la corte lucharon para controlar el trono, Alejo I fue sucedido por el hijo de su primer matrimonio, Teodoro III, un chico enfermizo que murió en 1682.",
+    "en": "The adoption of the Russian Constitution of 1906 marked an important step toward constitutionalism in Russia: while the emperor retained the legal title and status of autocrat, his legislative monopoly was ended as laws now required the approval of the elected parliament."
+   },
+   "videoQuery": [
+    "Russian Empire Government and administration",
+    "Russian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Geografía",
+    "en": "Judicial system"
+   },
+   "year": 1682,
+   "camera": {
+    "center": [
+     70.1167,
+     58.65
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Rusia Imperial, al ser el tercer imperio más grande del mundo contenía muchos territorios y estados. El Imperio ruso en su mayor extensión se extendía a través de la mayor parte del norte del supercontinente eurasiático por lo cual controlaba casi todos los tipos de ecosistemas y una gran variedad de paisajes y climas.",
+    "en": "Moreover, a democratic element was introduced by the adoption of the jury system and the election of judges. This system was disliked by the bureaucracy, due to its putting the administration of justice outside of the executive sphere."
+   },
+   "videoQuery": [
+    "Russian Empire Judicial system",
+    "Russian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Estado",
+    "en": "Local administration"
+   },
+   "year": 1906,
+   "card": {
+    "es": "1906",
+    "en": "1906"
+   },
+   "camera": {
+    "center": [
+     70.1167,
+     58.65
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio Ruso era una monarquía absoluta donde el Zar concentraba el poder ejecutivo y legislativo en su sola mano. Esto se mantuvo hasta 1906, cuando tras la revolución del año anterior, se instauró la Duma Imperial como primera asamblea legislativa del país y se adoptó la primera constitución rusa, la Constitución rusa de 1906.",
+    "en": "the zemstvos in the 34 governorates of Russia;"
+   },
+   "videoQuery": [
+    "Russian Empire Local administration",
+    "Russian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Efecto en los territorios conquistados",
+    "en": "Economy"
+   },
+   "year": 1703,
+   "card": {
+    "es": "1703",
+    "en": "1703"
+   },
+   "camera": {
+    "center": [
+     70.1167,
+     58.65
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Gracias a la conquista de la tierra de Ingria del Imperio sueco, Pedro I se otorgó el título de Emperador y fundó, en 1703, la nueva capital del imperio: San Petersburgo.",
+    "en": "During the reign of Alexander III, many reforms occurred. The Peasants' Land Bank was founded in 1883 to provide loans for Russian peasants, both as individuals and in communes. The Nobles' Land Bank, in 1885, made loans at nominal interest rates to the landed nobility."
+   },
+   "videoQuery": [
+    "Russian Empire Economy",
+    "Russian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "Religion"
+   },
+   "year": 1891,
+   "card": {
+    "es": "1891",
+    "en": "1891"
+   },
+   "camera": {
+    "center": [
+     70.1167,
+     58.65
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1891, el trabajo sobre el ferrocarril transiberiano comenzó, y en 1895 el del ferrocarril transcaspiano. Los historiadores han observado que con el ascenso de Nicolás II de Rusia al trono en 1894, el ritmo de la industrialización rusa se incrementó. Otro factor era la alianza francesa; los bancos franceses invirtieron considerablemente en Rusia.",
+    "en": "The Russian Empire's state religion was Orthodox Christianity. The emperor was not allowed to \"profess any faith other than the Orthodox\" and was deemed \"the Supreme Defender and Guardian of the dogmas of the predominant Faith and is the Keeper of the purity of the Faith and all good order within the Holy Church\"."
+   },
+   "videoQuery": [
+    "Russian Empire Religion",
+    "Russian Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio ruso fue un Estado soberano que existió entre los años 1721 y 1917.",
+   "El nombre de Rusia probablemente proceda del nombre del pueblo Rus.",
+   "El Imperio Ruso era una monarquía absoluta donde el Zar concentraba el poder ejecutivo y legislativo en su sola mano.",
+   "En 1891, el trabajo sobre el ferrocarril transiberiano comenzó, y en 1895 el del ferrocarril transcaspiano."
+  ],
+  "en": [
+   "The Russian Empire was the final phase of the Russian monarchy.",
+   "By the end of the 19th century the area of the empire reached roughly 22,800,000 square kilometers, or almost one-sixth of the Earth's landmass; its only rival in size at the time was the British Empire.",
+   "the zemstvos in the 34 governorates of Russia;",
+   "The Russian Empire's state religion was Orthodox Christianity."
+  ]
+ }
+}

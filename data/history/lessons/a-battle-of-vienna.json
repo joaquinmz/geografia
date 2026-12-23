@@ -1,0 +1,285 @@
+{
+ "id": "a-battle-of-vienna",
+ "title": {
+  "es": "Batalla de Kahlenberg",
+  "en": "Battle of Vienna"
+ },
+ "era": {
+  "year": [
+   500,
+   1683
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Battle of Vienna",
+  "es:Batalla de Kahlenberg"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Batalla de Kahlenberg",
+    "en": "Battle of Vienna"
+   },
+   "year": 1683,
+   "card": {
+    "es": "1683",
+    "en": "1683"
+   },
+   "camera": {
+    "center": [
+     16.335,
+     48.235
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "040"
+   ],
+   "markers": [
+    {
+     "place": "en:Battle of Vienna",
+     "label": {
+      "es": "Batalla de Kahlenberg",
+      "en": "Battle of Vienna"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La batalla de Kahlenberg, o segundo sitio de Viena, tuvo lugar en Viena los días 11 y 12 de septiembre de 1683, tras dos meses de asedio por tropas del Imperio otomano.",
+    "en": "The Battle of Vienna took place at Kahlenberg Mountain near Vienna on 12 September 1683 after the city had been besieged by the Ottoman Empire for two months."
+   },
+   "photo": "Anonym_Entsatz_Wien_1683.jpg",
+   "videoQuery": [
+    "Battle of Vienna"
+   ]
+  },
+  {
+   "title": {
+    "es": "Batalla de Kahlenberg",
+    "en": "Prelude"
+   },
+   "year": 1683,
+   "camera": {
+    "center": [
+     16.335,
+     48.235
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La batalla se libró en la montaña de Kahlenberg en las afueras de Viena, entre las fuerzas combinadas del Sacro Imperio Romano Germánico, la Mancomunidad de Polonia-Lituania contra el Imperio otomano y sus vasallos europeos.",
+    "en": "Capturing the city of Vienna had long been a strategic aspiration of the Ottoman Empire, due to the control the city had over the Danube and the overland trade routes to Germany and the Eastern Mediterranean."
+   },
+   "videoQuery": [
+    "Battle of Vienna Prelude",
+    "Battle of Vienna"
+   ]
+  },
+  {
+   "title": {
+    "es": "Preludio",
+    "en": "Events during the siege"
+   },
+   "year": 1683,
+   "camera": {
+    "center": [
+     16.335,
+     48.235
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La captura de la ciudad de Viena siempre fue una aspiración estratégica del Imperio otomano, debido al control que esta otorgaba sobre las rutas comerciales del Danubio. Durante los años que precedieron al segundo sitio, el Imperio otomano emprendió los preparativos logísticos para el asedio bajo los auspicios de grandes visires de la influyente familia Köprülü.",
+    "en": "The main Ottoman army laid siege to Vienna on 14 July. On the same day, Kara Mustafa sent the traditional demand that the city surrender to the Ottoman Empire. Starhemberg, leader of the remaining 15,000 troops and 8,700 volunteers with 370 cannons, refused to capitulate."
+   },
+   "videoQuery": [
+    "Battle of Vienna Events during the siege",
+    "Battle of Vienna"
+   ]
+  },
+  {
+   "title": {
+    "es": "Preludio",
+    "en": "Ottoman siege casualties (July 17–September 12, 1683)"
+   },
+   "year": 500,
+   "card": {
+    "es": "500",
+    "en": "500"
+   },
+   "camera": {
+    "center": [
+     16.335,
+     48.235
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se construyeron y repararon puentes y caminos que iban hacia el Sacro Imperio Romano Germánico y a los centros logísticos del imperio, además de enviar municiones, cañones y otros suministros desde todos los rincones del Imperio otomano a estos centros logísticos y los Balcanes.",
+    "en": "In this table, only household and retinue troops’ numbers are certain, 78,500 and 44,200 while other troops’ numbers are rounded, 50,000 Tatars, 10,000 Wallachian, 170,000 rear service etc. Based on this, Kahraman Şakul claims that this anonymous table shows counted numbers of household and retinue troops while number of provincial troops and vassal states’ troops are expected numbers."
+   },
+   "videoQuery": [
+    "Battle of Vienna Ottoman siege casualties (July 17–September 12, 1683)",
+    "Battle of Vienna"
+   ]
+  },
+  {
+   "title": {
+    "es": "Batalla",
+    "en": "Staging the battle"
+   },
+   "year": 500,
+   "camera": {
+    "center": [
+     16.335,
+     48.235
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 12 de septiembre, una coalición de reyes y príncipes de naciones cristianas, generales y ministros alemanes, polacos y austriacos junto con voluntarios italianos, acudieron a la defensa de Viena, capital del imperio de Leopoldo I. A diferencia de estos, Luis XIV de Francia había apoyado el ataque turco contra el corazón de Europa.",
+    "en": "In an effort to stop the siege, the relief army of Poles and Imperial forces rushed to prepare a response. Despite the multinational composition of the army and the short space of only six days, an effective leadership structure was established, centered around the king of Poland and his heavy cavalry."
+   },
+   "videoQuery": [
+    "Battle of Vienna Staging the battle",
+    "Battle of Vienna"
+   ]
+  },
+  {
+   "title": {
+    "es": "Batalla",
+    "en": "Battle"
+   },
+   "year": 500,
+   "camera": {
+    "center": [
+     16.335,
+     48.235
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las tropas cristianas eran la mitad de las turcas y no contaban casi con artillería. Por eso, el alto mando turco no consideró a las tropas de socorro, compuestas por polacos y tropas de todo el Imperio, como una amenaza, ni ordenó a sus unidades situarse en formación de batalla, algo que costó la cabeza…",
+    "en": "The battle started before all units were fully deployed. At 4:00 am on 12 September, the Ottoman army attacked, seeking to interfere with the deployment of allied troops. The Germans were the first to counterattack."
+   },
+   "videoQuery": [
+    "Battle of Vienna Battle",
+    "Battle of Vienna"
+   ]
+  },
+  {
+   "title": {
+    "es": "Resultado",
+    "en": "Aftermath"
+   },
+   "year": 1299,
+   "card": {
+    "es": "1299",
+    "en": "1299"
+   },
+   "camera": {
+    "center": [
+     16.335,
+     48.235
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El historiador otomano contemporáneo Silahdar Findiklili Mehmed Agha describió la batalla como una enorme derrota y fracaso para el Imperio Otomano, la más desastrosa desde la fundación del Estado Otomano en 1299. Los otomanos perdieron al menos 20 000 hombres durante el asedio, mientras que el asalto de las fuerzas de Sobieski podría haber supuesto…",
+    "en": "Contemporary Ottoman historian Silahdar Findiklili Mehmed Agha described the battle as an enormous defeat and failure for the Ottoman Empire, the most disastrous since the foundation of Ottoman statehood in 1299."
+   },
+   "videoQuery": [
+    "Battle of Vienna Aftermath",
+    "Battle of Vienna"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El historiador otomano contemporáneo Silahdar Findiklili Mehmed Agha describió la batalla como una enorme derrota y fracaso para el Imperio Otomano, la más desastrosa desde la fundación del Estado Otomano en ____.»",
+     "en": "Which year is missing? “Contemporary Ottoman historian Silahdar Findiklili Mehmed Agha described the battle as an enormous defeat and failure for the Ottoman Empire, the most disastrous since the foundation of Ottoman statehood in ____.”"
+    },
+    "options": [
+     {
+      "es": "1299",
+      "en": "1299"
+     },
+     {
+      "es": "1529",
+      "en": "1529"
+     },
+     {
+      "es": "1658",
+      "en": "1658"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El historiador otomano contemporáneo Silahdar Findiklili Mehmed Agha describió la batalla como una enorme derrota y fracaso para el Imperio Otomano, la más desastrosa desde la fundación del Estado Otomano en 1299.",
+     "en": "Contemporary Ottoman historian Silahdar Findiklili Mehmed Agha described the battle as an enormous defeat and failure for the Ottoman Empire, the most disastrous since the foundation of Ottoman statehood in 1299."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Resultado",
+    "en": "Aftermath"
+   },
+   "year": 1299,
+   "camera": {
+    "center": [
+     16.335,
+     48.235
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las tropas de la Liga Santa y los Vieneses tomaron una gran cantidad de botín del ejército otomano, que Sobieski describe vívidamente en una carta a su esposa: Starhemberg inmediatamente ordenó la reparación de las fortificaciones más seriamente dañadas en Viena para prevenir un posible contraataque otomano.",
+    "en": "The Ottomans lost at least 20,000 men during the siege, while their losses during the battle with Sobieski's forces amounted to around 15,000 dead or 8,000–15,000 dead and 5,000–10,000 captured."
+   },
+   "videoQuery": [
+    "Battle of Vienna Aftermath",
+    "Battle of Vienna"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La batalla de Kahlenberg, o segundo sitio de Viena, tuvo lugar en Viena los días 11 y 12 de septiembre de 1683, tras dos meses de asedio por tropas del Imperio otomano.",
+   "La captura de la ciudad de Viena siempre fue una aspiración estratégica del Imperio otomano, debido al control que esta otorgaba sobre las rutas comerciales del Danubio.",
+   "Las tropas cristianas eran la mitad de las turcas y no contaban casi con artillería. Por eso, el alto mando turco no consideró a las tropas de socorro, compuestas por polacos y tropas de todo el Imperio, como una amenaza, ni ordenó a sus unidades situarse en formación de batalla, algo que costó la cabeza…",
+   "Las tropas de la Liga Santa y los Vieneses tomaron una gran cantidad de botín del ejército otomano, que Sobieski describe vívidamente en una carta a su esposa: Starhemberg inmediatamente ordenó la reparación de las fortificaciones más seriamente dañadas en Viena para prevenir un posible contraataque otomano."
+  ],
+  "en": [
+   "The Battle of Vienna took place at Kahlenberg Mountain near Vienna on 12 September 1683 after the city had been besieged by the Ottoman Empire for two months.",
+   "The main Ottoman army laid siege to Vienna on 14 July.",
+   "The battle started before all units were fully deployed.",
+   "The Ottomans lost at least 20,000 men during the siege, while their losses during the battle with Sobieski's forces amounted to around 15,000 dead or 8,000–15,000 dead and 5,000–10,000 captured."
+  ]
+ }
+}

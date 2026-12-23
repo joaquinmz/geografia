@@ -1,0 +1,287 @@
+{
+ "id": "a-french-wars-of-religion",
+ "title": {
+  "es": "Guerras de religión de Francia",
+  "en": "French Wars of Religion"
+ },
+ "era": {
+  "year": [
+   1540,
+   1598
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:French Wars of Religion",
+  "es:Guerras de religión de Francia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerras de religión de Francia",
+    "en": "French Wars of Religion"
+   },
+   "year": 1562,
+   "card": {
+    "es": "1562",
+    "en": "1562"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "250"
+   ],
+   "text": {
+    "es": "Las guerras de religión de Francia fueron una serie de enfrentamientos civiles que se desarrollaron en el reino de Francia y en el reino de Navarra durante la segunda mitad del siglo XVI.",
+    "en": "The French Wars of Religion were a series of civil wars between French Catholics and Protestants from 1562 to 1598. Between two and four million people died from violence, famine or disease directly caused by the conflict, and it severely damaged the power of the French monarchy."
+   },
+   "photo": "La_masacre_de_San_Bartolomé,_por_François_Dubois.jpg",
+   "videoQuery": [
+    "French Wars of Religion"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerras de religión de Francia",
+    "en": "French Wars of Religion"
+   },
+   "year": 1562,
+   "card": {
+    "es": "1562",
+    "en": "1562"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se distinguen hasta ocho guerras distintas acontecidas entre 1562 y 1598, si bien la violencia fue constante durante todo el periodo. El detonante de las guerras de religión fueron las disputas religiosas entre católicos y protestantes calvinistas, conocidos como hugonotes, exacerbadas por las disputas entre las casas nobiliarias que abanderaron estas facciones religiosas, en especial los Borbón y los Guisa.",
+    "en": "The fighting ended with a compromise in 1598, when Henry of Navarre, who converted to Catholicism in 1593, was proclaimed King Henry IV of France and issued the Edict of Nantes, which granted substantial rights and freedoms to the Huguenots."
+   },
+   "videoQuery": [
+    "French Wars of Religion",
+    "French Wars of Religion"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Se distinguen hasta ocho guerras distintas acontecidas entre 1562 y ____, si bien la violencia fue constante durante todo el periodo.»",
+     "en": "Which year is missing? “The fighting ended with a compromise in ____, when Henry of Navarre, who converted to Catholicism in 1593, was proclaimed King Henry IV of France and issued the Edict of Nantes, which granted substantial rights and freedoms to the Huguenots.”"
+    },
+    "options": [
+     {
+      "es": "1589",
+      "en": "1589"
+     },
+     {
+      "es": "1598",
+      "en": "1598"
+     },
+     {
+      "es": "1593",
+      "en": "1593"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Se distinguen hasta ocho guerras distintas acontecidas entre 1562 y 1598, si bien la violencia fue constante durante todo el periodo.",
+     "en": "The fighting ended with a compromise in 1598, when Henry of Navarre, who converted to Catholicism in 1593, was proclaimed King Henry IV of France and issued the Edict of Nantes, which granted substantial rights and freedoms to the Huguenots."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Causas del conflicto",
+    "en": "Background"
+   },
+   "year": 1562,
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde finales del siglo XIV, y en especial con el Renacimiento, se había ido desarrollando una corriente reformista que cuestionaba los tradicionales principios de la religión católica, así como la autoridad de la Iglesia de Roma, su relación con los poderes seculares y la riqueza, influencia política y privilegios acumulados por el clero.",
+    "en": "Renaissance humanism began during the 14th century in Italy and arrived in France in the early 16th, coinciding with the rise of Protestantism in France. The movement emphasised the importance of ad fontes, or study of original sources, and initially focused on the reconstruction of secular Greek and Latin texts."
+   },
+   "videoQuery": [
+    "French Wars of Religion Background",
+    "French Wars of Religion"
+   ]
+  },
+  {
+   "title": {
+    "es": "Causas del conflicto",
+    "en": "1562–1570"
+   },
+   "year": 1540,
+   "card": {
+    "es": "1540",
+    "en": "1540"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las discordias empiezan entre los años 1540 y 1550 debido a destrucciones iconoclastas cometidas por protestantes de objetos del ritual romano que los católicos consideraban sagrados: reliquias, custodias y estatuas de santos.",
+    "en": "Although the Huguenots had begun mobilising for war before the Vassy massacre, many took the massacre as proof that they could not rely on the Edict of Saint-Germain. In response, a group of nobles led by Condé proclaimed their intention of \"liberating\" the king from \"evil\" councillors and seized Orléans on 2 April 1562."
+   },
+   "videoQuery": [
+    "French Wars of Religion 1562–1570",
+    "French Wars of Religion"
+   ]
+  },
+  {
+   "title": {
+    "es": "Los orígenes del conflicto",
+    "en": "St. Bartholomew's Day massacre and \"fourth\" war (1572–1573)"
+   },
+   "year": 1540,
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los primeros problemas religiosos aparecieron bajo el reinado de Francisco I. Motivos puramente religiosos aparte, el rey de Francia creía que la doctrina protestante era nefasta para su autoridad. Se opuso categóricamente a estos cuando se producen las primeras agresiones iconoclastas a imágenes y reliquias religiosas.",
+    "en": "With the kingdom once more at peace, the crown began seeking a policy of reconciliation to bring the fractured polity back together. One key part of this was to be a marriage between Navarre, the son of Jeanne d'Albret and Antoine of Navarre, and Margaret of Valois, the king's sister."
+   },
+   "videoQuery": [
+    "French Wars of Religion St. Bartholomew's Day massacre and \"fourth\" war (1572–1573)",
+    "French Wars of Religion"
+   ]
+  },
+  {
+   "title": {
+    "es": "Los orígenes del conflicto",
+    "en": "1574–1580"
+   },
+   "year": 1545,
+   "card": {
+    "es": "1545",
+    "en": "1545"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A partir del Asunto de los Pasquines, que consistió en que los hugonotes pusieron carteles propagandísticos por todo el país, llegando incluso al dormitorio del rey, en la noche del 17 al 18 de octubre de 1534 comenzó la persecución de los protestantes, publicándose los primeros edictos condenatorios y produciéndose en 1545 la masacre de Mérindol.",
+    "en": "In the absence of the duke of Anjou, disputes between Charles and his youngest brother, the duke of Alençon, led to many Huguenots congregating around Alençon for patronage and support."
+   },
+   "videoQuery": [
+    "French Wars of Religion 1574–1580",
+    "French Wars of Religion"
+   ]
+  },
+  {
+   "title": {
+    "es": "El conflicto",
+    "en": "War of the Three Henrys (1585–1589)"
+   },
+   "year": 1584,
+   "card": {
+    "es": "1584",
+    "en": "1584"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En la primera fase de las guerras, el protestantismo fue ganando fuerza entre la nobleza y en las ciudades.",
+    "en": "The fragile compromise came to an end in 1584, when the Duke of Anjou, the King's youngest brother and heir presumptive, died."
+   },
+   "videoQuery": [
+    "French Wars of Religion War of the Three Henrys (1585–1589)",
+    "French Wars of Religion"
+   ]
+  },
+  {
+   "title": {
+    "es": "El conflicto",
+    "en": "Henry IV's \"conquest of the kingdom\" (1589–1593)"
+   },
+   "year": 1589,
+   "card": {
+    "es": "1589",
+    "en": "1589"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El creciente número de adeptos desencadenó en los protestantes un impulso entusiasta que les llevó a creer en la posibilidad de convertir a todo el país. Tras varios enfrentamientos, la Matanza de San Bartolomé en 1572 cortó drásticamente el desarrollo del movimiento y puso fin definitivamente a las ilusiones de los protestantes.",
+    "en": "The state of affairs in 1589 was that Henry of Navarre, now styling himself Henry IV of France, held the south and west, and the Catholic League the north and east."
+   },
+   "videoQuery": [
+    "French Wars of Religion Henry IV's \"conquest of the kingdom\" (1589–1593)",
+    "French Wars of Religion"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Las guerras de religión de Francia fueron una serie de enfrentamientos civiles que se desarrollaron en el reino de Francia y en el reino de Navarra durante la segunda mitad del siglo XVI.",
+   "Desde finales del siglo XIV, y en especial con el Renacimiento, se había ido desarrollando una corriente reformista que cuestionaba los tradicionales principios de la religión católica, así como la autoridad de la Iglesia de Roma, su relación con los poderes seculares y la riqueza, influencia política y privilegios acumulados por el clero.",
+   "A partir del Asunto de los Pasquines, que consistió en que los hugonotes pusieron carteles propagandísticos por todo el país, llegando incluso al dormitorio del rey, en la noche del 17 al 18 de octubre de 1534 comenzó la persecución de los protestantes, publicándose los primeros edictos condenatorios y produciéndose en 1545 la masacre de Mérindol.",
+   "El creciente número de adeptos desencadenó en los protestantes un impulso entusiasta que les llevó a creer en la posibilidad de convertir a todo el país. Tras varios enfrentamientos, la Matanza de San Bartolomé en 1572 cortó drásticamente el desarrollo del movimiento y puso fin definitivamente a las ilusiones de los protestantes."
+  ],
+  "en": [
+   "The French Wars of Religion were a series of civil wars between French Catholics and Protestants from 1562 to 1598.",
+   "Renaissance humanism began during the 14th century in Italy and arrived in France in the early 16th, coinciding with the rise of Protestantism in France.",
+   "In the absence of the duke of Anjou, disputes between Charles and his youngest brother, the duke of Alençon, led to many Huguenots congregating around Alençon for patronage and support.",
+   "The state of affairs in 1589 was that Henry of Navarre, now styling himself Henry IV of France, held the south and west, and the Catholic League the north and east."
+  ]
+ }
+}

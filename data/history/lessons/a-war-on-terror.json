@@ -1,0 +1,288 @@
+{
+ "id": "a-war-on-terror",
+ "title": {
+  "es": "Guerra contra el terrorismo",
+  "en": "War on terror"
+ },
+ "era": {
+  "year": [
+   1992,
+   2012
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:War on terror",
+  "es:Guerra contra el terrorismo"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra contra el terrorismo",
+    "en": "War on terror"
+   },
+   "year": 2001,
+   "card": {
+    "es": "2001",
+    "en": "2001"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra contra el terrorismo o guerra al terror es una campaña militar y de inteligencia iniciada por los Estados Unidos, apoyada por varios miembros de la OTAN y otros aliados, con el fin declarado de acabar con el terrorismo internacional, eliminando sistemáticamente a los denominados grupos terroristas, considerados así por la Organización de las…",
+    "en": "The war on terror, officially the Global War on Terrorism, is a global military campaign initiated by the United States in response to the September 11 attacks in 2001. A global conflict spanning multiple wars, some researchers and political scientists have argued that it replaced the Cold War."
+   },
+   "photo": "Snow_won't_stop_operations_121228-F-LR266-849.jpg",
+   "videoQuery": [
+    "War on terror"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra contra el terrorismo",
+    "en": "American objectives"
+   },
+   "year": 2001,
+   "card": {
+    "es": "2001",
+    "en": "2001"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Esta ofensiva internacional fue lanzada bajo la administración de George W. Bush tras los ataques terroristas del 11 de septiembre del 2001 en Nueva York y Washington D. C., realizados por Al Qaeda, convirtiéndose en parte central de la política exterior e interna de esa administración en torno a los países integrados en el llamado eje del mal.",
+    "en": "The Authorization for Use of Military Force Against Terrorists or \"AUMF\" was made law on 14 September 2001, to authorize the use of United States Armed Forces against those responsible for the 11 September attacks."
+   },
+   "videoQuery": [
+    "War on terror American objectives",
+    "War on terror"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Esta ofensiva internacional fue lanzada bajo la administración de George W. Bush tras los ataques terroristas del 11 de septiembre del ____ en Nueva York y Washington D. C., realizados por Al Qaeda, convirtiéndose en parte central de la política exterior e interna de esa administración en torno a los países integrados en el llamado eje del mal.»",
+     "en": "Which year is missing? “The Authorization for Use of Military Force Against Terrorists or \"AUMF\" was made law on 14 September ____, to authorize the use of United States Armed Forces against those responsible for the 11 September attacks.”"
+    },
+    "options": [
+     {
+      "es": "2001",
+      "en": "2001"
+     },
+     {
+      "es": "2000",
+      "en": "2000"
+     },
+     {
+      "es": "2002",
+      "en": "2002"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Esta ofensiva internacional fue lanzada bajo la administración de George W. Bush tras los ataques terroristas del 11 de septiembre del 2001 en Nueva York y Washington D. C., realizados por Al Qaeda, convirtiéndose en parte central de la política exterior e interna de esa administración en torno a los países integrados en el llamado eje del mal.",
+     "en": "The Authorization for Use of Military Force Against Terrorists or \"AUMF\" was made law on 14 September 2001, to authorize the use of United States Armed Forces against those responsible for the 11 September attacks."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Guerra de Afganistán",
+    "en": "Background"
+   },
+   "year": 1992,
+   "card": {
+    "es": "1992",
+    "en": "1992"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los talibanes, grupo fundamentalista islamista, nacieron y llegaron al poder tras la guerra civil entre facciones muyahidines de Afganistán, acaecida entre 1992 y 1996, llegando a controlar la práctica totalidad del territorio afgano en el momento de su máxima expansión, poco tiempo antes de su derrocamiento.",
+    "en": "In May 1996, the group World Islamic Front for Jihad Against Jews and Crusaders, sponsored by Osama bin Laden, started forming a large base of operations in Afghanistan, where the Islamist extremist regime of the Taliban had seized power earlier in the year."
+   },
+   "videoQuery": [
+    "War on terror Background",
+    "War on terror"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra de Irak",
+    "en": "Military operations by country"
+   },
+   "year": 2002,
+   "card": {
+    "es": "2002",
+    "en": "2002"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de la invasión a Afganistán, y dentro de la estrategia marcada por Estados Unidos, Irak comenzó a situarse como un objetivo geoestratégico, por su orientación política desfavorable para occidente y su ubicación geográfica en pleno corazón de Oriente Medio y con grandes fronteras con la República Islámica de Irán y Arabia Saudita.",
+    "en": "During his 2002 State of the Union Address, George W. Bush accused North Korea, Iran, and Iraq of propping up state-sponsored terrorism and pursuing Weapons of Mass Destruction. These countries were portrayed as a global threat and categorised under the terminology referred to as \"Axis of evil\"."
+   },
+   "videoQuery": [
+    "War on terror Military operations by country",
+    "War on terror"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra contra Estado Islámico",
+    "en": "Operation Enduring Freedom"
+   },
+   "year": 2002,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Irak sufría una guerra contra un surgido y autodenominado Estado Islámico liderado por el califa Abu Bakr al-Baghdadi, quien ocupó vastos territorios de Irak y llegó hasta ocupar parte de Siria quien además luego de ocupar tales territorios declaró un Estado Islámico con capital en Raqqa dentro de Siria.",
+    "en": "Operation Enduring Freedom is the official name used by the Bush administration for the War in Afghanistan, together with three smaller military actions, under the umbrella of the global war on terror."
+   },
+   "videoQuery": [
+    "War on terror Operation Enduring Freedom",
+    "War on terror"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra en Somalia",
+    "en": "Operation Enduring Freedom"
+   },
+   "year": 2005,
+   "card": {
+    "es": "2005",
+    "en": "2005"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras los acuerdos para formar un parlamento somalí impulsados por la comunidad internacional, el Gobierno provisional Somalí que en un principio se estableció en Kenia, comenzó su traslado a Somalia en los primeros meses de 2005 con el apoyo de fuerzas etíopes.",
+    "en": "These global operations are intended to seek out and destroy any al-Qaeda fighters or affiliates. Originally, the campaign was named \"Eternal Justice\" but due to widespread controversy and condemnation in the Muslim world, the phrasing was changed to \"Enduring Freedom\"."
+   },
+   "videoQuery": [
+    "War on terror Operation Enduring Freedom",
+    "War on terror"
+   ]
+  },
+  {
+   "title": {
+    "es": "Operaciones militares en Yemen",
+    "en": "Current phase: Islamic State, Iran, and focus on narcoterrorism (2021–present)"
+   },
+   "year": 2002,
+   "card": {
+    "es": "2002",
+    "en": "2002"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las operaciones militares estadounidenses en Yemen comenzaron en el año 2002, dos años después del atentado contra el destructor estadounidense USS Cole el 12 de octubre de 2000, que permanencia anclado en las costas de Yemen en una parada rutinaria de repostaje, cuando una pequeña lancha se acercó a la zona de babor del destructor…",
+    "en": "During the 2020s, the war on terror has decreased in volume and intensity following the closure of the wars in Iraq and Afghanistan. This shift represents a transition from large-scale military interventions — with hundreds of thousands of troops, ground invasions, and prolonged occupations — to a more surgical, hybrid, and sustainable approach centered on intelligence, selective strikes, and regional alliances."
+   },
+   "videoQuery": [
+    "War on terror Current phase: Islamic State, Iran, and focus on narcoterrorism (2021–present)",
+    "War on terror"
+   ]
+  },
+  {
+   "title": {
+    "es": "Intervenciones francesas en África (Operaciones Serval, Barkhane y Sangaris)",
+    "en": "Other military operations"
+   },
+   "year": 2012,
+   "card": {
+    "es": "2012",
+    "en": "2012"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 2012 el gobierno maliense se vio amenazado por el Movimiento Nacional para la Liberación del Azawad, una organización independentista mayoritariamente tuareg, se alzó en rebelión contra el gobierno central con el apoyo de grupos islamistas como Ansar Dine, y el Estado de Malí fue perdiendo paulatinamente el control de la zona.",
+    "en": "The Obama administration began to re-engage in Iraq with a series of airstrikes aimed at ISIL starting on 10 August 2014."
+   },
+   "videoQuery": [
+    "War on terror Other military operations",
+    "War on terror"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra contra el terrorismo o guerra al terror es una campaña militar y de inteligencia iniciada por los Estados Unidos, apoyada por varios miembros de la OTAN y otros aliados, con el fin declarado de acabar con el terrorismo internacional, eliminando sistemáticamente a los denominados grupos terroristas, considerados así por la Organización de las…",
+   "Los talibanes, grupo fundamentalista islamista, nacieron y llegaron al poder tras la guerra civil entre facciones muyahidines de Afganistán, acaecida entre 1992 y 1996, llegando a controlar la práctica totalidad del territorio afgano en el momento de su máxima expansión, poco tiempo antes de su derrocamiento.",
+   "Tras los acuerdos para formar un parlamento somalí impulsados por la comunidad internacional, el Gobierno provisional Somalí que en un principio se estableció en Kenia, comenzó su traslado a Somalia en los primeros meses de 2005 con el apoyo de fuerzas etíopes.",
+   "En 2012 el gobierno maliense se vio amenazado por el Movimiento Nacional para la Liberación del Azawad, una organización independentista mayoritariamente tuareg, se alzó en rebelión contra el gobierno central con el apoyo de grupos islamistas como Ansar Dine, y el Estado de Malí fue perdiendo paulatinamente el control de la zona."
+  ],
+  "en": [
+   "The war on terror, officially the Global War on Terrorism, is a global military campaign initiated by the United States in response to the September 11 attacks in 2001.",
+   "In May 1996, the group World Islamic Front for Jihad Against Jews and Crusaders, sponsored by Osama bin Laden, started forming a large base of operations in Afghanistan, where the Islamist extremist regime of the Taliban had seized power earlier in the year.",
+   "These global operations are intended to seek out and destroy any al-Qaeda fighters or affiliates.",
+   "The Obama administration began to re-engage in Iraq with a series of airstrikes aimed at ISIL starting on 10 August 2014."
+  ]
+ }
+}

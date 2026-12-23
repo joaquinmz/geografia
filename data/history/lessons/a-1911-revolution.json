@@ -1,0 +1,284 @@
+{
+ "id": "a-1911-revolution",
+ "title": {
+  "es": "Revolución de Xinhai",
+  "en": "1911 Revolution"
+ },
+ "era": {
+  "year": [
+   1842,
+   1912
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:1911 Revolution",
+  "es:Revolución de Xinhai"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución de Xinhai",
+    "en": "1911 Revolution"
+   },
+   "year": 1911,
+   "card": {
+    "es": "1911",
+    "en": "1911"
+   },
+   "camera": {
+    "center": [
+     105,
+     35
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución de Xinhai o Revolución de Hsinhai, también conocida como Revolución china de 1911 o la guerra de restauración china contra los manchúes, fue una revolución que derrocó a la última dinastía imperial de China y estableció la República de China.",
+    "en": "The 1911 Revolution, also known as the Xinhai Revolution or Hsinhai Revolution, or the First Revolution, culminated in the end of China's last imperial dynasty, the Qing dynasty, and led to the establishment of the Republic of China."
+   },
+   "photo": "Opstanden,_revolutie,_SFA022823302.jpg",
+   "videoQuery": [
+    "1911 Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución de Xinhai",
+    "en": "Society and class"
+   },
+   "year": 1911,
+   "card": {
+    "es": "1911",
+    "en": "1911"
+   },
+   "camera": {
+    "center": [
+     105,
+     35
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La revolución se llamó Xinhai porque ocurrió en 1911, el año de la rama madre de Xinhai en el ciclo sexagesimal del calendario chino. La revolución consistió en muchas revueltas y alzamientos por parte del resentimiento del pueblo Han para derrocar al dinastía manchú que provocó a la mayor decadencia cultural de la civilización china.",
+    "en": "Many groups supported the 1911 Revolution, including students and intellectuals returning from abroad, participants of revolutionary organizations, overseas Chinese, soldiers of the new army, local gentry, and farmers. Assistance from the overseas Chinese was important in the 1911 Revolution."
+   },
+   "videoQuery": [
+    "1911 Revolution Society and class",
+    "1911 Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La revolución se llamó Xinhai porque ocurrió en ____, el año de la rama madre de Xinhai en el ciclo sexagesimal del calendario chino.»",
+     "en": "Which year is missing? “Many groups supported the ____ Revolution, including students and intellectuals returning from abroad, participants of revolutionary organizations, overseas Chinese, soldiers of the new army, local gentry, and farmers.”"
+    },
+    "options": [
+     {
+      "es": "1911",
+      "en": "1911"
+     },
+     {
+      "es": "1912",
+      "en": "1912"
+     },
+     {
+      "es": "1906",
+      "en": "1906"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La revolución se llamó Xinhai porque ocurrió en 1911, el año de la rama madre de Xinhai en el ciclo sexagesimal del calendario chino.",
+     "en": "Many groups supported the 1911 Revolution, including students and intellectuals returning from abroad, participants of revolutionary organizations, overseas Chinese, soldiers of the new army, local gentry, and farmers."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Contexto histórico",
+    "en": "Revolutionary movements and debates"
+   },
+   "year": 1842,
+   "card": {
+    "es": "1842",
+    "en": "1842"
+   },
+   "camera": {
+    "center": [
+     105,
+     35
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de sufrir su primera derrota ante Occidente en la primera guerra del Opio en 1842, la corte imperial Qing luchó por contener las intrusiones extranjeras en China. Los esfuerzos para ajustar y reformar los métodos tradicionales de gobierno se vieron limitados por una cultura de corte profundamente conservadora que no quiso otorgar demasiada autoridad para reformar.",
+    "en": "Many revolutionaries and groups wanted to overthrow the Qing government to re-establish the Han-led government. The earliest revolutionary organizations were founded outside of China, such as Yeung Ku-wan's Furen Literary Society, which was created in British Hong Kong in 1890."
+   },
+   "videoQuery": [
+    "1911 Revolution Revolutionary movements and debates",
+    "1911 Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto histórico",
+    "en": "Background"
+   },
+   "year": 1860,
+   "card": {
+    "es": "1860",
+    "en": "1860"
+   },
+   "camera": {
+    "center": [
+     105,
+     35
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de la derrota en la segunda guerra del Opio en 1860, los Qing intentaron modernizarse adoptando ciertas tecnologías occidentales a través del Movimiento de autofortalecimiento de 1861. En las guerras de Taiping, Nian, los musulmanes de Yunnan y del noroeste, las tropas imperiales tradicionales demostraron ser incompetentes y la corte llegó a confiar en…",
+    "en": "Throughout the Qing dynasty's 268 years of rule, anti-Manchu sentiment never entirely disappeared. Early Qing Han Chinese thinkers such as Gu Yanwu and Wang Fuzhi repeatedly advocated the idea of overthrowing the Qing and restoring the Ming."
+   },
+   "videoQuery": [
+    "1911 Revolution Background",
+    "1911 Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Organización",
+    "en": "Prelude"
+   },
+   "year": 1890,
+   "card": {
+    "es": "1890",
+    "en": "1890"
+   },
+   "camera": {
+    "center": [
+     105,
+     35
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Hubo muchos revolucionarios y grupos que querían derrocar al gobierno Qing para restablecer el gobierno dirigido por los Han. Las primeras organizaciones revolucionarias se fundaron fuera de China, como la Sociedad Literaria Furen de Yeung Ku-wan, creada en Hong Kong en 1890.",
+    "en": "In the spring of 1895, the Revive China Society, based in Hong Kong, planned the First Guangzhou Uprising. Lu Haodong was tasked with designing the revolutionaries' Blue Sky with a White Sun flag."
+   },
+   "videoQuery": [
+    "1911 Revolution Prelude",
+    "1911 Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Estratos y grupos",
+    "en": "Nationwide uprisings after Wuchang"
+   },
+   "year": 1911,
+   "card": {
+    "es": "1911",
+    "en": "1911"
+   },
+   "camera": {
+    "center": [
+     105,
+     35
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución de 1911 fue apoyada por muchos grupos, incluidos estudiantes e intelectuales que regresaron del extranjero, así como participantes de las organizaciones revolucionarias, los chinos de ultramar, los soldados del Nuevo Ejército, la nobleza local, los agricultores y otros.",
+    "en": "Regardless of the reason for the uprising, the outcome was that all of the provinces renounced the Qing dynasty and joined the republicans. On 22 October 1911, the Hunan Tongmenghui were led by Jiao Dafeng and Chen Zuoxin."
+   },
+   "videoQuery": [
+    "1911 Revolution Nationwide uprisings after Wuchang",
+    "1911 Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo",
+    "en": "Prelude"
+   },
+   "year": 1911,
+   "camera": {
+    "center": [
+     105,
+     35
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El foco central de los levantamientos se relacionó principalmente con Tongmenghui y Sun Yat-sen, incluidos los subgrupos. Algunos levantamientos involucraron grupos que nunca se fusionaron con los Tongmenghui. Sun Yat-sen pudo haber participado en 8-10 levantamientos; Todos los levantamientos fracasaron antes del levantamiento de Wuchang.",
+    "en": "Most of the central foci of the uprisings were connected with the Tongmenghui and Sun Yat-sen, including subgroups. Some uprisings involved groups that never merged with the Tongmenghui. Sun Yat-sen may have participated in 8–10 uprisings; all uprisings failed before the Wuchang Uprising."
+   },
+   "videoQuery": [
+    "1911 Revolution Prelude",
+    "1911 Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Levantamientos provinciales",
+    "en": "Nationwide uprisings after Wuchang"
+   },
+   "year": 1911,
+   "camera": {
+    "center": [
+     105,
+     35
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después del éxito del levantamiento de Wuchang, se produjeron muchas otras protestas en todo el país por varias razones. Algunos de los levantamientos declararon la restauración del dominio chino han.",
+    "en": "After the success of the Wuchang Uprising, many other protests occurred throughout the country for various reasons. Some uprisings declared restoration of Han Chinese rule. Other uprisings were a step toward independence, and some were protests or rebellions against the local authorities."
+   },
+   "videoQuery": [
+    "1911 Revolution Nationwide uprisings after Wuchang",
+    "1911 Revolution"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Revolución de Xinhai o Revolución de Hsinhai, también conocida como Revolución china de 1911 o la guerra de restauración china contra los manchúes, fue una revolución que derrocó a la última dinastía imperial de China y estableció la República de China.",
+   "Después de sufrir su primera derrota ante Occidente en la primera guerra del Opio en 1842, la corte imperial Qing luchó por contener las intrusiones extranjeras en China.",
+   "La Revolución de 1911 fue apoyada por muchos grupos, incluidos estudiantes e intelectuales que regresaron del extranjero, así como participantes de las organizaciones revolucionarias, los chinos de ultramar, los soldados del Nuevo Ejército, la nobleza local, los agricultores y otros.",
+   "Después del éxito del levantamiento de Wuchang, se produjeron muchas otras protestas en todo el país por varias razones."
+  ],
+  "en": [
+   "The 1911 Revolution, also known as the Xinhai Revolution or Hsinhai Revolution, or the First Revolution, culminated in the end of China's last imperial dynasty, the Qing dynasty, and led to the establishment of the Republic of China.",
+   "Many revolutionaries and groups wanted to overthrow the Qing government to re-establish the Han-led government.",
+   "Regardless of the reason for the uprising, the outcome was that all of the provinces renounced the Qing dynasty and joined the republicans.",
+   "After the success of the Wuchang Uprising, many other protests occurred throughout the country for various reasons."
+  ]
+ }
+}

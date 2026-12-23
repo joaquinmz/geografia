@@ -1,0 +1,206 @@
+{
+ "id": "a-1976-tangshan-earthquake",
+ "title": {
+  "es": "Terremoto de Tangshan",
+  "en": "1976 Tangshan earthquake"
+ },
+ "era": {
+  "year": [
+   654,
+   1976
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:1976 Tangshan earthquake",
+  "es:Terremoto de Tangshan"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Terremoto de Tangshan",
+    "en": "1976 Tangshan earthquake"
+   },
+   "year": 1976,
+   "card": {
+    "es": "1976",
+    "en": "1976"
+   },
+   "camera": {
+    "center": [
+     118.401,
+     39.664
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "156"
+   ],
+   "markers": [
+    {
+     "place": "es:Terremoto de Tangshan",
+     "label": {
+      "es": "Terremoto de Tangshan",
+      "en": "1976 Tangshan earthquake"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El terremoto de Tangshan de 1976 tuvo lugar en la ciudad de Tangshan, China, el 28 de julio de 1976 y tuvo una magnitud de 7,6 grados en la escala de Richter.",
+    "en": "The 1976 Tangshan earthquake occurred at 19:42:55 UTC on 27 July. The maximum intensity of the Mw 7.6 earthquake around Tangshan, Hebei, China, was XI on the Mercalli scale. In minutes, 85 percent of the buildings in Tangshan collapsed or were rendered unusable, all services failed, and most of the highway and railway bridges collapsed or were seriously damaged."
+   },
+   "photo": "Tangshan_earthquake.jpg",
+   "videoQuery": [
+    "1976 Tangshan earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "Terremoto de Tangshan",
+    "en": "Tectonic setting"
+   },
+   "year": 1976,
+   "camera": {
+    "center": [
+     118.401,
+     39.664
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Fue el segundo más grave terremoto que tuvo el mundo moderno en relación de vidas perdidas, matando 242 419 personas, pero algunas fuentes no oficiales indican que la cifra podría ser hasta tres veces mayor.",
+    "en": "This plain – the northeastern corner of the great North China Plain – is where sediments eroded from the Yanshan mountains to the north have filled in the ancient Sea of Bohai, with Tangshan near where the shore was about 4,000 years ago."
+   },
+   "videoQuery": [
+    "1976 Tangshan earthquake Tectonic setting",
+    "1976 Tangshan earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "Los terremotos",
+    "en": "Earthquakes"
+   },
+   "year": 1976,
+   "camera": {
+    "center": [
+     118.401,
+     39.664
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El terremoto de Tangshan estuvo compuesto por dos sacudidas principales. La primera se produjo a las 3:42:56 de la mañana, aproximadamente a 12 km por debajo de la parte sur de Tangshan. La magnitud se estimó inicialmente en unos 8.1, posteriormente recalculada a 7,6 en la escala estándar Escala de mag. de momento.",
+    "en": "However, that scale measures only the total energy released by an earthquake, and earthquakes vary in how much of that energy is converted to seismic shaking. The Tangshan quake, being relatively shallow, converted much of its energy to surface shaking, and on the Ms scale it also measured 7.6, and 7.8 on the Chinese surface magnitude scale."
+   },
+   "videoQuery": [
+    "1976 Tangshan earthquake Earthquakes",
+    "1976 Tangshan earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "Los terremotos",
+    "en": "Death toll"
+   },
+   "year": 654,
+   "card": {
+    "es": "654",
+    "en": "654"
+   },
+   "camera": {
+    "center": [
+     118.401,
+     39.664
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Sin embargo, esa escala sólo mide la energía total liberada por un terremoto, y los terremotos varían en la cantidad de esa energía que se convierte en sacudidas sísmicas.",
+    "en": "While the officially published death toll was 242,469, historians determined at least 300,000 died after cross-checking the government files. Discrepancies identified by historians include: first, an internal Tangshan government report dated 22 September 1976 found 263,299 deaths nationally, including 191,300 in Tangshan City and 69,654 in Tangshan Prefecture."
+   },
+   "videoQuery": [
+    "1976 Tangshan earthquake Death toll",
+    "1976 Tangshan earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "Daños",
+    "en": "Political aspects"
+   },
+   "year": 654,
+   "camera": {
+    "center": [
+     118.401,
+     39.664
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los daños causados por un terremoto dependen principalmente de dos factores.",
+    "en": "This was touted as demonstrating the validity of the Chinese methods of earthquake prediction inspired by Marxism-Leninism-Mao Tze-tung thought and \"the superiority of socialist system\". Many residents initially mistook the earthquake for a Soviet nuclear attack."
+   },
+   "videoQuery": [
+    "1976 Tangshan earthquake Political aspects",
+    "1976 Tangshan earthquake"
+   ]
+  },
+  {
+   "title": {
+    "es": "Daños",
+    "en": "Question of prediction"
+   },
+   "year": 654,
+   "camera": {
+    "center": [
+     118.401,
+     39.664
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En primer lugar, la intensidad de la sacudida, que depende principalmente de la magnitud de la ruptura del terremoto, de la distancia al epicentro y de la naturaleza del suelo y la topografía locales, siendo más probable que los suelos blandos amplifiquen la intensidad y la duración de la sacudida. En segundo lugar, el diseño…",
+    "en": "The surprisingly light death toll – initial reports were of \"very few people killed\", but later determined to be a modest 2,041 — for this magnitude Ms 7.5 quake, attributed to the precautionary measures taken following a definite short-term prediction, was proclaimed as a demonstration of the superiority of China's socialist system, and incidentally a validation of the Chinese methodologies."
+   },
+   "videoQuery": [
+    "1976 Tangshan earthquake Question of prediction",
+    "1976 Tangshan earthquake"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El terremoto de Tangshan de 1976 tuvo lugar en la ciudad de Tangshan, China, el 28 de julio de 1976 y tuvo una magnitud de 7,6 grados en la escala de Richter.",
+   "El terremoto de Tangshan estuvo compuesto por dos sacudidas principales.",
+   "Los daños causados por un terremoto dependen principalmente de dos factores.",
+   "En primer lugar, la intensidad de la sacudida, que depende principalmente de la magnitud de la ruptura del terremoto, de la distancia al epicentro y de la naturaleza del suelo y la topografía locales, siendo más probable que los suelos blandos amplifiquen la intensidad y la duración de la sacudida."
+  ],
+  "en": [
+   "The 1976 Tangshan earthquake occurred at 19:42:55 UTC on 27 July.",
+   "However, that scale measures only the total energy released by an earthquake, and earthquakes vary in how much of that energy is converted to seismic shaking.",
+   "This was touted as demonstrating the validity of the Chinese methods of earthquake prediction inspired by Marxism-Leninism-Mao Tze-tung thought and \"the superiority of socialist system\".",
+   "The surprisingly light death toll – initial reports were of \"very few people killed\", but later determined to be a modest 2,041 — for this magnitude Ms 7.5 quake, attributed to the precautionary measures taken following a definite short-term prediction, was proclaimed as a demonstration of the superiority of China's socialist system, and incidentally a validation of the Chinese methodologies."
+  ]
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "id": "a-atlantic-slave-trade",
+ "title": {
+  "es": "Comercio atlántico de esclavos",
+  "en": "Atlantic slave trade"
+ },
+ "era": {
+  "year": [
+   1440,
+   1867
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Atlantic slave trade",
+  "es:Comercio atlántico de esclavos"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Comercio atlántico de esclavos",
+    "en": "Atlantic slave trade"
+   },
+   "year": 1526,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El comercio atlántico de esclavos o trata transatlántica de esclavos consistió en el transporte de personas africanas esclavizadas hacia América y Europa por parte de traficantes de esclavo. Los barcos negreros europeos utilizaban habitualmente la ruta del comercio triangular y su travesía conocida como el paso medio.",
+    "en": "The Atlantic slave trade, also referred to as transatlantic slave trade, involved the transportation by slave traders of enslaved African people to the Americas. This trade was operated by slave ships from both Europe and the New World."
+   },
+   "photo": "Slave_Auction_Ad.jpg",
+   "videoQuery": [
+    "Atlantic slave trade"
+   ]
+  },
+  {
+   "title": {
+    "es": "Nombre del comercio en la academia",
+    "en": "Background"
+   },
+   "year": 1526,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El comercio de esclavos es denominado «Maafa» por académicos modernos africanos y afroestadounidenses, término que significa «holocausto» o «gran desastre» en suajili.",
+    "en": "Slavery was prevalent in many parts of Africa for many centuries before the Atlantic slave trade."
+   },
+   "videoQuery": [
+    "Atlantic slave trade Background",
+    "Atlantic slave trade"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes del comercio atlántico de esclavos",
+    "en": "Background"
+   },
+   "year": 1526,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La trata atlántica de esclavos se desarrolló después de que se establecieran contactos comerciales entre el «Viejo Mundo» y el «Nuevo Mundo». Durante siglos, las corrientes de marea habían dificultado y hecho arriesgada la navegación oceánica para los barcos disponibles en la época.",
+    "en": "Claire C Robertson writes that while chattel systems aimed to sustain a permanent underclass available for cheap labor, African slavery \"historically did not conform to a typical chattel slavery model but was highly varied, especially for women.\" Historians of African slavery have now generally absorbed the Miers and Kopytoff concept of slavery as a continuum…"
+   },
+   "videoQuery": [
+    "Atlantic slave trade Background",
+    "Atlantic slave trade"
+   ]
+  },
+  {
+   "title": {
+    "es": "Siglos xvi, xvii y xviii",
+    "en": "16th, 17th, and 18th centuries"
+   },
+   "year": 1526,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El primer sistema atlántico implicó el comercio de criollos atlánticos esclavizados hacia las colonias americanas de los imperios portugués y español. Los criollos atlánticos eran africanos que se adaptaron a diversas lenguas, culturas y economías durante el período de la trata atlántica.",
+    "en": "During the first Atlantic slave trade system, most of the slavers were Portuguese, giving Portugal a near-monopoly. The Treaty of Tordesillas did not allow Spanish ships in African ports. Spain relied on Portuguese ships and sailors to bring slaves across the Atlantic."
+   },
+   "videoQuery": [
+    "Atlantic slave trade 16th, 17th, and 18th centuries",
+    "Atlantic slave trade"
+   ]
+  },
+  {
+   "title": {
+    "es": "Costo humano del comercio atlántico de esclavos",
+    "en": "16th, 17th, and 18th centuries"
+   },
+   "year": 1526,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La trata transatlántica de esclavos provocó una pérdida de vidas enorme y aún no del todo cuantificada para los cautivos africanos, tanto en América como fuera de ella.",
+    "en": "The first enslaved Africans arrived in continental North America in the 16th century, often with European explorers. They continued to arrive in limited numbers, not only from Africa but also from Europe, the Caribbean islands, and other Atlantic coastal regions."
+   },
+   "videoQuery": [
+    "Atlantic slave trade 16th, 17th, and 18th centuries",
+    "Atlantic slave trade"
+   ]
+  },
+  {
+   "title": {
+    "es": "Naturaleza distintiva de la esclavitud colonial americana",
+    "en": "Economics of the trade"
+   },
+   "year": 1660,
+   "card": {
+    "es": "1660",
+    "en": "1660"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Aunque la esclavitud ha existido en prácticamente todas las civilizaciones, el historiador Moses Finley sostuvo que solo cinco sociedades en toda la historia merecen el calificativo de auténticas «sociedades esclavistas» — aquellas en las que los esclavos superaban el 20 % de la población, sostenían la economía y la institución vertebraba el orden social —…",
+    "en": "According to the economic historian Barbara L. Solow, the value of British sugar imports by 1660 was greater than that of all other colonial products combined, and by 1774 sugar accounted for 20 per cent of total value of imports, far exceeding any other commodity."
+   },
+   "videoQuery": [
+    "Atlantic slave trade Economics of the trade",
+    "Atlantic slave trade"
+   ]
+  },
+  {
+   "title": {
+    "es": "Condiciones de la esclavitud en las plantaciones antes y después de la abolición del  comercio atlántico de esclavos",
+    "en": "Captives' experience"
+   },
+   "year": 1660,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A lo largo de un siglo de colonización, aproximadamente un millón de esclavos sucumbieron a las condiciones de la esclavitud en Haití. Se esperaba que un esclavo transportado a Haití muriera, en promedio, dentro de los 3 años posteriores a su llegada, y los esclavos nacidos en la isla tenían una esperanza de vida de solo 15 años.",
+    "en": "J.C. Sharman writes that enormous growth in the demand for slaves gave African rulers more opportunities for state building. Many of them developed \"highly militarized predatory slaving states\" that first appeared in West Africa as a consequence of the expansion of the transatlantic slave trade in the late 17th century."
+   },
+   "videoQuery": [
+    "Atlantic slave trade Captives' experience",
+    "Atlantic slave trade"
+   ]
+  },
+  {
+   "title": {
+    "es": "Participación portuguesa en el comercio atlántico de esclavos",
+    "en": "Captives' experience"
+   },
+   "year": 1440,
+   "card": {
+    "es": "1440",
+    "en": "1440"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Portugal fue, con diferencia, la mayor nación traficante de esclavos del Atlántico, responsable del transporte de aproximadamente 5,8 millones de africanos, casi la mitad del total de la trata. Desde las primeras capturas en la costa de Mauritania en la década de 1440, los portugueses establecieron una red de fuertes y factorías a lo largo…",
+    "en": "These rulers used the increased returns from predatory aggression to build armies and states by conscripting slaves as soldiers and trading for guns. The demand for enslaved persons remained high even after the Atlantic slave trade was abolished, with the number of enslaved Africans reaching its highest point near the end of the 19th century."
+   },
+   "videoQuery": [
+    "Atlantic slave trade Captives' experience",
+    "Atlantic slave trade"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El comercio atlántico de esclavos o trata transatlántica de esclavos consistió en el transporte de personas africanas esclavizadas hacia América y Europa por parte de traficantes de esclavo.",
+   "La trata atlántica de esclavos se desarrolló después de que se establecieran contactos comerciales entre el «Viejo Mundo» y el «Nuevo Mundo».",
+   "Aunque la esclavitud ha existido en prácticamente todas las civilizaciones, el historiador Moses Finley sostuvo que solo cinco sociedades en toda la historia merecen el calificativo de auténticas «sociedades esclavistas» — aquellas en las que los esclavos superaban el 20 % de la población, sostenían la economía y la institución vertebraba el orden social — …",
+   "Portugal fue, con diferencia, la mayor nación traficante de esclavos del Atlántico, responsable del transporte de aproximadamente 5,8 millones de africanos, casi la mitad del total de la trata."
+  ],
+  "en": [
+   "The Atlantic slave trade, also referred to as transatlantic slave trade, involved the transportation by slave traders of enslaved African people to the Americas.",
+   "Claire C Robertson writes that while chattel systems aimed to sustain a permanent underclass available for cheap labor, African slavery \"historically did not conform to a typical chattel slavery model but was highly varied, especially for women.\" Historians of African slavery have now generally absorbed the Miers and Kopytoff concept of slavery as a continuum…",
+   "According to the economic historian Barbara L. Solow, the value of British sugar imports by 1660 was greater than that of all other colonial products combined, and by 1774 sugar accounted for 20 per cent of total value of imports, far exceeding any other commodity.",
+   "These rulers used the increased returns from predatory aggression to build armies and states by conscripting slaves as soldiers and trading for guns."
+  ]
+ }
+}

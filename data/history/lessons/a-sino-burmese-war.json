@@ -1,0 +1,305 @@
+{
+ "id": "a-sino-burmese-war",
+ "title": {
+  "es": "Guerra sino-birmana",
+  "en": "Sino-Burmese War"
+ },
+ "era": {
+  "year": [
+   1380,
+   1769
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Sino-Burmese War",
+  "es:Guerra sino-birmana"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra sino-birmana",
+    "en": "Sino-Burmese War"
+   },
+   "year": 1765,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Guerra sino-birmana, también conocida como las invasiones Qing de Birmania o la campaña Birmana de la dinastía Qing, fue una guerra librada entre la dinastía Qing de China y la dinastía Konbaung de Birmania.",
+    "en": "The Sino-Burmese War, also known as the Qing invasions of Burma or the Myanmar campaign of the Qing dynasty, was a war fought between the Qing dynasty of China and the Konbaung dynasty of Burma."
+   },
+   "photo": "Qing_and_Konbaung_before_Sino_Burmese_War.png",
+   "videoQuery": [
+    "Sino-Burmese War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra sino-birmana",
+    "en": "Sino-Burmese War"
+   },
+   "year": 1765,
+   "card": {
+    "es": "1765",
+    "en": "1765"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "China, bajo el mandato del emperador Qianlong, lanzó cuatro invasiones a Birmania entre 1765 y 1769, consideradas parte de sus Diez Grandes Campañas. Sin embargo, la guerra, que costó la vida de más de 70 000 soldados chinos y cuatro comandantes, a veces se describe como «la guerra fronteriza más desastrosa que la dinastía Qing…",
+    "en": "The Qing under the Qianlong Emperor launched four invasions of Burma between 1765 and 1769, which were considered one of his Ten Great Campaigns. Nonetheless, the war, which claimed the lives of over 70,000 Qing soldiers and four commanders, is sometimes described as \"the most disastrous frontier war that the Qing dynasty had ever waged\", and one that \"assured Burmese independence\"."
+   },
+   "videoQuery": [
+    "Sino-Burmese War",
+    "Sino-Burmese War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «China, bajo el mandato del emperador Qianlong, lanzó cuatro invasiones a Birmania entre ____ y 1769, consideradas parte de sus Diez Grandes Campañas. Sin embargo, la guerra, que costó la vida de más de 70 000 soldados chinos y cuatro comandantes, a veces se describe como «la guerra fronteriza más desastrosa que la dinastía Qing…»",
+     "en": "Which year is missing? “The Qing under the Qianlong Emperor launched four invasions of Burma between ____ and 1769, which were considered one of his Ten Great Campaigns.”"
+    },
+    "options": [
+     {
+      "es": "1766",
+      "en": "1766"
+     },
+     {
+      "es": "1767",
+      "en": "1767"
+     },
+     {
+      "es": "1765",
+      "en": "1765"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "China, bajo el mandato del emperador Qianlong, lanzó cuatro invasiones a Birmania entre 1765 y 1769, consideradas parte de sus Diez Grandes Campañas. Sin embargo, la guerra, que costó la vida de más de 70 000 soldados chinos y cuatro comandantes, a veces se describe como «la guerra fronteriza más desastrosa que la dinastía Qing…",
+     "en": "The Qing under the Qianlong Emperor launched four invasions of Burma between 1765 and 1769, which were considered one of his Ten Great Campaigns."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1380,
+   "card": {
+    "es": "1380",
+    "en": "1380"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La larga frontera entre Birmania y China había estado vagamente definida durante mucho tiempo.",
+    "en": "The long border between Burma and China had long been vaguely defined. The Ming dynasty first conquered Yunnan borderlands between 1380 and 1388, and stamped out local resistance by the mid-1440s."
+   },
+   "videoQuery": [
+    "Sino-Burmese War Background",
+    "Sino-Burmese War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1380,
+   "card": {
+    "es": "1380",
+    "en": "1380"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La dinastía Ming conquistó por primera vez las tierras fronterizas de Yunnan entre 1380 y 1388, y sofocó la resistencia local a mediados de la década de 1440. El control birmano de los estados shan llegó en 1557 cuando el rey Bayinnaung de la dinastía Toungoo conquistó todos los Estados Shan.",
+    "en": "The Burmese control of the Shan States came in 1557 when King Bayinnaung of the Toungoo dynasty conquered all of the Shan States. The border was never demarcated in the modern sense, with local Shan sawbwas at the border regions paying tribute to both sides."
+   },
+   "videoQuery": [
+    "Sino-Burmese War Background",
+    "Sino-Burmese War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primera invasión (1765-1766)",
+    "en": "First invasion (1765–1766)"
+   },
+   "year": 1765,
+   "card": {
+    "es": "1765",
+    "en": "1765"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A principios de 1765, un ejército birmano de 20 000 hombres situado en Kengtung, liderado por el general Ne Myo Thihapate, partió de Kengtung para otra invasión birmana de Siam. Con el ejército birmano principal ausente, Liu Zao aprovechó algunas disputas comerciales menores entre mercaderes chinos y birmanos locales como excusa para ordenar una invasión de Kengtung en diciembre de 1765.",
+    "en": "In early 1765, a 20,000-strong Burmese army stationed at Kengtung, led by General Ne Myo Thihapate, left Kengtung for yet another Burmese invasion of Siam. With the main Burmese army gone, Liu Zao used a few minor trade disputes between local Chinese and Burmese merchants as the excuse to order an invasion of Kengtung in December 1765."
+   },
+   "videoQuery": [
+    "Sino-Burmese War First invasion (1765–1766)",
+    "Sino-Burmese War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «A principios de ____, un ejército birmano de 20 000 hombres situado en Kengtung, liderado por el general Ne Myo Thihapate, partió de Kengtung para otra invasión birmana de Siam.»",
+     "en": "Which year is missing? “In early ____, a 20,000-strong Burmese army stationed at Kengtung, led by General Ne Myo Thihapate, left Kengtung for yet another Burmese invasion of Siam.”"
+    },
+    "options": [
+     {
+      "es": "1766",
+      "en": "1766"
+     },
+     {
+      "es": "1767",
+      "en": "1767"
+     },
+     {
+      "es": "1765",
+      "en": "1765"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "A principios de 1765, un ejército birmano de 20 000 hombres situado en Kengtung, liderado por el general Ne Myo Thihapate, partió de Kengtung para otra invasión birmana de Siam.",
+     "en": "In early 1765, a 20,000-strong Burmese army stationed at Kengtung, led by General Ne Myo Thihapate, left Kengtung for yet another Burmese invasion of Siam."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Segunda invasión (1766-1767)",
+    "en": "Second invasion (1766–1767)"
+   },
+   "year": 1766,
+   "card": {
+    "es": "1766",
+    "en": "1766"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Yang Yingju llegó en el verano de 1766 para tomar el mando. A diferencia de la invasión de Liu Zao en Kengtung, que estaba lejos del corazón de Birmania, Yang estaba decidido a atacar directamente la Alta Birmania.",
+    "en": "Yang Yingju arrived in the summer of 1766 to take command. Unlike the invasion of Liu Zao in Kengtung, which was located far away from the Burmese heartland, Yang was determined to strike Upper Burma directly."
+   },
+   "videoQuery": [
+    "Sino-Burmese War Second invasion (1766–1767)",
+    "Sino-Burmese War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Tercera invasión (1767-1768)",
+    "en": "Fourth invasion (1769)"
+   },
+   "year": 1766,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras las dos derrotas, el emperador y su corte no podían comprender cómo un país relativamente pequeño como Birmania podía resistir el poder de los Qing. Para el emperador, era hora de que los manchúes entraran en escena.",
+    "en": "The Qianlong Emperor had sent Ming Rui and his Bannermen assuming an easy victory. He had begun making plans about how he would administer his newest territory. For weeks, the Qing court had heard nothing, and then the news finally came."
+   },
+   "videoQuery": [
+    "Sino-Burmese War Fourth invasion (1769)",
+    "Sino-Burmese War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cuarta invasión (1769)",
+    "en": "Aftermath"
+   },
+   "year": 1766,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El emperador Qianlong había enviado a Ming Rui y sus banderizos asumiendo una victoria fácil. Había comenzado a hacer planes sobre cómo administraría su nuevo territorio. Durante semanas, la corte Qing no tuvo noticias, hasta que finalmente llegaron.",
+    "en": "At Beijing, the Qianlong Emperor was not pleased with the treaty. He did not accept the Chinese commanders' explanation that the fourth stipulation — exchange of embassies bearing presents — amounted to Burmese submission and tribute."
+   },
+   "videoQuery": [
+    "Sino-Burmese War Aftermath",
+    "Sino-Burmese War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Guerra sino-birmana, también conocida como las invasiones Qing de Birmania o la campaña Birmana de la dinastía Qing, fue una guerra librada entre la dinastía Qing de China y la dinastía Konbaung de Birmania.",
+   "La larga frontera entre Birmania y China había estado vagamente definida durante mucho tiempo.",
+   "Yang Yingju llegó en el verano de 1766 para tomar el mando.",
+   "El emperador Qianlong había enviado a Ming Rui y sus banderizos asumiendo una victoria fácil."
+  ],
+  "en": [
+   "The Sino-Burmese War, also known as the Qing invasions of Burma or the Myanmar campaign of the Qing dynasty, was a war fought between the Qing dynasty of China and the Konbaung dynasty of Burma.",
+   "The long border between Burma and China had long been vaguely defined.",
+   "Yang Yingju arrived in the summer of 1766 to take command.",
+   "At Beijing, the Qianlong Emperor was not pleased with the treaty."
+  ]
+ }
+}

@@ -5816,13 +5816,14 @@
    "licenseUrl": null,
    "pageUrl": "https://commons.wikimedia.org/wiki/File:342-usaf-11075_Physical_Damage-Hiroshima.webm",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/342-usaf-11075_Physical_Damage-Hiroshima.webm/1280px-342-usaf-11075_Physical_Damage-Hiroshima.webm.jpg",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/04/342-usaf-11075_Physical_Damage-Hiroshima.webm/342-usaf-11075_Physical_Damage-Hiroshima.webm.480p.vp9.webm",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/04/342-usaf-11075_Physical_Damage-Hiroshima.webm/342-usaf-11075_Physical_Damage-Hiroshima.webm.480p.vp9.webm#t=16",
    "desc": "",
    "allowed": true,
    "caption": {
     "en": "The Hiroshima ruins in March and April 1946, by Daniel A. McGovern and Harry Mimura"
    },
-   "from": "en:Atomic bombings of Hiroshima and Nagasaki"
+   "from": "en:Atomic bombings of Hiroshima and Nagasaki",
+   "srcBase": 0
   },
   {
    "file": "ICRC-Archives Bilfinger-HiroshimaTelegram-hor.jpg",
@@ -6542,11 +6543,12 @@
    "licenseUrl": null,
    "pageUrl": "https://commons.wikimedia.org/wiki/File:Japanese_25th_Army_Surrender_in_Padang,_Sumatra.webm",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Japanese_25th_Army_Surrender_in_Padang%2C_Sumatra.webm/500px-Japanese_25th_Army_Surrender_in_Padang%2C_Sumatra.webm.jpg",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Japanese_25th_Army_Surrender_in_Padang%2C_Sumatra.webm?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=original",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Japanese_25th_Army_Surrender_in_Padang%2C_Sumatra.webm?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=original#t=8",
    "desc": "",
    "allowed": true,
    "caption": {},
-   "from": "en:Surrender of Japan"
+   "from": "en:Surrender of Japan",
+   "srcBase": 0
   },
   {
    "file": "Perry flag 1945.jpg",

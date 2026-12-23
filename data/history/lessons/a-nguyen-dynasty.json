@@ -1,0 +1,244 @@
+{
+ "id": "a-nguyen-dynasty",
+ "title": {
+  "es": "Dinastía Nguyễn",
+  "en": "Nguyễn dynasty"
+ },
+ "era": {
+  "year": [
+   1802,
+   1945
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Nguyễn dynasty",
+  "es:Dinastía Nguyễn"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Dinastía Nguyễn",
+    "en": "Nguyễn dynasty"
+   },
+   "year": 1802,
+   "card": {
+    "es": "1802",
+    "en": "1802"
+   },
+   "camera": {
+    "center": [
+     108,
+     16
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Dinastía Nguyễn",
+     "label": {
+      "es": "Dinastía Nguyễn",
+      "en": "Nguyễn dynasty"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La dinastía Nguyễn fue la última familia imperial gobernante que existió en la historia de Vietnam. Su periodo de poder comenzó en 1802, cuando el emperador Gia Long derrocó a la dinastía Tay Son y se hizo con el poder.",
+    "en": "The Nguyễn dynasty was the last Vietnamese dynasty, preceded by the Nguyễn lords and ruling unified Vietnam independently from 1802 until the start of the French protectorate in 1883."
+   },
+   "photo": "Long_tinh_flag.svg",
+   "videoQuery": [
+    "Nguyễn dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Dinastía Nguyễn",
+    "en": "National administration"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     108,
+     16
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1945 la abdicación del emperador Bảo Đại extinguió el último resto del gobierno de los Nguyền. El nombre original del país era Việt Nam y así fue conocido durante el reinado del emperador Gia Long.",
+    "en": "The Emperor of the Nguyễn dynasty was an absolutist ruler, which means he was both the head of state and the head of government. The Gia Long Code in 1812 declared the Vietnamese monarch as the universal ruler of all Vietnam; using the Confucian concept of the Mandate of Heaven to provide monarchs absolute power."
+   },
+   "videoQuery": [
+    "Nguyễn dynasty National administration",
+    "Nguyễn dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Administrative divisions"
+   },
+   "year": 1802,
+   "card": {
+    "es": "1802",
+    "en": "1802"
+   },
+   "camera": {
+    "center": [
+     108,
+     16
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1802 el noble Gia Long logró derrocar a las fuerzas de la dinastía Tây So'n y se hizo con el control de Annam, instaurando una nueva dinastía a la cabeza del país: la de los Nguyền. El 2 de junio del mismo año era coronado como el nuevo emperador vietnamita.",
+    "en": "For examples, the northern protectorates had Bắc thành Tổng trấn in Hanoi, and southern protectorates had Gia Định thành Tổng trấn resides in Saigon. Two famously viceroys during Gia Long's reign were Nguyễn Văn Thành and Lê Văn Duyệt."
+   },
+   "videoQuery": [
+    "Nguyễn dynasty Administrative divisions",
+    "Nguyễn dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Names"
+   },
+   "year": 1839,
+   "card": {
+    "es": "1839",
+    "en": "1839"
+   },
+   "camera": {
+    "center": [
+     108,
+     16
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde la ciudad imperial de Huế, a orillas del río Perfume, el monarca extendía su poder sobre el resto del país. En 1839 el nombre del país, anteriormente conocido como Việt Nam, fue reemplazado por el de Đại Nam por orden del emperador Minh Mạng.",
+    "en": "The name Việt Nam is a variation of Nam Việt, a name that can be traced back to the Triệu dynasty of the second century BC. The term \"Việt\" in Early Middle Chinese was first written using the logograph \"戉\" for an axe, in oracle bone and bronze inscriptions of the late Shang dynasty, and later as \"越\"."
+   },
+   "videoQuery": [
+    "Nguyễn dynasty Names",
+    "Nguyễn dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Listado de emperadores",
+    "en": "Nguyễn dynasty"
+   },
+   "year": 1802,
+   "card": {
+    "es": "1802",
+    "en": "1802"
+   },
+   "camera": {
+    "center": [
+     108,
+     16
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Coincidiendo con el final de la dinastía Lê en 1802, Nguyễn Phúc Ánh logró hacerse con el poder y unificar el país, dándole el nombre de «Việt Nam »; Nguyễn Phúc Ánh se convirtió en el primer emperador vietnamita bajo el nombre de Gia Long, fundando así la dinastía de los Nguyễn que reinará en…",
+    "en": "Its emperors were members of the House of Nguyễn Phúc. During its existence, the Nguyễn empire expanded into modern-day Southern Vietnam, Cambodia, and Laos through a continuation of the centuries-long Nam tiến and Siamese–Vietnamese wars."
+   },
+   "videoQuery": [
+    "Nguyễn dynasty",
+    "Nguyễn dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Listado de emperadores",
+    "en": "Administrative divisions"
+   },
+   "year": 1802,
+   "camera": {
+    "center": [
+     108,
+     16
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Años son los años de reinado.",
+    "en": "During the reign of Gia Long, the kingdom was divided into twenty-three quasi-militant protectorates trấn and four military departments doanh. Each protectorate, besides having their own separated regional governments, was under patrol of one greater, powerful unit called Overlord of Citadel, or the Viceroy."
+   },
+   "videoQuery": [
+    "Nguyễn dynasty Administrative divisions",
+    "Nguyễn dynasty"
+   ]
+  },
+  {
+   "title": {
+    "es": "Lista de las banderas de las unidades administrativas de la dinastía Nguyễn",
+    "en": "Society"
+   },
+   "year": 1868,
+   "card": {
+    "es": "1868",
+    "en": "1868"
+   },
+   "camera": {
+    "center": [
+     108,
+     16
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se utilizaron las banderas de las unidades administrativas de la dinastía Nguyễn desde alrededor de 1868 a 1885, con 2:2.",
+    "en": "The Nguyễn dynasty viewed cultures that were \"non-Chinese\" as barbaric and called themselves the Central Kingdom. This includes the Han Chinese under the Qing dynasty who were viewed as \"non-Chinese\"."
+   },
+   "videoQuery": [
+    "Nguyễn dynasty Society",
+    "Nguyễn dynasty"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La dinastía Nguyễn fue la última familia imperial gobernante que existió en la historia de Vietnam.",
+   "En 1802 el noble Gia Long logró derrocar a las fuerzas de la dinastía Tây So'n y se hizo con el control de Annam, instaurando una nueva dinastía a la cabeza del país: la de los Nguyền. El 2 de junio del mismo año era coronado como el nuevo emperador vietnamita.",
+   "Coincidiendo con el final de la dinastía Lê en 1802, Nguyễn Phúc Ánh logró hacerse con el poder y unificar el país, dándole el nombre de «Việt Nam »; Nguyễn Phúc Ánh se convirtió en el primer emperador vietnamita bajo el nombre de Gia Long, fundando así la dinastía de los Nguyễn que reinará en…",
+   "Se utilizaron las banderas de las unidades administrativas de la dinastía Nguyễn desde alrededor de 1868 a 1885, con 2:2."
+  ],
+  "en": [
+   "The Nguyễn dynasty was the last Vietnamese dynasty, preceded by the Nguyễn lords and ruling unified Vietnam independently from 1802 until the start of the French protectorate in 1883.",
+   "For examples, the northern protectorates had Bắc thành Tổng trấn in Hanoi, and southern protectorates had Gia Định thành Tổng trấn resides in Saigon.",
+   "Its emperors were members of the House of Nguyễn Phúc. During its existence, the Nguyễn empire expanded into modern-day Southern Vietnam, Cambodia, and Laos through a continuation of the centuries-long Nam tiến and Siamese–Vietnamese wars.",
+   "The Nguyễn dynasty viewed cultures that were \"non-Chinese\" as barbaric and called themselves the Central Kingdom."
+  ]
+ }
+}

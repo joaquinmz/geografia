@@ -1,0 +1,268 @@
+{
+ "id": "a-western-front-world-war-ii",
+ "title": {
+  "es": "Frente occidental (Segunda Guerra Mundial)",
+  "en": "Western Front (World War II)"
+ },
+ "era": {
+  "year": [
+   1939,
+   1945
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Western Front (World War II)",
+  "es:Frente occidental (Segunda Guerra Mundial)"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Frente occidental (Segunda Guerra Mundial)",
+    "en": "Western Front (World War II)"
+   },
+   "year": 1939,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El frente de la Europa Occidental o frente occidental fue el segundo frente en importancia del teatro europeo durante la Segunda Guerra Mundial.",
+    "en": "The Western Front was a military theatre of World War II encompassing Denmark, Norway, Luxembourg, Belgium, the Netherlands, the United Kingdom, France, and Germany. The Italian front is considered a separate but related theatre."
+   },
+   "photo": "Rotterdam,_Laurenskerk,_na_bombardement_van_mei_1940.jpg",
+   "videoQuery": [
+    "Western Front (World War II)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Campaña de Noruega e invasión de Dinamarca",
+    "en": "1939–1940: Axis victories"
+   },
+   "year": 1939,
+   "card": {
+    "es": "1939",
+    "en": "1939"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de la invasión de Polonia por parte de Alemania en septiembre de 1939, Francia e Inglaterra le declararon la guerra al país agresor. Sin embargo, el frente occidental se mantuvo inactivo por más de 7 meses, un período que fue bautizado por la prensa francesa como la Drôle de guerre.",
+    "en": "On 1 September 1939, World War II began with the German invasion of Poland. In response, Britain and France declared war on Germany on 3 September. The next few months in the war were marked by the Phoney War."
+   },
+   "videoQuery": [
+    "Western Front (World War II) 1939–1940: Axis victories",
+    "Western Front (World War II)"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Después de la invasión de Polonia por parte de Alemania en septiembre de ____, Francia e Inglaterra le declararon la guerra al país agresor.»",
+     "en": "Which year is missing? “On 1 September ____, World War II began with the German invasion of Poland.”"
+    },
+    "options": [
+     {
+      "es": "1940",
+      "en": "1940"
+     },
+     {
+      "es": "1941",
+      "en": "1941"
+     },
+     {
+      "es": "1939",
+      "en": "1939"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Después de la invasión de Polonia por parte de Alemania en septiembre de 1939, Francia e Inglaterra le declararon la guerra al país agresor.",
+     "en": "On 1 September 1939, World War II began with the German invasion of Poland."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Batalla de Francia",
+    "en": "1939–1940: Axis victories"
+   },
+   "year": 1939,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Preparándose para la eventual apertura del frente, los franceses se replegaron detrás de la Línea Maginot, considerada una línea defensiva inexpugnable, con lo que forzaban al ejército alemán a atacar más al norte.",
+    "en": "The Phoney War was an early phase of World War II marked by limited military operations in Western Europe in the months following the German invasion of Poland and preceding the Battle of France."
+   },
+   "videoQuery": [
+    "Western Front (World War II) 1939–1940: Axis victories",
+    "Western Front (World War II)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Campaña aérea en Europa",
+    "en": "1941–1944: Interlude"
+   },
+   "year": 1939,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Con Francia fuera de la guerra, solamente dos fuerzas podían oponerse al dominio alemán de Europa: Inglaterra y la Unión Soviética. Estando ya en guerra con la primera y no existiendo motivos de peso para atacar a la segunda, se empezaron a preparar los planes para una invasión de las islas británicas.",
+    "en": "While the majority of the German army was mustered for the invasion of the Soviet Union, construction began on the Atlantic Wall – a series of defensive fortifications along the French coast of the English Channel."
+   },
+   "videoQuery": [
+    "Western Front (World War II) 1941–1944: Interlude",
+    "Western Front (World War II)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reconquista de Europa",
+    "en": "1941–1944: Interlude"
+   },
+   "year": 1939,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de la rendición de Francia, y con los ejércitos británicos defendiendo sus colonias en el Medio Oriente y Asia, se veía claramente que los Aliados no intentarían recuperar Europa durante un tiempo.",
+    "en": "With the Luftwaffe unable to defeat the RAF in the Battle of Britain, the invasion of Great Britain could no longer be thought of as an option."
+   },
+   "videoQuery": [
+    "Western Front (World War II) 1941–1944: Interlude",
+    "Western Front (World War II)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reveses aliados",
+    "en": "1944–1945: The Second Front"
+   },
+   "year": 1944,
+   "card": {
+    "es": "1944",
+    "en": "1944"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El rápido avance aliado se encontró con un obstáculo imprevisto: la falta de puertos grandes. El puerto de Cherburgo había quedado demasiado lejos para abastecer de manera importante el frente occidental, y los precisos ataques aéreos aliados a las líneas férreas francesas, ahora actuaban en su contra.",
+    "en": "On 6 June 1944, the Allies began Operation Overlord – the long-awaited liberation of France. The deception plans, Operation Fortitude and Operation Bodyguard, had the Germans convinced that the invasion would occur in the Pas-de-Calais, while the real target was Normandy."
+   },
+   "videoQuery": [
+    "Western Front (World War II) 1944–1945: The Second Front",
+    "Western Front (World War II)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Invasión de Alemania",
+    "en": "1944–1945: The Second Front"
+   },
+   "year": 1944,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tal como los generales alemanes habían predicho, se habían invertido importantes recursos en la operación «Guardia del Rin» y no se había obtenido ningún resultado. En este momento, dos ríos protegían a Alemania de la derrota final: el Rin en el oeste y el Oder en el este.",
+    "en": "Following two months of slow fighting in hedgerow country, Operation Cobra allowed the Americans to break out at the western end of the lodgement. Soon after, the Allies were racing across France."
+   },
+   "videoQuery": [
+    "Western Front (World War II) 1944–1945: The Second Front",
+    "Western Front (World War II)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias",
+    "en": "Casualties"
+   },
+   "year": 1944,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Siguiendo los acuerdos obtenidos en la Conferencia de Yalta y definidos en la Conferencia de Potsdam, Alemania sería administrada por las tres grandes potencias aliadas más Francia. De esta manera, las regiones de Lorena y Alsacia fueron devueltas a Francia, este país a su vez ocupó la región del Sarre, reserva de carbón de Alemania.",
+    "en": "Total combat casualties suffered by British armed forces on the Western Front 50,000 killed and missing, 120,000 wounded. The rest of the allied countries lost 284,000 killed, wounded and captured."
+   },
+   "videoQuery": [
+    "Western Front (World War II) Casualties",
+    "Western Front (World War II)"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El frente de la Europa Occidental o frente occidental fue el segundo frente en importancia del teatro europeo durante la Segunda Guerra Mundial.",
+   "Preparándose para la eventual apertura del frente, los franceses se replegaron detrás de la Línea Maginot, considerada una línea defensiva inexpugnable, con lo que forzaban al ejército alemán a atacar más al norte.",
+   "El rápido avance aliado se encontró con un obstáculo imprevisto: la falta de puertos grandes.",
+   "Siguiendo los acuerdos obtenidos en la Conferencia de Yalta y definidos en la Conferencia de Potsdam, Alemania sería administrada por las tres grandes potencias aliadas más Francia."
+  ],
+  "en": [
+   "The Western Front was a military theatre of World War II encompassing Denmark, Norway, Luxembourg, Belgium, the Netherlands, the United Kingdom, France, and Germany.",
+   "The Phoney War was an early phase of World War II marked by limited military operations in Western Europe in the months following the German invasion of Poland and preceding the Battle of France.",
+   "On 6 June 1944, the Allies began Operation Overlord – the long-awaited liberation of France.",
+   "Total combat casualties suffered by British armed forces on the Western Front 50,000 killed and missing, 120,000 wounded."
+  ]
+ }
+}
