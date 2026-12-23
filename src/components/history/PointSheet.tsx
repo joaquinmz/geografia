@@ -93,7 +93,7 @@ export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose, 
               <blockquote className="border-l-2 border-amber-400/60 pl-3 text-sm leading-relaxed text-slate-200">
                 {detail.summary}
                 <footer className="mt-1 text-xs text-slate-400">
-                  {es ? 'Wikipedia en español' : 'Spanish Wikipedia (text in Spanish)'} ·{' '}
+                  {es ? 'Wikipedia en español' : detail.lang === 'en' ? 'English Wikipedia' : 'Spanish Wikipedia (text in Spanish)'} ·{' '}
                   <a
                     href="https://creativecommons.org/licenses/by-sa/4.0/deed.es"
                     target="_blank"
@@ -159,7 +159,7 @@ export const PointSheet: React.FC<PointSheetProps> = ({ point, detail, onClose, 
                 {detail.quote
                   ? es
                     ? 'El texto es el inicio del artículo de Wikipedia, citado tal cual.'
-                    : 'The text is the opening of the Spanish Wikipedia article, quoted as is.'
+                    : 'The text is the opening of the Wikipedia article, quoted as is.'
                   : es
                   ? 'Resumen elaborado a partir de estas fuentes y contrastado con ellas.'
                   : 'Summary prepared from and checked against these sources.'}
