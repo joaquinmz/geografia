@@ -97,6 +97,17 @@ npm run build
 
 Para el satélite al máximo zoom hace falta `VITE_ESRI_API_KEY` (ver `.env.example`).
 
+## Películas: clases en formato documental
+
+Una película es una clase narrada en inglés donde la imagen sigue a la voz, con subtítulos en inglés o en español. Las clases que aún no tienen película usan el reproductor normal.
+
+- **Guion:** `data/history/films/<id>.json`. Cada plano tiene lo que se dice (`say`, frase a frase), lo que se ve (un cuadro con encuadre inicial y final, un vídeo de Wikimedia Commons o el mapa con su ruta) y la pausa final (`after`). Todo texto visible va como `{"en", "es"}`. Cada dato sale de los artículos de la clase. El formato completo está en `src/components/history/lessons/film.ts`.
+- **Montaje:** `python scripts/history/film.py <id> <carpeta de la voz> <carpeta del reconocedor>` graba la voz, sintetiza la música, mide los tiempos, reduce las imágenes a `public/history/films/` y pone la película al día en `index.json`, la lista que lee la app. Se ejecuta en el ordenador, gratis; la cabecera del script dice qué hay que bajar.
+- **Reproductor:** `src/components/history/lessons/FilmPlayer.tsx`. Todo se calcula con el reloj del audio.
+- **Voz:** sintética, [Supertonic 3](https://github.com/supertone-inc/supertonic) (pesos con licencia OpenRAIL-M).
+
+Las fichas de lugares en inglés citan la Wikipedia inglesa (CC BY-SA 4.0) y se descargan con el paso `details-en` de la Action.
+
 ## Mapa de las clases: relieve, agua y fronteras
 
 - **Relieve:** [Terrain Tiles](https://registry.opendata.aws/terrain-tiles) (datos abiertos en AWS, sin clave ni coste). Si no cargan, el mapa se ve plano y la clase sigue igual. Atribución que piden sus proveedores ([texto original](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)): ArcticDEM (DigitalGlobe, Inc., NSF awards 1043681, 1559691 y 1542736); Australia © Commonwealth of Australia (Geoscience Australia) 2017; Austria © offene Daten Österreichs – DGM Österreich; Canadá: Open Government Licence – Canada; Europa: Copernicus, financiado por la Unión Europea – EU-DEM; ETOPO1: U.S. National Oceanic and Atmospheric Administration; México: INEGI, Continental relief, 2016; Nueva Zelanda © 2011 Land Information New Zealand; Noruega © Kartverket; Reino Unido © Environment Agency 2015; 3DEP, GMTED2010 y SRTM: U.S. Geological Survey.

@@ -15,7 +15,7 @@
     "history:build": "node scripts/history/build.mjs",
     "history:bulk": "node scripts/history/bulk.mjs",
     "history:lessons": "node scripts/history/lessons.mjs",
-    "history:test": "node --test scripts/history/test/history.test.mjs"
+    "history:test": "node --test scripts/history/test/*.test.mjs"
   },
   "dependencies": {
     "@fontsource/fraunces": "^5.3.2",

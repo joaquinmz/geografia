@@ -33,6 +33,8 @@ import { LessonsMenu } from './lessons/LessonsMenu';
 import { LessonPlayer } from './lessons/LessonPlayer';
 import { COURSES, lessonPlace } from './lessons/curriculum';
 import { lessonCover, loadDone, loadLesson, loadReady, markDone } from './lessons/data';
+import { loadFilm, loadFilms, type Film } from './lessons/film';
+import { FilmPlayer } from './lessons/FilmPlayer';
 import type { Lesson } from './lessons/types';
 import { tr, useLang } from '../../lib/i18n';
 import type { HistoryDetail, HistoryPoint } from './types';
@@ -116,6 +118,7 @@ const HistoryMap: React.FC = () => {
   const [menu, setMenu] = useState(false);
   const [menuCourseId, setMenuCourseId] = useState<string | undefined>(undefined);
   const [lesson, setLesson] = useState<Lesson | null>(null);
+  const [film, setFilm] = useState<Film | null>(null);
   const [ready, setReady] = useState<string[]>([]);
   const [done, setDone] = useState<string[]>(loadDone);
   const [progress, setProgress] = useState<HistoryProgress>(loadHistoryProgress);
@@ -127,8 +130,9 @@ const HistoryMap: React.FC = () => {
   }, []);
 
   const openLesson = useCallback(async (id: string) => {
-    const l = await loadLesson(id);
+    const [l, f] = await Promise.all([loadLesson(id), loadFilm(id)]);
     if (!l) return;
+    setFilm(f);
     setSelected(null);
     setPanelOpen(false);
     setMenu(false);
@@ -145,7 +149,7 @@ const HistoryMap: React.FC = () => {
   }, []);
 
   useEffect(() => {
-    loadReady().then(setReady);
+    void Promise.all([loadReady(), loadFilms()]).then(([r]) => setReady(r));
   }, []);
 
   const pointsById = useMemo(() => new Map(points.map((p) => [p.id, p])), [points]);
@@ -695,6 +699,25 @@ const HistoryMap: React.FC = () => {
 
       {lesson && mapRef.current && (() => {
         const nxt = lessonPlace(lesson.id)?.next;
+        const nextLesson = nxt && ready.includes(nxt.id) ? { id: nxt.id, title: nxt.title, open: () => openLesson(nxt.id) } : undefined;
+        if (film?.id === lesson.id)
+          return (
+            <FilmPlayer
+              key={lesson.id}
+              map={mapRef.current}
+              film={film}
+              lesson={lesson}
+              onClose={() => {
+                setLesson(null);
+                setMenu(true);
+              }}
+              onDone={() => {
+                setDone(markDone(lesson.id));
+                setProgress(recordLessonResult(lesson.id, 0, 0).progress);
+              }}
+              next={nextLesson}
+            />
+          );
         return (
           <LessonPlayer
             key={lesson.id}
@@ -712,7 +735,7 @@ const HistoryMap: React.FC = () => {
               setProgress(res.progress);
               return res;
             }}
-            next={nxt && ready.includes(nxt.id) ? { id: nxt.id, title: nxt.title, open: () => openLesson(nxt.id) } : undefined}
+            next={nextLesson}
           />
         );
       })()}

@@ -19,6 +19,7 @@ import {
 import { tr, useLang } from '../../../lib/i18n';
 import { COURSES } from './curriculum';
 import { lessonCover } from './data';
+import { hasFilm } from './film';
 import { MascotCoach } from './MascotCoach';
 import type { MascotSpecies } from './Mascot';
 import type { HistoryProgress } from './progress';
@@ -122,7 +123,7 @@ export const LessonsMenu: React.FC<Props> = ({
       role="dialog"
       aria-modal="true"
       aria-labelledby="lessons-menu-title"
-      className="absolute inset-0 z-40 overflow-y-auto bg-surface-base/98"
+      className="absolute inset-0 z-40 overflow-y-auto bg-surface-base"
       style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 52px)' }}
     >
       <div className="mx-auto max-w-3xl px-4 pb-14">
@@ -292,7 +293,9 @@ export const LessonsMenu: React.FC<Props> = ({
                       </span>
                     )}
                     <div className="absolute inset-x-0 bottom-0 p-3">
-                      <p className="text-xs font-medium text-amber-300">{tr(l.region, lang)}</p>
+                      <p className="text-xs font-medium text-amber-300">
+                        {hasFilm(l.id) ? (lang === 'es' ? 'Documental en inglés' : 'Documentary') : tr(l.region, lang)}
+                      </p>
                       <p className="mt-0.5 line-clamp-2 font-serif text-sm font-bold leading-snug text-white">
                         {tr(l.title, lang)}
                       </p>
@@ -439,6 +442,7 @@ export const LessonsMenu: React.FC<Props> = ({
                               </span>
                               <span className="block text-xs text-slate-400">
                                 {tr(l.region, lang)}
+                                {hasFilm(l.id) && <span className="text-amber-300"> · {lang === 'es' ? 'Documental en inglés' : 'Documentary'}</span>}
                                 {!ok && ` · ${lang === 'es' ? 'Próximamente' : 'Coming soon'}`}
                               </span>
                             </span>

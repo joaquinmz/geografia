@@ -185,6 +185,15 @@ export async function stageFor(lesson: Lesson, idx: number): Promise<Stage | nul
   return { steps, rest: now.filter((r) => !color.has(r.n)) };
 }
 
+/** Fronteras de un año con los estados que se pidan en color (`{ nombre en Cliopatria: color }`). */
+export async function bordersOf(year: number, colors: Record<string, string>) {
+  const now = at(await loadChunk(chunkOf(year)), year);
+  return {
+    heroes: now.filter((r) => colors[r.n]).map((r): Hero => ({ ...r, color: colors[r.n] })),
+    rest: now.filter((r) => !colors[r.n]),
+  };
+}
+
 const features = (rows: (Row & { color?: string })[]): GeoJSON.FeatureCollection => ({
   type: 'FeatureCollection',
   features: rows.map((r) => ({
