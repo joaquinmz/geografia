@@ -8,7 +8,8 @@ los tiempos de cada frase: el reproductor mueve la cámara y los subtítulos con
 se bajan de Wikimedia Commons una sola vez, despacio, y se guardan reducidas en public/history/films/img/.
 Todo se hace en el ordenador, sin servicios de pago. Voz: Supertonic 3 (pesos OpenRAIL-M, código MIT), modelo
 sherpa-onnx-supertonic-3-tts-int8 de las descargas de k2-fsa/sherpa-onnx; el reconocedor que elige la mejor
-toma es sherpa-onnx-whisper-small, del mismo sitio. La música se sintetiza aquí mismo.
+toma es sherpa-onnx-whisper-small, del mismo sitio. La música sale de data/history/music (un plano con
+`music` cambia de pieza); si el guion no pide ninguna, se sintetiza aquí mismo.
 Necesita: pip install "sherpa-onnx==1.13.8" numpy scipy num2words pillow, y ffmpeg.
 """
 import difflib, hashlib, io, json, re, subprocess, sys, tempfile, time, unicodedata, urllib.request
@@ -22,6 +23,7 @@ from PIL import Image, ImageOps
 from scipy.signal import butter, fftconvolve, sosfilt
 
 ROOT = Path(__file__).resolve().parents[2]
+MUSIC = ROOT / 'data/history/music'  # grabaciones CC0 o de dominio público, con sus créditos
 SR = 44100
 SPEAKER = 6  # M2: voz de hombre grave
 TAKES = 3
@@ -151,6 +153,26 @@ def drum(rng):
     return (x + 0.25 * rng.normal(size=len(t)) * np.exp(-t * 38)).astype('float32')
 
 
+def recorded(total, shots):
+    """Música grabada: cada plano con `music` cambia de pieza, con fundido; si la pieza se acaba, vuelve a empezar."""
+    n, fade = int(total * SR), 3 * SR
+    mix = np.zeros((n, 2), 'float32'); starts = [s for s in shots if s.get('music')]
+    for s, end in zip(starts, [s['t0'] for s in starts[1:]] + [total]):
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(MUSIC / f"{s['music']}.mp3"), '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'],
+                             check=True, capture_output=True).stdout
+        x = np.frombuffer(raw, 'float32').reshape(-1, 2)
+        a, b = int(s['t0'] * SR), min(n, int(end * SR) + fade)
+        for at in range(a, b, len(x) - fade):  # los trozos ya traen fundido al principio y al final
+            m = min(len(x), b - at); part = x[:m].copy()
+            if at + m == b: part[-min(fade, m):] *= np.linspace(1, 0, min(fade, m))[:, None]
+            mix[at:at + m] += part
+    rng = np.random.default_rng(7)
+    for s in shots:
+        if s.get('cut') == 'hit' or s.get('title'):
+            x = drum(rng); i = int(s['t0'] * SR); m = min(len(x), n - i); mix[i:i + m] += 0.22 * x[:m, None]
+    return mix
+
+
 def score(total, shots):
     rng = np.random.default_rng(7); n = int(total * SR); mix = np.zeros((n + 8 * SR, 2), 'float32')
     def add(x, at, gain, pan=0.0):
@@ -208,8 +230,13 @@ def main(film_id, voice_model, asr_model):
     # La música baja mientras se habla.
     talk = (np.abs(voice) > 0.01).astype('float32')
     k = int(0.5 * SR); near = np.convolve(talk[::100], np.ones(k // 100) / (k // 100) * 3, 'same').clip(0, 1)
-    duck = 1 - 0.62 * np.interp(np.arange(n), np.arange(len(near)) * 100, near)
-    music = score(t, film['shots']); music *= 0.42 / np.abs(music).max()
+    duck = 1 - 0.68 * np.interp(np.arange(n), np.arange(len(near)) * 100, near)
+    if any(s.get('music') for s in film['shots']):
+        music = 0.5 * recorded(t, film['shots'])
+        credits = json.loads((MUSIC / 'credits.json').read_text())
+        film['music'] = [credits[k] for k in dict.fromkeys(s.pop('music')[:2] for s in film['shots'] if s.get('music'))]
+    else:
+        music = score(t, film['shots']); music *= 0.42 / np.abs(music).max()
     voice *= 0.72 / np.abs(voice).max()
     mix = voice[:, None] + music * duck[:, None]
     out = ROOT / 'public/history/films'; out.mkdir(parents=True, exist_ok=True)

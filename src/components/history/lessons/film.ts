@@ -57,6 +57,7 @@ export interface Film {
   heroes: Record<string, string>;
   images: Record<string, FilmMedia>;
   videos?: Record<string, FilmMedia>;
+  music?: { title: string; author: string; license: string; url: string }[];
   shots: FilmShot[];
 }
 
