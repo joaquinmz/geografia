@@ -68,7 +68,7 @@ const ES = {
 
 /**
  * Errata del original: entre 331 y 324 a. C. el imperio de Alejandro Magno sale como «Ptolemaic Kingdom»
- * (de Egipto a la India), cuando los ptolomeos no reinaron hasta el 305 a. C. En esos años no hay otra Macedonia.
+ * (de Egipto a la India), cuando los ptolomeos no reinaron hasta el 305 a. C. Aparte solo figura la Macedonia europea.
  */
 function fix(p) {
   if (p.Name !== 'Ptolemaic Kingdom' || p.ToYear > -324) return p;

@@ -30,7 +30,7 @@ export interface Stage {
   rest: Row[];
 }
 
-const COLORS = ['#f59e0b', '#d9624a', '#5fa777', '#a184c9', '#3fa39a'];
+const COLORS = ['#f59e0b', '#d9624a', '#5fa777', '#a184c9', '#3fa39a', '#c97b9f'];
 const MAX_HEROES = 4;
 /** Zoom al que dejan de verse. */
 const MAX_ZOOM = 6.8;
@@ -73,7 +73,26 @@ function loadChunk(c: number): Promise<Row[]> {
   return p;
 }
 
-const at = (rows: Row[], y: number) => rows.filter((r) => r.a <= y && y <= r.b);
+/** Estados de un año. Si uno viene en dos trozos (dos filas con el mismo nombre), se juntan. */
+function at(rows: Row[], y: number) {
+  const out = new Map<string, Row>();
+  for (const r of rows) {
+    if (y < r.a || y > r.b) continue;
+    const o = out.get(r.n);
+    out.set(
+      r.n,
+      o
+        ? {
+            ...o,
+            k: o.k + r.k,
+            polys: [...o.polys, ...r.polys],
+            box: [Math.min(o.box[0], r.box[0]), Math.min(o.box[1], r.box[1]), Math.max(o.box[2], r.box[2]), Math.max(o.box[3], r.box[3])],
+          }
+        : r,
+    );
+  }
+  return [...out.values()];
+}
 
 const says = (text: string, name: string) => {
   const i = name.length > 3 ? text.indexOf(name) : -1;
@@ -87,12 +106,14 @@ const STATE = / (Empire|Kingdom|Dynasty|Caliphate|Republic|Sultanate|Khanate|Kha
 
 /** Cuánto nombra una escena a un estado: 2, por su nombre; 1, por el país o el gentilicio («France», «Achaemenid»). */
 function mentions(r: Row, s: LessonScene) {
-  const names = [r.n, r.w?.replace(/ \(.*\)$/, '')];
+  // «First French Empire»: en los textos es «French Empire».
+  const base = r.n.replace(/^(First|Second|Third|Fourth) /, '');
+  const names = [base, r.w?.replace(/ \(.*\)$/, '')];
   if (names.some((n) => n && says(s.text.en, n)) || (r.es && says(s.text.es, r.es))) return 2;
   const place = r.n.split(' of ')[1];
   if (place && place !== 'America' && says(s.text.en, place)) return 1;
-  const first = r.n.split(' ')[0];
-  return first.length > 5 && STATE.test(r.n) && !VAGUE.test(first) && says(s.text.en, first) ? 1 : 0;
+  const first = base.split(' ')[0];
+  return first.length > 5 && STATE.test(base) && !VAGUE.test(first) && says(s.text.en, first) ? 1 : 0;
 }
 
 /**
@@ -115,6 +136,27 @@ function heroesOf(lesson: Lesson, idx: number, rows: Row[]): Row[] {
     .map((x) => x.r);
 }
 
+/** Cada estado conserva su color en toda la clase, aunque cambien los que lo acompañan. */
+const colorBook = new WeakMap<Lesson, Map<string, string>>();
+function colorsFor(lesson: Lesson, heroes: Row[]) {
+  const book = colorBook.get(lesson) ?? new Map<string, string>();
+  colorBook.set(lesson, book);
+  const used = new Set(heroes.map((h) => book.get(h.n)));
+  const out = new Map<string, string>();
+  for (const { n } of heroes) {
+    let c = book.get(n);
+    if (!c) {
+      // Primero uno que nadie tenga en la clase; si se acaban, uno libre en esta escena.
+      const taken = new Set(book.values());
+      c = COLORS.find((x) => !taken.has(x)) ?? COLORS.find((x) => !used.has(x)) ?? COLORS[0];
+      book.set(n, c);
+      used.add(c);
+    }
+    out.set(n, c);
+  }
+  return out;
+}
+
 /** Prepara lo que se dibuja en una escena, o null si no toca (prehistoria, hoy, o ya hay países en color). */
 export async function stageFor(lesson: Lesson, idx: number): Promise<Stage | null> {
   const s = lesson.scenes[idx];
@@ -123,8 +165,7 @@ export async function stageFor(lesson: Lesson, idx: number): Promise<Stage | nul
   const now = at(await loadChunk(chunkOf(year)), year);
   if (!now.length) return null;
   const heroes = heroesOf(lesson, idx, now);
-  // El orden de los protagonistas es estable, así que el tema de la clase conserva su color entre escenas.
-  const color = new Map(heroes.map((h, i) => [h.n, COLORS[i]]));
+  const color = colorsFor(lesson, heroes);
   const paint = (rows: Row[]): Hero[] =>
     rows.filter((r) => color.has(r.n)).map((r) => ({ ...r, color: color.get(r.n)! }));
 
