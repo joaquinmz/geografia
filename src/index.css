@@ -304,6 +304,12 @@ body.lesson-open .app-top-switch { display: none; }
 .doc-option { animation: film-line 0.5s ease-out both; }
 .doc-ui { animation: doc-in 0.25s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .doc-kb-a, .doc-kb-b, .doc-kicker, .doc-option { animation: none; } }
+.doc-pan { animation: doc-pan 7s cubic-bezier(0.4, 0.1, 0.6, 0.9) both; }
+@keyframes doc-pan { from { transform: translateX(var(--pan)); } to { transform: translateX(calc(-1 * var(--pan))); } }
+.doc-sheet { animation: doc-sheet 7s ease-out both; }
+@keyframes doc-sheet { from { transform: scale(0.94); } to { transform: scale(1); } }
+.doc-sheet-back { filter: blur(18px) brightness(0.5); transform: scale(1.15); }
+@media (prefers-reduced-motion: reduce) { .doc-pan, .doc-sheet { animation: none; } }
 .doc-title-fade { animation: doc-out 1.2s ease-in 5s forwards; }
 .doc-caption { text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95); animation: film-line 0.8s ease-out 0.3s both; }
 .doc-inset { animation: doc-inset 4.6s ease-in-out both; }

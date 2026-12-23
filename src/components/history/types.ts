@@ -16,6 +16,8 @@ export interface HistoryDetail {
   name: string;
   date: string | null;
   summary: string;
+  /** Idioma del texto (solo si no es español). */
+  lang?: 'en';
   quote: boolean; // true = inicio del artículo de Wikipedia citado tal cual
   photo: { thumb: string; author: string; license: string; licenseUrl: string | null; pageUrl: string } | null;
   wikipedia: string;
