@@ -314,24 +314,36 @@ async function fetchVideos() {
   }
 }
 
-/** Dirección de la versión ligera de los vídeos ya aprobados que aún no la tienen. */
+/** Dirección de la versión ligera (WebM de ~480p) de los vídeos ya aprobados que aún no la tienen. */
 async function fetchVideoSrc() {
-  for (const [id, files] of Object.entries(VIDEOS_OK())) {
+  const ok = VIDEOS_OK();
+  const data = new Map(); // clase → su archivo de vídeos
+  const need = new Set();
+  for (const id of Object.keys(ok)) {
     const path = join(DIR, 'video', `${id}.json`);
     if (!existsSync(path)) continue;
-    const data = readJson(path);
-    const todo = data.items.filter((x) => files[x.file] && !x.src);
-    if (!todo.length) continue;
-    const infos = await getMediaInfos(todo.map((x) => x.file));
-    for (const x of todo) {
-      const src = infos[x.file]?.src;
+    data.set(id, readJson(path));
+    for (const x of data.get(id).items) if (ok[id][x.file] && !x.src) need.add(x.file);
+  }
+  const src = {};
+  for (const batch of chunk([...need], 20)) {
+    const d = await cached(`${COMMONS}&prop=videoinfo&viprop=derivatives&titles=${encodeURIComponent(batch.map((f) => `File:${f}`).join('|'))}`);
+    for (const p of Object.values(d.query?.pages ?? {})) {
+      const webm = (p.videoinfo?.[0]?.derivatives ?? []).filter((x) => /webm/.test(x.type ?? ''));
+      const best = webm.sort((a, b) => Math.abs((a.height ?? 0) - 480) - Math.abs((b.height ?? 0) - 480))[0];
+      if (best?.src) src[p.title.replace(/^File:/, '')] = best.src;
+    }
+  }
+  for (const [id, v] of data) {
+    for (const x of v.items) {
+      if (!ok[id][x.file] || x.src) continue;
       // Películas largas: empezar pasado el rótulo inicial.
-      if (src) x.src = x.duration > 90 ? `${src}#t=${Math.round(x.duration * 0.1)}` : src;
+      if (src[x.file]) x.src = x.duration > 90 ? `${src[x.file]}#t=${Math.round(x.duration * 0.1)}` : src[x.file];
       else console.log(`  ! ${id}: sin versión reproducible: ${x.file}`);
     }
-    writeFileSync(path, JSON.stringify(data, null, 1));
-    console.log(`${id}: ${todo.length} vídeos aprobados con dirección`);
+    writeFileSync(join(DIR, 'video', `${id}.json`), JSON.stringify(v, null, 1));
   }
+  console.log(`${Object.keys(src).length} de ${need.size} vídeos aprobados con dirección`);
 }
 
 /**

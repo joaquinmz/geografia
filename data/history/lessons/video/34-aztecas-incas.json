@@ -1,6 +1,7 @@
 {
  "id": "34-aztecas-incas",
- "fetched": "2026-12-22T22:56:01.726Z",
+ "v": 3,
+ "fetched": "2026-12-23T16:30:01.077Z",
  "items": [
   {
    "file": "Templo mayor.ogv",
@@ -20,6 +21,32 @@
    "source": "commons",
    "scene": 2,
    "query": "The Templo Mayor"
+  },
+  {
+   "file": "Sacsayhuamán Cuzco (2011).webm",
+   "type": "video",
+   "w": 1920,
+   "h": 1080,
+   "duration": 11.032,
+   "author": "PIERRE ANDRE LECLERCQ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n_Cuzco_(2011).webm",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sacsayhuam%C3%A1n_Cuzco_%282011%29.webm/1280px-Sacsayhuam%C3%A1n_Cuzco_%282011%29.webm.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d4/Sacsayhuam%C3%A1n_Cuzco_%282011%29.webm/Sacsayhuam%C3%A1n_Cuzco_%282011%29.webm.480p.vp9.webm",
+   "desc": "Inca site Sacsayhuamán in Cusco, Peru.",
+   "date": "2011-11-17 14:06:44",
+   "cats": [
+    "GFDL",
+    "Sacsayhuamán",
+    "Self-published work",
+    "République du Pérou, by PIERRE ANDRE LECLERCQ",
+    "2011 in Cusco"
+   ],
+   "allowed": true,
+   "caption": {},
+   "source": "commons",
+   "via": "Sacsayhuamán"
   }
  ]
 }

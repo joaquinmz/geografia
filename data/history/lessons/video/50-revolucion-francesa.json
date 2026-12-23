@@ -1,6 +1,7 @@
 {
  "id": "50-revolucion-francesa",
- "fetched": "2026-12-23T00:48:02.938Z",
+ "v": 3,
+ "fetched": "2026-12-23T16:30:01.080Z",
  "items": [
   {
    "file": "Der Sturm auf die Bastille.webm",
@@ -39,6 +40,57 @@
    "source": "commons",
    "scene": 2,
    "query": "14 July 1789"
+  },
+  {
+   "file": "Rois et bâtisseurs, depuis Versailles - Émission intégrale - YouTube.webm",
+   "type": "video",
+   "w": 1920,
+   "h": 1080,
+   "duration": 6900.941,
+   "author": "Des Racines et des Ailes",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Rois_et_b%C3%A2tisseurs,_depuis_Versailles_-_%C3%89mission_int%C3%A9grale_-_YouTube.webm",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rois_et_b%C3%A2tisseurs%2C_depuis_Versailles_-_%C3%89mission_int%C3%A9grale_-_YouTube.webm/1280px-Rois_et_b%C3%A2tisseurs%2C_depuis_Versailles_-_%C3%89mission_int%C3%A9grale_-_YouTube.webm.jpg",
+   "src": null,
+   "desc": "Émission intégrale \"Des Racines et Des Ailes : Rois et bâtisseurs, depuis Versailles\" diffusée le 13/09/2017. Images de synthèse : Animéa, Frédéric Durillon- stagiaire : Laura Minet Photogrammétrie : IFAO. Olivier Onézime, Gaël Pollin Images du Centre d'Etudes Alexandrines – CeALEx Photographe sous-",
+   "date": "2017-09-13",
+   "cats": [
+    "Palace of Versailles",
+    "Des racines et des ailes",
+    "Videos of 2017"
+   ],
+   "allowed": true,
+   "caption": {},
+   "source": "commons",
+   "via": "Palace of Versailles"
+  },
+  {
+   "file": "Paris im Dauerkonflikt.webm",
+   "type": "video",
+   "w": 1920,
+   "h": 1080,
+   "duration": 66.101,
+   "author": "ZDF/Terra X/Bilderfest/Gunnar Mergner/Holger Neuhäuser/Katharina Weiss/M. Heß",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Paris_im_Dauerkonflikt.webm",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Paris_im_Dauerkonflikt.webm/1280px-Paris_im_Dauerkonflikt.webm.jpg",
+   "src": null,
+   "desc": "In Paris—on both the Rive Droite and the Rive Gauche—people have always fought for a better life. The climax came in 1789: revolutionaries stormed the Bastille, the old city fortress.",
+   "date": "2026-05-04",
+   "cats": [
+    "French Revolution",
+    "History of Paris",
+    "Bastille",
+    "Storming of the Bastille, 14 July 1789",
+    "Videos of 2026 from Germany",
+    "Videos of history of France"
+   ],
+   "allowed": true,
+   "caption": {},
+   "source": "commons",
+   "via": "French Revolution"
   }
  ]
 }

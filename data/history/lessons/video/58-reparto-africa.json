@@ -1,6 +1,7 @@
 {
  "id": "58-reparto-africa",
- "fetched": "2026-12-23T01:03:11.300Z",
+ "v": 3,
+ "fetched": "2026-12-23T16:30:01.081Z",
  "items": [
   {
    "file": "Canal de Suez Egypte, 1928.webm",
@@ -20,6 +21,35 @@
    "source": "commons",
    "scene": 0,
    "query": "The Suez Canal"
+  },
+  {
+   "file": "Container Ship Dashcam Around The World In 70 Days Timelapse, 4k, 60fps.webm",
+   "type": "video",
+   "w": 1920,
+   "h": 1080,
+   "duration": 1723.741,
+   "author": "Jonathan Fielding",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "pageUrl": "https://commons.wikimedia.org/wiki/File:Container_Ship_Dashcam_Around_The_World_In_70_Days_Timelapse,_4k,_60fps.webm",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Container_Ship_Dashcam_Around_The_World_In_70_Days_Timelapse%2C_4k%2C_60fps.webm/1280px-Container_Ship_Dashcam_Around_The_World_In_70_Days_Timelapse%2C_4k%2C_60fps.webm.jpg",
+   "src": null,
+   "desc": "Over 250,000 combined over a 70 day period documenting the voyage of a neopanamax container ship. The route starts at Hong Kong in mid-November 2017, and is a circular route continuously sailing east. There are a few compression artifacts (glitchiness) that I have been unable to remove. The ports ar",
+   "date": "2018-03-18",
+   "cats": [
+    "Port of Baltimore",
+    "Suez Canal",
+    "Ambient music",
+    "Port of New York and New Jersey",
+    "Videos of 2018",
+    "Videos with music",
+    "Time-lapse videos of transport",
+    "Videos of ports and harbours"
+   ],
+   "allowed": true,
+   "caption": {},
+   "source": "commons",
+   "via": "Suez Canal"
   }
  ]
 }
