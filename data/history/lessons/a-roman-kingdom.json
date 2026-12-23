@@ -1,0 +1,253 @@
+{
+ "id": "a-roman-kingdom",
+ "title": {
+  "es": "Monarquía romana",
+  "en": "Roman Kingdom"
+ },
+ "era": {
+  "year": [
+   -753,
+   -305
+  ]
+ },
+ "style": "parchment",
+ "auto": true,
+ "sources": [
+  "en:Roman Kingdom",
+  "es:Monarquía romana"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Monarquía romana",
+    "en": "Roman Kingdom"
+   },
+   "year": -753,
+   "camera": {
+    "center": [
+     12.4833,
+     41.8833
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Monarquía romana",
+     "label": {
+      "es": "Monarquía romana",
+      "en": "Roman Kingdom"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La Monarquía romana fue el periodo más antiguo de la historia de la Antigua Roma durante el cual el Estado romano estuvo gobernado por reyes.",
+    "en": "The Roman Kingdom, also known as the Roman monarchy and the regal period of ancient Rome, was the earliest period of Roman history, when the city and its territory were ruled by kings."
+   },
+   "photo": "Platner_-_Ancient_Rome_city_growth.jpg",
+   "videoQuery": [
+    "Roman Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Nacimiento de Roma",
+    "en": "Roman Kingdom"
+   },
+   "year": -753,
+   "card": {
+    "es": "753 a. C.",
+    "en": "753 BC"
+   },
+   "camera": {
+    "center": [
+     12.4833,
+     41.8833
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El origen de la ciudad de Roma puede situarse especialmente cerca del monte Palatino, junto al río Tíber, en un punto en el cual existía un vado natural que permitía su cruce y, además, era navegable desde el mar únicamente hasta esa posición. En ese punto el río discurría entre varias colinas excavadas por su…",
+    "en": "According to tradition, the Roman Kingdom began with the city's founding c. 753 BC, with settlements around the Palatine Hill along the river Tiber in central Italy, and ended with the overthrow of the kings and the establishment of the Roman Republic c. 509 BC."
+   },
+   "videoQuery": [
+    "Roman Kingdom",
+    "Roman Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Características",
+    "en": "Origin"
+   },
+   "year": -753,
+   "camera": {
+    "center": [
+     12.4833,
+     41.8833
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Antes de su etapa republicana, Roma fue una monarquía gobernada por reyes. Todos los reyes, excepto Rómulo, fueron elegidos por la gente de Roma para gobernar de forma vitalicia, y ninguno de ellos usó la fuerza militar para acceder al trono.",
+    "en": "The site of the founding of the Roman Kingdom included a ford where one could cross the river Tiber in central Italy. The Palatine Hill and hills surrounding it provided easily defensible positions in the wide fertile plain surrounding them."
+   },
+   "videoQuery": [
+    "Roman Kingdom Origin",
+    "Roman Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reyes de Roma",
+    "en": "Origin"
+   },
+   "year": -753,
+   "camera": {
+    "center": [
+     12.4833,
+     41.8833
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Rómulo no solo fue el primer rey romano, sino también su fundador, junto a su gemelo Remo.",
+    "en": "Each of these features contributed to the success of the city. The traditional version of Roman history, which has come down principally through Livy, Plutarch, and Dionysius of Halicarnassus, recounts that a series of seven kings ruled the settlement in Rome's first centuries."
+   },
+   "videoQuery": [
+    "Roman Kingdom Origin",
+    "Roman Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Ejército",
+    "en": "Monarchy"
+   },
+   "year": -753,
+   "camera": {
+    "center": [
+     12.4833,
+     41.8833
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Cada curia aportaba cien soldados de infantería, que conformaban la centuria, y diez soldados de caballería, que se convertirían en la decuria. El ejército estuvo compuesto, pues, de tres mil infantes, llamados pedites, y trescientos jinetes, llamados équites.",
+    "en": "The kings following Romulus, the city's founder, were elected by the people of Rome to serve for life, and did not rely upon military force to gain or keep the throne."
+   },
+   "videoQuery": [
+    "Roman Kingdom Monarchy",
+    "Roman Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "Monarchy"
+   },
+   "year": -753,
+   "camera": {
+    "center": [
+     12.4833,
+     41.8833
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La economía romana se sustentaba en la agricultura y la ganadería, por toda la ciudad habían pequeñas comunidades agrícolas, normalmente compuestas por esclavos y campesinos, pero conforme pasaba el tiempo, los romanos introdujeron el arado, molinos más eficaces, como el de grano, la prensa de aceite, técnicas de regadío y el uso de abono. Mientras…",
+    "en": "The only king to break fully with this tradition was Lucius Tarquinius Superbus, the final king, who according to tradition seized power from his predecessor and ruled as a tyrant."
+   },
+   "videoQuery": [
+    "Roman Kingdom Monarchy",
+    "Roman Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cargos públicos tras la monarquía",
+    "en": "Kings of Rome"
+   },
+   "year": -305,
+   "card": {
+    "es": "305 a. C.",
+    "en": "305 BC"
+   },
+   "camera": {
+    "center": [
+     12.4833,
+     41.8833
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Para sustituir el liderazgo de los reyes, se creó expresamente un nuevo cargo con el título de pretor, que en el año 305 a. C. fue cambiado a cónsul. Inicialmente, el cónsul poseía todos los poderes que antaño pertenecían al rey, compartidos con otro colega consular.",
+    "en": "Dates follow Livy's chronology of reign-lengths. Consult particular article for details of each king. Son of the Vestal Virgin Rhea Silvia, ostensibly by the god Mars, the legendary Romulus was Rome's founder and first king."
+   },
+   "videoQuery": [
+    "Roman Kingdom Kings of Rome",
+    "Roman Kingdom"
+   ]
+  },
+  {
+   "title": {
+    "es": "La vuelta al sistema monárquico",
+    "en": "Kings of Rome"
+   },
+   "year": -305,
+   "camera": {
+    "center": [
+     12.4833,
+     41.8833
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Con la ascensión al poder de Julio César y su hijo adoptivo César Augusto se asiste a la paulatina restauración del poder real. Julio César fue elegido pontifex maximus y dictador vitalicio, lo que en la práctica le confería mayores poderes que los antiguos reyes.",
+    "en": "After he and his twin brother Remus had deposed King Amulius of Alba and reinstated the king's brother and their grandfather Numitor to the throne, they decided to build a city in the area where they had been abandoned as infants."
+   },
+   "videoQuery": [
+    "Roman Kingdom Kings of Rome",
+    "Roman Kingdom"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Monarquía romana fue el periodo más antiguo de la historia de la Antigua Roma durante el cual el Estado romano estuvo gobernado por reyes.",
+   "Antes de su etapa republicana, Roma fue una monarquía gobernada por reyes.",
+   "La economía romana se sustentaba en la agricultura y la ganadería, por toda la ciudad habían pequeñas comunidades agrícolas, normalmente compuestas por esclavos y campesinos, pero conforme pasaba el tiempo, los romanos introdujeron el arado, molinos más eficaces, como el de grano, la prensa de aceite, técnicas de regadío y el uso de abono.",
+   "Con la ascensión al poder de Julio César y su hijo adoptivo César Augusto se asiste a la paulatina restauración del poder real."
+  ],
+  "en": [
+   "The Roman Kingdom, also known as the Roman monarchy and the regal period of ancient Rome, was the earliest period of Roman history, when the city and its territory were ruled by kings.",
+   "The site of the founding of the Roman Kingdom included a ford where one could cross the river Tiber in central Italy.",
+   "The only king to break fully with this tradition was Lucius Tarquinius Superbus, the final king, who according to tradition seized power from his predecessor and ruled as a tyrant.",
+   "After he and his twin brother Remus had deposed King Amulius of Alba and reinstated the king's brother and their grandfather Numitor to the throne, they decided to build a city in the area where they had been abandoned as infants."
+  ]
+ }
+}

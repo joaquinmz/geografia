@@ -1,0 +1,257 @@
+{
+ "id": "a-roman-republic",
+ "title": {
+  "es": "República romana",
+  "en": "Roman Republic"
+ },
+ "era": {
+  "year": [
+   -509,
+   -27
+  ]
+ },
+ "style": "parchment",
+ "auto": true,
+ "sources": [
+  "en:Roman Republic",
+  "es:República romana"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "República romana",
+    "en": "Roman Republic"
+   },
+   "year": -509,
+   "card": {
+    "es": "509 a. C.",
+    "en": "509 BC"
+   },
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:República romana",
+     "label": {
+      "es": "República romana",
+      "en": "Roman Republic"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La República romana fue un periodo de la historia de Roma caracterizado por el régimen republicano como forma de estado, que se extiende desde el 509 a. C., cuando se puso fin a la monarquía romana con la expulsión del último rey, Lucio Tarquinio el Soberbio, hasta el 27 a. C., fecha en que tuvo…",
+    "en": "The Roman Republic was the era of classical Roman civilisation beginning with the overthrow of the Roman Kingdom and ending in 27 BC with the establishment of the Roman Empire following the War of Actium."
+   },
+   "photo": "Roman_republic,_territory_44_BC.svg",
+   "videoQuery": [
+    "Roman Republic"
+   ]
+  },
+  {
+   "title": {
+    "es": "República romana",
+    "en": "History"
+   },
+   "year": -509,
+   "card": {
+    "es": "509 a. C.",
+    "en": "509 BC"
+   },
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante este período, el control de Roma se expandió desde los alrededores inmediatos de la ciudad hasta convertirse en la potencia hegemónica del mundo mediterráneo entero.",
+    "en": "Rome had been ruled by monarchs since its foundation. These monarchs were elected, for life, by the men of the Roman Senate. The last Roman monarch was called Tarquin the Proud, who in traditional histories was expelled from Rome in 509 BC because his son, Sextus Tarquinius, raped a noblewoman, Lucretia."
+   },
+   "videoQuery": [
+    "Roman Republic History",
+    "Roman Republic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia política",
+    "en": "Constitutional system"
+   },
+   "year": -509,
+   "card": {
+    "es": "509 a. C.",
+    "en": "509 BC"
+   },
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Según la leyenda, Tarquinio el Soberbio fue derrocado en 509 a. C. por un grupo de nobles liderados por Lucio Junio Bruto. Se dice que Tarquinio hizo una serie de intentos para retomar el trono, incluida la Conspiración tarquiniana, la guerra contra Veyes y Tarquinia, y finalmente la guerra entre Roma y Clusium, todos sin éxito.",
+    "en": "The constitutional history of the Roman Republic began with the revolution that overthrew the monarchy in 509 BC and ended with constitutional reforms that transformed the Republic into what would effectively be the Roman Empire, in 27 BC. The Roman Republic's constitution was a constantly evolving, unwritten set of guidelines and principles passed down mainly…"
+   },
+   "videoQuery": [
+    "Roman Republic Constitutional system",
+    "Roman Republic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia política",
+    "en": "Military"
+   },
+   "year": -509,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La monarquía histórica probablemente se derrocó rápidamente, pero los cambios constitucionales que ocurrieron inmediatamente después posiblemente no fueron tan extensos como la leyenda sugiere. Quizás el cambio más importante fue el del líder ejecutivo.",
+    "en": "Rome's military secured Rome's territory and borders and helped to impose tribute on conquered peoples. Rome's armies had a formidable reputation; but Rome also \"produced share of incompetents\" and catastrophic defeats."
+   },
+   "videoQuery": [
+    "Roman Republic Military",
+    "Roman Republic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia militar",
+    "en": "Social structure"
+   },
+   "year": -509,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el período real, Roma se caracterizó por ser un pequeño asentamiento cuyas relaciones exteriores se limitaban a guerras locales y pequeñas disputas con sus vecinos. En los primeros años de su existencia, su territorio se extendía por unos 7 kilómetros en todas direcciones y medía alrededor de 150 kilómetros cuadrados.",
+    "en": "Citizen families were headed by the family's oldest male, the pater familias, who was lawfully entitled to exercise complete authority over family property and all family members. Citizenship offered legal protection and rights, but citizens who offended Rome's traditional moral code could be declared infamous and lose certain legal and social privileges."
+   },
+   "videoQuery": [
+    "Roman Republic Social structure",
+    "Roman Republic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia militar",
+    "en": "People and economy"
+   },
+   "year": -509,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Sin embargo, incluso durante el período monárquico, sus dominios se expandieron sustancialmente: bajo Tulo Hostilio Alba Longa fue sometida y bajo Anco Marcio las fronteras se expandieron hacia la costa. Durante el reinado del Servio Tulio, Roma ya se había convertido en la principal ciudad del Lacio, económica y militarmente.",
+    "en": "As the Romans continued to conquer the Mediterranean basin, it became fully integrated with the wider Mediterranean economy, a process which completed during the first century BC. The population of the republic expanded considerably during the centuries of its existence; indeed, the vastness of the Roman citizen population was part of how it was able to mobilise such expansive military power."
+   },
+   "videoQuery": [
+    "Roman Republic People and economy",
+    "Roman Republic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sociedad",
+    "en": "Religion"
+   },
+   "year": -509,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Era una sociedad basada en los estamentos. La nueva aristocracia romana estaba formada por la antigua aristocracia patricia y los nuevos ciudadanos ricos, en oposición a la mayoría de los plebeyos y a algunos patricios empobrecidos.",
+    "en": "Each king thereafter was credited with some form of divinely approved innovation, adaptation or reform. An Imperial-era source claims that the Republic's first consul, Brutus, effectively abolished human sacrifice to the goddess Mania, instituted by the last king, Tarquinius."
+   },
+   "videoQuery": [
+    "Roman Republic Religion",
+    "Roman Republic"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sociedad",
+    "en": "Cities, towns and villas"
+   },
+   "year": -509,
+   "camera": {
+    "center": [
+     12.5,
+     41.9
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Aunque en su origen los plebeyos estaban bajo el dominio de los patricios, tras la caída de la monarquía, estos obtuvieron mejoras de forma progresiva.",
+    "en": "The city rapidly outgrew its original sacred boundary, and its first city walls. Rome's first aqueduct, built during the Punic wars crisis, provided a plentiful, clean water supply. The building of further aqueducts led to the city's expansion and the establishment of public baths as a central feature of Roman culture."
+   },
+   "videoQuery": [
+    "Roman Republic Cities, towns and villas",
+    "Roman Republic"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La República romana fue un periodo de la historia de Roma caracterizado por el régimen republicano como forma de estado, que se extiende desde el 509 a. C., cuando se puso fin a la monarquía romana con la expulsión del último rey, Lucio Tarquinio el Soberbio, hasta el 27 a. C., fecha en que tuvo…",
+   "Según la leyenda, Tarquinio el Soberbio fue derrocado en 509 a. C. por un grupo de nobles liderados por Lucio Junio Bruto.",
+   "Sin embargo, incluso durante el período monárquico, sus dominios se expandieron sustancialmente: bajo Tulo Hostilio Alba Longa fue sometida y bajo Anco Marcio las fronteras se expandieron hacia la costa.",
+   "Aunque en su origen los plebeyos estaban bajo el dominio de los patricios, tras la caída de la monarquía, estos obtuvieron mejoras de forma progresiva."
+  ],
+  "en": [
+   "The Roman Republic was the era of classical Roman civilisation beginning with the overthrow of the Roman Kingdom and ending in 27 BC with the establishment of the Roman Empire following the War of Actium.",
+   "The constitutional history of the Roman Republic began with the revolution that overthrew the monarchy in 509 BC and ended with constitutional reforms that transformed the Republic into what would effectively be the Roman Empire, in 27 BC. The Roman Republic's constitution was a constantly evolving, unwritten set of guidelines and principles passed down mainly…",
+   "As the Romans continued to conquer the Mediterranean basin, it became fully integrated with the wider Mediterranean economy, a process which completed during the first century BC. The population of the republic expanded considerably during the centuries of its existence; indeed, the vastness of the Roman citizen population was part of how it was able to mobilise such expansive military power.",
+   "The city rapidly outgrew its original sacred boundary, and its first city walls."
+  ]
+ }
+}

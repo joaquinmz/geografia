@@ -1,0 +1,260 @@
+{
+ "id": "a-battle-of-marathon",
+ "title": {
+  "es": "Batalla de Maratón",
+  "en": "Battle of Marathon"
+ },
+ "era": {
+  "year": [
+   -500,
+   1855
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Battle of Marathon",
+  "es:Batalla de Maratón"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Batalla de Maratón",
+    "en": "Battle of Marathon"
+   },
+   "year": -490,
+   "card": {
+    "es": "490 a. C.",
+    "en": "490 BC"
+   },
+   "camera": {
+    "center": [
+     23.9783,
+     38.1181
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "300"
+   ],
+   "markers": [
+    {
+     "place": "en:Battle of Marathon",
+     "label": {
+      "es": "Batalla de Maratón",
+      "en": "Battle of Marathon"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La batalla de Maratón fue un enfrentamiento armado que definió el desenlace de la primera guerra médica. Ocurrió el 12 de septiembre del 490 a. C. y tuvo lugar en los campos y la playa de la ciudad de Maratón, situada a pocos kilómetros de Atenas, en la costa este de Ática.",
+    "en": "The Battle of Marathon took place in 490 BC during the first Persian invasion of Greece. It was fought between the citizens of Athens, aided by Plataea, against a Persian force commanded by Datis and Artaphernes."
+   },
+   "photo": "Scene_of_the_Battle_of_Marathon.jpg",
+   "videoQuery": [
+    "Battle of Marathon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Fuentes históricas",
+    "en": "Background"
+   },
+   "year": -490,
+   "camera": {
+    "center": [
+     23.9783,
+     38.1181
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La fuente histórica fundamental de la batalla es el historiador griego Heródoto, que describe los acontecimientos en el libro VI, en los párrafos 102-117 de su Historia desde el origen de los acontecimientos a fin de preservarlos del olvido. Sin embargo, él personalmente no estuvo envuelto en los conflictos de la Grecia de su tiempo…",
+    "en": "The first Persian invasion of Greece had its immediate roots in the Ionian Revolt, the earliest phase of the Greco-Persian Wars. However, it was also the result of the longer-term interaction between the Greeks and Persians."
+   },
+   "videoQuery": [
+    "Battle of Marathon Background",
+    "Battle of Marathon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto",
+    "en": "Background"
+   },
+   "year": -500,
+   "card": {
+    "es": "500 a. C.",
+    "en": "500 BC"
+   },
+   "camera": {
+    "center": [
+     23.9783,
+     38.1181
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los autores antiguos remontaban los orígenes de la primera guerra médica a la ya mencionada revuelta jónica, inscrito de hecho en el vasto movimiento expansionista del Imperio aqueménida. Darío I ya había puesto el pie en Europa, con la conquista de Tracia y la sumisión del Reino de Macedonia, que fue forzado a sumarse a…",
+    "en": "In 500 BC the Persian Empire was still relatively young and highly expansionistic, but prone to revolts amongst its subject peoples. Moreover, the Persian King Darius was a usurper, and had spent considerable time extinguishing revolts against his rule."
+   },
+   "videoQuery": [
+    "Battle of Marathon Background",
+    "Battle of Marathon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Fecha de la batalla",
+    "en": "Date of the battle"
+   },
+   "year": 1855,
+   "card": {
+    "es": "1855",
+    "en": "1855"
+   },
+   "camera": {
+    "center": [
+     23.9783,
+     38.1181
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Heródoto facilita una fecha del calendario lunisolar, del que cada ciudad griega tenía su variante. Los cálculos astronómicos permiten obtener una fecha en el calendario juliano proléptico. En 1855, August Böckh determinó que la batalla tuvo lugar el 12 de septiembre de 490 a. C., fecha comúnmente admitida.",
+    "en": "August Böckh in 1855 concluded that the battle took place on September 12, 490 BC in the Julian calendar, and this is the conventionally accepted date. However, this depends on when exactly the Spartans held their festival and it is possible that the Spartan calendar was one month ahead of that of Athens."
+   },
+   "videoQuery": [
+    "Battle of Marathon Date of the battle",
+    "Battle of Marathon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Batalla",
+    "en": "Date of the battle"
+   },
+   "year": 1855,
+   "camera": {
+    "center": [
+     23.9783,
+     38.1181
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El ejército ateniense, capitaneado por Milcíades el Joven, el strategos ateniense más experimentado en la lucha contra los persas, fue enviado a bloquear las salidas de la llanura de Maratón para impedir el avance del ejército aqueménida por tierra. Paralelamente, Fidípides, un corredor mensajero, fue despachado para solicitar refuerzos a Esparta.",
+    "en": "Herodotus mentions for several events a date in the lunisolar calendar, of which each Greek city-state used a variant. Astronomical computation allows us to derive an absolute date in the proleptic Julian calendar which is much used by historians as the chronological frame."
+   },
+   "videoQuery": [
+    "Battle of Marathon Date of the battle",
+    "Battle of Marathon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Carrera hacia Atenas",
+    "en": "Opposing forces"
+   },
+   "year": 1855,
+   "camera": {
+    "center": [
+     23.9783,
+     38.1181
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de esta victoria, los griegos debían prevenir una segunda ofensiva persa con el ataque de sus mejores tropas que habían reembarcado después de la batalla, según Heródoto, antes de la derrota según los historiadores contemporáneos. Los Leóntidas y los Antióquidas, los efectivos de las tropas situadas en el centro de la falange y que…",
+    "en": "Herodotus does not give a figure for the size of the Athenian army. However, Cornelius Nepos, Pausanias and Plutarch all give the figure of 9,000 Athenians and 1,000 Plataeans; while Justin suggests that there were 10,000 Athenians and 1,000 Plataeans."
+   },
+   "videoQuery": [
+    "Battle of Marathon Opposing forces",
+    "Battle of Marathon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Balance militar",
+    "en": "Opposing forces"
+   },
+   "year": 1855,
+   "camera": {
+    "center": [
+     23.9783,
+     38.1181
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Heródoto estima en 6400 los cuerpos de guerreros persas contabilizados en el campo de batalla. La cifra de los desaparecidos en los pantanos se desconoce. Siete naves fueron capturadas. Arroja un balance de 192 atenienses muertos y 11 plateos.",
+    "en": "These numbers are highly comparable to the number of troops Herodotus says that the Athenians and Plataeans sent to the Battle of Plataea 11 years later. Pausanias noticed on the monument to the battle the names of former slaves who were freed in exchange for military services."
+   },
+   "videoQuery": [
+    "Battle of Marathon Opposing forces",
+    "Battle of Marathon"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias, implicaciones y rédito",
+    "en": "Strategic and tactical considerations"
+   },
+   "year": 1855,
+   "camera": {
+    "center": [
+     23.9783,
+     38.1181
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A los muertos de Maratón se les concedió un honor especial: fueron enterrados donde murieron, y no en el cementerio del Cerámico de Atenas. Simónides de Ceos compuso el dístico elegiaco grabado en la tumba:",
+    "en": "From a strategic point of view, the Athenians had some disadvantages at Marathon. In order to face the Persians in battle, the Athenians had to summon all available hoplites; even then they were still probably outnumbered at least 2 to 1."
+   },
+   "videoQuery": [
+    "Battle of Marathon Strategic and tactical considerations",
+    "Battle of Marathon"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La batalla de Maratón fue un enfrentamiento armado que definió el desenlace de la primera guerra médica.",
+   "Los autores antiguos remontaban los orígenes de la primera guerra médica a la ya mencionada revuelta jónica, inscrito de hecho en el vasto movimiento expansionista del Imperio aqueménida.",
+   "Después de esta victoria, los griegos debían prevenir una segunda ofensiva persa con el ataque de sus mejores tropas que habían reembarcado después de la batalla, según Heródoto, antes de la derrota según los historiadores contemporáneos.",
+   "A los muertos de Maratón se les concedió un honor especial: fueron enterrados donde murieron, y no en el cementerio del Cerámico de Atenas."
+  ],
+  "en": [
+   "The Battle of Marathon took place in 490 BC during the first Persian invasion of Greece.",
+   "In 500 BC the Persian Empire was still relatively young and highly expansionistic, but prone to revolts amongst its subject peoples.",
+   "Herodotus does not give a figure for the size of the Athenian army.",
+   "From a strategic point of view, the Athenians had some disadvantages at Marathon."
+  ]
+ }
+}
