@@ -24,6 +24,8 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
+  // Los vídeos los pide el navegador por trozos y pesan demasiado para la caché.
+  if (url.pathname.endsWith('.mp4')) return;
 
   // Network-first para mantener actualizaciones frescas, con fallback a caché offline
   event.respondWith(
