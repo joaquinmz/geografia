@@ -191,7 +191,8 @@ function planOf(lesson: Lesson, idx: number, speed: number, bad: Record<string, 
   }
   if (whole && full.length) full[full.length - 1].end = 1e9;
   const fullEnd = whole ? 1e9 : t;
-  let u = fullEnd + 2000;
+  // La cifra grande ocupa ese hueco durante casi cinco segundos: el recuadro espera a que se vaya.
+  let u = fullEnd + (s.stat ? 5000 : 2000);
   for (const v of rest) {
     if (u + INSET_MS > total + 4000) break;
     insets.push({ v, start: u, end: u + INSET_MS });
@@ -1047,6 +1048,16 @@ export const LessonPlayer: React.FC<Props> = ({
   const slot = slotNow >= 0 ? slotNow : Math.max(0, plan.full.length - 1);
   const slotVisual = plan.full[slot]?.v;
   const insetNow = plan.insets.find((f) => elapsed >= f.start && elapsed < f.end);
+  // Los recuadros se bajan antes de que les toque: solo aparecen con la foto ya cargada.
+  useEffect(() => {
+    plan.insets.forEach(({ v }) => {
+      if (v.kind !== 'image') return;
+      const img = new Image();
+      img.onload = () => markLoaded(v.url);
+      img.onerror = () => setBadUrl((b) => (b[v.url] ? b : { ...b, [v.url]: true }));
+      img.src = v.url;
+    });
+  }, [plan, markLoaded]);
   const capOf = (v?: Visual) => (v?.caption ? v.caption[lang] : undefined);
   const inPhoto = !ended && !intro && elapsed < photoMs;
 
@@ -1288,7 +1299,7 @@ export const LessonPlayer: React.FC<Props> = ({
       )}
 
       {/* Recuadros documentales sobre el mapa */}
-      {!ended && !intro && !inPhoto && !askOpen && insetNow && !badUrl[insetNow.v.url] && (
+      {!ended && !intro && !inPhoto && !askOpen && insetNow && !badUrl[insetNow.v.url] && (insetNow.v.kind === 'video' || loadedUrl[insetNow.v.url]) && (
         <div
           key={`in-${idx}-${insetNow.start}`}
           className="doc-inset pointer-events-none absolute right-3 z-30 w-[46%] max-w-[260px]"

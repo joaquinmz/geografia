@@ -1,6 +1,6 @@
 import maplibregl from 'maplibre-gl';
 import type { Lang } from '../../../lib/i18n';
-import type { Lesson, LngLat } from './types';
+import type { Lesson, LessonScene, LngLat } from './types';
 
 /**
  * Fronteras de la época en el mapa de las clases. Datos: Cliopatria (Seshat), CC BY 4.0, preparados por
@@ -80,16 +80,32 @@ const says = (text: string, name: string) => {
   return i >= 0 && !/[\p{L}]/u.test(text[i - 1] ?? ' ') && !/[\p{L}]/u.test(text[i + name.length] ?? ' ');
 };
 
-/** Protagonistas: los estados que son tema de la clase o que la escena nombra. */
+/** Primeras palabras que por sí solas no dicen de qué estado se habla. */
+const VAGUE = /^(northern|southern|eastern|western|second|former|united|middle|republic|kingdom|empire|principality|sultanate|central|people|federal)$/i;
+
+const STATE = / (Empire|Kingdom|Dynasty|Caliphate|Republic|Sultanate|Khanate|Khaganate)$/;
+
+/** Cuánto nombra una escena a un estado: 2, por su nombre; 1, por el país o el gentilicio («France», «Achaemenid»). */
+function mentions(r: Row, s: LessonScene) {
+  const names = [r.n, r.w?.replace(/ \(.*\)$/, '')];
+  if (names.some((n) => n && says(s.text.en, n)) || (r.es && says(s.text.es, r.es))) return 2;
+  const place = r.n.split(' of ')[1];
+  if (place && place !== 'America' && says(s.text.en, place)) return 1;
+  const first = r.n.split(' ')[0];
+  return first.length > 5 && STATE.test(r.n) && !VAGUE.test(first) && says(s.text.en, first) ? 1 : 0;
+}
+
+/**
+ * Protagonistas, por orden: el tema de la clase, los que presenta la primera escena, los que salen en varias
+ * escenas y los que nombra esta. Los tres primeros grupos siguen en color aunque la escena no los nombre.
+ */
 function heroesOf(lesson: Lesson, idx: number, rows: Row[]): Row[] {
-  const s = lesson.scenes[idx];
   const topics = new Set(lesson.sources.filter((x) => x.lang === 'en').map((x) => x.title.toLowerCase()));
   const score = (r: Row) => {
-    if (r.w && topics.has(r.w.toLowerCase())) return 3;
-    if (says(s.text.en, r.n) || (r.es && says(s.text.es, r.es))) return 2;
-    // «Kingdom of France» también cuenta cuando la escena dice solo «France».
-    const place = r.n.split(' of ')[1];
-    return place && says(s.text.en, place) ? 1 : 0;
+    if (r.w && topics.has(r.w.toLowerCase())) return 5;
+    if (mentions(r, lesson.scenes[0]) === 2) return 4;
+    if (lesson.scenes.filter((s) => mentions(r, s)).length >= 3) return 3;
+    return mentions(r, lesson.scenes[idx]);
   };
   return rows
     .map((r) => ({ r, p: score(r) }))
@@ -107,7 +123,7 @@ export async function stageFor(lesson: Lesson, idx: number): Promise<Stage | nul
   const now = at(await loadChunk(chunkOf(year)), year);
   if (!now.length) return null;
   const heroes = heroesOf(lesson, idx, now);
-  // Mismo color para el mismo estado durante toda la escena; el primero es el más importante.
+  // El orden de los protagonistas es estable, así que el tema de la clase conserva su color entre escenas.
   const color = new Map(heroes.map((h, i) => [h.n, COLORS[i]]));
   const paint = (rows: Row[]): Hero[] =>
     rows.filter((r) => color.has(r.n)).map((r) => ({ ...r, color: color.get(r.n)! }));
