@@ -364,20 +364,23 @@ const HistoryMap: React.FC = () => {
   // Ficha del punto elegido.
   useEffect(() => {
     if (!selected) return;
-    setDetail(undefined);
     saveProgress((p) => (p.seen.includes(selected.id) ? p : { ...p, seen: [...p.seen, selected.id] }));
-    let cancelled = false;
-    loadDetail(selected.id).then((d) => !cancelled && setDetail(d));
     if (!storyRef.current)
       mapRef.current?.easeTo({
         center: [selected.lon, selected.lat],
         padding: { top: 0, left: 0, right: 0, bottom: window.innerWidth < 768 ? window.innerHeight * 0.55 : 0 },
         duration: 600,
       });
+  }, [selected]);
+  useEffect(() => {
+    if (!selected) return;
+    setDetail(undefined);
+    let cancelled = false;
+    void loadDetail(selected.id, lang).then((d) => !cancelled && setDetail(d));
     return () => {
       cancelled = true;
     };
-  }, [selected]);
+  }, [selected, lang]);
 
   const toggleCategory = useCallback(
     (cat: string) => setActive((a) => (a.includes(cat) ? a.filter((c) => c !== cat) : [...a, cat])),

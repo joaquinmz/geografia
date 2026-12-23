@@ -27,6 +27,7 @@ import { Mascot, MASCOTS, type MascotSpecies, type MascotState } from './Mascot'
 import { pickAnswerReaction, profileOf } from './mascotVoice';
 import type { HistoryProgress } from './progress';
 import { addBorders, BORDERS_CREDITS, labelBorders, stageFor, type Stage } from './borders';
+import { DocPhoto } from './DocPhoto';
 import { adaptQuality } from './quality';
 import { addRelief, RELIEF_CREDITS } from './relief';
 import { matchPlace } from './places';
@@ -1246,14 +1247,14 @@ export const LessonPlayer: React.FC<Props> = ({
                 />
               )
             ) : (
-              <img
+              <DocPhoto
                 key={k}
-                src={f.v.url}
-                alt=""
-                className={`doc-layer absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
-                  on && ready ? 'opacity-100' : 'opacity-0'
-                } ${on && !calm ? KB[(k + idx) % KB.length] : ''}`}
-                style={on ? { animationDuration: `${dur}ms` } : undefined}
+                url={f.v.url}
+                on={on}
+                ready={ready}
+                motion={calm ? '' : KB[(k + idx) % KB.length]}
+                back={(k + idx) % 2 === 1}
+                ms={dur}
                 onLoad={() => markLoaded(f.v.url)}
                 onError={() => setBadUrl((b) => ({ ...b, [f.v.url]: true }))}
               />

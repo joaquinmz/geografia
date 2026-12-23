@@ -35,11 +35,11 @@ export const PlaceCard: React.FC<{ card: MoreCard; lang: Lang; onClose: () => vo
     goOn.current?.focus({ preventScroll: true });
     if (card.kind !== 'place') return;
     let alive = true;
-    void loadDetail(card.match.point.id).then((d) => alive && setDetail(d));
+    void loadDetail(card.match.point.id, lang).then((d) => alive && setDetail(d));
     return () => {
       alive = false;
     };
-  }, [card]);
+  }, [card, lang]);
 
   const place = card.kind === 'place' ? card.match : null;
   const title = card.kind === 'place' ? detail?.name ?? card.match.point.n : card.name;
@@ -101,7 +101,7 @@ export const PlaceCard: React.FC<{ card: MoreCard; lang: Lang; onClose: () => vo
             <p className="mt-2 text-sm text-slate-400">{es ? 'Cargando…' : 'Loading…'}</p>
           ) : detail ? (
             <>
-              <p lang="es" className="mt-2 text-base leading-relaxed text-slate-200">
+              <p lang={detail.lang ?? 'es'} className="mt-2 text-base leading-relaxed text-slate-200">
                 {detail.summary}
               </p>
               <a
@@ -112,6 +112,7 @@ export const PlaceCard: React.FC<{ card: MoreCard; lang: Lang; onClose: () => vo
               >
                 Wikipedia <ExternalLink size={14} />
               </a>
+              {detail.quote && <span className="ml-2 text-xs text-slate-400">CC BY-SA 4.0</span>}
             </>
           ) : (
             <p className="mt-2 text-sm text-slate-400">

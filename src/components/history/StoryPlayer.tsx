@@ -2,7 +2,8 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import maplibregl from 'maplibre-gl';
 import { ChevronLeft, ChevronRight, Pause, Play, Volume2, VolumeX, X } from 'lucide-react';
 import { SATELLITE_ENABLED } from '../../lib/satellite';
-import { useLang } from '../../lib/i18n';
+import { countryName, useLang, type Lang } from '../../lib/i18n';
+import { yearLabel as labelOf } from './lessons/format';
 import { CATEGORY_META } from './icons';
 import { PointQuiz } from './PointQuiz';
 import { COUNTRY_BY_ID, distanceKm } from './quiz';
@@ -16,7 +17,6 @@ type SceneId = 'intro' | 'time' | 'text' | 'near' | 'quiz';
 interface Scene { id: SceneId; ms: number; index?: number }
 
 const NOW = new Date().getFullYear();
-const yearLabel = (y: number) => (y < 0 ? `${-y} a. C.` : String(y));
 
 // Escala de la línea del tiempo por tramos: la Antigüedad comprimida y los últimos siglos amplios.
 const STOPS: [number, number][] = [[-3000, 0], [0, 0.22], [1000, 0.42], [1500, 0.6], [1800, 0.8], [NOW, 1]];
@@ -30,17 +30,22 @@ function timeX(y: number) {
   return 1;
 }
 
+function countryOf(p: HistoryPoint) {
+  const c = p.k ? COUNTRY_BY_ID.get(p.k) : undefined;
+  return c && countryName(c.name, c.iso2);
+}
+
 function sentencesOf(text: string) {
   return text.split(/(?<=[.!?…])\s+(?=[A-ZÁÉÍÓÚÑ¿¡«"])/).filter((s) => s.trim().length > 0).slice(0, 5);
 }
 
-function speak(text: string, on: boolean) {
+function speak(text: string, on: boolean, lang: Lang) {
   if (!('speechSynthesis' in window)) return;
   window.speechSynthesis.cancel();
   if (!on || !text) return;
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'es-ES';
-  const voice = window.speechSynthesis.getVoices().find((v) => v.lang.startsWith('es'));
+  u.lang = lang === 'es' ? 'es-ES' : 'en-GB';
+  const voice = window.speechSynthesis.getVoices().find((v) => v.lang.startsWith(lang));
   if (voice) u.voice = voice;
   u.rate = 1.02;
   window.speechSynthesis.speak(u);
@@ -58,6 +63,9 @@ interface StoryPlayerProps {
 export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, points, onClose, onOpen }) => {
   const lang = useLang();
   const es = lang === 'es';
+  const yearLabel = (y: number) => labelOf(y, lang);
+  // Sin artículo en inglés el texto sigue en español, y la voz con él.
+  const textLang: Lang = es || detail.lang === 'en' ? lang : 'es';
   const meta = CATEGORY_META[point.c];
   const sentences = useMemo(() => sentencesOf(detail.summary), [detail.summary]);
   const near = useMemo(
@@ -140,12 +148,12 @@ export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, po
     if (scene.id === 'intro') {
       map.flyTo({ center: [point.lon, point.lat], zoom: 2.4, duration: 2200, essential: true });
       const t = setTimeout(() => map.flyTo({ center: [point.lon, point.lat], zoom: sea ? 5 : SATELLITE_ENABLED ? 15 : 6, duration: 3500, essential: true }), 2300);
-      const country = point.k ? COUNTRY_BY_ID.get(point.k)?.name : undefined;
-      speak(`${detail.name}${country ? `, ${country}` : ''}${detail.date ? `. ${detail.date}` : ''}.`, sound);
+      const country = countryOf(point);
+      speak(`${detail.name}${country ? `, ${country}` : ''}${detail.date ? `. ${detail.date}` : ''}.`, sound, textLang);
       return () => clearTimeout(t);
     }
-    if (scene.id === 'time' && point.y0 != null) speak(point.y0 < NOW - 1 ? `Hace ${(NOW - point.y0).toLocaleString('es-ES')} años.` : '', sound);
-    if (scene.id === 'text') speak(sentences[scene.index ?? 0], sound);
+    if (scene.id === 'time' && point.y0 != null) speak(point.y0 < NOW - 1 ? (es ? `Hace ${(NOW - point.y0).toLocaleString('es-ES')} años.` : `${(NOW - point.y0).toLocaleString('en-US')} years ago.`) : '', sound, lang);
+    if (scene.id === 'text') speak(sentences[scene.index ?? 0], sound, textLang);
     if (scene.id === 'near') {
       const b = new maplibregl.LngLatBounds([point.lon, point.lat], [point.lon, point.lat]);
       for (const { p } of near) {
@@ -157,9 +165,9 @@ export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, po
         markers.current.push(new maplibregl.Marker({ element: el }).setLngLat([p.lon, p.lat]).addTo(map));
       }
       map.fitBounds(b, { padding: { top: 140, bottom: 300, left: 60, right: 60 }, maxZoom: 9, duration: 1800 });
-      speak('Cerca de aquí puedes visitar otros lugares.', sound);
+      speak(es ? 'Cerca de aquí puedes visitar otros lugares.' : 'There are more places to visit nearby.', sound, lang);
     }
-    if (scene.id === 'quiz') speak('¿Te acuerdas?', sound);
+    if (scene.id === 'quiz') speak(es ? '¿Te acuerdas?' : 'Do you remember?', sound, lang);
   }, [scene, map, point, detail, sentences, near]);
 
   useEffect(() => {
@@ -228,7 +236,7 @@ export const StoryPlayer: React.FC<StoryPlayerProps> = ({ map, point, detail, po
       <div className="relative z-10 bg-gradient-to-t from-black/85 via-black/60 to-transparent px-4 pb-5 pt-10">
         {scene.id === 'intro' && (
           <div key="intro" className="story-fade-up">
-            <p className="text-xs uppercase tracking-[0.2em] text-slate-300">{point.k ? COUNTRY_BY_ID.get(point.k)?.name : ''}</p>
+            <p className="text-xs uppercase tracking-[0.2em] text-slate-300">{countryOf(point) ?? ''}</p>
             <h2 className="font-serif text-3xl font-bold leading-tight drop-shadow">{detail.name}</h2>
             {detail.date && <p className="mt-1 text-lg text-amber-300">{detail.date}</p>}
           </div>
