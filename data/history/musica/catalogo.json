@@ -12,7 +12,16 @@
    "url_archivo": "https://upload.wikimedia.org/wikipedia/commons/d/da/Albinoni%2C_Concerto_for_Oboe_and_Strings_No._2_in_D_minor%2C_Op._9%2C_II._Adagio.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "archivo_local_mp3": "mp3/01.mp3",
    "duracion_s": 258,
-   "ambiente_suposicion": "calma/tristeza"
+   "ambiente_suposicion": "calma/tristeza",
+   "fragmentos": [
+    {
+     "nombre": "01_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 101.0,
+     "fin_s": 221.0,
+     "tamano_bytes": 1440749
+    }
+   ]
   },
   {
    "id": "02",
@@ -25,7 +34,16 @@
    "url_archivo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Antonin_Dvorak_-_symphony_no._9_in_e_minor_%27from_the_new_world%27%2C_op._95_-_ii._largo.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "archivo_local_mp3": "mp3/02.mp3",
    "duracion_s": 694,
-   "ambiente_suposicion": "calma"
+   "ambiente_suposicion": "calma",
+   "fragmentos": [
+    {
+     "nombre": "02_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 345.0,
+     "fin_s": 465.0,
+     "tamano_bytes": 1440749
+    }
+   ]
   },
   {
    "id": "03",
@@ -38,7 +56,16 @@
    "url_archivo": "https://upload.wikimedia.org/wikipedia/commons/a/af/Bach%2C_Goldberg_Variations%2C_Aria_%28Musopen_version%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "archivo_local_mp3": "mp3/03.mp3",
    "duracion_s": 287,
-   "ambiente_suposicion": "calma"
+   "ambiente_suposicion": "calma",
+   "fragmentos": [
+    {
+     "nombre": "03_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 162.0,
+     "fin_s": 282.0,
+     "tamano_bytes": 1440749
+    }
+   ]
   },
   {
    "id": "04",
@@ -51,7 +78,16 @@
    "url_archivo": "https://upload.wikimedia.org/wikipedia/commons/1/15/Beethoven%2C_Piano_Sonata_No._29_in_B-flat_Major%2C_Op._106_Hammerklavier_-_III._Adagio_sostenuto.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "archivo_local_mp3": "mp3/04.mp3",
    "duracion_s": 1035,
-   "ambiente_suposicion": "tristeza"
+   "ambiente_suposicion": "tristeza",
+   "fragmentos": [
+    {
+     "nombre": "04_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 478.0,
+     "fin_s": 598.0,
+     "tamano_bytes": 1440749
+    }
+   ]
   },
   {
    "id": "05",
@@ -64,7 +100,23 @@
    "url_archivo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Beethoven_-_Coriolan_Overture%2C_Op._62_%28Musopen_Symphony%29.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "archivo_local_mp3": "mp3/05.mp3",
    "duracion_s": 499,
-   "ambiente_suposicion": "tensión"
+   "ambiente_suposicion": "tensión",
+   "fragmentos": [
+    {
+     "nombre": "05_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 42.0,
+     "fin_s": 162.0,
+     "tamano_bytes": 1441015
+    },
+    {
+     "nombre": "05_intenso.mp3",
+     "tipo": "intenso",
+     "inicio_s": 119.0,
+     "fin_s": 239.0,
+     "tamano_bytes": 1441015
+    }
+   ]
   },
   {
    "id": "06",
@@ -77,7 +129,23 @@
    "url_archivo": "https://upload.wikimedia.org/wikipedia/commons/2/20/Beethoven_EgmontOvertureOp.84_LudwigVanBeethoven-EgmontOvertureOp.84.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "archivo_local_mp3": "mp3/06.mp3",
    "duracion_s": 541,
-   "ambiente_suposicion": "épica"
+   "ambiente_suposicion": "épica",
+   "fragmentos": [
+    {
+     "nombre": "06_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 285.0,
+     "fin_s": 405.0,
+     "tamano_bytes": 1440749
+    },
+    {
+     "nombre": "06_intenso.mp3",
+     "tipo": "intenso",
+     "inicio_s": 132.0,
+     "fin_s": 252.0,
+     "tamano_bytes": 1440749
+    }
+   ]
   },
   {
    "id": "07",
@@ -90,7 +158,16 @@
    "url_archivo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Beethoven_StringQuartetNo.6inBFlatMajorOp.18_LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-04-adagioLaMalinconia.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "archivo_local_mp3": "mp3/07.mp3",
    "duracion_s": 493,
-   "ambiente_suposicion": "tristeza"
+   "ambiente_suposicion": "tristeza",
+   "fragmentos": [
+    {
+     "nombre": "07_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 227.0,
+     "fin_s": 347.0,
+     "tamano_bytes": 1440749
+    }
+   ]
   },
   {
    "id": "08",
@@ -103,7 +180,16 @@
    "url_archivo": "https://upload.wikimedia.org/wikipedia/commons/d/da/Beethoven_SymphonyNo.3Eroica_LudwigVanBeethoven-SymphonyNo.3InEFlatMajorEroicaOp.55-01-AllegroConBrio.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "archivo_local_mp3": "mp3/08.mp3",
    "duracion_s": 912,
-   "ambiente_suposicion": "épica"
+   "ambiente_suposicion": "épica",
+   "fragmentos": [
+    {
+     "nombre": "08_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 314.0,
+     "fin_s": 434.0,
+     "tamano_bytes": 1440749
+    }
+   ]
   },
   {
    "id": "09",
@@ -116,7 +202,16 @@
    "url_archivo": "https://upload.wikimedia.org/wikipedia/commons/1/14/Beethoven_SymphonyNo.3Eroica_LudwigVanBeethoven-SymphonyNo.3InEFlatMajorEroicaOp.55-02-MarciaFunebreAdagioAssai.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "archivo_local_mp3": "mp3/09.mp3",
    "duracion_s": 929,
-   "ambiente_suposicion": "tristeza (marcha fúnebre)"
+   "ambiente_suposicion": "tristeza (marcha fúnebre)",
+   "fragmentos": [
+    {
+     "nombre": "09_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 437.0,
+     "fin_s": 557.0,
+     "tamano_bytes": 1440749
+    }
+   ]
   },
   {
    "id": "10",
@@ -129,7 +224,105 @@
    "url_archivo": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Borodin_-_In_the_Steppes_of_Central_Asia_%28Musopen_Symphony%29.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "archivo_local_mp3": "mp3/10.mp3",
    "duracion_s": 458,
-   "ambiente_suposicion": "antigüedad/Oriente (suposición débil)"
+   "ambiente_suposicion": "antigüedad/Oriente (suposición débil)",
+   "fragmentos": [
+    {
+     "nombre": "10_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 214.0,
+     "fin_s": 334.0,
+     "tamano_bytes": 1441025
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "titulo": "Kingdom of a Million Elephants under a White Parasol",
+   "autor": "Snabisch",
+   "interprete": "no consta (obra de videojuego; autor = intérprete/productor)",
+   "licencia": "CC0",
+   "texto_licencia": "License(s): CC0",
+   "url_ficha": "https://opengameart.org/content/kingdom-of-a-million-elephants-under-a-white-parasol",
+   "url_archivo": "https://opengameart.org/sites/default/files/kingdom%20of%20a%20million%20elephants%20under%20a%20white%20parasol_4.ogg",
+   "archivo_local_original": "originales/11.ogg",
+   "duracion_s": 92,
+   "ambiente_suposicion": "ambiente oriental («vaguely asian theme» según la ficha); suposición: antigüedad/Oriente",
+   "fragmentos": [
+    {
+     "nombre": "11_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 6.0,
+     "fin_s": 92.0,
+     "tamano_bytes": 1032925
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "titulo": "Negev Desert Loop (Desert calmness and fighting)",
+   "autor": "AnyRPG",
+   "interprete": "no consta (obra de videojuego; autor = intérprete/productor)",
+   "licencia": "CC0",
+   "texto_licencia": "License(s): CC0",
+   "url_ficha": "https://opengameart.org/content/desert-calmness-and-fighting-orchestral-141",
+   "url_archivo": "https://opengameart.org/sites/default/files/Negev%20Desert%20Loop.wav",
+   "archivo_local_original": "originales/12.wav",
+   "duracion_s": 42,
+   "ambiente_suposicion": "calma de desierto (según la ficha); suposición: antigüedad/Oriente Próximo",
+   "fragmentos": [
+    {
+     "nombre": "12_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 0.0,
+     "fin_s": 36.0,
+     "tamano_bytes": 432945
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "titulo": "Lament of the War",
+   "autor": "System G6",
+   "interprete": "no consta (obra de videojuego; autor = intérprete/productor)",
+   "licencia": "CC0",
+   "texto_licencia": "License(s): CC0",
+   "url_ficha": "https://opengameart.org/content/laments-of-the-war",
+   "url_archivo": "https://opengameart.org/sites/default/files/Lament%20of%20the%20War%20-%20Lossless%20FLAC.flac",
+   "archivo_local_original": "originales/13.flac",
+   "duracion_s": 228,
+   "ambiente_suposicion": "suposición por título: tristeza/épica sombría",
+   "fragmentos": [
+    {
+     "nombre": "13_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 12.0,
+     "fin_s": 132.0,
+     "tamano_bytes": 1440749
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "titulo": "Medieval: Exploration",
+   "autor": "-Ryu-",
+   "interprete": "no consta (obra de videojuego; autor = intérprete/productor)",
+   "licencia": "CC0",
+   "texto_licencia": "License(s): CC0",
+   "url_ficha": "https://opengameart.org/content/medieval-exploration",
+   "url_archivo": "https://opengameart.org/sites/default/files/Exploration.wav",
+   "archivo_local_original": "originales/14.wav",
+   "duracion_s": 234,
+   "ambiente_suposicion": "suposición: medieval, calma/exploración",
+   "fragmentos": [
+    {
+     "nombre": "14_parejo.mp3",
+     "tipo": "parejo",
+     "inicio_s": 36.0,
+     "fin_s": 156.0,
+     "tamano_bytes": 1440749
+    }
+   ]
   }
- ]
+ ],
+ "nota_opengameart": "Piezas 11-14 de OpenGameArt: licencia leída de la ficha («License(s): CC0»). No pude comprobar que no estén hechas con IA más que por la fecha y la descripción de la ficha; revisar a oído. Descartadas: Predynastic Dawn (ficha dudosa), ancient-fairytale (dice «public domain», no CC0), Medieval Defeat Theme (autor no identificado con seguridad)."
 }
