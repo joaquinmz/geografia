@@ -8,6 +8,7 @@
  * https://github.com/Seshat-Global-History-Databank/cliopatria (descomprimir cliopatria.geojson.zip).
  * Cambios respecto al original: solo estados (no las agrupaciones, que van entre paréntesis), contornos
  * simplificados a unos 5 km, sin islas diminutas, y repartidos por épocas para bajar solo lo que usa cada clase.
+ * Además se corrige una errata (ver fix).
  * Los nombres en español salen de data/history/polity-names.json (etiquetas de Wikidata).
  */
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -17,6 +18,62 @@ const TOL = 0.08; // grados
 const MIN_AREA = 0.03; // grados cuadrados
 const OUT = 'public/history/borders';
 const NAMES = 'data/history/polity-names.json';
+
+/** Nombres puestos a mano: Cliopatria enlaza estos con el artículo de una época o de un pueblo («Era de la Libertad» para Suecia). */
+const ES = {
+  'Lower Egypt': 'Bajo Egipto',
+  'Upper Egypt': 'Alto Egipto',
+  'Early Dynastic Period of Egypt': 'Egipto',
+  'Greek Dark Ages': 'Grecia',
+  'Greek City-States': 'Ciudades griegas',
+  'Greek Colonies': 'Colonias griegas',
+  'Athenian Coalition': 'Atenas y aliados',
+  'Macedonian Empire': 'Imperio macedonio',
+  'Scythia': 'Escitia',
+  'Mayan City-States': 'Ciudades mayas',
+  'Later Mayan City-States': 'Ciudades mayas',
+  'Goths': 'Godos',
+  'Visigoths': 'Visigodos',
+  'Ostrogoths': 'Ostrogodos',
+  'Norse': 'Nórdicos',
+  'Magyars': 'Magiares',
+  'Tibetans': 'Tibetanos',
+  'Poles': 'Polacos',
+  'Palestinians': 'Palestinos',
+  'Breton Kingdoms': 'Bretones',
+  'Oghuz Turks': 'Turcos oguz',
+  'Yenisei Kyrgyz': 'Kirguises del Yeniséi',
+  'Scandinavian minor kingdoms': 'Reinos escandinavos',
+  'Asuka Japan': 'Japón',
+  'Nara Japan': 'Japón',
+  'Heian Japan': 'Japón',
+  'Warring States Japan': 'Japón',
+  'Tibet': 'Tíbet',
+  'Cambodia': 'Camboya',
+  'Kingdom of Sweden': 'Reino de Suecia',
+  'French Colony of Guiana': 'Guayana Francesa',
+  'Free City of Bremen': 'Bremen',
+  'Republic of Venezuela': 'Venezuela',
+  'Guayaquil Junta': 'Guayaquil',
+  'Federated Republic of Mexico': 'México',
+  'Second Federal Republic of Mexico': 'México',
+  'French Africa': 'África francesa',
+  'German Africa': 'África alemana',
+  'Italian Africa': 'África italiana',
+  'Armenia': 'Armenia',
+  'Kingdom of Hejaz and Nejd': 'Reino de Hiyaz y Néyed',
+  'Anti-Kuomintang Coalition': 'Coalición anti-Kuomintang',
+  'Second Republic of Austria': 'Austria',
+};
+
+/**
+ * Errata del original: entre 331 y 324 a. C. el imperio de Alejandro Magno sale como «Ptolemaic Kingdom»
+ * (de Egipto a la India), cuando los ptolomeos no reinaron hasta el 305 a. C. Aparte solo figura la Macedonia europea.
+ */
+function fix(p) {
+  if (p.Name !== 'Ptolemaic Kingdom' || p.ToYear > -324) return p;
+  return { ...p, Name: 'Macedonian Empire', Wikipedia: 'Macedonia (ancient kingdom)', Wikidata: 'Q83958' };
+}
 
 /** Área con signo de un anillo, en grados cuadrados. */
 export const ringArea = (r) => {
@@ -118,12 +175,13 @@ function build(file) {
   const names = loadNames();
   const { features } = JSON.parse(readFileSync(file, 'utf8'));
   const chunks = new Map();
-  for (const { properties: p, geometry } of features) {
+  for (const { properties, geometry } of features) {
+    const p = fix(properties);
     if (p.Type !== 'POLITY' || p.Name.startsWith('(')) continue;
     if (p.Wikidata) names[p.Wikidata] ??= { en: p.Name };
     const g = shrink(geometry);
     if (!g.length) continue;
-    const row = { n: p.Name, w: p.Wikipedia || undefined, es: names[p.Wikidata]?.es || undefined, a: p.FromYear, b: p.ToYear, k: Math.round(p.Area), g };
+    const row = { n: p.Name, w: p.Wikipedia || undefined, es: ES[p.Name] ?? (names[p.Wikidata]?.es || undefined), a: p.FromYear, b: p.ToYear, k: Math.round(p.Area), g };
     for (let c = chunkOf(p.FromYear); c <= p.ToYear; c = nextChunk(c)) {
       if (!chunks.has(c)) chunks.set(c, []);
       chunks.get(c).push(row);
