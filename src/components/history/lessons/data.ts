@@ -1,4 +1,5 @@
 import type { Lesson } from './types';
+import { withReviewedVideos } from './videos';
 
 const DONE_KEY = 'historia-clases-hechas';
 
@@ -21,7 +22,7 @@ export async function loadReady(): Promise<string[]> {
 export async function loadLesson(id: string): Promise<Lesson | null> {
   try {
     const res = await fetch(`/history/lessons/${id}.json`);
-    return res.ok ? res.json() : null;
+    return res.ok ? withReviewedVideos(await res.json()) : null;
   } catch {
     return null;
   }
