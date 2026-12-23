@@ -271,8 +271,10 @@ async function fetchVideos() {
   mkdirSync(join(DIR, 'video'), { recursive: true });
   const stopAt = Date.now() + Number(process.env.MEDIA_MAX_SECONDS ?? 1500) * 1000;
   const videoPath = (id) => join(DIR, 'video', `${id}.json`);
+  // VIDEO_ONLY: expresión regular para repartir las clases entre dos ordenadores (por ejemplo «^a-»).
+  const wanted = new RegExp(process.env.VIDEO_ONLY ?? '.');
   // v: 3 = buscado por categorías (los archivos sin esa marca son de los buscadores antiguos).
-  const todo = ids('').filter((id) => (only ? id === only : !existsSync(videoPath(id)) || readJson(videoPath(id)).v !== 3) && existsSync(join(DIR, 'raw', `${id}.json`)));
+  const todo = ids('').filter((id) => wanted.test(id) && (only ? id === only : !existsSync(videoPath(id)) || readJson(videoPath(id)).v !== 3) && existsSync(join(DIR, 'raw', `${id}.json`)));
   for (const group of chunk(todo, 100)) {
     if (Date.now() > stopAt) { writeFileSync(MORE, 'more\n'); console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
     const topics = new Map(); // categoría → [{ id, topic }]
