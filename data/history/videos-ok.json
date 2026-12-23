@@ -1,129 +1,354 @@
 {
  "01-africa-al-mundo": {},
- "02-neolitico": {"Catalhöyük, erste Großsiedlung der Menschheit (CC by 4.0).webm": 6, "Archeologists Uncover Clues on Beginnings of Agriculture.webm": 3, "Linearbandkeramische Rekonstruktionen zum Anfassen Video.ogv": 8},
- "03-arte-megalitos": {"Replica of Prehistoric Cave Opens in Franc.webm": 2, "Stonehenge.ogv": 7, "Stonehenge at Sunrise - by Drone..webm": 7},
- "04-mesopotamia": {"Uruk (latine).webm": 2, "WMF Future of Babylon.ogv": 8},
- "05-egipto": {"Giza pyramid complex 3D flyover.webm": 2, "Les Pyramides, 1897.webm": 3, "Nile-River-Cruise.ogv": 1, "Nile River and the Delta During the Day and at Night (CIRA 2025-03-23 - nolabels).webm": 1, "Die Grabstätte des Tutanchamun.webm": 4},
+ "02-neolitico": {
+  "Catalhöyük, erste Großsiedlung der Menschheit (CC by 4.0).webm": 6,
+  "Linearbandkeramische Rekonstruktionen zum Anfassen Video.ogv": 8
+ },
+ "03-arte-megalitos": {
+  "Stonehenge.ogv": 7,
+  "Stonehenge at Sunrise - by Drone..webm": 7
+ },
+ "04-mesopotamia": {
+  "Uruk (latine).webm": 2,
+  "WMF Future of Babylon.ogv": 8
+ },
+ "05-egipto": {
+  "Giza pyramid complex 3D flyover.webm": 2,
+  "Les Pyramides, 1897.webm": 3,
+  "Nile-River-Cruise.ogv": 1,
+  "Nile River and the Delta During the Day and at Night (CIRA 2025-03-23 - nolabels).webm": 1,
+  "Die Grabstätte des Tutanchamun.webm": 4
+ },
  "06-indo": {},
- "07-china-shang": {"殷墟考古为何近百年才发掘5%？.webm": 2},
- "08-minoicos": {"Palace of Minos, Knossos, Crete - no audio.webm": 2, "Knossos F64-2X.webm": 2, "Mycenae, Greece.webm": 6},
+ "07-china-shang": {
+  "殷墟考古为何近百年才发掘5%？.webm": 2
+ },
+ "08-minoicos": {
+  "Palace of Minos, Knossos, Crete - no audio.webm": 2,
+  "Knossos F64-2X.webm": 2,
+  "Mycenae, Greece.webm": 6
+ },
  "09-caral-olmecas": {},
- "10-fenicios": {"Carthage, Phoenician metropolis, TerraX (English redub).webm": 4},
- "11-persia": {"Persepolis, capital of Persia (TerraX, English redub).webm": 4, "Persepolis, what a great place to see.webm": 7, "A walk through Pasargadae.webm": 1},
- "12-grecia": {"Olympioniken der Antike - berühmt und berüchtigt (CC BY 4.0).webm": 2, "Demokratie in Athen (CC BY 4.0).webm": 3, "The Acropolis of Athens, Greece.webm": 4, "Acropolis.webm": 4, "Sokrates über Wissen und Nichtwissen.webm": 8},
- "13-alejandro": {"Persepolis, capital of Persia (TerraX, English redub).webm": 5, "WMF Future of Babylon.ogv": 7},
+ "10-fenicios": {
+  "Carthage, Phoenician metropolis, TerraX (English redub).webm": 4
+ },
+ "11-persia": {
+  "Persepolis, capital of Persia (TerraX, English redub).webm": 4,
+  "Persepolis, what a great place to see.webm": 7,
+  "A walk through Pasargadae.webm": 1
+ },
+ "12-grecia": {
+  "Demokratie in Athen (CC BY 4.0).webm": 3,
+  "The Acropolis of Athens, Greece.webm": 4,
+  "Acropolis.webm": 4,
+  "Sokrates über Wissen und Nichtwissen.webm": 8
+ },
+ "13-alejandro": {
+  "Persepolis, capital of Persia (TerraX, English redub).webm": 5,
+  "WMF Future of Babylon.ogv": 7
+ },
  "14-maurya": {},
- "15-qin-han": {"兵马俑09032026.webm": 4, "1937 China's Great Wall - part 1 VP8.webm": 3, "时隔三年 两乘秦陵铜车马在出土地“同框”展出.webm": 4},
- "16-roma-republica": {"Roman Empire map.ogv": 7, "So kam es zur Ermordung Caesars.webm": 6},
- "17-roma-imperio": {"Roman Empire map.ogv": 1, "Viae romanae.webm": 2, "Limes.webm": 7, "Freizeit im antiken Rom (CC BY 4.0) - Kolosseum.webm": 3, "Colosseum, Rome 113323.webm": 3, "Acueducto de Segovia en 2016.webm": 5},
+ "15-qin-han": {
+  "兵马俑09032026.webm": 4,
+  "1937 China's Great Wall - part 1 VP8.webm": 3
+ },
+ "16-roma-republica": {
+  "Roman Empire map.ogv": 7,
+  "So kam es zur Ermordung Caesars.webm": 6
+ },
+ "17-roma-imperio": {
+  "Roman Empire map.ogv": 1,
+  "Viae romanae.webm": 2,
+  "Limes.webm": 7,
+  "Freizeit im antiken Rom (CC BY 4.0) - Kolosseum.webm": 3,
+  "Colosseum, Rome 113323.webm": 3,
+  "Acueducto de Segovia en 2016.webm": 5
+ },
  "18-kush-aksum": {},
- "19-mayas": {"Die Maya - Planet Wissen.webm": 2, "Palenque - Ruinenstadt der Maya (CC BY-SA 4.0).webm": 4},
+ "19-mayas": {
+  "Die Maya - Planet Wissen.webm": 2,
+  "Palenque - Ruinenstadt der Maya (CC BY-SA 4.0).webm": 4
+ },
  "20-caida-roma": {},
- "21-bizancio": {"Die Hagia Sophia in Istanbul.webm": 4},
- "22-islam": {"Hajj.ogv": 1, "Dome of the Rock from the Bell Tower of the Lutheran Church of the Redeemer MVI 8003.ogv": 5, "Dome of the Rock December 2019.webm": 5, "Handelsplatz Mekka.webm": 1, "Die Gründung Bagdads im 8. Jahrhundert (CC BY-SA 4.0).webm": 7},
- "23-al-andalus": {"Alhambra.2.ogv": 8, "Patio de los Leones.webm": 8, "The Alhambra of Granada (1914).webm": 8},
- "24-carlomagno": {"Die Aachener Kaiserpfalz (CC BY-SA 4.0).webm": 5, "Lehnswesen im Mittelalter.webm": 7},
- "25-vikingos": {"Jomvikings Winkinger Kampftraining.webm": 1, "Die Wikinger - Planet Wissen.webm": 1, "Der Nord-Ostsee-Kanal der Wikinger.webm": 2},
+ "21-bizancio": {
+  "Die Hagia Sophia in Istanbul.webm": 4
+ },
+ "22-islam": {
+  "Hajj.ogv": 1,
+  "Dome of the Rock from the Bell Tower of the Lutheran Church of the Redeemer MVI 8003.ogv": 5,
+  "Dome of the Rock December 2019.webm": 5,
+  "Handelsplatz Mekka.webm": 1,
+  "Die Gründung Bagdads im 8. Jahrhundert (CC BY-SA 4.0).webm": 7
+ },
+ "23-al-andalus": {
+  "Alhambra.2.ogv": 8,
+  "Patio de los Leones.webm": 8,
+  "The Alhambra of Granada (1914).webm": 8
+ },
+ "24-carlomagno": {
+  "Die Aachener Kaiserpfalz (CC BY-SA 4.0).webm": 5,
+  "Lehnswesen im Mittelalter.webm": 7
+ },
+ "25-vikingos": {
+  "Jomvikings Winkinger Kampftraining.webm": 1,
+  "Die Wikinger - Planet Wissen.webm": 1,
+  "Der Nord-Ostsee-Kanal der Wikinger.webm": 2
+ },
  "26-tang-song": {},
- "27-japon-samurais": {"Samurai-armor-costume-2019-1-4.webm": 5, "L'éclat d'été au pavillon d'Or.webm": 7},
+ "27-japon-samurais": {
+  "Samurai-armor-costume-2019-1-4.webm": 5,
+  "L'éclat d'été au pavillon d'Or.webm": 7
+ },
  "28-mali": {},
- "29-cruzadas": {"Gesta Francorum et aliorum Hierosolimitanorum - Liber I (The First Crusade).webm": 1},
- "31-jemeres": {"WMF Angkor Wat.ogv": 4, "Angkor - centre of the Khmer Kingdom, TerraX (English T2S redub).webm": 5, "Cambodge Bayon (Angkor).ogv": 6},
+ "29-cruzadas": {},
+ "31-jemeres": {
+  "WMF Angkor Wat.ogv": 4,
+  "Angkor - centre of the Khmer Kingdom, TerraX (English T2S redub).webm": 5,
+  "Cambodge Bayon (Angkor).ogv": 6
+ },
  "32-zimbabue-swahili": {},
  "33-peste-negra": {},
- "34-aztecas-incas": {"Templo mayor.ogv": 3, "Sacsayhuamán Cuzco (2011).webm": 6},
- "35-otomanos": {"Die Hagia Sophia in Istanbul.webm": 6, "İstanbul - Topkapı Sarayı - II.Avlu (Divan Meydanı) - Mart 2013.webm": 7, "Ausdehnung und Zerfall des Osmanischen Reichs.webm": 9},
- "36-renacimiento": {"Die Erfindungen von Leonardo da Vinci - Planet Wissen.webm": 4, "Leonardo-Flywheel.ogv": 4},
- "37-exploracion": {"Road from Cape Town to Cape of Good Hope.webm": 3, "DSCN1474.webm": 3, "Christopher Columbus 1430s1.webmsd.webm": 4, "Kolumbus erreicht Amerika.webm": 4},
+ "34-aztecas-incas": {
+  "Templo mayor.ogv": 3,
+  "Sacsayhuamán Cuzco (2011).webm": 6
+ },
+ "35-otomanos": {
+  "Die Hagia Sophia in Istanbul.webm": 6,
+  "İstanbul - Topkapı Sarayı - II.Avlu (Divan Meydanı) - Mart 2013.webm": 7,
+  "Ausdehnung und Zerfall des Osmanischen Reichs.webm": 9
+ },
+ "36-renacimiento": {
+  "Die Erfindungen von Leonardo da Vinci - Planet Wissen.webm": 4,
+  "Leonardo-Flywheel.ogv": 4
+ },
+ "37-exploracion": {
+  "Christopher Columbus 1430s1.webmsd.webm": 4,
+  "Kolumbus erreicht Amerika.webm": 4
+ },
  "38-conquista-america": {},
  "39-reforma": {},
  "40-imperio-espanol": {},
- "41-mogoles": {"Taj Mahal - Mausoleum der Liebe (CC BY-SA 4.0).webm": 5},
- "42-ming-qing": {"紫禁城09032026.webm": 3, "1937 China's Great Wall - part 1 VP8.webm": 4},
+ "41-mogoles": {
+  "Taj Mahal - Mausoleum der Liebe (CC BY-SA 4.0).webm": 5
+ },
+ "42-ming-qing": {
+  "紫禁城09032026.webm": 3,
+  "1937 China's Great Wall - part 1 VP8.webm": 4
+ },
  "43-tokugawa": {},
- "44-trata": {"Elmina Castle.webm": 1},
+ "44-trata": {
+  "Elmina Castle.webm": 1
+ },
  "46-treinta-anos": {},
  "47-ilustracion": {},
- "48-rusia-pedro": {"300 years Battle of Poltava.ogv": 5},
- "49-independencia-eeuu": {"Road to Liberty- Siege Of Yorktown.webm": 6},
- "50-revolucion-francesa": {"Der Sturm auf die Bastille.webm": 3, "Die Französische Revolution und Napoleon - Planet Wissen.webm": 9},
+ "48-rusia-pedro": {
+  "300 years Battle of Poltava.ogv": 5
+ },
+ "49-independencia-eeuu": {
+  "Road to Liberty- Siege Of Yorktown.webm": 6
+ },
+ "50-revolucion-francesa": {
+  "Der Sturm auf die Bastille.webm": 3,
+  "Die Französische Revolution und Napoleon - Planet Wissen.webm": 9
+ },
  "51-napoleon": {},
  "52-independencias-latam": {},
  "53-revolucion-industrial": {},
  "54-nacionalismos": {},
- "55-opio": {"林则徐 1959.webm": 3},
- "56-meiji": {"Naval battle.ogv": 8},
- "57-secesion": {"Emancipation Proclamation 150th Anniversary at the National Archives.webm": 4},
- "58-reparto-africa": {"Canal de Suez Egypte, 1928.webm": 1},
- "59-primera-guerra": {"Régions dévastées du front de Verdun - AI37942.webm": 6, "The signing of the peace treaty of Versailles.webm": 10, "The Battle of the Somme (1916).webm": 7, "Tanks of WWI.ogv": 7, "9.2inchhowitzerfiringWWI.ogv": 7, "Draft and Mobilization Activities 1917-1918.webm": 8},
- "60-revolucion-rusa": {"Czar Nicholas II of Russia (1868-1917) (1905).ogv": 1, "1918 Ленин, СССР, Социализм, РКП(б), Москва.webm": 5, "1918. Ленин и Троцкий. Кинохроника..ogv": 6, "1922. Kino Pravda 07.webm": 7},
- "61-entreguerras": {"Adolf Hitler - vom Schüler zum Führer.webm": 5, "Испания - Spain (1939) документальный фильм.webm": 9},
- "62-segunda-guerra-europa": {"Why We Fight - Battle of Britain.webm": 3, "Why We Fight The Battle of Russia.webm": 4, "Stalingrad- The Campaign -Y7HeYmR7M0.webm": 5, "Norway freed.ogv": 13, "ia:1945-05-08_Germany_Gives_Up": 12, "Second World War Europe 1939-1942 de.webm": 1, "Actualités 1939-1945, France.webm": 2, "Soviets Fight Back.ogv": 4, "Сталинград - The City That Stopped Hitler- Heroic Stalingrad (1943) фильм смотреть онлайн.webm": 5, "Fight for Egypt.ogv": 6, "Axis Smashed in North Africa.ogv": 6, "The Battle of San Pietro (1945).webm": 8, "Liberators Blast Naples.ogv": 8, "D-Day 1944 Office of War Information.webm": 9, "1944-12-22 Russians In New Drive.ogv": 10, "So wurde das KZ Auschwitz gebaut (CC BY 4.0).webm": 11, "Deportation of Jews video (1942).webm": 11, "Берлин (1945) документальный фильм.webm": 12, "The Brandenburg Gate Ballerina 1945.webm": 12, "Bomb-damaged Nuremberg and Darmstadt.webm": 13},
- "63-guerra-pacifico": {"President Harry S. Truman on the Atomic Bombing of Hiroshima (1945).webm": 8, "342-usaf-11075 Physical Damage-Hiroshima.webm": 8, "Japanese 25th Army Surrender in Padang, Sumatra.webm": 9, "AtaqueJaponésAShanghai.ogv": 1, "1937-12-12 Bombing of USS Panay.ogv": 1, "Fall of Singapore, Nippon News No 90.webm": 3, "Japan verovert Zuidoost-Azië.webm": 3, "Yanks Invade the Marshall Islands.ogv": 6, "Castle Films 1943 Allies Chiefs Meet in Egypt, Battle of Tarawa.webm": 6, "Raising the Flag on Iwo Jima (color).ogv": 7, "To the Shores of Iwo Jima.ogv": 7, "General Effects of Atomic Bomb on Hiroshima and Nagasaki.ogv": 8},
- "64-guerra-fria": {"Berlin airlift.ogv": 3, "So wurde die Berliner Mauer gebaut (CC BY 4.0).webm": 6, "Aerial View of Divided Berlin.webm": 6, "1962-08-16 The Wall.ogv": 6, "Grenzöffnung November 1989 - Selmsdorf (DDR) - Lübeck-Schlutup.webm": 8, "1946-09-10 Byrnes Sets US Policy for Germany.ogv": 1, "Der Kalte Krieg - Planet Wissen.webm": 1, "Hungary Free.mpg": 4, "1962-10-25 The Cuban Crisis.ogg": 7, "To the Brink- JFK and the Cuban Missile Crisis.webm": 7},
- "65-revolucion-china": {"Chairman Mao-1.webm": 6, "CIA Archives Chinas Great Leap Forward Part 1 1958.ogv": 7, "1959年国庆.webm": 7},
- "66-descolonizacion-asia": {"Salt March.ogv": 3, "Refugees on train roof during Partition.ogv": 7, "1947-01-16 New Head Of Church Installed.ogv": 5},
- "67-descolonizacion-africa": {"Algier1954.ogv": 1, "1956-05-21 France Digs in For Total War in Algeria.ogv": 1, "1962-03-22 Algeria tense cease fire.ogv": 1, "Ghana (1957-03-07 A New Nation).ogv": 2, "1960-07-11 Whites Flee.ogg": 4, "1960-08-04 march of events in congo crisis.ogg": 4, "1960-12-05 Lumumba Seized.ogg": 4, "State Arrival and Dinner for President Nelson Mandela in 1994.webm": 9},
- "68-carrera-espacial": {"1957-10-07 New Moon.ogv": 1, "1961-04-19 First Pictures-Yuri Gagarin-selection.ogv": 3, "President Kennedy's Speech at Rice University.ogv": 4, "AP11 FINAL APPROACH.ogv": 5, "Apollo 11 Landing - first steps on the moon.ogv": 6, "The Journeys of Apollo.webm": 7, "US Soviet Joint Space Mission 1975.webm": 8, "Jack King's Apollo 11 Launch Commentary o4OBKOlgmfo.webm": 5, "One Small Step - NASA.webm": 6, "Apollo 15 1971.webm": 7},
- "69-oriente-proximo": {"1956-07-30 Suez Canal Seized.ogv": 4, "1956-08-06 Suez Crisis.ogv": 4, "1956-11-12 Near East Crisis.ogv": 4, "1967-06-06 Mid-East.ogv": 5, "1967-06-13 Cease-Fire.ogv": 5, "President Carter's Remarks on Joint Statement at Camp David Summit (September 17, 1978) Jimmy Carter.ogv": 6, "Part of the marching of the people during the Iranian Revolution 1979.webm": 7, "People on The path of welcoming Imam Khomeini .webm": 7, "Egyptian President Sadat's Remarks Upon His Arrival at Camp David Summit , 5 September 1978.webm": 6, "Israeli Prime Minister Begin's Remarks Upon His Arrival at Camp David Summit , 5 September 1978.webm": 6, "The demonstrations of the Iranian revolutionary people in 1979.webm": 7, "Persian Gulf War RXoG6YUqEc8.webm": 8, "Channel2 - Oslo Accords.webm": 9},
- "70-fin-urss": {"Grenzöffnung November 1989 - Selmsdorf (DDR) - Lübeck-Schlutup.webm": 4, "President Reagan and Mikhail Gorbachev's Remarks and Signing of the INF Treaty on December 8, 1987.webm": 2, "German Reunification explained by simpleshow foundation EN.webm": 6},
- "71-mundo-global": {"Address to the Nation by President George W. Bush on September 11, 2001.webm": 4, "Paris agreement signed.webm": 7, "El primer Euro - Televisió de Cardedeu.ogv": 3, "Introduction of the euro in Slovenia - 2007.webm": 3, "The Paris Agreement- the world unites to fight climate change.webm": 7},
- "a-ancient-carthage": {"Carthago.webm": 1},
- "a-control-of-fire-by-early-humans": {"How (and when) did humans first make fire.webm": 1},
- "a-dacians": {"Territorial evolution of the Dacian kingdom from Burebista to Decebalus (Remake).webm": 1},
- "a-history-of-morocco": {"1955-07-21 Morocco Riots Terror Mounts In Revolt Of Arabs.ogv": 8},
- "a-history-of-south-africa": {"The Union of South Africa, Its Land and Its People (1956), Encyclopedia Britannica Films, Inc..webm": 5},
+ "55-opio": {
+  "林则徐 1959.webm": 3
+ },
+ "56-meiji": {},
+ "57-secesion": {
+  "Emancipation Proclamation 150th Anniversary at the National Archives.webm": 4
+ },
+ "58-reparto-africa": {
+  "Canal de Suez Egypte, 1928.webm": 1
+ },
+ "59-primera-guerra": {
+  "Régions dévastées du front de Verdun - AI37942.webm": 6,
+  "The signing of the peace treaty of Versailles.webm": 10,
+  "The Battle of the Somme (1916).webm": 7,
+  "Tanks of WWI.ogv": 7,
+  "9.2inchhowitzerfiringWWI.ogv": 7,
+  "Draft and Mobilization Activities 1917-1918.webm": 8
+ },
+ "60-revolucion-rusa": {
+  "Czar Nicholas II of Russia (1868-1917) (1905).ogv": 1,
+  "1918 Ленин, СССР, Социализм, РКП(б), Москва.webm": 5,
+  "1918. Ленин и Троцкий. Кинохроника..ogv": 6,
+  "1922. Kino Pravda 07.webm": 7
+ },
+ "61-entreguerras": {
+  "Adolf Hitler - vom Schüler zum Führer.webm": 5
+ },
+ "62-segunda-guerra-europa": {
+  "Stalingrad- The Campaign -Y7HeYmR7M0.webm": 5,
+  "Second World War Europe 1939-1942 de.webm": 1,
+  "Actualités 1939-1945, France.webm": 2,
+  "Soviets Fight Back.ogv": 4,
+  "Сталинград - The City That Stopped Hitler- Heroic Stalingrad (1943) фильм смотреть онлайн.webm": 5,
+  "Fight for Egypt.ogv": 6,
+  "Axis Smashed in North Africa.ogv": 6,
+  "The Battle of San Pietro (1945).webm": 8,
+  "Liberators Blast Naples.ogv": 8,
+  "So wurde das KZ Auschwitz gebaut (CC BY 4.0).webm": 11,
+  "Deportation of Jews video (1942).webm": 11,
+  "Берлин (1945) документальный фильм.webm": 12,
+  "Bomb-damaged Nuremberg and Darmstadt.webm": 13
+ },
+ "63-guerra-pacifico": {
+  "342-usaf-11075 Physical Damage-Hiroshima.webm": 8,
+  "Japanese 25th Army Surrender in Padang, Sumatra.webm": 9,
+  "AtaqueJaponésAShanghai.ogv": 1,
+  "Fall of Singapore, Nippon News No 90.webm": 3,
+  "Japan verovert Zuidoost-Azië.webm": 3,
+  "Yanks Invade the Marshall Islands.ogv": 6,
+  "Raising the Flag on Iwo Jima (color).ogv": 7,
+  "To the Shores of Iwo Jima.ogv": 7,
+  "General Effects of Atomic Bomb on Hiroshima and Nagasaki.ogv": 8
+ },
+ "64-guerra-fria": {
+  "Berlin airlift.ogv": 3,
+  "So wurde die Berliner Mauer gebaut (CC BY 4.0).webm": 6,
+  "Aerial View of Divided Berlin.webm": 6,
+  "1962-08-16 The Wall.ogv": 6,
+  "Grenzöffnung November 1989 - Selmsdorf (DDR) - Lübeck-Schlutup.webm": 8,
+  "1946-09-10 Byrnes Sets US Policy for Germany.ogv": 1,
+  "Der Kalte Krieg - Planet Wissen.webm": 1,
+  "Hungary Free.mpg": 4,
+  "1962-10-25 The Cuban Crisis.ogg": 7
+ },
+ "65-revolucion-china": {
+  "Chairman Mao-1.webm": 6,
+  "CIA Archives Chinas Great Leap Forward Part 1 1958.ogv": 7,
+  "1959年国庆.webm": 7
+ },
+ "66-descolonizacion-asia": {
+  "Salt March.ogv": 3,
+  "Refugees on train roof during Partition.ogv": 7
+ },
+ "67-descolonizacion-africa": {
+  "Algier1954.ogv": 1,
+  "1956-05-21 France Digs in For Total War in Algeria.ogv": 1,
+  "1962-03-22 Algeria tense cease fire.ogv": 1,
+  "Ghana (1957-03-07 A New Nation).ogv": 2,
+  "1960-07-11 Whites Flee.ogg": 4,
+  "1960-08-04 march of events in congo crisis.ogg": 4,
+  "1960-12-05 Lumumba Seized.ogg": 4
+ },
+ "68-carrera-espacial": {
+  "1957-10-07 New Moon.ogv": 1,
+  "1961-04-19 First Pictures-Yuri Gagarin-selection.ogv": 3,
+  "President Kennedy's Speech at Rice University.ogv": 4,
+  "AP11 FINAL APPROACH.ogv": 5,
+  "Apollo 11 Landing - first steps on the moon.ogv": 6,
+  "The Journeys of Apollo.webm": 7,
+  "US Soviet Joint Space Mission 1975.webm": 8,
+  "Jack King's Apollo 11 Launch Commentary o4OBKOlgmfo.webm": 5,
+  "One Small Step - NASA.webm": 6
+ },
+ "69-oriente-proximo": {
+  "1956-08-06 Suez Crisis.ogv": 4,
+  "1956-11-12 Near East Crisis.ogv": 4,
+  "1967-06-06 Mid-East.ogv": 5,
+  "1967-06-13 Cease-Fire.ogv": 5,
+  "Part of the marching of the people during the Iranian Revolution 1979.webm": 7,
+  "People on The path of welcoming Imam Khomeini .webm": 7,
+  "The demonstrations of the Iranian revolutionary people in 1979.webm": 7,
+  "Persian Gulf War RXoG6YUqEc8.webm": 8,
+  "Channel2 - Oslo Accords.webm": 9
+ },
+ "70-fin-urss": {
+  "Grenzöffnung November 1989 - Selmsdorf (DDR) - Lübeck-Schlutup.webm": 4,
+  "German Reunification explained by simpleshow foundation EN.webm": 6
+ },
+ "71-mundo-global": {
+  "Paris agreement signed.webm": 7,
+  "El primer Euro - Televisió de Cardedeu.ogv": 3,
+  "Introduction of the euro in Slovenia - 2007.webm": 3,
+  "The Paris Agreement- the world unites to fight climate change.webm": 7
+ },
+ "a-ancient-carthage": {
+  "Carthago.webm": 1
+ },
+ "a-control-of-fire-by-early-humans": {},
+ "a-dacians": {
+  "Territorial evolution of the Dacian kingdom from Burebista to Decebalus (Remake).webm": 1
+ },
+ "a-history-of-morocco": {
+  "1955-07-21 Morocco Riots Terror Mounts In Revolt Of Arabs.ogv": 8
+ },
+ "a-history-of-south-africa": {},
  "c01-eratostenes": {},
- "c02-revolucion-cientifica": {"Isocronismo.webm": 5, "Galileo Galileis Entdeckungen.webm": 5},
- "c03-darwin": {"Passing sunglint reveals the currents around the Galapagos Islands (CIRA 2018-01-10).webm": 5, "Was besagt Darwins Evolutionstheorie?.webm": 8},
- "c04-china-inventos": {"76. Палење барут со ласер.ogg": 6},
- "c05-casa-sabiduria": {"Die Gründung Bagdads im 8. Jahrhundert (CC BY-SA 4.0).webm": 1},
+ "c02-revolucion-cientifica": {
+  "Isocronismo.webm": 5,
+  "Galileo Galileis Entdeckungen.webm": 5
+ },
+ "c03-darwin": {
+  "Was besagt Darwins Evolutionstheorie?.webm": 8
+ },
+ "c04-china-inventos": {},
+ "c05-casa-sabiduria": {
+  "Die Gründung Bagdads im 8. Jahrhundert (CC BY-SA 4.0).webm": 1
+ },
  "c06-gutenberg": {},
- "c07-medicina": {"Encyclopedia Britannica Films Inc - Bacteria-Friend and Foe (pd).ogv": 5},
- "c08-electricidad": {"Die Erfindung der Batterie.webm": 2, "A Day with Thomas Edison (1922).webm": 4},
+ "c07-medicina": {
+  "Encyclopedia Britannica Films Inc - Bacteria-Friend and Foe (pd).ogv": 5
+ },
+ "c08-electricidad": {
+  "Die Erfindung der Batterie.webm": 2,
+  "A Day with Thomas Edison (1922).webm": 4
+ },
  "c09-curie": {},
- "c10-einstein": {"Альберт Эйнштейн прибывает в Америку из нацистской Германии в 1933 году.ogv": 6},
+ "c10-einstein": {
+  "Альберт Эйнштейн прибывает в Америку из нацистской Германии в 1933 году.ogv": 6
+ },
  "c11-penicilina": {},
- "c12-adn": {"DNA replication.theora.ogv": 4, "DNA packing.theora.ogv": 4, "Mit der DNA-Sequenzierung zur Erbgut-Entschlüsselung.webm": 6, "Announcing the Completion of the First Survey of the Entire Human Genome at the White House (2000).webm": 6},
+ "c12-adn": {
+  "DNA replication.theora.ogv": 4,
+  "DNA packing.theora.ogv": 4,
+  "Mit der DNA-Sequenzierung zur Erbgut-Entschlüsselung.webm": 6
+ },
  "c14-internet": {},
  "e01-tartessos-iberos": {},
- "e02-hispania-romana": {"Acueducto de Segovia en 2016.webm": 2},
+ "e02-hispania-romana": {},
  "e03-reinos-cristianos": {},
  "e04-siglo-de-oro": {},
  "e05-constitucion-1812": {},
  "e06-transicion-espana": {},
- "e07-borbones-ilustracion": {"Gibraltar iss 20130105HD.ogv": 2},
+ "e07-borbones-ilustracion": {},
  "e08-siglo-xix-98": {},
  "e09-segunda-republica": {},
- "e10-guerra-civil-1": {"Испания - Spain (1939) документальный фильм.webm": 5},
+ "e10-guerra-civil-1": {},
  "e11-guerra-civil-2": {},
  "e12-guerra-civil-3": {},
  "e13-lorca-27": {},
  "e14-franquismo": {},
  "e15-espana-europea": {},
- "g01-anibal": {"Carthage, Phoenician metropolis, TerraX (English redub).webm": 1},
- "g02-guerras-medicas": {"Persepolis, capital of Persia (TerraX, English redub).webm": 1},
- "g03-gengis-kan": {"Pferde als Kriegswaffe.webm": 5},
+ "g01-anibal": {},
+ "g02-guerras-medicas": {},
+ "g03-gengis-kan": {},
  "g04-cien-anos": {},
  "g05-armada": {},
- "g08-corea": {"09 1945 MacArthur In Tokyo Technicolor.webm": 6},
- "g09-vietnam": {"1965-02-08 Showdown in Vietnam.ogv": 4, "Activities of the 1st Infantry Division, South Vietnam 1968.ogv": 6, "OperationBaker1967Vietcongaceofspades.ogv": 5, "CH-47 Chinook in Vietnam War - A Day in the Life of a Helicopter Pilot (1967), U.S. Army.webm": 6},
+ "g08-corea": {},
+ "g09-vietnam": {},
  "r01-virreinatos-america": {},
  "r02-revolucion-mexicana": {},
- "r03-latam-siglo-xx": {"1962-10-25 The Cuban Crisis.ogg": 2, "To the Brink- JFK and the Cuban Missile Crisis.webm": 2, "Brasília foi inaugurada em 21 de abril de 1960.webm": 3},
- "r04-europa-medieval-ciudades": {"Notre Dame de Paris 1 2013-07-02.ogv": 2, "What is Magna Carta-.webm": 3, "Magna Carta and the Emergence of Parliament.webm": 3, "Die Hanse - Planet Wissen.webm": 4},
- "r05-europa-posguerra": {"EU60- Signing of the Treaties of Rome.webm": 2, "Europe 1957-2017- 60 years of peace, democracy, solidarity.webm": 5},
- "r06-balcanes-europa-este": {"With Tito in Yugoslavia.ogv": 1},
+ "r03-latam-siglo-xx": {},
+ "r04-europa-medieval-ciudades": {},
+ "r05-europa-posguerra": {},
+ "r06-balcanes-europa-este": {},
  "r07-ruta-seda-eurasia": {},
- "r08-china-moderna": {"Ceremony of Handover of Hong Kong 1997- 香港回归仪式.ogg": 4, "Google Earth Timelapse- Beijing, China.webm": 5},
- "r09-japon-moderno": {"Tōkaidō Shinkansen, between Kyōto and Ōsaka.ogv": 3, "Shinkansen E2, E3, E4, E5, E6 and H5.webm": 3, "Tokyo Running Hyperlapse - The Tokyo Imperial Palace 5k Loop Hyperlapse.webm": 4},
- "r10-india-contemporanea": {"Chandrayaan-3 Mission Soft-landing LIVE Telecast.webm": 5},
- "r11-africa-reinos-comercio": {"The monolithic rock-hewn churches of Lalibela, Terra X (English redub).webm": 1, "Launch of the reconstruction of World Heritage Mausoleums in Timbuktu 2.webm": 2},
+ "r08-china-moderna": {},
+ "r09-japon-moderno": {},
+ "r10-india-contemporanea": {},
+ "r11-africa-reinos-comercio": {},
  "r12-mundo-arabe-clasico": {},
- "r13-egipto-moderno-nasser": {"1956-07-30 Suez Canal Seized.ogv": 3, "1958-07-24 Mid East Crisis.ogv": 3, "1958-02-03 Egypt, Syria Merge In New Arab Republic.webm": 3},
- "w01-inglaterra-blitz": {"Hawker Hurricane and 2 Supermarine Spitfires make a fly-by at Paine Field, WA - Aug 25, 2012.ogv": 4, "Hahnweide Vintage Air Show 2011 - Supermarine Spitfire.ogv": 4, "NEWSPAPER TRAIN (1942).webm": 5},
- "w02-barbarroja-stalingrado": {"Soviets Fight Back.ogv": 1, "Ленинград в борьбе (1942) документальный фильм.webm": 2, "Сталинград - The City That Stopped Hitler- Heroic Stalingrad (1943) фильм смотреть онлайн.webm": 4, "Stalingrad- The Campaign -Y7HeYmR7M0.webm": 5},
- "w03-holocausto-resistencia": {"Die Ermordung der Juden im Nationalsozialismus.webm": 1, "So wurde das KZ Auschwitz gebaut (CC BY 4.0).webm": 2, "Das KZ Auschwitz-Birkenau.webm": 2, "1946-10-08 21 Nazi Chiefs Guilty.ogv": 5},
- "w04-dia-d-berlin": {"D-Day 1944 Office of War Information.webm": 1, "US 28th Division Parades in Paris, France.webm": 2, "Берлин (1945) документальный фильм.webm": 4, "The Brandenburg Gate Ballerina 1945.webm": 4},
- "w05-pacifico-hiroshima": {"Yanks Invade the Marshall Islands.ogv": 3, "Raising the Flag on Iwo Jima (color).webm": 4, "General Effects of Atomic Bomb on Hiroshima and Nagasaki.ogv": 5}
+ "r13-egipto-moderno-nasser": {},
+ "w01-inglaterra-blitz": {},
+ "w02-barbarroja-stalingrado": {},
+ "w03-holocausto-resistencia": {},
+ "w04-dia-d-berlin": {},
+ "w05-pacifico-hiroshima": {}
 }

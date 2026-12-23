@@ -130,13 +130,14 @@
    "licenseUrl": null,
    "pageUrl": "https://commons.wikimedia.org/wiki/File:1957-10-07_New_Moon.ogv",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/1957-10-07_New_Moon.ogv/500px-1957-10-07_New_Moon.ogv.jpg",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/62/1957-10-07_New_Moon.ogv/1957-10-07_New_Moon.ogv.480p.vp9.webm",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/62/1957-10-07_New_Moon.ogv/1957-10-07_New_Moon.ogv.480p.vp9.webm#t=8",
    "desc": "",
    "allowed": true,
    "caption": {
     "en": "One of the first reports of Sputnik 1 by Universal Newsreel on October 7, 1957"
    },
-   "from": "en:Space Race"
+   "from": "en:Space Race",
+   "srcBase": 0
   },
   {
    "file": "The Soviet Union 1957 CPA 2093 stamp (Launching of First Artificial Earth Satellite. Sputnik 1 encircling Globe) 1200dpi.jpg",
@@ -862,13 +863,14 @@
    "licenseUrl": null,
    "pageUrl": "https://commons.wikimedia.org/wiki/File:1961-04-19_First_Pictures-Yuri_Gagarin-selection.ogv",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/1961-04-19_First_Pictures-Yuri_Gagarin-selection.ogv/500px-1961-04-19_First_Pictures-Yuri_Gagarin-selection.ogv.jpg",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/73/1961-04-19_First_Pictures-Yuri_Gagarin-selection.ogv/1961-04-19_First_Pictures-Yuri_Gagarin-selection.ogv.480p.vp9.webm",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/73/1961-04-19_First_Pictures-Yuri_Gagarin-selection.ogv/1961-04-19_First_Pictures-Yuri_Gagarin-selection.ogv.480p.vp9.webm#t=8",
    "desc": "",
    "allowed": true,
    "caption": {
     "en": "An April 1961 newsreel of Gagarin arriving in Moscow to be greeted by First Secretary Nikita Khrushchev"
    },
-   "from": "en:Yuri Gagarin"
+   "from": "en:Yuri Gagarin",
+   "srcBase": 0
   },
   {
    "file": "Yuri Gagarin welcome Warsaw 1961.jpg",

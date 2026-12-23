@@ -1090,13 +1090,14 @@
    "licenseUrl": null,
    "pageUrl": "https://commons.wikimedia.org/wiki/File:Berlin_airlift.ogv",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Berlin_airlift.ogv/330px-Berlin_airlift.ogv.jpg",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/32/Berlin_airlift.ogv/Berlin_airlift.ogv.240p.vp9.webm",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/32/Berlin_airlift.ogv/Berlin_airlift.ogv.240p.vp9.webm#t=40",
    "desc": "",
    "allowed": true,
    "caption": {
     "en": "1950s film by the British Government about the Berlin airlift"
    },
-   "from": "en:Berlin Blockade"
+   "from": "en:Berlin Blockade",
+   "srcBase": 0
   },
   {
    "file": "C-74 Globemaster unloading flour at Berlin Gatow during Operation Vittles.jpg",
@@ -1550,13 +1551,14 @@
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "pageUrl": "https://commons.wikimedia.org/wiki/File:1962-08-16_The_Wall.ogv",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/1962-08-16_The_Wall.ogv/330px-1962-08-16_The_Wall.ogv.jpg",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/85/1962-08-16_The_Wall.ogv/1962-08-16_The_Wall.ogv.240p.vp9.webm",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/85/1962-08-16_The_Wall.ogv/1962-08-16_The_Wall.ogv.240p.vp9.webm#t=8",
    "desc": "",
    "allowed": true,
    "caption": {
     "en": "Universal Newsreel of the 1st anniversary of the Berlin Wall"
    },
-   "from": "en:Berlin Wall"
+   "from": "en:Berlin Wall",
+   "srcBase": 0
   },
   {
    "file": "Kennedy in Berlin.jpg",
@@ -1586,13 +1588,14 @@
    "licenseUrl": null,
    "pageUrl": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Divided_Berlin.webm",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Aerial_View_of_Divided_Berlin.webm/500px-Aerial_View_of_Divided_Berlin.webm.jpg",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4a/Aerial_View_of_Divided_Berlin.webm/Aerial_View_of_Divided_Berlin.webm.480p.vp9.webm",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4a/Aerial_View_of_Divided_Berlin.webm/Aerial_View_of_Divided_Berlin.webm.480p.vp9.webm#t=8",
    "desc": "",
    "allowed": true,
    "caption": {
     "en": "Aerial footage of the wall as filmed by the CIA in 1961"
    },
-   "from": "en:Berlin Wall"
+   "from": "en:Berlin Wall",
+   "srcBase": 0
   },
   {
    "file": "Exterior of East Berlin Neue Zeit newspaper, with Berlin Wall in foreground.jpg",
