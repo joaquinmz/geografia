@@ -1,0 +1,1037 @@
+{
+ "id": "c12-adn",
+ "voice": "supertonic-3 M2",
+ "heroes": {},
+ "images": {
+  "trinity": {
+   "file": "Trinity Street, Cambridge.jpg",
+   "author": "Hans Wolff",
+   "license": "Public domain",
+   "caption": {
+    "en": "Cambridge, England, today",
+    "es": "Cambridge, Inglaterra, hoy"
+   }
+  },
+  "plaque": {
+   "file": "TheEaglePub-Cambridge-BluePlaque.jpg",
+   "author": "Benjah-bmm27 (talk · contribs)",
+   "license": "Public domain",
+   "caption": {
+    "en": "The first plaque at The Eagle pub, Cambridge",
+    "es": "La primera placa del pub The Eagle, Cambridge"
+   }
+  },
+  "miescher": {
+   "file": "Friedrich Miescher.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Friedrich Miescher",
+    "es": "Friedrich Miescher"
+   }
+  },
+  "extract": {
+   "file": "Estrazione DNA (cropped).jpg",
+   "author": "Mariano Avagliano",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "DNA in a test tube",
+    "es": "ADN en un tubo de ensayo"
+   }
+  },
+  "rutherford": {
+   "file": "Sir Ernest Rutherfords laboratory, early 20th century. (9660575343).jpg",
+   "author": "Science Museum London / Science and Society Picture Library",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The Cavendish Laboratory, Cambridge, early 20th century",
+    "es": "El laboratorio Cavendish, Cambridge, a principios del siglo XX"
+   }
+  },
+  "kings": {
+   "file": "King's College, Strand, London. Engraving by J. C. Carter. Wellcome V0013842.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "King's College London, old engraving",
+    "es": "King's College de Londres, grabado antiguo"
+   }
+  },
+  "franklin": {
+   "file": "Rosalind Franklin.jpg",
+   "author": "Henry Grant",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Rosalind Franklin at the microscope",
+    "es": "Rosalind Franklin al microscopio"
+   }
+  },
+  "diagram": {
+   "file": "60251254 photo-51-print-qp867-a4 2.jpg",
+   "author": "Emily Willoughby",
+   "license": "CC0",
+   "caption": {
+    "en": "How X-rays reveal a helix, by Emily Willoughby",
+    "es": "Cómo los rayos X revelan una hélice, de Emily Willoughby"
+   }
+  },
+  "pattern": {
+   "file": "own",
+   "author": "Geografía e Historia",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The pattern a double helix leaves, computer simulation",
+    "es": "El dibujo que deja una doble hélice, simulado por ordenador"
+   }
+  },
+  "wilkins": {
+   "file": "Maurice H F Wilkins.jpg",
+   "author": "The original uploader was C. Goemans at German Wikipedia.",
+   "license": "Public domain",
+   "caption": {
+    "en": "Maurice Wilkins",
+    "es": "Maurice Wilkins"
+   }
+  },
+  "watson": {
+   "file": "James D. Watson LCCN2007680359.jpg",
+   "author": "Newspaper Enterprise Association",
+   "license": "Public domain",
+   "caption": {
+    "en": "James Watson",
+    "es": "James Watson"
+   }
+  },
+  "crick": {
+   "file": "Francis Crick crop.jpg",
+   "author": "Francis_Crick.png: Photo: Marc Lieberman, per ticket:2015100910022707 derivative work: Materialscientist (talk)",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "Francis Crick, years later",
+    "es": "Francis Crick, años después"
+   }
+  },
+  "door": {
+   "file": "Cavendish Laboratory door.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Entrance to the old Cavendish Laboratory",
+    "es": "Entrada del antiguo laboratorio Cavendish"
+   }
+  },
+  "sketch": {
+   "file": "Pencil sketch of the DNA double helix by Francis Crick Wellcome L0051225.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Crick's pencil sketch of the double helix",
+    "es": "Boceto a lápiz de la doble hélice, de Crick"
+   }
+  },
+  "model": {
+   "file": "DNA Model Crick-Watson.jpg",
+   "author": "User:Alkivar",
+   "license": "Public domain",
+   "caption": {
+    "en": "The model by Crick and Watson",
+    "es": "El modelo de Crick y Watson"
+   }
+  },
+  "house": {
+   "file": "ROSALIND FRANKLIN 1920-1958 Pioneer of the study of molecular structures including DNA lived here 1951-1958.jpg",
+   "author": "Spudgun67",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Plaque at Franklin's home in London",
+    "es": "Placa en la casa de Franklin en Londres"
+   }
+  },
+  "tmv": {
+   "file": "TMV virus under magnification.jpg",
+   "author": "No machine-readable author provided. Chb assumed (based on copyright claims).",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tobacco mosaic virus under the microscope",
+    "es": "El virus del mosaico del tabaco al microscopio"
+   }
+  },
+  "mccarty": {
+   "file": "Maclyn McCarty with Francis Crick and James D Watson - 10.1371 journal.pbio.0030341.g001-O.jpg",
+   "author": "Marjorie McCarty",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "Watson and Crick with Maclyn McCarty",
+    "es": "Watson y Crick con Maclyn McCarty"
+   }
+  },
+  "fwb": {
+   "file": "Franklin-Wilkins Building King's College London.jpg",
+   "author": "KiloCharlieLima",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Franklin-Wilkins Building, King's College London",
+    "es": "El edificio Franklin-Wilkins, King's College de Londres"
+   }
+  },
+  "helix": {
+   "file": "DNA Structure+Key+Labelled.pn NoBB.png",
+   "author": "Zephyris",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The double helix of DNA",
+    "es": "La doble hélice del ADN"
+   }
+  }
+ },
+ "videos": {
+  "copy": {
+   "file": "DNA replication.theora.ogv",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0f/DNA_replication.theora.ogv/DNA_replication.theora.ogv.240p.vp9.webm#t=8",
+   "author": "Cookatoo.ergo.ZooM",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "DNA copying itself, animation",
+    "es": "El ADN se copia, animación"
+   }
+  },
+  "pack": {
+   "file": "DNA packing.theora.ogv",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/52/DNA_packing.theora.ogv/DNA_packing.theora.ogv.480p.vp9.webm",
+   "author": "Cookatoo.ergo.ZooM",
+   "license": "Public domain",
+   "caption": {
+    "en": "How DNA is packed in a cell, animation",
+    "es": "Cómo se empaqueta el ADN en la célula, animación"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "The twenty-eighth of February, 1953. In a pub in Cambridge, a man announces that he has found the secret of life.",
+     "es": "28 de febrero de 1953. En un pub de Cambridge, un hombre anuncia que ha encontrado el secreto de la vida."
+    }
+   ],
+   "image": "trinity",
+   "from": [
+    0.7,
+    0.6,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Fifty years later, a plaque goes up on the wall. It has two names on it.",
+     "es": "Cincuenta años después, ponen una placa en la pared. Lleva dos nombres."
+    }
+   ],
+   "image": "plaque",
+   "from": [
+    0.48,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then somebody writes a third name, by hand. It gets wiped off.",
+     "es": "Entonces alguien escribe un tercer nombre, a mano. Lo borran."
+    },
+    {
+     "en": "It comes back.",
+     "es": "Vuelve a aparecer."
+    }
+   ],
+   "image": "plaque",
+   "from": [
+    0.48,
+    0.52,
+    0.75
+   ],
+   "to": [
+    0.48,
+    0.56,
+    0.55
+   ],
+   "after": 1.2,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Double Helix",
+    "es": "La doble hélice"
+   },
+   "subtitle": {
+    "en": "The third name",
+    "es": "El tercer nombre"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The story starts with dirty bandages.",
+     "es": "La historia empieza con vendas sucias."
+    },
+    {
+     "en": "In 1869 a young Swiss doctor, Friedrich Miescher, collects them from a hospital. He wants the pus.",
+     "es": "En 1869, un joven médico suizo, Friedrich Miescher, las recoge en un hospital. Quiere el pus."
+    }
+   ],
+   "image": "miescher",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The substance",
+    "es": "La sustancia"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Inside the white blood cells he finds something nobody has described before.",
+     "es": "Dentro de los glóbulos blancos encuentra algo que nadie había descrito."
+    },
+    {
+     "en": "Today we call it DNA.",
+     "es": "Hoy lo llamamos ADN."
+    }
+   ],
+   "image": "extract",
+   "from": [
+    0.45,
+    0.55,
+    1
+   ],
+   "to": [
+    0.46,
+    0.55,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Eighty years on, scientists suspect that it carries heredity.",
+     "es": "Ochenta años después, los científicos sospechan que transmite la herencia."
+    },
+    {
+     "en": "But nobody knows its shape. And without the shape, nobody knows how it works.",
+     "es": "Pero nadie conoce su forma. Y sin la forma, nadie sabe cómo funciona."
+    }
+   ],
+   "image": "rutherford",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "London, January 1951. Rosalind Franklin arrives at King's College. She is thirty, and an expert with X-rays.",
+     "es": "Londres, enero de 1951. Rosalind Franklin llega al King's College. Tiene treinta años y es experta en rayos X."
+    }
+   ],
+   "image": "kings",
+   "from": [
+    0.25,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The photograph",
+    "es": "La fotografía"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "She fires them at a fibre of DNA. They scatter, and leave a pattern on film.",
+     "es": "Los dispara contra una fibra de ADN. Se dispersan y dejan un dibujo en la película."
+    },
+    {
+     "en": "Then she has to work backwards, from the pattern to the shape.",
+     "es": "Luego tiene que ir hacia atrás, del dibujo a la forma."
+    }
+   ],
+   "image": "diagram",
+   "from": [
+    0.16,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Her boss has told her that DNA is her project. He hasn't told Maurice Wilkins, who thinks it is his.",
+     "es": "Su jefe le ha dicho que el ADN es su proyecto. No se lo ha dicho a Maurice Wilkins, que cree que es el suyo."
+    }
+   ],
+   "image": "wilkins",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.22,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In Cambridge, two men want the same answer. James Watson is twenty-three.",
+     "es": "En Cambridge, dos hombres buscan la misma respuesta. James Watson tiene veintitrés años."
+    }
+   ],
+   "image": "watson",
+   "from": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Francis Crick is thirty-five, and still hasn't finished his thesis.",
+     "es": "Francis Crick tiene treinta y cinco, y todavía no ha terminado la tesis."
+    }
+   ],
+   "image": "crick",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Watson goes to hear Franklin speak. She explains what goes on the outside of the molecule, and how much water it holds.",
+     "es": "Watson va a escuchar a Franklin. Ella explica qué va en la parte de fuera de la molécula y cuánta agua contiene."
+    },
+    {
+     "en": "He doesn't take it in. Their first model has three strands, and it is wrong.",
+     "es": "Él no lo entiende. Su primer modelo tiene tres cadenas, y está mal."
+    }
+   ],
+   "image": "door",
+   "from": [
+    0.5,
+    0.75,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The second of May, 1952. Franklin and her student Raymond Gosling take photograph number fifty-one.",
+     "es": "2 de mayo de 1952. Franklin y su alumno Raymond Gosling hacen la fotografía número cincuenta y uno."
+    }
+   ],
+   "image": "franklin",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.7
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "An X. That is the mark of a helix.",
+     "es": "Una X. Es la marca de una hélice."
+    }
+   ],
+   "image": "pattern",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 1.4,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "And look at the fourth row, counting from the centre. It is missing.",
+     "es": "Y mira la cuarta fila, contando desde el centro. Falta."
+    },
+    {
+     "en": "One strand could not do that. Two can.",
+     "es": "Una sola cadena no haría eso. Dos, sí."
+    }
+   ],
+   "image": "pattern",
+   "from": [
+    0.5,
+    0.4,
+    0.64
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.52
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "The picture is exceptionally clear. But Franklin is busy with another form of the molecule.",
+     "es": "La imagen es de una claridad excepcional. Pero Franklin está ocupada con otra forma de la molécula."
+    },
+    {
+     "en": "She puts it aside.",
+     "es": "La deja a un lado."
+    }
+   ],
+   "image": "franklin",
+   "from": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "January 1953. Franklin is about to leave King's College.",
+     "es": "Enero de 1953. Franklin está a punto de dejar el King's College."
+    },
+    {
+     "en": "Without telling her, Wilkins shows the photograph to Watson.",
+     "es": "Sin decírselo, Wilkins le enseña la fotografía a Watson."
+    }
+   ],
+   "image": "wilkins",
+   "from": [
+    0.52,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.26,
+    0.6
+   ],
+   "after": 0.9,
+   "chapter": {
+    "en": "The race",
+    "es": "La carrera"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He sees the X, and knows what it means. Crick has already worked out what a helix would look like.",
+     "es": "Él ve la X y sabe lo que significa. Crick ya había calculado cómo se vería una hélice."
+    }
+   ],
+   "image": "pattern",
+   "from": [
+    0.5,
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You've just seen a colleague's work, and she doesn't know. What do you do?",
+     "es": "Acabas de ver el trabajo de una colega, y ella no lo sabe. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Use it",
+       "es": "Usarlo"
+      },
+      "echo": {
+       "en": "So did Watson and Crick.",
+       "es": "Lo mismo que Watson y Crick."
+      }
+     },
+     {
+      "text": {
+       "en": "Ask her first",
+       "es": "Preguntarle antes"
+      },
+      "echo": {
+       "en": "Nobody asked her.",
+       "es": "A ella nadie le preguntó."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They start building. Watson plays with cardboard shapes of the four bases.",
+     "es": "Empiezan a construir. Watson juega con figuras de cartón de las cuatro bases."
+    },
+    {
+     "en": "And they fit. A with T. G with C.",
+     "es": "Y encajan. A con T. G con C."
+    }
+   ],
+   "image": "sketch",
+   "from": [
+    0.55,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.52,
+    0.42,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So each strand holds the recipe for the other. Pull them apart, and you can build two.",
+     "es": "Así que cada cadena guarda la receta de la otra. Sepáralas y puedes construir dos."
+    },
+    {
+     "en": "That is how life copies itself.",
+     "es": "Así es como la vida se copia."
+    }
+   ],
+   "image": "helix",
+   "from": [
+    0.35,
+    0.3,
+    0.8
+   ],
+   "to": [
+    0.35,
+    0.7,
+    0.8
+   ],
+   "video": "copy",
+   "start": 6,
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And Crick tells the whole pub that they have",
+     "es": "Y Crick cuenta a todo el pub que han"
+    },
+    {
+     "en": "“found the secret of life.”",
+     "es": "«encontrado el secreto de la vida»."
+    }
+   ],
+   "image": "model",
+   "from": [
+    0.35,
+    0.3,
+    0.8
+   ],
+   "to": [
+    0.3,
+    0.6,
+    0.6
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And Franklin? She is closer than they think.",
+     "es": "¿Y Franklin? Está más cerca de lo que creen."
+    },
+    {
+     "en": "That same February, she writes in her notebook: two chains. On the seventeenth of March, her paper is typed.",
+     "es": "Ese mismo febrero escribe en su cuaderno: dos cadenas. El diecisiete de marzo, su artículo está mecanografiado."
+    }
+   ],
+   "image": "franklin",
+   "from": [
+    0.4,
+    0.35,
+    0.75
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "One day",
+    "es": "Un día"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "On the eighteenth, the news arrives from Cambridge.",
+     "es": "El dieciocho llega la noticia desde Cambridge."
+    },
+    {
+     "en": "One day later. And they have the piece she was missing: how the bases pair up.",
+     "es": "Un día después. Y tienen la pieza que a ella le faltaba: cómo se emparejan las bases."
+    }
+   ],
+   "image": "house",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.45
+   ],
+   "after": 1.4,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "In April the journal Nature prints three papers. Watson and Crick go first. Franklin goes last.",
+     "es": "En abril, la revista Nature publica tres artículos. Watson y Crick van primero. Franklin, la última."
+    },
+    {
+     "en": "Her data look like a footnote to their idea.",
+     "es": "Sus datos parecen una nota al pie de la idea de ellos."
+    }
+   ],
+   "image": "sketch",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.42,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "She goes to see the model. And she says:",
+     "es": "Ella va a ver el modelo. Y dice:"
+    },
+    {
+     "en": "“It's very pretty, but how are they going to prove it?”",
+     "es": "«Es muy bonito, pero ¿cómo van a demostrarlo?»"
+    }
+   ],
+   "image": "model",
+   "from": [
+    0.35,
+    0.75,
+    0.6
+   ],
+   "to": [
+    0.35,
+    0.45,
+    0.95
+   ],
+   "after": 1.1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "She moves on to viruses. She even becomes a friend of the Cricks, and stays with them when she falls ill.",
+     "es": "Pasa a estudiar los virus. Incluso se hace amiga de los Crick, y se queda con ellos cuando enferma."
+    }
+   ],
+   "image": "tmv",
+   "from": [
+    0.3,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "She builds a giant model of a virus for the World's Fair in Brussels, out of table tennis balls and bicycle handlebar grips.",
+     "es": "Construye la maqueta gigante de un virus para la Exposición Universal de Bruselas, con pelotas de ping-pong y puños de manillar de bicicleta."
+    }
+   ],
+   "image": "tmv",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.4,
+    0.35,
+    0.3
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The fair opens on the seventeenth of April, 1958. Rosalind Franklin had died the day before. She was thirty-seven.",
+     "es": "La feria abre el diecisiete de abril de 1958. Rosalind Franklin había muerto el día anterior. Tenía treinta y siete años."
+    }
+   ],
+   "image": "franklin",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "In 1962, Watson, Crick and Wilkins receive the Nobel Prize. It is not given to the dead.",
+     "es": "En 1962, Watson, Crick y Wilkins reciben el Premio Nobel. No se concede a los muertos."
+    }
+   ],
+   "image": "mccarty",
+   "from": [
+    0.35,
+    0.45,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.65
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The third name",
+    "es": "El tercer nombre"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "In his best-known book, Watson calls her “Rosy”. She had once told a friend how to address her:",
+     "es": "En su libro más conocido, Watson la llama «Rosy». Ella le había dicho una vez a una amiga cómo llamarla:"
+    },
+    {
+     "en": "“Most definitely not Rosy.”",
+     "es": "«Rosy, desde luego que no.»"
+    }
+   ],
+   "image": "watson",
+   "from": [
+    0.5,
+    0.47,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.47,
+    0.64
+   ],
+   "after": 1.1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Was it theft? Historians still argue. Documents that came to light in 2023 suggest the two laboratories shared more than the legend says.",
+     "es": "¿Fue un robo? Los historiadores siguen discutiéndolo. Unos documentos que salieron a la luz en 2023 sugieren que los dos laboratorios compartían más de lo que dice la leyenda."
+    }
+   ],
+   "image": "fwb",
+   "from": [
+    0.35,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But one thing is not in doubt. Her measurements are inside that model.",
+     "es": "Pero hay algo que nadie duda. Sus medidas están dentro de ese modelo."
+    },
+    {
+     "en": "And that model is inside every cell of your body.",
+     "es": "Y lo que ese modelo describe está en las células de tu cuerpo."
+    }
+   ],
+   "image": "helix",
+   "from": [
+    0.35,
+    0.7,
+    0.7
+   ],
+   "to": [
+    0.35,
+    0.3,
+    1
+   ],
+   "video": "pack",
+   "start": 6,
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "As for the plaque, they wiped her name off again and again, for years.",
+     "es": "En cuanto a la placa, borraron su nombre una y otra vez, durante años."
+    }
+   ],
+   "image": "plaque",
+   "from": [
+    0.48,
+    0.56,
+    0.55
+   ],
+   "to": [
+    0.48,
+    0.53,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 2023 they changed the plaque. Now it says Rosalind Franklin.",
+     "es": "En 2023 cambiaron la placa. Ahora pone Rosalind Franklin."
+    },
+    {
+     "en": "Nobody has to write it by hand any more.",
+     "es": "Ya nadie tiene que escribirlo a mano."
+    }
+   ],
+   "image": "franklin",
+   "from": [
+    0.5,
+    0.32,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}
