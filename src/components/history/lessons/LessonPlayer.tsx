@@ -56,6 +56,7 @@ const UI: Record<string, Text> = {
   good: { es: 'Muy buen trabajo. Ya dominas esta época.', en: 'Great job. You have a solid grasp of this era.' },
   retry: { es: 'Buen comienzo. Repítela para conseguir las 3 estrellas.', en: 'Good start. Replay to earn all 3 stars.' },
   commons: { es: 'Ver en Wikimedia Commons', en: 'View on Wikimedia Commons' },
+  borrowed: { es: 'Imagen de otro momento de la clase', en: 'Image from another part of the lesson' },
   skipIntro: { es: 'Toca para empezar', en: 'Tap to begin' },
 };
 
@@ -110,6 +111,8 @@ interface Visual {
   license: string;
   caption?: { es?: string; en?: string };
   from?: string;
+  /** Imagen de otra escena de la clase: ilustrativa, no del momento que se cuenta. */
+  borrowed?: boolean;
 }
 
 function visualsOf(s: LessonScene): Visual[] {
@@ -142,21 +145,26 @@ const closeUp = (s: LessonScene) =>
   s.camera.zoom >= 8 && !s.arrows?.length && !s.zones?.length && !s.highlight?.length;
 
 /** Escenas sin metraje propio (la mayoría de la Enciclopedia) toman prestada una imagen de otra escena de la misma clase, para que nunca se quede un mapa vacío. */
-function spareFor(lesson: Lesson, idx: number): Visual[] {
-  if (visualsOf(lesson.scenes[idx]).length) return [];
+function spareFor(lesson: Lesson, idx: number, usable: (v: Visual) => boolean): Visual[] {
+  if (visualsOf(lesson.scenes[idx]).some(usable)) return [];
   const pool: Visual[] = [];
   lesson.scenes
     .map((sc, i) => ({ sc, d: Math.abs(i - idx) }))
     .sort((a, b) => a.d - b.d)
-    .forEach(({ sc }) => visualsOf(sc).filter((v) => v.kind === 'image').forEach((v) => pool.push(v)));
-  return pool.length ? [pool[idx % Math.min(pool.length, 4)]] : [];
+    .forEach(({ sc }) => visualsOf(sc).filter((v) => v.kind === 'image' && usable(v)).forEach((v) => pool.push(v)));
+  return pool.length ? [{ ...pool[idx % Math.min(pool.length, 4)], borrowed: true }] : [];
 }
 
-function planOf(s: LessonScene, speed: number, spare: Visual[] = []) {
-  const own = visualsOf(s);
+/** Qué se ve y cuándo en una escena. Lo que no se ha podido cargar (`bad`) se salta, para no dejar la pantalla en negro. */
+function planOf(lesson: Lesson, idx: number, speed: number, bad: Record<string, boolean>) {
+  const s = lesson.scenes[idx];
+  const usable = (v: Visual) => !bad[v.url];
+  const own = visualsOf(s).filter(usable);
+  const spare = spareFor(lesson, idx, usable);
   const vs = own.length ? own : spare;
   const total = sceneMs(s, 'es', speed);
-  const whole = closeUp(s);
+  // Una imagen prestada nunca ocupa toda la escena: el mapa sí es del momento que se cuenta.
+  const whole = closeUp(s) && own.length > 0;
   // Si la escena tiene metraje, el vídeo manda: más tiempo a pantalla completa antes del mapa.
   const hasVideo = vs[0]?.kind === 'video';
   const budget = whole
@@ -185,7 +193,7 @@ function planOf(s: LessonScene, speed: number, spare: Visual[] = []) {
     insets.push({ v, start: u, end: u + INSET_MS });
     u += INSET_MS + 600;
   }
-  return { full, insets, fullEnd };
+  return { full, insets, fullEnd, whole };
 }
 
 /** Palabra a palabra con retraso escalonado (acción principal + secundaria desfasada). */
@@ -209,9 +217,7 @@ const DocStat: React.FC<{ value: number; lang: Lang }> = ({ value, lang }) => {
     let raf = 0;
     const step = (t: number) => {
       const k = Math.max(0, Math.min(1, (t - t0) / 1600));
-      const c = 1.4; // sobreimpulso suave: la cifra pasa un pelín y se asienta
-      const e = 1 + (c + 1) * (k - 1) ** 3 + c * (k - 1) ** 2;
-      setV(value * (k >= 1 ? 1 : Math.min(e, 1.03)));
+      setV(value * (1 - (1 - k) ** 3));
       if (k < 1) raf = requestAnimationFrame(step);
     };
     raf = requestAnimationFrame(step);
@@ -587,6 +593,13 @@ export const LessonPlayer: React.FC<Props> = ({
     [lesson],
   );
 
+  const pausedRef = useRef(false);
+  /** Ms en que la foto a pantalla completa deja paso al mapa. */
+  const photoEndRef = useRef(0);
+  pausedRef.current = !playing;
+  /** Lleva la cámara al encuadre de la escena actual (lo usa la pausa al reanudar). */
+  const cameraRef = useRef<(() => void) | null>(null);
+
   // ---------- Animación del mapa por escena ----------
   useEffect(() => {
     if (ended) return;
@@ -612,9 +625,20 @@ export const LessonPlayer: React.FC<Props> = ({
         padding: { top: 140, bottom, left: 20, right: 20 },
       });
     if (!reducedCam) map.once('moveend', drift);
+    cameraRef.current = () => {
+      map.off('moveend', drift);
+      if (!reducedCam) map.once('moveend', drift);
+      map.easeTo({
+        center: s.camera.center,
+        zoom: s.camera.zoom,
+        bearing: s.camera.bearing ?? 0,
+        pitch: s.camera.pitch ?? 0,
+        duration: 1200,
+        padding: { top: 140, bottom, left: 20, right: 20 },
+      });
+    };
     if (intro) return () => map.off('moveend', drift);
 
-    const lead = planOf(s, speed, spareFor(lesson, idx)).fullEnd;
     map.setFilter('lesson-highlight', ['in', ['get', 'countryId'], ['literal', s.highlight ?? []]]);
     const zoneIds = (s.zones ?? []).flatMap((z) => z.ids);
     map.setFilter('lesson-zones', ['in', ['get', 'countryId'], ['literal', zoneIds]]);
@@ -652,9 +676,13 @@ export const LessonPlayer: React.FC<Props> = ({
     const arrows = map.getSource('lesson-arrows') as maplibregl.GeoJSONSource;
     const heads = map.getSource('lesson-heads') as maplibregl.GeoJSONSource;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const t0 =
-      performance.now() +
-      (reduced ? lead : Math.max(lead + 250, Math.min(1600, (s.camera.duration ?? 3000) * 0.5)));
+    // Reloj de la escena: no avanza en pausa, así flechas y marcadores se congelan con todo lo demás.
+    let clock = 0;
+    let last = performance.now();
+    // Se calculan en cada fotograma: si una foto no carga, el mapa entra antes.
+    const flight = s.camera.duration ?? 3000;
+    const arrowsAt = () => (reduced ? photoEndRef.current : Math.max(photoEndRef.current + 250, Math.min(1600, flight * 0.5)));
+    const markersAt = () => (reduced ? photoEndRef.current : Math.max(photoEndRef.current + 450, Math.min(2000, flight)));
     let raf = 0;
 
     const riders = cur.map((c) => {
@@ -666,12 +694,36 @@ export const LessonPlayer: React.FC<Props> = ({
       return new maplibregl.Marker({ element: el }).setLngLat(c.line[0]).addTo(map);
     });
 
+    const markers: maplibregl.Marker[] = [];
+    const addMarkers = () => {
+      if (s.markers?.length) play('pop');
+      (s.markers ?? []).forEach((m, i) => {
+        const el = document.createElement('div');
+        const inner = document.createElement('div');
+        inner.className = `lesson-marker${m.kind ? ` lesson-marker-${m.kind}` : ''}`;
+        inner.style.setProperty('--d', `${i * 220}ms`);
+        inner.innerHTML = `<span class="lesson-marker-dot">${
+          m.kind === 'battle' ? BATTLE_SVG : m.kind === 'star' ? STAR_SVG : ''
+        }</span><span class="lesson-marker-label"></span>`;
+        (inner.lastChild as HTMLElement).textContent = tr(m.label);
+        el.append(inner);
+        markers.push(new maplibregl.Marker({ element: el, anchor: 'left', offset: [-7, 0] }).setLngLat(m.at).addTo(map));
+      });
+    };
+    let marked = false;
+
     const frame = (t: number) => {
-      let running = false;
+      if (!pausedRef.current) clock += t - last;
+      last = t;
+      if (!marked && clock >= markersAt()) {
+        marked = true;
+        addMarkers();
+      }
+      let running = !marked;
       const lines = [...oldLines];
       const tips = [...oldHeads];
       cur.forEach((c, i) => {
-        const k = reduced ? 1 : (t - t0 - c.delay) / (c.ms / speed);
+        const k = reduced ? 1 : (clock - arrowsAt() - c.delay) / (c.ms / speed);
         if (k < 1) running = true;
         if (k <= 0) return;
         const p = partial(c.line, c.acc, easeInOut(Math.min(1, k)));
@@ -682,32 +734,19 @@ export const LessonPlayer: React.FC<Props> = ({
           rider.getElement().style.opacity = onNearSide(map, p.tip) ? '1' : '0';
         } else tips.push(head(p.tip, p.bearing, c.color, 1));
       });
-      arrows.setData({ type: 'FeatureCollection', features: lines });
-      heads.setData({ type: 'FeatureCollection', features: tips });
+      if (cur.length || !drawn) {
+        arrows.setData({ type: 'FeatureCollection', features: lines });
+        heads.setData({ type: 'FeatureCollection', features: tips });
+        drawn = true;
+      }
       if (running) raf = requestAnimationFrame(frame);
     };
+    let drawn = false;
     raf = requestAnimationFrame(frame);
-
-    const markers: maplibregl.Marker[] = [];
-    const timer = window.setTimeout(() => {
-      if (s.markers?.length) play('pop');
-      (s.markers ?? []).forEach((m, i) => {
-        const el = document.createElement('div');
-        const inner = document.createElement('div');
-        inner.className = `lesson-marker${m.kind ? ` lesson-marker-${m.kind}` : ''}`;
-        inner.style.animationDelay = `${i * 220}ms`;
-        inner.innerHTML = `<span class="lesson-marker-dot">${
-          m.kind === 'battle' ? BATTLE_SVG : m.kind === 'star' ? STAR_SVG : ''
-        }</span><span class="lesson-marker-label"></span>`;
-        (inner.lastChild as HTMLElement).textContent = tr(m.label);
-        el.append(inner);
-        markers.push(new maplibregl.Marker({ element: el, anchor: 'left', offset: [-7, 0] }).setLngLat(m.at).addTo(map));
-      });
-    }, reduced ? lead : Math.max(lead + 450, Math.min(2000, s.camera.duration ?? 3000)));
 
     return () => {
       cancelAnimationFrame(raf);
-      clearTimeout(timer);
+      cameraRef.current = null;
       markers.forEach((m) => m.remove());
       riders.forEach((r) => r?.remove());
       map.off('moveend', drift);
@@ -722,6 +761,9 @@ export const LessonPlayer: React.FC<Props> = ({
   }, [lang, scene]);
 
   // ---------- Voz ----------
+  /** Frase que se está leyendo: al reanudar, la voz sigue por ella en vez de volver al principio. */
+  const subRef = useRef(0);
+  const spokenScene = useRef<LessonScene | null>(null);
   useEffect(() => {
     const synth = window.speechSynthesis;
     if (!synth) return;
@@ -729,10 +771,12 @@ export const LessonPlayer: React.FC<Props> = ({
     speakingRef.current = false;
     setSpeaking(false);
     if (!sound || !playing || ended || intro) return;
+    const from = spokenScene.current === scene ? subRef.current : 0;
+    spokenScene.current = scene;
     const said =
       picked != null && scene.ask
         ? tr(scene.ask.reveal, lang)
-        : `${tr(scene.text, lang)}${scene.ask ? ` ${tr(scene.ask.q, lang)}` : ''}`;
+        : `${sentences(tr(scene.text, lang)).slice(from).join(' ')}${scene.ask ? ` ${tr(scene.ask.q, lang)}` : ''}`;
     const u = new SpeechSynthesisUtterance(said);
     u.lang = lang === 'es' ? 'es-ES' : 'en-GB';
     const v = pickVoice(lang);
@@ -821,9 +865,23 @@ export const LessonPlayer: React.FC<Props> = ({
 
   // ---------- Documental ----------
   const [badUrl, setBadUrl] = useState<Record<string, boolean>>({});
-  const plan = useMemo(() => planOf(scene, speed, spareFor(lesson, idx)), [scene, speed, lesson, idx]);
+  const [loadedUrl, setLoadedUrl] = useState<Record<string, boolean>>({});
+  const markLoaded = (url: string) => setLoadedUrl((l) => (l[url] ? l : { ...l, [url]: true }));
+  const plan = useMemo(() => planOf(lesson, idx, speed, badUrl), [lesson, idx, speed, badUrl]);
   const photoMs = plan.fullEnd;
+  photoEndRef.current = photoMs;
+  // Las fotos de la escena siguiente se piden antes, para que el corte no espere a la red.
+  useEffect(() => {
+    if (idx + 1 >= total) return;
+    planOf(lesson, idx + 1, speed, {}).full.forEach(({ v }) => {
+      const url = v.kind === 'image' ? v.url : v.poster;
+      if (url) new Image().src = url;
+    });
+  }, [lesson, idx, total, speed]);
   const slotNow = plan.full.findIndex((f) => elapsed >= f.start && elapsed < f.end);
+  // Al irse la foto se queda la última (no vuelve a la primera ni repite el título mientras se funde).
+  const slot = slotNow >= 0 ? slotNow : Math.max(0, plan.full.length - 1);
+  const slotVisual = plan.full[slot]?.v;
   const insetNow = plan.insets.find((f) => elapsed >= f.start && elapsed < f.end);
   const capOf = (v?: Visual) => (v?.caption ? v.caption[lang] : undefined);
   const inPhoto = !ended && !intro && elapsed < photoMs;
@@ -836,7 +894,8 @@ export const LessonPlayer: React.FC<Props> = ({
   const frac = Math.min(1, elapsed / (baseMs * 0.97));
   const sub = Math.max(0, ends.findIndex((x) => frac < x));
   const subIndex = frac >= 1 ? parts.length - 1 : sub;
-  const statAt = closeUp(scene) ? 2400 : photoMs + 400;
+  subRef.current = subIndex;
+  const statAt = plan.whole ? 2400 : photoMs + 400;
   const statOn = !!scene.stat && !ended && !intro && elapsed > statAt && elapsed < statAt + 4800;
 
   // Estado expresivo de la mascota
@@ -893,11 +952,16 @@ export const LessonPlayer: React.FC<Props> = ({
   // Controles ocultos que aparecen al tocar
   const [ui, setUi] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
-  const pausedRef = useRef(false);
-  pausedRef.current = !playing;
-  // La cámara también se congela al pausar (vuelve a moverse en la siguiente escena).
+  // La cámara también se congela al pausar y, al seguir, retoma el viaje hacia su encuadre.
   useEffect(() => {
-    if (!playing) map.stop();
+    if (playing) return;
+    const box = map.getContainer();
+    box.classList.add('doc-paused');
+    map.stop();
+    return () => {
+      box.classList.remove('doc-paused');
+      cameraRef.current?.();
+    };
   }, [playing, map]);
   // Pausa real: los vídeos del plano se detienen y el CSS congela las animaciones (ver .doc-paused).
   useEffect(() => {
@@ -929,7 +993,8 @@ export const LessonPlayer: React.FC<Props> = ({
       {/* Capa táctil para mostrar/ocultar controles */}
       {!intro && !ended && !askOpen && (
         <div
-          className="pointer-events-auto absolute inset-0 z-10 touch-pan-y select-none"
+          className="pointer-events-auto absolute inset-0 z-10 touch-none select-none"
+          onContextMenu={(e) => e.preventDefault()}
           onPointerDown={(e) => {
             // Mantener pulsado = pausa (como en las historias); deslizar = capítulo anterior/siguiente.
             const x0 = e.clientX;
@@ -944,6 +1009,10 @@ export const LessonPlayer: React.FC<Props> = ({
               window.clearTimeout(timer);
               window.removeEventListener('pointerup', up);
               window.removeEventListener('pointercancel', up);
+              if (ev.type === 'pointercancel') {
+                if (held && wasPlaying) setPlaying(true);
+                return;
+              }
               const dx = ev.clientX - x0;
               const dy = ev.clientY - y0;
               if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.5) {
@@ -964,10 +1033,12 @@ export const LessonPlayer: React.FC<Props> = ({
 
       {/* Planos a pantalla completa */}
       {!ended && !intro && plan.full.length > 0 && (
-        <div key={`ph-${idx}`} className={`doc-photo pointer-events-none absolute inset-0 z-20 bg-black ${inPhoto ? '' : 'doc-photo-out'}`}>
+        <div key={`ph-${idx}`} className={`doc-photo pointer-events-none absolute inset-0 z-20 transition-colors duration-700 ${
+            slotVisual && loadedUrl[slotVisual.url] ? 'bg-black' : 'bg-slate-950/40'
+          } ${inPhoto ? '' : 'doc-photo-out'}`}>
           {plan.full.map((f, k) => {
-            const on = k === Math.max(0, slotNow);
-            if (badUrl[f.v.url]) return null;
+            const on = k === slot;
+            const ready = !!loadedUrl[f.v.url];
             const dur = f.end > 1e8 ? Math.max(9000, ms) : f.end - f.start + 1500;
             return f.v.kind === 'video' ? (
               on && (
@@ -979,7 +1050,8 @@ export const LessonPlayer: React.FC<Props> = ({
                   muted
                   playsInline
                   loop
-                  className="doc-layer absolute inset-0 h-full w-full object-cover"
+                  className={`doc-layer absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${ready ? 'opacity-100' : 'opacity-0'}`}
+                  onLoadedData={() => markLoaded(f.v.url)}
                   onError={() => setBadUrl((b) => ({ ...b, [f.v.url]: true }))}
                 />
               )
@@ -989,18 +1061,19 @@ export const LessonPlayer: React.FC<Props> = ({
                 src={f.v.url}
                 alt=""
                 className={`doc-layer absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
-                  on ? 'opacity-100' : 'opacity-0'
+                  on && ready ? 'opacity-100' : 'opacity-0'
                 } ${on && !calm ? KB[(k + idx) % KB.length] : ''}`}
                 style={on ? { animationDuration: `${dur}ms` } : undefined}
+                onLoad={() => markLoaded(f.v.url)}
                 onError={() => setBadUrl((b) => ({ ...b, [f.v.url]: true }))}
               />
             );
           })}
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/15 to-black/85" />
-          {!calm && <div key={`leak-${slotNow}`} className="doc-leak absolute inset-0" />}
+          {!calm && <div key={`leak-${slot}`} className="doc-leak absolute inset-0" />}
           {!calm && <div className="doc-sweep absolute inset-0" />}
-          {slotNow <= 0 && (
-            <div className={`absolute inset-x-0 top-[28%] mx-auto max-w-2xl px-6 ${closeUp(scene) ? 'doc-title-fade' : ''}`}>
+          {slot === 0 && (
+            <div className={`absolute inset-x-0 top-[28%] mx-auto max-w-2xl px-6 ${plan.whole ? 'doc-title-fade' : ''}`}>
               <p className="doc-kicker text-xs font-bold uppercase tracking-[0.35em] text-amber-300">
                 {lang === 'es' ? 'Capítulo' : 'Chapter'} {idx + 1}
                 {scene.card && scene.title ? ` · ${tr(scene.title, lang)}` : ''}
@@ -1011,21 +1084,29 @@ export const LessonPlayer: React.FC<Props> = ({
               <div className="doc-chapter-rule mt-3 h-0.5 w-20 rounded-full bg-amber-400" />
             </div>
           )}
-          {slotNow > 0 && capOf(plan.full[slotNow]?.v) && (
+          {slot > 0 && capOf(slotVisual) && (
             <p
-              key={`cap-${slotNow}`}
+              key={`cap-${slot}`}
               className="doc-caption absolute inset-x-0 top-[34%] mx-auto max-w-xl px-8 text-center font-serif text-base font-medium italic leading-snug text-white/95"
             >
-              {capOf(plan.full[slotNow].v)}
+              {capOf(slotVisual)}
             </p>
           )}
-          {plan.full[Math.max(0, slotNow)] && (
-            <p
-              className="absolute right-3 max-w-[62%] truncate text-right text-xs text-white/70"
+          {slotVisual && (
+            <div
+              className="absolute right-3 max-w-[56%] text-right text-xs leading-snug"
               style={{ top: 'calc(env(safe-area-inset-top, 0px) + 10px)' }}
             >
-              {plan.full[Math.max(0, slotNow)].v.author} · {plan.full[Math.max(0, slotNow)].v.license}
-            </p>
+              <p className="truncate text-white/70">
+                {slotVisual.author} · {slotVisual.license}
+              </p>
+              {slotVisual.borrowed && (
+                <p className="mt-0.5 line-clamp-3 font-semibold text-amber-200">
+                  {tr(UI.borrowed, lang)}
+                  {capOf(slotVisual) ? `: ${capOf(slotVisual)}` : ''}
+                </p>
+              )}
+            </div>
           )}
         </div>
       )}
@@ -1050,13 +1131,15 @@ export const LessonPlayer: React.FC<Props> = ({
                 onError={() => setBadUrl((b) => ({ ...b, [insetNow.v.url]: true }))}
               />
             ) : (
-              <img
-                src={insetNow.v.url}
-                alt=""
-                className="doc-kb-a aspect-[4/3] w-full object-cover"
-                style={{ animationDuration: `${INSET_MS + 1500}ms` }}
-                onError={() => setBadUrl((b) => ({ ...b, [insetNow.v.url]: true }))}
-              />
+              <div className="overflow-hidden">
+                <img
+                  src={insetNow.v.url}
+                  alt=""
+                  className="doc-kb-a aspect-[4/3] w-full object-cover"
+                  style={{ animationDuration: `${INSET_MS + 1500}ms` }}
+                  onError={() => setBadUrl((b) => ({ ...b, [insetNow.v.url]: true }))}
+                />
+              </div>
             )}
             {capOf(insetNow.v) && (
               <p className="line-clamp-2 px-2.5 py-1.5 text-xs leading-tight text-slate-100">{capOf(insetNow.v)}</p>
