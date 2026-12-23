@@ -27,6 +27,7 @@ import { Mascot, MASCOTS, type MascotSpecies, type MascotState } from './Mascot'
 import { pickAnswerReaction, profileOf } from './mascotVoice';
 import type { HistoryProgress } from './progress';
 import { addBorders, BORDERS_CREDITS, labelBorders, stageFor, type Stage } from './borders';
+import { adaptQuality } from './quality';
 import { addRelief, RELIEF_CREDITS } from './relief';
 import { matchPlace } from './places';
 import { PlaceCard, type MoreCard } from './PlaceCard';
@@ -613,7 +614,9 @@ export const LessonPlayer: React.FC<Props> = ({
     const removeRelief = addRelief(map, { ...st, oldBorders: !lesson.era.year || lesson.era.year[1] < 1900 });
     const borders = addBorders(map, st.shadow === STYLES.parchment.shadow ? '#6b4a1e' : '#cbd5e1');
     bordersRef.current = borders;
+    const restoreQuality = adaptQuality(map);
     return () => {
+      restoreQuality();
       bordersRef.current = null;
       borders.remove();
       removeRelief();
