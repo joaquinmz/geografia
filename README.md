@@ -96,3 +96,8 @@ npm run build
 ```
 
 Para el satélite al máximo zoom hace falta `VITE_ESRI_API_KEY` (ver `.env.example`).
+
+## Mapa de las clases: relieve y agua
+
+- **Relieve:** [Terrain Tiles](https://registry.opendata.aws/terrain-tiles) (datos abiertos en AWS, sin clave ni coste). Si no cargan, el mapa se ve plano y la clase sigue igual. Atribución que piden sus proveedores ([texto original](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)): ArcticDEM (DigitalGlobe, Inc., NSF awards 1043681, 1559691 y 1542736); Australia © Commonwealth of Australia (Geoscience Australia) 2017; Austria © offene Daten Österreichs – DGM Österreich; Canadá: Open Government Licence – Canada; Europa: Copernicus, financiado por la Unión Europea – EU-DEM; ETOPO1: U.S. National Oceanic and Atmospheric Administration; México: INEGI, Continental relief, 2016; Nueva Zelanda © 2011 Land Information New Zealand; Noruega © Kartverket; Reino Unido © Environment Agency 2015; 3DEP, GMTED2010 y SRTM: U.S. Geological Survey.
+- **Ríos y lagos:** [Natural Earth](https://www.naturalearthdata.com/) 1:50m, dominio público. Se regeneran con `node scripts/history/water.mjs` en `public/history/water.json`.
