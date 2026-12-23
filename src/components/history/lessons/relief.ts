@@ -31,7 +31,8 @@ export function addRelief(map: maplibregl.Map, st: ReliefStyle) {
     type: 'raster-dem',
     tiles: [DEM],
     encoding: 'terrarium',
-    tileSize: 256,
+    // Miden 256, pero así se piden de un nivel menos: la cuarta parte de teselas, y a esta escala no se nota.
+    tileSize: 512,
     maxzoom: 10,
   });
   map.addSource('lesson-water', { type: 'geojson', data: '/history/water.json' });
