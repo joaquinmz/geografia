@@ -225,7 +225,8 @@
     0.5,
     0.75
    ],
-   "after": 0.6
+   "after": 0.6,
+   "music": "03_parejo"
   },
   {
    "say": [
@@ -607,7 +608,8 @@
    "chapter": {
     "en": "The race",
     "es": "La carrera"
-   }
+   },
+   "music": "05_parejo"
   },
   {
    "say": [
@@ -783,7 +785,8 @@
     0.45
    ],
    "after": 1.4,
-   "cut": "hit"
+   "cut": "hit",
+   "music": "07_parejo"
   },
   {
    "say": [
@@ -987,7 +990,8 @@
    ],
    "video": "pack",
    "start": 6,
-   "after": 1.2
+   "after": 1.2,
+   "music": "03_parejo"
   },
   {
    "say": [
