@@ -1,0 +1,175 @@
+{
+  "id": "r07-ruta-seda-eurasia",
+  "title": {
+    "es": "La Ruta de la Seda: puentes de Eurasia",
+    "en": "The Silk Roads: bridges of Eurasia"
+  },
+  "era": {
+    "year": [-150, 1450]
+  },
+  "style": "parchment",
+  "books": [
+    { "title": "El corazón del mundo (The Silk Roads)", "author": "Peter Frankopan", "year": 2015 }
+  ],
+  "aliases": {
+    "China": "China",
+    "Xi'an": "Xi'an",
+    "Chang'an": "Chang'an",
+    "Kashgar": "Kashgar",
+    "Samarcanda": "Samarkand",
+    "Bujará": "Bukhara",
+    "Uzbekistán": "Uzbekistan",
+    "Asia": "Asia",
+    "Central": "Central",
+    "Constantinopla": "Constantinople",
+    "Estambul": "Istanbul",
+    "Venecia": "Venice",
+    "Italia": "Italy",
+    "Marco": "Marco",
+    "Polo": "Polo",
+    "Ruta": "Silk",
+    "Seda": "Road",
+    "Europa": "Europe",
+    "Han": "Han",
+    "Tang": "Tang"
+  },
+  "sources": [
+    "es:Ruta de la Seda",
+    "es:Samarcanda",
+    "es:Bujará",
+    "es:Marco Polo",
+    "es:Xi'an",
+    "en:Silk Road",
+    "en:Samarkand",
+    "en:Bukhara",
+    "en:Marco Polo",
+    "en:Chang'an",
+    "en:Xi'an",
+    "en:Kashgar",
+    "en:Istanbul",
+    "en:Venice"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Chang'an: el punto de partida", "en": "Chang'an: where the road began" },
+      "year": -130,
+      "card": { "es": "Más de 6400 km", "en": "Over 6,400 km" },
+      "camera": { "center": [108.9, 34.3], "zoom": 5.5, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Chang'an (Xi'an)", "en": "Chang'an (Xi'an)" }, "place": "en:Chang'an", "kind": "star" }
+      ],
+      "text": {
+        "es": "Activa desde el siglo II a. C. hasta mediados del siglo XV, la Ruta de la Seda tejió más de 6400 kilómetros de caminos terrestres y marítimos que unieron China con el Mediterráneo. Su gran puerta oriental fue Chang'an (hoy Xi'an), capital de las dinastías Han y Tang.",
+        "en": "Active from the second century BC until the mid-15th century, the Silk Road spanned over 6,400 km across Eurasia. Its grand eastern gateway was Chang'an (today Xi'an), capital of the Han and Tang dynasties and once the world's largest city."
+      },
+      "stat": {
+        "value": 6400,
+        "unit": { "es": "km", "en": "km" },
+        "label": { "es": "de rutas terrestres unían Asia y el Mediterráneo", "en": "of overland routes linked East and West" }
+      },
+      "photo": "City_wall_of_Xi'an_51550-Xian_(27959363326).jpg"
+    },
+    {
+      "title": { "es": "Kashgar y las caravanas del desierto", "en": "Kashgar and the desert caravans" },
+      "year": 400,
+      "card": { "es": "Cruce de desiertos y montañas", "en": "Crossing deserts and passes" },
+      "camera": { "center": [88, 38], "zoom": 4.0, "duration": 4200 },
+      "arrows": [
+        { "path": [[108.9, 34.3], [94, 40], [75.99, 39.47]], "color": "#fbbf24", "ms": 3600 }
+      ],
+      "markers": [
+        { "label": { "es": "Kashgar", "en": "Kashgar" }, "place": "en:Kashgar", "kind": "star" }
+      ],
+      "text": {
+        "es": "Las caravanas recorrían miles de kilómetros hasta oasis clave como Kashgar, en el extremo occidental de China. Por esos caminos no solo viajaban seda, especias y vidrio, sino también ideas, idiomas, ciencia y religiones.",
+        "en": "Caravans trekked thousands of kilometers to vital oasis hubs like Kashgar in western China. Along these routes traveled not only silk and spices, but also technologies, languages, art and world religions."
+      },
+      "photo": "Hëytgah_Mosque,_Kashi_(20230923100109).jpg"
+    },
+    {
+      "title": { "es": "Samarcanda y Bujará: joyas de Asia Central", "en": "Samarkand and Bukhara: jewels of Central Asia" },
+      "year": 1000,
+      "card": { "es": "Uzbekistán · Corazón de Eurasia", "en": "Uzbekistan · Heart of Eurasia" },
+      "camera": { "center": [66, 39.7], "zoom": 5.8, "duration": 4200 },
+      "arrows": [
+        { "path": [[75.99, 39.47], [66.98, 39.65], [64.42, 39.77]], "color": "#38bdf8", "ms": 3200 }
+      ],
+      "markers": [
+        { "label": { "es": "Samarcanda", "en": "Samarkand" }, "place": "en:Samarkand", "kind": "star" },
+        { "label": { "es": "Bujará", "en": "Bukhara" }, "place": "en:Bukhara", "kind": "star" }
+      ],
+      "text": {
+        "es": "En el corazón de Asia Central, ciudades milenarias del actual Uzbekistán como Samarcanda y Bujará brillaron como grandes centros de comercio, arquitectura y ciencia, donde mercaderes de Asia, Persia y el Mediterráneo se daban la mano.",
+        "en": "At the crossroads of Central Asia, ancient cities in modern Uzbekistan (Samarkand and Bukhara) flourished as opulent hubs of trade, scholarship and architecture uniting merchants from across Eurasia."
+      },
+      "ask": {
+        "q": { "es": "¿Qué antigua capital china (actual Xi'an) era el gran punto de partida oriental de la Ruta de la Seda?", "en": "Which ancient Chinese capital (present-day Xi'an) served as the eastern gateway of the Silk Road?" },
+        "options": [
+          { "es": "Chang'an", "en": "Chang'an" },
+          { "es": "Bujará", "en": "Bukhara" },
+          { "es": "Venecia", "en": "Venice" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Chang'an (hoy Xi'an), capital de las dinastías Han y Tang y punto de inicio de las caravanas hacia el oeste.",
+          "en": "Chang'an (today Xi'an), capital of the Han and Tang dynasties."
+        }
+      },
+      "photo": "Registan_square_Samarkand.jpg"
+    },
+    {
+      "title": { "es": "Marco Polo: de Venecia a Asia Oriental", "en": "Marco Polo: from Venice to East Asia" },
+      "year": 1271,
+      "card": { "es": "1271–1295", "en": "1271–1295" },
+      "camera": { "center": [52, 41], "zoom": 2.9, "duration": 4400 },
+      "arrows": [
+        { "path": [[12.34, 45.44], [28.95, 41.01], [66.98, 39.65], [108.9, 34.3]], "color": "#f59e0b", "ms": 4000 }
+      ],
+      "markers": [
+        { "label": { "es": "Venecia", "en": "Venice" }, "place": "en:Venice", "kind": "star" },
+        { "label": { "es": "Constantinopla (Estambul)", "en": "Constantinople (Istanbul)" }, "place": "en:Istanbul", "kind": "city" }
+      ],
+      "text": {
+        "es": "Entre 1271 y 1295, el mercader veneciano Marco Polo (c. 1254–1324) recorrió Asia a lo largo de la Ruta de la Seda. Su libro de viajes, conocido como El libro de las maravillas, despertó la imaginación europea sobre las riquezas de Oriente.",
+        "en": "Between 1271 and 1295, Venetian merchant Marco Polo (c. 1254–1324) journeyed across Asia along the Silk Road. His celebrated Travels opened European eyes to the wealth and cities of the East."
+      },
+      "photo": "Frontispice_édition_de_Nuremberg_1477_(cropped).png"
+    },
+    {
+      "title": { "es": "De la tierra al océano", "en": "From overland caravans to ocean routes" },
+      "year": 1450,
+      "clear": true,
+      "camera": { "center": [60, 38], "zoom": 3.0, "duration": 4200 },
+      "text": {
+        "es": "A mediados del siglo XV, los cambios políticos en Constantinopla y el auge de las rutas oceánicas desplazaron el eje comercial hacia el mar, pero la Ruta de la Seda dejó un legado eterno de intercambio entre civilizaciones.",
+        "en": "By the mid-15th century, shifting empires around Constantinople and new oceanic voyages moved global commerce to the seas, yet the Silk Roads had forever woven Eurasia's cultures together."
+      },
+      "ask": {
+        "q": { "es": "¿Qué dos célebres ciudades de Asia Central en el actual Uzbekistán fueron joyas comerciales de la Ruta de la Seda?", "en": "Which two celebrated Central Asian cities in present-day Uzbekistan thrived as Silk Road crossroads?" },
+        "options": [
+          { "es": "Samarcanda y Bujará", "en": "Samarkand and Bukhara" },
+          { "es": "Venecia y Constantinopla", "en": "Venice and Constantinople" },
+          { "es": "Xi'an y Venecia", "en": "Xi'an and Venice" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Samarcanda y Bujará, espléndidos focos de comercio, arte y sabiduría en el corazón de Eurasia.",
+          "en": "Samarkand and Bukhara, famed centers of Silk Road trade and learning."
+        }
+      },
+      "photo": "Kalon-Ensemble_Buchara.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "La Ruta de la Seda tejió más de 6400 km de redes entre Chang'an (Xi'an) y el Mediterráneo.",
+      "Ciudades de Asia Central como Kashgar, Samarcanda y Bujará conectaron mercancías, ciencia y religiones.",
+      "Los viajes de Marco Polo (1271–1295) difundieron en Europa el conocimiento de Asia a través de estas rutas."
+    ],
+    "en": [
+      "The Silk Road linked Chang'an (Xi'an) and the Mediterranean across more than 6,400 km of overland routes.",
+      "Central Asian crossroads such as Kashgar, Samarkand and Bukhara connected goods, science and faiths.",
+      "Marco Polo's travels (1271–1295) brought vivid accounts of Asian civilizations to Europe."
+    ]
+  }
+}

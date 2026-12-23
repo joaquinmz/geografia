@@ -1,0 +1,147 @@
+{
+  "id": "r12-mundo-arabe-clasico",
+  "title": {
+    "es": "El mundo árabe clásico: Damasco, El Cairo y Córdoba",
+    "en": "The classical Arab world: Damascus, Cairo and Córdoba"
+  },
+  "era": {
+    "year": [661, 1406]
+  },
+  "style": "parchment",
+  "books": [
+    { "title": "La historia de los árabes", "author": "Albert Hourani", "year": 1991 }
+  ],
+  "aliases": {
+    "Damasco": "Damascus",
+    "Siria": "Syria",
+    "Cairo": "Cairo",
+    "Egipto": "Egypt",
+    "Córdoba": "Córdoba",
+    "España": "Spain",
+    "Tánger": "Tangier",
+    "Marruecos": "Morocco",
+    "Túnez": "Tunisian",
+    "Califato": "Caliphate",
+    "Al-Azhar": "Al-Azhar",
+    "Universidad": "University",
+    "Ibn": "Ibn",
+    "Battuta": "Battuta",
+    "Jaldún": "Khaldūn",
+    "África": "Africa",
+    "Asia": "Asia",
+    "Europa": "Europe"
+  },
+  "sources": [
+    "es:Califato omeya",
+    "es:Califato fatimí",
+    "es:Universidad de al-Azhar",
+    "es:Ibn Jaldún",
+    "es:Ibn Battuta",
+    "en:Umayyad Caliphate",
+    "en:Fatimid Caliphate",
+    "en:Al-Azhar University",
+    "en:Ibn Khaldun",
+    "en:Ibn Battuta",
+    "en:Damascus",
+    "en:Cairo",
+    "en:Tangier",
+    "en:Córdoba, Spain"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Damasco y el Califato omeya", "en": "Damascus and the Umayyad Caliphate" },
+      "year": 661,
+      "card": { "es": "661–750 · Damasco", "en": "661–750 · Damascus" },
+      "camera": { "center": [30, 33], "zoom": 3.5, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Damasco", "en": "Damascus" }, "place": "en:Damascus", "kind": "star" },
+        { "label": { "es": "Córdoba", "en": "Córdoba" }, "place": "en:Córdoba, Spain", "kind": "city" }
+      ],
+      "text": {
+        "es": "Entre 661 y 750, el Califato omeya gobernó desde Damasco un vasto territorio que enlazó Oriente Próximo, el norte de África y la península ibérica. Más tarde, su rama occidental hizo brillar a Córdoba como gran foco cultural del Mediterráneo.",
+        "en": "From 661 to 750, the Umayyad Caliphate governed from Damascus across the Middle East, North Africa and Iberia. Later, its western branch made Córdoba a luminous center of Mediterranean learning."
+      },
+      "photo": "Umayyad_Caliphate_740-en.png"
+    },
+    {
+      "title": { "es": "El Cairo fatimí y la Universidad de Al-Azhar", "en": "Fatimid Cairo and Al-Azhar University" },
+      "year": 970,
+      "card": { "es": "970 · El Cairo", "en": "970 · Cairo" },
+      "camera": { "center": [31.2358, 30.0444], "zoom": 6.2, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Universidad de Al-Azhar (970)", "en": "Al-Azhar University (970)" }, "place": "en:Al-Azhar University", "kind": "star" }
+      ],
+      "text": {
+        "es": "Bajo el Califato fatimí nació en El Cairo en 970 la Universidad de Al-Azhar, una de las universidades más antiguas del mundo aún en funcionamiento y centro fundamental de estudio islámico, filosofía y derecho durante más de mil años.",
+        "en": "Under the Fatimid Caliphate, Al-Azhar University was founded in Cairo in 970. One of the oldest continuously operating universities in the world, it became a premier center of Islamic scholarship."
+      },
+      "photo": "Cairo_From_Tower_(cropped).jpg"
+    },
+    {
+      "title": { "es": "Ibn Battuta: 30 años recorriendo el mundo", "en": "Ibn Battuta: 30 years across the world" },
+      "year": 1325,
+      "card": { "es": "1325–1354 · Desde Tánger", "en": "1325–1354 · From Tangier" },
+      "camera": { "center": [30, 26], "zoom": 2.6, "duration": 4400 },
+      "arrows": [
+        { "path": [[-5.8, 35.78], [31.24, 30.04], [36.31, 33.51], [77.2, 28.6], [116, 39]], "color": "#fbbf24", "ms": 4000 }
+      ],
+      "markers": [
+        { "label": { "es": "Tánger (origen de Ibn Battuta)", "en": "Tangier (Ibn Battuta)" }, "place": "en:Tangier", "kind": "star" }
+      ],
+      "text": {
+        "es": "Nacido en Tánger en 1304, el viajero marroquí Ibn Battuta recorrió durante 30 años (1325–1354) gran parte de África, Asia y la península ibérica. Sus memorias trazan el retrato más vívido del mundo islámico medieval conectado por una lengua común.",
+        "en": "Born in Tangier, Morocco in 1304, scholar and explorer Ibn Battuta traveled for 30 years (1325–1354) across Africa, Asia and the Iberian Peninsula, leaving an unmatched portrait of an interconnected medieval world."
+      },
+      "ask": {
+        "q": { "es": "¿En qué ciudad nació en 970 la célebre Universidad de Al-Azhar?", "en": "In which city was Al-Azhar University founded in 970?" },
+        "options": [
+          { "es": "El Cairo", "en": "Cairo" },
+          { "es": "Damasco", "en": "Damascus" },
+          { "es": "Tánger", "en": "Tangier" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En El Cairo (Egipto), fundada en 970 bajo el Califato fatimí.",
+          "en": "In Cairo, Egypt, founded in 970 under the Fatimid Caliphate."
+        }
+      },
+      "photo": "Handmade_oil_painting_reproduction_of_Ibn_Battuta_in_Egypt,_a_painting_by_Hippolyte_Leon_Benett..jpg"
+    },
+    {
+      "title": { "es": "Ibn Jaldún: el padre de la sociología histórica", "en": "Ibn Khaldun: pioneer of historical sociology" },
+      "year": 1377,
+      "clear": true,
+      "camera": { "center": [15, 34], "zoom": 4.2, "duration": 4200 },
+      "text": {
+        "es": "Nacido en Túnez en 1332 y fallecido en El Cairo en 1406, el pensador Ibn Jaldún analizó con rigor científico el auge y caída de las civilizaciones y las sociedades humanas, siendo considerado precursor de la historiografía y la sociología modernas.",
+        "en": "Born in Tunis in 1332 and dying in Cairo in 1406, Tunisian scholar Ibn Khaldun pioneered scientific analysis of how societies and dynasties rise and fall, widely regarded as a founder of historiography and sociology."
+      },
+      "ask": {
+        "q": { "es": "¿Qué viajero nacido en Tánger en 1304 recorrió África, Asia y la península ibérica durante 30 años?", "en": "Which traveler born in Tangier in 1304 journeyed across Africa, Asia and Iberia for 30 years?" },
+        "options": [
+          { "es": "Ibn Battuta", "en": "Ibn Battuta" },
+          { "es": "Ibn Jaldún", "en": "Ibn Khaldun" },
+          { "es": "El fundador de Damasco", "en": "The founder of Damascus" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Ibn Battuta (1304–1369), cuyas crónicas retrataron el mundo de Tánger a Asia en el siglo XIV.",
+          "en": "Ibn Battuta (1304–1369), who traversed Africa, Asia and Iberia between 1325 and 1354."
+        }
+      },
+      "photo": "Bust_of_Ibn_Khaldun_(Casbah_of_Bejaia,_Algeria).jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "El Califato omeya en Damasco (661–750) y más tarde Córdoba y El Cairo fatimí articularon grandes centros culturales.",
+      "Fundada en 970 en El Cairo, la Universidad de Al-Azhar es una de las más antiguas del mundo.",
+      "Ibn Battuta en los viajes e Ibn Jaldún en el estudio científico de la historia reflejan el esplendor intelectual árabe."
+    ],
+    "en": [
+      "Umayyad Damascus (661–750), Córdoba and Fatimid Cairo anchored a vibrant Mediterranean and Middle Eastern civilization.",
+      "Founded in Cairo in 970, Al-Azhar University remains one of the world's oldest universities.",
+      "Ibn Battuta's 30-year travels and Ibn Khaldun's historical sociology exemplify classical Arab scholarship."
+    ]
+  }
+}

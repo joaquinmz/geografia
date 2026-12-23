@@ -59,7 +59,7 @@
   {
    "title": {
     "es": "Reino de Francia",
-    "en": "Kingdom of France"
+    "en": "Political history"
    },
    "year": 1848,
    "camera": {
@@ -73,11 +73,11 @@
     "duration": 5000
    },
    "text": {
-    "es": "Fue uno de los Estados más poderosos de Europa desde la Alta Edad Media. También fue una de las primeras potencias coloniales, con posesiones en todo el mundo.",
-    "en": "It was also an early colonial power, with colonies in Asia and Africa, and the largest being New France in North America geographically centred on the Great Lakes."
+    "es": "Fue uno de los Estados más poderosos de Europa desde la Alta Edad Media. También fue una de las primeras potencias coloniales, con posesiones en todo el mundo. La Francia monárquica se originó como Francia Occidental, la mitad occidental del Imperio carolingio, tras el Tratado de Verdún.",
+    "en": "The Treaty of Verdun of 843 divided the Carolingian Empire into three parts, with Charles the Bald ruling over West Francia, the nucleus of what would develop into the kingdom of France."
    },
    "videoQuery": [
-    "Kingdom of France",
+    "Kingdom of France Political history",
     "Kingdom of France"
    ]
   },
@@ -113,7 +113,7 @@
   {
    "title": {
     "es": "Historia política",
-    "en": "Political history"
+    "en": "Territories and provinces"
    },
    "year": 814,
    "camera": {
@@ -128,10 +128,10 @@
    },
    "text": {
     "es": "El Tratado de Verdún de 843 dividió el Imperio carolingio en tres partes.",
-    "en": "The Treaty of Verdun of 843 divided the Carolingian Empire into three parts, with Charles the Bald ruling over West Francia, the nucleus of what would develop into the kingdom of France."
+    "en": "Before the 13th century, only a small part of what is now France was under control of the Frankish king; in the north there were Viking incursions leading to the formation of the Duchy of Normandy; in the west, the counts of Anjou established themselves as powerful rivals of the king, by the late 11th…"
    },
    "videoQuery": [
-    "Kingdom of France Political history",
+    "Kingdom of France Territories and provinces",
     "Kingdom of France"
    ]
   },
@@ -153,31 +153,6 @@
    },
    "text": {
     "es": "Antes del siglo XIII, solo una pequeña parte de lo que ahora es Francia estaba bajo control del rey franco; en el norte se produjeron incursiones vikingas que dieron lugar a la formación del Ducado de Normandía; en el oeste, los condes de Anjou se establecieron como poderosos rivales del rey y, a finales del…",
-    "en": "Before the 13th century, only a small part of what is now France was under control of the Frankish king; in the north there were Viking incursions leading to the formation of the Duchy of Normandy; in the west, the counts of Anjou established themselves as powerful rivals of the king, by the late 11th…"
-   },
-   "videoQuery": [
-    "Kingdom of France Territories and provinces",
-    "Kingdom of France"
-   ]
-  },
-  {
-   "title": {
-    "es": "Territorios y provincias",
-    "en": "Territories and provinces"
-   },
-   "year": 814,
-   "camera": {
-    "center": [
-     2,
-     47
-    ],
-    "zoom": 5,
-    "bearing": 8,
-    "pitch": 40,
-    "duration": 5000
-   },
-   "text": {
-    "es": "Solo con Felipe II de Francia la mayor parte del territorio de Francia Occidental quedó bajo el dominio de los reyes francos, y Felipe fue, por consiguiente, el primer rey que se autodenominó «rey de Francia».",
     "en": "It was only with Philip II of France that the bulk of the territory of Western Francia came under the rule of the Frankish kings, and Philip was consequently the first king to call himself \"king of France\"."
    },
    "videoQuery": [
@@ -187,7 +162,7 @@
   },
   {
    "title": {
-    "es": "Religión",
+    "es": "Territorios y provincias",
     "en": "Religion"
    },
    "year": 1464,
@@ -200,13 +175,13 @@
      2,
      47
     ],
-    "zoom": 6.5,
-    "bearing": -14,
-    "pitch": 20,
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
     "duration": 5000
    },
    "text": {
-    "es": "Antes de la Revolución francesa, el catolicismo era la religión oficial de Estado del Reino de Francia. Francia era considerada tradicionalmente la hija mayor de la Iglesia, y el rey de Francia siempre mantuvo estrechos vínculos con el Papa. Sin embargo, la monarquía francesa mantuvo un grado considerable de autonomía, en concreto mediante su política…",
+    "es": "Solo con Felipe II de Francia la mayor parte del territorio de Francia Occidental quedó bajo el dominio de los reyes francos, y Felipe fue, por consiguiente, el primer rey que se autodenominó «rey de Francia».",
     "en": "Prior to the French Revolution, the Catholic Church was the official state religion of the Kingdom of France. France is traditionally considered the Church's eldest daughter, and the king of France always maintained close links to the Pope, receiving the title Most Christian Majesty from the Pope in 1464."
    },
    "videoQuery": [
@@ -225,6 +200,31 @@
      2,
      47
     ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Antes de la Revolución francesa, el catolicismo era la religión oficial de Estado del Reino de Francia. Francia era considerada tradicionalmente la hija mayor de la Iglesia, y el rey de Francia siempre mantuvo estrechos vínculos con el Papa. Sin embargo, la monarquía francesa mantuvo un grado considerable de autonomía, en concreto mediante su política…",
+    "en": "However, the French monarchy maintained a significant degree of autonomy, namely through its policy of \"Gallicanism\", whereby the king selected bishops rather than the papacy."
+   },
+   "videoQuery": [
+    "Kingdom of France Religion",
+    "Kingdom of France"
+   ]
+  },
+  {
+   "title": {
+    "es": "Religión",
+    "en": "Kingdom of France"
+   },
+   "year": 1464,
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
     "zoom": 5.6,
     "bearing": 0,
     "pitch": 35,
@@ -232,10 +232,10 @@
    },
    "text": {
     "es": "Durante la Reforma protestante de mediados del siglo XVI, Francia desarrolló una importante población protestante influyente, sobre todo de confesión calvinista; después de que el teólogo y pastor francés Juan Calvino introdujera la Reforma en Francia, el número de protestantes franceses creció de forma constante hasta alcanzar el 10 % de la población, es decir, aproximadamente 1,8 millones de personas.",
-    "en": "However, the French monarchy maintained a significant degree of autonomy, namely through its policy of \"Gallicanism\", whereby the king selected bishops rather than the papacy."
+    "en": "It was also an early colonial power, with colonies in Asia and Africa, and the largest being New France in North America geographically centred on the Great Lakes."
    },
    "videoQuery": [
-    "Kingdom of France Religion",
+    "Kingdom of France",
     "Kingdom of France"
    ]
   }
@@ -250,8 +250,8 @@
   "en": [
    "The Kingdom of France is the historiographical name or umbrella term given to various political entities of France in the medieval and early modern period.",
    "During the later years of Charlemagne's rule, the Vikings made advances along the northern and western perimeters of the Kingdom of the Franks.",
-   "It was only with Philip II of France that the bulk of the territory of Western Francia came under the rule of the Frankish kings, and Philip was consequently the first king to call himself \"king of France\".",
-   "However, the French monarchy maintained a significant degree of autonomy, namely through its policy of \"Gallicanism\", whereby the king selected bishops rather than the papacy."
+   "Prior to the French Revolution, the Catholic Church was the official state religion of the Kingdom of France.",
+   "It was also an early colonial power, with colonies in Asia and Africa, and the largest being New France in North America geographically centred on the Great Lakes."
   ]
  }
 }

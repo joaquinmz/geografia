@@ -13,6 +13,7 @@ import { pathToFileURL } from 'node:url';
 import { getJson } from './lib/http.mjs';
 import { getPhotoInfos } from './lib/commons.mjs';
 import { getEntities, parseTime } from './lib/wikidata.mjs';
+import { validateLesson } from './lessons.mjs';
 
 const DIR = 'data/history/lessons';
 const AUTO = 'data/history/auto';
@@ -36,6 +37,8 @@ export function clean(t) {
   return t
     .replace(/[\u200b\u200e\u200f]/g, '')
     .replace(/(\p{Ll})\.(\p{Lu})/gu, '$1. $2')
+    // Raya pegada a una palabra («Heraclio—del»): con espacios, para que cada nombre se lea solo.
+    .replace(/\s*—\s*/g, ' — ')
     .replace(/\(\s*[;,:]?\s*\)/g, '')
     .replace(/\(\s*[;,]\s*/g, '(')
     .replace(/\s+([,.;:])/g, '$1')
@@ -65,7 +68,8 @@ export function sentences(par) {
 /** Quita los paréntesis (pronunciaciones, traducciones, fechas de nacimiento…): los subtítulos quedan limpios. */
 export function dropParens(t) {
   let prev;
-  do { prev = t; t = t.replace(/\s?\([^()]*\)/g, ''); } while (t !== prev);
+  do { prev = t; t = t.replace(/(^|\s)\([^()]*\)/g, '$1'); } while (t !== prev);
+  // Solo los paréntesis sueltos: «Wend(e)las» se queda como está.
   return t.replace(/\s?\[[^\[\]]*\]/g, '');
 }
 
@@ -258,6 +262,17 @@ export function buildLesson(topic, raw) {
   };
 }
 
+/** Monta la clase y quita las escenas que no pasen el validador (texto roto en la fuente, escrituras antiguas…). */
+export function buildValidLesson(topic, raw) {
+  const lesson = buildLesson(topic, raw);
+  if (!lesson) return null;
+  const bad = new Set(validateLesson(lesson, raw).map((p) => Number(/escena (\d+)/.exec(p)?.[1]) - 1).filter((i) => i >= 0));
+  if (!bad.size) return validateLesson(lesson, raw).length ? null : lesson;
+  lesson.scenes = lesson.scenes.filter((_, i) => !bad.has(i));
+  if (lesson.scenes.length < 3) return null;
+  return validateLesson(lesson, raw).length ? null : lesson;
+}
+
 // ---------------------------------------------------------------- red
 async function api(lang, params) {
   const q = new URLSearchParams({ format: 'json', formatversion: '2', ...params });
@@ -402,7 +417,7 @@ async function fetchLessons() {
     const files = [...new Set([en?.image, es?.image, t.wd?.image].filter(Boolean))];
     const raw = { id: t.id, fetched: new Date().toISOString(), missing: [], articles, photos: files.length ? await getPhotoInfos(files) : {} };
     let lesson = null;
-    try { lesson = buildLesson(t, raw); } catch (e) { console.log(`${t.id}: ${e.message}`); }
+    try { lesson = buildValidLesson(t, raw); } catch (e) { console.log(`${t.id}: ${e.message}`); }
     if (!lesson) { skipped[t.id] = 'poco texto o sin fechas'; console.log(`· ${t.id}: no da para una clase`); continue; }
     writeFileSync(join(DIR, 'raw', `${t.id}.json`), JSON.stringify(raw));
     writeFileSync(join(DIR, `${t.id}.json`), JSON.stringify(lesson, null, 1));
@@ -422,8 +437,9 @@ function rebuild() {
     const t = topics[id];
     const rawPath = join(DIR, 'raw', f);
     if (!t || !existsSync(rawPath)) continue;
-    const lesson = buildLesson(t, readJson(rawPath));
+    const lesson = buildValidLesson(t, readJson(rawPath));
     if (lesson) writeFileSync(join(DIR, f), JSON.stringify(lesson, null, 1));
+    else console.log(`✗ ${id}: no pasa el validador`);
   }
 }
 
