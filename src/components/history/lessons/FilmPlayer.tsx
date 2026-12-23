@@ -366,6 +366,16 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
                   <li key={im.url}><a href={`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(im.file)}`} target="_blank" rel="noreferrer" className="underline">{tr(im.caption)}</a>. {im.author}, {im.license}</li>
                 ))}
               </ul>
+              {film.music && (
+                <>
+                  <h3 className="mt-6 text-sm font-semibold text-slate-200">{L('Música', 'Music')}</h3>
+                  <ul className="mt-2 space-y-1 text-sm text-slate-300">
+                    {film.music.map((m) => (
+                      <li key={m.url}><a href={m.url} target="_blank" rel="noreferrer" className="underline">{m.title}</a>. {m.author}, {m.license}</li>
+                    ))}
+                  </ul>
+                </>
+              )}
               <p className="mt-6 text-sm text-slate-400">
                 {L('Voz sintética. Mapa: ', 'Synthetic voice. Map: ')}<a href={BORDERS_CREDITS} target="_blank" rel="noreferrer" className="underline">{L('fronteras de Cliopatria (CC BY 4.0)', 'Cliopatria borders (CC BY 4.0)')}</a> {L('y', 'and')} <a href={RELIEF_CREDITS} target="_blank" rel="noreferrer" className="underline">{L('relieve', 'relief')}</a>. {L('Las fronteras antiguas son una reconstrucción.', 'Ancient borders are a reconstruction.')}
               </p>
