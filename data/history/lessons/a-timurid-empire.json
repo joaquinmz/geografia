@@ -1,0 +1,261 @@
+{
+ "id": "a-timurid-empire",
+ "title": {
+  "es": "Imperio timúrida",
+  "en": "Timurid Empire"
+ },
+ "era": {
+  "year": [
+   1336,
+   1507
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Timurid Empire",
+  "es:Imperio timúrida"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio timúrida",
+    "en": "Timurid Empire"
+   },
+   "year": 1370,
+   "card": {
+    "es": "1370",
+    "en": "1370"
+   },
+   "camera": {
+    "center": [
+     62.203,
+     34.341
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Imperio timúrida",
+     "label": {
+      "es": "Imperio timúrida",
+      "en": "Timurid Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio timúrida, autodenominado como Estado Gurkani o Imperio Turán, fue un imperio fundado por Tamerlán, un señor de la guerra y conquistador de linaje turcomongol, que lo estableció entre 1370 y su muerte en 1405.",
+    "en": "The Timurid Empire was a late medieval Turco-Mongol, culturally Persianate, Muslim empire that dominated Greater Iran in the early 15th century, comprising modern-day Iran, Iraq, Afghanistan, much of Central Asia, the South Caucasus, and parts of contemporary Pakistan, North India, and Turkey."
+   },
+   "photo": "Timurid_State.png",
+   "videoQuery": [
+    "Timurid Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Origen y evolución del nombre",
+    "en": "Name"
+   },
+   "year": 1370,
+   "camera": {
+    "center": [
+     62.203,
+     34.341
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El historiador timúrida Sharaf al-Din Ali Yazdi afirma en su obra Zafarnama que el nombre del imperio timúrida era originalmente Turan. Tamerlán ordenó personalmente esculpir el nombre de su dominio como Turan en un fragmento de la roca en el flanco de la montaña de Ulu Tagh, conocida hoy como la inscripción Karsakpay. El texto original, en particular, dice:",
+    "en": "Timurid historian Sharaf al-Din Ali Yazdi states in his work Zafarnama that the name of the Timur's state was Turan. Timur personally ordered the name of his state as Turan be carved onto a rock fragment in Ulu Tagh mountainside, known today as Karsakpay inscription."
+   },
+   "videoQuery": [
+    "Timurid Empire Name",
+    "Timurid Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Genealogy"
+   },
+   "year": 1336,
+   "card": {
+    "es": "1336",
+    "en": "1336"
+   },
+   "camera": {
+    "center": [
+     62.203,
+     34.341
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tamerlán nació en 1336 en la ciudad de Kesh, cerca de Samarcanda, en un área sometida al dominio mongol ya en 1300.",
+    "en": "The Timurid dynasty originated from the Barlas tribe, a Mongol tribal group of the Chagatai ulus; by lineage, Timur and the Timurids belonged to this Mongol tribe. Historian Peter Jackson writes that Timur was of unimpeachable Mongol ancestry."
+   },
+   "videoQuery": [
+    "Timurid Empire Genealogy",
+    "Timurid Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Política",
+    "en": "Genealogy"
+   },
+   "year": 1336,
+   "camera": {
+    "center": [
+     62.203,
+     34.341
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Mientras Tamerlán asumió el título de emir, sus sucesores ostentaron el título de sultán: el reconocimiento como emir se dejó para aquellos jefes que mostraron coraje en la batalla, participando en las batallas y en las administraciones locales. El estado timúrida era una típica monarquía feudal oriental, con una subdivisión administrativa basada en la división…",
+    "en": "Timurid histories trace his paternal line to Tumbinai Khan, an ancestor of Genghis Khan, though no contemporary source directly links Timur himself to Genghis in the male line. His ancestor Qarachar Noyan is described as a commander under Genghis Khan in Transoxiana, and later genealogies emphasized this connection for legitimacy."
+   },
+   "videoQuery": [
+    "Timurid Empire Genealogy",
+    "Timurid Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Justicia",
+    "en": "History"
+   },
+   "year": 1370,
+   "card": {
+    "es": "1370",
+    "en": "1370"
+   },
+   "camera": {
+    "center": [
+     62.203,
+     34.341
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el periodo de máximo esplendor, el imperio timúrida se extendía desde los ríos Irtish y Volga hasta el Golfo Pérsico, desde el Ganges hasta Damasco y Turquía oriental. Para administrar un dominio tan vasto, era evidente que se necesitaba algún sistema normativo: con el tiempo, se pasó de la yassa a las reglas de los turcos y, finalmente, a la sharia.",
+    "en": "He was recognized as ruler over them in 1370. Acting officially in the name of Suurgatmish, the Chagatai khan, he subjugated Transoxiana and Khwarazm in the years that followed. Already in the 1360s, he had gained control of the western Chagatai Khanate."
+   },
+   "videoQuery": [
+    "Timurid Empire History",
+    "Timurid Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sociedad",
+    "en": "History"
+   },
+   "year": 1363,
+   "card": {
+    "es": "1363",
+    "en": "1363"
+   },
+   "camera": {
+    "center": [
+     62.203,
+     34.341
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tamerlán estaba afiliado a la tribu de los barlas, por lo que es muy probable que descendiera de esa población túrquica-mongola que vivía entre Uzbekistán, Turkmenistán y otras regiones de Asia Central. Debido a los estrechos vínculos con las poblaciones indígenas de Asia Central, particularmente en Transoxiana, los barlas vieron dentro de sí mismos a…",
+    "en": "Timur conquered large parts of the greater Persian territories in Central Asia, primarily Transoxiana and Khorasan, from 1363 onwards with various alliances. He took Samarkand in 1366 and Balkh in 1369."
+   },
+   "videoQuery": [
+    "Timurid Empire History",
+    "Timurid Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Lenguas",
+    "en": "Culture"
+   },
+   "year": 1363,
+   "camera": {
+    "center": [
+     62.203,
+     34.341
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Asia Central en la era timúrida se expresaba en lenguas diferentes según el entorno social.",
+    "en": "During the Timurid era, Central Asian society was bifurcated, with the responsibilities of government and rule divided into military and civilian spheres along ethnic lines. At least in the early stages, the military was almost exclusively Turco-Mongolian, while the civilian and administrative element was almost exclusively Persian."
+   },
+   "videoQuery": [
+    "Timurid Empire Culture",
+    "Timurid Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cultura",
+    "en": "Society"
+   },
+   "year": 1363,
+   "camera": {
+    "center": [
+     62.203,
+     34.341
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La literatura persa, especialmente la poesía, incluso por encargo, ocupó un lugar central en el proceso de asimilación de la élite timúrida a la cultura noble persa-islámica. Los sultanes timúridas, en particular Shah Rukh y su hijo Ulugh Beg, patrocinaron la cultura persa en varias ocasiones. Entre las principales obras literarias del paréntesis timúrida se…",
+    "en": "Queens and ladies of the court appear to have had a rather prominent role in Timurid society. Several depictions of them are known in Timurid miniatures. Timur's Queen Saray Mulk Khanum, by birth a princess of Moghulistan, daughter of Qazan Khan ibn Yasaur and a direct descendant of Genghis Khan, appears to have had a prominent role."
+   },
+   "videoQuery": [
+    "Timurid Empire Society",
+    "Timurid Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio timúrida, autodenominado como Estado Gurkani o Imperio Turán, fue un imperio fundado por Tamerlán, un señor de la guerra y conquistador de linaje turcomongol, que lo estableció entre 1370 y su muerte en 1405.",
+   "Tamerlán nació en 1336 en la ciudad de Kesh, cerca de Samarcanda, en un área sometida al dominio mongol ya en 1300.",
+   "Tamerlán estaba afiliado a la tribu de los barlas, por lo que es muy probable que descendiera de esa población túrquica-mongola que vivía entre Uzbekistán, Turkmenistán y otras regiones de Asia Central.",
+   "La literatura persa, especialmente la poesía, incluso por encargo, ocupó un lugar central en el proceso de asimilación de la élite timúrida a la cultura noble persa-islámica."
+  ],
+  "en": [
+   "The Timurid Empire was a late medieval Turco-Mongol, culturally Persianate, Muslim empire that dominated Greater Iran in the early 15th century, comprising modern-day Iran, Iraq, Afghanistan, much of Central Asia, the South Caucasus, and parts of contemporary Pakistan, North India, and Turkey.",
+   "The Timurid dynasty originated from the Barlas tribe, a Mongol tribal group of the Chagatai ulus; by lineage, Timur and the Timurids belonged to this Mongol tribe.",
+   "Timur conquered large parts of the greater Persian territories in Central Asia, primarily Transoxiana and Khorasan, from 1363 onwards with various alliances.",
+   "Queens and ladies of the court appear to have had a rather prominent role in Timurid society."
+  ]
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "id": "a-tibetan-empire",
+ "title": {
+  "es": "Imperio tibetano",
+  "en": "Tibetan Empire"
+ },
+ "era": {
+  "year": [
+   618,
+   1524
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Tibetan Empire",
+  "es:Imperio tibetano"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio tibetano",
+    "en": "Tibetan Empire"
+   },
+   "year": 618,
+   "camera": {
+    "center": [
+     91.1408,
+     29.6458
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Imperio tibetano",
+     "label": {
+      "es": "Imperio tibetano",
+      "en": "Tibetan Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio tibetano fue un imperio centrado en la meseta tibetana, formado como resultado de la expansión imperial bajo la dinastía Yarlung anunciada por su 33.º rey, Songtsen Gampo, en el siglo VII.",
+    "en": "The Tibetan Empire was an early medieval empire centered on the Tibetan Plateau, founded as a result of military campaigns of the 33rd king of Yarlung dynasty, Songtsen Gampo, in the 7th century."
+   },
+   "photo": "Tibetan_empire_greatest_extent_780s-790s_CE.png",
+   "videoQuery": [
+    "Tibetan Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio tibetano",
+    "en": "Tibetan Empire"
+   },
+   "year": 821,
+   "card": {
+    "es": "821",
+    "en": "821"
+   },
+   "camera": {
+    "center": [
+     91.1408,
+     29.6458
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El imperio se expandió aún más bajo el reinado del 38.º rey, Trisong Detsen, y alcanzó su máxima extensión bajo el reinado del 41.º rey, Rapalchen, cuyo tratado de 821-823 se firmó entre el Imperio tibetano y la dinastía Tang.",
+    "en": "It further expanded under Trisong Detsen and reached its greatest extent under Tritsuk Detsen, stretching east to Chang'an, west beyond modern Afghanistan, and south into modern India and the Bay of Bengal."
+   },
+   "videoQuery": [
+    "Tibetan Empire",
+    "Tibetan Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 821,
+   "camera": {
+    "center": [
+     91.1408,
+     29.6458
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El poder que se convirtió en el estado tibetano se originó en el Castillo Taktsé en el distrito Chingba de Chonggyä. Allí, según la Crónica Tibetana Antigua, un grupo convenció a Tagbu Nyazig para que se rebelara contra Gudri Zingpoje, quien, a su vez, era vasallo del imperio Zhangzhung bajo la dinastía Lig myi.",
+    "en": "The power that became the Tibetan state originated at the Taktsé Castle in the Chingba district of Chonggyä. There, according to the Old Tibetan Chronicle, a group convinced Tagbu Nyazig to rebel against Gudri Zingpoje, who was, in turn, a vassal of the Zhangzhung empire under the Lig myi dynasty."
+   },
+   "videoQuery": [
+    "Tibetan Empire History",
+    "Tibetan Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 618,
+   "card": {
+    "es": "618",
+    "en": "618"
+   },
+   "camera": {
+    "center": [
+     91.1408,
+     29.6458
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El grupo prevaleció contra Zingpoje. En este punto Namri Songtsen era el líder de un clan que, uno por uno, prevaleció sobre todos sus clanes vecinos. Asedió el reino de Sumpa a principios del siglo VII y finalmente lo conquistó. Obtuvo el control de toda la zona que rodea lo que hoy es Lhasa, antes de ser asesinado alrededor de 618.",
+    "en": "The group prevailed against Zingpoje. At this point Namri Songtsen was the leader of a clan which one by one prevailed over all his neighbouring clans. He besieged the Kingdom of Sumpa in the early 7th century and eventually conquered it. He gained control of all the area around what is now Lhasa, before his assassination around 618."
+   },
+   "videoQuery": [
+    "Tibetan Empire History",
+    "Tibetan Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Ejército",
+    "en": "Military"
+   },
+   "year": 1524,
+   "card": {
+    "es": "1524",
+    "en": "1524"
+   },
+   "camera": {
+    "center": [
+     91.1408,
+     29.6458
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los soldados del Imperio tibetano llevaban armaduras de cota de malla laminar y cota de malla, y se especializaban en el uso de espadas y lanzas. En el año 1524, el autor tibetano Tashi Namgyal escribió acerca de que la historia de la armadura laminar está dividida en tres períodos.",
+    "en": "The soldiers of the Tibetan Empire wore armour such as lamellar and chainmail, and were proficient in the use of swords and lances. According to the Tibetan author Tashi Namgyal, writing in 1524, the history of lamellar armour in Tibet was divided into three distinct periods."
+   },
+   "videoQuery": [
+    "Tibetan Empire Military",
+    "Tibetan Empire"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En el año ____, el autor tibetano Tashi Namgyal escribió acerca de que la historia de la armadura laminar está dividida en tres períodos.»",
+     "en": "Which year is missing? “According to the Tibetan author Tashi Namgyal, writing in ____, the history of lamellar armour in Tibet was divided into three distinct periods.”"
+    },
+    "options": [
+     {
+      "es": "1524",
+      "en": "1524"
+     },
+     {
+      "es": "838",
+      "en": "838"
+     },
+     {
+      "es": "823",
+      "en": "823"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "En el año 1524, el autor tibetano Tashi Namgyal escribió acerca de que la historia de la armadura laminar está dividida en tres períodos.",
+     "en": "According to the Tibetan author Tashi Namgyal, writing in 1524, the history of lamellar armour in Tibet was divided into three distinct periods."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Ejército",
+    "en": "Military"
+   },
+   "year": 1524,
+   "camera": {
+    "center": [
+     91.1408,
+     29.6458
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las armadura mas antigua encontrada data del período de \"Reyes justos, tío, y sobrino\", que tomaría lugar en algún momento durante la dinastía Yarlung, entre inicios del siglo VII y mediados del siglo IX",
+    "en": "The oldest armour dated from the time of the \"Righteous Kings, Uncle, and Nephew\" which would place it sometime during the Yarlung dynasty, early seventh to mid ninth century. According to Du You in his encyclopaedic text, the Tongdian, the Tibetans were less proficient in archery and fought in the following manner:"
+   },
+   "videoQuery": [
+    "Tibetan Empire Military",
+    "Tibetan Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Religión",
+    "en": "Society and religion"
+   },
+   "year": 738,
+   "card": {
+    "es": "738",
+    "en": "738"
+   },
+   "camera": {
+    "center": [
+     91.1408,
+     29.6458
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La religión oficial del imperio fue el taoísmo hasta 738, cuando el emperador Trisong Detsen adoptó el lamaísmo, promovido por sacerdotes indios. Durante la era de los principados se creyó en la existencia de una diosa madre, Odrub, que regía en todos los aspectos de la vida de los tibetanos.",
+    "en": "The early Tibetans worshipped a god of war known as \"Yuandi\" according to a Chinese transliteration from the Old Book of Tang. Before the empire period, sacred Buddhist relics were discovered by the Yarlung dynasty's 28th king, Thothori Nyantsen, and then safeguarded."
+   },
+   "videoQuery": [
+    "Tibetan Empire Society and religion",
+    "Tibetan Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Religión",
+    "en": "Society and religion"
+   },
+   "year": 738,
+   "camera": {
+    "center": [
+     91.1408,
+     29.6458
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La casta teocrática tuvo gran influencia en el gobierno tibetano, y estaba formada, en su mayoría, por sacerdotes chinos.",
+    "en": "Later, Tibet marked the advent of its empire period under King Songtsen Gampo, while Buddhism initially spread into Tibet after the king's conversion to Buddhism, and during his pursuits in translating Buddhist texts while also developing the Tibetan language."
+   },
+   "videoQuery": [
+    "Tibetan Empire Society and religion",
+    "Tibetan Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio tibetano fue un imperio centrado en la meseta tibetana, formado como resultado de la expansión imperial bajo la dinastía Yarlung anunciada por su 33.º rey, Songtsen Gampo, en el siglo VII.",
+   "El poder que se convirtió en el estado tibetano se originó en el Castillo Taktsé en el distrito Chingba de Chonggyä.",
+   "Las armadura mas antigua encontrada data del período de \"Reyes justos, tío, y sobrino\", que tomaría lugar en algún momento durante la dinastía Yarlung, entre inicios del siglo VII y mediados del siglo IX",
+   "La casta teocrática tuvo gran influencia en el gobierno tibetano, y estaba formada, en su mayoría, por sacerdotes chinos."
+  ],
+  "en": [
+   "The Tibetan Empire was an early medieval empire centered on the Tibetan Plateau, founded as a result of military campaigns of the 33rd king of Yarlung dynasty, Songtsen Gampo, in the 7th century.",
+   "The power that became the Tibetan state originated at the Taktsé Castle in the Chingba district of Chonggyä.",
+   "The oldest armour dated from the time of the \"Righteous Kings, Uncle, and Nephew\" which would place it sometime during the Yarlung dynasty, early seventh to mid ninth century.",
+   "Later, Tibet marked the advent of its empire period under King Songtsen Gampo, while Buddhism initially spread into Tibet after the king's conversion to Buddhism, and during his pursuits in translating Buddhist texts while also developing the Tibetan language."
+  ]
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "id": "a-khwarazmian-empire",
+ "title": {
+  "es": "Imperio jorezmita",
+  "en": "Khwarazmian Empire"
+ },
+ "era": {
+  "year": [
+   992,
+   1244
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Khwarazmian Empire",
+  "es:Imperio jorezmita"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio jorezmita",
+    "en": "Khwarazmian Empire"
+   },
+   "year": 1077,
+   "camera": {
+    "center": [
+     58.7958,
+     36.2133
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Imperio jorezmita",
+     "label": {
+      "es": "Imperio jorezmita",
+      "en": "Khwarazmian Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio jorezmita también conocido como el Imperio corasmio, fue una entidad política, fundada por los jorezmitas, una dinastía musulmana suní de origen mameluco turco, un persianato que originariamente era vasallo del Imperio selyúcida en la región de Corasmia, Asia Central.",
+    "en": "The Khwarazmian Empire, or simply Khwarazm, was a culturally Persianate, Sunni Muslim empire of Turkic mamluk origin, ruled by the Anushtegin dynasty."
+   },
+   "photo": "Flag_of_Khwarazmian_Empire_(16_Great_Turkic_Empires).svg",
+   "videoQuery": [
+    "Khwarazmian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio jorezmita",
+    "en": "Population"
+   },
+   "year": 1220,
+   "card": {
+    "es": "1220",
+    "en": "1220"
+   },
+   "camera": {
+    "center": [
+     58.7958,
+     36.2133
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Gobernaron el Gran Irán, primero como parte de los selyúcidas y más tarde como independientes en el siglo XI. El imperio sobrevivió hasta la invasión mongola de Corasmia de 1220. La dinastía fue fundada por Anūsh Tigin Gharchāī, un anterior esclavo de los sultanes selyúcidas, que fue nombrado gobernador de Corasmia. Su hijo, Qutb ud-Dīn…",
+    "en": "The population of the empire is estimated at 5 million people on the eve of the Mongol invasion in 1220, making it sparse for the large area it covered."
+   },
+   "videoQuery": [
+    "Khwarazmian Empire Population",
+    "Khwarazmian Empire"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Gobernaron el Gran Irán, primero como parte de los selyúcidas y más tarde como independientes en el siglo XI. El imperio sobrevivió hasta la invasión mongola de Corasmia de ____.»",
+     "en": "Which year is missing? “The population of the empire is estimated at 5 million people on the eve of the Mongol invasion in ____, making it sparse for the large area it covered.”"
+    },
+    "options": [
+     {
+      "es": "1221",
+      "en": "1221"
+     },
+     {
+      "es": "1220",
+      "en": "1220"
+     },
+     {
+      "es": "1219",
+      "en": "1219"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Gobernaron el Gran Irán, primero como parte de los selyúcidas y más tarde como independientes en el siglo XI. El imperio sobrevivió hasta la invasión mongola de Corasmia de 1220.",
+     "en": "The population of the empire is estimated at 5 million people on the eve of the Mongol invasion in 1220, making it sparse for the large area it covered."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Khwarazmian Empire"
+   },
+   "year": 992,
+   "card": {
+    "es": "992",
+    "en": "992"
+   },
+   "camera": {
+    "center": [
+     58.7958,
+     36.2133
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La fecha de la fundación del imperio es incierta. Corasmia fue una provincia del Imperio gaznávida desde 992 hasta 1041. En 1077 el gobierno de la provincia, que entonces pertenecía a los selyúcidas, cayó en manos de Anūsh Tigin Gharchāī, un antiguo esclavo turco del sultán selyúcida.",
+    "en": "The Khwarazmian Empire ruled large parts of present-day Central Asia, Afghanistan, and Iran from 1077 to 1231, first as vassals of the Seljuk Empire and the Qara Khitai, and from c. 1190 as independent rulers up until the Mongol invasion in 1219–1221."
+   },
+   "videoQuery": [
+    "Khwarazmian Empire",
+    "Khwarazmian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "State apparatus"
+   },
+   "year": 1141,
+   "card": {
+    "es": "1141",
+    "en": "1141"
+   },
+   "camera": {
+    "center": [
+     58.7958,
+     36.2133
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1141, el sultán selyúcida Ahmed Sanjar fue derrotado por los Kara-Kitai, y el nieto de Anūsh Tigin, Ala ad-Din Aziz, se vio forzado a someterse como vasallo a los Kara-Kitai.",
+    "en": "The most prominent vizier of the Khwarazmian Empire was al-Harawi, who built a mosque for the Shafi'is in Merv, a huge madrassah, a mosque and a repository of manuscripts in Gurganj."
+   },
+   "videoQuery": [
+    "Khwarazmian Empire State apparatus",
+    "Khwarazmian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Mercenarios",
+    "en": "Capital cities"
+   },
+   "year": 1220,
+   "card": {
+    "es": "1220",
+    "en": "1220"
+   },
+   "camera": {
+    "center": [
+     58.7958,
+     36.2133
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Aunque los mongoles habían destruido el Imperio corasmio en 1220, muchos jorezmitas sobrevivieron trabajando como mercenarios en el norte de Irak. Los seguidores de Manguberdi permanecieron siéndole fieles, incluso después de su muerte en 1231, y asaltaron las tierras de Jazira y Siria durante los años siguientes, llamándose a sí mismos los Jorezmiyyas.",
+    "en": "Initially, the main city of the Khwarazmian Empire was Urganch or Gurganj. A prominent Middle Eastern biographer and geographer, Yaqut al-Hamawi, who visited Gurganj in 1219, wrote, \"I have not seen a city greater, richer and more beautiful than Gurganj.\" Al-Qazvini, a Persian physician, astronomer, geographer and writer of Arab ancestry, states:"
+   },
+   "videoQuery": [
+    "Khwarazmian Empire Capital cities",
+    "Khwarazmian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Mercenarios",
+    "en": "Capital cities"
+   },
+   "year": 1244,
+   "card": {
+    "es": "1244",
+    "en": "1244"
+   },
+   "camera": {
+    "center": [
+     58.7958,
+     36.2133
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El sultán ayubita Salih Ayyub, en Egipto, más tarde los contrató contra su tío Salih Ismail. Los Jorezmiyyas marcharon desde Irak hacia Egipto, invadieron de paso Jerusalén el 11 de julio de 1244.",
+    "en": "Gurganj is a very beautiful city, surrounded by the attention of angels who represent the city in paradise just like a bride in a groom's house. The inhabitants of the capital were skillful artisans, especially the blacksmiths, carpenters and others."
+   },
+   "videoQuery": [
+    "Khwarazmian Empire Capital cities",
+    "Khwarazmian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Demografía",
+    "en": "Culture"
+   },
+   "year": 1244,
+   "camera": {
+    "center": [
+     58.7958,
+     36.2133
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Aunque reconoce que es imposible tener certeza en alguna cifra por la inexistencia de censos en esa época, el historiador británico John Man estimó que los jorezmitas tenían en su poder 20 grandes ciudades, con un promedio de 100 000 pobladores cada una, lo que arroja dos millones de habitantes.",
+    "en": "Although the Khwarazmshahs had a Turkic origin, just as their Seljuq predecessors, they adopted Persian culture, adhered to the Sunni branch of Islam and had their richest and most populous cities in Khorasan."
+   },
+   "videoQuery": [
+    "Khwarazmian Empire Culture",
+    "Khwarazmian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Demografía",
+    "en": "Military"
+   },
+   "year": 1244,
+   "camera": {
+    "center": [
+     58.7958,
+     36.2133
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A esto se suma que sólo en el valle del río Zeravshan se han enumerado 223 villas en obras geográficas medievales recopiladas por el ruso Vasili Bartold, con una media aproximada de 1000 pobladores cada una.",
+    "en": "It is estimated that the Khwarazmian army, prior to the Mongol invasion, consisted of about 40,000 cavalry, mostly of Turkic origin. Militias existed in Khwarazm's major cities but were of poor quality."
+   },
+   "videoQuery": [
+    "Khwarazmian Empire Military",
+    "Khwarazmian Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio jorezmita también conocido como el Imperio corasmio, fue una entidad política, fundada por los jorezmitas, una dinastía musulmana suní de origen mameluco turco, un persianato que originariamente era vasallo del Imperio selyúcida en la región de Corasmia, Asia Central.",
+   "La fecha de la fundación del imperio es incierta.",
+   "El sultán ayubita Salih Ayyub, en Egipto, más tarde los contrató contra su tío Salih Ismail.",
+   "A esto se suma que sólo en el valle del río Zeravshan se han enumerado 223 villas en obras geográficas medievales recopiladas por el ruso Vasili Bartold, con una media aproximada de 1000 pobladores cada una."
+  ],
+  "en": [
+   "The Khwarazmian Empire, or simply Khwarazm, was a culturally Persianate, Sunni Muslim empire of Turkic mamluk origin, ruled by the Anushtegin dynasty.",
+   "The Khwarazmian Empire ruled large parts of present-day Central Asia, Afghanistan, and Iran from 1077 to 1231, first as vassals of the Seljuk Empire and the Qara Khitai, and from c. 1190 as independent rulers up until the Mongol invasion in 1219–1221.",
+   "Gurganj is a very beautiful city, surrounded by the attention of angels who represent the city in paradise just like a bride in a groom's house.",
+   "It is estimated that the Khwarazmian army, prior to the Mongol invasion, consisted of about 40,000 cavalry, mostly of Turkic origin."
+  ]
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "id": "a-ethiopian-empire",
+ "title": {
+  "es": "Imperio etíope",
+  "en": "Ethiopian Empire"
+ },
+ "era": {
+  "year": [
+   1270,
+   1975
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Ethiopian Empire",
+  "es:Imperio etíope"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio etíope",
+    "en": "Ethiopian Empire"
+   },
+   "year": 1270,
+   "card": {
+    "es": "1270",
+    "en": "1270"
+   },
+   "camera": {
+    "center": [
+     37.4667,
+     12.6
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "231"
+   ],
+   "markers": [
+    {
+     "place": "es:Imperio etíope",
+     "label": {
+      "es": "Imperio etíope",
+      "en": "Ethiopian Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio etíope, conocido también como Abisinia, fue un reino africano que abarcaba los actuales territorios de Etiopía y Eritrea. En su período de mayor extensión incluía, además, los actuales territorios de Yibutí, el norte de Somalia, el sur de Egipto, el este de Sudán, el oeste de Yemen y una parte suroccidental de Arabia Saudita.",
+    "en": "The Ethiopian Empire, historically known as Abyssinia or simply Ethiopia, was a country that encompassed the present-day territories of Ethiopia and Eritrea. It existed from the establishment of the Solomonic dynasty by Yekuno Amlak around 1270 until the 1974 coup d'état by the Derg, which ended the reign of the final Emperor, Haile Selassie."
+   },
+   "photo": "Flag_of_Ethiopia_(1897–1974).svg",
+   "videoQuery": [
+    "Ethiopian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio etíope",
+    "en": "Literature"
+   },
+   "year": 1270,
+   "card": {
+    "es": "1270",
+    "en": "1270"
+   },
+   "camera": {
+    "center": [
+     37.4667,
+     12.6
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio tuvo una duración de 705 años, desde el derrocamiento de la dinastía Zagüe, en 1270, hasta la abolición de la monarquía, en 1975. Se le considera el descendiente directo del Reino de Aksum, existente desde el siglo IV a. C., razón por la cual hubo quienes lo consideraron el Estado más antiguo del mundo.",
+    "en": "From the 7th to the 13th century, a time marked by political instability, little new literary work was produced. However, with the establishment of the Solomonic dynasty in 1270, Geʿez literature entered its most productive period."
+   },
+   "videoQuery": [
+    "Ethiopian Empire Literature",
+    "Ethiopian Empire"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El Imperio tuvo una duración de 705 años, desde el derrocamiento de la dinastía Zagüe, en ____, hasta la abolición de la monarquía, en 1975.»",
+     "en": "Which year is missing? “However, with the establishment of the Solomonic dynasty in ____, Geʿez literature entered its most productive period.”"
+    },
+    "options": [
+     {
+      "es": "1300",
+      "en": "1300"
+     },
+     {
+      "es": "1314",
+      "en": "1314"
+     },
+     {
+      "es": "1270",
+      "en": "1270"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "El Imperio tuvo una duración de 705 años, desde el derrocamiento de la dinastía Zagüe, en 1270, hasta la abolición de la monarquía, en 1975.",
+     "en": "However, with the establishment of the Solomonic dynasty in 1270, Geʿez literature entered its most productive period."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Literature"
+   },
+   "year": 1270,
+   "card": {
+    "es": "1270",
+    "en": "1270"
+   },
+   "camera": {
+    "center": [
+     37.4667,
+     12.6
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Alrededor del año 1270, se estableció una nueva dinastía en el altiplano etíope bajo el rey Yekuno Amlak, quien depuso al último rey Zagüe, casándose con una de sus hijas.",
+    "en": "The early period was dominated by translation, as many of the original texts had earlier been written in Coptic, Syriac, or Greek; such texts include Gadla Sama'tat or the Bandlet of Righteousness."
+   },
+   "videoQuery": [
+    "Ethiopian Empire Literature",
+    "Ethiopian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Government"
+   },
+   "year": 1270,
+   "camera": {
+    "center": [
+     37.4667,
+     12.6
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El nuevo monarca se declaró descendiente de los antiguos monarcas de Aksum, los cuales según la leyenda tenían su origen en la unión entre el Rey Salomón y la Reina de Saba, de la cual nació Menelik I. Por esta razón, esta dinastía recibió el nombre de Dinastía salomónica.",
+    "en": "As feudalism became the central tenet in the Ethiopian Empire, it developed into an authoritarian system with institutionalized social inequality. As land became the prime commodity, its acquisition became the main driving force behind imperialism, especially from the reign of Menelik II onwards."
+   },
+   "videoQuery": [
+    "Ethiopian Empire Government",
+    "Ethiopian Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio etíope, conocido también como Abisinia, fue un reino africano que abarcaba los actuales territorios de Etiopía y Eritrea.",
+   "El Imperio tuvo una duración de 705 años, desde el derrocamiento de la dinastía Zagüe, en 1270, hasta la abolición de la monarquía, en 1975.",
+   "Alrededor del año 1270, se estableció una nueva dinastía en el altiplano etíope bajo el rey Yekuno Amlak, quien depuso al último rey Zagüe, casándose con una de sus hijas.",
+   "El nuevo monarca se declaró descendiente de los antiguos monarcas de Aksum, los cuales según la leyenda tenían su origen en la unión entre el Rey Salomón y la Reina de Saba, de la cual nació Menelik I. Por esta razón, esta dinastía recibió el nombre de Dinastía salomónica."
+  ],
+  "en": [
+   "The Ethiopian Empire, historically known as Abyssinia or simply Ethiopia, was a country that encompassed the present-day territories of Ethiopia and Eritrea.",
+   "From the 7th to the 13th century, a time marked by political instability, little new literary work was produced.",
+   "The early period was dominated by translation, as many of the original texts had earlier been written in Coptic, Syriac, or Greek; such texts include Gadla Sama'tat or the Bandlet of Righteousness.",
+   "As feudalism became the central tenet in the Ethiopian Empire, it developed into an authoritarian system with institutionalized social inequality."
+  ]
+ }
+}

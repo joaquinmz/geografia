@@ -1,0 +1,247 @@
+{
+ "id": "a-goths",
+ "title": {
+  "es": "Pueblo godo",
+  "en": "Goths"
+ },
+ "era": {
+  "year": [
+   100,
+   1475
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Goths",
+  "es:Pueblo godo"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Pueblo godo",
+    "en": "Goths"
+   },
+   "year": 100,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El pueblo godo fue un pueblo germánico oriental, dos de cuyas ramas, los visigodos y los ostrogodos, tuvieron un importante papel en la caída del Imperio romano de Occidente y en el nacimiento de la Europa medieval.",
+    "en": "The Goths were a Germanic people who played a major role in the fall of the Western Roman Empire and the emergence of medieval Europe. They were first mentioned by Greco-Roman authors in the 3rd century AD, living north of the Lower Danube in what is now Ukraine, Moldova, and Romania."
+   },
+   "photo": "Bischof_Ulfilas_erklärt_den_Goten_das_Evangelium.jpg",
+   "videoQuery": [
+    "Goths"
+   ]
+  },
+  {
+   "title": {
+    "es": "Etimología",
+    "en": "Name"
+   },
+   "year": 100,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el idioma gótico se les llamaba Gut-þiuda, traducido habitualmente como \"pueblo gótico\", pero sólo atestiguado como dat. sg. Gut-þiudai, o Gutans inferido de gen. pl. gutani en la inscripción de Pietroassa. En nórdico antiguo fueron conocidos como los Gutar o Gotar, en latín como los Gothi, y en griego como los Γότθοι, Gótthoi.",
+    "en": "In the Gothic language, the Goths were called the *Gut-þiuda or *Gutans. The Proto-Germanic form of the Gothic name is reconstructed as *Gutōz, but it is proposed that this co-existed with an n-stem variant *Gutaniz, attested in Gutones, gutani, or gutniskr."
+   },
+   "videoQuery": [
+    "Goths Name",
+    "Goths"
+   ]
+  },
+  {
+   "title": {
+    "es": "Origen",
+    "en": "History"
+   },
+   "year": 551,
+   "card": {
+    "es": "551",
+    "en": "551"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El origen exacto de los antiguos godos es Suecia occidental, demostrado mediante un estudio genético. La evidencia de ellos antes de que establecieran contacto con los romanos es limitada. El relato tradicional de la historia primitiva de los godos procede del Getica del ostrogodo Jordanes, escrito hacia el año 551.",
+    "en": "A crucial source on Gothic history is the Getica of the 6th-century historian Jordanes, who may have been of Gothic descent. Jordanes claims to have based the Getica on an earlier lost work by Cassiodorus, but also cites material from fifteen other classical sources, including an otherwise unknown writer, Ablabius."
+   },
+   "videoQuery": [
+    "Goths History",
+    "Goths"
+   ]
+  },
+  {
+   "title": {
+    "es": "Migraciones y contacto con Roma",
+    "en": "History"
+   },
+   "year": 551,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La primera referencia histórica de los godos es del historiador romano Tácito en el año 98 en su obra Germania, que los sitúa en la región del Vístula, tierra que ellos llamaron Gothiscandza.",
+    "en": "There is long-running scholarly debate about whether Jordanes' account on Gothic origins is at least partially derived from Gothic tribal tradition and accurate on certain details, but many scholars accept the test's claim that they originated in Scandinavia, and subsequently moved from there to Poland before they came to live north of the Black Sea."
+   },
+   "videoQuery": [
+    "Goths History",
+    "Goths"
+   ]
+  },
+  {
+   "title": {
+    "es": "Visigodos y ostrogodos",
+    "en": "Language"
+   },
+   "year": 551,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los godos se separaron en dos ramas principales; los visigodos, que se hicieron foederati del Imperio romano en el año 332 mediante un acuerdo entre Ariarico, el jefe de los tervingios, y el emperador romano Constantino I el Grande; y los ostrogodos, que se unieron a los hunos.",
+    "en": "Gothic is known primarily from the Codex Argenteus, now preserved in Uppsala, Sweden, which contains a partial translation of the Bible credited to Ulfilas. The language was in decline by the mid-500s, due to the military victory of the Franks, the elimination of the Goths in Italy, and geographic isolation."
+   },
+   "videoQuery": [
+    "Goths Language",
+    "Goths"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cultura",
+    "en": "Culture"
+   },
+   "year": 500,
+   "card": {
+    "es": "500",
+    "en": "500"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La evidencia arqueológica en cementerios visigodos muestran que la estratificación social era análoga a la del pueblo de Saba el Godo. La mayoría de la gente eran campesinos comunes. Los pobres eran enterrados con ritos funerarios, a diferencia de los esclavos.",
+    "en": "The eagle-shaped fibula, part of the Domagnano Treasure, was used to join clothes c. AD 500; the piece on display in the Germanisches Nationalmuseum in Nuremberg is well-known."
+   },
+   "videoQuery": [
+    "Goths Culture",
+    "Goths"
+   ]
+  },
+  {
+   "title": {
+    "es": "Arte visigodo de Hispania",
+    "en": "Physical appearance"
+   },
+   "year": 711,
+   "card": {
+    "es": "711",
+    "en": "711"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Destacan construcciones religiosas que han sobrevivido a la conquista musulmana de la península ibérica, por estar alejadas de los núcleos urbanos, pues era frecuente reutilizar los sillares, para construir murallas, castillos, etc. desmontando los edificios visigodos existentes hasta el año 711, entre ellas: San Pedro de la Nave, en la localidad de El Campillo, del…",
+    "en": "The 4th-century Greek historian Eunapius described their characteristic powerful musculature in a pejorative way: \"Their bodies provoked contempt in all who saw them, for they were far too big and far too heavy for their feet to carry them, and they were pinched in at the waist – just like those insects Aristotle writes of.\"…"
+   },
+   "videoQuery": [
+    "Goths Physical appearance",
+    "Goths"
+   ]
+  },
+  {
+   "title": {
+    "es": "Legado",
+    "en": "Legacy"
+   },
+   "year": 711,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En España, el noble visigodo Pelayo de Asturias quien fundó el reino de Asturias y comenzó la Reconquista en la batalla de Covadonga, es un héroe nacional a quien se considera el primer monarca del país. Los propios gotlanders tenían tradiciones orales sobre una emigración masiva hacia el sur de Europa, documentada en la Gutasaga.",
+    "en": "The Goths' relationship with Sweden became an important part of Swedish nationalism, and until the 19th century, before the Gothic origin had been thoroughly researched by archaeologists, Swedish scholars considered Swedes to be the direct descendants of the Goths."
+   },
+   "videoQuery": [
+    "Goths Legacy",
+    "Goths"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El pueblo godo fue un pueblo germánico oriental, dos de cuyas ramas, los visigodos y los ostrogodos, tuvieron un importante papel en la caída del Imperio romano de Occidente y en el nacimiento de la Europa medieval.",
+   "El origen exacto de los antiguos godos es Suecia occidental, demostrado mediante un estudio genético.",
+   "La evidencia arqueológica en cementerios visigodos muestran que la estratificación social era análoga a la del pueblo de Saba el Godo.",
+   "En España, el noble visigodo Pelayo de Asturias quien fundó el reino de Asturias y comenzó la Reconquista en la batalla de Covadonga, es un héroe nacional a quien se considera el primer monarca del país. Los propios gotlanders tenían tradiciones orales sobre una emigración masiva hacia el sur de Europa, documentada en la Gutasaga."
+  ],
+  "en": [
+   "The Goths were a Germanic people who played a major role in the fall of the Western Roman Empire and the emergence of medieval Europe.",
+   "A crucial source on Gothic history is the Getica of the 6th-century historian Jordanes, who may have been of Gothic descent.",
+   "The eagle-shaped fibula, part of the Domagnano Treasure, was used to join clothes c. AD 500; the piece on display in the Germanisches Nationalmuseum in Nuremberg is well-known.",
+   "The Goths' relationship with Sweden became an important part of Swedish nationalism, and until the 19th century, before the Gothic origin had been thoroughly researched by archaeologists, Swedish scholars considered Swedes to be the direct descendants of the Goths."
+  ]
+ }
+}
