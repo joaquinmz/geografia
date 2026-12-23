@@ -1,0 +1,921 @@
+{
+ "id": "05-egipto",
+ "voice": "supertonic-3 M2",
+ "heroes": {
+  "Old Kingdom of Egypt": "#d08c3a",
+  "New Kingdom of Egypt": "#d08c3a"
+ },
+ "images": {
+  "cleo": {
+   "file": "Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
+   "author": "Louis le Grand",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bust thought to be Cleopatra VII (Altes Museum, Berlin)",
+    "es": "Busto que se cree de Cleopatra VII (Altes Museum, Berlín)"
+   }
+  },
+  "piramides": {
+   "file": "All_Gizah_Pyramids.jpg",
+   "author": "Ricardo Liberato",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The pyramids of Giza",
+    "es": "Las pirámides de Guiza"
+   }
+  },
+  "nilo": {
+   "file": "The_Nile_River_flows_into_the_Mediterranean_Sea_(iss071e405499).jpg",
+   "author": "NASA Johnson Space Center",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Nile Delta, from the International Space Station",
+    "es": "El delta del Nilo, desde la Estación Espacial Internacional"
+   }
+  },
+  "campos": {
+   "file": "Agricultural_Scenes,_Tomb_of_Nakht_MET_15.5.19b_detail_2_rgb.jpg",
+   "author": "Norman de Garis Davies",
+   "license": "CC0",
+   "caption": {
+    "en": "Farm work, tomb of Nakht (copy, Met Museum)",
+    "es": "Labores del campo, tumba de Nakht (copia, Met)"
+   }
+  },
+  "narmer": {
+   "file": "Narmer_Palette.jpg",
+   "author": "Anonymous",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Narmer Palette, both sides",
+    "es": "La paleta de Narmer, las dos caras"
+   }
+  },
+  "granp": {
+   "file": "Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+   "author": "Douwe C. van der Zee",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Great Pyramid",
+    "es": "La Gran Pirámide"
+   }
+  },
+  "kheops": {
+   "file": "Statue_of_Khufu_in_the_Cairo_Egyptian_Museum.jpg",
+   "author": "UserPpPp",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Khufu (Egyptian Museum, Cairo)",
+    "es": "Keops (Museo Egipcio, El Cairo)"
+   }
+  },
+  "barco": {
+   "file": "Giseh_Sonnenbarke_12.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "Khufu’s ship, buried beside the pyramid",
+    "es": "La barca de Keops, enterrada junto a la pirámide"
+   }
+  },
+  "enterrada": {
+   "file": "Sphinx_partially_excavated2.jpg",
+   "author": "Maison Bonfils",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Sphinx half buried, 19th century",
+    "es": "La Esfinge medio enterrada, siglo XIX"
+   }
+  },
+  "bonaparte": {
+   "file": "Bonaparte_ante_la_Esfinge,_por_Jean-Léon_Gérôme.jpg",
+   "author": "Jean-Léon Gérôme",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bonaparte Before the Sphinx, by Jean-Léon Gérôme",
+    "es": "Bonaparte ante la Esfinge, de Jean-Léon Gérôme"
+   }
+  },
+  "estela": {
+   "file": "Gizeh-Stele_du_reve.jpg",
+   "author": "Kurohito",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Dream Stele, between the paws of the Sphinx",
+    "es": "La Estela del Sueño, entre las patas de la Esfinge"
+   }
+  },
+  "esfinge": {
+   "file": "The_Sphinx_and_Pyramid_of_Khafre_(8838365561).jpg",
+   "author": "Filip Maljković",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The Sphinx and the Pyramid of Khafre",
+    "es": "La Esfinge y la pirámide de Kefrén"
+   }
+  },
+  "tut": {
+   "file": "CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+   "author": "Roland Unger",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mask of Tutankhamun",
+    "es": "Máscara de Tutankamón"
+   }
+  },
+  "tumba": {
+   "file": "Tutankhamun_tomb_photographs_4_326.jpg",
+   "author": "Harry Burton",
+   "license": "Public domain",
+   "caption": {
+    "en": "Wooden bust of the boy king, from his tomb (photo by Harry Burton)",
+    "es": "Busto de madera del rey niño, de su tumba (foto de Harry Burton)"
+   }
+  },
+  "abu": {
+   "file": "Abu_Simbel_Temple_May_30_2007.jpg",
+   "author": "Than217",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ramesses II, four times, at Abu Simbel",
+    "es": "Ramsés II, cuatro veces, en Abu Simbel"
+   }
+  },
+  "herodoto": {
+   "file": "Herodotus_Massimo_Inv124478.jpg",
+   "author": "Marie-Lan Nguyen",
+   "license": "Public domain",
+   "caption": {
+    "en": "Herodotus (Palazzo Massimo, Rome)",
+    "es": "Heródoto (Palazzo Massimo, Roma)"
+   }
+  },
+  "philae": {
+   "file": "Philae_temple_at_night.jpg",
+   "author": "Moh hakem",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The temple of Philae",
+    "es": "El templo de File"
+   }
+  },
+  "rosetta": {
+   "file": "Rosetta_Stone.JPG",
+   "author": "Hans Hillewaert",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Rosetta Stone (British Museum)",
+    "es": "La piedra de Rosetta (Museo Británico)"
+   }
+  },
+  "champ": {
+   "file": "Leon_Cogniet_-_Jean-Francois_Champollion.jpg",
+   "author": "Léon Cogniet",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jean-François Champollion, by Léon Cogniet",
+    "es": "Jean-François Champollion, de Léon Cogniet"
+   }
+  },
+  "tabla": {
+   "file": "Champollion_table.jpg",
+   "author": "Jean-François Champollion",
+   "license": "Public domain",
+   "caption": {
+    "en": "Champollion’s table of signs",
+    "es": "La tabla de signos de Champollion"
+   }
+  }
+ },
+ "videos": {
+  "cine": {
+   "file": "Les_Pyramides,_1897.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/Les_Pyramides%2C_1897.webm/Les_Pyramides%2C_1897.webm.480p.vp9.webm",
+   "author": "Alexandre Promio",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Pyramids, filmed by Alexandre Promio in 1897",
+    "es": "Las pirámides, filmadas por Alexandre Promio en 1897"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This is probably Cleopatra, the last queen of Egypt.",
+     "es": "Esta es, probablemente, Cleopatra, la última reina de Egipto."
+    },
+    {
+     "en": "For most of us, she belongs to the same world as the pyramids.",
+     "es": "Para casi todos nosotros pertenece al mismo mundo que las pirámides."
+    }
+   ],
+   "image": "cleo",
+   "from": [
+    0.58,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.8
+   ],
+   "music": "10_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "But when she was born, the Great Pyramid was already two thousand five hundred years old.",
+     "es": "Pero cuando ella nació, la Gran Pirámide ya tenía dos mil quinientos años."
+    }
+   ],
+   "image": "piramides",
+   "from": [
+    0.2,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.75
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Cleopatra lived closer to you than to the people who built it.",
+     "es": "Cleopatra vivió más cerca de ti que de quienes la construyeron."
+    }
+   ],
+   "image": "cleo",
+   "from": [
+    0.68,
+    0.42,
+    0.62
+   ],
+   "to": [
+    0.7,
+    0.42,
+    0.5
+   ],
+   "cut": "hit",
+   "after": 1.3
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Egypt",
+    "es": "Egipto"
+   },
+   "subtitle": {
+    "en": "Ancient, even to the ancients",
+    "es": "Antiguo hasta para los antiguos"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "From space, the secret is easy to see: a desert, and one line of life.",
+     "es": "Desde el espacio el secreto se ve enseguida: un desierto y una sola línea de vida."
+    }
+   ],
+   "image": "nilo",
+   "from": [
+    0.25,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.7,
+    0.6
+   ],
+   "chapter": {
+    "en": "The river",
+    "es": "El río"
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Every summer, the Nile flooded the fields, and left them covered in rich black mud.",
+     "es": "Cada verano el Nilo inundaba los campos y los dejaba cubiertos de un barro negro y fértil."
+    },
+    {
+     "en": "Other rivers struck without warning. This one was almost punctual.",
+     "es": "Otros ríos golpeaban sin avisar. Este era casi puntual."
+    }
+   ],
+   "image": "campos",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Around 3150 BC, a single king united the south and the north.",
+     "es": "Hacia el 3150 a. C., un solo rey unió el sur y el norte."
+    }
+   ],
+   "map": {
+    "year": -3150,
+    "from": [
+     31.5,
+     24.5,
+     4.2
+    ],
+    "to": [
+     32,
+     27.8,
+     5.3
+    ],
+    "marks": [
+     {
+      "at": [
+       31.255,
+       29.845
+      ],
+      "label": {
+       "en": "Memphis",
+       "es": "Menfis"
+      }
+     },
+     {
+      "at": [
+       32.61,
+       25.72
+      ],
+      "label": {
+       "en": "Thebes",
+       "es": "Tebas"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 3150 BC",
+     "es": "h. 3150 a. C."
+    }
+   },
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "Here he is, about to bring down his mace.",
+     "es": "Aquí está, a punto de descargar su maza."
+    },
+    {
+     "en": "There would be pharaohs in Egypt for the next three thousand years.",
+     "es": "En Egipto habría faraones durante los tres mil años siguientes."
+    }
+   ],
+   "image": "narmer",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.27,
+    0.45,
+    0.7
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Around 2600 BC, one of them ordered a mountain.",
+     "es": "Hacia el 2600 a. C., uno de ellos encargó una montaña."
+    },
+    {
+     "en": "It took more than two million blocks. Nothing taller would be built for 3,700 years.",
+     "es": "Hicieron falta más de dos millones de bloques. No se construiría nada más alto en 3700 años."
+    }
+   ],
+   "image": "granp",
+   "from": [
+    0.25,
+    0.55,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The mountain",
+    "es": "La montaña"
+   },
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "His name was Khufu. We know very little about him.",
+     "es": "Se llamaba Keops. Sabemos muy poco de él."
+    }
+   ],
+   "image": "kheops",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "But we do know how the stone travelled. White limestone came by boat across the river.",
+     "es": "Pero sí sabemos cómo viajaba la piedra. La caliza blanca llegaba en barco desde el otro lado del río."
+    },
+    {
+     "en": "The granite came down the Nile, from more than 900 kilometres away.",
+     "es": "El granito bajaba por el Nilo desde más de 900 kilómetros."
+    }
+   ],
+   "image": "barco",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.34,
+    0.62,
+    0.7
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And in chambers that nobody was ever meant to see, the workers left the names of their gangs, in red paint.",
+     "es": "Y en cámaras que nadie debía ver nunca, los obreros dejaron los nombres de sus cuadrillas, con pintura roja."
+    }
+   ],
+   "image": "granp",
+   "from": [
+    0.42,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.75,
+    0.42
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Then kingdoms fell, and the desert came back. It buried the Sphinx up to its shoulders.",
+     "es": "Luego cayeron reinos y el desierto volvió. Enterró a la Esfinge hasta los hombros."
+    }
+   ],
+   "image": "enterrada",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.75
+   ],
+   "chapter": {
+    "en": "The dream",
+    "es": "El sueño"
+   },
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Around 1400 BC, a young prince called Thutmose fell asleep in its shadow. And in his dream, the Sphinx spoke.",
+     "es": "Hacia el 1400 a. C., un joven príncipe llamado Tutmosis se durmió a su sombra. Y en su sueño, la Esfinge habló."
+    },
+    {
+     "en": "“The sand of the desert has covered me. Save me.”",
+     "es": "«La arena del desierto me ha cubierto. Sálvame»."
+    }
+   ],
+   "image": "estela",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "quote": 1,
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In return, it promised him the throne of Egypt.",
+     "es": "A cambio, le prometió el trono de Egipto."
+    }
+   ],
+   "image": "bonaparte",
+   "from": [
+    0.25,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.71,
+    0.45,
+    0.95
+   ],
+   "ask": {
+    "q": {
+     "en": "Do you start digging?",
+     "es": "¿Te pones a cavar?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes, bring me a shovel",
+       "es": "Sí, traedme una pala"
+      },
+      "echo": {
+       "en": "So did he. And he became pharaoh.",
+       "es": "Eso hizo él. Y llegó a faraón."
+      }
+     },
+     {
+      "text": {
+       "en": "No, it was only a dream",
+       "es": "No, solo era un sueño"
+      },
+      "echo": {
+       "en": "Perhaps. But he did dig, and he became pharaoh.",
+       "es": "Quizá. Pero él sí cavó, y llegó a faraón."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "He dug out the front paws, and set up a stone to tell the story. It is still there.",
+     "es": "Desenterró las patas delanteras y colocó una piedra que lo cuenta. Sigue allí."
+    },
+    {
+     "en": "When he did it, the Sphinx was already more than eleven hundred years old.",
+     "es": "Cuando lo hizo, la Esfinge ya tenía más de mil cien años."
+    },
+    {
+     "en": "He was an ancient Egyptian, digging up ancient Egypt.",
+     "es": "Era un antiguo egipcio desenterrando el antiguo Egipto."
+    }
+   ],
+   "image": "esfinge",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.76,
+    0.55,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Some kings did everything to be remembered.",
+     "es": "Algunos reyes hicieron de todo para que los recordaran."
+    },
+    {
+     "en": "Ramesses the Second reigned for 66 years, and carved himself, four times over, into a cliff. Even so, priests had to hide his body from thieves.",
+     "es": "Ramsés II reinó 66 años y se hizo tallar cuatro veces en un acantilado. Aun así, los sacerdotes tuvieron que esconder su cuerpo de los ladrones."
+    }
+   ],
+   "image": "abu",
+   "from": [
+    0.22,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.9
+   ],
+   "chapter": {
+    "en": "The boy",
+    "es": "El chico"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And some were meant to disappear. This boy reigned for about nine years, and died at around nineteen.",
+     "es": "Y a otros quisieron hacerlos desaparecer. Este chico reinó unos nueve años y murió con unos diecinueve."
+    },
+    {
+     "en": "He was given a small tomb that had not been made for a king. A later pharaoh put his own name on his monuments.",
+     "es": "Le dieron una tumba pequeña que no era para un rey. Un faraón posterior puso su propio nombre en sus monumentos."
+    }
+   ],
+   "image": "tut",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1922, Howard Carter opened it. There were more than five thousand objects inside.",
+     "es": "En 1922, Howard Carter la abrió. Dentro había más de cinco mil objetos."
+    }
+   ],
+   "image": "tumba",
+   "from": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.47,
+    0.25,
+    0.45
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The forgotten boy is now the most famous face in Egypt: Tutankhamun.",
+     "es": "El chico olvidado es hoy la cara más famosa de Egipto: Tutankamón."
+    }
+   ],
+   "image": "tut",
+   "from": [
+    0.5,
+    0.35,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.33
+   ],
+   "cut": "hit",
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "In the fifth century BC, a Greek tourist arrived: Herodotus. He asked what was written on the Great Pyramid.",
+     "es": "En el siglo V a. C. llegó un turista griego: Heródoto. Preguntó qué ponía en la Gran Pirámide."
+    },
+    {
+     "en": "It is a list, he was told, of all the radishes, onions, and garlic the workers ate.",
+     "es": "Es una lista, le dijeron, de los rábanos, cebollas y ajos que comieron los obreros."
+    },
+    {
+     "en": "His guides, it seems, could not read it either.",
+     "es": "Por lo visto, sus guías tampoco sabían leerlo."
+    }
+   ],
+   "image": "herodoto",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "chapter": {
+    "en": "The silence",
+    "es": "El silencio"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In 394 AD, on the island of Philae, somebody carved the last known inscription in hieroglyphs.",
+     "es": "En el año 394, en la isla de File, alguien grabó la última inscripción conocida en jeroglíficos."
+    },
+    {
+     "en": "After that, for fourteen hundred years, nobody on Earth could read a single line.",
+     "es": "Después, durante mil cuatrocientos años, nadie en la Tierra supo leer una sola línea."
+    }
+   ],
+   "image": "philae",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Then, in 1799, French soldiers found a broken stone near the town of Rosetta.",
+     "es": "Entonces, en 1799, unos soldados franceses encontraron una piedra rota cerca de la ciudad de Rosetta."
+    },
+    {
+     "en": "It said the same thing in three scripts. And one of them was Greek.",
+     "es": "Decía lo mismo en tres escrituras. Y una de ellas era griego."
+    }
+   ],
+   "image": "rosetta",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.5
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "In 1822, Jean-François Champollion announced that he had found the key.",
+     "es": "En 1822, Jean-François Champollion anunció que había encontrado la clave."
+    }
+   ],
+   "image": "champ",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.33,
+    0.6
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "Sign by sign, the dead began to talk.",
+     "es": "Signo a signo, los muertos empezaron a hablar."
+    }
+   ],
+   "image": "tabla",
+   "from": [
+    0.4,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.45
+   ],
+   "cut": "hit",
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "People have been coming here to stare for more than two thousand years. This was filmed in 1897.",
+     "es": "La gente lleva más de dos mil años viniendo aquí a mirar. Esto se filmó en 1897."
+    },
+    {
+     "en": "They come for the kings.",
+     "es": "Vienen por los reyes."
+    }
+   ],
+   "video": "cine",
+   "start": 3,
+   "image": "esfinge",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "Another day at work",
+    "es": "Un día más de trabajo"
+   },
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But in 2013, at an old harbour on the Red Sea, archaeologists found the diary of a man called Merer.",
+     "es": "Pero en 2013, en un antiguo puerto del mar Rojo, los arqueólogos encontraron el diario de un hombre llamado Merer."
+    },
+    {
+     "en": "He was in charge of deliveries. He wrote down each trip: limestone, by boat, for the pyramid of Khufu.",
+     "es": "Se encargaba de los repartos. Anotaba cada viaje: caliza, en barco, para la pirámide de Keops."
+    }
+   ],
+   "image": "barco",
+   "from": [
+    0.32,
+    0.65,
+    0.65
+   ],
+   "to": [
+    0.22,
+    0.5,
+    1
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "He was there before it was finished.",
+     "es": "Él estuvo allí antes de que la terminaran."
+    },
+    {
+     "en": "For Merer, none of this was ancient.",
+     "es": "Para Merer, nada de esto era antiguo."
+    },
+    {
+     "en": "It was just another day at work.",
+     "es": "Era un día más de trabajo."
+    }
+   ],
+   "image": "piramides",
+   "from": [
+    0.75,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}
