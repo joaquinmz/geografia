@@ -1,0 +1,1160 @@
+{
+ "id": "13-alejandro",
+ "voice": "supertonic-3 M2",
+ "images": {
+  "mosaico": {
+   "file": "Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": "Mosaico de Alejandro, hallado en Pompeya (Museo Arqueológico Nacional de Nápoles)",
+   "width": 3562
+  },
+  "alejandro": {
+   "file": "Alexander_and_Bucephalus_-_Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_BW.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": "Alejandro y su caballo en el mosaico de Pompeya",
+   "width": 3400
+  },
+  "granico": {
+   "file": "Charles_Le_Brun,_Le_Passage_du_Granique,_1665.png",
+   "author": "Charles Le Brun / Abraham Genoels",
+   "license": "Public domain",
+   "caption": "El paso del Gránico, de Charles Le Brun (1665)"
+  },
+  "filipo": {
+   "file": "Philip_II_of_Macedon_Ny_Carlsberg_Glyptotek_IN2263.jpg",
+   "author": "Marie-Lan Nguyen",
+   "license": "Public domain",
+   "caption": "Busto de Filipo II (Ny Carlsberg Glyptotek, Copenhague)"
+  },
+  "caza": {
+   "file": "0_Mosaïque_de_la_chasse_au_lion_-_Musée_archéologique_de_Pella.JPG",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY 4.0",
+   "caption": "Mosaico de la caza del león, Pela (siglo IV a. C.)"
+  },
+  "asesinato": {
+   "file": "Pausanius_assassinates_Philip_during_the_procession_into_the_theatre_by_Andre_Castaigne_(1898-1899).jpg",
+   "author": "André Castaigne",
+   "license": "Public domain",
+   "caption": "El asesinato de Filipo, dibujo de André Castaigne (1899)"
+  },
+  "tiro": {
+   "file": "A_naval_action_during_the_siege_of_Tyre_by_Andre_Castaigne_(1898-1899).jpg",
+   "author": "André Castaigne",
+   "license": "Public domain",
+   "caption": "El asedio de Tiro, dibujo de André Castaigne (1899)"
+  },
+  "tiro1934": {
+   "file": "Tyre-aerial-photo-by-France-Military-1934.jpg",
+   "author": "work for France govenment",
+   "license": "Public domain",
+   "caption": "Tiro desde el aire, 1934"
+  },
+  "gaugamela": {
+   "file": "Pietro_da_Cortona_-_Battle_of_Alexander_versus_Darius_-_Google_Art_Project.jpg",
+   "author": "Pietro da Cortona",
+   "license": "Public domain",
+   "caption": "Batalla de Alejandro contra Darío, de Pietro da Cortona (siglo XVII)"
+  },
+  "babilonia": {
+   "file": "Charles_Le_Brun_-_Entry_of_Alexander_into_Babylon_-_WGA12531.jpg",
+   "author": "Charles Le Brun",
+   "license": "Public domain",
+   "caption": "La entrada de Alejandro en Babilonia, de Charles Le Brun (1665)"
+  },
+  "persepolis": {
+   "file": "History_History_Travel_from_Shiraz_to_Isfahan,_Iran_(40353041755).jpg",
+   "author": "Ninara from Helsinki, Finland",
+   "license": "CC BY 2.0",
+   "caption": "Ruinas de Persépolis, Irán"
+  },
+  "ejercito": {
+   "file": "Porus_awaits_the_attack_of_Alexander_july_326_B.C..jpg",
+   "author": "Horace van Ruith",
+   "license": "Public domain",
+   "caption": "Poros espera el ataque de Alejandro, grabado"
+  },
+  "poros": {
+   "file": "The_Victory_of_Alexander_over_Porus_LACMA_M.2000.179.13.jpg",
+   "author": "Charles André van Loo",
+   "license": "Public domain",
+   "caption": "La victoria de Alejandro sobre Poros, de Charles-André van Loo (siglo XVIII)"
+  },
+  "soldados": {
+   "file": "Le_Brun,_Alexander_and_Porus.jpg",
+   "author": "Charles Le Brun",
+   "license": "Public domain",
+   "caption": "Alejandro y Poros, de Charles Le Brun (1673)"
+  },
+  "murallas": {
+   "file": "The_Walls_of_Babylon_LACMA_65.37.292.jpg",
+   "author": "Antonio Tempesta (Italy, Florence, 1555-1630)",
+   "license": "Public domain",
+   "caption": "Las murallas de Babilonia, grabado antiguo"
+  },
+  "moneda": {
+   "file": "KINGS_of_MACEDON_Alexander_III_the_Great_336-323_BC.jpg",
+   "author": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "caption": "Moneda de plata del reinado de Alejandro"
+  },
+  "sarcofago": {
+   "file": "Alexander_Sarcophagus_Battle_of_Issus.jpg",
+   "author": "Ronald Slabke",
+   "license": "CC BY-SA 3.0",
+   "caption": "Alejandro a caballo en el sarcófago de Sidón (Museo Arqueológico de Estambul)"
+  },
+  "faro": {
+   "file": "Lighthouse_-_Thiersch.png",
+   "author": "Prof. Hermann Thiersch (1874–1939)",
+   "license": "Public domain",
+   "caption": "El Faro de Alejandría, reconstrucción de Hermann Thiersch (1909)"
+  },
+  "isla": {
+   "file": "Siege_tryre.gif",
+   "author": "Elaboración propia a partir del plano de Frank Martini (Academia Militar de EE. UU.)",
+   "license": "Public domain",
+   "caption": "Tiro durante el asedio, plano aproximado"
+  },
+  "dique": {
+   "file": "Siege_tryre.gif",
+   "author": "Elaboración propia a partir del plano de Frank Martini (Academia Militar de EE. UU.)",
+   "license": "Public domain",
+   "caption": "Tiro durante el asedio, plano aproximado"
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    "Año 334 antes de Cristo.",
+    "Un rey de 21 años está a punto de cruzar este estrecho."
+   ],
+   "map": {
+    "year": -335,
+    "from": [
+     26.4,
+     40.2,
+     7.2
+    ],
+    "to": [
+     26.4,
+     40.2,
+     6.4
+    ],
+    "date": "334 a. C."
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    "Detrás deja Grecia.",
+    "Delante tiene todo esto: el Imperio persa."
+   ],
+   "map": {
+    "year": -335,
+    "from": [
+     26.4,
+     40.2,
+     6.4
+    ],
+    "to": [
+     46,
+     33,
+     2.7
+    ],
+    "hero": "persas"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    "Cruza con unos 48 000 soldados.",
+    "Al llegar, arroja una lanza contra la orilla y declara que Asia es un regalo de los dioses."
+   ],
+   "image": "granico",
+   "from": [
+    0.45,
+    0.55,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.62
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    "Once años después habrá llegado hasta la India sin perder una sola batalla.",
+    "Y estará muerto."
+   ],
+   "image": "alejandro",
+   "from": [
+    0.42,
+    0.42,
+    0.62
+   ],
+   "to": [
+    0.42,
+    0.36,
+    0.3
+   ],
+   "after": 1.2,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "title": "Alejandro Magno",
+   "subtitle": "Un reino a su medida",
+   "after": 4.6
+  },
+  {
+   "say": [
+    "Todo empieza con un caballo."
+   ],
+   "image": "alejandro",
+   "from": [
+    0.79,
+    0.37,
+    0.24
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.62
+   ],
+   "after": 0.8,
+   "chapter": "El caballo"
+  },
+  {
+   "say": [
+    "Alejandro tiene 10 años.",
+    "Un mercader quiere venderle a su padre, el rey Filipo de Macedonia, un animal que nadie consigue montar.",
+    "Filipo ordena que se lo lleven."
+   ],
+   "image": "filipo",
+   "from": [
+    0.5,
+    0.4,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.6
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    "Pero el niño ha visto algo que los demás no ven.",
+    "Al caballo le da miedo su propia sombra."
+   ],
+   "image": "alejandro",
+   "from": [
+    0.76,
+    0.42,
+    0.5
+   ],
+   "to": [
+    0.81,
+    0.36,
+    0.2
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    "Le gira la cabeza hacia el sol.",
+    "La sombra desaparece.",
+    "Y monta."
+   ],
+   "image": "sarcofago",
+   "from": [
+    0.2,
+    0.35,
+    0.62
+   ],
+   "to": [
+    0.22,
+    0.45,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    "Cuenta Plutarco que Filipo lloró, y que le dijo:",
+    "«Hijo mío, busca un reino a tu medida. Macedonia es demasiado pequeña para ti.»"
+   ],
+   "image": "filipo",
+   "from": [
+    0.5,
+    0.4,
+    0.75
+   ],
+   "to": [
+    0.5,
+    0.33,
+    0.5
+   ],
+   "after": 1.0,
+   "quote": 1
+  },
+  {
+   "say": [
+    "El caballo se llamaba Bucéfalo.",
+    "Lo llevará hasta la India."
+   ],
+   "image": "alejandro",
+   "from": [
+    0.79,
+    0.36,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    "Alejandro crece en Pela, la capital.",
+    "Aprende a montar, a luchar y a cazar.",
+    "Y tiene de maestro a Aristóteles."
+   ],
+   "image": "caza",
+   "from": [
+    0.2,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.82,
+    0.5,
+    0.95
+   ],
+   "after": 0.5,
+   "chapter": "El heredero"
+  },
+  {
+   "say": [
+    "En el 336, en la boda de su hija, un guardaespaldas asesina a Filipo.",
+    "Alejandro tiene 20 años.",
+    "El ejército lo proclama rey."
+   ],
+   "image": "asesinato",
+   "from": [
+    0.5,
+    0.45,
+    0.95
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.55
+   ],
+   "after": 0.9,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    "Ahora sí: cruza a Asia, vence junto al río Gránico y avanza por la actual Turquía.",
+    "En Isos se encuentra con el rey persa en persona."
+   ],
+   "map": {
+    "year": -333,
+    "from": [
+     25,
+     40,
+     5.4
+    ],
+    "to": [
+     33.5,
+     38,
+     5.2
+    ],
+    "route": [
+     [
+      22.5211,
+      40.7547
+     ],
+     [
+      24.5,
+      40.9
+     ],
+     [
+      26.4,
+      40.2
+     ],
+     [
+      27.2811,
+      40.3167
+     ],
+     [
+      29.5,
+      40
+     ],
+     [
+      31.99,
+      39.65
+     ],
+     [
+      34.5,
+      38
+     ],
+     [
+      36.1923,
+      36.7525
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       27.2811,
+       40.3167
+      ],
+      "label": "Gránico"
+     },
+     {
+      "at": [
+       36.1923,
+       36.7525
+      ],
+      "label": "Isos"
+     }
+    ],
+    "date": "333 a. C."
+   },
+   "after": 0.4,
+   "chapter": "Dos miradas"
+  },
+  {
+   "say": [
+    "Este mosaico apareció en Pompeya.",
+    "Muestra el instante en que todo cambia."
+   ],
+   "image": "mosaico",
+   "from": [
+    0.25,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    "Aquí está Alejandro: a caballo, sin casco, con los ojos clavados en un solo hombre."
+   ],
+   "image": "mosaico",
+   "from": [
+    0.27,
+    0.44,
+    0.42
+   ],
+   "to": [
+    0.262,
+    0.4,
+    0.16
+   ],
+   "after": 0.2
+  },
+  {
+   "say": [],
+   "image": "mosaico",
+   "from": [
+    0.262,
+    0.4,
+    0.16
+   ],
+   "to": [
+    0.62,
+    0.335,
+    0.16
+   ],
+   "after": 2.4
+  },
+  {
+   "say": [
+    "Darío.",
+    "Está a punto de huir."
+   ],
+   "image": "mosaico",
+   "from": [
+    0.62,
+    0.335,
+    0.16
+   ],
+   "to": [
+    0.62,
+    0.335,
+    0.13
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    "Y huye.",
+    "Abandona a su ejército, su tesoro, y a su madre, a su mujer y a sus hijas."
+   ],
+   "image": "mosaico",
+   "from": [
+    0.66,
+    0.42,
+    0.4
+   ],
+   "to": [
+    0.86,
+    0.55,
+    0.5
+   ],
+   "after": 1.0,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    "Alejandro baja por la costa.",
+    "Quiere quitarle a Persia su último puerto en la zona.",
+    "Tiro."
+   ],
+   "map": {
+    "year": -332,
+    "from": [
+     36,
+     36.2,
+     6
+    ],
+    "to": [
+     35.2,
+     33.4,
+     7.2
+    ],
+    "route": [
+     [
+      36.1923,
+      36.7525
+     ],
+     [
+      36.3,
+      36.2
+     ],
+     [
+      36.05,
+      35.4
+     ],
+     [
+      36.0,
+      34.6
+     ],
+     [
+      35.75,
+      34.0
+     ],
+     [
+      35.1961,
+      33.2708
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       35.1961,
+       33.2708
+      ],
+      "label": "Tiro"
+     }
+    ],
+    "date": "332 a. C."
+   },
+   "after": 0.5,
+   "chapter": "La isla"
+  },
+  {
+   "say": [
+    "Es una isla, a un kilómetro de tierra, con murallas hasta el mar.",
+    "Y Alejandro no tiene flota."
+   ],
+   "image": "isla",
+   "from": [
+    0.2,
+    0.42,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.72
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    "Así que construye un camino sobre el agua."
+   ],
+   "image": "dique",
+   "from": [
+    0.5,
+    0.4,
+    0.72
+   ],
+   "to": [
+    0.4,
+    0.4,
+    0.55
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    "Tarda siete meses.",
+    "Y cuando entra, no perdona.",
+    "Según Arriano, mueren 8000 civiles.",
+    "Otras 30 000 personas acaban vendidas como esclavas."
+   ],
+   "image": "tiro",
+   "from": [
+    0.5,
+    0.6,
+    0.95
+   ],
+   "to": [
+    0.6,
+    0.3,
+    0.55
+   ],
+   "after": 0.8,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    "El camino de piedra sigue ahí.",
+    "Esta foto es de 1934: la isla ya no es una isla."
+   ],
+   "image": "tiro1934",
+   "from": [
+    0.42,
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.55,
+    0.45,
+    1
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    "Egipto lo recibe como a un libertador.",
+    "Allí funda una ciudad y le pone su nombre: Alejandría.",
+    "Acuérdate de ella."
+   ],
+   "map": {
+    "year": -331,
+    "from": [
+     33,
+     31.6,
+     5.2
+    ],
+    "to": [
+     29.9,
+     31.1,
+     7
+    ],
+    "route": [
+     [
+      35.1961,
+      33.2708
+     ],
+     [
+      35.1,
+      32.5
+     ],
+     [
+      34.6,
+      31.5
+     ],
+     [
+      33.6,
+      31.0
+     ],
+     [
+      32.4,
+      30.9
+     ],
+     [
+      31.25,
+      29.85
+     ],
+     [
+      30.6,
+      30.5
+     ],
+     [
+      29.8925,
+      31.1975
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       29.8925,
+       31.1975
+      ],
+      "label": "Alejandría"
+     }
+    ],
+    "date": "331 a. C."
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    "Entonces Darío le ofrece un trato.",
+    "Todas las tierras al oeste del Éufrates, la mano de su hija y una fortuna en plata."
+   ],
+   "image": "mosaico",
+   "from": [
+    0.62,
+    0.36,
+    0.3
+   ],
+   "to": [
+    0.62,
+    0.335,
+    0.17
+   ],
+   "after": 0.4,
+   "chapter": "La oferta"
+  },
+  {
+   "say": [
+    "Uno de sus generales, Parmenión, lo tiene claro:",
+    "«Si yo fuera Alejandro, aceptaría.»"
+   ],
+   "image": "babilonia",
+   "from": [
+    0.45,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.5
+   ],
+   "after": 0.6,
+   "quote": 1,
+   "ask": {
+    "q": "¿Y tú? ¿Qué harías?",
+    "options": [
+     "Aceptar el trato",
+     "Seguir adelante"
+    ]
+   }
+  },
+  {
+   "say": [
+    "Alejandro responde:",
+    "«Yo también, si fuera Parmenión.»"
+   ],
+   "image": "alejandro",
+   "from": [
+    0.42,
+    0.36,
+    0.36
+   ],
+   "to": [
+    0.42,
+    0.34,
+    0.24
+   ],
+   "after": 1.3,
+   "quote": 1
+  },
+  {
+   "say": [
+    "Gaugamela.",
+    "Darío ha hecho allanar el terreno para que corran sus carros de guerra."
+   ],
+   "map": {
+    "year": -331,
+    "from": [
+     36,
+     34,
+     4.6
+    ],
+    "to": [
+     43.4,
+     36.2,
+     5.8
+    ],
+    "route": [
+     [
+      29.8925,
+      31.1975
+     ],
+     [
+      34.3,
+      31.3
+     ],
+     [
+      36.5,
+      34.5
+     ],
+     [
+      39,
+      36.3
+     ],
+     [
+      43.44,
+      36.56
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       43.44,
+       36.56
+      ],
+      "label": "Gaugamela"
+     }
+    ],
+    "date": "331 a. C."
+   },
+   "after": 0.4,
+   "chapter": "El fin de un imperio"
+  },
+  {
+   "say": [
+    "No le sirve de nada.",
+    "Alejandro carga directamente hacia él, y Darío huye por segunda vez."
+   ],
+   "image": "gaugamela",
+   "from": [
+    0.78,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.38,
+    0.4,
+    0.55
+   ],
+   "after": 0.7,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    "Alejandro entra en Babilonia."
+   ],
+   "image": "babilonia",
+   "from": [
+    0.75,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.62
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    "Y en Persépolis, la capital ceremonial, el fuego devora los palacios.",
+    "¿Venganza? ¿Una borrachera? Nadie lo sabe con certeza.",
+    "Sí cuentan que, al verla arder, Alejandro se arrepintió."
+   ],
+   "image": "persepolis",
+   "from": [
+    0.15,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    "Podría parar.",
+    "Pero sigue cuatro años más, siempre hacia el este."
+   ],
+   "map": {
+    "year": -326,
+    "from": [
+     54,
+     31,
+     4.4
+    ],
+    "to": [
+     72,
+     32.5,
+     4.6
+    ],
+    "route": [
+     [
+      52.89,
+      29.935
+     ],
+     [
+      58,
+      31.5
+     ],
+     [
+      65.7,
+      31.6
+     ],
+     [
+      69.2,
+      34.5
+     ],
+     [
+      73.6389,
+      32.8278
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       73.6389,
+       32.8278
+      ],
+      "label": "Hidaspes"
+     }
+    ],
+    "date": "326 a. C."
+   },
+   "after": 0.5,
+   "chapter": "El fin del mundo"
+  },
+  {
+   "say": [
+    "En la India, junto al río Hidaspes, lo espera el rey Poros con sus elefantes."
+   ],
+   "image": "ejercito",
+   "from": [
+    0.3,
+    0.6,
+    0.95
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    "Alejandro vence, y le pregunta cómo quiere que lo trate.",
+    "«Como un rey trata a otro rey.»",
+    "Y así lo hace: Poros conserva sus tierras."
+   ],
+   "image": "poros",
+   "from": [
+    0.75,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.42,
+    0.6
+   ],
+   "after": 0.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    "Allí muere Bucéfalo.",
+    "Alejandro le pone su nombre a una ciudad."
+   ],
+   "image": "alejandro",
+   "from": [
+    0.76,
+    0.42,
+    0.5
+   ],
+   "to": [
+    0.8,
+    0.36,
+    0.22
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    "Quiere llegar hasta el fin del mundo.",
+    "Pero en este río ocurre lo que ningún enemigo había conseguido."
+   ],
+   "map": {
+    "year": -326,
+    "from": [
+     73.6,
+     32.6,
+     5.4
+    ],
+    "to": [
+     75.2,
+     31.6,
+     6.6
+    ],
+    "route": [
+     [
+      73.6389,
+      32.8278
+     ],
+     [
+      75,
+      31.5
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       75,
+       31.5
+      ],
+      "label": "Río Beas"
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    "Sus soldados se niegan a dar un paso más.",
+    "Echan de menos a sus familias.",
+    "Y Alejandro da media vuelta."
+   ],
+   "image": "soldados",
+   "from": [
+    0.2,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.6,
+    0.6
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    "Junio del 323. Babilonia.",
+    "Una fiebre lo deja sin voz.",
+    "Sus soldados pasan delante de él, y Alejandro solo puede saludarlos con la mano."
+   ],
+   "image": "murallas",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.3,
+    0.7
+   ],
+   "after": 0.8,
+   "chapter": "Al más fuerte"
+  },
+  {
+   "say": [
+    "Le preguntan a quién deja su imperio.",
+    "Dicen que respondió:",
+    "«Al más fuerte.»"
+   ],
+   "image": "moneda",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.27,
+    0.48,
+    0.6
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    "Sus generales lucharán entre ellos durante 40 años."
+   ],
+   "image": "sarcofago",
+   "from": [
+    0.75,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.25,
+    0.4,
+    0.75
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    "Alejandro muere con 32 años.",
+    "Había encontrado un reino a su medida.",
+    "Apenas le sobrevivió."
+   ],
+   "map": {
+    "year": -323,
+    "from": [
+     40,
+     34,
+     3.4
+    ],
+    "to": [
+     50,
+     33,
+     2.7
+    ],
+    "hero": "alejandro",
+    "date": "323 a. C."
+   },
+   "after": 1.4
+  },
+  {
+   "say": [
+    "Pero ¿te acuerdas de aquella ciudad de Egipto?",
+    "Tendría una de las mayores bibliotecas del mundo antiguo, y un faro de unos 100 metros.",
+    "Y todavía hoy se llama Alejandría."
+   ],
+   "image": "faro",
+   "from": [
+    0.5,
+    0.75,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.42,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+"""Voz, música, tiempos e imágenes de una película de Historia.
+
+  python scripts/history/film.py 13-alejandro <carpeta de la voz> <carpeta del reconocedor>
+
+Lee data/history/films/<id>.json (el guion) y escribe en public/history/films/ el <id>.mp3 y el <id>.json con
+los tiempos de cada frase: el reproductor mueve la cámara y los subtítulos con el reloj del audio. Las imágenes
+se bajan de Wikimedia Commons una sola vez, despacio, y se guardan reducidas en public/history/films/img/.
+Todo se hace en el ordenador, sin servicios de pago. Voz: Supertonic 3 (pesos OpenRAIL-M, código MIT), modelo
+sherpa-onnx-supertonic-3-tts-int8 de las descargas de k2-fsa/sherpa-onnx; el reconocedor que elige la mejor
+toma es sherpa-onnx-whisper-small, del mismo sitio. La música se sintetiza aquí mismo.
+Necesita: pip install "sherpa-onnx==1.13.8" numpy scipy num2words pillow, y ffmpeg.
+"""
+import difflib, hashlib, io, json, re, subprocess, sys, tempfile, time, unicodedata, urllib.request
+from pathlib import Path
+from urllib.parse import quote
+
+import numpy as np
+import sherpa_onnx
+from num2words import num2words
+from PIL import Image, ImageOps
+from scipy.signal import butter, fftconvolve, sosfilt
+
+ROOT = Path(__file__).resolve().parents[2]
+SR = 44100
+SPEAKER = 6  # M2: voz de hombre grave
+TAKES = 3
+
+
+def spoken(text):
+    text = re.sub(r'(?<=\d)[\s\u00a0\u202f](?=\d{3}\b)', '', text)
+    # Los miles grandes, en número redondo; los años y edades, en palabras.
+    return re.sub(r'\d+', lambda m: num2words(int(m[0]), lang='es'), text).replace('«', '').replace('»', '')
+
+
+def narrator(model):
+    f = lambda n: str(Path(model) / n)
+    return sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
+        supertonic=sherpa_onnx.OfflineTtsSupertonicModelConfig(
+            duration_predictor=f('duration_predictor.int8.onnx'), text_encoder=f('text_encoder.int8.onnx'),
+            vector_estimator=f('vector_estimator.int8.onnx'), vocoder=f('vocoder.int8.onnx'),
+            tts_json=f('tts.json'), unicode_indexer=f('unicode_indexer.bin'), voice_style=f('voice.bin')),
+        num_threads=4)))
+
+
+def listener(model):
+    f = lambda n: str(next(Path(model).glob(n)))
+    return sherpa_onnx.OfflineRecognizer.from_whisper(
+        encoder=f('*-encoder.int8.onnx'), decoder=f('*-decoder.int8.onnx'), tokens=f('*-tokens.txt'), language='es', num_threads=4)
+
+
+def letters(text):
+    text = re.sub(r'(?<=\d)[ .,](?=\d{3}\b)', '', text).replace('a.C.', 'antes de Cristo')
+    text = unicodedata.normalize('NFD', spoken(text).lower())
+    return re.sub(r'[^a-z]', '', text)
+
+
+def take(tts, text):
+    g = sherpa_onnx.GenerationConfig()
+    g.sid, g.num_steps, g.speed = SPEAKER, 12, 1.0
+    g.extra['lang'] = 'es'
+    x = np.array(tts.generate(spoken(text), g).samples, dtype='float32')
+    loud = np.flatnonzero(np.abs(x) > 0.004)
+    x = np.concatenate([x[max(0, loud[0] - 900):loud[-1] + 4400], np.zeros(2000, 'float32')])
+    x[-4000:] *= np.linspace(1, 0, 4000)
+    return x
+
+
+def heard(asr, x):
+    st = asr.create_stream(); st.accept_waveform(SR, x); asr.decode_stream(st)
+    return st.result.text
+
+
+def cuts(x, lines):
+    """Dónde empieza y acaba cada frase dentro de la toma: los silencios más largos cerca de donde tocan."""
+    step = SR // 100
+    env = np.array([np.abs(x[i:i + step]).max() for i in range(0, len(x), step)]) > 0.02
+    gaps, start = [], None
+    for i, on in enumerate(env):
+        if not on and start is None: start = i
+        if on and start is not None:
+            if start > 0: gaps.append((start, i))
+            start = None
+    size = np.cumsum([len(spoken(l)) + 6 for l in lines]); out, prev = [], 0
+    for k in range(len(lines) - 1):
+        want = size[k] / size[-1] * len(env)
+        g = max((g for g in gaps if g[0] > prev), key=lambda g: (g[1] - g[0]) - 0.35 * abs((g[0] + g[1]) / 2 - want), default=None)
+        if g is None: raise ValueError(f'no encuentro la pausa tras: {lines[k]}')
+        out.append((prev / 100, g[0] / 100)); prev = g[1]
+    return out + [(prev / 100, len(x) / SR)]
+
+
+def say(tts, asr, lines):
+    """Graba el plano entero de una vez (la entonación sale mejor que frase a frase), en hasta TAKES tomas,
+    y se queda con la que mejor entiende el reconocedor. Se guarda: al retocar el guion solo se graba lo que cambia."""
+    text = ' '.join(lines)
+    cache = Path(tempfile.gettempdir()) / 'film-voice' / f'{hashlib.md5(f"{SPEAKER}|{TAKES}|{text}".encode()).hexdigest()}.npy'
+    if not cache.exists():
+        takes, said, score = [], [], []
+        while len(takes) < TAKES and max(score, default=0) < 0.985:
+            takes.append(take(tts, text)); said.append(heard(asr, takes[-1]))
+            score.append(difflib.SequenceMatcher(None, letters(text), letters(said[-1])).ratio())
+        best = int(np.argmax(score))
+        print(f'{score[best]:.2f} {text}' + (f'  =>  {said[best]}' if score[best] < 0.97 else ''), flush=True)
+        cache.parent.mkdir(exist_ok=True); np.save(cache, takes[best])
+    x = np.load(cache)
+    return x, cuts(x, lines)
+
+
+# ---------- Música ----------
+hz = lambda n: 440 * 2 ** ((n - 69) / 12)
+CHORDS = [[38, 45, 53, 57, 62], [34, 46, 53, 58, 62], [36, 43, 55, 60, 64], [38, 45, 52, 57, 65],
+          [31, 43, 50, 58, 62], [33, 45, 52, 57, 61]]  # re menor y vecinos
+
+
+def pad(notes, secs, rng):
+    n = int(secs * SR); t = np.arange(n) / SR; out = np.zeros((n, 2), 'float32')
+    for note in notes:
+        for side in (0, 1):
+            for det in (-0.12, 0.09):
+                f = hz(note + det * (1 if side else -1)); ph = rng.uniform(0, 6.28)
+                for h, a in ((1, 1), (2, .35), (3, .16), (4, .06)):
+                    out[:, side] += a * np.sin(2 * np.pi * f * h * t + ph * h, dtype='float32')
+    env = np.minimum(1, t / 2.5) * np.minimum(1, (secs - t) / 2.5)
+    return out * env[:, None] / (len(notes) * 4)
+
+
+def pluck(note, rng, secs=3.2):
+    """Cuerda pulsada (Karplus-Strong), como una lira."""
+    n = int(SR / hz(note)); buf = rng.uniform(-1, 1, n); out = np.empty(int(secs * SR), 'float32')
+    for i in range(0, len(out), n):
+        m = min(n, len(out) - i); out[i:i + m] = buf[:m]
+        buf = 0.497 * (buf + np.roll(buf, 1))
+    return out
+
+
+def drum(rng):
+    t = np.arange(int(2.6 * SR)) / SR
+    x = np.sin(2 * np.pi * (44 * t + 9 * (1 - np.exp(-t * 16)))) * np.exp(-t * 2.4)
+    return (x + 0.25 * rng.normal(size=len(t)) * np.exp(-t * 38)).astype('float32')
+
+
+def score(total, shots):
+    rng = np.random.default_rng(7); n = int(total * SR); mix = np.zeros((n + 8 * SR, 2), 'float32')
+    def add(x, at, gain, pan=0.0):
+        i = int(at * SR)
+        if x.ndim == 1: x = np.stack([x * (1 - pan) / 1.4, x * (1 + pan) / 1.4], 1)
+        m = min(len(x), len(mix) - i)
+        if m > 0: mix[i:i + m] += gain * x[:m]
+    at, i = 0.0, 0
+    while at < total:  # un acorde cada 9 s, encadenados
+        add(pad(CHORDS[i % len(CHORDS)], 12, rng), at, 0.5); at += 9; i += 1
+    for s in shots:
+        chord = CHORDS[int(s['t0'] // 9) % len(CHORDS)]
+        if s.get('chapter') or s.get('title') or s.get('quote'):
+            for j, k in enumerate((1, 2, 3, 4, 3)):
+                add(pluck(chord[k] + 12, rng), s['t0'] + 0.1 + j * 0.42, 0.13, (-1) ** j * 0.4)
+        if s.get('cut') == 'hit' or s.get('title'): add(drum(rng), s['t0'], 0.6)
+        if s.get('title'): add(drum(rng), s['t0'] + 1.6, 0.4)
+    ir_t = np.arange(int(2.8 * SR)) / SR
+    wet = np.stack([fftconvolve(mix[:, c], rng.normal(size=len(ir_t)) * np.exp(-ir_t * 2.2))[:n] for c in (0, 1)], 1)
+    mix = mix[:n] + 0.012 * wet
+    mix = sosfilt(butter(2, 5200, 'low', fs=SR, output='sos'), mix, axis=0)
+    ends = np.minimum(1, np.arange(n) / SR / 2) * np.minimum(1, (total - np.arange(n) / SR) / 3.5)
+    return mix * ends[:, None]
+
+
+def picture(film_id, key, file, width):
+    dest = ROOT / f'public/history/films/img/{film_id}-{key}.webp'
+    if not dest.exists():
+        name = file.replace(' ', '_'); h = hashlib.md5(name.encode()).hexdigest()
+        url = f'https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/{quote(name)}'
+        time.sleep(5)
+        req = urllib.request.Request(url, headers={'User-Agent': 'geografia-historia-script/1.0 (proyecto personal sin ánimo de lucro)'.encode('ascii', 'ignore').decode()})
+        im = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=60).read()))
+        im = ImageOps.exif_transpose(im).convert('RGB')
+        im.thumbnail((width, 10 * width))
+        dest.parent.mkdir(parents=True, exist_ok=True); im.save(dest, quality=76)
+    return f'/history/films/img/{dest.name}'
+
+
+def main(film_id, voice_model, asr_model):
+    film = json.loads((ROOT / f'data/history/films/{film_id}.json').read_text())
+    tts, asr, t, parts = narrator(voice_model), listener(asr_model), 0.6, []
+    for s in film['shots']:
+        s['t0'], s['lines'] = round(t, 3), []
+        lines = s.pop('say')
+        if lines:
+            x, times = say(tts, asr, lines)
+            s['lines'] = [{'t0': round(t + a, 3), 't1': round(t + b, 3), 'text': l} for l, (a, b) in zip(lines, times)]
+            parts.append((t, x)); t += len(x) / SR
+        t += s.pop('after', 0.5)
+        s['t1'] = round(t, 3)
+    film['shots'][0]['t0'] = 0
+    n = int(t * SR); voice = np.zeros(n, 'float32')
+    for at, x in parts: voice[int(at * SR):int(at * SR) + len(x)] += x[:n - int(at * SR)]
+    # La música baja mientras se habla.
+    talk = (np.abs(voice) > 0.01).astype('float32')
+    k = int(0.5 * SR); near = np.convolve(talk[::100], np.ones(k // 100) / (k // 100) * 3, 'same').clip(0, 1)
+    duck = 1 - 0.62 * np.interp(np.arange(n), np.arange(len(near)) * 100, near)
+    music = score(t, film['shots']); music *= 0.42 / np.abs(music).max()
+    voice *= 0.72 / np.abs(voice).max()
+    mix = voice[:, None] + music * duck[:, None]
+    out = ROOT / 'public/history/films'; out.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(suffix='.raw') as raw:
+        raw.write(mix.astype('<f4').tobytes()); raw.flush()
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', raw.name, '-af',
+                        'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-b:a', '96k', str(out / f'{film_id}.mp3')], check=True)
+    for key, im in film['images'].items():
+        im['url'] = picture(film_id, key, im['file'], im.pop('width', 2000))
+    film['duration'] = round(t, 3)
+    (out / f'{film_id}.json').write_text(json.dumps(film, ensure_ascii=False, separators=(',', ':')))
+    print(f'{film_id}: {t:.0f} s, {len(film["shots"])} planos, {(out / f"{film_id}.mp3").stat().st_size / 1e6:.1f} MB')
+
+
+if __name__ == '__main__':
+    main(*sys.argv[1:4])

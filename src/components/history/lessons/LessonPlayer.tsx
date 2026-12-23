@@ -19,22 +19,21 @@ import {
 } from 'lucide-react';
 import { setLang, tr, useLang, type Lang, type Text } from '../../../lib/i18n';
 import { agoLabel, fmtNum, sentences, yearLabel } from './format';
-import { arrowHeadImage, cumulative, easeInOut, partial, smoothPath } from './arrows';
+import { cumulative, easeInOut, partial, smoothPath } from './arrows';
 import type { Lesson, LessonScene, LngLat } from './types';
 import { lessonPlace } from './curriculum';
 import { lessonCover } from './data';
 import { Mascot, MASCOTS, type MascotSpecies, type MascotState } from './Mascot';
 import { pickAnswerReaction, profileOf } from './mascotVoice';
 import type { HistoryProgress } from './progress';
-import { addBorders, BORDERS_CREDITS, labelBorders, stageFor, type Stage } from './borders';
+import { BORDERS_CREDITS, labelBorders, stageFor, type Stage } from './borders';
+import { setupLessonMap, type Borders } from './mapLayers';
 import { DocPhoto } from './DocPhoto';
-import { adaptQuality } from './quality';
-import { addRelief, RELIEF_CREDITS } from './relief';
+import { RELIEF_CREDITS } from './relief';
 import { matchPlace } from './places';
 import { PlaceCard, type MoreCard } from './PlaceCard';
 import { sfx } from './sfx';
 
-const POINT_LAYERS = [1, 2, 3, 4].map((r) => `history-points-r${r}`);
 const ARROW_MS = 2600;
 
 const BATTLE_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" y1="19" x2="19" y2="13"/><line x1="16" y1="16" x2="20" y2="20"/><polyline points="14.5 6.5 18 3 21 3 21 6 17.5 9.5"/><line x1="5" y1="14" x2="9" y2="18"/><line x1="7" y1="17" x2="4" y2="20"/></svg>`;
@@ -65,12 +64,6 @@ const UI: Record<string, Text> = {
   borrowed: { es: 'Imagen de otro momento de la clase', en: 'Image from another part of the lesson' },
   skipIntro: { es: 'Toca para empezar', en: 'Tap to begin' },
 };
-
-const STYLES = {
-  slate: { ocean: '#0b3a66', land: '#3a4f63', border: '#0a1626', grid: 'rgba(186, 230, 253, 0.10)', water: '#3d78a8', shadow: '#0b1626', light: '#9fb4c4', relief: 0.55 },
-  parchment: { ocean: '#8fb3bd', land: '#e7d3a4', border: '#8a6a3c', grid: 'rgba(120, 85, 40, 0.18)', water: '#6f9fae', shadow: '#7a5426', light: '#fff6dc', relief: 0.55 },
-  night: { ocean: '#020617', land: '#253247', border: '#475569', grid: 'rgba(148, 163, 184, 0.08)', water: '#2b5583', shadow: '#01040c', light: '#6b7f99', relief: 0.6 },
-} as const;
 
 function pickVoice(lang: Lang) {
   const voices = window.speechSynthesis.getVoices();
@@ -521,117 +514,17 @@ export const LessonPlayer: React.FC<Props> = ({
   }, [intro, ended, askOpen, scene.ask, picked, zoomPhoto, idx, total, onClose, go, handleAnswer, continueAfterAsk, finishLesson, more, closeMore]);
 
   // ---------- Capas del mapa ----------
-  const bordersRef = useRef<ReturnType<typeof addBorders> | null>(null);
+  const bordersRef = useRef<Borders | null>(null);
   useEffect(() => {
     document.body.classList.add('lesson-open');
     document.body.classList.toggle('lesson-parchment', lesson.style === 'parchment');
-    if (!map.hasImage('lesson-head')) map.addImage('lesson-head', arrowHeadImage(), { sdf: true, pixelRatio: 2 });
-    const empty: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
-    map.addSource('lesson-arrows', { type: 'geojson', data: empty });
-    map.addSource('lesson-heads', { type: 'geojson', data: empty });
-    map.addSource('lesson-pulse', { type: 'geojson', data: empty });
-    const before = map.getLayer('countries-border') ? 'countries-border' : undefined;
-    map.addLayer(
-      {
-        id: 'lesson-highlight',
-        type: 'fill',
-        source: 'countries',
-        filter: ['in', ['get', 'countryId'], ['literal', []]],
-        paint: { 'fill-color': '#f59e0b', 'fill-opacity': 0.85, 'fill-opacity-transition': { duration: 0 } },
-      },
-      before,
-    );
-    map.addLayer({
-      id: 'lesson-arrows-glow',
-      type: 'line',
-      source: 'lesson-arrows',
-      layout: { 'line-cap': 'round', 'line-join': 'round' },
-      paint: { 'line-color': ['get', 'color'], 'line-width': 12, 'line-blur': 8, 'line-opacity': ['*', 0.5, ['get', 'o']] },
-    });
-    map.addLayer({
-      id: 'lesson-arrows-line',
-      type: 'line',
-      source: 'lesson-arrows',
-      layout: { 'line-cap': 'round', 'line-join': 'round' },
-      filter: ['!=', ['get', 'dashed'], true],
-      paint: { 'line-color': ['get', 'color'], 'line-width': 3.8, 'line-opacity': ['get', 'o'] },
-    });
-    map.addLayer({
-      id: 'lesson-arrows-dash',
-      type: 'line',
-      source: 'lesson-arrows',
-      layout: { 'line-cap': 'butt', 'line-join': 'round' },
-      filter: ['==', ['get', 'dashed'], true],
-      paint: { 'line-color': ['get', 'color'], 'line-width': 3, 'line-opacity': ['get', 'o'], 'line-dasharray': [2, 1.5] },
-    });
-    map.addLayer({
-      id: 'lesson-pulse',
-      type: 'circle',
-      source: 'lesson-pulse',
-      paint: {
-        'circle-color': '#fffbeb',
-        'circle-radius': ['+', 1.5, ['*', 2.8, ['get', 'o']]],
-        'circle-blur': 0.5,
-        'circle-opacity': ['get', 'o'],
-        'circle-pitch-alignment': 'map',
-      },
-    });
-    map.addLayer({
-      id: 'lesson-heads',
-      type: 'symbol',
-      source: 'lesson-heads',
-      layout: {
-        'icon-image': 'lesson-head',
-        'icon-size': 0.8,
-        'icon-rotate': ['get', 'rot'],
-        'icon-rotation-alignment': 'map',
-        'icon-allow-overlap': true,
-        'icon-ignore-placement': true,
-      },
-      paint: { 'icon-color': ['get', 'color'], 'icon-opacity': ['get', 'o'] },
-    });
-    for (const l of POINT_LAYERS) if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', 'none');
-    const st = STYLES[lesson.style ?? 'slate'];
-    const saved = {
-      fill: map.getPaintProperty('countries-fill', 'fill-color'),
-      ocean: map.getPaintProperty('ocean', 'background-color'),
-      border: map.getPaintProperty('countries-border', 'line-color'),
-      grid: map.getPaintProperty('graticule', 'line-color'),
-    };
-    map.setPaintProperty('countries-fill', 'fill-color', st.land);
-    map.setPaintProperty('ocean', 'background-color', st.ocean);
-    map.setPaintProperty('countries-border', 'line-color', st.border);
-    map.setPaintProperty('graticule', 'line-color', st.grid);
-    map.addLayer(
-      {
-        id: 'lesson-zones',
-        type: 'fill',
-        source: 'countries',
-        filter: ['in', ['get', 'countryId'], ['literal', []]],
-        paint: { 'fill-color': '#f59e0b', 'fill-opacity': 0.72 },
-      },
-      before,
-    );
-    const removeRelief = addRelief(map, { ...st, oldBorders: !lesson.era.year || lesson.era.year[1] < 1900 });
-    const borders = addBorders(map, st.shadow === STYLES.parchment.shadow ? '#6b4a1e' : '#cbd5e1');
+    const { borders, remove } = setupLessonMap(map, lesson.style ?? 'slate', !lesson.era.year || lesson.era.year[1] < 1900);
     bordersRef.current = borders;
-    const restoreQuality = adaptQuality(map);
     return () => {
-      restoreQuality();
       bordersRef.current = null;
-      borders.remove();
-      removeRelief();
-      map.setPaintProperty('countries-fill', 'fill-color', saved.fill ?? ['get', 'atlasColor']);
-      map.setPaintProperty('ocean', 'background-color', saved.ocean ?? '#0b4b83');
-      map.setPaintProperty('countries-border', 'line-color', saved.border ?? '#07223e');
-      map.setPaintProperty('graticule', 'line-color', saved.grid ?? 'rgba(186, 230, 253, 0.13)');
-      if (map.getLayer('lesson-zones')) map.removeLayer('lesson-zones');
+      remove();
       document.body.classList.remove('lesson-open', 'lesson-parchment');
       window.speechSynthesis?.cancel();
-      for (const l of ['lesson-heads', 'lesson-pulse', 'lesson-arrows-dash', 'lesson-arrows-line', 'lesson-arrows-glow', 'lesson-highlight'])
-        if (map.getLayer(l)) map.removeLayer(l);
-      for (const s of ['lesson-arrows', 'lesson-heads', 'lesson-pulse']) if (map.getSource(s)) map.removeSource(s);
-      for (const l of POINT_LAYERS) if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', 'visible');
     };
   }, [map, lesson.style, lesson.era]);
 
