@@ -36,9 +36,14 @@ def year(n):
     return f'{num2words(head)} ' + ('hundred' if not tail else f'oh {num2words(tail)}' if tail < 10 else num2words(tail))
 
 
+# Nombres que la voz lee mal, escritos como suenan. El subtítulo no cambia.
+SOUNDS = {'Lascaux': 'Lasko'}
+
+
 def spoken(text):
     """El texto como se lee en voz alta, en inglés."""
     text = re.sub(r'[“”"]', '', text).replace('’', "'")
+    for name, sound in SOUNDS.items(): text = text.replace(name, sound)
     text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text)
     text = re.sub(r'\b(\d+)(?=(?: to \d+)? (?:BC|AD)\b)', lambda m: year(int(m[1])), text)
     text = re.sub(r'\b(1\d{3}|20\d\d)(?!\.?\d)(?! \w+s\b)', lambda m: year(int(m[1])), text)
