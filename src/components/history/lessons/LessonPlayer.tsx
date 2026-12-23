@@ -141,8 +141,20 @@ const INSET_MS = 4600;
 const closeUp = (s: LessonScene) =>
   s.camera.zoom >= 8 && !s.arrows?.length && !s.zones?.length && !s.highlight?.length;
 
-function planOf(s: LessonScene, speed: number) {
-  const vs = visualsOf(s);
+/** Escenas sin metraje propio (la mayoría de la Enciclopedia) toman prestada una imagen de otra escena de la misma clase, para que nunca se quede un mapa vacío. */
+function spareFor(lesson: Lesson, idx: number): Visual[] {
+  if (visualsOf(lesson.scenes[idx]).length) return [];
+  const pool: Visual[] = [];
+  lesson.scenes
+    .map((sc, i) => ({ sc, d: Math.abs(i - idx) }))
+    .sort((a, b) => a.d - b.d)
+    .forEach(({ sc }) => visualsOf(sc).filter((v) => v.kind === 'image').forEach((v) => pool.push(v)));
+  return pool.length ? [pool[idx % Math.min(pool.length, 4)]] : [];
+}
+
+function planOf(s: LessonScene, speed: number, spare: Visual[] = []) {
+  const own = visualsOf(s);
+  const vs = own.length ? own : spare;
   const total = sceneMs(s, 'es', speed);
   const whole = closeUp(s);
   // Si la escena tiene metraje, el vídeo manda: más tiempo a pantalla completa antes del mapa.
@@ -602,7 +614,7 @@ export const LessonPlayer: React.FC<Props> = ({
     if (!reducedCam) map.once('moveend', drift);
     if (intro) return () => map.off('moveend', drift);
 
-    const lead = planOf(s, speed).fullEnd;
+    const lead = planOf(s, speed, spareFor(lesson, idx)).fullEnd;
     map.setFilter('lesson-highlight', ['in', ['get', 'countryId'], ['literal', s.highlight ?? []]]);
     const zoneIds = (s.zones ?? []).flatMap((z) => z.ids);
     map.setFilter('lesson-zones', ['in', ['get', 'countryId'], ['literal', zoneIds]]);
@@ -809,7 +821,7 @@ export const LessonPlayer: React.FC<Props> = ({
 
   // ---------- Documental ----------
   const [badUrl, setBadUrl] = useState<Record<string, boolean>>({});
-  const plan = useMemo(() => planOf(scene, speed), [scene, speed]);
+  const plan = useMemo(() => planOf(scene, speed, spareFor(lesson, idx)), [scene, speed, lesson, idx]);
   const photoMs = plan.fullEnd;
   const slotNow = plan.full.findIndex((f) => elapsed >= f.start && elapsed < f.end);
   const insetNow = plan.insets.find((f) => elapsed >= f.start && elapsed < f.end);
