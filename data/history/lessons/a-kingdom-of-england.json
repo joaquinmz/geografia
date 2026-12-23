@@ -1,0 +1,282 @@
+{
+ "id": "a-kingdom-of-england",
+ "title": {
+  "es": "Reino de Inglaterra",
+  "en": "Kingdom of England"
+ },
+ "era": {
+  "year": [
+   927,
+   1889
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Kingdom of England",
+  "es:Reino de Inglaterra"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Reino de Inglaterra",
+    "en": "Kingdom of England"
+   },
+   "year": 927,
+   "card": {
+    "es": "927",
+    "en": "927"
+   },
+   "camera": {
+    "center": [
+     -1.3167,
+     52.0667
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Reino de Inglaterra",
+     "label": {
+      "es": "Reino de Inglaterra",
+      "en": "Kingdom of England"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Reino de Inglaterra fue un Estado soberano ubicado al sur de la Gran Bretaña, cuyo territorio correspondía a las actuales naciones constitutivas de Inglaterra y Gales.",
+    "en": "The Kingdom of England was a sovereign state on the island of Great Britain from 12 July 927, when all of the Anglo-Saxon kingdoms were united under the rule of Æthelstan, until May 1707, when it relinquished its sovereignty along with Scotland to form the Kingdom of Great Britain, which would later become the United Kingdom."
+   },
+   "photo": "Flag_of_England.svg",
+   "videoQuery": [
+    "Kingdom of England"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reino de Inglaterra",
+    "en": "History"
+   },
+   "year": 927,
+   "card": {
+    "es": "927",
+    "en": "927"
+   },
+   "camera": {
+    "center": [
+     -1.3167,
+     52.0667
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tuvo existencia desde 927, cuando se unieron los reinos de la heptarquía anglosajona, hasta 1707, año de su unión con el Reino de Escocia para formar el Reino de Gran Bretaña. Entre 1649 y 1660 fue una república con el nombre de Mancomunidad de Inglaterra.",
+    "en": "The English lands were unified in the 10th century in a reconquest completed by 927. During the Heptarchy, the most powerful king among the Anglo-Saxon kingdoms might become acknowledged as Bretwalda, a high king over the other kings."
+   },
+   "videoQuery": [
+    "Kingdom of England History",
+    "Kingdom of England"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Tuvo existencia desde ____, cuando se unieron los reinos de la heptarquía anglosajona, hasta 1707, año de su unión con el Reino de Escocia para formar el Reino de Gran Bretaña. Entre 1649 y 1660 fue una república con el nombre de Mancomunidad de Inglaterra.»",
+     "en": "Which year is missing? “The English lands were unified in the 10th century in a reconquest completed by ____.”"
+    },
+    "options": [
+     {
+      "es": "927",
+      "en": "927"
+     },
+     {
+      "es": "924",
+      "en": "924"
+     },
+     {
+      "es": "899",
+      "en": "899"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Tuvo existencia desde 927, cuando se unieron los reinos de la heptarquía anglosajona, hasta 1707, año de su unión con el Reino de Escocia para formar el Reino de Gran Bretaña. Entre 1649 y 1660 fue una república con el nombre de Mancomunidad de Inglaterra.",
+     "en": "The English lands were unified in the 10th century in a reconquest completed by 927."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Orígenes del reino de Inglaterra",
+    "en": "Name"
+   },
+   "year": 927,
+   "camera": {
+    "center": [
+     -1.3167,
+     52.0667
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El continente europeo tiene al noroeste un conjunto de islas conocidas como islas británicas, siendo Gran Bretaña la más importante. Región relativamente marginal en la historia de la civilización occidental; las primeras fuentes históricas hasta la conquista romana apenas si la mencionan.",
+    "en": "The Anglo-Saxons referred to themselves as the Engle or the Angelcynn, originally names of the Angles. They called their land Engla land, meaning \"land of the English\", by Æthelweard Latinized Anglia, from an original Anglia vetus, the purported homeland of the Angles."
+   },
+   "videoQuery": [
+    "Kingdom of England Name",
+    "Kingdom of England"
+   ]
+  },
+  {
+   "title": {
+    "es": "Orígenes del reino de Inglaterra",
+    "en": "Name"
+   },
+   "year": 927,
+   "camera": {
+    "center": [
+     -1.3167,
+     52.0667
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los restos arqueológicos y las investigaciones paleontológicas son las únicas posibilidades de conocer los comienzos de su historia. Los primeros habitantes de Gran Bretaña arribaron a la isla unos 700 000 años antes del Presente, durante un periodo de glaciación en el cual estaba unida al continente, y pertenecían a la especie Homo erectus.",
+    "en": "The name Engla land became England by haplology during the Middle English period. The Latin name was Anglia or Anglorum terra, the Old French and Anglo-Norman one Engleterre. The standard title for monarchs from Æthelstan until John was Rex Anglorum."
+   },
+   "videoQuery": [
+    "Kingdom of England Name",
+    "Kingdom of England"
+   ]
+  },
+  {
+   "title": {
+    "es": "Inglaterra durante la Edad Media",
+    "en": "History"
+   },
+   "year": 927,
+   "camera": {
+    "center": [
+     -1.3167,
+     52.0667
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los anglosajones se autodenominaban Engle o Angelcynn, nombres procedentes de su patria original; la península de Anglia, en la actual frontera entre Alemania y Dinamarca. El topónimo parece aludir al angosto estuario del Schlei.",
+    "en": "The Kingdom of England emerged from the gradual unification of the early medieval Anglo-Saxon kingdoms known as the Heptarchy: East Anglia, Mercia, Northumbria, Kent, Essex, Sussex, and Wessex. The Viking invasions of the 9th century upset the balance of power between the English kingdoms, and native Anglo-Saxon life in general."
+   },
+   "videoQuery": [
+    "Kingdom of England History",
+    "Kingdom of England"
+   ]
+  },
+  {
+   "title": {
+    "es": "Inglaterra durante la Edad Media",
+    "en": "Government"
+   },
+   "year": 1889,
+   "card": {
+    "es": "1889",
+    "en": "1889"
+   },
+   "camera": {
+    "center": [
+     -1.3167,
+     52.0667
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El territorio británico en el cual se asentaron, llamado originalmente Logres por los britanos fue denominado en consecuencia Engla land, \"tierra de los anglos\" por el historiador Ethelward en el siglo X, latinizado como Anglia, mientras que la patria ancestral recibía el nombre de Vieja Anglia.",
+    "en": "The counties of England were established for administration by the Normans, in most cases based on earlier shires established by the Anglo-Saxons. They ceased to be used for administration only with the creation of the administrative counties in 1889."
+   },
+   "videoQuery": [
+    "Kingdom of England Government",
+    "Kingdom of England"
+   ]
+  },
+  {
+   "title": {
+    "es": "Inglaterra durante la Edad Moderna",
+    "en": "Government"
+   },
+   "year": 1889,
+   "camera": {
+    "center": [
+     -1.3167,
+     52.0667
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Gales conservó un sistema jurídico y administrativo propio, establecido por Eduardo I a finales del siglo XIII. El territorio estaba dividido entre los señores de las marcas —quienes debían lealtad feudal a la Corona— y el Principado de Gales.",
+    "en": "Unlike the partly self-governing boroughs that covered urban areas, the counties of medieval England existed primarily as a means of enforcing central government power, enabling monarchs to exercise control over local areas through their chosen representatives – originally sheriffs and later the lord-lieutenants – and their subordinate justices of the peace."
+   },
+   "videoQuery": [
+    "Kingdom of England Government",
+    "Kingdom of England"
+   ]
+  },
+  {
+   "title": {
+    "es": "Inglaterra durante la Edad Moderna",
+    "en": "Kingdom of England"
+   },
+   "year": 1889,
+   "camera": {
+    "center": [
+     -1.3167,
+     52.0667
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Bajo la monarquía Tudor, Enrique VIII sustituyó las leyes galesas por las inglesas. Gales fue incorporado a Inglaterra y, a partir de entonces, estuvo representado en el Parlamento.",
+    "en": "The Kingdom of England was among the most powerful states in Europe during the medieval and early modern periods. The political unification of England was a complex process that took place over many decades."
+   },
+   "videoQuery": [
+    "Kingdom of England",
+    "Kingdom of England"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Reino de Inglaterra fue un Estado soberano ubicado al sur de la Gran Bretaña, cuyo territorio correspondía a las actuales naciones constitutivas de Inglaterra y Gales.",
+   "El continente europeo tiene al noroeste un conjunto de islas conocidas como islas británicas, siendo Gran Bretaña la más importante.",
+   "El territorio británico en el cual se asentaron, llamado originalmente Logres por los britanos fue denominado en consecuencia Engla land, \"tierra de los anglos\" por el historiador Ethelward en el siglo X, latinizado como Anglia, mientras que la patria ancestral recibía el nombre de Vieja Anglia.",
+   "Bajo la monarquía Tudor, Enrique VIII sustituyó las leyes galesas por las inglesas."
+  ],
+  "en": [
+   "The Kingdom of England was a sovereign state on the island of Great Britain from 12 July 927, when all of the Anglo-Saxon kingdoms were united under the rule of Æthelstan, until May 1707, when it relinquished its sovereignty along with Scotland to form the Kingdom of Great Britain, which would later become the United Kingdom.",
+   "The Anglo-Saxons referred to themselves as the Engle or the Angelcynn, originally names of the Angles.",
+   "The counties of England were established for administration by the Normans, in most cases based on earlier shires established by the Anglo-Saxons.",
+   "The Kingdom of England was among the most powerful states in Europe during the medieval and early modern periods."
+  ]
+ }
+}

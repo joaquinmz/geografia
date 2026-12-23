@@ -1,0 +1,284 @@
+{
+ "id": "a-wars-of-the-roses",
+ "title": {
+  "es": "Guerra de las Dos Rosas",
+  "en": "Wars of the Roses"
+ },
+ "era": {
+  "year": [
+   1377,
+   1500
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Wars of the Roses",
+  "es:Guerra de las Dos Rosas"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra de las Dos Rosas",
+    "en": "Wars of the Roses"
+   },
+   "year": 1455,
+   "card": {
+    "es": "1455",
+    "en": "1455"
+   },
+   "camera": {
+    "center": [
+     -1.32,
+     52.07
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra de las Dos Rosas fue una guerra civil que enfrentó intermitentemente a los miembros y partidarios de la Casa de Lancaster contra los de la Casa de York entre 1455 y 1487.",
+    "en": "The Wars of the Roses, known at the time and in the following centuries as the Civil Wars, were a series of armed confrontations, machinations, battles and campaigns fought for control of the English throne from 1455 to 1487."
+   },
+   "photo": "Beheading_duke_somerset.jpg",
+   "videoQuery": [
+    "Wars of the Roses"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra de las Dos Rosas",
+    "en": "Nomenclature and symbolism"
+   },
+   "year": 1455,
+   "camera": {
+    "center": [
+     -1.32,
+     52.07
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Ambas familias pretendían el trono de Inglaterra, por origen común en la Casa de Plantagenet, como descendientes del rey Eduardo III. El nombre «guerra de las dos Rosas» o «guerra de las Rosas», en alusión a los emblemas de ambas casas, la rosa blanca de York y la roja de Lancaster, fue producto del Romanticismo.",
+    "en": "The name \"Wars of the Roses\" refers to the heraldic badges associated with the two rival branches of the royal House of Plantagenet fighting for control of the English throne; the White Rose of York and the Red Rose of Lancaster."
+   },
+   "videoQuery": [
+    "Wars of the Roses Nomenclature and symbolism",
+    "Wars of the Roses"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Causes"
+   },
+   "year": 1399,
+   "card": {
+    "es": "1399",
+    "en": "1399"
+   },
+   "camera": {
+    "center": [
+     -1.32,
+     52.07
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El antagonismo entre ambas casas comenzó con el derrocamiento y asesinato del rey Ricardo II de Inglaterra, en 1399, a manos de su primo Enrique Bolingbroke, duque de Lancaster. Enrique era el cuarto hijo de Juan de Gante, quien a su vez era el tercer hijo de Eduardo III de Inglaterra, por lo que sus expectativas de llegar al trono eran escasas.",
+    "en": "Throughout his reign, he created duchies for his sons; Cornwall in 1337 for Edward, and in 1362 Clarence for Lionel and Lancaster for John. In 1385, during the reign of Richard II, Edmund became Duke of York and Thomas became the Duke of Gloucester."
+   },
+   "videoQuery": [
+    "Wars of the Roses Causes",
+    "Wars of the Roses"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Initial phase of conflict (1377–1399)"
+   },
+   "year": 1377,
+   "card": {
+    "es": "1377",
+    "en": "1377"
+   },
+   "camera": {
+    "center": [
+     -1.32,
+     52.07
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "De acuerdo a la ley de sucesión inglesa y a los precedentes sentados por la tradición, la corona debía recaer en los descendientes masculinos de Leonel de Amberes, segundo hijo superviviente de Eduardo III.",
+    "en": "The question of succession following the death of Edward III in 1377 is said by historian Ian Mortimer to be the root cause of the Wars of the Roses."
+   },
+   "videoQuery": [
+    "Wars of the Roses Initial phase of conflict (1377–1399)",
+    "Wars of the Roses"
+   ]
+  },
+  {
+   "title": {
+    "es": "Fase inicial (1455-1461)",
+    "en": "York's revolt (1455–1461)"
+   },
+   "year": 1455,
+   "card": {
+    "es": "1455",
+    "en": "1455"
+   },
+   "camera": {
+    "center": [
+     -1.32,
+     52.07
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Pese a que los enfrentamientos armados habían estallado ya en el período anterior, entre los adherentes del rey Enrique VI y los seguidores de Ricardo de York, fue durante los años 1455 y 1485 cuando se desarrollaron las principales acciones armadas de la guerra de las Dos Rosas.",
+    "en": "Richard of York, 3rd Duke of York led a force of around 3,000–7,000 troops south toward London, where they were met by Henry's force of 2,000 at St Albans, north of London, on 22 May 1455."
+   },
+   "videoQuery": [
+    "Wars of the Roses York's revolt (1455–1461)",
+    "Wars of the Roses"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Pese a que los enfrentamientos armados habían estallado ya en el período anterior, entre los adherentes del rey Enrique VI y los seguidores de Ricardo de York, fue durante los años ____ y 1485 cuando se desarrollaron las principales acciones armadas de la guerra de las Dos Rosas.»",
+     "en": "Which year is missing? “Richard of York, 3rd Duke of York led a force of around 3,000–7,000 troops south toward London, where they were met by Henry's force of 2,000 at St Albans, north of London, on 22 May ____.”"
+    },
+    "options": [
+     {
+      "es": "1455",
+      "en": "1455"
+     },
+     {
+      "es": "1456",
+      "en": "1456"
+     },
+     {
+      "es": "1453",
+      "en": "1453"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Pese a que los enfrentamientos armados habían estallado ya en el período anterior, entre los adherentes del rey Enrique VI y los seguidores de Ricardo de York, fue durante los años 1455 y 1485 cuando se desarrollaron las principales acciones armadas de la guerra de las Dos Rosas.",
+     "en": "Richard of York, 3rd Duke of York led a force of around 3,000–7,000 troops south toward London, where they were met by Henry's force of 2,000 at St Albans, north of London, on 22 May 1455."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Reinicio de las hostilidades (1469-1487)",
+    "en": "Yorkist rule under Edward IV (1461–1483)"
+   },
+   "year": 1461,
+   "card": {
+    "es": "1461",
+    "en": "1461"
+   },
+   "camera": {
+    "center": [
+     -1.32,
+     52.07
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El período que comprenden los años 1461 y 1469 estuvo marcado por el rápido deterioro de la relación entre el rey Eduardo IV y su antiguo mentor, Ricardo Neville, conde de Warwick, apodado el hacedor de reyes.",
+    "en": "Edward was formally crowned King of England on 28 June 1461 in Westminster Abbey. Edward sought to win the affections of his vanquished foes; he pardoned many of the Lancastrians he attainted following his victory at Towton after they submitted to his rule, and permitted them to retain their property and titles."
+   },
+   "videoQuery": [
+    "Wars of the Roses Yorkist rule under Edward IV (1461–1483)",
+    "Wars of the Roses"
+   ]
+  },
+  {
+   "title": {
+    "es": "En la cultura popular",
+    "en": "York's revolt (1455–1461)"
+   },
+   "year": 1461,
+   "camera": {
+    "center": [
+     -1.32,
+     52.07
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La novela La flecha negra, de Robert Louis Stevenson, se desarrolla en el ámbito de la guerra de las Dos Rosas, más concretamente alrededor de la batalla de Wakefield.",
+    "en": "Though the ensuing struggle resulted in fewer than 160 casualties combined, it was a decisive Yorkist victory in which many of York and the Neville family's most influential foes were killed, including Edmund Beaufort, 2nd Duke of Somerset, Henry Percy, 2nd Earl of Northumberland, and Thomas Clifford, 8th Baron de Clifford."
+   },
+   "videoQuery": [
+    "Wars of the Roses York's revolt (1455–1461)",
+    "Wars of the Roses"
+   ]
+  },
+  {
+   "title": {
+    "es": "Figuras clave",
+    "en": "Wars of the Roses"
+   },
+   "year": 1471,
+   "card": {
+    "es": "1471",
+    "en": "1471"
+   },
+   "camera": {
+    "center": [
+     -1.32,
+     52.07
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Este árbol genealógico de las familias nobles de York, Lancaster, Plantagenet y Tudor permite ubicar los partícipes prominentes de este hecho histórico.",
+    "en": "The conflict was fought between supporters of the House of York and the House of Lancaster, two rival cadet branches of the royal House of Plantagenet. The conflict resulted in the end of Lancaster's male line in 1471, leaving the Tudor family to inherit, through the female line, the Lancaster claim to the throne."
+   },
+   "videoQuery": [
+    "Wars of the Roses",
+    "Wars of the Roses"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra de las Dos Rosas fue una guerra civil que enfrentó intermitentemente a los miembros y partidarios de la Casa de Lancaster contra los de la Casa de York entre 1455 y 1487.",
+   "El antagonismo entre ambas casas comenzó con el derrocamiento y asesinato del rey Ricardo II de Inglaterra, en 1399, a manos de su primo Enrique Bolingbroke, duque de Lancaster.",
+   "El período que comprenden los años 1461 y 1469 estuvo marcado por el rápido deterioro de la relación entre el rey Eduardo IV y su antiguo mentor, Ricardo Neville, conde de Warwick, apodado el hacedor de reyes.",
+   "Este árbol genealógico de las familias nobles de York, Lancaster, Plantagenet y Tudor permite ubicar los partícipes prominentes de este hecho histórico."
+  ],
+  "en": [
+   "The Wars of the Roses, known at the time and in the following centuries as the Civil Wars, were a series of armed confrontations, machinations, battles and campaigns fought for control of the English throne from 1455 to 1487.",
+   "Throughout his reign, he created duchies for his sons; Cornwall in 1337 for Edward, and in 1362 Clarence for Lionel and Lancaster for John.",
+   "Edward was formally crowned King of England on 28 June 1461 in Westminster Abbey.",
+   "The conflict was fought between supporters of the House of York and the House of Lancaster, two rival cadet branches of the royal House of Plantagenet."
+  ]
+ }
+}

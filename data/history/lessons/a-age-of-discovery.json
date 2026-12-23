@@ -1,0 +1,247 @@
+{
+ "id": "a-age-of-discovery",
+ "title": {
+  "es": "Era de los Descubrimientos",
+  "en": "Age of Discovery"
+ },
+ "era": {
+  "year": [
+   1418,
+   1620
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Age of Discovery",
+  "es:Era de los Descubrimientos"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Era de los Descubrimientos",
+    "en": "Age of Discovery"
+   },
+   "year": 1418,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Era de los Descubrimientos fue un período histórico que comenzó a principios del siglo XV, extendiéndose hasta comienzos del siglo XVII, realizándose durante esta época una extensa exploración de ultramar y, convertido un factor determinante en la cultura de Europa, con los españoles y los portugueses al frente, a los que más tarde se…",
+    "en": "The Age of Discovery, also known as the Age of Exploration, was part of the early modern period and overlapped with the Age of Sail. It was a period from approximately the 15th to the 17th century, during which seafarers from European countries explored, colonized, and conquered regions across the globe."
+   },
+   "photo": "Vasco_Da_Gama.jpg",
+   "videoQuery": [
+    "Age of Discovery"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Concept"
+   },
+   "year": 1418,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La exploración del Planeta por culturas del mar Mediterráneo tiene antecedentes desde los primeros momentos que se tiene constancia escrita. Quizás los navegantes tartésicos pudieron llegar hasta Angola, pues el marino griego Eudoxio de Cízico parece que halló un mascarón tartésico en la actual Eritrea.",
+    "en": "The concept of discovery has been scrutinized, critically highlighting the history of the core term of this periodization. The term \"age of discovery\" is in historical literature and still commonly used."
+   },
+   "videoQuery": [
+    "Age of Discovery Concept",
+    "Age of Discovery"
+   ]
+  },
+  {
+   "title": {
+    "es": "Los recursos de Asia",
+    "en": "Concept"
+   },
+   "year": 1418,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las vías comerciales traían las codiciadas especias. Estas semillas y tallos aportaban gran variedad de ventajas.",
+    "en": "J. H. Parry, calling the period the Age of Reconnaissance, argues that not only was the era one of European explorations, but it also produced the expansion of geographical knowledge and empirical science: \"It saw also the first major victories of empirical inquiry over authority, the beginnings of that close association of science, technology, and…"
+   },
+   "videoQuery": [
+    "Age of Discovery Concept",
+    "Age of Discovery"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sociedad de la época",
+    "en": "Overview"
+   },
+   "year": 1418,
+   "card": {
+    "es": "1418",
+    "en": "1418"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La sociedad del XV había desarrollado gran cantidad de cambios desde hacía un siglo y medio aproximadamente.",
+    "en": "The Portuguese began systematically exploring the Atlantic coast of Africa in 1418, under the sponsorship of Prince Henry the Navigator. In 1488, Bartolomeu Dias reached the Indian Ocean by this route."
+   },
+   "videoQuery": [
+    "Age of Discovery Overview",
+    "Age of Discovery"
+   ]
+  },
+  {
+   "title": {
+    "es": "Las exploraciones portuguesas",
+    "en": "Background"
+   },
+   "year": 1418,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El mítico Oriente solo pudo volver al pensamiento de los europeos una vez que se inventaron en la península ibérica la carraca y posteriormente la carabela. Con dichas naves es posible viajes más largos y con más carga, por tanto se abre la posibilidad a prescindir de las navegaciones de cabotaje.",
+    "en": "After the fall of the Western Roman Empire largely severed the connection between Europe and lands further east, Christian Europe was largely a backwater compared to the Muslim world, which conquered and incorporated large territories in the Middle East and North Africa."
+   },
+   "videoQuery": [
+    "Age of Discovery Background",
+    "Age of Discovery"
+   ]
+  },
+  {
+   "title": {
+    "es": "Los recursos de América",
+    "en": "Overview"
+   },
+   "year": 1492,
+   "card": {
+    "es": "1492",
+    "en": "1492"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Como se ha dicho más arriba, después de que Colón llegara a América, las diversas culturas africanas, europeas, y asiáticas, comenzaron a utilizar y consumir una gran cantidad de productos desarrollados por las culturas americanas.",
+    "en": "In 1492, the Catholic Monarchs of Spain funded Christopher Columbus's plan to sail west to reach the Indies, by crossing the Atlantic. Columbus encountered a continent uncharted by Europeans. Later, it was called America after Amerigo Vespucci, a trader working for Portugal."
+   },
+   "videoQuery": [
+    "Age of Discovery Overview",
+    "Age of Discovery"
+   ]
+  },
+  {
+   "title": {
+    "es": "Las exploraciones españolas",
+    "en": "Indian Ocean (1497–1513)"
+   },
+   "year": 1485,
+   "card": {
+    "es": "1485",
+    "en": "1485"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Reino de Castilla compitió con Portugal, pero empezando sus exploraciones del Atlántico con retraso respecto a los lusos: hasta finales del siglo XV los exploradores castellanos no entrarían en competencia directa con sus vecinos peninsulares aunque su presencia comercial y pirática era activa en las aguas atlánticas.",
+    "en": "Protected from direct Spanish competition by the Treaty of Tordesillas, Portuguese eastward exploration and colonization continued apace. Twice, in 1485 and 1488, Portugal officially rejected Genoese Christopher Columbus's idea of reaching India by sailing westwards."
+   },
+   "videoQuery": [
+    "Age of Discovery Indian Ocean (1497–1513)",
+    "Age of Discovery"
+   ]
+  },
+  {
+   "title": {
+    "es": "Competencia de las naciones noreuropeas",
+    "en": "Indian Ocean (1497–1513)"
+   },
+   "year": 1485,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los países no ibéricos no reconocieron el Tratado de Tordesillas. Los Países Bajos, contaban con una tradición marinera, Francia, e Inglaterra y –pese a las prevenciones ibéricas– las nuevas técnicas y los nuevos mapas acabaron llegando al norte.",
+    "en": "King John II of Portugal's experts rejected it, for they held the opinion that Columbus's estimation of a travel distance of 2,400 miles was low, and in part because Bartolomeu Dias departed in 1487 trying the rounding of the southern tip of Africa."
+   },
+   "videoQuery": [
+    "Age of Discovery Indian Ocean (1497–1513)",
+    "Age of Discovery"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Era de los Descubrimientos fue un período histórico que comenzó a principios del siglo XV, extendiéndose hasta comienzos del siglo XVII, realizándose durante esta época una extensa exploración de ultramar y, convertido un factor determinante en la cultura de Europa, con los españoles y los portugueses al frente, a los que más tarde se…",
+   "Las vías comerciales traían las codiciadas especias.",
+   "Como se ha dicho más arriba, después de que Colón llegara a América, las diversas culturas africanas, europeas, y asiáticas, comenzaron a utilizar y consumir una gran cantidad de productos desarrollados por las culturas americanas.",
+   "Los países no ibéricos no reconocieron el Tratado de Tordesillas."
+  ],
+  "en": [
+   "The Age of Discovery, also known as the Age of Exploration, was part of the early modern period and overlapped with the Age of Sail.",
+   "J. H. Parry, calling the period the Age of Reconnaissance, argues that not only was the era one of European explorations, but it also produced the expansion of geographical knowledge and empirical science: \"It saw also the first major victories of empirical inquiry over authority, the beginnings of that close association of science, technology, and…",
+   "In 1492, the Catholic Monarchs of Spain funded Christopher Columbus's plan to sail west to reach the Indies, by crossing the Atlantic.",
+   "King John II of Portugal's experts rejected it, for they held the opinion that Columbus's estimation of a travel distance of 2,400 miles was low, and in part because Bartolomeu Dias departed in 1487 trying the rounding of the southern tip of Africa."
+  ]
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "id": "a-house-of-medici",
+ "title": {
+  "es": "Médici",
+  "en": "House of Medici"
+ },
+ "era": {
+  "year": [
+   1230,
+   1845
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:House of Medici",
+  "es:Médici"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Médici",
+    "en": "House of Medici"
+   },
+   "year": 1230,
+   "camera": {
+    "center": [
+     11.25,
+     43.78
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los Médici fueron una poderosa familia de la ciudad italiana de Florencia, influyente en la política y en el gobierno de la Toscana desde el Renacimiento hasta el siglo XVIII.",
+    "en": "The House of Medici was an Italian banking family and political dynasty that first consolidated power in the Republic of Florence under Cosimo de' Medici and his grandson Lorenzo \"the Magnificent\" during the first half of the 15th century."
+   },
+   "photo": "Augmented_Arms_of_Medici.svg",
+   "videoQuery": [
+    "House of Medici"
+   ]
+  },
+  {
+   "title": {
+    "es": "Médici",
+    "en": "House of Medici"
+   },
+   "year": 1230,
+   "camera": {
+    "center": [
+     11.25,
+     43.78
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Entre sus miembros destacaron cuatro papas, dos reinas de Francia y numerosos dirigentes florentinos, miembros de las casas reales de Francia e Inglaterra. Sobresalieron por ser mecenas, patrocinando a artistas y científicos de su época.",
+    "en": "The family originated in the Mugello region of Tuscany, and prospered gradually in trade until it was able to fund the Medici Bank. This bank was the largest in Europe in the 15th century and facilitated the Medicis' rise to political power in Florence, although they officially remained citizens rather than monarchs until the 16th century."
+   },
+   "videoQuery": [
+    "House of Medici",
+    "House of Medici"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1230,
+   "card": {
+    "es": "1230",
+    "en": "1230"
+   },
+   "camera": {
+    "center": [
+     11.25,
+     43.78
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La familia Medici provenía de la zona agrícola de la región de Mugello, al norte de Florencia, y se les menciona por primera vez en un documento de 1230. El origen del nombre es incierto.",
+    "en": "The Medici family came from the agricultural Mugello region north of Florence, and they are first mentioned in a document of 1230. The origin of the name is uncertain. Medici is the plural of medico, meaning \"medical doctor\"."
+   },
+   "videoQuery": [
+    "House of Medici History",
+    "House of Medici"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Legacy"
+   },
+   "year": 1397,
+   "card": {
+    "es": "1397",
+    "en": "1397"
+   },
+   "camera": {
+    "center": [
+     11.25,
+     43.78
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "«Medici» es el plural de «medico», que significa «médico». La dinastía comenzó con la fundación del Banco Medici en Florencia en 1397. Durante la mayor parte del siglo XIII, el principal centro bancario de Italia fue Siena.",
+    "en": "As a preeminent and influential family, the Medici's attracted both considerable controversy and praise from their contemporaries and modern sources. Ferdinand Schevill described there being \"an uncommonly wide range\" of opinion about the Medicis, with more critical sources from native contemporaries giving way to a more favorable view of the family by nationalists in other countries in later centuries."
+   },
+   "videoQuery": [
+    "House of Medici Legacy",
+    "House of Medici"
+   ]
+  },
+  {
+   "title": {
+    "es": "Significado del escudo de los Médici",
+    "en": "Legacy"
+   },
+   "year": 1397,
+   "camera": {
+    "center": [
+     11.25,
+     43.78
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El primer uso conocido del escudo de armas de los Médici se remonta al siglo XIII, pero no fue hasta el siglo XV cuando comenzó a ser ampliamente utilizado por la familia, convirtiéndose en un símbolo de su poder y riqueza. En términos heráldicos, se define como un \"escudo de oro, con seis roeles de gules\".",
+    "en": "Machiavelli's The Prince was mixed with its opinions of the Medici, and ultimately came to be dedicated to Lorenzo di Piero de' Medici. Common criticisms of the family have described it as corrupt and with questionable virtues."
+   },
+   "videoQuery": [
+    "House of Medici Legacy",
+    "House of Medici"
+   ]
+  },
+  {
+   "title": {
+    "es": "Significado del escudo de los Médici",
+    "en": "Coats of arms"
+   },
+   "year": 1845,
+   "card": {
+    "es": "1845",
+    "en": "1845"
+   },
+   "camera": {
+    "center": [
+     11.25,
+     43.78
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Su significado no está claro, y se han dado distintas explicaciones a las seis esferas que figuran en él: El escritor francés Alejandro Dumas en su obra de 1845 Los Médicis, menciona un origen mítico de las bolas: a finales del siglo VIII, un antepasado de la familia de nombre Averardo, caballero de Carlomagno, derrotó al gigante longobardo Mugello.",
+    "en": "The origin of the Medici coat of arms is not recorded. One unproven story traces their ancestry to a knight of Charlemagne's, Averardo, who defeated a giant, Mugello. In reward, Charlemagne is said to have rewarded Averardo with the shield mauled by the giant, with the dents in the shape of balls, and the giant's lands in Mugello."
+   },
+   "videoQuery": [
+    "House of Medici Coats of arms",
+    "House of Medici"
+   ]
+  },
+  {
+   "title": {
+    "es": "Legado artístico",
+    "en": "Main genealogical table"
+   },
+   "year": 1845,
+   "camera": {
+    "center": [
+     11.25,
+     43.78
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Uno de los mayores logros de los Médici fue el patrocinio del arte de la época renacentista, dado que fueron los responsables de encargar una gran proporción de las principales obras de arte florentinas creadas durante su período de gobierno.",
+    "en": "The table below shows the origins of the Medici: This extract shows the branch that gave rise to the celebrated branch of the Medici descending from Giovanni \"di Bicci\", who founded the Medici fortunes:"
+   },
+   "videoQuery": [
+    "House of Medici Main genealogical table",
+    "House of Medici"
+   ]
+  },
+  {
+   "title": {
+    "es": "Miembros notables",
+    "en": "Coats of arms"
+   },
+   "year": 1382,
+   "card": {
+    "es": "1382",
+    "en": "1382"
+   },
+   "camera": {
+    "center": [
+     11.25,
+     43.78
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Salvestro Médici, lideró el asalto para sofocar la revuelta de los Ciompi —rebelión de los trabajadores de la industria textil contra los principales talleres—, convirtiéndose en dictador de Florencia, hasta su expulsión en 1382.",
+    "en": "The simplest, though also unproven, theory suggests that the balls represented coins copied from the coat of arms of the Guild of Moneychangers to which the Medici belonged. That shield was red strewn with Byzantine coins."
+   },
+   "videoQuery": [
+    "House of Medici Coats of arms",
+    "House of Medici"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Los Médici fueron una poderosa familia de la ciudad italiana de Florencia, influyente en la política y en el gobierno de la Toscana desde el Renacimiento hasta el siglo XVIII.",
+   "La familia Medici provenía de la zona agrícola de la región de Mugello, al norte de Florencia, y se les menciona por primera vez en un documento de 1230.",
+   "Su significado no está claro, y se han dado distintas explicaciones a las seis esferas que figuran en él: El escritor francés Alejandro Dumas en su obra de 1845 Los Médicis, menciona un origen mítico de las bolas: a finales del siglo VIII, un antepasado de la familia de nombre Averardo, caballero de Carlomagno, derrotó al gigante longobardo Mugello.",
+   "Salvestro Médici, lideró el asalto para sofocar la revuelta de los Ciompi —rebelión de los trabajadores de la industria textil contra los principales talleres—, convirtiéndose en dictador de Florencia, hasta su expulsión en 1382."
+  ],
+  "en": [
+   "The House of Medici was an Italian banking family and political dynasty that first consolidated power in the Republic of Florence under Cosimo de' Medici and his grandson Lorenzo \"the Magnificent\" during the first half of the 15th century.",
+   "The Medici family came from the agricultural Mugello region north of Florence, and they are first mentioned in a document of 1230.",
+   "The origin of the Medici coat of arms is not recorded.",
+   "The simplest, though also unproven, theory suggests that the balls represented coins copied from the coat of arms of the Guild of Moneychangers to which the Medici belonged."
+  ]
+ }
+}

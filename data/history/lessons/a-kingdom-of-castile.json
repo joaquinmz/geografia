@@ -1,0 +1,250 @@
+{
+ "id": "a-kingdom-of-castile",
+ "title": {
+  "es": "Reino de Castilla",
+  "en": "Kingdom of Castile"
+ },
+ "era": {
+  "year": [
+   800,
+   1715
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Kingdom of Castile",
+  "es:Reino de Castilla"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Reino de Castilla",
+    "en": "Kingdom of Castile"
+   },
+   "year": 1065,
+   "camera": {
+    "center": [
+     -3.71,
+     40.42
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "724"
+   ],
+   "text": {
+    "es": "El reino de Castilla fue uno de los reinos medievales de la península ibérica. Castilla surgió como entidad política autónoma en el siglo IX bajo la forma de condado vasallo de León, alcanzando la categoría de «reino» en el siglo XI. Su nombre se debió a la gran cantidad de castillos que había en la zona.",
+    "en": "The Kingdom of Castile was a polity in the Iberian Peninsula during the Middle Ages."
+   },
+   "photo": "Coat_of_Arms_of_Castile_with_the_Royal_Crest.svg",
+   "videoQuery": [
+    "Kingdom of Castile"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reino de Castilla",
+    "en": "Kingdom of Castile"
+   },
+   "year": 1065,
+   "card": {
+    "es": "1065",
+    "en": "1065"
+   },
+   "camera": {
+    "center": [
+     -3.71,
+     40.42
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el siglo X, sus condes aumentaron su autonomía, pero no fue hasta 1065 cuando se separó del reino de León y se convirtió en un reino por derecho propio.",
+    "en": "It traces its origins to the 9th-century County of Castile, as an eastern frontier lordship of the Kingdom of León. During the 10th century, the Castilian counts increased their autonomy, but it was not until 1065 that it was separated from the Kingdom of León and became a kingdom in its own right."
+   },
+   "videoQuery": [
+    "Kingdom of Castile",
+    "Kingdom of Castile"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 800,
+   "card": {
+    "es": "800",
+    "en": "800"
+   },
+   "camera": {
+    "center": [
+     -3.71,
+     40.42
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La primera mención de «Castilla» aparece en un documento del año 800: «Hemos levantado una iglesia en honor a San Martín, en Área Patriniano, en el territorio de Castilla». En la Crónica de Alfonso III se dice: «Las Vardulias ahora son llamadas Castilla».",
+    "en": "According to the chronicles of Alfonso III of Asturias, the first reference to the name \"Castile\" can be found in a document written during AD 800."
+   },
+   "videoQuery": [
+    "Kingdom of Castile History",
+    "Kingdom of Castile"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 800,
+   "camera": {
+    "center": [
+     -3.71,
+     40.42
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El condado de Castilla se repuebla mayoritariamente por habitantes de origen cántabro, astur, vasco con un dialecto romance propio, el castellano, y con unas leyes diferenciadas.",
+    "en": "In the Al-Andalus chronicles from the Cordoban Caliphate, the oldest sources refer to it as Al-Qila, or \"the castled\" high plains past the territory of Alava, further south than it and the first encountered in their expeditions from Zaragoza."
+   },
+   "videoQuery": [
+    "Kingdom of Castile History",
+    "Kingdom of Castile"
+   ]
+  },
+  {
+   "title": {
+    "es": "Gobierno: monarcas, concejos y Cortes",
+    "en": "Government: municipal councils and parliaments"
+   },
+   "year": 800,
+   "camera": {
+    "center": [
+     -3.71,
+     40.42
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Como todo reino medieval, el poder supremo «por la gracia de Dios» recaía en el rey. Pero comienzan a surgir comunidades rurales y urbanas, que toman decisiones sobre sus problemas cotidianos.",
+    "en": "As with all medieval kingdoms, supreme power was understood to reside in the monarch \"by the grace of God\", as the legal formula explained. Nevertheless, rural and urban communities began to form assemblies to issue regulations to deal with everyday problems."
+   },
+   "videoQuery": [
+    "Kingdom of Castile Government: municipal councils and parliaments",
+    "Kingdom of Castile"
+   ]
+  },
+  {
+   "title": {
+    "es": "Gobierno: monarcas, concejos y Cortes",
+    "en": "Government: municipal councils and parliaments"
+   },
+   "year": 800,
+   "camera": {
+    "center": [
+     -3.71,
+     40.42
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Estos cuerpos evolucionarán en concejos, en los cuales algunos vecinos representará al conjunto. Asimismo conseguirán un mayor poder, como la elección de magistrados y oficiales, alcaldes, pregoneros, escribanos, y otros funcionarios propios.",
+    "en": "Over time, these assemblies evolved into municipal councils, known as variously as ayuntamientos or cabildos, in which some of the inhabitants, the property-owning heads of households, represented the rest. By the 14th century these councils had gained more powers, such as the right to elect municipal magistrates and officers and representatives to the parliaments."
+   },
+   "videoQuery": [
+    "Kingdom of Castile Government: municipal councils and parliaments",
+    "Kingdom of Castile"
+   ]
+  },
+  {
+   "title": {
+    "es": "Símbolos del reino de Castilla",
+    "en": "Arms of the Kingdom of Castile"
+   },
+   "year": 1175,
+   "card": {
+    "es": "1175",
+    "en": "1175"
+   },
+   "camera": {
+    "center": [
+     -3.71,
+     40.42
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Hacia 1175, durante el reinado de Alfonso VIII, se comenzaron a emplear las armas parlantes de Castilla —esto es, un castillo— como un símbolo heráldico en los sellos.",
+    "en": "During the reign of Alfonso VIII, the king began to use the canting arms of Castile as its emblem, in its blazons and banners, which were gules, a three towered castle or masoned sable and ajouré azure."
+   },
+   "videoQuery": [
+    "Kingdom of Castile Arms of the Kingdom of Castile",
+    "Kingdom of Castile"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sociedad",
+    "en": "Arms of the Kingdom of Castile"
+   },
+   "year": 1175,
+   "camera": {
+    "center": [
+     -3.71,
+     40.42
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El desarrollo de las ciudades. En la ruta del Camino de Santiago surgen burgos desde La Rioja al Reino de Galicia a partir del siglo XI. El Camino de Santiago es de vital importancia para el desarrollo de Burgos.",
+    "en": "During the reign of Alfonso VIII, the king began to use the canting arms of Castile as its emblem, in its blazons and banners, which were gules, a three towered castle or masoned sable and ajouré azure."
+   },
+   "videoQuery": [
+    "Kingdom of Castile Arms of the Kingdom of Castile",
+    "Kingdom of Castile"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El reino de Castilla fue uno de los reinos medievales de la península ibérica.",
+   "La primera mención de «Castilla» aparece en un documento del año 800: «Hemos levantado una iglesia en honor a San Martín, en Área Patriniano, en el territorio de Castilla».",
+   "Estos cuerpos evolucionarán en concejos, en los cuales algunos vecinos representará al conjunto.",
+   "El desarrollo de las ciudades."
+  ],
+  "en": [
+   "The Kingdom of Castile was a polity in the Iberian Peninsula during the Middle Ages.",
+   "According to the chronicles of Alfonso III of Asturias, the first reference to the name \"Castile\" can be found in a document written during AD 800.",
+   "Over time, these assemblies evolved into municipal councils, known as variously as ayuntamientos or cabildos, in which some of the inhabitants, the property-owning heads of households, represented the rest.",
+   "During the reign of Alfonso VIII, the king began to use the canting arms of Castile as its emblem, in its blazons and banners, which were gules, a three towered castle or masoned sable and ajouré azure."
+  ]
+ }
+}

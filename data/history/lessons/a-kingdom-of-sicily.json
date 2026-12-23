@@ -1,0 +1,294 @@
+{
+ "id": "a-kingdom-of-sicily",
+ "title": {
+  "es": "Reino de Sicilia",
+  "en": "Kingdom of Sicily"
+ },
+ "era": {
+  "year": [
+   1071,
+   1816
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Kingdom of Sicily",
+  "es:Reino de Sicilia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Reino de Sicilia",
+    "en": "Kingdom of Sicily"
+   },
+   "year": 1130,
+   "card": {
+    "es": "1130",
+    "en": "1130"
+   },
+   "camera": {
+    "center": [
+     16.0789,
+     38.5919
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Kingdom of Sicily",
+     "label": {
+      "es": "Reino de Sicilia",
+      "en": "Kingdom of Sicily"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Reino de Sicilia fue un Estado del sur de la península itálica y la isla de Sicilia, que se desarrolló desde su fundación por Roger II de Sicilia en 1130 hasta 1816.",
+    "en": "The Kingdom of Sicily was a state that existed in Sicily and the southern Italian Peninsula as well as, for a time, in North Africa, from its founding by Roger II of Sicily in 1130 until 1816."
+   },
+   "photo": "Bandiera_del_Regno_di_Sicilia_4.svg",
+   "videoQuery": [
+    "Kingdom of Sicily"
+   ]
+  },
+  {
+   "title": {
+    "es": "Conquista y reino normando, 1071-1198",
+    "en": "Kingdom of Sicily"
+   },
+   "year": 1071,
+   "card": {
+    "es": "1071",
+    "en": "1071"
+   },
+   "camera": {
+    "center": [
+     16.0789,
+     38.5919
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Sicilia fue conquistada hacia el 1071 por el Gran Conde Roger, estableciéndose como condado. El conde Roger formaba parte de unos mercenarios normandos que habían sido pagados por bizantinos, quienes deseaban expulsar a los sarracenos de la península itálica. Con él se iniciará la dinastía Hauteville en Sicilia.",
+    "en": "It was a successor state of the County of Sicily, which had been founded in 1071 during the Norman Conquest of the Southern Peninsula. The island was divided into three regions: Val di Mazara, Val Demone and Val di Noto."
+   },
+   "videoQuery": [
+    "Kingdom of Sicily",
+    "Kingdom of Sicily"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Sicilia fue conquistada hacia el ____ por el Gran Conde Roger, estableciéndose como condado.»",
+     "en": "Which year is missing? “It was a successor state of the County of Sicily, which had been founded in ____ during the Norman Conquest of the Southern Peninsula.”"
+    },
+    "options": [
+     {
+      "es": "1071",
+      "en": "1071"
+     },
+     {
+      "es": "1068",
+      "en": "1068"
+     },
+     {
+      "es": "1091",
+      "en": "1091"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Sicilia fue conquistada hacia el 1071 por el Gran Conde Roger, estableciéndose como condado.",
+     "en": "It was a successor state of the County of Sicily, which had been founded in 1071 during the Norman Conquest of the Southern Peninsula."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Dinastía Hohenstaufen, 1194-1266",
+    "en": "History"
+   },
+   "year": 1194,
+   "card": {
+    "es": "1194",
+    "en": "1194"
+   },
+   "camera": {
+    "center": [
+     16.0789,
+     38.5919
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Enrique VI se proclama rey de Sicilia el 25 de diciembre de 1194, en Palermo, junto con su esposa Constanza I de Sicilia. Su reinado será sin embargo corto, ya que muere en 1197.",
+    "en": "After taking Apulia and Calabria, Roger occupied Messina with an army of 700 knights. In 1068, Roger I of Sicily and his men defeated the Muslims at Misilmeri but the most crucial battle was the Siege of Palermo, which led to Sicily being completely under Norman control by 1091."
+   },
+   "videoQuery": [
+    "Kingdom of Sicily History",
+    "Kingdom of Sicily"
+   ]
+  },
+  {
+   "title": {
+    "es": "Dinastía angevina, 1266-1282",
+    "en": "Society"
+   },
+   "year": 1262,
+   "card": {
+    "es": "1262",
+    "en": "1262"
+   },
+   "camera": {
+    "center": [
+     16.0789,
+     38.5919
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al subir al trono Manfredo I de Sicilia, el papa, Clemente IV, lo excomulga por ser hijo ilegítimo de su padre, volviéndose el reino de Sicilia propiedad del Papado. En 1262, Constanza II de Sicilia, hija del anterior, se casa con Pedro el Grande, rey de Aragón y conde de Barcelona.",
+    "en": "These revolts resulted in the destruction of many agrarian areas and the rise of middle class nationalism, which eventually led to urban dwellers becoming allies of the Aragonese. This situation was continued during the short rule of the Angevins until their overthrowing during the Sicilian Vespers."
+   },
+   "videoQuery": [
+    "Kingdom of Sicily Society",
+    "Kingdom of Sicily"
+   ]
+  },
+  {
+   "title": {
+    "es": "Corona de Aragón, 1282-1468",
+    "en": "Demographics"
+   },
+   "year": 1282,
+   "card": {
+    "es": "1282",
+    "en": "1282"
+   },
+   "camera": {
+    "center": [
+     16.0789,
+     38.5919
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Con el matrimonio de la heredera legal de Manfredo I Hohenstaufen, Constanza II de Sicilia, con Pedro III el Grande, el reino de Sicilia se convierte en uno de los principales intereses del rey aragonés, debido a que alegaba los derechos de su esposa al trono en el reino isleño. Cuando Pedro III se disponía…",
+    "en": "During the Hohenstaufen era, the Kingdom had 3 towns with a population of over 20,000 each. After the loss of the northern provinces in 1282 during the Sicilian Vespers and several natural disasters like the 1669 Etna eruption, the population of the Kingdom of Sicily was reduced."
+   },
+   "videoQuery": [
+    "Kingdom of Sicily Demographics",
+    "Kingdom of Sicily"
+   ]
+  },
+  {
+   "title": {
+    "es": "Dominio español (Casa de Austria), 1516-1714",
+    "en": "Economy"
+   },
+   "year": 1282,
+   "camera": {
+    "center": [
+     16.0789,
+     38.5919
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los antiguos reinos gobernados por soberanos aragoneses en Italia quedarán bajo dominio de la recién nacida Monarquía Hispánica y serán gobernados mediante virreyes. Los reinos de Nápoles y Sicilia mantendrán su sistema administrativo y de gobierno, separados uno del otro.",
+    "en": "The main sources of wealth for the Kingdom of Sicily in that time were its maritime cities, most important of which were the ancient port cities of Naples and its nearby counterpart Amalfi, from which local products were exported."
+   },
+   "videoQuery": [
+    "Kingdom of Sicily Economy",
+    "Kingdom of Sicily"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reino borbónico de Sicilia (1720-1815)",
+    "en": "Coinage"
+   },
+   "year": 1720,
+   "card": {
+    "es": "1720",
+    "en": "1720"
+   },
+   "camera": {
+    "center": [
+     16.0789,
+     38.5919
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al terminar la guerra de sucesión española Sicilia fue cedida a Ducado de Saboya mediante los tratados de Utrecht. Pero ya en 1720 Sicilia pasó en manos de los Habsburgo de Austria.",
+    "en": "The Norman kings in the 12th century used the tari, which had been used in Sicily from 913 as the basic coin. One tari weighed about one gram and was 16+1⁄3 carats of gold."
+   },
+   "videoQuery": [
+    "Kingdom of Sicily Coinage",
+    "Kingdom of Sicily"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reino de las Dos Sicilias (1816-1861)",
+    "en": "Religion"
+   },
+   "year": 1720,
+   "camera": {
+    "center": [
+     16.0789,
+     38.5919
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El advenimiento del Primer Imperio francés de Napoleón Bonaparte, significó que Nápoles fue tomada tras la batalla de Campo Tenese y se instauraron reyes de Nápoles bonapartistas.",
+    "en": "During the Norman reign, several different religious communities coexisted in the Kingdom of Sicily. These included Latin Catholics, Greek Catholics, Muslims and Jews. Although local religious practices were not interrupted, the fact that Latin Catholics were in power tended to favor Latin Catholicism."
+   },
+   "videoQuery": [
+    "Kingdom of Sicily Religion",
+    "Kingdom of Sicily"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Reino de Sicilia fue un Estado del sur de la península itálica y la isla de Sicilia, que se desarrolló desde su fundación por Roger II de Sicilia en 1130 hasta 1816.",
+   "Enrique VI se proclama rey de Sicilia el 25 de diciembre de 1194, en Palermo, junto con su esposa Constanza I de Sicilia.",
+   "Los antiguos reinos gobernados por soberanos aragoneses en Italia quedarán bajo dominio de la recién nacida Monarquía Hispánica y serán gobernados mediante virreyes.",
+   "El advenimiento del Primer Imperio francés de Napoleón Bonaparte, significó que Nápoles fue tomada tras la batalla de Campo Tenese y se instauraron reyes de Nápoles bonapartistas."
+  ],
+  "en": [
+   "The Kingdom of Sicily was a state that existed in Sicily and the southern Italian Peninsula as well as, for a time, in North Africa, from its founding by Roger II of Sicily in 1130 until 1816.",
+   "After taking Apulia and Calabria, Roger occupied Messina with an army of 700 knights.",
+   "The main sources of wealth for the Kingdom of Sicily in that time were its maritime cities, most important of which were the ancient port cities of Naples and its nearby counterpart Amalfi, from which local products were exported.",
+   "During the Norman reign, several different religious communities coexisted in the Kingdom of Sicily."
+  ]
+ }
+}
