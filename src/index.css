@@ -333,3 +333,6 @@ body.lesson-open .app-top-switch { display: none; }
 .doc-stat-num { animation: doc-stat-num 1.8s ease-out 0.25s both; }
 @keyframes doc-stat-num { 0% { transform: scale(0.8); } 55% { transform: scale(1.12); } 100% { transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .doc-word, .doc-tword, .doc-leak, .doc-sweep, .doc-stat-num, .doc-kb-c, .doc-kb-d { animation: none; } }
+
+/* Al pausar la clase, todo el movimiento se congela (Ken Burns, palabras, barrido, grano). */
+.doc-paused *, .doc-paused { animation-play-state: paused !important; }

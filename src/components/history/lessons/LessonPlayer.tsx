@@ -591,6 +591,7 @@ export const LessonPlayer: React.FC<Props> = ({
     });
     const reducedCam = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const drift = () =>
+      !pausedRef.current &&
       map.easeTo({
         zoom: s.camera.zoom + 0.22,
         bearing: (s.camera.bearing ?? 0) + (idx % 2 ? -3 : 3),
@@ -879,6 +880,17 @@ export const LessonPlayer: React.FC<Props> = ({
 
   // Controles ocultos que aparecen al tocar
   const [ui, setUi] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const pausedRef = useRef(false);
+  pausedRef.current = !playing;
+  // La cámara también se congela al pausar (vuelve a moverse en la siguiente escena).
+  useEffect(() => {
+    if (!playing) map.stop();
+  }, [playing, map]);
+  // Pausa real: los vídeos del plano se detienen y el CSS congela las animaciones (ver .doc-paused).
+  useEffect(() => {
+    rootRef.current?.querySelectorAll('video').forEach((v) => (playing ? void v.play().catch(() => {}) : v.pause()));
+  }, [playing, idx]);
   useEffect(() => {
     if (!ui || !playing) return;
     const t = setTimeout(() => setUi(false), 3800);
@@ -898,13 +910,44 @@ export const LessonPlayer: React.FC<Props> = ({
   const earnedStars = finishSummary?.earnedStars ?? (asked === 0 || okCount === asked ? 3 : okCount * 2 >= asked ? 2 : 1);
 
   return (
-    <div className="pointer-events-none absolute inset-0 z-40 overflow-hidden">
+    <div ref={rootRef} className={`pointer-events-none absolute inset-0 z-40 overflow-hidden ${playing ? '' : 'doc-paused'}`}>
       <div className="lesson-vignette pointer-events-none absolute inset-0" />
       {!calm && <div className="film-grain pointer-events-none absolute inset-0 z-[45]" />}
 
       {/* Capa táctil para mostrar/ocultar controles */}
       {!intro && !ended && !askOpen && (
-        <div className="pointer-events-auto absolute inset-0 z-10" onClick={() => setUi((u) => !u)} />
+        <div
+          className="pointer-events-auto absolute inset-0 z-10 touch-pan-y select-none"
+          onPointerDown={(e) => {
+            // Mantener pulsado = pausa (como en las historias); deslizar = capítulo anterior/siguiente.
+            const x0 = e.clientX;
+            const y0 = e.clientY;
+            let held = false;
+            const wasPlaying = playing;
+            const timer = window.setTimeout(() => {
+              held = true;
+              if (wasPlaying) setPlaying(false);
+            }, 380);
+            const up = (ev: PointerEvent) => {
+              window.clearTimeout(timer);
+              window.removeEventListener('pointerup', up);
+              window.removeEventListener('pointercancel', up);
+              const dx = ev.clientX - x0;
+              const dy = ev.clientY - y0;
+              if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+                if (held && wasPlaying) setPlaying(true);
+                if (dx < 0 && idx + 1 < total) go(1);
+                else if (dx > 0 && idx > 0) go(-1);
+              } else if (held) {
+                if (wasPlaying) setPlaying(true);
+              } else {
+                setUi((u) => !u);
+              }
+            };
+            window.addEventListener('pointerup', up);
+            window.addEventListener('pointercancel', up);
+          }}
+        />
       )}
 
       {/* Planos a pantalla completa */}
