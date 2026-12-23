@@ -1,3 +1,4 @@
+import { chunkOf, shrink, simplifyRing } from '../borders.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { dateEs, dateLabel } from '../lib/dates.mjs';
@@ -131,4 +132,19 @@ test('clases: cifras con separador de miles y alias de nombres', () => {
   assert.deepEqual(checkLessonText('Llegaron hace 46 000 años.', src).missingNumbers, ['46000']);
   assert.deepEqual(checkLessonText('Luego vino Narnia.', src).missingNames, ['Narnia']);
   assert.deepEqual(checkLessonText('Después llegaron a la isla Hawái.', src, { Hawái: 'Hawaii' }).missingNames, []);
+});
+
+test('fronteras: simplifica sin romper los anillos y tira las islas minúsculas', () => {
+  const dense = [];
+  for (let i = 0; i < 40; i++) dense.push([i / 10, 0]);
+  dense.push([4, 0], [4, 4], [0, 4], [0, 0]);
+  assert.deepEqual(simplifyRing(dense, 0.05), [[0, 0], [4, 0], [4, 4], [0, 4], [0, 0]]);
+  const islet = [[10, 10], [10.05, 10], [10.05, 10.05], [10, 10.05], [10, 10]];
+  assert.equal(shrink({ type: 'MultiPolygon', coordinates: [[dense], [islet]] }).length, 1);
+  // Un estado formado solo por una isla diminuta no desaparece.
+  assert.equal(shrink({ type: 'Polygon', coordinates: [islet] }).length, 1);
+});
+
+test('fronteras: cada año cae en su archivo', () => {
+  assert.deepEqual([-1, 0, 476, 1499, 1500, 1519, 1815].map(chunkOf), [-100, 0, 400, 1400, 1500, 1500, 1800]);
 });
