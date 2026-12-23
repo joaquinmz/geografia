@@ -28,6 +28,8 @@ import { pickAnswerReaction, profileOf } from './mascotVoice';
 import type { HistoryProgress } from './progress';
 import { addBorders, BORDERS_CREDITS, labelBorders, stageFor, type Stage } from './borders';
 import { addRelief, RELIEF_CREDITS } from './relief';
+import { matchPlace } from './places';
+import { PlaceCard, type MoreCard } from './PlaceCard';
 import { sfx } from './sfx';
 
 const POINT_LAYERS = [1, 2, 3, 4].map((r) => `history-points-r${r}`);
@@ -269,6 +271,19 @@ const COURSE_MASCOT: Record<string, MascotSpecies> = {
 const reducedMotion = () =>
   typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+/** Marcador o nombre de estado bajo el dedo (la capa táctil los tapa), con margen para acertar en el móvil. */
+function pickOnMap(x: number, y: number): HTMLButtonElement | null {
+  if (document.querySelector('.doc-photo:not(.doc-photo-out)')) return null;
+  let best: HTMLButtonElement | null = null;
+  let min = 14;
+  document.querySelectorAll<HTMLButtonElement>('.lesson-marker-more, .lesson-polity').forEach((el) => {
+    const b = el.getBoundingClientRect();
+    const d = Math.hypot(Math.max(b.left - x, 0, x - b.right), Math.max(b.top - y, 0, y - b.bottom));
+    if (d < min) [best, min] = [el, d];
+  });
+  return best;
+}
+
 function onNearSide(map: maplibregl.Map, [lon, lat]: [number, number]) {
   const c = map.getCenter();
   const r = Math.PI / 180;
@@ -293,6 +308,8 @@ export const LessonPlayer: React.FC<Props> = ({
   const [idx, setIdx] = useState(0);
   const [ended, setEnded] = useState(false);
   const [playing, setPlaying] = useState(true);
+  const pausedRef = useRef(false);
+  pausedRef.current = !playing;
   const [speed, setSpeed] = useState<(typeof SPEEDS)[number]>(1);
   const [sound, setSound] = useState(() => localStorage.getItem('historia-voz') !== 'no');
   const [elapsed, setElapsed] = useState(0);
@@ -305,6 +322,8 @@ export const LessonPlayer: React.FC<Props> = ({
   const [picked, setPicked] = useState<number | null>(null);
   const [askDismissed, setAskDismissed] = useState(false);
   const [zoomPhoto, setZoomPhoto] = useState(false);
+  /** Ficha abierta al tocar el mapa; `resume`: la clase sonaba y debe seguir al cerrarla. */
+  const [more, setMore] = useState<{ card: MoreCard; resume: boolean } | null>(null);
   const [answers, setAnswers] = useState<Record<number, boolean>>({});
   const [streak, setStreak] = useState(0);
   const [finishSummary, setFinishSummary] = useState<{
@@ -438,9 +457,23 @@ export const LessonPlayer: React.FC<Props> = ({
     }
   }, [idx, total, finishLesson]);
 
+  const openMore = useCallback((card: MoreCard) => {
+    play('pop');
+    setMore({ card, resume: !pausedRef.current });
+    setPlaying(false);
+  }, [play]);
+  const closeMore = useCallback(() => {
+    if (more?.resume) setPlaying(true);
+    setMore(null);
+  }, [more]);
+
   // Atajos de teclado
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (more) {
+        if (e.key === 'Escape') closeMore();
+        return;
+      }
       if (e.key === 'Escape') {
         if (zoomPhoto) {
           setZoomPhoto(false);
@@ -482,7 +515,7 @@ export const LessonPlayer: React.FC<Props> = ({
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [intro, ended, askOpen, scene.ask, picked, zoomPhoto, idx, total, onClose, go, handleAnswer, continueAfterAsk, finishLesson]);
+  }, [intro, ended, askOpen, scene.ask, picked, zoomPhoto, idx, total, onClose, go, handleAnswer, continueAfterAsk, finishLesson, more, closeMore]);
 
   // ---------- Capas del mapa ----------
   const bordersRef = useRef<ReturnType<typeof addBorders> | null>(null);
@@ -493,6 +526,7 @@ export const LessonPlayer: React.FC<Props> = ({
     const empty: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
     map.addSource('lesson-arrows', { type: 'geojson', data: empty });
     map.addSource('lesson-heads', { type: 'geojson', data: empty });
+    map.addSource('lesson-pulse', { type: 'geojson', data: empty });
     const before = map.getLayer('countries-border') ? 'countries-border' : undefined;
     map.addLayer(
       {
@@ -500,7 +534,7 @@ export const LessonPlayer: React.FC<Props> = ({
         type: 'fill',
         source: 'countries',
         filter: ['in', ['get', 'countryId'], ['literal', []]],
-        paint: { 'fill-color': '#f59e0b', 'fill-opacity': 0.85, 'fill-opacity-transition': { duration: 900 } },
+        paint: { 'fill-color': '#f59e0b', 'fill-opacity': 0.85, 'fill-opacity-transition': { duration: 0 } },
       },
       before,
     );
@@ -526,6 +560,18 @@ export const LessonPlayer: React.FC<Props> = ({
       layout: { 'line-cap': 'butt', 'line-join': 'round' },
       filter: ['==', ['get', 'dashed'], true],
       paint: { 'line-color': ['get', 'color'], 'line-width': 3, 'line-opacity': ['get', 'o'], 'line-dasharray': [2, 1.5] },
+    });
+    map.addLayer({
+      id: 'lesson-pulse',
+      type: 'circle',
+      source: 'lesson-pulse',
+      paint: {
+        'circle-color': '#fffbeb',
+        'circle-radius': ['+', 1.5, ['*', 2.8, ['get', 'o']]],
+        'circle-blur': 0.5,
+        'circle-opacity': ['get', 'o'],
+        'circle-pitch-alignment': 'map',
+      },
     });
     map.addLayer({
       id: 'lesson-heads',
@@ -577,9 +623,9 @@ export const LessonPlayer: React.FC<Props> = ({
       if (map.getLayer('lesson-zones')) map.removeLayer('lesson-zones');
       document.body.classList.remove('lesson-open', 'lesson-parchment');
       window.speechSynthesis?.cancel();
-      for (const l of ['lesson-heads', 'lesson-arrows-dash', 'lesson-arrows-line', 'lesson-arrows-glow', 'lesson-highlight'])
+      for (const l of ['lesson-heads', 'lesson-pulse', 'lesson-arrows-dash', 'lesson-arrows-line', 'lesson-arrows-glow', 'lesson-highlight'])
         if (map.getLayer(l)) map.removeLayer(l);
-      for (const s of ['lesson-arrows', 'lesson-heads']) if (map.getSource(s)) map.removeSource(s);
+      for (const s of ['lesson-arrows', 'lesson-heads', 'lesson-pulse']) if (map.getSource(s)) map.removeSource(s);
       for (const l of POINT_LAYERS) if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', 'visible');
     };
   }, [map, lesson.style, lesson.era]);
@@ -605,10 +651,8 @@ export const LessonPlayer: React.FC<Props> = ({
 
   const langRef = useRef(lang);
   langRef.current = lang;
-  const pausedRef = useRef(false);
   /** Ms en que la foto a pantalla completa deja paso al mapa. */
   const photoEndRef = useRef(0);
-  pausedRef.current = !playing;
   /** Lleva la cámara al encuadre de la escena actual (lo usa la pausa al reanudar). */
   const cameraRef = useRef<(() => void) | null>(null);
 
@@ -711,7 +755,9 @@ export const LessonPlayer: React.FC<Props> = ({
       if (s.markers?.length) play('pop');
       (s.markers ?? []).forEach((m, i) => {
         const el = document.createElement('div');
-        const inner = document.createElement('div');
+        const inner = document.createElement('button');
+        inner.type = 'button';
+        inner.disabled = true;
         inner.className = `lesson-marker${m.kind ? ` lesson-marker-${m.kind}` : ''}`;
         inner.style.setProperty('--d', `${i * 220}ms`);
         inner.innerHTML = `<span class="lesson-marker-dot">${
@@ -719,16 +765,22 @@ export const LessonPlayer: React.FC<Props> = ({
         }</span><span class="lesson-marker-label"></span>`;
         (inner.lastChild as HTMLElement).textContent = tr(m.label);
         el.append(inner);
+        void matchPlace(m.label.es, m.at, s.year).then((match) => {
+          if (!alive || !match) return;
+          inner.disabled = false;
+          inner.classList.add('lesson-marker-more');
+          inner.addEventListener('click', () => openMore({ kind: 'place', label: tr(m.label, langRef.current), match }));
+        });
         markers.push(new maplibregl.Marker({ element: el, anchor: 'left', offset: [-7, 0] }).setLngLat(m.at).addTo(map));
       });
     };
     let marked = false;
+    let alive = true;
 
     // Fronteras de la época: se cambian bajo la foto y, al salir el mapa, el territorio crece hasta el año de la escena.
     let stage: Stage | null | undefined;
     let step = -1;
     let names: maplibregl.Marker[] | null = null;
-    let alive = true;
     void stageFor(lesson, idx).then((x) => {
       if (!alive) return;
       stage = x;
@@ -751,10 +803,66 @@ export const LessonPlayer: React.FC<Props> = ({
       }
       if (!stage) return false;
       if (!names && k === 1 && clock >= photoEndRef.current + 700) {
-        names = labelBorders(map, stage, (s.markers ?? []).map((m) => m.at), s.stat ? 290 : 130, langRef.current);
+        names = labelBorders(map, stage, (s.markers ?? []).map((m) => m.at), s.stat ? 290 : 130, langRef.current, (name, km2) =>
+          openMore({ kind: 'polity', name, km2, year: s.year! }),
+        );
       }
       return !names;
     };
+
+    // Un destello recorre cada ruta ya dibujada, para que se vea hacia dónde iba.
+    const pulse = map.getSource('lesson-pulse') as maplibregl.GeoJSONSource;
+    let pulsed = -1;
+    const drawPulse = () => {
+      if (reduced || !cur.length || clock - pulsed < 32) return;
+      pulsed = clock;
+      const dots: GeoJSON.Feature[] = [];
+      cur.forEach((c) => {
+        const since = clock - arrowsAt() - c.delay - c.ms / speed - 500;
+        if (since < 0) return;
+        const k = (since % 3400) / 2300;
+        for (let j = 0; j < 7; j++) {
+          const f = k - j * 0.014;
+          if (f <= 0 || f >= 1) continue;
+          const o = (1 - j / 7) * Math.min(1, f * 8, (1 - f) * 8);
+          dots.push(head(partial(c.line, c.acc, f).tip, 0, c.color, o));
+        }
+      });
+      pulse.setData({ type: 'FeatureCollection', features: dots });
+    };
+
+    // Los países en color entran por grupos (Aliados, luego Eje…); si ya estaban en la escena anterior, no se repite.
+    const prevScene = lesson.scenes[idx - 1];
+    const sameZones = JSON.stringify(prevScene?.zones?.map((z) => z.ids)) === JSON.stringify(s.zones?.map((z) => z.ids));
+    const sameHighlight = String(prevScene?.highlight) === String(s.highlight);
+    const zones = reduced || sameZones ? [] : s.zones ?? [];
+    const glow = reduced || sameHighlight ? [] : s.highlight ?? [];
+    let shown = -1;
+    const drawZones = () => {
+      const t = clock - photoEndRef.current - 200;
+      const end = Math.max(zones.length * 450 + 700, 900);
+      if (shown >= end || (!zones.length && !glow.length)) return false;
+      const now = Math.max(0, Math.min(end, t));
+      if (now !== shown) {
+        const ease = (ms: number, d: number) => easeInOut(Math.max(0, Math.min(1, ms / d)));
+        if (zones.length) {
+          const m: unknown[] = ['match', ['get', 'countryId']];
+          const seen = new Set<string>();
+          zones.forEach((z, i) => {
+            const ids = z.ids.filter((id) => !seen.has(id));
+            ids.forEach((id) => seen.add(id));
+            if (ids.length) m.push(ids, 0.72 * ease(now - i * 450, 700));
+          });
+          m.push(0);
+          if (seen.size) map.setPaintProperty('lesson-zones', 'fill-opacity', m as maplibregl.ExpressionSpecification);
+        }
+        if (glow.length) map.setPaintProperty('lesson-highlight', 'fill-opacity', 0.85 * ease(now, 900));
+        shown = now;
+      }
+      return now < end;
+    };
+    if (!zones.length) map.setPaintProperty('lesson-zones', 'fill-opacity', 0.72);
+    if (!glow.length) map.setPaintProperty('lesson-highlight', 'fill-opacity', 0.85);
 
     const frame = (t: number) => {
       if (!pausedRef.current) clock += t - last;
@@ -765,6 +873,9 @@ export const LessonPlayer: React.FC<Props> = ({
       }
       let running = !marked;
       if (drawBorders()) running = true;
+      if (drawZones()) running = true;
+      drawPulse();
+      if (cur.length && !reduced) running = true;
       const lines = [...oldLines];
       const tips = [...oldHeads];
       cur.forEach((c, i) => {
@@ -779,10 +890,12 @@ export const LessonPlayer: React.FC<Props> = ({
           rider.getElement().style.opacity = onNearSide(map, p.tip) ? '1' : '0';
         } else tips.push(head(p.tip, p.bearing, c.color, 1));
       });
-      if (cur.length || !drawn) {
+      // Una vez dibujadas del todo, las flechas no se vuelven a mandar al mapa.
+      const done = cur.every((c) => reduced || clock - arrowsAt() - c.delay >= c.ms / speed);
+      if (!drawn) {
         arrows.setData({ type: 'FeatureCollection', features: lines });
         heads.setData({ type: 'FeatureCollection', features: tips });
-        drawn = true;
+        drawn = done;
       }
       if (running) {
         cancelAnimationFrame(raf);
@@ -794,6 +907,7 @@ export const LessonPlayer: React.FC<Props> = ({
 
     return () => {
       alive = false;
+      pulse.setData({ type: 'FeatureCollection', features: [] });
       names?.forEach((m) => m.remove());
       cancelAnimationFrame(raf);
       cameraRef.current = null;
@@ -801,7 +915,7 @@ export const LessonPlayer: React.FC<Props> = ({
       riders.forEach((r) => r?.remove());
       map.off('moveend', drift);
     };
-  }, [idx, ended, lesson, curves, map, intro, speed, play]);
+  }, [idx, ended, lesson, curves, map, intro, speed, play, openMore]);
 
   useEffect(() => {
     document.querySelectorAll<HTMLElement>('.lesson-marker').forEach((el, i) => {
@@ -1001,6 +1115,7 @@ export const LessonPlayer: React.FC<Props> = ({
 
   // Controles ocultos que aparecen al tocar
   const [ui, setUi] = useState(false);
+  const tapRef = useRef(false);
   const rootRef = useRef<HTMLDivElement>(null);
   // La cámara también se congela al pausar y, al seguir, retoma el viaje hacia su encuadre.
   useEffect(() => {
@@ -1045,7 +1160,16 @@ export const LessonPlayer: React.FC<Props> = ({
         <div
           className="pointer-events-auto absolute inset-0 z-10 touch-none select-none"
           onContextMenu={(e) => e.preventDefault()}
+          onClick={(e) => {
+            // Se espera al click (y no a soltar el dedo) para que ese mismo click no caiga en la ficha recién abierta.
+            if (!tapRef.current) return;
+            tapRef.current = false;
+            const hit = pickOnMap(e.clientX, e.clientY);
+            if (hit) hit.click();
+            else setUi((u) => !u);
+          }}
           onPointerDown={(e) => {
+            tapRef.current = false;
             // Mantener pulsado = pausa (como en las historias); deslizar = capítulo anterior/siguiente.
             const x0 = e.clientX;
             const y0 = e.clientY;
@@ -1072,7 +1196,7 @@ export const LessonPlayer: React.FC<Props> = ({
               } else if (held) {
                 if (wasPlaying) setPlaying(true);
               } else {
-                setUi((u) => !u);
+                tapRef.current = true;
               }
             };
             window.addEventListener('pointerup', up);
@@ -1080,6 +1204,8 @@ export const LessonPlayer: React.FC<Props> = ({
           }}
         />
       )}
+
+      {more && <PlaceCard card={more.card} lang={lang} onClose={closeMore} />}
 
       {/* Planos a pantalla completa */}
       {!ended && !intro && plan.full.length > 0 && (

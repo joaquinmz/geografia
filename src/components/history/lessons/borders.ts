@@ -196,7 +196,7 @@ const CELL = 24;
  * que queda más lejos del borde. `top`: dónde acaba lo que hay escrito arriba.
  * Los vecinos solo se rotulan si el nombre cabe y no pisa nada.
  */
-export function labelBorders(map: maplibregl.Map, stage: Stage, taken: LngLat[], top: number, lang: Lang): maplibregl.Marker[] {
+export function labelBorders(map: maplibregl.Map, stage: Stage, taken: LngLat[], top: number, lang: Lang, onPick: (name: string, km2: number) => void): maplibregl.Marker[] {
   if (map.getZoom() > 6.2) return [];
   const { clientWidth: w, clientHeight: h } = map.getContainer();
   const heroes = stage.steps[stage.steps.length - 1];
@@ -254,7 +254,10 @@ export function labelBorders(map: maplibregl.Map, stage: Stage, taken: LngLat[],
     if (!hero) few--;
     boxes.push([best.x - width / 2, best.y - 18, best.x + width / 2, best.y + 18]);
     const el = document.createElement('div');
-    const inner = document.createElement('span');
+    // El toque lo reparte el reproductor (hay una capa encima); con teclado funciona solo.
+    const inner = document.createElement('button');
+    inner.type = 'button';
+    inner.addEventListener('click', () => onPick(name, r.k));
     inner.className = `lesson-polity${hero ? ' lesson-polity-hero' : ''}`;
     inner.style.maxWidth = `${Math.ceil(width + 24)}px`;
     inner.textContent = name;
