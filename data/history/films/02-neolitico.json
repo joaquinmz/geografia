@@ -1,0 +1,1215 @@
+{
+ "id": "02-neolitico",
+ "voice": "supertonic-3 M2",
+ "heroes": {},
+ "images": {
+  "trigo": {
+   "file": "Usdaeinkorn1_Triticum_monococcum.jpg",
+   "author": "USDA",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ears of einkorn, one of the first wheats",
+    "es": "Espigas de escanda, uno de los primeros trigos"
+   }
+  },
+  "segadores": {
+   "file": "Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg",
+   "author": "Pieter Bruegel the Elder",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Harvesters, by Pieter Bruegel the Elder (1565)",
+    "es": "Los segadores, de Pieter Brueghel el Viejo (1565)"
+   }
+  },
+  "hoz": {
+   "file": "Composite_Sickles_for_Cereal_Harvesting_at_23,000-Years-Old_Ohalo_II,_Israel.jpg",
+   "author": "Iris Groman-Yaroslavski, Ehud Weiss, Dani Nadel",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Flint blades from Ohalo II, Sea of Galilee",
+    "es": "Hojas de sílex de Ohalo II, mar de Galilea"
+   }
+  },
+  "gobekli": {
+   "file": "Göbeklitepe_Şanlıurfa.jpg",
+   "author": "Beytullah eles",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Göbekli Tepe, Turkey",
+    "es": "Göbekli Tepe, Turquía"
+   }
+  },
+  "pilar": {
+   "file": "Göbekli_Tepe_Pillar.JPG",
+   "author": "Zhengan",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "T-shaped pillar, Göbekli Tepe",
+    "es": "Pilar en forma de T, Göbekli Tepe"
+   }
+  },
+  "relieves": {
+   "file": "Reliefs_of_animals,_Göbekli_Tepe_Layer_III,_circa_9000_BCE.jpg",
+   "author": "Klaus-Peter Simon",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Animal reliefs, Göbekli Tepe",
+    "es": "Relieves de animales, Göbekli Tepe"
+   }
+  },
+  "buitre": {
+   "file": "Vulture_Stone,_Gobekli_Tepe,_Sanliurfa,_South-east_Anatolia,_Turkey_(cropped).jpg",
+   "author": "Sue Fleckney",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The Vulture Stone, Göbekli Tepe",
+    "es": "La Piedra del Buitre, Göbekli Tepe"
+   }
+  },
+  "urfa": {
+   "file": "Urfa_man.jpg",
+   "author": "Cobija",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Urfa Man, Neolithic statue (Şanlıurfa, Turkey)",
+    "es": "El hombre de Urfa, estatua neolítica (Şanlıurfa, Turquía)"
+   }
+  },
+  "menna": {
+   "file": "Maler_der_Grabkammer_des_Sennudem_001.jpg",
+   "author": "Painter of the burial chamber of Sennedjem",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ploughing scene, tomb of Sennedjem, Egypt",
+    "es": "Escena de arado, tumba de Sennedjem, Egipto"
+   }
+  },
+  "jerico": {
+   "file": "Tell_es-sultan.jpg",
+   "author": "Fullo88",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jericho from the air: the ancient mound",
+    "es": "Jericó desde el aire: el montículo antiguo"
+   }
+  },
+  "torre": {
+   "file": "Jerycho8.jpg",
+   "author": "A. Sobkowski",
+   "license": "Public domain",
+   "caption": {
+    "en": "Excavations at ancient Jericho",
+    "es": "Excavaciones en la antigua Jericó"
+   }
+  },
+  "morteros": {
+   "file": "Stone_Mortars_from_Eynan,_Natufian_period.jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "Stone mortars from Eynan (Israel Museum, Jerusalem)",
+    "es": "Morteros de piedra de Eynan (Museo de Israel, Jerusalén)"
+   }
+  },
+  "catal": {
+   "file": "MUFT_-_Catal_Höyük_Modell.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Model of Çatalhöyük (Museum for Prehistory, Weimar)",
+    "es": "Maqueta de Çatalhöyük (Museo de Prehistoria, Weimar)"
+   }
+  },
+  "mural": {
+   "file": "Mural_from_Çatalhöyük_excavated_by_James_Mellaart_showing_neolithic_hunters_attacking_an_aurochs_(Bos_primigenius)..jpg",
+   "author": "Omar Hoftun",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Hunting mural from Çatalhöyük",
+    "es": "Mural de caza de Çatalhöyük"
+   }
+  },
+  "mujer": {
+   "file": "Seated_Woman_of_Çatalhöyük_on_black_background.jpg",
+   "author": "Nevit Dilmen",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Seated Woman of Çatalhöyük (Ankara)",
+    "es": "Mujer sentada de Çatalhöyük (Ankara)"
+   }
+  },
+  "cuenco": {
+   "file": "Banpo_bowl.jpg",
+   "author": "Rosemania",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Bowl of the Yangshao culture, China",
+    "es": "Cuenco de la cultura Yangshao, China"
+   }
+  },
+  "maiz": {
+   "file": "Museo_Nacional_de_Antropología_-_MAÍZ.jpg",
+   "author": "Juan Carlos Fonseca Mata",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Maize carved in stone (National Museum of Anthropology, Mexico)",
+    "es": "Maíz tallado en piedra (Museo Nacional de Antropología, México)"
+   }
+  },
+  "casa": {
+   "file": "NBAM_Neolithikum_-_Modell_Haus_1.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Model of a Neolithic long house, Bavaria",
+    "es": "Maqueta de una casa larga neolítica, Baviera"
+   }
+  },
+  "aztecas": {
+   "file": "Aztecs_storing_maize.jpg",
+   "author": "Florentine Codex",
+   "license": "Public domain",
+   "caption": {
+    "en": "Aztecs storing maize, 16th century",
+    "es": "Aztecas guardando maíz, siglo XVI"
+   }
+  }
+ },
+ "videos": {
+  "ciudad": {
+   "file": "Catalhöyük,_erste_Großsiedlung_der_Menschheit_(CC_by_4.0).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/Catalh%C3%B6y%C3%BCk%2C_erste_Gro%C3%9Fsiedlung_der_Menschheit_%28CC_by_4.0%29.webm/Catalh%C3%B6y%C3%BCk%2C_erste_Gro%C3%9Fsiedlung_der_Menschheit_%28CC_by_4.0%29.webm.480p.vp9.webm",
+   "author": "ZDF / Terra X / Film Produktion Stein, Golem Studio, Fraunhofer IGD",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Çatalhöyük, digital reconstruction",
+    "es": "Çatalhöyük, reconstrucción digital"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This is a grass.",
+     "es": "Esto es una hierba."
+    },
+    {
+     "en": "It cannot walk. It cannot think.",
+     "es": "No camina. No piensa."
+    },
+    {
+     "en": "And it is about to change the life of every human being on Earth.",
+     "es": "Y está a punto de cambiar la vida de todos los seres humanos."
+    }
+   ],
+   "image": "trigo",
+   "from": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.4,
+    1
+   ],
+   "music": "10_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "For its sake, people will clear forests, carry water, and work from dawn to dusk.",
+     "es": "Por ella, la gente talará bosques, acarreará agua y trabajará de sol a sol."
+    }
+   ],
+   "image": "segadores",
+   "from": [
+    0.2,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.65,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "We like to say that we tamed wheat.",
+     "es": "Nos gusta decir que domesticamos el trigo."
+    },
+    {
+     "en": "But what if wheat tamed us?",
+     "es": "¿Y si fue el trigo quien nos domesticó a nosotros?"
+    }
+   ],
+   "image": "segadores",
+   "from": [
+    0.7,
+    0.8,
+    0.45
+   ],
+   "to": [
+    0.6,
+    0.85,
+    0.3
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Neolithic Revolution",
+    "es": "La revolución neolítica"
+   },
+   "subtitle": {
+    "en": "Who tamed whom?",
+    "es": "¿Quién domesticó a quién?"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Twenty-three thousand years ago, by the Sea of Galilee,",
+     "es": "Hace veintitrés mil años, junto al mar de Galilea,"
+    },
+    {
+     "en": "somebody was already cutting wild cereals with these flint blades.",
+     "es": "alguien ya segaba cereales silvestres con estas hojas de sílex."
+    }
+   ],
+   "image": "hoz",
+   "from": [
+    0.4,
+    0.3,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "chapter": {
+    "en": "The wild garden",
+    "es": "El jardín salvaje"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But nobody was a farmer yet.",
+     "es": "Pero nadie era todavía agricultor."
+    },
+    {
+     "en": "People hunted, fished, and gathered whatever the land gave them.",
+     "es": "La gente cazaba, pescaba y recogía lo que daba la tierra."
+    }
+   ],
+   "image": "morteros",
+   "from": [
+    0.2,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then, some 11,700 years ago, the last ice age came to an end.",
+     "es": "Entonces, hace unos 11 700 años, terminó la última edad de hielo."
+    },
+    {
+     "en": "And in this arc of land, the Fertile Crescent, everything was within reach:",
+     "es": "Y en este arco de tierra, el Creciente Fértil, todo estaba a mano:"
+    },
+    {
+     "en": "wheat, barley, lentils, sheep, goats.",
+     "es": "trigo, cebada, lentejas, ovejas, cabras."
+    }
+   ],
+   "map": {
+    "year": -9500,
+    "from": [
+     40,
+     30,
+     3.2
+    ],
+    "to": [
+     39,
+     34.5,
+     4.5
+    ],
+    "route": [
+     [
+      34.8,
+      30.8
+     ],
+     [
+      35.4,
+      32.5
+     ],
+     [
+      36.2,
+      35
+     ],
+     [
+      37.5,
+      37
+     ],
+     [
+      40.5,
+      37.3
+     ],
+     [
+      43,
+      36.3
+     ],
+     [
+      45,
+      34
+     ],
+     [
+      47.5,
+      31.5
+     ]
+    ]
+   },
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "But first, a mystery.",
+     "es": "Pero antes, un misterio."
+    },
+    {
+     "en": "This is Göbekli Tepe, in Turkey. Some of these stones were raised around 9500 BC.",
+     "es": "Esto es Göbekli Tepe, en Turquía. Algunas de estas piedras se levantaron hacia el 9500 a. C."
+    }
+   ],
+   "image": "gobekli",
+   "from": [
+    0.2,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.8
+   ],
+   "chapter": {
+    "en": "The hill",
+    "es": "La colina"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "More than six thousand years before Stonehenge.",
+     "es": "Más de seis mil años antes que Stonehenge."
+    },
+    {
+     "en": "There was no metal, and no writing. Farming had barely begun.",
+     "es": "No había metales ni escritura. La agricultura apenas empezaba."
+    }
+   ],
+   "image": "pilar",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "On the pillars, they carved the creatures of a hunter’s world:",
+     "es": "En los pilares tallaron las criaturas del mundo de un cazador:"
+    },
+    {
+     "en": "lions, foxes, snakes.",
+     "es": "leones, zorros, serpientes."
+    }
+   ],
+   "image": "relieves",
+   "from": [
+    0.5,
+    0.25,
+    0.62
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.66
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "And vultures.",
+     "es": "Y buitres."
+    }
+   ],
+   "image": "buitre",
+   "from": [
+    0.5,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.35,
+    0.55,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "This is one of the faces they left us.",
+     "es": "Esta es una de las caras que nos dejaron."
+    },
+    {
+     "en": "Why did they gather on that hill? To feast, perhaps. To worship, perhaps.",
+     "es": "¿Por qué se reunían en aquella colina? Quizá para celebrar banquetes. Quizá para rezar."
+    },
+    {
+     "en": "He is not telling.",
+     "es": "Él no nos lo dice."
+    }
+   ],
+   "image": "urfa",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.18,
+    0.24
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Now, look at the wheat again.",
+     "es": "Ahora vuelve a mirar el trigo."
+    },
+    {
+     "en": "When a wild ear is ripe, it shatters, and its seeds fall to the ground.",
+     "es": "Cuando una espiga silvestre madura, se rompe y sus semillas caen al suelo."
+    },
+    {
+     "en": "That is how it survives.",
+     "es": "Así sobrevive."
+    }
+   ],
+   "image": "trigo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.3,
+    0.5
+   ],
+   "chapter": {
+    "en": "The mistake",
+    "es": "El error"
+   },
+   "music": "01_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "But now and then, a plant is born with a defect: its seeds never let go.",
+     "es": "Pero de vez en cuando nace una planta con un defecto: no suelta las semillas."
+    },
+    {
+     "en": "In the wild, that is a death sentence.",
+     "es": "En la naturaleza, eso es una condena a muerte."
+    }
+   ],
+   "image": "trigo",
+   "from": [
+    0.55,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.6,
+    0.25,
+    0.28
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "For somebody holding a sickle, it is perfect.",
+     "es": "Para alguien con una hoz en la mano, es perfecto."
+    }
+   ],
+   "image": "hoz",
+   "from": [
+    0.6,
+    0.7,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.4,
+    0.7
+   ],
+   "cut": "hit",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So those were the seeds that people carried home. And planted.",
+     "es": "Así que esas fueron las semillas que la gente se llevó a casa. Y sembró."
+    },
+    {
+     "en": "Harvest after harvest, the mistake took over the world.",
+     "es": "Cosecha tras cosecha, el error conquistó el mundo."
+    }
+   ],
+   "image": "menna",
+   "from": [
+    0.75,
+    0.45,
+    1
+   ],
+   "to": [
+    0.2,
+    0.42,
+    0.95
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Villages grew up beside the fields.",
+     "es": "Junto a los campos crecieron aldeas."
+    },
+    {
+     "en": "One of them is still inhabited: Jericho.",
+     "es": "Una de ellas sigue habitada: Jericó."
+    }
+   ],
+   "map": {
+    "year": -9500,
+    "from": [
+     36,
+     33.5,
+     5
+    ],
+    "to": [
+     35.46,
+     31.9,
+     7
+    ],
+    "marks": [
+     {
+      "at": [
+       35.46,
+       31.86
+      ],
+      "label": {
+       "en": "Jericho",
+       "es": "Jericó"
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "The bargain",
+    "es": "El trato"
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Beneath this mound lie more than twenty settlements, one on top of another.",
+     "es": "Bajo este montículo hay más de veinte poblados, uno encima de otro."
+    },
+    {
+     "en": "The oldest was founded 11,000 years ago.",
+     "es": "El más antiguo se fundó hace 11 000 años."
+    }
+   ],
+   "image": "jerico",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It had a stone wall, a great tower, and perhaps two or three thousand people.",
+     "es": "Tenía una muralla de piedra, una gran torre y quizá dos o tres mil habitantes."
+    }
+   ],
+   "image": "torre",
+   "from": [
+    0.25,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Imagine you are a hunter. Your neighbours have started to sow.",
+     "es": "Imagina que eres cazador. Tus vecinos han empezado a sembrar."
+    },
+    {
+     "en": "They have bread, a house, and a full granary.",
+     "es": "Tienen pan, una casa y el granero lleno."
+    }
+   ],
+   "image": "segadores",
+   "from": [
+    0.85,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.95
+   ],
+   "ask": {
+    "q": {
+     "en": "Would you join them?",
+     "es": "¿Te unirías a ellos?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Settle down and farm",
+       "es": "Quedarme y sembrar"
+      },
+      "echo": {
+       "en": "Your bones will tell the rest.",
+       "es": "Tus huesos contarán el resto."
+      }
+     },
+     {
+      "text": {
+       "en": "Keep hunting",
+       "es": "Seguir cazando"
+      },
+      "echo": {
+       "en": "Your bones would thank you.",
+       "es": "Tus huesos te lo agradecerían."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "The skeletons give a harsh verdict.",
+     "es": "Los esqueletos dan un veredicto duro."
+    },
+    {
+     "en": "The first farmers ate worse than hunters. They fell ill more often, and died younger.",
+     "es": "Los primeros agricultores comían peor que los cazadores. Enfermaban más y morían antes."
+    }
+   ],
+   "image": "urfa",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In Europe, the average man shrank from 178 centimetres to 165.",
+     "es": "En Europa, el hombre medio encogió de 178 centímetros a 165."
+    },
+    {
+     "en": "It took until the twentieth century to win that height back.",
+     "es": "Hasta el siglo veinte no se recuperó esa estatura."
+    }
+   ],
+   "image": "casa",
+   "from": [
+    0.2,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "cut": "hit",
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "So why did nobody go back?",
+     "es": "Entonces, ¿por qué nadie dio marcha atrás?"
+    },
+    {
+     "en": "Because grain fed more children. And more children needed more grain.",
+     "es": "Porque el grano alimentaba a más hijos. Y más hijos necesitaban más grano."
+    }
+   ],
+   "image": "catal",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.7
+   ],
+   "chapter": {
+    "en": "The city without streets",
+    "es": "La ciudad sin calles"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is Çatalhöyük, in Turkey, some nine thousand years ago.",
+     "es": "Esto es Çatalhöyük, en Turquía, hace unos nueve mil años."
+    },
+    {
+     "en": "There are no streets.",
+     "es": "No hay calles."
+    }
+   ],
+   "video": "ciudad",
+   "start": 36,
+   "image": "catal",
+   "from": [
+    0.6,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.7,
+    0.4,
+    0.6
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "You walk across the rooftops, and climb down a ladder into your home.",
+     "es": "Caminas por las azoteas y bajas a tu casa por una escalera de mano."
+    },
+    {
+     "en": "Under the floor, close to the hearth, lie your dead.",
+     "es": "Bajo el suelo, cerca del hogar, están tus muertos."
+    }
+   ],
+   "video": "ciudad",
+   "start": 44,
+   "image": "catal",
+   "from": [
+    0.4,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.3,
+    0.4,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "On the walls, they painted the life they were leaving behind:",
+     "es": "En las paredes pintaban la vida que estaban dejando atrás:"
+    },
+    {
+     "en": "tiny hunters, swarming around a gigantic bull.",
+     "es": "cazadores diminutos en torno a un toro gigantesco."
+    }
+   ],
+   "image": "mural",
+   "from": [
+    0.8,
+    0.5,
+    1
+   ],
+   "to": [
+    0.22,
+    0.45,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And somebody made her, on a throne, between two great cats.",
+     "es": "Y alguien la hizo a ella, en un trono, entre dos grandes felinos."
+    },
+    {
+     "en": "She was found in a grain bin.",
+     "es": "La encontraron en un depósito de grano."
+    },
+    {
+     "en": "Perhaps she was there to watch over the harvest.",
+     "es": "Quizá estaba allí para vigilar la cosecha."
+    }
+   ],
+   "image": "mujer",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.55
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "And here is the strangest part. It happened again, and again.",
+     "es": "Y ahora viene lo más extraño. Volvió a pasar, una y otra vez."
+    },
+    {
+     "en": "In China: millet in the north, rice in the south.",
+     "es": "En China: mijo en el norte, arroz en el sur."
+    }
+   ],
+   "map": {
+    "year": -6000,
+    "from": [
+     95,
+     34,
+     2.4
+    ],
+    "to": [
+     112,
+     33,
+     3.6
+    ],
+    "marks": [
+     {
+      "at": [
+       109,
+       34.3
+      ],
+      "label": {
+       "en": "Millet",
+       "es": "Mijo"
+      }
+     },
+     {
+      "at": [
+       113,
+       29.5
+      ],
+      "label": {
+       "en": "Rice",
+       "es": "Arroz"
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "Again and again",
+    "es": "Una y otra vez"
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Its farmers ate from bowls like this one.",
+     "es": "Sus agricultores comían en cuencos como este."
+    }
+   ],
+   "image": "cuenco",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And across an ocean, in Mexico, 9,000 years ago, with a scrawny grass called teosinte.",
+     "es": "Y al otro lado del océano, en México, hace 9000 años, con una hierba raquítica llamada teosinte."
+    }
+   ],
+   "map": {
+    "year": -7000,
+    "from": [
+     -100,
+     28,
+     3
+    ],
+    "to": [
+     -97,
+     18,
+     4.8
+    ],
+    "marks": [
+     {
+      "at": [
+       -96.31,
+       16.98
+      ],
+      "label": {
+       "en": "Guilá Naquitz",
+       "es": "Guilá Naquitz"
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "They turned it into this.",
+     "es": "La convirtieron en esto."
+    },
+    {
+     "en": "And maize paid a price as well: without human hands to sow it, it can no longer reproduce.",
+     "es": "Y el maíz también pagó un precio: sin manos humanas que lo siembren, ya no puede reproducirse."
+    }
+   ],
+   "image": "maiz",
+   "from": [
+    0.2,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "From Turkey, farmers set out for Europe, with their seeds and their animals.",
+     "es": "Desde Turquía, los agricultores salieron hacia Europa con sus semillas y sus animales."
+    },
+    {
+     "en": "By 7000 BC they were in Greece. By 5500, on the Danube and the Rhine.",
+     "es": "Hacia el 7000 a. C. estaban en Grecia. Hacia el 5500, en el Danubio y el Rin."
+    }
+   ],
+   "map": {
+    "year": -5500,
+    "from": [
+     31,
+     38.5,
+     4.4
+    ],
+    "to": [
+     17,
+     47,
+     3.8
+    ],
+    "route": [
+     [
+      32.8,
+      37.7
+     ],
+     [
+      28.5,
+      38.6
+     ],
+     [
+      25.5,
+      39.4
+     ],
+     [
+      22.6,
+      39.5
+     ],
+     [
+      21.6,
+      42
+     ],
+     [
+      20.5,
+      44.8
+     ],
+     [
+      18.8,
+      47.3
+     ],
+     [
+      16,
+      48.4
+     ],
+     [
+      12,
+      49
+     ],
+     [
+      8.2,
+      50
+     ]
+    ]
+   },
+   "chapter": {
+    "en": "The whole world",
+    "es": "El mundo entero"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And wherever grain is stored, somebody has to guard it.",
+     "es": "Y donde se guarda grano, alguien tiene que vigilarlo."
+    },
+    {
+     "en": "Somebody counts it. And somebody decides that it is his.",
+     "es": "Alguien lo cuenta. Y alguien decide que es suyo."
+    }
+   ],
+   "image": "aztecas",
+   "from": [
+    0.3,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Without the harvest there would be no cities, no writing, and none of what came after.",
+     "es": "Sin la cosecha no habría ciudades, ni escritura, ni nada de lo que vino después."
+    },
+    {
+     "en": "You would probably not be here to ask whether it was worth it.",
+     "es": "Seguramente tú no estarías aquí para preguntarte si valió la pena."
+    }
+   ],
+   "image": "segadores",
+   "from": [
+    0.8,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "So, who tamed whom?",
+     "es": "Entonces, ¿quién domesticó a quién?"
+    },
+    {
+     "en": "Before you answer, think about what you ate today.",
+     "es": "Antes de contestar, piensa en lo que has comido hoy."
+    }
+   ],
+   "image": "trigo",
+   "from": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.45
+   ],
+   "after": 4.0
+  }
+ ]
+}
