@@ -1,0 +1,149 @@
+{
+  "id": "r13-egipto-moderno-nasser",
+  "title": {
+    "es": "Egipto moderno y el despertar árabe",
+    "en": "Modern Egypt and the Arab awakening"
+  },
+  "era": {
+    "year": [1805, 1970]
+  },
+  "style": "parchment",
+  "books": [
+    { "title": "La historia de los árabes", "author": "Albert Hourani", "year": 1991 }
+  ],
+  "aliases": {
+    "Egipto": "Egypt",
+    "Muhammad": "Muhammad",
+    "Ali": "Ali",
+    "Cairo": "Cairo",
+    "Alejandría": "Alexandria",
+    "Suez": "Suez",
+    "Nilo": "Nile",
+    "Asuán": "Aswan",
+    "Presa": "Dam",
+    "Gamal": "Gamal",
+    "Abdel": "Abdel",
+    "Nasser": "Nasser",
+    "Naguib": "Naguib",
+    "Faruq": "Farouk",
+    "Oficiales": "Officers",
+    "Libres": "Free",
+    "Unión": "Soviet",
+    "Soviética": "Union",
+    "África": "Africa",
+    "Asia": "Asia"
+  },
+  "sources": [
+    "es:Muhammad Ali de Egipto",
+    "es:Gamal Abdel Nasser",
+    "es:Presa de Asuán",
+    "es:Revolución egipcia de 1952",
+    "es:Nacionalismo árabe",
+    "en:Muhammad Ali of Egypt",
+    "en:Gamal Abdel Nasser",
+    "en:Aswan Dam",
+    "en:1952 Egyptian revolution",
+    "en:Arab nationalism",
+    "en:Cairo",
+    "en:Alexandria",
+    "en:Aswan",
+    "en:Suez Canal"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "Muhammad Ali, fundador del Egipto moderno", "en": "Muhammad Ali, founder of modern Egypt" },
+      "year": 1805,
+      "card": { "es": "1805–1848 · El Cairo", "en": "1805–1848 · Cairo" },
+      "camera": { "center": [31.2, 29.8], "zoom": 5.5, "duration": 4200 },
+      "zones": [
+        { "ids": ["818"], "color": "#f59e0b", "label": { "es": "Egipto moderno", "en": "Modern Egypt" } }
+      ],
+      "markers": [
+        { "label": { "es": "El Cairo", "en": "Cairo" }, "place": "en:Cairo", "kind": "star" },
+        { "label": { "es": "Alejandría", "en": "Alexandria" }, "place": "en:Alexandria", "kind": "city" }
+      ],
+      "text": {
+        "es": "Gobernante de Egipto entre 1805 y 1848, Muhammad Ali es considerado el fundador del Egipto moderno: impulsó reformas militares, agrícolas e industriales desde El Cairo y Alejandría que transformaron el valle del Nilo y abrieron el mundo árabe a la modernización.",
+        "en": "Ruling Egypt from 1805 to 1848, Ottoman viceroy Muhammad Ali is widely regarded as the founder of modern Egypt, launching sweeping military, agricultural and administrative reforms from Cairo and Alexandria."
+      },
+      "photo": "ModernEgypt,_Muhammad_Ali_by_Auguste_Couder,_BAP_17996.jpg"
+    },
+    {
+      "title": { "es": "23 de julio de 1952: la revolución egipcia", "en": "23 July 1952: the Egyptian revolution" },
+      "year": 1952,
+      "card": { "es": "23 de julio de 1952", "en": "23 July 1952" },
+      "camera": { "center": [31.2358, 30.0444], "zoom": 6.4, "duration": 4200 },
+      "text": {
+        "es": "El 23 de julio de 1952, el movimiento de los Oficiales Libres (encabezado por Mohamed Naguib y Gamal Abdel Nasser) derrocó a la monarquía egipcia. La revolución abrió una nueva era de reformas agrarias e independencia frente a las antiguas potencias coloniales.",
+        "en": "On 23 July 1952, the Free Officers Movement led by Mohamed Naguib and Gamal Abdel Nasser overthrew King Farouk, launching far-reaching land reforms and inspiring anticolonial politics across the Arab world."
+      },
+      "photo": "Free_Officers,_1952.jpg"
+    },
+    {
+      "title": { "es": "Gamal Abdel Nasser y el nacionalismo árabe", "en": "Gamal Abdel Nasser and Arab nationalism" },
+      "year": 1956,
+      "card": { "es": "1954–1970 · Suez", "en": "1954–1970 · Suez" },
+      "camera": { "center": [32.3442, 30.705], "zoom": 6.2, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Canal de Suez", "en": "Suez Canal" }, "place": "en:Suez Canal", "kind": "star" }
+      ],
+      "text": {
+        "es": "Presidente de Egipto desde 1954 hasta su muerte en 1970, Gamal Abdel Nasser se convirtió en la gran voz del nacionalismo árabe, defendiendo la unidad cultural y política de los pueblos árabes y la soberanía sobre el Canal de Suez.",
+        "en": "Serving as president of Egypt from 1954 until his death in 1970, Gamal Abdel Nasser became the leading voice of Arab nationalism, celebrating shared Arab heritage and sovereignty over the Suez Canal."
+      },
+      "ask": {
+        "q": { "es": "¿En qué fecha de 1952 derrocaron los Oficiales Libres a la monarquía en Egipto?", "en": "On what date in 1952 did the Free Officers Movement topple Egypt's monarchy?" },
+        "options": [
+          { "es": "23 de julio de 1952", "en": "23 July 1952" },
+          { "es": "4 de marzo de 1805", "en": "4 March 1805" },
+          { "es": "28 de septiembre de 1970", "en": "28 September 1970" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "El 23 de julio de 1952, liderados por Mohamed Naguib y Gamal Abdel Nasser.",
+          "en": "On 23 July 1952, led by Mohamed Naguib and Gamal Abdel Nasser."
+        }
+      },
+      "photo": "Nasser_in_1969_(3x4_close_cropped).jpg"
+    },
+    {
+      "title": { "es": "La gran Presa de Asuán sobre el Nilo", "en": "The Aswan High Dam on the Nile" },
+      "year": 1970,
+      "clear": true,
+      "camera": { "center": [32.8802, 23.9714], "zoom": 6.6, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Presa de Asuán", "en": "Aswan Dam" }, "place": "es:Presa de Asuán", "kind": "star" }
+      ],
+      "text": {
+        "es": "Construida entre 1960 y 1970 en el Alto Egipto con apoyo técnico de la Unión Soviética, la gigantesca Presa de Asuán domó por primera vez las crecidas anuales del Nilo, amplió el regadío y llevó electricidad a todo el país.",
+        "en": "Built between 1960 and 1970 across the Nile at Aswan with Soviet support, the monumental Aswan High Dam ended destructive annual flooding, expanded irrigation and powered Egypt's modernization."
+      },
+      "ask": {
+        "q": { "es": "¿Qué gran obra hidráulica construida entre 1960 y 1970 reguló las crecidas del río Nilo en Egipto?", "en": "Which monumental dam built between 1960 and 1970 regulated the Nile's annual floods in Egypt?" },
+        "options": [
+          { "es": "La Presa de Asuán", "en": "The Aswan High Dam" },
+          { "es": "El Canal de Suez", "en": "The Suez Canal" },
+          { "es": "El puerto de Alejandría", "en": "The seaport of Alexandria" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "La Presa de Asuán, uno de los mayores proyectos de ingeniería del siglo XX.",
+          "en": "The Aswan High Dam, built across the Nile at Aswan in Upper Egypt."
+        }
+      },
+      "photo": "BarragemAssuão.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "Muhammad Ali (1805–1848) sentó las bases del Estado moderno en Egipto.",
+      "La revolución del 23 de julio de 1952 impulsó a Gamal Abdel Nasser como referente del nacionalismo árabe.",
+      "La Presa de Asuán (1960–1970) transformó la agricultura y la energía en el valle del Nilo."
+    ],
+    "en": [
+      "Muhammad Ali (1805–1848) laid the institutional foundations of modern Egypt.",
+      "The 23 July 1952 revolution propelled Gamal Abdel Nasser to the forefront of Arab nationalism.",
+      "The Aswan High Dam (1960–1970) reshaped water management and power across Egypt."
+    ]
+  }
+}
