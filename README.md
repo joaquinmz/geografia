@@ -97,6 +97,10 @@ npm run build
 
 Para el satélite al máximo zoom hace falta `VITE_ESRI_API_KEY` (ver `.env.example`).
 
+## Despliegue
+
+Solo se despliega `main`. `vercel.json` desactiva los despliegues de las ramas `claude/**` y `agy/**`, porque el plan gratuito admite 100 al día entre todas las apps ([límites](https://vercel.com/docs/limits)). Antes de fusionar hay que comprobar en local: `npx tsc -b --noEmit`, `npm run build` y `npm run history:test`.
+
 ## Películas: clases en formato documental
 
 Una película es una clase narrada en inglés donde la imagen sigue a la voz, con subtítulos en inglés o en español. Las clases que aún no tienen película usan el reproductor normal.
