@@ -1,0 +1,294 @@
+{
+ "id": "a-khanate-of-bukhara",
+ "title": {
+  "es": "Kanato de Bujará",
+  "en": "Khanate of Bukhara"
+ },
+ "era": {
+  "year": [
+   1500,
+   1920
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Khanate of Bukhara",
+  "es:Kanato de Bujará"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Kanato de Bujará",
+    "en": "Khanate of Bukhara"
+   },
+   "year": 1501,
+   "card": {
+    "es": "1501",
+    "en": "1501"
+   },
+   "camera": {
+    "center": [
+     64.4333,
+     39.7667
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Khanate of Bukhara",
+     "label": {
+      "es": "Kanato de Bujará",
+      "en": "Khanate of Bukhara"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Kanato de Bujará o Janato de Bujará fue un estado de Asia Central que existió desde comienzos del siglo XVI hasta finales del siglo XVIII. La ciudad de Bujará se convirtió en la capital durante el reinado del Kan Ubaydallah, y su máximo apogeo fue durante el reinado del Kan Abdullah II.",
+    "en": "The Khanate of Bukhara was an Uzbek monarchy in Central Asia from 1501 to 1785, founded by the Shaybanid dynasty, a branch of the Abu'l-Khayrids. Muhammad Shaybani, grandson of the steppe ruler Abu'l-Khayr Khan, conquered the major cities of Mawarannahr – Balkh, Bukhara, Samarkand, and Tashkent – and established his rule in the region."
+   },
+   "photo": "Khanate_of_Bukhara.png",
+   "videoQuery": [
+    "Khanate of Bukhara"
+   ]
+  },
+  {
+   "title": {
+    "es": "Dinastía Shaybánida",
+    "en": "History"
+   },
+   "year": 1500,
+   "card": {
+    "es": "1500",
+    "en": "1500"
+   },
+   "camera": {
+    "center": [
+     64.4333,
+     39.7667
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La dinastía Shaybánida gobernó el Kanato durante los primeros 98 años del Estado, desde su fundación en el año 1500 hasta casi el fin del siglo XVI, en el año 1598.",
+    "en": "The first dynasty to rule the khanate was the Shaybanid dynasty, which reigned from 1501 until 1598. They were a branch of the Abu'l-Khayrid dynasty and claimed descent from Genghis Khan through his son Jochi."
+   },
+   "videoQuery": [
+    "Khanate of Bukhara History",
+    "Khanate of Bukhara"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La dinastía Shaybánida gobernó el Kanato durante los primeros 98 años del Estado, desde su fundación en el año 1500 hasta casi el fin del siglo XVI, en el año ____.»",
+     "en": "Which year is missing? “The first dynasty to rule the khanate was the Shaybanid dynasty, which reigned from 1501 until ____.”"
+    },
+    "options": [
+     {
+      "es": "1581",
+      "en": "1581"
+     },
+     {
+      "es": "1598",
+      "en": "1598"
+     },
+     {
+      "es": "1599",
+      "en": "1599"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "La dinastía Shaybánida gobernó el Kanato durante los primeros 98 años del Estado, desde su fundación en el año 1500 hasta casi el fin del siglo XVI, en el año 1598.",
+     "en": "The first dynasty to rule the khanate was the Shaybanid dynasty, which reigned from 1501 until 1598."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Dinastía Shaybánida",
+    "en": "History"
+   },
+   "year": 1500,
+   "camera": {
+    "center": [
+     64.4333,
+     39.7667
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante esta época la capital Bujará se convirtió en un centro cultural de las artes, la caligrafía e incluso de la educación.",
+    "en": "The ancestor of the ruling Abu'l-Khayrids, Abu'l-Khayr Khan, established an empire that by the time of his death in 1469 stretched from Siberia to the Syr Darya river. He controlled the cities of Sighnaq, Suzaq, Arquq, Uzgend, and Yassi along the Syr Darya."
+   },
+   "videoQuery": [
+    "Khanate of Bukhara History",
+    "Khanate of Bukhara"
+   ]
+  },
+  {
+   "title": {
+    "es": "Dinastía Janid",
+    "en": "Culture"
+   },
+   "year": 1599,
+   "card": {
+    "es": "1599",
+    "en": "1599"
+   },
+   "camera": {
+    "center": [
+     64.4333,
+     39.7667
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La dinastía janí gobernó el Janato desde 1599 hasta 1747. Yar Muhammad y su familia habían escapado del Astracán después de que Kayitarkán cayera en manos de los rusos. Tuvo un hijo llamado Jani Muhammad que tuvo dos hijos llamados Baqi Muhammad y Vali Muhammad Khan de su esposa, que era hija del último gobernante shaybaní.",
+    "en": "Muhammad Shaybani Khan was fond of poetry, and Turkic language collections of his poetry are extant today. There are sources that Muhammad Shibani wrote poetry in both Turkic and Persian."
+   },
+   "videoQuery": [
+    "Khanate of Bukhara Culture",
+    "Khanate of Bukhara"
+   ]
+  },
+  {
+   "title": {
+    "es": "Dinastía Janid",
+    "en": "List of rulers"
+   },
+   "year": 1599,
+   "card": {
+    "es": "1599",
+    "en": "1599"
+   },
+   "camera": {
+    "center": [
+     64.4333,
+     39.7667
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El hijo del sultán Din Muhammad - Baqi Muhammad Khan derrotó en 1599 a Pir Muhammad Khan II, que había perdido su autoridad. Se convirtió en el verdadero fundador de una nueva dinastía de Janíes o Ashtarkhaníes en el Janato de Bujará.",
+    "en": "Shah Bakht Muhammad Shaybani ibn Shah Budaq ibn Abu'l-Khayr Khan Suyunchuk Khwaja ibn Abu'l-Khayr Khan ruler in Tashkent during Safavid occupation Kuchkunchi Muhammad ibn Abu'l-Khayr Khan"
+   },
+   "videoQuery": [
+    "Khanate of Bukhara List of rulers",
+    "Khanate of Bukhara"
+   ]
+  },
+  {
+   "title": {
+    "es": "Decadencia de los Janíes y toma del poder por los Manghit",
+    "en": "Government"
+   },
+   "year": 1920,
+   "card": {
+    "es": "1920",
+    "en": "1920"
+   },
+   "camera": {
+    "center": [
+     64.4333,
+     39.7667
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los astracánidas fueron sustituidos por la dinastía Manghit uzbeka, cuyos miembros gobernaron Bujará hasta 1920. El comienzo del fortalecimiento de la influencia política de los representantes de la aristocracia Manghit uzbeka en el Janato de Bujará se remonta a principios del siglo XVII.",
+    "en": "Each of these was traditionally held by a different lineage of the Abu'l-Khayrid dynasty. Lesser appanages included Miyonkol; Sogd; Fergana; Ḥeṣār-e Šādmān; Shahrisabz; and Badakhshan. The lesser appanages often fell under the influence of the major appanage rulers."
+   },
+   "videoQuery": [
+    "Khanate of Bukhara Government",
+    "Khanate of Bukhara"
+   ]
+  },
+  {
+   "title": {
+    "es": "Decadencia de los Janíes y toma del poder por los Manghit",
+    "en": "Culture"
+   },
+   "year": 1712,
+   "card": {
+    "es": "1712",
+    "en": "1712"
+   },
+   "camera": {
+    "center": [
+     64.4333,
+     39.7667
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Pero el verdadero crecimiento de su poder se produjo después del nombramiento en 1712 de Khudayar-biy Manghit al puesto de ataliq. Su hijo Muhammad Hakim-biy asumió el cargo de divanbegi en la corte de Abulfeyz-khan.",
+    "en": "The \"Divan\" of Muhammad Shibani's poems, written in the Central Asian Turkic literary language, is currently kept in the Topkapi manuscript collection in Istanbul. The manuscript of his philosophical and religious work: \"Bahr ul-Khudo\", written in the Central Asian Turkic literary language in 1508, is located in London."
+   },
+   "videoQuery": [
+    "Khanate of Bukhara Culture",
+    "Khanate of Bukhara"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cultura",
+    "en": "Government"
+   },
+   "year": 1712,
+   "camera": {
+    "center": [
+     64.4333,
+     39.7667
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Muhammad Shibani era aficionado a la poesía, y en la actualidad se conservan colecciones de sus poemas en turco. Hay fuentes que afirman que Muhammad Shibani escribió poesía tanto en turco como en persa.",
+    "en": "Administration of the khanate was decentralized through a system of appanage. The major appanages, divided by a kurultai after Muhammad Shaybani's death, were based in Bukhara, Samarkand, Tashkent, and Balkh."
+   },
+   "videoQuery": [
+    "Khanate of Bukhara Government",
+    "Khanate of Bukhara"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Kanato de Bujará o Janato de Bujará fue un estado de Asia Central que existió desde comienzos del siglo XVI hasta finales del siglo XVIII.",
+   "Durante esta época la capital Bujará se convirtió en un centro cultural de las artes, la caligrafía e incluso de la educación.",
+   "Los astracánidas fueron sustituidos por la dinastía Manghit uzbeka, cuyos miembros gobernaron Bujará hasta 1920.",
+   "Muhammad Shibani era aficionado a la poesía, y en la actualidad se conservan colecciones de sus poemas en turco."
+  ],
+  "en": [
+   "The Khanate of Bukhara was an Uzbek monarchy in Central Asia from 1501 to 1785, founded by the Shaybanid dynasty, a branch of the Abu'l-Khayrids.",
+   "The ancestor of the ruling Abu'l-Khayrids, Abu'l-Khayr Khan, established an empire that by the time of his death in 1469 stretched from Siberia to the Syr Darya river.",
+   "Each of these was traditionally held by a different lineage of the Abu'l-Khayrid dynasty.",
+   "Administration of the khanate was decentralized through a system of appanage."
+  ]
+ }
+}

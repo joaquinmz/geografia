@@ -1,0 +1,203 @@
+{
+ "id": "a-tsardom-of-russia",
+ "title": {
+  "es": "Zarato ruso",
+  "en": "Tsardom of Russia"
+ },
+ "era": {
+  "year": [
+   1472,
+   1721
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Tsardom of Russia",
+  "es:Zarato ruso"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Zarato ruso",
+    "en": "Tsardom of Russia"
+   },
+   "year": 1547,
+   "card": {
+    "es": "1547",
+    "en": "1547"
+   },
+   "camera": {
+    "center": [
+     37.6175,
+     55.7506
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Zarato ruso",
+     "label": {
+      "es": "Zarato ruso",
+      "en": "Tsardom of Russia"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Zarato ruso o Zarato moscovita es el nombre oficial del Estado ruso desde la toma del título de zar por Iván IV en 1547 hasta la fundación del Imperio ruso por Pedro el Grande en 1721.",
+    "en": "The Tsardom of Russia, also known as the Tsardom of Moscow, was the centralized Russian state from the assumption of the title of tsar by Ivan IV in 1547 until the foundation of the Russian Empire by Peter the Great in 1721."
+   },
+   "photo": "Flag_of_the_Tzar_of_Muscovia.svg",
+   "videoQuery": [
+    "Tsardom of Russia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Zarato ruso",
+    "en": "Name"
+   },
+   "year": 1547,
+   "camera": {
+    "center": [
+     37.6175,
+     55.7506
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Fue el sucesor del Principado de Moscú. Con tal nombre se vincularon todos los territorios rusos que en tal época estaban libres de la dominación de naciones extranjeras.",
+    "en": "While the oldest endonyms of the Grand Principality of Moscow used in its documents were \"Rus'\" and the \"Russian land\", a form of its name in Russian that became common by the 15th century."
+   },
+   "videoQuery": [
+    "Tsardom of Russia Name",
+    "Tsardom of Russia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1547,
+   "camera": {
+    "center": [
+     37.6175,
+     55.7506
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el siglo XVI, el gobernante ruso se había convertido en una figura poderosa y autocrática, un zar. Al asumir ese título, el soberano de Moscú intentaba enfatizar que era un gobernante mayor o emperador representa la adaptación eslava del título/nombre imperial romano César) a la altura del emperador bizantino.",
+    "en": "By the 16th century, the Russian ruler had emerged as a powerful, autocratic figure, a tsar. By assuming that title, the sovereign of Moscow suggested that he was a major ruler on a par with the Byzantine emperor."
+   },
+   "videoQuery": [
+    "Tsardom of Russia History",
+    "Tsardom of Russia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1472,
+   "card": {
+    "es": "1472",
+    "en": "1472"
+   },
+   "camera": {
+    "center": [
+     37.6175,
+     55.7506
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "De hecho, después de que Iván III se casara con Sofía Paleólogo, sobrina del difunto emperador bizantino Constantino XI Paleólogo, en 1472, la corte moscovita adoptó términos, rituales, títulos y emblemas del Imperio bizantino, como el águila bicéfala, que sobrevive en el escudo de armas de Rusia.",
+    "en": "Tsar represents the Slavic adaptation of the Roman Imperial title/name Caesar) Indeed, after Ivan III married Sophia Palaiologina, the niece of the late Byzantine Emperor Constantine XI Palaiologos, in 1472, the Moscow court adopted Byzantine terms, rituals, titles, and emblems such as the double-headed eagle, which survives in the coat of arms of Russia."
+   },
+   "videoQuery": [
+    "Tsardom of Russia History",
+    "Tsardom of Russia"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «De hecho, después de que Iván III se casara con Sofía Paleólogo, sobrina del difunto emperador bizantino Constantino XI Paleólogo, en ____, la corte moscovita adoptó términos, rituales, títulos y emblemas del Imperio bizantino, como el águila bicéfala, que sobrevive en el escudo de armas de Rusia.»",
+     "en": "Which year is missing? “Tsar represents the Slavic adaptation of the Roman Imperial title/name Caesar) Indeed, after Ivan III married Sophia Palaiologina, the niece of the late Byzantine Emperor Constantine XI Palaiologos, in ____, the Moscow court adopted Byzantine terms, rituals, titles, and emblems such as the double-headed eagle, which survives in the coat of arms of Russia.”"
+    },
+    "options": [
+     {
+      "es": "1510",
+      "en": "1510"
+     },
+     {
+      "es": "1472",
+      "en": "1472"
+     },
+     {
+      "es": "1453",
+      "en": "1453"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "De hecho, después de que Iván III se casara con Sofía Paleólogo, sobrina del difunto emperador bizantino Constantino XI Paleólogo, en 1472, la corte moscovita adoptó términos, rituales, títulos y emblemas del Imperio bizantino, como el águila bicéfala, que sobrevive en el escudo de armas de Rusia.",
+     "en": "Tsar represents the Slavic adaptation of the Roman Imperial title/name Caesar) Indeed, after Ivan III married Sophia Palaiologina, the niece of the late Byzantine Emperor Constantine XI Palaiologos, in 1472, the Moscow court adopted Byzantine terms, rituals, titles, and emblems such as the double-headed eagle, which survives in the coat of arms of Russia."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Zares del Zarato ruso (1547-1721)",
+    "en": "Primary sources"
+   },
+   "year": 1472,
+   "camera": {
+    "center": [
+     37.6175,
+     55.7506
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Iván IV el Terrible",
+    "en": "Grigory Kotoshikhin's Russia during the reign of Alexey Mikhailovich is the indispensable source for those studying administration of the Russian tsardom Domostroy is a 16th-century set of rules regulating everyday behaviour in the Russian boyar families."
+   },
+   "videoQuery": [
+    "Tsardom of Russia Primary sources",
+    "Tsardom of Russia"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Zarato ruso o Zarato moscovita es el nombre oficial del Estado ruso desde la toma del título de zar por Iván IV en 1547 hasta la fundación del Imperio ruso por Pedro el Grande en 1721.",
+   "Fue el sucesor del Principado de Moscú. Con tal nombre se vincularon todos los territorios rusos que en tal época estaban libres de la dominación de naciones extranjeras.",
+   "De hecho, después de que Iván III se casara con Sofía Paleólogo, sobrina del difunto emperador bizantino Constantino XI Paleólogo, en 1472, la corte moscovita adoptó términos, rituales, títulos y emblemas del Imperio bizantino, como el águila bicéfala, que sobrevive en el escudo de armas de Rusia.",
+   "Iván IV el Terrible"
+  ],
+  "en": [
+   "The Tsardom of Russia, also known as the Tsardom of Moscow, was the centralized Russian state from the assumption of the title of tsar by Ivan IV in 1547 until the foundation of the Russian Empire by Peter the Great in 1721.",
+   "While the oldest endonyms of the Grand Principality of Moscow used in its documents were \"Rus'\" and the \"Russian land\", a form of its name in Russian that became common by the 15th century.",
+   "Tsar represents the Slavic adaptation of the Roman Imperial title/name Caesar) Indeed, after Ivan III married Sophia Palaiologina, the niece of the late Byzantine Emperor Constantine XI Palaiologos, in 1472, the Moscow court adopted Byzantine terms, rituals, titles, and emblems such as the double-headed eagle, which survives in the coat of arms of Russia.",
+   "Grigory Kotoshikhin's Russia during the reign of Alexey Mikhailovich is the indispensable source for those studying administration of the Russian tsardom Domostroy is a 16th-century set of rules regulating everyday behaviour in the Russian boyar families."
+  ]
+ }
+}

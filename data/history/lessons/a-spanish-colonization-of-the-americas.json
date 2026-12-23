@@ -1,0 +1,284 @@
+{
+ "id": "a-spanish-colonization-of-the-americas",
+ "title": {
+  "es": "Colonización española de América",
+  "en": "Spanish colonization of the Americas"
+ },
+ "era": {
+  "year": [
+   1492,
+   1898
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Spanish colonization of the Americas",
+  "es:Colonización española de América"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Colonización española de América",
+    "en": "Spanish colonization of the Americas"
+   },
+   "year": 1493,
+   "card": {
+    "es": "1493",
+    "en": "1493"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La colonización española de América fue el proceso mediante el cual la Corona de Castilla expandió su soberanía sobre amplios territorios del continente americano entre finales del siglo XV y principios del XIX.",
+    "en": "The Spanish colonization of the Americas began in 1493 on the Caribbean island of Hispaniola after the initial 1492 voyage of Genoese mariner Christopher Columbus under license from Queen Isabella I of Castile."
+   },
+   "photo": "Pendón_real_de_Medina_del_Campo.svg",
+   "videoQuery": [
+    "Spanish colonization of the Americas"
+   ]
+  },
+  {
+   "title": {
+    "es": "Colonización española de América",
+    "en": "Spanish colonization of the Americas"
+   },
+   "year": 1898,
+   "card": {
+    "es": "1898",
+    "en": "1898"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Este proceso se llevó a cabo principalmente mediante la conquista militar y la implantación en el Nuevo Mundo de una administración civil y eclesiástica que buscaba replicar, en lo esencial, el modelo institucional peninsular.",
+    "en": "These overseas territories of the Spanish Empire were under the jurisdiction of Crown of Castile until the last territory was lost in 1898. Spaniards saw the dense populations of Indigenous peoples as an important economic resource and the territory claimed as potentially producing great wealth for individual Spaniards and the crown."
+   },
+   "videoQuery": [
+    "Spanish colonization of the Americas",
+    "Spanish colonization of the Americas"
+   ]
+  },
+  {
+   "title": {
+    "es": "Extensión del Imperio español en América",
+    "en": "Imperial expansion"
+   },
+   "year": 1898,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Virreinato de Nueva España: fue el actual país de México, los estados de California, Nuevo México, Arizona, Texas, Nevada, Florida, Utah y parte de Colorado, Wyoming, Kansas y Oklahoma en Estados Unidos, que hasta 1848 pertenecieron a México y fueron tomados a este país en la guerra conocida como la intervención estadounidense en México.",
+    "en": "The expansion of Spain's territory took place under the Catholic Monarchs Isabella I of Castile and her husband Ferdinand II of Aragon, whose marriage marked the beginning of Spanish power beyond the Iberian Peninsula."
+   },
+   "videoQuery": [
+    "Spanish colonization of the Americas Imperial expansion",
+    "Spanish colonization of the Americas"
+   ]
+  },
+  {
+   "title": {
+    "es": "Extensión del Imperio español en América",
+    "en": "Civil governance"
+   },
+   "year": 1519,
+   "card": {
+    "es": "1519",
+    "en": "1519"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "España mantuvo bajo su control estos territorios desde 1519 hasta 1821. Sin embargo, es necesario recordar que la independencia de Nueva España fue iniciada en 1810 y declarada formal y legalmente por el Congreso de Chilpancingo en 1813 bajo el nombre de América Septentrional.",
+    "en": "The empire in the Indies was a newly established dependency of the kingdom of Castile alone, so crown power was not impeded by any existing cortes, administrative or ecclesiastical institution, or seigneurial group."
+   },
+   "videoQuery": [
+    "Spanish colonization of the Americas Civil governance",
+    "Spanish colonization of the Americas"
+   ]
+  },
+  {
+   "title": {
+    "es": "Conquista",
+    "en": "Imperial expansion"
+   },
+   "year": 1492,
+   "card": {
+    "es": "1492",
+    "en": "1492"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 12 de octubre de 1492 Cristóbal Colón llegó a América, a la isla de San Salvador, ubicada en el archipiélago de las Lucayas, creyendo en realidad que había llegado a la India.",
+    "en": "They pursued a policy of joint rule of their kingdoms and created the initial stage of a single Spanish monarchy, completed under the eighteenth-century Bourbon monarchs. The first expansion of territory was the conquest of the Muslim Emirate of Granada on 1 January 1492, the culmination of the Christian Reconquest of the Iberian Peninsula, held by the Muslims since 711."
+   },
+   "videoQuery": [
+    "Spanish colonization of the Americas Imperial expansion",
+    "Spanish colonization of the Americas"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El 12 de octubre de ____ Cristóbal Colón llegó a América, a la isla de San Salvador, ubicada en el archipiélago de las Lucayas, creyendo en realidad que había llegado a la India.»",
+     "en": "Which year is missing? “The first expansion of territory was the conquest of the Muslim Emirate of Granada on 1 January ____, the culmination of the Christian Reconquest of the Iberian Peninsula, held by the Muslims since 711.”"
+    },
+    "options": [
+     {
+      "es": "1493",
+      "en": "1493"
+     },
+     {
+      "es": "1494",
+      "en": "1494"
+     },
+     {
+      "es": "1492",
+      "en": "1492"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "El 12 de octubre de 1492 Cristóbal Colón llegó a América, a la isla de San Salvador, ubicada en el archipiélago de las Lucayas, creyendo en realidad que había llegado a la India.",
+     "en": "The first expansion of territory was the conquest of the Muslim Emirate of Granada on 1 January 1492, the culmination of the Christian Reconquest of the Iberian Peninsula, held by the Muslims since 711."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Consecuencias de la conquista",
+    "en": "Catholic Church organization"
+   },
+   "year": 1537,
+   "card": {
+    "es": "1537",
+    "en": "1537"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Gracias a la bula del papa Pablo III Sublimis Deus de 1537, que declaró a los indígenas hombres libres con todos los efectos y capacidades de cristianos, los españoles se esforzaron en incorporar a los indígenas a su civilización y a su iglesia, incluso a costa de la anulación de su identidad cultural.",
+    "en": "Christian evangelization of non-Christian peoples was a key factor in Spaniards' justification of the conquest of indigenous peoples in what was called \"the spiritual conquest\". In 2000, Pope John Paul II apologized for errors committed by the Catholic Church, including forced conversion."
+   },
+   "videoQuery": [
+    "Spanish colonization of the Americas Catholic Church organization",
+    "Spanish colonization of the Americas"
+   ]
+  },
+  {
+   "title": {
+    "es": "América española: del orden virreinal a la reinterpretación colonial",
+    "en": "Catholic Church organization"
+   },
+   "year": 1537,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el contexto del Imperio español, los territorios americanos fueron denominados oficialmente como reinos de Indias, virreinatos, provincias o dominios ultramarinos, y no como colonias, tal como sucedía en otras potencias europeas.",
+    "en": "During the early colonial period, the crown authorized friars of Catholic religious orders to function as priests during the conversion of indigenous populations. During the early Age of Discovery, the diocesan clergy in Spain was poorly educated and considered of a low moral standing, and the Catholic Monarchs were reluctant to allow them to spearhead evangelization."
+   },
+   "videoQuery": [
+    "Spanish colonization of the Americas Catholic Church organization",
+    "Spanish colonization of the Americas"
+   ]
+  },
+  {
+   "title": {
+    "es": "Independencias de la América española",
+    "en": "Society"
+   },
+   "year": 1509,
+   "card": {
+    "es": "1509",
+    "en": "1509"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las guerras civiles de Independencia en la América española fueron conflictos de los que emergieron la mayoría de las repúblicas de Hispanoamérica en la actualidad.",
+    "en": "In Hispaniola, the indigenous Taíno pre-contact population before the arrival of Columbus of several hundred thousand had declined to sixty thousand by 1509. The population of the Native American population in Mexico declined by an estimated 90% by the early 17th century."
+   },
+   "videoQuery": [
+    "Spanish colonization of the Americas Society",
+    "Spanish colonization of the Americas"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La colonización española de América fue el proceso mediante el cual la Corona de Castilla expandió su soberanía sobre amplios territorios del continente americano entre finales del siglo XV y principios del XIX.",
+   "Virreinato de Nueva España: fue el actual país de México, los estados de California, Nuevo México, Arizona, Texas, Nevada, Florida, Utah y parte de Colorado, Wyoming, Kansas y Oklahoma en Estados Unidos, que hasta 1848 pertenecieron a México y fueron tomados a este país en la guerra conocida como la intervención estadounidense en México.",
+   "Gracias a la bula del papa Pablo III Sublimis Deus de 1537, que declaró a los indígenas hombres libres con todos los efectos y capacidades de cristianos, los españoles se esforzaron en incorporar a los indígenas a su civilización y a su iglesia, incluso a costa de la anulación de su identidad cultural.",
+   "Las guerras civiles de Independencia en la América española fueron conflictos de los que emergieron la mayoría de las repúblicas de Hispanoamérica en la actualidad."
+  ],
+  "en": [
+   "The Spanish colonization of the Americas began in 1493 on the Caribbean island of Hispaniola after the initial 1492 voyage of Genoese mariner Christopher Columbus under license from Queen Isabella I of Castile.",
+   "The expansion of Spain's territory took place under the Catholic Monarchs Isabella I of Castile and her husband Ferdinand II of Aragon, whose marriage marked the beginning of Spanish power beyond the Iberian Peninsula.",
+   "Christian evangelization of non-Christian peoples was a key factor in Spaniards' justification of the conquest of indigenous peoples in what was called \"the spiritual conquest\".",
+   "In Hispaniola, the indigenous Taíno pre-contact population before the arrival of Columbus of several hundred thousand had declined to sixty thousand by 1509."
+  ]
+ }
+}

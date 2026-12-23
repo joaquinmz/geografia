@@ -1,0 +1,280 @@
+{
+ "id": "a-english-civil-war",
+ "title": {
+  "es": "Revolución inglesa",
+  "en": "English Civil War"
+ },
+ "era": {
+  "year": [
+   1583,
+   1660
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:English Civil War",
+  "es:Revolución inglesa"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución inglesa",
+    "en": "English Civil War"
+   },
+   "year": 1640,
+   "card": {
+    "es": "1640",
+    "en": "1640"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución inglesa incluye a la guerra civil inglesa y otros eventos. La Revolución inglesa es el periodo de la historia del Inglaterra que abarca desde 1640 hasta 1660 según algunos historiadores.",
+    "en": "The English Civil War or Great Rebellion was a series of civil wars and political machinations between Royalists and Parliamentarians in the Kingdom of England from 1642 to 1651. Part of the wider 1639 to 1653 Wars of the Three Kingdoms, the struggle consisted of the First English Civil War and the Second English Civil War."
+   },
+   "photo": "Battle_of_Naseby,_hand-coloured_copper_engraving.jpg",
+   "videoQuery": [
+    "English Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución inglesa",
+    "en": "Terminology"
+   },
+   "year": 1640,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se extiende durante el reinado de Carlos I, pasando por el período republicano, El Protectorado de Oliver Cromwell, y termina con la restauración de los Estuardo con Carlos II.",
+    "en": "The term English Civil War appears most often in the singular, but historians often divide the conflict into two or three separate wars. These were not restricted to England alone, as Wales was affected by the same political instabilities."
+   },
+   "videoQuery": [
+    "English Civil War Terminology",
+    "English Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto",
+    "en": "Geography"
+   },
+   "year": 1640,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Hasta la revolución, Inglaterra era una monarquía absoluta. El Parlamento inglés era tan solo un comité consultivo temporal convocado y disuelto a discreción por el monarca. A pesar de estas restricciones, a lo largo de los siglos, el Parlamento había ido ganando significativos poderes de hecho, y el monarca ya no podía ignorar al Parlamento.",
+    "en": "Each side had a geographical stronghold, such that minority elements were silenced or fled. The Royalist areas included the countryside, the Shires, the cathedral cities of York, Chester, Worcester and Oxford, and the less economically developed areas of northern and western England and Wales."
+   },
+   "videoQuery": [
+    "English Civil War Geography",
+    "English Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto",
+    "en": "Strategy and tactics"
+   },
+   "year": 1640,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En particular, el monarca necesitaba la aprobación parlamentaria para imponer nuevos impuestos.",
+    "en": "The war was of unprecedented scale for the English. During the campaign seasons, 120,000 to 150,000 soldiers would be in the field, a higher proportion of the population than were fighting in Germany in the Thirty Years' War."
+   },
+   "videoQuery": [
+    "English Civil War Strategy and tactics",
+    "English Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reinado de Carlos I de Inglaterra (1625-1649)",
+    "en": "History"
+   },
+   "year": 1583,
+   "card": {
+    "es": "1583",
+    "en": "1583"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los conflictos entre el rey y el Parlamento se agudizaron con la sucesión en el trono del hijo de Jacobo, Carlos I, cuyo absolutismo hizo que mantuviera relaciones muy tensas durante su reinado con el Parlamento inglés, que pretendía controlar sus arbitrarias creaciones de impuestos y su reformismo religioso.",
+    "en": "As King of Scots, James had become accustomed to Scotland's weak parliamentary tradition since assuming control of the Scottish government in 1583, so that upon assuming power south of the border, the new King of England was affronted by the constraints the English Parliament attempted to place on him in exchange for money."
+   },
+   "videoQuery": [
+    "English Civil War History",
+    "English Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Interregno o República (1649-1660)",
+    "en": "Political control"
+   },
+   "year": 1644,
+   "card": {
+    "es": "1644",
+    "en": "1644"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La república representaba las aspiraciones de la burguesía de una sociedad mercantilista puritana. La política pasaría a ser en gran medida impuesta por los intereses comerciales al Gobierno.",
+    "en": "After the Anglo-Scottish alliance against the Royalists, the Committee of Both Kingdoms replaced the Committee of Safety between 1644 and 1648. Parliament dissolved the Committee of Both Kingdoms when the alliance ended, but its English members continued to meet as the Derby House Committee."
+   },
+   "videoQuery": [
+    "English Civil War Political control",
+    "English Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Restauración de los Estuardo (1660-1688)",
+    "en": "Aftermath"
+   },
+   "year": 1660,
+   "card": {
+    "es": "1660",
+    "en": "1660"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1660, Carlos II restableció la monarquía y la dinastía Estuardo en Gran Bretaña, manteniendo una relativa y circunstancial tranquilidad después de terminada la guerra civil. Jacobo Estuardo, hermano de Carlos II, pasó a ser lord almirante supremo de Inglaterra.",
+    "en": "The wars left England, Scotland, and Ireland among the few countries in Europe without a monarch. In the wake of victory, many of the ideals became sidelined. The republican government of the Commonwealth of England ruled England from 1649 to 1653 and from 1659 to 1660."
+   },
+   "videoQuery": [
+    "English Civil War Aftermath",
+    "English Civil War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En ____, Carlos II restableció la monarquía y la dinastía Estuardo en Gran Bretaña, manteniendo una relativa y circunstancial tranquilidad después de terminada la guerra civil.»",
+     "en": "Which year is missing? “The republican government of the Commonwealth of England ruled England from 1649 to 1653 and from 1659 to ____.”"
+    },
+    "options": [
+     {
+      "es": "1659",
+      "en": "1659"
+     },
+     {
+      "es": "1658",
+      "en": "1658"
+     },
+     {
+      "es": "1660",
+      "en": "1660"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "En 1660, Carlos II restableció la monarquía y la dinastía Estuardo en Gran Bretaña, manteniendo una relativa y circunstancial tranquilidad después de terminada la guerra civil.",
+     "en": "The republican government of the Commonwealth of England ruled England from 1649 to 1653 and from 1659 to 1660."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Bibliografía adicional",
+    "en": "English overseas possessions"
+   },
+   "year": 1637,
+   "card": {
+    "es": "1637",
+    "en": "1637"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Ashley, Maurice, The English Civil War, Sutton. «Political iconoclasm: the destruction of Eccleshall Castle during the English Civil Wars». Post-Medieval Archaeology 50: 279-288. Bennett, Martyn, Historical Dictionary of the British and Irish Civil Wars 1637–1660, Scarecrow Press.",
+    "en": "During the English Civil War, the English overseas possessions became highly involved. In the Channel Islands, the island of Jersey and Castle Cornet in Guernsey supported the King until a surrender with honour in December 1651."
+   },
+   "videoQuery": [
+    "English Civil War English overseas possessions",
+    "English Civil War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Revolución inglesa incluye a la guerra civil inglesa y otros eventos.",
+   "Hasta la revolución, Inglaterra era una monarquía absoluta.",
+   "La república representaba las aspiraciones de la burguesía de una sociedad mercantilista puritana.",
+   "Ashley, Maurice, The English Civil War, Sutton."
+  ],
+  "en": [
+   "The English Civil War or Great Rebellion was a series of civil wars and political machinations between Royalists and Parliamentarians in the Kingdom of England from 1642 to 1651.",
+   "Each side had a geographical stronghold, such that minority elements were silenced or fled.",
+   "After the Anglo-Scottish alliance against the Royalists, the Committee of Both Kingdoms replaced the Committee of Safety between 1644 and 1648.",
+   "During the English Civil War, the English overseas possessions became highly involved."
+  ]
+ }
+}

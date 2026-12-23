@@ -1,0 +1,272 @@
+{
+ "id": "a-portuguese-empire",
+ "title": {
+  "es": "Imperio portugués",
+  "en": "Portuguese Empire"
+ },
+ "era": {
+  "year": [
+   1139,
+   1999
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Portuguese Empire",
+  "es:Imperio portugués"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio portugués",
+    "en": "Portuguese Empire"
+   },
+   "year": 1415,
+   "camera": {
+    "center": [
+     -9.1333,
+     38.7167
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "620"
+   ],
+   "markers": [
+    {
+     "place": "es:Imperio portugués",
+     "label": {
+      "es": "Imperio portugués",
+      "en": "Portuguese Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio portugués es el nombre con el que se designa al conjunto de territorios bajo la soberanía o influencia de Portugal, en diferentes fases de expansión y contracción, desde el siglo XV hasta el siglo XX. Se considera el primer imperio global de la historia, al ser el primero en abarcar territorios en varios continentes de manera simultánea.",
+    "en": "The Portuguese Empire was the first and longest lasting of the European colonial empires. Initiated during the Age of Discovery, at one point territories included parts of the Americas and Africa, along with ports and trading posts throughout Asia and Oceania."
+   },
+   "photo": "PortugueseColonialEmpire02.png",
+   "videoQuery": [
+    "Portuguese Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Formación y expansión",
+    "en": "Origins (1139–1415)"
+   },
+   "year": 1139,
+   "card": {
+    "es": "1139",
+    "en": "1139"
+   },
+   "camera": {
+    "center": [
+     -9.1333,
+     38.7167
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El imperio comenzó a configurarse durante la Era de los descubrimientos, cuando Portugal, junto con el Imperio español, ocupó un lugar preponderante en la política y la economía mundiales.",
+    "en": "The origin of the Kingdom of Portugal lay in the Reconquista, the gradual reconquest of the Iberian Peninsula from the Moors. After establishing itself as a separate kingdom in 1139, Portugal completed its reconquest of Moorish territory by reaching Algarve in 1249, but its independence continued to be threatened by neighbouring Castile until the signing of the Treaty of Ayllón in 1411."
+   },
+   "videoQuery": [
+    "Portuguese Empire Origins (1139–1415)",
+    "Portuguese Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Formación y expansión",
+    "en": "Third empire (1825–1999)"
+   },
+   "year": 1415,
+   "card": {
+    "es": "1415",
+    "en": "1415"
+   },
+   "camera": {
+    "center": [
+     -9.1333,
+     38.7167
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras las primeras plazas fuertes en el norte de África — como Ceuta, conquistada en 1415 —, los portugueses establecieron colonias y enclaves estratégicos a lo largo de la costa atlántica africana, en el océano Índico y en Asia.",
+    "en": "After the end of the Portuguese Civil War, Portugal turned to its remaining overseas territories in Africa and Asia to compensate for the loss of Brazil. The Marquis of Sá da Bandeira, several times prime-minister and minister of the Navy and Overseas pushed for the expansion of the colonies, abolitionism and a market economy to promote their economic development."
+   },
+   "videoQuery": [
+    "Portuguese Empire Third empire (1825–1999)",
+    "Portuguese Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Organización",
+    "en": "Second Empire (1663–1825)"
+   },
+   "year": 1668,
+   "card": {
+    "es": "1668",
+    "en": "1668"
+   },
+   "camera": {
+    "center": [
+     -9.1333,
+     38.7167
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante su primera fase expansiva, el imperio se estructuró principalmente en tres tipos de asentamientos: Ciudades y colonias portuguesas: fundadas como centros administrativos y militares, como Goa en la India.",
+    "en": "Spain recognised the end of the Iberian Union in 1668, with Portugal in exchange ceding Ceuta to the Spanish crown. Even before the war's final resolution, the Portuguese crown established the Overseas Council, conceived in 1642 on the short-lived model of the Council of India."
+   },
+   "videoQuery": [
+    "Portuguese Empire Second Empire (1663–1825)",
+    "Portuguese Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Organización",
+    "en": "Second Empire (1663–1825)"
+   },
+   "year": 1640,
+   "card": {
+    "es": "1640",
+    "en": "1640"
+   },
+   "camera": {
+    "center": [
+     -9.1333,
+     38.7167
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Factorías comerciales: edificaciones fortificadas en puertos estratégicos, establecidas para controlar el comercio, como Chittagong.",
+    "en": "The loss of colonies was one of the reasons that contributed to the end of Portugal's personal union with Spain in 1640, when John IV was proclaimed king of Portugal and the Portuguese Restoration War began."
+   },
+   "videoQuery": [
+    "Portuguese Empire Second Empire (1663–1825)",
+    "Portuguese Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Legado",
+    "en": "Third empire (1825–1999)"
+   },
+   "year": 1640,
+   "camera": {
+    "center": [
+     -9.1333,
+     38.7167
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio portugués dejó una profunda huella en la historia mundial a través de la difusión de la lengua portuguesa, la expansión del cristianismo y la creación de rutas marítimas intercontinentales que transformaron la economía global.",
+    "en": "Portugal benefitted above all from the most familiarity with the colonial theater and an exceptional level of native collaboration. Safeguarding them from foreign encroachment would prove a major challenge throughout most of the 19th century and until World War I."
+   },
+   "videoQuery": [
+    "Portuguese Empire Third empire (1825–1999)",
+    "Portuguese Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "First Empire (1415–1663)"
+   },
+   "year": 1415,
+   "card": {
+    "es": "1415",
+    "en": "1415"
+   },
+   "camera": {
+    "center": [
+     -9.1333,
+     38.7167
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los soldados portugueses capturaron Ceuta en 1415. A lo largo del siglo XV, los barcos portugueses organizados por Enrique el Navegante exploraron la costa oeste de África, haciendo mapas del territorio y buscando comercio, particularmente en especias, oro y esclavos.",
+    "en": "A key supporter of this policy was Infante Dom Henry the Navigator, who had been involved in the capture of Ceuta, and who took the lead role in promoting and financing Portuguese maritime exploration until his death in 1460."
+   },
+   "videoQuery": [
+    "Portuguese Empire First Empire (1415–1663)",
+    "Portuguese Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Territorios",
+    "en": "Legacy"
+   },
+   "year": 1999,
+   "card": {
+    "es": "1999",
+    "en": "1999"
+   },
+   "camera": {
+    "center": [
+     -9.1333,
+     38.7167
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La siguiente es una lista de territorios del imperio portugués dispersos en todos los continentes.",
+    "en": "Presently, the Community of Portuguese Language Countries serves as the cultural and intergovernmental successor of the Empire. Macau was returned to China on 20 December 1999, under the terms of an agreement negotiated between People's Republic of China and Portugal twelve years earlier."
+   },
+   "videoQuery": [
+    "Portuguese Empire Legacy",
+    "Portuguese Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio portugués es el nombre con el que se designa al conjunto de territorios bajo la soberanía o influencia de Portugal, en diferentes fases de expansión y contracción, desde el siglo XV hasta el siglo XX. Se considera el primer imperio global de la historia, al ser el primero en abarcar territorios en varios continentes de manera simultánea.",
+   "Tras las primeras plazas fuertes en el norte de África — como Ceuta, conquistada en 1415 —, los portugueses establecieron colonias y enclaves estratégicos a lo largo de la costa atlántica africana, en el océano Índico y en Asia.",
+   "El Imperio portugués dejó una profunda huella en la historia mundial a través de la difusión de la lengua portuguesa, la expansión del cristianismo y la creación de rutas marítimas intercontinentales que transformaron la economía global.",
+   "La siguiente es una lista de territorios del imperio portugués dispersos en todos los continentes."
+  ],
+  "en": [
+   "The Portuguese Empire was the first and longest lasting of the European colonial empires.",
+   "After the end of the Portuguese Civil War, Portugal turned to its remaining overseas territories in Africa and Asia to compensate for the loss of Brazil.",
+   "Portugal benefitted above all from the most familiarity with the colonial theater and an exceptional level of native collaboration.",
+   "Presently, the Community of Portuguese Language Countries serves as the cultural and intergovernmental successor of the Empire."
+  ]
+ }
+}

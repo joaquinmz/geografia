@@ -1,0 +1,309 @@
+{
+ "id": "a-prussia",
+ "title": {
+  "es": "Prusia",
+  "en": "Prussia"
+ },
+ "era": {
+  "year": [
+   1225,
+   1947
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Prussia",
+  "es:Prusia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Prusia",
+    "en": "Prussia"
+   },
+   "year": 1525,
+   "card": {
+    "es": "1525",
+    "en": "1525"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Prusia fue un Estado del mar Báltico, situado en la llanura nordeuropea entre Pomerania, Polonia y Lituania que existió desde finales de la Edad Media, a partir de la secularización en 1525 de la parte prusiana del Estado de la Orden Teutónica.",
+    "en": "Prussia was a German state centred on the North European Plain. It originated from the 1525 secularization act of the Prussian part of the State of the Teutonic Order. For centuries, the House of Hohenzollern ruled Prussia, expanding its size with the Prussian Army."
+   },
+   "photo": "Flag_of_the_Kingdom_of_Prussia_(1803-1892).svg",
+   "videoQuery": [
+    "Prussia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Prusia",
+    "en": "Prussia"
+   },
+   "year": 1561,
+   "card": {
+    "es": "1561",
+    "en": "1561"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los Caballeros de la orden tuvieron que trasladar su sede a Mergentheim, pero lograron conservar territorios en Livonia hasta 1561. Después de 1701, su nombre se extendió a un estado más grande surgido de Brandeburgo-Prusia, que finalmente abarcó casi toda Alemania del norte, existió hasta su abolición al final de la Segunda Guerra Mundial.",
+    "en": "Prussia, with its capital at Königsberg and then, when it became the Kingdom of Prussia in 1701, Berlin, decisively shaped the history of Germany. Prussia formed the German Empire when it united the German states in 1871."
+   },
+   "videoQuery": [
+    "Prussia",
+    "Prussia"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Después de ____, su nombre se extendió a un estado más grande surgido de Brandeburgo-Prusia, que finalmente abarcó casi toda Alemania del norte, existió hasta su abolición al final de la Segunda Guerra Mundial.»",
+     "en": "Which year is missing? “Prussia, with its capital at Königsberg and then, when it became the Kingdom of Prussia in ____, Berlin, decisively shaped the history of Germany.”"
+    },
+    "options": [
+     {
+      "es": "1701",
+      "en": "1701"
+     },
+     {
+      "es": "1688",
+      "en": "1688"
+     },
+     {
+      "es": "1680",
+      "en": "1680"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Después de 1701, su nombre se extendió a un estado más grande surgido de Brandeburgo-Prusia, que finalmente abarcó casi toda Alemania del norte, existió hasta su abolición al final de la Segunda Guerra Mundial.",
+     "en": "Prussia, with its capital at Königsberg and then, when it became the Kingdom of Prussia in 1701, Berlin, decisively shaped the history of Germany."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Etimología",
+    "en": "Territory"
+   },
+   "year": 1525,
+   "card": {
+    "es": "1525",
+    "en": "1525"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El nombre de Prusia tiene su origen en los prusios, pueblos de procedencia báltica que fueron sometidos por la Orden Teutónica en el siglo XIII, lo que más tarde daría lugar al Ducado de Prusia en 1525.",
+    "en": "Before its abolition, the territory of the Free State of Prussia included the provinces of East Prussia; Brandenburg; Saxony; Pomerania; Rhineland; Westphalia; Silesia; Schleswig-Holstein; Hanover; Hesse-Nassau; and a small detached area in the south called Hohenzollern, the ancestral home of the Prussian ruling family."
+   },
+   "videoQuery": [
+    "Prussia Territory",
+    "Prussia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Territory"
+   },
+   "year": 1525,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los prusianos o prusios originales eran principalmente cazadores y ganaderos, hablaban una lengua perteneciente al grupo báltico de la familia de las lenguas indoeuropeas. Estos primeros prusianos estaban emparentados con los letones y lituanos y vivían en tribus en la entonces densamente boscosa región entre los ríos Vístula y Neman.",
+    "en": "The land that the Teutonic Knights occupied was flat and covered with fertile soil. The area was perfectly suited to the large-scale raising of wheat. The rise of early Prussia was based on the raising and selling of wheat."
+   },
+   "videoQuery": [
+    "Prussia Territory",
+    "Prussia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1225,
+   "card": {
+    "es": "1225",
+    "en": "1225"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los primeros intentos de convertir a los prusianos al cristianismo, en particular los realizados por san Adalberto y san Bruno de Querfurt a principios del siglo XI, fueron infructuosos.",
+    "en": "In 1225, he expelled them, and they transferred their operations to the Baltic Sea area. Konrad I, the Polish Duke of Masovia, had unsuccessfully attempted to conquer pagan Prussia in 1219 and 1222 during the Northern Crusades."
+   },
+   "videoQuery": [
+    "Prussia History",
+    "Prussia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sucesor legal de Prusia",
+    "en": "Administrative and constitutional frameworks"
+   },
+   "year": 1541,
+   "card": {
+    "es": "1541",
+    "en": "1541"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los estados federados que se encuentran en el antiguo territorio del Estado Libre de Prusia son legalmente los sucesores de Prusia, particularmente en términos de derecho estatal e internacional. Por ejemplo, el estado de Renania del Norte-Westfalia está obligado a respetar el Concordato que el Estado Libre de Prusia concluyó con la Santa Sede.",
+    "en": "This was because of concessions made by Elector Joachim II Hector in 1541 in return for financial aid by the estates; however, the Kreditwerk went bankrupt between 1618 and 1625."
+   },
+   "videoQuery": [
+    "Prussia Administrative and constitutional frameworks",
+    "Prussia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Remanentes de Prusia en la actualidad",
+    "en": "Continuation of Prussian traditions"
+   },
+   "year": 1947,
+   "card": {
+    "es": "1947",
+    "en": "1947"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A pesar de la disolución política del estado prusiano en 1947, varios aspectos se han conservado. El Tribunal Constitucional de Alemania ha dictaminado que el sujeto de derecho internacional \"Imperio alemán\" no ha perecido y que la República Federal de Alemania no es su sucesor legal, pero es idéntico a él como sujeto de derecho internacional.",
+    "en": "Despite its dissolution in 1947, many aspects of Prussia have been preserved to this day in everyday life, in culture, in sport and even in names."
+   },
+   "videoQuery": [
+    "Prussia Continuation of Prussian traditions",
+    "Prussia"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «A pesar de la disolución política del estado prusiano en ____, varios aspectos se han conservado.»",
+     "en": "Which year is missing? “Despite its dissolution in ____, many aspects of Prussia have been preserved to this day in everyday life, in culture, in sport and even in names.”"
+    },
+    "options": [
+     {
+      "es": "1947",
+      "en": "1947"
+     },
+     {
+      "es": "1939",
+      "en": "1939"
+     },
+     {
+      "es": "1932",
+      "en": "1932"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "A pesar de la disolución política del estado prusiano en 1947, varios aspectos se han conservado.",
+     "en": "Despite its dissolution in 1947, many aspects of Prussia have been preserved to this day in everyday life, in culture, in sport and even in names."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Características",
+    "en": "Continuation of Prussian traditions"
+   },
+   "year": 1947,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El estado de Prusia difiere significativamente del de otras potencias europeas como Francia o Inglaterra, ya que el reino surgido en 1701 no fue consecuencia del desarrollo histórico de un pueblo.",
+    "en": "The German states on the former territory of the Free State of Prussia are successor states to Prussia in legal terms, particularly in terms of constitutional and international law. For example, the state of North Rhine-Westphalia is bound to the concordat that the Free State of Prussia concluded with the Holy See."
+   },
+   "videoQuery": [
+    "Prussia Continuation of Prussian traditions",
+    "Prussia"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Prusia fue un Estado del mar Báltico, situado en la llanura nordeuropea entre Pomerania, Polonia y Lituania que existió desde finales de la Edad Media, a partir de la secularización en 1525 de la parte prusiana del Estado de la Orden Teutónica.",
+   "El nombre de Prusia tiene su origen en los prusios, pueblos de procedencia báltica que fueron sometidos por la Orden Teutónica en el siglo XIII, lo que más tarde daría lugar al Ducado de Prusia en 1525.",
+   "Los estados federados que se encuentran en el antiguo territorio del Estado Libre de Prusia son legalmente los sucesores de Prusia, particularmente en términos de derecho estatal e internacional.",
+   "El estado de Prusia difiere significativamente del de otras potencias europeas como Francia o Inglaterra, ya que el reino surgido en 1701 no fue consecuencia del desarrollo histórico de un pueblo."
+  ],
+  "en": [
+   "Prussia was a German state centred on the North European Plain.",
+   "Before its abolition, the territory of the Free State of Prussia included the provinces of East Prussia; Brandenburg; Saxony; Pomerania; Rhineland; Westphalia; Silesia; Schleswig-Holstein; Hanover; Hesse-Nassau; and a small detached area in the south called Hohenzollern, the ancestral home of the Prussian ruling family.",
+   "This was because of concessions made by Elector Joachim II Hector in 1541 in return for financial aid by the estates; however, the Kreditwerk went bankrupt between 1618 and 1625.",
+   "The German states on the former territory of the Free State of Prussia are successor states to Prussia in legal terms, particularly in terms of constitutional and international law."
+  ]
+ }
+}

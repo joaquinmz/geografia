@@ -1,0 +1,276 @@
+{
+ "id": "a-industrial-revolution",
+ "title": {
+  "es": "Revolución Industrial",
+  "en": "Industrial Revolution"
+ },
+ "era": {
+  "year": [
+   1750,
+   1820
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Industrial Revolution",
+  "es:Revolución Industrial"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución Industrial",
+    "en": "Industrial Revolution"
+   },
+   "year": 1760,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución Industrial o Primera Revolución Industrial fue el proceso de transformación económica, social y tecnológica que se inició en la segunda mitad del XVIII con la invención y aplicación práctica de la máquina de vapor perfeccionada por James Watt en el Reino de Gran Bretaña y que se extendió décadas después a gran parte…",
+    "en": "The Industrial Revolution, sometimes called the First Industrial Revolution in contrast to the subsequent Second Industrial Revolution, was a transitional period of the global economy toward more widespread, efficient and stable manufacturing processes, succeeding the Second Agricultural Revolution."
+   },
+   "photo": "Powerloom_weaving_in_1835.jpg",
+   "videoQuery": [
+    "Industrial Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes y causas",
+    "en": "Etymology"
+   },
+   "year": 1799,
+   "card": {
+    "es": "1799",
+    "en": "1799"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los inicios de la industrialización europea hay que buscarlos en la Edad Moderna.",
+    "en": "The earliest recorded use of \"Industrial Revolution\" was in 1799 by French envoy Louis-Guillaume Otto, announcing that France had entered the race to industrialise."
+   },
+   "videoQuery": [
+    "Industrial Revolution Etymology",
+    "Industrial Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Gran Bretaña",
+    "en": "Etymology"
+   },
+   "year": 1811,
+   "card": {
+    "es": "1811",
+    "en": "1811"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución Industrial se originó en Inglaterra a causa de diversos factores, cuya elucidación es uno de los temas historiográficos más trascendentes.",
+    "en": "Raymond Williams states: \"The idea of a new social order based on major industrial change was clear in Southey and Owen, between 1811–18, and was implicit as early as Blake in the early 1790s and Wordsworth at the turn of the century.\" The term Industrial Revolution applied to technological change became more common by the…"
+   },
+   "videoQuery": [
+    "Industrial Revolution Etymology",
+    "Industrial Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "El comercio internacional",
+    "en": "Social effects"
+   },
+   "year": 1811,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Sin embargo, y a pesar de todos los factores anteriores, la Revolución Industrial no hubiese podido prosperar sin el concurso y el desarrollo de los transportes, que llevarán las mercancías producidas en la fábrica hasta los mercados donde se consumían.",
+    "en": "The Industrial Revolution effectively asked the social question, demanding new ideas for managing large groups. Visible poverty, growing population and materialistic wealth, caused tensions between the richest and poorest. These tensions were sometimes violently released and led to philosophical ideas such as socialism, communism and anarchism."
+   },
+   "videoQuery": [
+    "Industrial Revolution Social effects",
+    "Industrial Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Transportes",
+    "en": "Social effects"
+   },
+   "year": 1811,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El ferrocarril, nacido en el siglo XVIII, es uno de los grandes protagonistas de la Revolución Industrial.",
+    "en": "Prior to the Industrial Revolution, most were employed in agriculture as self-employed farmers, tenants, landless agricultural labourers. It was common for families to spin yarn, weave cloth and make their clothing."
+   },
+   "videoQuery": [
+    "Industrial Revolution Social effects",
+    "Industrial Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias",
+    "en": "Beyond Great Britain"
+   },
+   "year": 1809,
+   "card": {
+    "es": "1809",
+    "en": "1809"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La existencia de controles fronterizos más intensos evitaron la propagación de enfermedades y disminuyó la propagación de epidemias como las ocurridas en tiempos anteriores.",
+    "en": "Typically, the technology was purchased from Britain, or British engineers and entrepreneurs moved abroad in search of opportunities. By 1809, part of the Ruhr in Westphalia was called 'Miniature England' because of its similarities."
+   },
+   "videoQuery": [
+    "Industrial Revolution Beyond Great Britain",
+    "Industrial Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Etapas de la Revolución Industrial",
+    "en": "Industrial Revolution"
+   },
+   "year": 1750,
+   "card": {
+    "es": "1750",
+    "en": "1750"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución Industrial estuvo dividida en dos etapas: la primera del año 1750 hasta 1840, y la segunda de 1880 hasta 1914. Todos estos cambios trajeron consigo consecuencias tales como:",
+    "en": "Beginning in Great Britain around 1760, the Industrial Revolution had spread to continental Europe and the United States by about 1840. This transition included going from hand production methods to machines; new chemical manufacturing and iron production processes; the increasing use of water power and steam power; the development of machine tools; and rise of the mechanised factory system."
+   },
+   "videoQuery": [
+    "Industrial Revolution",
+    "Industrial Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La Revolución Industrial estuvo dividida en dos etapas: la primera del año 1750 hasta ____, y la segunda de 1880 hasta 1914.»",
+     "en": "Which year is missing? “Beginning in Great Britain around 1760, the Industrial Revolution had spread to continental Europe and the United States by about ____.”"
+    },
+    "options": [
+     {
+      "es": "1830",
+      "en": "1830"
+     },
+     {
+      "es": "1825",
+      "en": "1825"
+     },
+     {
+      "es": "1840",
+      "en": "1840"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "La Revolución Industrial estuvo dividida en dos etapas: la primera del año 1750 hasta 1840, y la segunda de 1880 hasta 1914.",
+     "en": "Beginning in Great Britain around 1760, the Industrial Revolution had spread to continental Europe and the United States by about 1840."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Principios fundamentales de la industria",
+    "en": "Philosophical views"
+   },
+   "year": 1750,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Uno de los principios fundamentales de la industria moderna es que nunca considera a los procesos de producción como definitivos o acabados. Su base técnico-científica es revolucionaria, generando así el problema de la obsolescencia tecnológica en períodos cada vez más breves.",
+    "en": "The industrial revolution has been criticised by some for aiding ecosystem collapse, mental illness, pollution and detrimental social systems. It has also been criticised for valuing profits over life and human comfort."
+   },
+   "videoQuery": [
+    "Industrial Revolution Philosophical views",
+    "Industrial Revolution"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Revolución Industrial o Primera Revolución Industrial fue el proceso de transformación económica, social y tecnológica que se inició en la segunda mitad del XVIII con la invención y aplicación práctica de la máquina de vapor perfeccionada por James Watt en el Reino de Gran Bretaña y que se extendió décadas después a gran parte…",
+   "La Revolución Industrial se originó en Inglaterra a causa de diversos factores, cuya elucidación es uno de los temas historiográficos más trascendentes.",
+   "La existencia de controles fronterizos más intensos evitaron la propagación de enfermedades y disminuyó la propagación de epidemias como las ocurridas en tiempos anteriores.",
+   "Uno de los principios fundamentales de la industria moderna es que nunca considera a los procesos de producción como definitivos o acabados."
+  ],
+  "en": [
+   "The Industrial Revolution, sometimes called the First Industrial Revolution in contrast to the subsequent Second Industrial Revolution, was a transitional period of the global economy toward more widespread, efficient and stable manufacturing processes, succeeding the Second Agricultural Revolution.",
+   "Raymond Williams states: \"The idea of a new social order based on major industrial change was clear in Southey and Owen, between 1811–18, and was implicit as early as Blake in the early 1790s and Wordsworth at the turn of the century.\" The term Industrial Revolution applied to technological change became more common by the…",
+   "Typically, the technology was purchased from Britain, or British engineers and entrepreneurs moved abroad in search of opportunities.",
+   "The industrial revolution has been criticised by some for aiding ecosystem collapse, mental illness, pollution and detrimental social systems."
+  ]
+ }
+}

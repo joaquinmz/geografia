@@ -1,0 +1,272 @@
+{
+ "id": "a-cossack-hetmanate",
+ "title": {
+  "es": "Hetmanato cosaco",
+  "en": "Cossack Hetmanate"
+ },
+ "era": {
+  "year": [
+   1648,
+   1764
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Cossack Hetmanate",
+  "es:Hetmanato cosaco"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Hetmanato cosaco",
+    "en": "Cossack Hetmanate"
+   },
+   "year": 1648,
+   "card": {
+    "es": "1648",
+    "en": "1648"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Hetmanato fue un Estado cosaco localizado en las regiones centrales y noroccidentales de la actual Ucrania que existió entre los años 1648 y 1764. El Hetmanato se estableció tras la rebelión de Jmelnitski.",
+    "en": "The Hetmanate existed between 1648 and 1764, although its administrative-judicial system persisted until 1781. The Hetmanate was legally recognized to be in the eastern territories of the Polish–Lithuanian Commonwealth by the Treaty of Zboriv, signed on August 18, 1649 by Bohdan Khmelnytsky and Adam Kysil, as a result of the Khmelnytsky Uprising."
+   },
+   "photo": "Flag_of_the_Cossack_Hetmanate.svg",
+   "videoQuery": [
+    "Cossack Hetmanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Hetmanato cosaco",
+    "en": "History"
+   },
+   "year": 1648,
+   "card": {
+    "es": "1648",
+    "en": "1648"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Bogdán Jmelnitski fue el primer atamán y gobernó entre 1648 y 1657, dirigiendo a los regimientos cosacos del Sich de Zaporiyia y a tropas compuestas por pobladores ucranianos contra la República de las Dos Naciones.",
+    "en": "The Hetmanate emerged as a result of a major Cossack uprising in the Polish–Lithuanian Commonwealth, which broke out in 1648 in Ukrainian lands under the leadership of Bohdan Khmelnytsky."
+   },
+   "videoQuery": [
+    "Cossack Hetmanate History",
+    "Cossack Hetmanate"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Bogdán Jmelnitski fue el primer atamán y gobernó entre ____ y 1657, dirigiendo a los regimientos cosacos del Sich de Zaporiyia y a tropas compuestas por pobladores ucranianos contra la República de las Dos Naciones.»",
+     "en": "Which year is missing? “The Hetmanate emerged as a result of a major Cossack uprising in the Polish–Lithuanian Commonwealth, which broke out in ____ in Ukrainian lands under the leadership of Bohdan Khmelnytsky.”"
+    },
+    "options": [
+     {
+      "es": "1649",
+      "en": "1649"
+     },
+     {
+      "es": "1647",
+      "en": "1647"
+     },
+     {
+      "es": "1648",
+      "en": "1648"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Bogdán Jmelnitski fue el primer atamán y gobernó entre 1648 y 1657, dirigiendo a los regimientos cosacos del Sich de Zaporiyia y a tropas compuestas por pobladores ucranianos contra la República de las Dos Naciones.",
+     "en": "The Hetmanate emerged as a result of a major Cossack uprising in the Polish–Lithuanian Commonwealth, which broke out in 1648 in Ukrainian lands under the leadership of Bohdan Khmelnytsky."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Name"
+   },
+   "year": 1648,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Bajo el gobierno de la República de las Dos Naciones, el campesinado ucraniano sintió cada vez más la opresión de la servidumbre por parte de la alta nobleza polaca, del mismo modo, la población de las ciudades estaba descontenta con la falta de autogobierno y la baja nobleza no tenía los mismos derechos y las mismas oportunidades que la alta nobleza.",
+    "en": "Despite not being centered in Zaporizhia, the host's name was derived from Cossacks centered on the Zaporizhian Sich, as well as a general name for Ukrainian Cossacks as a political and military organization."
+   },
+   "videoQuery": [
+    "Cossack Hetmanate Name",
+    "Cossack Hetmanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Government"
+   },
+   "year": 1648,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los ortodoxos vieron claramente la diferencia entre sus derechos y los derechos de los católicos.",
+    "en": "The state supreme power belonged to the General Cossack Council, while the office of head of state was presided by the Hetman. There also was an important advising body Council of Officers."
+   },
+   "videoQuery": [
+    "Cossack Hetmanate Government",
+    "Cossack Hetmanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Gobierno",
+    "en": "Government"
+   },
+   "year": 1648,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El control del estado pertenecía al Consejo Militar General Cosaco, mientras que la oficina del jefe de Estado estaba presidida por el hetman. También hubo un importante órgano asesor, el Consejo de Oficiales.",
+    "en": "The hetman was initially chosen by the General Council, consisting of all Cossacks, townspeople, clergy, and even peasants. By the end of the 17th century, however, its role became more ceremonial as the hetman came to be chosen by the Council of Officers and the Hetmanate itself was turning into an authoritarian state."
+   },
+   "videoQuery": [
+    "Cossack Hetmanate Government",
+    "Cossack Hetmanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Divisiones administrativas",
+    "en": "Administrative divisions"
+   },
+   "year": 1649,
+   "card": {
+    "es": "1649",
+    "en": "1649"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Hetmanato se dividió en distritos militares-administrativos conocidos como distritos del regimiento cuyo número fluctuaba con el tamaño del territorio del Hetmanato. En 1649, cuando el Hetmanato controlaba las márgenes Derecha y Izquierda del río Dniéper, incluía 16 de esos distritos.",
+    "en": "All of them were situated within the Kyiv Voivodeship. According to the Treaty of Zboriv, there were 23 regiments. In 1649, when the Hetmanate controlled both the right and left banks, it included 16 such districts."
+   },
+   "videoQuery": [
+    "Cossack Hetmanate Administrative divisions",
+    "Cossack Hetmanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cultura",
+    "en": "Culture"
+   },
+   "year": 1649,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Hetmanato coincidió con un período de florecimiento cultural en Ucrania, particularmente durante el reinado del hetman Iván Mazepa. Los visitantes extranjeros se sorprendían sobre el alto nivel de alfabetización, incluso entre la gente común, en el Hetmanato.",
+    "en": "The Hetmanate coincided with a period of cultural flowering in Ukraine, particularly during the reign of hetman Ivan Mazepa. In the construction of dwellings, for a long time, the type of \"house in two halves\" characteristic of Ukrainian housing was preserved,but in the case of the Cossack Starshyna society, they differed in the number of rooms and interior decoration."
+   },
+   "videoQuery": [
+    "Cossack Hetmanate Culture",
+    "Cossack Hetmanate"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sociedad",
+    "en": "Culture"
+   },
+   "year": 1649,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La estructura social del Hetmanato consistía en cinco grupos: la nobleza, los cosacos, el clero, la gente del pueblo y los campesinos. Como en el caso de Polonia, la nobleza continuó siendo la clase social dominante durante el Hetmanato, aunque su composición y fuente de legitimidad dentro de la nueva sociedad había cambiado radicalmente.",
+    "en": "In many respects, the interior of the home of the Cossack Starshyna still resembled folk dwellings. The traditions of painting windows, doors, strollers, and baby carriages were preserved. The inner walls of the houses were covered with wallpaper."
+   },
+   "videoQuery": [
+    "Cossack Hetmanate Culture",
+    "Cossack Hetmanate"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Hetmanato fue un Estado cosaco localizado en las regiones centrales y noroccidentales de la actual Ucrania que existió entre los años 1648 y 1764.",
+   "Bajo el gobierno de la República de las Dos Naciones, el campesinado ucraniano sintió cada vez más la opresión de la servidumbre por parte de la alta nobleza polaca, del mismo modo, la población de las ciudades estaba descontenta con la falta de autogobierno y la baja nobleza no tenía los mismos derechos y las mismas oportunidades que la alta nobleza.",
+   "El Hetmanato se dividió en distritos militares-administrativos conocidos como distritos del regimiento cuyo número fluctuaba con el tamaño del territorio del Hetmanato.",
+   "La estructura social del Hetmanato consistía en cinco grupos: la nobleza, los cosacos, el clero, la gente del pueblo y los campesinos."
+  ],
+  "en": [
+   "The Hetmanate existed between 1648 and 1764, although its administrative-judicial system persisted until 1781.",
+   "Despite not being centered in Zaporizhia, the host's name was derived from Cossacks centered on the Zaporizhian Sich, as well as a general name for Ukrainian Cossacks as a political and military organization.",
+   "All of them were situated within the Kyiv Voivodeship.",
+   "In many respects, the interior of the home of the Cossack Starshyna still resembled folk dwellings."
+  ]
+ }
+}

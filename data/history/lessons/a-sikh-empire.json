@@ -1,0 +1,284 @@
+{
+ "id": "a-sikh-empire",
+ "title": {
+  "es": "Imperio sij",
+  "en": "Sikh Empire"
+ },
+ "era": {
+  "year": [
+   1605,
+   1849
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Sikh Empire",
+  "es:Imperio sij"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio sij",
+    "en": "Sikh Empire"
+   },
+   "year": 1799,
+   "card": {
+    "es": "1799",
+    "en": "1799"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio sij fue un reino entre los años 1799 y 1849, formado bajo el liderazgo del maharajá Ranjit Singh. Fue el primer estado que tuvo al sijismo como religión oficial.",
+    "en": "The Sikh Empire was a regional power based in the Punjab region of South Asia. It existed from 1799, when Maharaja Ranjit Singh captured Lahore, to 1849, when it was defeated and annexed by the British East India Company following the Second Anglo-Sikh War."
+   },
+   "photo": "Flag_of_the_Sikh_Empire.svg",
+   "videoQuery": [
+    "Sikh Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio sij",
+    "en": "Terminology"
+   },
+   "year": 1849,
+   "card": {
+    "es": "1849",
+    "en": "1849"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los sijes se independizaron del Imperio durrani y crearon el suyo propio. La Compañía de las Indias orientales quiso conquistar el imperio, lo que supuso una serie de guerras que desmembraron al mismo, produciéndose el fin de este en el año 1849, momento en que a manos de los británicos.",
+    "en": "The empire is also referred to as the Lahore State, such as in contemporary British maps. The term Lahore Darbar refers to the Sikh court at Lahore of the empire's ruling government."
+   },
+   "videoQuery": [
+    "Sikh Empire Terminology",
+    "Sikh Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "History"
+   },
+   "year": 1849,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Religión sij comenzó en la época de la conquista del norte de la India por parte de Babur, el fundador del Imperio mogol. Su nieto, Akbar el Grande, apoyó la libertad religiosa y, después de visitar el langar de Guru Amar Das, tuvo una impresión favorable del sijismo.",
+    "en": "Sikhism originated in the 16th-century Punjab with the teachings of Guru Nanak. Initially a pacifist faith, the followers of Sikhism became increasingly militarised owing to their conflicts with the Mughal Empire and the killing of their gurus, Guru Arjan and Guru Tegh Bahadur, on the orders of Mughal emperors."
+   },
+   "videoQuery": [
+    "Sikh Empire History",
+    "Sikh Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "History"
+   },
+   "year": 1605,
+   "card": {
+    "es": "1605",
+    "en": "1605"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Como resultado de su visita, donó tierras al langar y los mogoles no tuvieron ningún conflicto con los gurús Sij hasta su muerte en 1605. Su sucesor Jahangir, sin embargo, veía a los Sij como una amenaza política.",
+    "en": "With the decline of Mughal power after the death of Aurangzeb in 1707, the tenth and last Sikh guru Gobind Singh established a militia known as Khalsa Fauj. The first Sikh state led by Banda Singh Bahadur was short-lived, but by the mid-18th century a confederation of twelve Sikh states, known as misls, was firmly established in central and eastern Punjab."
+   },
+   "videoQuery": [
+    "Sikh Empire History",
+    "Sikh Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Período de Dal Khalsa",
+    "en": "Timeline"
+   },
+   "year": 1716,
+   "card": {
+    "es": "1716",
+    "en": "1716"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El período comprendido entre 1716 y 1799 fue una época muy turbulenta política y militarmente en la región de Punjab.",
+    "en": "1699: Formation of the Khalsa by Guru Gobind Singh. 1710–1716: Banda Singh defeats the Mughals and declares Khalsa rule. 1716–1738: Mughals take back territorial control for two decades but Sikhs engage in guerrilla warfare"
+   },
+   "videoQuery": [
+    "Sikh Empire Timeline",
+    "Sikh Empire"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El período comprendido entre ____ y 1799 fue una época muy turbulenta política y militarmente en la región de Punjab.»",
+     "en": "Which year is missing? “1710–____: Banda Singh defeats the Mughals and declares Khalsa rule.”"
+    },
+    "options": [
+     {
+      "es": "1716",
+      "en": "1716"
+     },
+     {
+      "es": "1710",
+      "en": "1710"
+     },
+     {
+      "es": "1707",
+      "en": "1707"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El período comprendido entre 1716 y 1799 fue una época muy turbulenta política y militarmente en la región de Punjab.",
+     "en": "1710–1716: Banda Singh defeats the Mughals and declares Khalsa rule."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Período de Dal Khalsa",
+    "en": "Administration and state"
+   },
+   "year": 1716,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Esto fue causado por el declive general del imperio mogol que dejó un vacío de poder en la región que finalmente fue llenada por los sij de Dal Khalsa, que significa \"ejército de Khalsa\" o \"partido de Khalsa\", a fines del siglo XVIII.",
+    "en": "The ruling court was diverse and under the ultimate command of the ruling maharaja, who was the \"drum of the Khalsa\". In-theory, the Sikh court was based on the Khalsa ideals propounded by Guru Gobind Singh yet the court was secular in-practice."
+   },
+   "videoQuery": [
+    "Sikh Empire Administration and state",
+    "Sikh Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio",
+    "en": "Demography"
+   },
+   "year": 1801,
+   "card": {
+    "es": "1801",
+    "en": "1801"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El inicio formal del Imperio Sij se produjo con la unificación de los Misls en 1801, creando un estado político unificado.",
+    "en": "The religious demography of the empire is estimated to have been just over 10% to 12% Sikh, 80% Muslim, and just under 10% Hindu. Surjit Hans gave different numbers by retrospectively projecting the 1881 census, putting Muslims at 51%, Hindus at 40% and Sikhs at around 8%, the remaining 1% being Europeans."
+   },
+   "videoQuery": [
+    "Sikh Empire Demography",
+    "Sikh Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Declive",
+    "en": "Demography"
+   },
+   "year": 1839,
+   "card": {
+    "es": "1839",
+    "en": "1839"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de la muerte de Ranjit Singh en 1839, el imperio se vio gravemente debilitado por las divisiones internas y la mala gestión política. Esta oportunidad fue utilizada por la Compañía Británica de las Indias Orientales para atacar y debilitar al imperio, dando inicio a las guerras anglo-sij.",
+    "en": "The population of the Sikh empire during the time of Ranjit Singh's rule was estimated to be around 12 million people. There were 8.4 million Muslims, 2.88 million Hindus and 722,000 Sikhs."
+   },
+   "videoQuery": [
+    "Sikh Empire Demography",
+    "Sikh Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio sij fue un reino entre los años 1799 y 1849, formado bajo el liderazgo del maharajá Ranjit Singh.",
+   "La Religión sij comenzó en la época de la conquista del norte de la India por parte de Babur, el fundador del Imperio mogol.",
+   "Esto fue causado por el declive general del imperio mogol que dejó un vacío de poder en la región que finalmente fue llenada por los sij de Dal Khalsa, que significa \"ejército de Khalsa\" o \"partido de Khalsa\", a fines del siglo XVIII.",
+   "Después de la muerte de Ranjit Singh en 1839, el imperio se vio gravemente debilitado por las divisiones internas y la mala gestión política."
+  ],
+  "en": [
+   "The Sikh Empire was a regional power based in the Punjab region of South Asia.",
+   "Sikhism originated in the 16th-century Punjab with the teachings of Guru Nanak.",
+   "The ruling court was diverse and under the ultimate command of the ruling maharaja, who was the \"drum of the Khalsa\".",
+   "The population of the Sikh empire during the time of Ranjit Singh's rule was estimated to be around 12 million people."
+  ]
+ }
+}

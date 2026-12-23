@@ -1,0 +1,280 @@
+{
+ "id": "a-war-of-the-austrian-succession",
+ "title": {
+  "es": "Guerra de sucesión austríaca",
+  "en": "War of the Austrian Succession"
+ },
+ "era": {
+  "year": [
+   1740,
+   1748
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:War of the Austrian Succession",
+  "es:Guerra de sucesión austríaca"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra de sucesión austríaca",
+    "en": "War of the Austrian Succession"
+   },
+   "year": 1740,
+   "card": {
+    "es": "1740",
+    "en": "1740"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra de sucesión austríaca, también conocida como guerra de la Pragmática o guerra de la Pragmática Sanción, fue un conflicto bélico que involucró a la mayoría de las potencias de Europa sobre el tema de la sucesión de la archiduquesa María Teresa en la Monarquía de los Habsburgo.",
+    "en": "The War of the Austrian Succession, 1740 to 1748, was a conflict between the European great powers, fought primarily in Europe, the Atlantic Ocean and Mediterranean Sea. Related conflicts include King George's War, the War of Jenkins' Ear, the First Carnatic War, and the First and Second Silesian Wars."
+   },
+   "photo": "War_of_The_Austrian_Succesion_Collage_1.jpg",
+   "videoQuery": [
+    "War of the Austrian Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1740,
+   "card": {
+    "es": "1740",
+    "en": "1740"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La causa inmediata de la guerra fue la muerte en 1740 del emperador Carlos VI y la herencia de la monarquía de los Habsburgo, a menudo denominada colectivamente como Austria.",
+    "en": "The immediate cause of the war was the death of Emperor Charles VI in 1740 and the inheritance of the Habsburg monarchy, often collectively referred to as Austria."
+   },
+   "videoQuery": [
+    "War of the Austrian Succession Background",
+    "War of the Austrian Succession"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La causa inmediata de la guerra fue la muerte en ____ del emperador Carlos VI y la herencia de la monarquía de los Habsburgo, a menudo denominada colectivamente como Austria.»",
+     "en": "Which year is missing? “The immediate cause of the war was the death of Emperor Charles VI in ____ and the inheritance of the Habsburg monarchy, often collectively referred to as Austria.”"
+    },
+    "options": [
+     {
+      "es": "1740",
+      "en": "1740"
+     },
+     {
+      "es": "1739",
+      "en": "1739"
+     },
+     {
+      "es": "1741",
+      "en": "1741"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La causa inmediata de la guerra fue la muerte en 1740 del emperador Carlos VI y la herencia de la monarquía de los Habsburgo, a menudo denominada colectivamente como Austria.",
+     "en": "The immediate cause of the war was the death of Emperor Charles VI in 1740 and the inheritance of the Habsburg monarchy, often collectively referred to as Austria."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Estrategias",
+    "en": "Strategies"
+   },
+   "year": 1740,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante gran parte del siglo XVIII, Francia manejó sus guerras de la misma manera. Dejaría que sus colonias se defendieran solas, ofreciendo solo una ayuda mínima, anticipando que la lucha por las colonias probablemente se perdería de todos modos.",
+    "en": "On land, the fighting focused on three main theatres; Central Europe, Italy, and the Austrian Netherlands, along with a wider naval conflict. The war itself can be divided into three separate but connected conflicts, the first being the Silesian Wars between Prussia and Austria."
+   },
+   "videoQuery": [
+    "War of the Austrian Succession Strategies",
+    "War of the Austrian Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "Campaña de Silesia de 1740",
+    "en": "Campaign of 1740"
+   },
+   "year": 1740,
+   "card": {
+    "es": "1740",
+    "en": "1740"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El rey de Prusia Federico II el Grande precipitó la guerra al invadir y ocupar Silesia en 1740. De un lado se encontraba la alianza formada por Baviera, Prusia, Sajonia, Francia, España y Cerdeña. Por otro, Austria, apoyada por las Provincias Unidas y Gran Bretaña.",
+    "en": "Frederick II succeeded his father Frederick William as king of Prussia on 31 May 1740 at the age of 28. Although Prussia had increased in importance over the prior few decades, its disparate and scattered territories limited its power, a reality Frederick intended to change."
+   },
+   "videoQuery": [
+    "War of the Austrian Succession Campaign of 1740",
+    "War of the Austrian Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "Campaña de Bohemia de 1741",
+    "en": "Campaign of 1741"
+   },
+   "year": 1741,
+   "card": {
+    "es": "1741",
+    "en": "1741"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A principios de año, un nuevo Ejército austríaco, al mando del general Wilhelm Reinhard von Neipperg marchó sobre Brieg, amenazando con cortar la retirada de los prusianos. El 10 de abril de 1741, el ejército de Federico II se enfrentó a los austríacos en los campos nevados cerca de Mollwitz.",
+    "en": "Early in the year, an Austrian army under von Neipperg relieved Neisse, and marched on Brzeg, and on 10 April, the two armies met at Mollwitz. Frederick made a series of mistakes in his first battle, and came so close to defeat, he left the battlefield to avoid capture."
+   },
+   "videoQuery": [
+    "War of the Austrian Succession Campaign of 1741",
+    "War of the Austrian Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "Campañas de 1742",
+    "en": "Campaign of 1740"
+   },
+   "year": 1741,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La toma de Praga por Federico II de Prusia y la toma de Moravia por el Emperador Carlos VII por la toma de Baviera por los austríacos Comenzó la 2.º Guerra de Silesia.",
+    "en": "The death of Emperor Charles VI on 20 October 1740 provided him with an ideal opportunity to acquire resource-rich land in Silesia, but he needed to do so before Augustus of Saxony and Poland could pre-empt him."
+   },
+   "videoQuery": [
+    "War of the Austrian Succession Campaign of 1740",
+    "War of the Austrian Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "Campañas de 1745",
+    "en": "Campaign of 1743"
+   },
+   "year": 1741,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La lucha se concentró en Países Flamencos.",
+    "en": "Divided at the top, and their troops weakened by disease, the Franco-Bavarian forces offered limited resistance to the Austrian advance; on 9 May, the Bavarians were defeated outside Simbach, by Charles of Lorraine."
+   },
+   "videoQuery": [
+    "War of the Austrian Succession Campaign of 1743",
+    "War of the Austrian Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "Campañas de Italia (1741-1747)",
+    "en": "Campaign of 1744"
+   },
+   "year": 1744,
+   "card": {
+    "es": "1744",
+    "en": "1744"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En Italia se enfrentaron españoles y franceses, por un lado, y austriacos por otro.",
+    "en": "Over the winter, 12,000 French troops and transports were assembled at Dunkirk. In the February of 1744, the Battle of Toulon, a combined Franco-Spanish fleet fought an indecisive action with a Royal Navy squadron commanded by Thomas Mathews."
+   },
+   "videoQuery": [
+    "War of the Austrian Succession Campaign of 1744",
+    "War of the Austrian Succession"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra de sucesión austríaca, también conocida como guerra de la Pragmática o guerra de la Pragmática Sanción, fue un conflicto bélico que involucró a la mayoría de las potencias de Europa sobre el tema de la sucesión de la archiduquesa María Teresa en la Monarquía de los Habsburgo.",
+   "Durante gran parte del siglo XVIII, Francia manejó sus guerras de la misma manera.",
+   "La toma de Praga por Federico II de Prusia y la toma de Moravia por el Emperador Carlos VII por la toma de Baviera por los austríacos Comenzó la 2.º Guerra de Silesia.",
+   "En Italia se enfrentaron españoles y franceses, por un lado, y austriacos por otro."
+  ],
+  "en": [
+   "The War of the Austrian Succession, 1740 to 1748, was a conflict between the European great powers, fought primarily in Europe, the Atlantic Ocean and Mediterranean Sea.",
+   "On land, the fighting focused on three main theatres; Central Europe, Italy, and the Austrian Netherlands, along with a wider naval conflict.",
+   "The death of Emperor Charles VI on 20 October 1740 provided him with an ideal opportunity to acquire resource-rich land in Silesia, but he needed to do so before Augustus of Saxony and Poland could pre-empt him.",
+   "Over the winter, 12,000 French troops and transports were assembled at Dunkirk."
+  ]
+ }
+}

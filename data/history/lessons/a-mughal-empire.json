@@ -1,0 +1,268 @@
+{
+ "id": "a-mughal-empire",
+ "title": {
+  "es": "Imperio mogol",
+  "en": "Mughal Empire"
+ },
+ "era": {
+  "year": [
+   1526,
+   1857
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Mughal Empire",
+  "es:Imperio mogol"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio mogol",
+    "en": "Mughal Empire"
+   },
+   "year": 1526,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio mogol, Imperio Mughal, Imperio mogol de la India o Gran mogol fue un poderoso Estado túrquico-mongol islámico del subcontinente indio, que existió entre los siglos XVI y XIX. Abarcó en su período de apogeo la mayor parte de los territorios actualmente correspondientes a la India, Pakistán y Bangladés, llegando a poseer zonas de…",
+    "en": "The Mughal Empire was an early modern empire in South Asia. At its peak, the empire stretched from the outer fringes of the Indus River Basin in the west, northern Afghanistan in the northwest, and Kashmir in the north, to the highlands of present-day Assam and Bangladesh in the east, and the uplands of the Deccan Plateau in South India."
+   },
+   "photo": "Joppen1907India1700a.jpg",
+   "videoQuery": [
+    "Mughal Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio mogol",
+    "en": "Mughal Empire"
+   },
+   "year": 1526,
+   "card": {
+    "es": "1526",
+    "en": "1526"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se dice convencionalmente que el Imperio mogol fue fundado en 1526 por Babur, príncipe túrquico del kanato de Chagatai y descendiente de Tamerlán y Chagatai, gobernante de lo que hoy es Uzbekistán, quien contó con la ayuda de los vecinos imperios safávida y otomano para derrotar al sultán de Delhi, Ibrahim Lodi, en la Primera…",
+    "en": "The Mughal Empire is conventionally said to have been founded in 1526 by Babur, a Timurid prince hailing from the Fergana Valley in Central Asia, who, with assistance from the Safavid and Ottoman empires, defeated the Sultan of Delhi, Ibrahim Lodi, in the First Battle of Panipat and swept down the plains of northern India."
+   },
+   "videoQuery": [
+    "Mughal Empire",
+    "Mughal Empire"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Se dice convencionalmente que el Imperio mogol fue fundado en ____ por Babur, príncipe túrquico del kanato de Chagatai y descendiente de Tamerlán y Chagatai, gobernante de lo que hoy es Uzbekistán, quien contó con la ayuda de los vecinos imperios safávida y otomano para derrotar al sultán de Delhi, Ibrahim Lodi, en la Primera…»",
+     "en": "Which year is missing? “The Mughal Empire is conventionally said to have been founded in ____ by Babur, a Timurid prince hailing from the Fergana Valley in Central Asia, who, with assistance from the Safavid and Ottoman empires, defeated the Sultan of Delhi, Ibrahim Lodi, in the First Battle of Panipat and swept down the plains of northern India.”"
+    },
+    "options": [
+     {
+      "es": "1533",
+      "en": "1533"
+     },
+     {
+      "es": "1526",
+      "en": "1526"
+     },
+     {
+      "es": "1530",
+      "en": "1530"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Se dice convencionalmente que el Imperio mogol fue fundado en 1526 por Babur, príncipe túrquico del kanato de Chagatai y descendiente de Tamerlán y Chagatai, gobernante de lo que hoy es Uzbekistán, quien contó con la ayuda de los vecinos imperios safávida y otomano para derrotar al sultán de Delhi, Ibrahim Lodi, en la Primera…",
+     "en": "The Mughal Empire is conventionally said to have been founded in 1526 by Babur, a Timurid prince hailing from the Fergana Valley in Central Asia, who, with assistance from the Safavid and Ottoman empires, defeated the Sultan of Delhi, Ibrahim Lodi, in the First Battle of Panipat and swept down the plains of northern India."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Nombre",
+    "en": "History"
+   },
+   "year": 1526,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El nombre «mogol», a veces también «mogul», deriva del persa y es una corrupción del término mongol, en alusión al origen de la dinastía timúrida de Babur. Este origen mongol no era evidente en estos soberanos, cuya cultura estaba fuertemente influida por Persia.",
+    "en": "The Mughal Empire was founded by Babur, a Central Asian ruler who was descended from the Turco-Mongol conqueror Timur on his father's side, and from Genghis Khan on his mother's side."
+   },
+   "videoQuery": [
+    "Mughal Empire History",
+    "Mughal Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Administration and state"
+   },
+   "year": 1526,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio mogol recibió tal nombre porque sus soberanos pertenecían por la línea materna de su fundador, es decir, a descendientes del jan turcoTamerlán. Los inicios del Imperio mogol se remontan a un periodo de debilidad del poder timúrida.",
+    "en": "The finance/revenue ministry, headed by an official called a diwan, was responsible for controlling revenues from the empire's territories, calculating tax revenues, and using this information to distribute assignments. The ministry of the military was headed by an official titled mir bakhshi, who was in charge of military organisation, messenger service, and the mansabdari system."
+   },
+   "videoQuery": [
+    "Mughal Empire Administration and state",
+    "Mughal Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Decadencia y extinción",
+    "en": "Demographics"
+   },
+   "year": 1712,
+   "card": {
+    "es": "1712",
+    "en": "1712"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1709 subió al trono Bahadur Shah I, que no pudo revertir la decadencia que había empezado en los últimos años de Aurangzeb, y solo reinó hasta 1712. Sus descendientes tuvieron muy cortos reinados, sucediéndose hasta seis emperadores entre 1712 y 1720.",
+    "en": "By the time of Aurangzeb's reign, there were a total of 455,698 villages in the Mughal Empire. The following table gives population estimates for the Mughal Empire, compared to the total population of South Asia including the regions of modern India, Pakistan, and Bangladesh, and compared to the world population:"
+   },
+   "videoQuery": [
+    "Mughal Empire Demographics",
+    "Mughal Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cultura",
+    "en": "History"
+   },
+   "year": 1712,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio mogol fue definitivo en los períodos moderno temprano y moderno de la historia del sur de Asia, con su legado en India, Pakistán, Bangladés y Afganistán que se ve en contribuciones culturales como:",
+    "en": "Paternally, Babur belonged to the Turkified Barlas tribe of Mongol origin. Ousted from his ancestral domains in Central Asia, Babur turned to India to satisfy his ambitions. He established himself in Kabul and then pushed steadily southward into India from Afghanistan through the Khyber Pass."
+   },
+   "videoQuery": [
+    "Mughal Empire History",
+    "Mughal Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Arquitectura mogola",
+    "en": "Military"
+   },
+   "year": 1712,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La tradición artística mogol, expresada principalmente en miniaturas pintadas, así como en pequeños objetos de lujo, era ecléctica y tomaba elementos estilísticos y temáticos de Irán, India, China y del Renacimiento europeo. Los emperadores mogoles a menudo acogían a encuadernadores, ilustradores, pintores y calígrafos iraníes de la corte safávida debido a los puntos en común…",
+    "en": "Mughal India was one of the three Islamic gunpowder empires, along with the Ottoman Empire and Safavid Persia. By the time he was invited by Lodi governor of Lahore, Daulat Khan, to support his rebellion against Lodi Sultan Ibrahim Khan, Babur was familiar with gunpowder firearms and field artillery, and a method for deploying them."
+   },
+   "videoQuery": [
+    "Mughal Empire Military",
+    "Mughal Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Pintura mogola",
+    "en": "Science"
+   },
+   "year": 1712,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Babur, quien fundó el Imperio mogol procedente del valle de Ferganá, escribió extensas memorias acerca de sus viajes y experiencias.",
+    "en": "A new curriculum for the madrasas that stressed the importance of uloom-i-muqalat and introduced new subjects such as geometry, medicine, philosophy, and mathematics. The new curriculum produced a series of eminent scholars, engineers and architects."
+   },
+   "videoQuery": [
+    "Mughal Empire Science",
+    "Mughal Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio mogol, Imperio Mughal, Imperio mogol de la India o Gran mogol fue un poderoso Estado túrquico-mongol islámico del subcontinente indio, que existió entre los siglos XVI y XIX.",
+   "El nombre «mogol», a veces también «mogul», deriva del persa y es una corrupción del término mongol, en alusión al origen de la dinastía timúrida de Babur.",
+   "El Imperio mogol fue definitivo en los períodos moderno temprano y moderno de la historia del sur de Asia, con su legado en India, Pakistán, Bangladés y Afganistán que se ve en contribuciones culturales como:",
+   "Babur, quien fundó el Imperio mogol procedente del valle de Ferganá, escribió extensas memorias acerca de sus viajes y experiencias."
+  ],
+  "en": [
+   "The Mughal Empire was an early modern empire in South Asia.",
+   "The Mughal Empire was founded by Babur, a Central Asian ruler who was descended from the Turco-Mongol conqueror Timur on his father's side, and from Genghis Khan on his mother's side.",
+   "Paternally, Babur belonged to the Turkified Barlas tribe of Mongol origin.",
+   "A new curriculum for the madrasas that stressed the importance of uloom-i-muqalat and introduced new subjects such as geometry, medicine, philosophy, and mathematics."
+  ]
+ }
+}
