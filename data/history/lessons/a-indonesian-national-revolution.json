@@ -1,0 +1,308 @@
+{
+ "id": "a-indonesian-national-revolution",
+ "title": {
+  "es": "Revolución indonesia",
+  "en": "Indonesian National Revolution"
+ },
+ "era": {
+  "year": [
+   980,
+   1949
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Indonesian National Revolution",
+  "es:Revolución indonesia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución indonesia",
+    "en": "Indonesian National Revolution"
+   },
+   "year": 1945,
+   "camera": {
+    "center": [
+     118,
+     -2
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "360"
+   ],
+   "text": {
+    "es": "La revolución indonesia o guerra de independencia de Indonesia fue un conflicto armado y lucha diplomática entre Indonesia y el Reino de los Países Bajos, así como una revolución social interna.",
+    "en": "The Indonesian National Revolution, also known as the Indonesian War of Independence, was an armed conflict and diplomatic struggle between the Republic of Indonesia and the Dutch Empire and an internal social revolution during postwar and postcolonial Indonesia."
+   },
+   "photo": "Indonesia_declaration_of_independence_17_August_1945.jpg",
+   "videoQuery": [
+    "Indonesian National Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución indonesia",
+    "en": "Indonesian National Revolution"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     118,
+     -2
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tuvo lugar entre la Declaración de Independencia de Indonesia, ocurrida el 17 de agosto del año 1945 y el reconocimiento neerlandés de la independencia de Indonesia el 27 de diciembre del año 1949.",
+    "en": "It took place between Indonesia's declaration of independence in 1945 and the Netherlands' transfer of sovereignty over the Dutch East Indies to the Republic of the United States of Indonesia at the end of 1949."
+   },
+   "videoQuery": [
+    "Indonesian National Revolution",
+    "Indonesian National Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Tuvo lugar entre la Declaración de Independencia de Indonesia, ocurrida el 17 de agosto del año ____ y el reconocimiento neerlandés de la independencia de Indonesia el 27 de diciembre del año 1949.»",
+     "en": "Which year is missing? “It took place between Indonesia's declaration of independence in ____ and the Netherlands' transfer of sovereignty over the Dutch East Indies to the Republic of the United States of Indonesia at the end of 1949.”"
+    },
+    "options": [
+     {
+      "es": "1944",
+      "en": "1944"
+     },
+     {
+      "es": "1946",
+      "en": "1946"
+     },
+     {
+      "es": "1945",
+      "en": "1945"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Tuvo lugar entre la Declaración de Independencia de Indonesia, ocurrida el 17 de agosto del año 1945 y el reconocimiento neerlandés de la independencia de Indonesia el 27 de diciembre del año 1949.",
+     "en": "It took place between Indonesia's declaration of independence in 1945 and the Netherlands' transfer of sovereignty over the Dutch East Indies to the Republic of the United States of Indonesia at the end of 1949."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1945,
+   "camera": {
+    "center": [
+     118,
+     -2
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El nacionalismo indonesio y los movimientos políticos que apoyaban la independencia absoluta del colonialismo neerlandés, tales como Budi Utomo, el Partido Nacional Indonesio, Sarekat Islam y el Partido Comunista de Indonesia, crecieron rápidamente durante la primera mitad del siglo XX. Budi Utomo, Sarekat Islam y otros tenían estrategias de cooperación al unirse al Volksraad iniciado…",
+    "en": "Budi Utomo, Sarekat Islam and others pursued strategies of co-operation by joining the Dutch initiated Volksraad in the hope that Indonesia would be granted self-rule. Others chose a non-cooperative strategy demanding the freedom of self-government from the Dutch East Indies colony."
+   },
+   "videoQuery": [
+    "Indonesian National Revolution Background",
+    "Indonesian National Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Independencia declarada",
+    "en": "History"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     118,
+     -2
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Bajo presión de los grupos juveniles radicales y politizados, Sukarno y Hatta proclamaron la independencia de Indonesia el 17 de agosto de 1945, dos días después de la rendición en el Pacífico por el Emperador de Japón. Al día siguiente, el Comité Nacional Central de Indonesia eligió a Sukarno como presidente y a Hatta como vicepresidente",
+    "en": "They pressured Sukarno and Hatta to proclaim Indonesian independence on 17 August 1945, two days later. The following day, the Preparatory Committee for Indonesian Independence elected Sukarno as president, and Hatta as vice-president."
+   },
+   "videoQuery": [
+    "Indonesian National Revolution History",
+    "Indonesian National Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contraofensiva aliada",
+    "en": "Impact and casualties"
+   },
+   "year": 980,
+   "card": {
+    "es": "980",
+    "en": "980"
+   },
+   "camera": {
+    "center": [
+     118,
+     -2
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los neerlandeses acusaron a Sukarno y a Hatta de colaborar con los japoneses y denunciaron a la República como una creación del fascismo japonés. La administración de las Indias Orientales Neerlandesas acababa de recibir 10 millones de dólares como préstamo de Estados Unidos para financiar su retorno a Indonesia.",
+    "en": "A total of 980 British soldiers were killed or went missing in Java and Sumatra in 1945 and 1946, most of them Indian soldiers. More than 4,000 Dutch soldiers lost their lives in Indonesia between 1945 and 1949."
+   },
+   "videoQuery": [
+    "Indonesian National Revolution Impact and casualties",
+    "Indonesian National Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias",
+    "en": "Foreign responses to the Indonesian revolution"
+   },
+   "year": 1944,
+   "card": {
+    "es": "1944",
+    "en": "1944"
+   },
+   "camera": {
+    "center": [
+     118,
+     -2
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Si bien no existe un registro preciso sobre cuántos indonesios fallecieron, murieron en mayor cantidad que sus enemigos y muchos de ellos fallecieron a manos de otros indonesios.",
+    "en": "On 7 September 1944, Japanese prime minister Kuniaki Koiso proclaimed that the Japanese government \"would give independence to the East Indies in the near future.\" Following Kuniaki's statement, Indonesia's national movement for independence grew more popular."
+   },
+   "videoQuery": [
+    "Indonesian National Revolution Foreign responses to the Indonesian revolution",
+    "Indonesian National Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "En la Cultura Popular",
+    "en": "Foreign responses to the Indonesian revolution"
+   },
+   "year": 1944,
+   "camera": {
+    "center": [
+     118,
+     -2
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La película \"The East\" del director Jim Taihuttu retrata la visión de un soldado holandés que es enviado a Indonesia a sofocar las guerrillas independentistas.",
+    "en": "Facing defeat by Allied forces, Japan \"moved toward\" awarding Indonesia its independence; in reality, the government had no interest in supporting the movement. Following the end of the Japanese occupation of the Dutch East Indies, many Japanese remained in Indonesia — some joining Indonesian military and paramilitary organisations, directly refusing the orders of the Imperial Japanese Army."
+   },
+   "videoQuery": [
+    "Indonesian National Revolution Foreign responses to the Indonesian revolution",
+    "Indonesian National Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Bibliografía adicional",
+    "en": "History"
+   },
+   "year": 1944,
+   "card": {
+    "es": "1944",
+    "en": "1944"
+   },
+   "camera": {
+    "center": [
+     118,
+     -2
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Java in a Time of Revolution: Occupation and Resistance, 1944-1946. Ithaca, Nueva York: Cornell University Press. Gangster and Revolutionaries: The Jakarta People's Militia and the Indonesian Revolution 1945-1949. Sydney, Australia: ASSA Southeast Asian Publications Series - Allen and Unwin.",
+    "en": "The unconditional surrender of Japan on 15 August 1945 was eagerly received by the radical and politicised pemuda groups. The initial Indonesian support for Japan's Greater East Asia Co-Prosperity Sphere had faded."
+   },
+   "videoQuery": [
+    "Indonesian National Revolution History",
+    "Indonesian National Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Gangster and Revolutionaries: The Jakarta People's Militia and the Indonesian Revolution ____-1949.»",
+     "en": "Which year is missing? “The unconditional surrender of Japan on 15 August ____ was eagerly received by the radical and politicised pemuda groups.”"
+    },
+    "options": [
+     {
+      "es": "1944",
+      "en": "1944"
+     },
+     {
+      "es": "1946",
+      "en": "1946"
+     },
+     {
+      "es": "1945",
+      "en": "1945"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Gangster and Revolutionaries: The Jakarta People's Militia and the Indonesian Revolution 1945-1949.",
+     "en": "The unconditional surrender of Japan on 15 August 1945 was eagerly received by the radical and politicised pemuda groups."
+    }
+   }
+  }
+ ],
+ "summary": {
+  "es": [
+   "La revolución indonesia o guerra de independencia de Indonesia fue un conflicto armado y lucha diplomática entre Indonesia y el Reino de los Países Bajos, así como una revolución social interna.",
+   "El nacionalismo indonesio y los movimientos políticos que apoyaban la independencia absoluta del colonialismo neerlandés, tales como Budi Utomo, el Partido Nacional Indonesio, Sarekat Islam y el Partido Comunista de Indonesia, crecieron rápidamente durante la primera mitad del siglo XX. Budi Utomo, Sarekat Islam y otros tenían estrategias de cooperación al unirse al Volksraad iniciado…",
+   "Si bien no existe un registro preciso sobre cuántos indonesios fallecieron, murieron en mayor cantidad que sus enemigos y muchos de ellos fallecieron a manos de otros indonesios.",
+   "Java in a Time of Revolution: Occupation and Resistance, 1944-1946."
+  ],
+  "en": [
+   "The Indonesian National Revolution, also known as the Indonesian War of Independence, was an armed conflict and diplomatic struggle between the Republic of Indonesia and the Dutch Empire and an internal social revolution during postwar and postcolonial Indonesia.",
+   "Budi Utomo, Sarekat Islam and others pursued strategies of co-operation by joining the Dutch initiated Volksraad in the hope that Indonesia would be granted self-rule.",
+   "On 7 September 1944, Japanese prime minister Kuniaki Koiso proclaimed that the Japanese government \"would give independence to the East Indies in the near future.\" Following Kuniaki's statement, Indonesia's national movement for independence grew more popular.",
+   "The unconditional surrender of Japan on 15 August 1945 was eagerly received by the radical and politicised pemuda groups."
+  ]
+ }
+}

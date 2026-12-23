@@ -1,0 +1,291 @@
+{
+ "id": "a-cultural-revolution",
+ "title": {
+  "es": "Revolución Cultural",
+  "en": "Cultural Revolution"
+ },
+ "era": {
+  "year": [
+   1950,
+   1978
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Cultural Revolution",
+  "es:Revolución Cultural"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución Cultural",
+    "en": "Cultural Revolution"
+   },
+   "year": 1966,
+   "card": {
+    "es": "1966",
+    "en": "1966"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "156"
+   ],
+   "text": {
+    "es": "La Revolución Cultural, conocida también como la Gran Revolución Cultural Proletaria, fue un movimiento sociopolítico que acaeció en China desde 1966 hasta 1976. Iniciado por Mao Zedong, entonces líder del Partido Comunista Chino, su objetivo declarado era preservar el comunismo chino mediante la eliminación de los restos de elementos capitalistas y tradicionales de la sociedad…",
+    "en": "The Cultural Revolution, formally known as the Great Proletarian Cultural Revolution, was a sociopolitical movement in the People's Republic of China. It was launched by Mao Zedong, chairman of the Chinese Communist Party, in 1966 and lasted until his death in 1976."
+   },
+   "photo": "1967-02_1967年的红卫兵.jpg",
+   "videoQuery": [
+    "Cultural Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución Cultural",
+    "en": "Etymology"
+   },
+   "year": 1966,
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Revolución marcó el regreso de Mao a una posición de poder después de los fracasos del Gran Salto Adelante, período durante el cual murieron aproximadamente 30 millones de personas en lo que se conoce como la Gran hambruna china.",
+    "en": "The terminology of \"cultural revolution\" appeared in communist party discourses and newspapers prior to the founding of the People's Republic of China. During this period, the term was used interchangeably with \"cultural construction\" and referred to the elimination of illiteracy in order to widen public participation in civic matters."
+   },
+   "videoQuery": [
+    "Cultural Revolution Etymology",
+    "Cultural Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes históricos",
+    "en": "Background"
+   },
+   "year": 1958,
+   "card": {
+    "es": "1958",
+    "en": "1958"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Entre 1958 y 1961, el Partido Comunista Chino implementó una campaña económica y social masiva conocida como el Gran Salto Adelante. Esta campaña buscaba equiparar o superar la producción de acero con la de otros países como Estados Unidos, Reino Unido o la Unión Soviética en un plazo de tiempo establecido.",
+    "en": "On 1 October 1949, Mao Zedong declared the People's Republic of China, symbolically bringing the decades-long Chinese Civil War to a close. Remaining Nationalist forces fled to Taiwan and continued to resist the People's Republic in various ways."
+   },
+   "videoQuery": [
+    "Cultural Revolution Background",
+    "Cultural Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Fase inicial: movilización de las masas",
+    "en": "1966: Outbreak"
+   },
+   "year": 1966,
+   "card": {
+    "es": "1966",
+    "en": "1966"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En mayo de 1966 se convocó en Pekín una \"sesión ampliada\" del Politburó. La conferencia, en lugar de ser un debate conjunto sobre la política, fue esencialmente una campaña para movilizar al Politburó para que apoyara la agenda política de Mao.",
+    "en": "The Cultural Revolution can be divided into two main periods: spring 1966 to summer 1968 a tailing period that lasted until fall 1976"
+   },
+   "videoQuery": [
+    "Cultural Revolution 1966: Outbreak",
+    "Cultural Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Fase de Lin Biao (1969-71)",
+    "en": "1969–1971: Lin Biao"
+   },
+   "year": 1969,
+   "card": {
+    "es": "1969",
+    "en": "1969"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El IX Congreso del Partido Comunista de China, celebrado entre el 1 y el 24 de abril de 1969, confirmaba el poder de Mao, reelegido unánimemente como presidente del partido y como presidente de la Comisión Militar Central.",
+    "en": "The 9th National Congress was held in April 1969. It served as a means to \"revitalize\" the party with fresh thinking — as well as new cadres, after much of the old guard had been destroyed in the struggles of the preceding years."
+   },
+   "videoQuery": [
+    "Cultural Revolution 1969–1971: Lin Biao",
+    "Cultural Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El IX Congreso del Partido Comunista de China, celebrado entre el 1 y el 24 de abril de ____, confirmaba el poder de Mao, reelegido unánimemente como presidente del partido y como presidente de la Comisión Militar Central.»",
+     "en": "Which year is missing? “The 9th National Congress was held in April ____.”"
+    },
+    "options": [
+     {
+      "es": "1968",
+      "en": "1968"
+     },
+     {
+      "es": "1967",
+      "en": "1967"
+     },
+     {
+      "es": "1969",
+      "en": "1969"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "El IX Congreso del Partido Comunista de China, celebrado entre el 1 y el 24 de abril de 1969, confirmaba el poder de Mao, reelegido unánimemente como presidente del partido y como presidente de la Comisión Militar Central.",
+     "en": "The 9th National Congress was held in April 1969."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Fase de la Banda de los Cuatro",
+    "en": "Background"
+   },
+   "year": 1950,
+   "card": {
+    "es": "1950",
+    "en": "1950"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Mao Zedong se deprimió y se volvió solitario después del incidente de Lin Biao. Con Lin muerto, Mao no tenía respuestas inmediatas sobre quién lo sucedería. La muerte de Lin Biao dejaba de nuevo vacíos de poder en el Partido, lo cual llevó a la convocatoria de un nuevo congreso: el X Congreso Nacional del Partido Comunista de China.",
+    "en": "Many soldiers of the Chinese Nationalists were left in mainland China, and, in 1950, Mao Zedong launched the Campaign to Suppress Counterrevolutionaries to eliminate these soldiers left behind, as well as elements of Chinese society viewed as potentially dangerous to Mao's new government."
+   },
+   "videoQuery": [
+    "Cultural Revolution Background",
+    "Cultural Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Secuelas",
+    "en": "Aftermath"
+   },
+   "year": 1978,
+   "card": {
+    "es": "1978",
+    "en": "1978"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El regreso a una cierta normalidad no le serviría, sin embargo, a Hua Guofeng para afianzar su autoridad. Tras una nueva lucha por el poder, Deng Xiaoping, una de las víctimas principales de la Revolución Cultural, acabaría convirtiéndose, a partir de diciembre de 1978, en el nuevo líder máximo del país.",
+    "en": "Although Hua denounced the Gang of Four in 1976, he continued to invoke Mao's name to justify Mao-era policies. Hua spearheaded what became known as the Two Whatevers. Like Deng, Hua wanted to reverse the CR's damage; but unlike Deng, who wanted new economic models for China, Hua intended to move the Chinese economic and political system towards Soviet-style planning."
+   },
+   "videoQuery": [
+    "Cultural Revolution Aftermath",
+    "Cultural Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias de la Revolución Cultural",
+    "en": "Aftermath"
+   },
+   "year": 1977,
+   "card": {
+    "es": "1977",
+    "en": "1977"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante la Revolución Cultural, decenas de millones de personas fueron perseguidas, con una cifra estimada de muertes que oscila entre cientos de miles y 20 millones. Sin embargo, es posible que nunca se conozca la verdadera cifra de los que fueron perseguidos o murieron durante la Revolución Cultural, ya que muchas de las muertes no…",
+    "en": "On 10 October, Deng wrote a letter to Hua asking to be transferred back to state and party affairs; party elders also called for Deng's return. With increasing pressure from all sides, Premier Hua named Deng Vice-Premier in July 1977, and later promoted him to various other positions, effectively elevating Deng to be China's second-most powerful figure."
+   },
+   "videoQuery": [
+    "Cultural Revolution Aftermath",
+    "Cultural Revolution"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Revolución Cultural, conocida también como la Gran Revolución Cultural Proletaria, fue un movimiento sociopolítico que acaeció en China desde 1966 hasta 1976.",
+   "Entre 1958 y 1961, el Partido Comunista Chino implementó una campaña económica y social masiva conocida como el Gran Salto Adelante.",
+   "Mao Zedong se deprimió y se volvió solitario después del incidente de Lin Biao.",
+   "Durante la Revolución Cultural, decenas de millones de personas fueron perseguidas, con una cifra estimada de muertes que oscila entre cientos de miles y 20 millones."
+  ],
+  "en": [
+   "The Cultural Revolution, formally known as the Great Proletarian Cultural Revolution, was a sociopolitical movement in the People's Republic of China.",
+   "On 1 October 1949, Mao Zedong declared the People's Republic of China, symbolically bringing the decades-long Chinese Civil War to a close.",
+   "Many soldiers of the Chinese Nationalists were left in mainland China, and, in 1950, Mao Zedong launched the Campaign to Suppress Counterrevolutionaries to eliminate these soldiers left behind, as well as elements of Chinese society viewed as potentially dangerous to Mao's new government.",
+   "On 10 October, Deng wrote a letter to Hua asking to be transferred back to state and party affairs; party elders also called for Deng's return."
+  ]
+ }
+}

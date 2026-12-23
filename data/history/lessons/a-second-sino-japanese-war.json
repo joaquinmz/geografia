@@ -1,0 +1,305 @@
+{
+ "id": "a-second-sino-japanese-war",
+ "title": {
+  "es": "Segunda guerra sino-japonesa",
+  "en": "Second Sino-Japanese War"
+ },
+ "era": {
+  "year": [
+   1895,
+   1945
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Second Sino-Japanese War",
+  "es:Segunda guerra sino-japonesa"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Segunda guerra sino-japonesa",
+    "en": "Second Sino-Japanese War"
+   },
+   "year": 1937,
+   "card": {
+    "es": "1937",
+    "en": "1937"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La segunda guerra sino-japonesa o segunda guerra chino-japonesa fue un conflicto militar entre la República de China y el Imperio del Japón que se libró entre el 7 de julio de 1937 y el 2 de septiembre de 1945, en el marco de la Segunda Guerra Mundial.",
+    "en": "The Second Sino-Japanese War was fought between the Republic of China and the Empire of Japan and its puppet states between 1937 and 1945, following a period of conflict that started in 1931."
+   },
+   "photo": "Japanese_Special_Naval_Landing_Forces_in_Battle_of_Shanghai_1937.jpg",
+   "videoQuery": [
+    "Second Sino-Japanese War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Segunda guerra sino-japonesa",
+    "en": "Names"
+   },
+   "year": 1931,
+   "card": {
+    "es": "1931",
+    "en": "1931"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Comenzó cuando el Ejército Imperial Japonés, que ya había invadido Corea y Manchuria desde 1931, inició la invasión del norte y el este de China. China luchó con el apoyo económico de la Unión Soviética y los Estados Unidos contra Japón, respaldado por la Alemania nazi.",
+    "en": "The countries also use the term \"Eight Years' War of Resistance\", a traditional view which dates the war's beginning to the Marco Polo Bridge incident in 1937. Since 2017, the Chinese Communist Party's official view of Chinese historiography has held the 18 September 1931 Japanese invasion of Manchuria as the start of the\" Fourteen Years' War of Resistance\"."
+   },
+   "videoQuery": [
+    "Second Sino-Japanese War Names",
+    "Second Sino-Japanese War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Comenzó cuando el Ejército Imperial Japonés, que ya había invadido Corea y Manchuria desde ____, inició la invasión del norte y el este de China.»",
+     "en": "Which year is missing? “Since 2017, the Chinese Communist Party's official view of Chinese historiography has held the 18 September ____ Japanese invasion of Manchuria as the start of the\" Fourteen Years' War of Resistance\".”"
+    },
+    "options": [
+     {
+      "es": "1933",
+      "en": "1933"
+     },
+     {
+      "es": "1931",
+      "en": "1931"
+     },
+     {
+      "es": "1932",
+      "en": "1932"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Comenzó cuando el Ejército Imperial Japonés, que ya había invadido Corea y Manchuria desde 1931, inició la invasión del norte y el este de China.",
+     "en": "Since 2017, the Chinese Communist Party's official view of Chinese historiography has held the 18 September 1931 Japanese invasion of Manchuria as the start of the\" Fourteen Years' War of Resistance\"."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Denominación",
+    "en": "Background"
+   },
+   "year": 1931,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En chino, esta guerra se conoce como Guerra de Resistencia del Pueblo Chino contra la Agresión Japonesa o guerra de Resistencia.",
+    "en": "The First Sino-Japanese War concluded with the defeat of China, then under the rule of the Qing dynasty, by Japan. Under the Treaty of Shimonoseki, China was forced to cede Taiwan and recognize the full and complete independence of Korea."
+   },
+   "videoQuery": [
+    "Second Sino-Japanese War Background",
+    "Second Sino-Japanese War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1895,
+   "card": {
+    "es": "1895",
+    "en": "1895"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La segunda guerra sino-japonesa supuso la culminación de la tensión creciente entre China y Japón, que se remontaba a la anterior guerra entre los dos países.",
+    "en": "Japan also annexed the Senkaku Islands, which Japan claims were uninhabited, in early 1895 as a result of its victory at the end of the war. Japan had also attempted to annex the Liaodong Peninsula following the war, though was forced to return it to China following the Triple Intervention by France, Germany, and Russia."
+   },
+   "videoQuery": [
+    "Second Sino-Japanese War Background",
+    "Second Sino-Japanese War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primeros combates",
+    "en": "Course of the war"
+   },
+   "year": 1937,
+   "card": {
+    "es": "1937",
+    "en": "1937"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Esta tensión creciente se convertiría en una guerra abierta — pero no declarada — el 7 de julio de 1937, tras el incidente del Puente de Marco Polo, cuando tropas japonesas estacionadas en Pekín se enfrentaron al Ejército de la República de China en las cercanías del puente, unos quince kilómetros al oeste de Pekín.…",
+    "en": "On the night of 7 July 1937, Chinese and Japanese troops exchanged fire in the vicinity of the Marco Polo Bridge about 16 km from Beijing. The initial confused and sporadic skirmishing was escalated into the first full-scale battle weeks later."
+   },
+   "videoQuery": [
+    "Second Sino-Japanese War Course of the war",
+    "Second Sino-Japanese War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Esta tensión creciente se convertiría en una guerra abierta — pero no declarada — el 7 de julio de ____, tras el incidente del Puente de Marco Polo, cuando tropas japonesas estacionadas en Pekín se enfrentaron al Ejército de la República de China en las cercanías del puente, unos quince kilómetros al oeste de Pekín.…»",
+     "en": "Which year is missing? “On the night of 7 July ____, Chinese and Japanese troops exchanged fire in the vicinity of the Marco Polo Bridge about 16 km from Beijing.”"
+    },
+    "options": [
+     {
+      "es": "1938",
+      "en": "1938"
+     },
+     {
+      "es": "1937",
+      "en": "1937"
+     },
+     {
+      "es": "1936",
+      "en": "1936"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Esta tensión creciente se convertiría en una guerra abierta — pero no declarada — el 7 de julio de 1937, tras el incidente del Puente de Marco Polo, cuando tropas japonesas estacionadas en Pekín se enfrentaron al Ejército de la República de China en las cercanías del puente, unos quince kilómetros al oeste de Pekín.…",
+     "en": "On the night of 7 July 1937, Chinese and Japanese troops exchanged fire in the vicinity of the Marco Polo Bridge about 16 km from Beijing."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Avances japoneses en el centro y en el sur: conquista de Wuhan",
+    "en": "Pre-war events"
+   },
+   "year": 1937,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La invasión japonesa supuso también el final de la persecución a la que el gobierno del Kuomintang había sometido al Partido Comunista de China. El estado de crisis nacional forzó la colaboración entre el KMT y el Partido Comunista.",
+    "en": "The chronic warfare in China provided excellent opportunities for Japan, which saw Manchuria as a limitless supply of raw materials, a market for its manufactured goods, and a protective buffer state against the Soviet Union in Siberia."
+   },
+   "videoQuery": [
+    "Second Sino-Japanese War Pre-war events",
+    "Second Sino-Japanese War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Estabilización del frente y bloqueo del conflicto",
+    "en": "Tactics"
+   },
+   "year": 1938,
+   "card": {
+    "es": "1938",
+    "en": "1938"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A finales de 1938, Japón controlaba el norte y una sección importante del centro de China, incluida la rica región del bajo Yangtsé y gran parte de los principales puertos costeros. Los centros de la industria y el comercio chinos, la zona más poblada y rica del país así como la capital estaban en sus…",
+    "en": "The NRA adopted the concept of \"magnetic warfare\" to attract advancing Japanese troops to definite points where they were subjected to ambush, flanking attacks, and encirclements in major engagements. The most prominent example of this tactic was the successful defense of Changsha in 1939, and again in the 1941 battle, in which heavy casualties were inflicted on the IJA."
+   },
+   "videoQuery": [
+    "Second Sino-Japanese War Tactics",
+    "Second Sino-Japanese War"
+   ]
+  },
+  {
+   "title": {
+    "es": "La población y la guerra",
+    "en": "Tactics"
+   },
+   "year": 1938,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Para cerca de doscientos millones de chinos, la guerra supuso entre seis años y medio y ocho años de ocupación japonesa. Tan solo en la rica región del bajo Yangtsé aguas abajo de Wuhan y en el triángulo formado por las urbes de Shanghái, Nankín y Hangzhou vivían más de cien millones de personas.",
+    "en": "After their victory at Wuhan, Japan advanced deep into Communist territory and redeployed 50,000 troops to the Shanxi-Chahar-Hebei Border Region. Elements of the Eighth Route Army soon attacked the advancing Japanese, claiming to have inflicted between 3,000 and 5,000 casualties and caused a Japanese retreat."
+   },
+   "videoQuery": [
+    "Second Sino-Japanese War Tactics",
+    "Second Sino-Japanese War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La segunda guerra sino-japonesa o segunda guerra chino-japonesa fue un conflicto militar entre la República de China y el Imperio del Japón que se libró entre el 7 de julio de 1937 y el 2 de septiembre de 1945, en el marco de la Segunda Guerra Mundial.",
+   "En chino, esta guerra se conoce como Guerra de Resistencia del Pueblo Chino contra la Agresión Japonesa o guerra de Resistencia.",
+   "La invasión japonesa supuso también el final de la persecución a la que el gobierno del Kuomintang había sometido al Partido Comunista de China.",
+   "Para cerca de doscientos millones de chinos, la guerra supuso entre seis años y medio y ocho años de ocupación japonesa."
+  ],
+  "en": [
+   "The Second Sino-Japanese War was fought between the Republic of China and the Empire of Japan and its puppet states between 1937 and 1945, following a period of conflict that started in 1931.",
+   "The First Sino-Japanese War concluded with the defeat of China, then under the rule of the Qing dynasty, by Japan.",
+   "The chronic warfare in China provided excellent opportunities for Japan, which saw Manchuria as a limitless supply of raw materials, a market for its manufactured goods, and a protective buffer state against the Soviet Union in Siberia.",
+   "After their victory at Wuhan, Japan advanced deep into Communist territory and redeployed 50,000 troops to the Shanxi-Chahar-Hebei Border Region."
+  ]
+ }
+}

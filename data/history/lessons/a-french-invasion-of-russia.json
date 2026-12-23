@@ -1,0 +1,292 @@
+{
+ "id": "a-french-invasion-of-russia",
+ "title": {
+  "es": "Invasión napoleónica de Rusia",
+  "en": "French invasion of Russia"
+ },
+ "era": {
+  "year": [
+   1792,
+   1812
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:French invasion of Russia",
+  "es:Invasión napoleónica de Rusia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Invasión napoleónica de Rusia",
+    "en": "French invasion of Russia"
+   },
+   "year": 1812,
+   "card": {
+    "es": "1812",
+    "en": "1812"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La invasión napoleónica de Rusia, también llamada invasión al Imperio ruso, liderada por Napoleón en 1812, fue un punto de inflexión en el transcurso de las guerras napoleónicas. La campaña redujo a las fuerzas de invasión francesas y aliadas a menos del veinte por ciento de su capacidad inicial.",
+    "en": "The French invasion of Russia, also known as the Russian campaign, the Second Polish War, and in Russia as the Patriotic War of 1812, was initiated by Napoleon with the aim of forcing the Russian Empire to comply with the continental blockade of the United Kingdom."
+   },
+   "photo": "IV_corpo_durante_la_campagna_di_Russia.jpg",
+   "videoQuery": [
+    "French invasion of Russia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Invasión napoleónica de Rusia",
+    "en": "Names"
+   },
+   "year": 1812,
+   "card": {
+    "es": "1812",
+    "en": "1812"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El papel de este episodio en la cultura rusa puede apreciarse en la novela Guerra y paz de Tolstói, y en la identificación que la Unión Soviética hizo entre esta y la posterior invasión alemana durante la Segunda Guerra Mundial, conocida como Operación Barbarroja.",
+    "en": "The French invasion is known as the Russian campaign, the Second Polish War, the Second Polish campaign, the Patriotic War of 1812, or the War of 1812. It should not be confused with the Soviet term for the German invasion Operation Barbarossa during the Second World War, the Great Patriotic War."
+   },
+   "videoQuery": [
+    "French invasion of Russia Names",
+    "French invasion of Russia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Causas",
+    "en": "Background"
+   },
+   "year": 1792,
+   "card": {
+    "es": "1792",
+    "en": "1792"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En la época de la invasión, Napoleón estaba en el apogeo de su poder con virtualmente toda la Europa continental bajo su directo control, ocupada por su ejército victorioso al derrotar a casi todas las potencias del continente y bajo tratados favorables para Francia.",
+    "en": "From 1792 onwards, France found itself frequently embroiled in conflicts with major European powers, a direct aftermath of the French Revolution. Napoleon, rising to power in 1799 and assuming autocratic rule over France, orchestrated numerous military campaigns that led to the establishment of the First French Empire."
+   },
+   "videoQuery": [
+    "French invasion of Russia Background",
+    "French invasion of Russia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Causas",
+    "en": "Background"
+   },
+   "year": 1803,
+   "card": {
+    "es": "1803",
+    "en": "1803"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Ningún poder europeo osaba moverse contra él.",
+    "en": "Starting in 1803, the Napoleonic Wars served as a testament to Napoleon's military prowess. He secured victories in the War of the Third Coalition, the War of the Fourth Coalition, and the War of the Fifth Coalition."
+   },
+   "videoQuery": [
+    "French invasion of Russia Background",
+    "French invasion of Russia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo de las operaciones",
+    "en": "Logistics"
+   },
+   "year": 1812,
+   "card": {
+    "es": "1812",
+    "en": "1812"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En junio de 1812, la Grande Armée de Napoleón, formada por 691 500 hombres, el mayor ejército jamás formado en la historia europea hasta ese momento, cruzó el río Niemen y enfiló el camino de Moscú. En ese momento, la Grande Armée se componía de una fuerza central de asalto de 250 000 soldados bajo…",
+    "en": "To sustain the Grande Armée and its operations, twenty train battalions with 7,848 vehicles were mobilised to provide a 40-day supply. Extensive magazines were strategically set up in towns and cities across Poland and East Prussia, while the Vistula river valley was developed into a vital supply base in 1811–1812."
+   },
+   "videoQuery": [
+    "French invasion of Russia Logistics",
+    "French invasion of Russia"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En junio de ____, la Grande Armée de Napoleón, formada por 691 500 hombres, el mayor ejército jamás formado en la historia europea hasta ese momento, cruzó el río Niemen y enfiló el camino de Moscú. En ese momento, la Grande Armée se componía de una fuerza central de asalto de 250 000 soldados bajo…»",
+     "en": "Which year is missing? “Extensive magazines were strategically set up in towns and cities across Poland and East Prussia, while the Vistula river valley was developed into a vital supply base in 1811–____.”"
+    },
+    "options": [
+     {
+      "es": "1812",
+      "en": "1812"
+     },
+     {
+      "es": "1811",
+      "en": "1811"
+     },
+     {
+      "es": "1813",
+      "en": "1813"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "En junio de 1812, la Grande Armée de Napoleón, formada por 691 500 hombres, el mayor ejército jamás formado en la historia europea hasta ese momento, cruzó el río Niemen y enfiló el camino de Moscú. En ese momento, la Grande Armée se componía de una fuerza central de asalto de 250 000 soldados bajo…",
+     "en": "Extensive magazines were strategically set up in towns and cities across Poland and East Prussia, while the Vistula river valley was developed into a vital supply base in 1811–1812."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Desarrollo de las operaciones",
+    "en": "Historical assessment"
+   },
+   "year": 1812,
+   "card": {
+    "es": "1812",
+    "en": "1812"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Además constaba de dos cuerpos de ejército separados al mando del mariscal Jacques Macdonald, con 32 500 hombres y Karl Philipp de Schwarzenberg, con 34 000 soldados austriacos. Por último, la Grande Armée constaba de una reserva de 225 000 soldados.",
+    "en": "On 24 June 1812, around 400,000–500,000 men of the Grande Armée, the largest army assembled up to that point in European history, crossed the border into Russia and headed towards Moscow."
+   },
+   "videoQuery": [
+    "French invasion of Russia Historical assessment",
+    "French invasion of Russia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Valoraciones históricas",
+    "en": "Invasion"
+   },
+   "year": 1812,
+   "card": {
+    "es": "1812",
+    "en": "1812"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La victoria rusa sobre el ejército francés en 1812 significó el mayor obstáculo a la ambición de Napoleón por dominar Europa.",
+    "en": "After two days of preparation, the invasion commenced on Wednesday, 24 June 1812 with Napoleon's army crossing the border. The army was split up into five columns: The left wing under Macdonald with the X Corps of 30,000 men crossed the Neman at Tilsit on the 24th."
+   },
+   "videoQuery": [
+    "French invasion of Russia Invasion",
+    "French invasion of Russia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Valoraciones históricas",
+    "en": "Historical assessment"
+   },
+   "year": 1805,
+   "card": {
+    "es": "1805",
+    "en": "1805"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al igual que en la derrota naval en la batalla de Trafalgar en 1805, la campaña rusa supuso un vuelco del destino en las guerras napoleónicas que finalmente significó la derrota y el exilio de Napoleón a la Isla de Santa Elena.",
+    "en": "Anthony Joes wrote in the Journal of Conflict Studies that figures on how many men Napoleon took into Russia and how many eventually came out vary widely. In total, Napoleon deployed 600,000 soldiers, only half of whom were from France."
+   },
+   "videoQuery": [
+    "French invasion of Russia Historical assessment",
+    "French invasion of Russia"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La invasión napoleónica de Rusia, también llamada invasión al Imperio ruso, liderada por Napoleón en 1812, fue un punto de inflexión en el transcurso de las guerras napoleónicas.",
+   "En la época de la invasión, Napoleón estaba en el apogeo de su poder con virtualmente toda la Europa continental bajo su directo control, ocupada por su ejército victorioso al derrotar a casi todas las potencias del continente y bajo tratados favorables para Francia.",
+   "Además constaba de dos cuerpos de ejército separados al mando del mariscal Jacques Macdonald, con 32 500 hombres y Karl Philipp de Schwarzenberg, con 34 000 soldados austriacos.",
+   "Al igual que en la derrota naval en la batalla de Trafalgar en 1805, la campaña rusa supuso un vuelco del destino en las guerras napoleónicas que finalmente significó la derrota y el exilio de Napoleón a la Isla de Santa Elena."
+  ],
+  "en": [
+   "The French invasion of Russia, also known as the Russian campaign, the Second Polish War, and in Russia as the Patriotic War of 1812, was initiated by Napoleon with the aim of forcing the Russian Empire to comply with the continental blockade of the United Kingdom.",
+   "From 1792 onwards, France found itself frequently embroiled in conflicts with major European powers, a direct aftermath of the French Revolution.",
+   "On 24 June 1812, around 400,000–500,000 men of the Grande Armée, the largest army assembled up to that point in European history, crossed the border into Russia and headed towards Moscow.",
+   "Anthony Joes wrote in the Journal of Conflict Studies that figures on how many men Napoleon took into Russia and how many eventually came out vary widely."
+  ]
+ }
+}

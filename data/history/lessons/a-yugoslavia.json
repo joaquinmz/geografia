@@ -1,0 +1,323 @@
+{
+ "id": "a-yugoslavia",
+ "title": {
+  "es": "Yugoslavia",
+  "en": "Yugoslavia"
+ },
+ "era": {
+  "year": [
+   1918,
+   1992
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Yugoslavia",
+  "es:Yugoslavia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Yugoslavia",
+    "en": "Yugoslavia"
+   },
+   "year": 1918,
+   "card": {
+    "es": "1918",
+    "en": "1918"
+   },
+   "camera": {
+    "center": [
+     20.4275,
+     44.82
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Yugoslavia",
+     "label": {
+      "es": "Yugoslavia",
+      "en": "Yugoslavia"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Yugoslavia fue un Estado ubicado en el sudeste de Europa que existió durante la mayor parte del siglo XX. Limitaba con Austria e Italia al noroeste, Hungría al norte, Rumania y Bulgaria al este, Grecia al sur, Albania al suroeste y el mar Adriático al oeste.",
+    "en": "Yugoslavia was a country in Central Europe and the Balkans that existed from 1918 to 1992."
+   },
+   "photo": "Yugoslavia_location_map.svg",
+   "videoQuery": [
+    "Yugoslavia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Yugoslavia",
+    "en": "Kingdom of Yugoslavia"
+   },
+   "year": 1918,
+   "card": {
+    "es": "1918",
+    "en": "1918"
+   },
+   "camera": {
+    "center": [
+     20.4275,
+     44.82
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Su capital y ciudad más poblada fue Belgrado, seguida por Zagreb, Sarajevo, Skopie y Liubliana como sus ciudades más pobladas. Fue fundado en 1918 tras el final de la Primera Guerra Mundial bajo el nombre de Reino de los Serbios, Croatas y Eslovenos al fusionarse el efímero Estado de los Eslovenos, Croatas y Serbios con el Reino de Serbia.",
+    "en": "It was commonly referred to at the time as a \"Versailles state\". Later, King Alexander I renamed the country Yugoslavia in 1929. Austria-Hungary collapsed after World War I in 1918."
+   },
+   "videoQuery": [
+    "Yugoslavia Kingdom of Yugoslavia",
+    "Yugoslavia"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Fue fundado en ____ tras el final de la Primera Guerra Mundial bajo el nombre de Reino de los Serbios, Croatas y Eslovenos al fusionarse el efímero Estado de los Eslovenos, Croatas y Serbios con el Reino de Serbia.»",
+     "en": "Which year is missing? “Austria-Hungary collapsed after World War I in ____.”"
+    },
+    "options": [
+     {
+      "es": "1917",
+      "en": "1917"
+     },
+     {
+      "es": "1921",
+      "en": "1921"
+     },
+     {
+      "es": "1918",
+      "en": "1918"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Fue fundado en 1918 tras el final de la Primera Guerra Mundial bajo el nombre de Reino de los Serbios, Croatas y Eslovenos al fusionarse el efímero Estado de los Eslovenos, Croatas y Serbios con el Reino de Serbia.",
+     "en": "Austria-Hungary collapsed after World War I in 1918."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Kingdom of Yugoslavia"
+   },
+   "year": 1918,
+   "camera": {
+    "center": [
+     20.4275,
+     44.82
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los primeros asentamientos de los pueblos eslavos en la península balcánica se remontan hacia mediados del sexto y comienzos del séptimo siglo de nuestra era y fueron adoptando su denominación histórica; «eslavos del sur» o «sudeslavos». La expansión eslava hacia los Balcanes estuvo acompañada por el establecimiento de comunidades agrícolas. Desde antes de su llegada…",
+    "en": "The country was formed in 1918 immediately after World War I as the Kingdom of Serbs, Croats and Slovenes by union of the State of Slovenes, Croats and Serbs and the Kingdom of Serbia."
+   },
+   "videoQuery": [
+    "Yugoslavia Kingdom of Yugoslavia",
+    "Yugoslavia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "World War II"
+   },
+   "year": 1918,
+   "card": {
+    "es": "1918",
+    "en": "1918"
+   },
+   "camera": {
+    "center": [
+     20.4275,
+     44.82
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la derrota de los imperios centrales en la I Guerra Mundial, se formó en 1918 el Reino de los Serbios, Croatas y Eslovenos. Como compromiso y afianzando su carácter multicultural, el nombre de la nación fue reconocido en cada lengua y grafía:",
+    "en": "At 5:12 a.m. on 6 April 1941, German, Italian and Hungarian forces invaded Yugoslavia. The German Air Force bombed Belgrade and other major Yugoslav cities. On 17 April, representatives of Yugoslavia's various regions signed an armistice with Germany in Belgrade, ending eleven days of resistance against the invading German forces."
+   },
+   "videoQuery": [
+    "Yugoslavia World War II",
+    "Yugoslavia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Geografía",
+    "en": "Federal People's Republic of Yugoslavia"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     20.4275,
+     44.82
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el período de entreguerras, el país tenía una extensión de 247 542 km². Tras la Segunda Guerra Mundial, el territorio yugoslavo se extendió hasta alcanzar los 256 850 km². A grandes rasgos, Yugoslavia se dividía en tres grandes regiones geográficas: la llanura de Panonia, al norte; la costa adriática, al oeste; y la zona montañosa central.",
+    "en": "On 11 November 1945, parliamentary elections were held with only the Communist-led People's Front appearing on the ballot, securing all 354 seats in the newly formed Constituent Assembly. On 29 November, the Constituent Assembly proclaimed the Federal People's Republic of Yugoslavia, thus abolishing monarchical rule."
+   },
+   "videoQuery": [
+    "Yugoslavia Federal People's Republic of Yugoslavia",
+    "Yugoslavia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Composición nacional (étnica) de la antigua Yugoslavia",
+    "en": "Socialist Federal Republic of Yugoslavia"
+   },
+   "year": 1981,
+   "card": {
+    "es": "1981",
+    "en": "1981"
+   },
+   "camera": {
+    "center": [
+     20.4275,
+     44.82
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La composición social de la Federación, en 1981, año en que se realizó el último censo que abarcó todo su territorio, era la siguiente: En el cuadro anterior se puede ver la composición social en el último censo completo.",
+    "en": "On 7 April 1963, the nation changed its official name to Socialist Federal Republic of Yugoslavia and, with a new constitution in 1974, Josip Broz Tito was named President for life."
+   },
+   "videoQuery": [
+    "Yugoslavia Socialist Federal Republic of Yugoslavia",
+    "Yugoslavia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Organización político-administrativa",
+    "en": "World War II"
+   },
+   "year": 1929,
+   "card": {
+    "es": "1929",
+    "en": "1929"
+   },
+   "camera": {
+    "center": [
+     20.4275,
+     44.82
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la instauración de la monarquía en 1929, Yugoslavia quedó dividida en banovinas: Banovina del Drava, con capital en Liubliana; Banovina del Sava, con capital en Zagreb;",
+    "en": "More than 300,000 Yugoslav officers and soldiers were taken prisoner. The Axis powers occupied Yugoslavia and split it up. The Independent State of Croatia was established as a Nazi satellite state, ruled by the fascist militia known as the Ustaše that came into existence in 1929, but was relatively limited in its activities until 1941."
+   },
+   "videoQuery": [
+    "Yugoslavia World War II",
+    "Yugoslavia"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Tras la instauración de la monarquía en ____, Yugoslavia quedó dividida en banovinas: Banovina del Drava, con capital en Liubliana; Banovina del Sava, con capital en Zagreb;»",
+     "en": "Which year is missing? “The Axis powers occupied Yugoslavia and split it up. The Independent State of Croatia was established as a Nazi satellite state, ruled by the fascist militia known as the Ustaše that came into existence in ____, but was relatively limited in its activities until 1941.”"
+    },
+    "options": [
+     {
+      "es": "1929",
+      "en": "1929"
+     },
+     {
+      "es": "1928",
+      "en": "1928"
+     },
+     {
+      "es": "1931",
+      "en": "1931"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Tras la instauración de la monarquía en 1929, Yugoslavia quedó dividida en banovinas: Banovina del Drava, con capital en Liubliana; Banovina del Sava, con capital en Zagreb;",
+     "en": "The Axis powers occupied Yugoslavia and split it up. The Independent State of Croatia was established as a Nazi satellite state, ruled by the fascist militia known as the Ustaše that came into existence in 1929, but was relatively limited in its activities until 1941."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Países actuales",
+    "en": "New states"
+   },
+   "year": 1992,
+   "card": {
+    "es": "1992",
+    "en": "1992"
+   },
+   "camera": {
+    "center": [
+     20.4275,
+     44.82
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El territorio de la antigua Yugoslavia actualmente está distribuido entre seis Estados soberanos: BIH Bosnia y Herzegovina",
+    "en": "As the Yugoslav Wars raged through Bosnia and Croatia, the republics of Serbia and Montenegro, which remained relatively untouched by the war, formed a rump state known as the Federal Republic of Yugoslavia in 1992."
+   },
+   "videoQuery": [
+    "Yugoslavia New states",
+    "Yugoslavia"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Yugoslavia fue un Estado ubicado en el sudeste de Europa que existió durante la mayor parte del siglo XX. Limitaba con Austria e Italia al noroeste, Hungría al norte, Rumania y Bulgaria al este, Grecia al sur, Albania al suroeste y el mar Adriático al oeste.",
+   "Los primeros asentamientos de los pueblos eslavos en la península balcánica se remontan hacia mediados del sexto y comienzos del séptimo siglo de nuestra era y fueron adoptando su denominación histórica; «eslavos del sur» o «sudeslavos».",
+   "La composición social de la Federación, en 1981, año en que se realizó el último censo que abarcó todo su territorio, era la siguiente: En el cuadro anterior se puede ver la composición social en el último censo completo.",
+   "El territorio de la antigua Yugoslavia actualmente está distribuido entre seis Estados soberanos: BIH Bosnia y Herzegovina"
+  ],
+  "en": [
+   "Yugoslavia was a country in Central Europe and the Balkans that existed from 1918 to 1992.",
+   "The country was formed in 1918 immediately after World War I as the Kingdom of Serbs, Croats and Slovenes by union of the State of Slovenes, Croats and Serbs and the Kingdom of Serbia.",
+   "On 7 April 1963, the nation changed its official name to Socialist Federal Republic of Yugoslavia and, with a new constitution in 1974, Josip Broz Tito was named President for life.",
+   "As the Yugoslav Wars raged through Bosnia and Croatia, the republics of Serbia and Montenegro, which remained relatively untouched by the war, formed a rump state known as the Federal Republic of Yugoslavia in 1992."
+  ]
+ }
+}

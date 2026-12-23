@@ -1,0 +1,279 @@
+{
+ "id": "a-treaty-of-versailles",
+ "title": {
+  "es": "Tratado de Versalles (1919)",
+  "en": "Treaty of Versailles"
+ },
+ "era": {
+  "year": [
+   1918,
+   1921
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Treaty of Versailles",
+  "es:Tratado de Versalles (1919)"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Tratado de Versalles (1919)",
+    "en": "Treaty of Versailles"
+   },
+   "year": 1919,
+   "card": {
+    "es": "1919",
+    "en": "1919"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "250"
+   ],
+   "text": {
+    "es": "El Tratado de Versalles fue un tratado de paz que se firmó en la Sala de los Espejos del Palacio de Versalles en Francia al final de la Primera Guerra Mundial por más de cincuenta países. Este tratado puso fin a lo que sería \"la última guerra\" y trató de limitar futuras aventuras militares por parte de Alemania.",
+    "en": "The Treaty of Versailles was a peace treaty signed on 28 June 1919. As the most important treaty of World War I, it ended the state of war between Germany and most of the Allied Powers."
+   },
+   "photo": "Treaty_of_Versailles,_English_version.jpg",
+   "videoQuery": [
+    "Treaty of Versailles"
+   ]
+  },
+  {
+   "title": {
+    "es": "Tratado de Versalles (1919)",
+    "en": "Negotiations"
+   },
+   "year": 1919,
+   "card": {
+    "es": "1919",
+    "en": "1919"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Terminó oficialmente con el estado de guerra entre el Imperio alemán y los Aliados de la Primera Guerra Mundial. Fue firmado el 28 de junio de 1919 en la Galería de los Espejos del Palacio de Versalles, exactamente cinco años después del atentado de Sarajevo en el que fue asesinado el archiduque Francisco Fernando, el principal detonante de la Primera Guerra Mundial.",
+    "en": "Talks between the Allies to establish a common negotiating position started on 18 January 1919, in the Salle de l'Horloge at the French Foreign Ministry on the Quai d'Orsay in Paris."
+   },
+   "videoQuery": [
+    "Treaty of Versailles Negotiations",
+    "Treaty of Versailles"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Fue firmado el 28 de junio de ____ en la Galería de los Espejos del Palacio de Versalles, exactamente cinco años después del atentado de Sarajevo en el que fue asesinado el archiduque Francisco Fernando, el principal detonante de la Primera Guerra Mundial.»",
+     "en": "Which year is missing? “Talks between the Allies to establish a common negotiating position started on 18 January ____, in the Salle de l'Horloge at the French Foreign Ministry on the Quai d'Orsay in Paris.”"
+    },
+    "options": [
+     {
+      "es": "1920",
+      "en": "1920"
+     },
+     {
+      "es": "1919",
+      "en": "1919"
+     },
+     {
+      "es": "1918",
+      "en": "1918"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Fue firmado el 28 de junio de 1919 en la Galería de los Espejos del Palacio de Versalles, exactamente cinco años después del atentado de Sarajevo en el que fue asesinado el archiduque Francisco Fernando, el principal detonante de la Primera Guerra Mundial.",
+     "en": "Talks between the Allies to establish a common negotiating position started on 18 January 1919, in the Salle de l'Horloge at the French Foreign Ministry on the Quai d'Orsay in Paris."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Background"
+   },
+   "year": 1919,
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al finalizar la Primera Guerra Mundial y entrar en vigor el armisticio, los aliados se reunieron en la Conferencia de Paz de París para acordar los términos de la paz con Alemania, el desaparecido Imperio austrohúngaro, el Imperio otomano y el Reino de Bulgaria.",
+    "en": "The German invasion of Belgium on 3 August led to a declaration of war by Britain on Germany on 4 August, creating the conflict that became the First World War."
+   },
+   "videoQuery": [
+    "Treaty of Versailles Background",
+    "Treaty of Versailles"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Negotiations"
+   },
+   "year": 1919,
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los aliados redactaron y firmaron tratados por cada una de las potencias vencidas; el Tratado de Versalles fue el que se le impuso al Imperio alemán. La guerra se desarrolló en todo el mundo, siendo en Oceanía poco importantes las operaciones, en África más extendidas, mientras que en Asia y Europa fueron particularmente intensas.",
+    "en": "Initially, 70 delegates from 27 nations participated in the negotiations. Russia was excluded due to their signing of a separate peace and early withdrawal from the war. Furthermore, German negotiators were excluded to deny them an opportunity to divide the Allies diplomatically."
+   },
+   "videoQuery": [
+    "Treaty of Versailles Negotiations",
+    "Treaty of Versailles"
+   ]
+  },
+  {
+   "title": {
+    "es": "Estructura del tratado",
+    "en": "Treaty content and signing"
+   },
+   "year": 1919,
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Resumen de la estructura del Tratado de Versalles: Parte I - El pacto de la Sociedad de Naciones. Parte II - Las fronteras de Alemania.",
+    "en": "Gustav Bauer, the head of the new government, sent a telegram stating his intention to sign the treaty if certain articles were withdrawn, including Articles 227 to 231. In response, the Allies issued an ultimatum stating that Germany would have to accept the treaty or face an invasion of Allied forces across the Rhine within 24 hours."
+   },
+   "videoQuery": [
+    "Treaty of Versailles Treaty content and signing",
+    "Treaty of Versailles"
+   ]
+  },
+  {
+   "title": {
+    "es": "Recepción y consecuencias",
+    "en": "Reactions"
+   },
+   "year": 1919,
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Tratado de Versalles fue objeto de múltiples críticas. Las frustraciones y los desequilibrios que hizo nacer, tuvieron un papel importante en las décadas que siguieron. Adolf Hitler se opuso, desde que comenzó su ascensión política, al Tratado de Versalles, que hizo pesar todas las consecuencias de la guerra en los hombros de Alemania.",
+    "en": "Delegate Harold Nicolson wrote \"are we making a good peace?\", while General Jan Smuts wrote to Lloyd-George, before the signing, that the treaty was unstable and declared \"Are we in our sober senses or suffering from shellshock?"
+   },
+   "videoQuery": [
+    "Treaty of Versailles Reactions",
+    "Treaty of Versailles"
+   ]
+  },
+  {
+   "title": {
+    "es": "Recepción y consecuencias",
+    "en": "Implementation"
+   },
+   "year": 1921,
+   "card": {
+    "es": "1921",
+    "en": "1921"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En efecto, según el artículo 231, Alemania es considerada como la responsable de la guerra. El economista británico John Maynard Keynes, que participó en las negociaciones, lo consideró una «paz cartaginesa».",
+    "en": "On 27 April 1921, 4 days before the Treaty of Versailles' 1 May deadline, the Inter-Allied Reparations Commission set Germany's total reparations obligation at 132 billion gold marks, and on 5 May the London Schedule of Payments established the \"time and manner\" for discharging the obligation."
+   },
+   "videoQuery": [
+    "Treaty of Versailles Implementation",
+    "Treaty of Versailles"
+   ]
+  },
+  {
+   "title": {
+    "es": "Tratados relacionados",
+    "en": "Violations"
+   },
+   "year": 1918,
+   "card": {
+    "es": "1918",
+    "en": "1918"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "También se suscribieron otros tratados elaborados y acordados en la Conferencia de Paz de París entre los aliados y las derrotadas potencias centrales: Armisticio del 11 de noviembre de 1918",
+    "en": "In June 1921 Germany made the first cash payment of 1 billion gold marks due under the London Schedule of Payments. However, this was the only full payment of cash made under the unamended schedule, and from then until the Dawes Plan began operation in late 1924, only small cash payments were made."
+   },
+   "videoQuery": [
+    "Treaty of Versailles Violations",
+    "Treaty of Versailles"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Tratado de Versalles fue un tratado de paz que se firmó en la Sala de los Espejos del Palacio de Versalles en Francia al final de la Primera Guerra Mundial por más de cincuenta países.",
+   "Al finalizar la Primera Guerra Mundial y entrar en vigor el armisticio, los aliados se reunieron en la Conferencia de Paz de París para acordar los términos de la paz con Alemania, el desaparecido Imperio austrohúngaro, el Imperio otomano y el Reino de Bulgaria.",
+   "El Tratado de Versalles fue objeto de múltiples críticas.",
+   "También se suscribieron otros tratados elaborados y acordados en la Conferencia de Paz de París entre los aliados y las derrotadas potencias centrales: Armisticio del 11 de noviembre de 1918"
+  ],
+  "en": [
+   "The Treaty of Versailles was a peace treaty signed on 28 June 1919.",
+   "The German invasion of Belgium on 3 August led to a declaration of war by Britain on Germany on 4 August, creating the conflict that became the First World War.",
+   "Delegate Harold Nicolson wrote \"are we making a good peace?\", while General Jan Smuts wrote to Lloyd-George, before the signing, that the treaty was unstable and declared \"Are we in our sober senses or suffering from shellshock?",
+   "In June 1921 Germany made the first cash payment of 1 billion gold marks due under the London Schedule of Payments."
+  ]
+ }
+}

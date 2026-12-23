@@ -1,0 +1,316 @@
+{
+ "id": "a-mexican-revolution",
+ "title": {
+  "es": "Revolución mexicana",
+  "en": "Mexican Revolution"
+ },
+ "era": {
+  "year": [
+   1876,
+   1920
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Mexican Revolution",
+  "es:Revolución mexicana"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución mexicana",
+    "en": "Mexican Revolution"
+   },
+   "year": 1910,
+   "card": {
+    "es": "1910",
+    "en": "1910"
+   },
+   "camera": {
+    "center": [
+     -102,
+     23
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "484"
+   ],
+   "text": {
+    "es": "La Revolución mexicana fue un conflicto armado en México que se inició el 20 de noviembre de 1910 y terminó el 5 de febrero de 1917. Los antecedentes del conflicto se remontan a la situación de México bajo la dictadura conocida como el porfiriato.",
+    "en": "The Mexican Revolution was an extended sequence of armed regional conflicts in Mexico from 20 November 1910 to 1 December 1920. It has been called \"the defining event of modern Mexican history\"."
+   },
+   "photo": "Decena_trágica.JPG",
+   "videoQuery": [
+    "Mexican Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes de la Revolución mexicana",
+    "en": "History"
+   },
+   "year": 1876,
+   "card": {
+    "es": "1876",
+    "en": "1876"
+   },
+   "camera": {
+    "center": [
+     -102,
+     23
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Porfirio Díaz, un mestizo oaxaqueño de ascendencia mixteca que se destacó en los ejércitos liberales combatiendo contra grupos conservadores y que participó en la Intervención Francesa, había asumido la presidencia desde 1876 tras el triunfo de la rebelión de Tuxtepec, y para el final de su séptimo mandato, en 1910, había mantenido una dictadura de…",
+    "en": "Liberal general and war veteran Porfirio Díaz came to the presidency of Mexico in 1876 and remained almost continuously in office until 1911 in an era now called the Porfiriato."
+   },
+   "videoQuery": [
+    "Mexican Revolution History",
+    "Mexican Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Porfirio Díaz, un mestizo oaxaqueño de ascendencia mixteca que se destacó en los ejércitos liberales combatiendo contra grupos conservadores y que participó en la Intervención Francesa, había asumido la presidencia desde ____ tras el triunfo de la rebelión de Tuxtepec, y para el final de su séptimo mandato, en 1910, había mantenido una dictadura de…»",
+     "en": "Which year is missing? “Liberal general and war veteran Porfirio Díaz came to the presidency of Mexico in ____ and remained almost continuously in office until 1911 in an era now called the Porfiriato.”"
+    },
+    "options": [
+     {
+      "es": "1880",
+      "en": "1880"
+     },
+     {
+      "es": "1884",
+      "en": "1884"
+     },
+     {
+      "es": "1876",
+      "en": "1876"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Porfirio Díaz, un mestizo oaxaqueño de ascendencia mixteca que se destacó en los ejércitos liberales combatiendo contra grupos conservadores y que participó en la Intervención Francesa, había asumido la presidencia desde 1876 tras el triunfo de la rebelión de Tuxtepec, y para el final de su séptimo mandato, en 1910, había mantenido una dictadura de…",
+     "en": "Liberal general and war veteran Porfirio Díaz came to the presidency of Mexico in 1876 and remained almost continuously in office until 1911 in an era now called the Porfiriato."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Revolución Maderista",
+    "en": "Interpreting the history of the revolution"
+   },
+   "year": 1910,
+   "card": {
+    "es": "1910",
+    "en": "1910"
+   },
+   "camera": {
+    "center": [
+     -102,
+     23
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 14 de noviembre de 1910, Toribio Ortega y Porfirio Ornelas, acompañados de aproximadamente setenta hombres, se adelantaron en la lucha armada debido a que Toribio había sido descubierto y se había ordenado su aprehensión, por lo que se rebelaron contra el gobierno federal en la localidad de Cuchillo Parado, en el estado de Chihuahua, uniéndose posteriormente a otro grupo rebelde maderista.",
+    "en": "There is a vast historiography on the Mexican Revolution, with many different interpretations of the history. Over time it has become more fragmented. There is consensus as to when the revolution began, that is in 1910, but there is no consensus when it ended."
+   },
+   "videoQuery": [
+    "Mexican Revolution Interpreting the history of the revolution",
+    "Mexican Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Presidencia de Madero (1911-1913)",
+    "en": "Characteristics"
+   },
+   "year": 1911,
+   "card": {
+    "es": "1911",
+    "en": "1911"
+   },
+   "camera": {
+    "center": [
+     -102,
+     23
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante este periodo de transición, el 27 de noviembre de 1911 se modificó la Constitución Mexicana en sus artículos 78 y 109, prohibiendo así las reelecciones del presidente y vicepresidente, aunque este último podía postularse en el período inmediato. Además, en diciembre de 1911 se formuló la ley electoral, misma que fue reformada en mayo de 1912.",
+    "en": "The most obvious acts of violence which occurred during the Revolution involved soldiers participating in combat or summary executions. The actual fighting which occurred during the Maderista phase of the Revolution did not result in a large number of casualties, but during the Huerta era, the Federal Army summarily executed rebel soldiers, and the Constitutionalist Army executed Federal Army officers."
+   },
+   "videoQuery": [
+    "Mexican Revolution Characteristics",
+    "Mexican Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Dictadura de Victoriano Huerta",
+    "en": "Characteristics"
+   },
+   "year": 1911,
+   "camera": {
+    "center": [
+     -102,
+     23
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Victoriano Huerta, al llegar al poder, se volvió un dictador que anuló la democracia y la libertad por medio de la fuerza militar. Huerta, de origen huichol, recibió el apoyo de los grandes hacendados, altos mandos militares, del clero y de casi todos los gobernadores, a excepción de José María Maytorena, gobernador de Sonora, y…",
+    "en": "There were no prisoner of war internment camps. Often rank-and-file soldiers of a losing faction were incorporated as troops by the ones who defeated them. The revolutionaries were not ideologically-driven, so they did not target their rivals for reprisals and they did not wage a \"revolutionary terror\" against them after they triumphed, in contrast to the French and Russian Revolutions."
+   },
+   "videoQuery": [
+    "Mexican Revolution Characteristics",
+    "Mexican Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución constitucionalista",
+    "en": "Historical memory"
+   },
+   "year": 1913,
+   "card": {
+    "es": "1913",
+    "en": "1913"
+   },
+   "camera": {
+    "center": [
+     -102,
+     23
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El ascenso al poder de Huerta provocó que los antiporfiristas se levantaran en armas, iniciando lo que se conoce como «Revolución constitucionalista» en marzo de 1913 en el norte de México.",
+    "en": "In 2010, the Centennial of the Revolution and the Bicentennial of Independence was an occasion to take account of Mexico's history. The centennial of independence in 1910 had been the swan song of the Porfiriato."
+   },
+   "videoQuery": [
+    "Mexican Revolution Historical memory",
+    "Mexican Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Actividad revolucionaria y contrarrevolucionaria de 1917 a 1928",
+    "en": "Interpreting the history of the revolution"
+   },
+   "year": 1917,
+   "card": {
+    "es": "1917",
+    "en": "1917"
+   },
+   "camera": {
+    "center": [
+     -102,
+     23
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Carranza gobernó de 1917 a 1920, aunque no logró pacificar del todo al país ya que continuaron levantamientos villistas en el norte, zapatistas en el sur, otro movimiento contrarrevolucionario de Félix Díaz que duró hasta mediados de 1920, así como otras rebeliones en Chiapas, Oaxaca y Michoacán.",
+    "en": "The Constitutionalists defeated their major rivals and called the constitutional convention that drafted the 1917 Constitution, but did not effectively control all regions. The year 1920 was the last successful military rebellion, bringing the northern revolutionary generals to power."
+   },
+   "videoQuery": [
+    "Mexican Revolution Interpreting the history of the revolution",
+    "Mexican Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Carranza gobernó de ____ a 1920, aunque no logró pacificar del todo al país ya que continuaron levantamientos villistas en el norte, zapatistas en el sur, otro movimiento contrarrevolucionario de Félix Díaz que duró hasta mediados de 1920, así como otras rebeliones en Chiapas, Oaxaca y Michoacán.»",
+     "en": "Which year is missing? “The Constitutionalists defeated their major rivals and called the constitutional convention that drafted the ____ Constitution, but did not effectively control all regions.”"
+    },
+    "options": [
+     {
+      "es": "1917",
+      "en": "1917"
+     },
+     {
+      "es": "1918",
+      "en": "1918"
+     },
+     {
+      "es": "1915",
+      "en": "1915"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Carranza gobernó de 1917 a 1920, aunque no logró pacificar del todo al país ya que continuaron levantamientos villistas en el norte, zapatistas en el sur, otro movimiento contrarrevolucionario de Félix Díaz que duró hasta mediados de 1920, así como otras rebeliones en Chiapas, Oaxaca y Michoacán.",
+     "en": "The Constitutionalists defeated their major rivals and called the constitutional convention that drafted the 1917 Constitution, but did not effectively control all regions."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "El porfiriato extendido: la revolución en Yucatán",
+    "en": "Legacies"
+   },
+   "year": 1915,
+   "card": {
+    "es": "1915",
+    "en": "1915"
+   },
+   "camera": {
+    "center": [
+     -102,
+     23
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la salida de Porfirio Díaz del poder, la oligarquía henequenera yucateca siguió ejerciendo enorme influencia en el estado de Yucatán hasta la llegada de Salvador Alvarado en 1915, designado por Carranza como gobernador del estado.",
+    "en": "Although the ignominious end of Venustiano Carranza's presidency in 1920 cast a shadow over his legacy in the Revolution, sometimes viewed as a conservative revolutionary, he and his northern allies laid \"the foundation of a more ambitious, centralizing state dedicated to national integration and national self-assertion.\" In the assessment of historian Alan Knight, \"a victory…"
+   },
+   "videoQuery": [
+    "Mexican Revolution Legacies",
+    "Mexican Revolution"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Revolución mexicana fue un conflicto armado en México que se inició el 20 de noviembre de 1910 y terminó el 5 de febrero de 1917.",
+   "El 14 de noviembre de 1910, Toribio Ortega y Porfirio Ornelas, acompañados de aproximadamente setenta hombres, se adelantaron en la lucha armada debido a que Toribio había sido descubierto y se había ordenado su aprehensión, por lo que se rebelaron contra el gobierno federal en la localidad de Cuchillo Parado, en el estado de Chihuahua, uniéndose posteriormente a otro grupo rebelde maderista.",
+   "El ascenso al poder de Huerta provocó que los antiporfiristas se levantaran en armas, iniciando lo que se conoce como «Revolución constitucionalista» en marzo de 1913 en el norte de México.",
+   "Tras la salida de Porfirio Díaz del poder, la oligarquía henequenera yucateca siguió ejerciendo enorme influencia en el estado de Yucatán hasta la llegada de Salvador Alvarado en 1915, designado por Carranza como gobernador del estado."
+  ],
+  "en": [
+   "The Mexican Revolution was an extended sequence of armed regional conflicts in Mexico from 20 November 1910 to 1 December 1920.",
+   "There is a vast historiography on the Mexican Revolution, with many different interpretations of the history.",
+   "In 2010, the Centennial of the Revolution and the Bicentennial of Independence was an occasion to take account of Mexico's history.",
+   "Although the ignominious end of Venustiano Carranza's presidency in 1920 cast a shadow over his legacy in the Revolution, sometimes viewed as a conservative revolutionary, he and his northern allies laid \"the foundation of a more ambitious, centralizing state dedicated to national integration and national self-assertion.\" In the assessment of historian Alan Knight, \"a victory…"
+  ]
+ }
+}

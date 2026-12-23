@@ -1,0 +1,322 @@
+{
+ "id": "a-wall-street-crash-of-1929",
+ "title": {
+  "es": "Crac del 29",
+  "en": "Wall Street crash of 1929"
+ },
+ "era": {
+  "year": [
+   1920,
+   1938
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Wall Street crash of 1929",
+  "es:Crac del 29"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Crac del 29",
+    "en": "Wall Street crash of 1929"
+   },
+   "year": 1929,
+   "card": {
+    "es": "1929",
+    "en": "1929"
+   },
+   "camera": {
+    "center": [
+     -74.0091,
+     40.7062
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "840"
+   ],
+   "markers": [
+    {
+     "place": "es:Crac del 29",
+     "label": {
+      "es": "Crac del 29",
+      "en": "Wall Street crash of 1929"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El crac del 29 fue la más catastrófica caída del mercado de valores en la historia de la bolsa de Nueva York en Estados Unidos. Su impacto, su alcance global y la larga duración de sus secuelas provocaron la llamada Gran Depresión, que duró casi una década hasta finales de los años 30.",
+    "en": "The Wall Street crash of 1929, also known as the Great Crash, was a major stock market crash in the United States which began in October 1929 with a sharp decline in prices on the New York Stock Exchange."
+   },
+   "photo": "Crowd_outside_nyse.jpg",
+   "videoQuery": [
+    "Wall Street crash of 1929"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cronología",
+    "en": "Analysis"
+   },
+   "year": 1929,
+   "card": {
+    "es": "1929",
+    "en": "1929"
+   },
+   "camera": {
+    "center": [
+     -74.0091,
+     40.7062
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de una serie sorprendente de cinco años de duración en la cual el Promedio Industrial Dow Jones incrementó su valor cinco veces, mayor a la de años anteriores, los precios alcanzaron su nivel máximo en 381,17 el 3 de septiembre de 1929.",
+    "en": "The combined net profits of 536 manufacturing and trading companies showed an increase, in the first six months of 1929, of 36.6% over 1928, itself a record half-year. Iron and steel led the way with doubled gains."
+   },
+   "videoQuery": [
+    "Wall Street crash of 1929 Analysis",
+    "Wall Street crash of 1929"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Después de una serie sorprendente de cinco años de duración en la cual el Promedio Industrial Dow Jones incrementó su valor cinco veces, mayor a la de años anteriores, los precios alcanzaron su nivel máximo en 381,17 el 3 de septiembre de ____.»",
+     "en": "Which year is missing? “The combined net profits of 536 manufacturing and trading companies showed an increase, in the first six months of ____, of 36.6% over 1928, itself a record half-year.”"
+    },
+    "options": [
+     {
+      "es": "1929",
+      "en": "1929"
+     },
+     {
+      "es": "1928",
+      "en": "1928"
+     },
+     {
+      "es": "1930",
+      "en": "1930"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Después de una serie sorprendente de cinco años de duración en la cual el Promedio Industrial Dow Jones incrementó su valor cinco veces, mayor a la de años anteriores, los precios alcanzaron su nivel máximo en 381,17 el 3 de septiembre de 1929.",
+     "en": "The combined net profits of 536 manufacturing and trading companies showed an increase, in the first six months of 1929, of 36.6% over 1928, itself a record half-year."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1929,
+   "camera": {
+    "center": [
+     -74.0091,
+     40.7062
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de la Primera Guerra Mundial, los Estados Unidos de América eran el principal país productor y exportador mundial de materia prima, productos industriales y alimenticios, pero el gran endeudamiento que alcanzaron las principales naciones con ese país originó que el bloque europeo suspendiera las compras a la potencia, por lo que no tenía dónde…",
+    "en": "Building on post-war optimism, rural Americans migrated to the cities in vast numbers throughout the decade, hoping to find a more prosperous life amid the ever-growing expansion of America's industrial sector, pursuing means of conspicuous consumption."
+   },
+   "videoQuery": [
+    "Wall Street crash of 1929 Background",
+    "Wall Street crash of 1929"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sobreproducción",
+    "en": "Crash"
+   },
+   "year": 1925,
+   "card": {
+    "es": "1925",
+    "en": "1925"
+   },
+   "camera": {
+    "center": [
+     -74.0091,
+     40.7062
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La producción superó las necesidades reales de consumo a partir de 1925, sobre todo en los Estados Unidos, donde los stocks aumentaban conforme se reconstruían las economías europeas. Las causas de esta sobreproducción son:",
+    "en": "That night, many investors panicked and resolved to sell their shares as soon as possible. On October 24, \"Black Thursday\", the market lost 11% of its value at the opening bell."
+   },
+   "videoQuery": [
+    "Wall Street crash of 1929 Crash",
+    "Wall Street crash of 1929"
+   ]
+  },
+  {
+   "title": {
+    "es": "Los Felices Años Veinte",
+    "en": "Background"
+   },
+   "year": 1920,
+   "card": {
+    "es": "1920",
+    "en": "1920"
+   },
+   "camera": {
+    "center": [
+     -74.0091,
+     40.7062
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La consecuencia de las medidas tomadas en la Conferencia de Génova es que, tras la crisis de 1920-1921, se inicia un periodo de intenso crecimiento industrial y aparente prosperidad conocido como los Felices Años Veinte.",
+    "en": "The \"Roaring Twenties\", the decade following World War I and the Recession of 1920–1921, has been scholarly and biographically regarded as an era defined by wealth, luxury and excess."
+   },
+   "videoQuery": [
+    "Wall Street crash of 1929 Background",
+    "Wall Street crash of 1929"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La consecuencia de las medidas tomadas en la Conferencia de Génova es que, tras la crisis de ____-1921, se inicia un periodo de intenso crecimiento industrial y aparente prosperidad conocido como los Felices Años Veinte.»",
+     "en": "Which year is missing? “The \"Roaring Twenties\", the decade following World War I and the Recession of ____–1921, has been scholarly and biographically regarded as an era defined by wealth, luxury and excess.”"
+    },
+    "options": [
+     {
+      "es": "1920",
+      "en": "1920"
+     },
+     {
+      "es": "1921",
+      "en": "1921"
+     },
+     {
+      "es": "1922",
+      "en": "1922"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La consecuencia de las medidas tomadas en la Conferencia de Génova es que, tras la crisis de 1920-1921, se inicia un periodo de intenso crecimiento industrial y aparente prosperidad conocido como los Felices Años Veinte.",
+     "en": "The \"Roaring Twenties\", the decade following World War I and the Recession of 1920–1921, has been scholarly and biographically regarded as an era defined by wealth, luxury and excess."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Causas de la crisis",
+    "en": "Analysis"
+   },
+   "year": 1920,
+   "card": {
+    "es": "1920",
+    "en": "1920"
+   },
+   "camera": {
+    "center": [
+     -74.0091,
+     40.7062
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "del 29 fue antecedido por especulaciones que habían surgido a principios de la década de 1920 y había llevado a cientos de miles de estadounidenses a invertir fuertemente en el mercado de valores, incluso un número significativo prestaron dinero para comprar más acciones.",
+    "en": "The crash followed a speculative boom that had taken hold in the late 1920s. During the latter half of the 1920s, steel production, building construction, retail turnover, automobiles registered, and even railway receipts advanced from record to record."
+   },
+   "videoQuery": [
+    "Wall Street crash of 1929 Analysis",
+    "Wall Street crash of 1929"
+   ]
+  },
+  {
+   "title": {
+    "es": "Salida de la crisis",
+    "en": "Effects"
+   },
+   "year": 1920,
+   "camera": {
+    "center": [
+     -74.0091,
+     40.7062
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En la década de los 30 los países ensayaron distintas formas para salir de la depresión económica: Liberalismo económico clásico ensayado por los países democráticos en el primer momento de la crisis.",
+    "en": "Together, the 1929 stock market crash and the Great Depression formed the largest financial crisis of the 20th century. The panic of October 1929 has come to serve as a symbol of the economic contraction that gripped the world during the next decade."
+   },
+   "videoQuery": [
+    "Wall Street crash of 1929 Effects",
+    "Wall Street crash of 1929"
+   ]
+  },
+  {
+   "title": {
+    "es": "Resultados",
+    "en": "Academic debate"
+   },
+   "year": 1938,
+   "card": {
+    "es": "1938",
+    "en": "1938"
+   },
+   "camera": {
+    "center": [
+     -74.0091,
+     40.7062
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Recuperación de la economía de EE. UU. desde 1938 y sobre todo desde 1940 por el rearme para la guerra. Gracias al New Deal ideado por el presidente Roosevelt, EE. UU. es capaz de regenerarse como potencia fuerte de la economía mundial.",
+    "en": "There is a debate among economists and historians as to what role the crash played in subsequent economic, social, and political events. The Economist argued in a 1998 article that the Depression did not start with the stock market crash, nor was it clear at the time of the crash that a depression was starting."
+   },
+   "videoQuery": [
+    "Wall Street crash of 1929 Academic debate",
+    "Wall Street crash of 1929"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El crac del 29 fue la más catastrófica caída del mercado de valores en la historia de la bolsa de Nueva York en Estados Unidos.",
+   "Después de la Primera Guerra Mundial, los Estados Unidos de América eran el principal país productor y exportador mundial de materia prima, productos industriales y alimenticios, pero el gran endeudamiento que alcanzaron las principales naciones con ese país originó que el bloque europeo suspendiera las compras a la potencia, por lo que no tenía dónde…",
+   "del 29 fue antecedido por especulaciones que habían surgido a principios de la década de 1920 y había llevado a cientos de miles de estadounidenses a invertir fuertemente en el mercado de valores, incluso un número significativo prestaron dinero para comprar más acciones.",
+   "Recuperación de la economía de EE. UU. desde 1938 y sobre todo desde 1940 por el rearme para la guerra."
+  ],
+  "en": [
+   "The Wall Street crash of 1929, also known as the Great Crash, was a major stock market crash in the United States which began in October 1929 with a sharp decline in prices on the New York Stock Exchange.",
+   "Building on post-war optimism, rural Americans migrated to the cities in vast numbers throughout the decade, hoping to find a more prosperous life amid the ever-growing expansion of America's industrial sector, pursuing means of conspicuous consumption.",
+   "The crash followed a speculative boom that had taken hold in the late 1920s.",
+   "There is a debate among economists and historians as to what role the crash played in subsequent economic, social, and political events."
+  ]
+ }
+}

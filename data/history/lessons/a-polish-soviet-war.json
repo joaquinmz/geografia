@@ -1,0 +1,305 @@
+{
+ "id": "a-polish-soviet-war",
+ "title": {
+  "es": "Guerra polaco-soviética",
+  "en": "Polish–Soviet War"
+ },
+ "era": {
+  "year": [
+   1918,
+   1922
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Polish–Soviet War",
+  "es:Guerra polaco-soviética"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra polaco-soviética",
+    "en": "Polish–Soviet War"
+   },
+   "year": 1919,
+   "card": {
+    "es": "1919",
+    "en": "1919"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra polaco-soviética o guerra ruso-polaca fue un conflicto armado que enfrentó a las repúblicas socialistas de Rusia y Ucrania de la aún no formada Unión Soviética con la Segunda República polaca y más tarde la República Popular Ucraniana desde el 14 de febrero de 1919 al 18 de marzo de 1921 cuando finalizó con el Tratado de Riga.",
+    "en": "The Polish–Soviet War was fought primarily between the Second Polish Republic and the Russian Soviet Federative Socialist Republic, following World War I and the Russian Revolution."
+   },
+   "photo": "Polish-soviet_war_montage.jpg",
+   "videoQuery": [
+    "Polish–Soviet War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra polaco-soviética",
+    "en": "Names and ending dates"
+   },
+   "year": 1919,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra fue el resultado de las tentativas expansionistas por parte de ambos bandos: Polonia pretendía recuperar los territorios perdidos a finales del siglo XVIII, y los soviéticos, aquellos que habían pertenecido al Imperio ruso antes de la Primera Guerra Mundial.",
+    "en": "The war is known by several names. \"Polish–Soviet War\" is the most common but other names include \"Russo–Polish War\" and \"Polish–Bolshevik War\". This last term is most common in Polish sources."
+   },
+   "videoQuery": [
+    "Polish–Soviet War Names and ending dates",
+    "Polish–Soviet War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Nombres y fechas de la guerra",
+    "en": "Background"
+   },
+   "year": 1922,
+   "card": {
+    "es": "1922",
+    "en": "1922"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra es conocida con varios nombres. «Guerra polaco-soviética» es posiblemente el más común, pero puede ser confuso, ya que «Soviética» lleva a pensar en la Unión Soviética, que no fue fundada oficialmente hasta 1922.",
+    "en": "The war's main territories of contention lie in what is now Ukraine and Belarus. Until the mid-13th century, they formed part of the medieval state of Kievan Rus'. After a period of internal wars and the 1240 Mongol invasion, the lands became objects of expansion for the Kingdom of Poland and for the Grand Duchy of Lithuania."
+   },
+   "videoQuery": [
+    "Polish–Soviet War Background",
+    "Polish–Soviet War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Nombres y fechas de la guerra",
+    "en": "War"
+   },
+   "year": 1919,
+   "card": {
+    "es": "1919",
+    "en": "1919"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Nombres alternativos son «Guerra Ruso-Polaca de 1919 a 1921» y «Guerra Polaco-Bolchevique». Esta segunda denominación es más común en las fuentes polacas.",
+    "en": "On 5 January 1919, the Red Army took Vilnius, which led to the establishment of the Socialist Soviet Republic of Lithuania and Belorussia on 28 February. On 10 February, Soviet Russia's People's Commissar for Foreign Affairs Georgy Chicherin wrote to Polish Prime Minister Ignacy Paderewski, proposing resolution of matters of disagreement and establishment of relations between the two states."
+   },
+   "videoQuery": [
+    "Polish–Soviet War War",
+    "Polish–Soviet War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Causas del conflicto",
+    "en": "War"
+   },
+   "year": 1919,
+   "card": {
+    "es": "1919",
+    "en": "1919"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1919, con el final de la Primera Guerra Mundial, el mapa de la mayor parte del mundo, y en particular el de la Europa Central y Occidental, había cambiado drásticamente. La derrota de Alemania frustró sus proyectos para la creación de un gobierno títere en los países orientales de Europa, y como la Rusia…",
+    "en": "It was one of the series of notes exchanged by the two governments in 1918 and 1919. In February, Polish troops marched east to face the Soviets; the new Polish Sejm declared the need to liberate \"the northeast provinces of Poland with their capital in Wilno\"."
+   },
+   "videoQuery": [
+    "Polish–Soviet War War",
+    "Polish–Soviet War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En ____, con el final de la Primera Guerra Mundial, el mapa de la mayor parte del mundo, y en particular el de la Europa Central y Occidental, había cambiado drásticamente.»",
+     "en": "Which year is missing? “It was one of the series of notes exchanged by the two governments in 1918 and ____.”"
+    },
+    "options": [
+     {
+      "es": "1920",
+      "en": "1920"
+     },
+     {
+      "es": "1919",
+      "en": "1919"
+     },
+     {
+      "es": "1918",
+      "en": "1918"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "En 1919, con el final de la Primera Guerra Mundial, el mapa de la mayor parte del mundo, y en particular el de la Europa Central y Occidental, había cambiado drásticamente.",
+     "en": "It was one of the series of notes exchanged by the two governments in 1918 and 1919."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Causas del conflicto",
+    "en": "Prisoners, war crimes and other controversies"
+   },
+   "year": 1919,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al mismo tiempo, los soviéticos consideraban estos territorios como provincias rusas rebeldes, vitales para la seguridad rusa, pero fueron incapaces de reaccionar rápidamente, puesto que aún seguía presente el agotamiento producido por la Primera Guerra Mundial, la revolución y la guerra civil.",
+    "en": "According to sources quoted by Chwalba, of the 80–85 thousand Soviet prisoners of war, 16–20 thousand died in Polish captivity. Of the 51 thousand Polish prisoners, 20 thousand died. The practice of disproportionate killing of Polish commissioned officers continued into World War II, when a series of executions known as the Katyn massacre took place."
+   },
+   "videoQuery": [
+    "Polish–Soviet War Prisoners, war crimes and other controversies",
+    "Polish–Soviet War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo de la guerra",
+    "en": "Polish–Soviet War"
+   },
+   "year": 1918,
+   "card": {
+    "es": "1918",
+    "en": "1918"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1918 el ejército alemán oriental comenzó a retirarse hacia el oeste. Las zonas abandonadas por las Potencias Centrales se convirtieron en lugar de conflicto entre los gobiernos locales creados por Alemania, otros gobiernos locales que surgieron tras la retirada alemana y los bolcheviques, que esperaban incorporar esas zonas a la Rusia Soviética.",
+    "en": "After the collapse of the Central Powers and the Armistice of 11 November 1918, Vladimir Lenin's Soviet Russia annulled the Treaty of Brest-Litovsk and moved forces westward to reclaim the Ober Ost regions abandoned by the Germans."
+   },
+   "videoQuery": [
+    "Polish–Soviet War",
+    "Polish–Soviet War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En ____ el ejército alemán oriental comenzó a retirarse hacia el oeste.»",
+     "en": "Which year is missing? “After the collapse of the Central Powers and the Armistice of 11 November ____, Vladimir Lenin's Soviet Russia annulled the Treaty of Brest-Litovsk and moved forces westward to reclaim the Ober Ost regions abandoned by the Germans.”"
+    },
+    "options": [
+     {
+      "es": "1919",
+      "en": "1919"
+     },
+     {
+      "es": "1917",
+      "en": "1917"
+     },
+     {
+      "es": "1918",
+      "en": "1918"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "En 1918 el ejército alemán oriental comenzó a retirarse hacia el oeste.",
+     "en": "After the collapse of the Central Powers and the Armistice of 11 November 1918, Vladimir Lenin's Soviet Russia annulled the Treaty of Brest-Litovsk and moved forces westward to reclaim the Ober Ost regions abandoned by the Germans."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Resultado",
+    "en": "Aftermath and legacy"
+   },
+   "year": 1918,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Según el historiador británico A.J.P. Taylor, la guerra polaco-soviética «determinó en gran medida el curso de la historia europea durante los próximos veinte años o más. Indeclarada y casi inconscientemente, los líderes soviéticos abandonaron la causa de la revolución internacional.» Pasarían veinte años antes de que los rusos enviasen sus ejércitos al extranjero para «hacer…",
+    "en": "Despite the final retreat of Soviet forces and the annihilation of three Soviet field armies, historians do not universally agree on the question of victory. Lenin spoke of a great military defeat suffered by Soviet Russia."
+   },
+   "videoQuery": [
+    "Polish–Soviet War Aftermath and legacy",
+    "Polish–Soviet War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra polaco-soviética o guerra ruso-polaca fue un conflicto armado que enfrentó a las repúblicas socialistas de Rusia y Ucrania de la aún no formada Unión Soviética con la Segunda República polaca y más tarde la República Popular Ucraniana desde el 14 de febrero de 1919 al 18 de marzo de 1921 cuando finalizó con el Tratado de Riga.",
+   "La guerra es conocida con varios nombres.",
+   "Al mismo tiempo, los soviéticos consideraban estos territorios como provincias rusas rebeldes, vitales para la seguridad rusa, pero fueron incapaces de reaccionar rápidamente, puesto que aún seguía presente el agotamiento producido por la Primera Guerra Mundial, la revolución y la guerra civil.",
+   "Según el historiador británico A.J.P. Taylor, la guerra polaco-soviética «determinó en gran medida el curso de la historia europea durante los próximos veinte años o más. Indeclarada y casi inconscientemente, los líderes soviéticos abandonaron la causa de la revolución internacional.» Pasarían veinte años antes de que los rusos enviasen sus ejércitos al extranjero para «hacer…"
+  ],
+  "en": [
+   "The Polish–Soviet War was fought primarily between the Second Polish Republic and the Russian Soviet Federative Socialist Republic, following World War I and the Russian Revolution.",
+   "The war's main territories of contention lie in what is now Ukraine and Belarus.",
+   "According to sources quoted by Chwalba, of the 80–85 thousand Soviet prisoners of war, 16–20 thousand died in Polish captivity.",
+   "Despite the final retreat of Soviet forces and the annihilation of three Soviet field armies, historians do not universally agree on the question of victory."
+  ]
+ }
+}

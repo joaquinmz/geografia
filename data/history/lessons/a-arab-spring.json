@@ -1,0 +1,276 @@
+{
+ "id": "a-arab-spring",
+ "title": {
+  "es": "Primavera Árabe",
+  "en": "Arab Spring"
+ },
+ "era": {
+  "year": [
+   2004,
+   2012
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Arab Spring",
+  "es:Primavera Árabe"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Primavera Árabe",
+    "en": "Arab Spring"
+   },
+   "year": 2010,
+   "card": {
+    "es": "2010",
+    "en": "2010"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Primavera Árabe fue una serie de manifestaciones populares, levantamientos y rebeliones armadas antigubernamentales a favor de la democracia que se extendieron por gran parte del mundo árabe a principios de la década de 2010, en clamor de, según los manifestantes, la democracia y los derechos sociales organizada por la población árabe.",
+    "en": "The Arab Spring was a series of pro-democracy anti-government protests, uprisings, and armed rebellions that spread across much of the Arab world in the early 2010s. It began in Tunisia in response to the death of Mohamed Bouazizi by self-immolation."
+   },
+   "photo": "Tunisian_Revolution_Protest.jpg",
+   "videoQuery": [
+    "Arab Spring"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primavera Árabe",
+    "en": "By country"
+   },
+   "year": 2010,
+   "card": {
+    "es": "2010",
+    "en": "2010"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se considera el comienzo de estas manifestaciones el 17 de diciembre de 2010 en la ciudad de Sidi Bouzid, cuando un vendedor ambulante llamado Mohamed Bouazizi fue despojado por la policía de sus mercancías y cuentas de ahorros y en respuesta, se inmoló en forma de protesta.",
+    "en": "Algeria: 2010–2012 Algerian protests Djibouti: 2011 Djiboutian protests"
+   },
+   "videoQuery": [
+    "Arab Spring By country",
+    "Arab Spring"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Se considera el comienzo de estas manifestaciones el 17 de diciembre de ____ en la ciudad de Sidi Bouzid, cuando un vendedor ambulante llamado Mohamed Bouazizi fue despojado por la policía de sus mercancías y cuentas de ahorros y en respuesta, se inmoló en forma de protesta.»",
+     "en": "Which year is missing? “Algeria: ____–2012 Algerian protests Djibouti: 2011 Djiboutian protests”"
+    },
+    "options": [
+     {
+      "es": "2010",
+      "en": "2010"
+     },
+     {
+      "es": "2011",
+      "en": "2011"
+     },
+     {
+      "es": "2012",
+      "en": "2012"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Se considera el comienzo de estas manifestaciones el 17 de diciembre de 2010 en la ciudad de Sidi Bouzid, cuando un vendedor ambulante llamado Mohamed Bouazizi fue despojado por la policía de sus mercancías y cuentas de ahorros y en respuesta, se inmoló en forma de protesta.",
+     "en": "Algeria: 2010–2012 Algerian protests Djibouti: 2011 Djiboutian protests"
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Causas y consecuencias",
+    "en": "History"
+   },
+   "year": 2008,
+   "card": {
+    "es": "2008",
+    "en": "2008"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Túnez experimentó una serie de conflictos durante los tres años previos a la Primavera Árabe, el más notable se produce en la zona minera de Gafsa en 2008, donde las protestas continuaron durante muchos meses.",
+    "en": "Tunisia experienced a series of conflicts during the three years leading up to the Arab Spring, the most notable occurring in the mining area of Gafsa in 2008, where protests continued for many months."
+   },
+   "videoQuery": [
+    "Arab Spring History",
+    "Arab Spring"
+   ]
+  },
+  {
+   "title": {
+    "es": "Causas y consecuencias",
+    "en": "Causes"
+   },
+   "year": 2008,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El catalizador para la escalada de protestas fue la autoinmolación de Mohamed Bouazizi en Túnez. Las protestas siguieron hasta la revolución demócrata. La revolución democrática árabe es considerada la primera gran oleada de protestas laicas y democráticas del mundo árabe en el siglo XXI.",
+    "en": "The Arab Spring is widely believed to have been instigated by dissatisfaction, particularly of youth and unions, with the rule of local governments, though some have speculated that wide gaps in income levels and pressures caused by the Great Recession may have had a hand as well."
+   },
+   "videoQuery": [
+    "Arab Spring Causes",
+    "Arab Spring"
+   ]
+  },
+  {
+   "title": {
+    "es": "Principales conflictos",
+    "en": "History"
+   },
+   "year": 2004,
+   "card": {
+    "es": "2004",
+    "en": "2004"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A estas causas compartidas por los países de la región se añaden otras particulares.",
+    "en": "These protests included rallies, sit-ins, and strikes, during which there were two fatalities, an unspecified number of wounded, and dozens of arrests. In Egypt, the labor movement had been strong for years, with more than 3000 labor actions since 2004, and provided an important venue for organizing protests and collective action."
+   },
+   "videoQuery": [
+    "Arab Spring History",
+    "Arab Spring"
+   ]
+  },
+  {
+   "title": {
+    "es": "Principales conflictos",
+    "en": "Outcomes"
+   },
+   "year": 2004,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el caso de Túnez, la cantidad de turismo internacional y en especial europeo que recibía consiguió un mayor arraigo de los planteamientos típicos de la democracia liberal; Túnez poseía, además, un gobierno menos restrictivo. Su economía estaba en manos de unas pocas familias oligarcas que asumían muchas de las filiales de grandes empresas extranjeras…",
+    "en": "In the aftermath of the Arab Spring in various countries, there was a wave of violence and instability commonly known as the Arab Winter or Islamist Winter. The Arab Winter was characterized by extensive civil wars, general regional instability, economic and demographic decline of the Arab League and overall religious wars between Sunni and Shia Muslims."
+   },
+   "videoQuery": [
+    "Arab Spring Outcomes",
+    "Arab Spring"
+   ]
+  },
+  {
+   "title": {
+    "es": "Impacto internacional",
+    "en": "Revolution or reform"
+   },
+   "year": 2004,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 12 de febrero, el secretario de Relaciones Exteriores británico, William Hague pidió a los gobiernos afectados que se abstuvieran de utilizar la fuerza contra los manifestantes, y también mayores reformas democráticas en la región. El 21 de febrero, el primer ministro británico, David Cameron se convirtió en el primer líder mundial en visitar Egipto…",
+    "en": "Very few analysts of the Arab societies foresaw a mass movement on such a scale that might threaten the existing order. In his 1993 sociological study of the Arab societies, culture and state, Barakat stated confidently that \"one should expect the first Arab popular revolution to take place in Egypt or Tunisia."
+   },
+   "videoQuery": [
+    "Arab Spring Revolution or reform",
+    "Arab Spring"
+   ]
+  },
+  {
+   "title": {
+    "es": "Impacto internacional",
+    "en": "Revolution or reform"
+   },
+   "year": 2004,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Un apagón de noticias se levantó cuando el primer ministro aterrizó en El Cairo para una parada de cinco horas que se añadió a toda prisa en el inicio de su gira prevista por Oriente Medio.",
+    "en": "This does not, however, exclude the possibility that revolutions may occur in more pluralistic societies as well.\" What was prevalent, according to the Syrian writer and political dissident Yassin al-Haj Saleh was three 'springs' that ensured the status quo."
+   },
+   "videoQuery": [
+    "Arab Spring Revolution or reform",
+    "Arab Spring"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Primavera Árabe fue una serie de manifestaciones populares, levantamientos y rebeliones armadas antigubernamentales a favor de la democracia que se extendieron por gran parte del mundo árabe a principios de la década de 2010, en clamor de, según los manifestantes, la democracia y los derechos sociales organizada por la población árabe.",
+   "Túnez experimentó una serie de conflictos durante los tres años previos a la Primavera Árabe, el más notable se produce en la zona minera de Gafsa en 2008, donde las protestas continuaron durante muchos meses.",
+   "En el caso de Túnez, la cantidad de turismo internacional y en especial europeo que recibía consiguió un mayor arraigo de los planteamientos típicos de la democracia liberal; Túnez poseía, además, un gobierno menos restrictivo.",
+   "Un apagón de noticias se levantó cuando el primer ministro aterrizó en El Cairo para una parada de cinco horas que se añadió a toda prisa en el inicio de su gira prevista por Oriente Medio."
+  ],
+  "en": [
+   "The Arab Spring was a series of pro-democracy anti-government protests, uprisings, and armed rebellions that spread across much of the Arab world in the early 2010s.",
+   "Tunisia experienced a series of conflicts during the three years leading up to the Arab Spring, the most notable occurring in the mining area of Gafsa in 2008, where protests continued for many months.",
+   "In the aftermath of the Arab Spring in various countries, there was a wave of violence and instability commonly known as the Arab Winter or Islamist Winter.",
+   "This does not, however, exclude the possibility that revolutions may occur in more pluralistic societies as well.\" What was prevalent, according to the Syrian writer and political dissident Yassin al-Haj Saleh was three 'springs' that ensured the status quo."
+  ]
+ }
+}

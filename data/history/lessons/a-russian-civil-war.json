@@ -1,0 +1,291 @@
+{
+ "id": "a-russian-civil-war",
+ "title": {
+  "es": "Guerra civil rusa",
+  "en": "Russian Civil War"
+ },
+ "era": {
+  "year": [
+   1911,
+   1922
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Russian Civil War",
+  "es:Guerra civil rusa"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra civil rusa",
+    "en": "Russian Civil War"
+   },
+   "year": 1917,
+   "card": {
+    "es": "1917",
+    "en": "1917"
+   },
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "810"
+   ],
+   "text": {
+    "es": "La guerra civil rusa fue un conflicto armado múltiple que tuvo lugar entre 1917 y 1923 en el territorio del disuelto Imperio ruso, entre el gobierno bolchevique y su Ejército Rojo, en el poder desde la Revolución de Octubre de 1917, y del otro lado los militares del ex ejército zarista, agrupados en el denominado…",
+    "en": "The Russian Civil War was a multi-party civil war in the former Russian Empire, lasting from 1917 to 1922, sparked by the overthrowing of the Russian Provisional Government in the October Revolution, as many factions vied to determine Russia's political future."
+   },
+   "photo": "CWRArticleImage.jpg",
+   "videoQuery": [
+    "Russian Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1914,
+   "card": {
+    "es": "1914",
+    "en": "1914"
+   },
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En la ciudad de Petrogrado el 8 de marzo de 1917 estalló la insurrección de los obreros de la fábrica Putílov, la mayor de la ciudad con más 30 000 trabajadores. En los días siguientes, se sumaron los soldados de la guarnición de la capital imperial.",
+    "en": "The Russian Empire joined World War I in 1914. It fought alongside France and the United Kingdom against Germany, Austria-Hungary and the Ottoman Empire. The February Revolution of 1917 resulted in the abdication of Emperor Nicholas II of Russia."
+   },
+   "videoQuery": [
+    "Russian Civil War Background",
+    "Russian Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Períodos de la guerra",
+    "en": "Background"
+   },
+   "year": 1914,
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La contienda se desarrolló en tres frentes principales, Este, Sur y el Noroeste, y puede ser dividida en tres períodos: En primera instancia el periodo duró desde el estallido de la Revolución rusa hasta el fin de esta.",
+    "en": "As a result, a coalition of centrist parties formed the Russian Provisional Government Soviets, elected councils of workers, soldiers, and peasants, were also organized throughout the country, leading to a situation of \"dual power\"."
+   },
+   "videoQuery": [
+    "Russian Civil War Background",
+    "Russian Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Curso de los acontecimientos",
+    "en": "Geography and chronology"
+   },
+   "year": 1917,
+   "card": {
+    "es": "1917",
+    "en": "1917"
+   },
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El primer intento para tomar el poder contra los bolcheviques fue el Levantamiento Kérenski-Krasnov en octubre de 1917. Tuvo el apoyo del amotinamiento junker en Petrogrado, pero fue rápidamente vencido por la Guardia Roja.",
+    "en": "The first period lasted from the Revolution until the Armistice, or roughly March 1917 to November 1918. Already on the date of the Revolution, Cossack General Alexey Kaledin refused to recognize it and assumed full governmental authority in the Don region, where the Volunteer Army began amassing support."
+   },
+   "videoQuery": [
+    "Russian Civil War Geography and chronology",
+    "Russian Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cáucaso, sur de la Rusia europea y Ucrania",
+    "en": "Warfare"
+   },
+   "year": 1917,
+   "card": {
+    "es": "1917",
+    "en": "1917"
+   },
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Ucrania, la región más fértil del antiguo imperio, fue un campo de batalla clave durante la guerra civil, lugar de choque de numerosas facciones. Inicialmente, los bolcheviques fundaron la República Socialista Soviética de Ucrania el 24-25 de diciembre de 1917 en Járkov.",
+    "en": "In January 1918 the Bolsheviks dissolved the Russian Constituent Assembly and proclaimed the Soviets as the new government of Russia. The first attempt to regain power from the Bolsheviks was made by the Kerensky-Krasnov uprising in October 1917."
+   },
+   "videoQuery": [
+    "Russian Civil War Warfare",
+    "Russian Civil War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Inicialmente, los bolcheviques fundaron la República Socialista Soviética de Ucrania el 24-25 de diciembre de ____ en Járkov.»",
+     "en": "Which year is missing? “The first attempt to regain power from the Bolsheviks was made by the Kerensky-Krasnov uprising in October ____.”"
+    },
+    "options": [
+     {
+      "es": "1917",
+      "en": "1917"
+     },
+     {
+      "es": "1918",
+      "en": "1918"
+     },
+     {
+      "es": "1916",
+      "en": "1916"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Inicialmente, los bolcheviques fundaron la República Socialista Soviética de Ucrania el 24-25 de diciembre de 1917 en Járkov.",
+     "en": "The first attempt to regain power from the Bolsheviks was made by the Kerensky-Krasnov uprising in October 1917."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Lejano Oriente",
+    "en": "Aftermath"
+   },
+   "year": 1911,
+   "card": {
+    "es": "1911",
+    "en": "1911"
+   },
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los mongoles se vieron involucrados en la guerra cuando se proclamaron autónomos después que la Revolución de Xinhai pusiera fin a la dinastía Qing en 1911 e iniciara un periodo de inestabilidad política en la vecina China, país que hasta entonces había dominado Mongolia por varios siglos.",
+    "en": "With the end of the war, the Russian Communist Party no longer faced an acute military threat to its existence and power. However, the perceived threat of continued popular discontent, combined with the failure of socialist revolutions in other countries, such as the German revolution of 1918–1919, contributed to the continued militarization of Soviet society."
+   },
+   "videoQuery": [
+    "Russian Civil War Aftermath",
+    "Russian Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Asia Central",
+    "en": "Aftermath"
+   },
+   "year": 1921,
+   "card": {
+    "es": "1921",
+    "en": "1921"
+   },
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A mediados del siglo XIX los pueblos musulmanes del Asia Central fueron conquistados por Moscú, quedando bajo una especie de protectorado.",
+    "en": "The Bolsheviks managed to consolidate control over Russia, but were only partially successful at re-establishing territorial control of the other provinces of the former Russian Empire. The treaty of Riga, which was signed in March 1921 after the Polish–Soviet War, split the territories in Belarus and Ukraine between the Republic of Poland and Soviet Russia."
+   },
+   "videoQuery": [
+    "Russian Civil War Aftermath",
+    "Russian Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Rebeliones posteriores",
+    "en": "In fiction"
+   },
+   "year": 1920,
+   "card": {
+    "es": "1920",
+    "en": "1920"
+   },
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la derrota de los blancos en Crimea el 17 de noviembre de 1920 la principal resistencia al régimen soviético vino de las numerosas rebeliones de campesinos. En efecto, tras la victoria las autoridades de Moscú finalmente pudieron implementar medidas de colectivización agrícola, quitándoles a los agricultores tierras y producciones, lo cual provocó las insurrecciones.",
+    "en": "The Civil War was a popular theme among the Socialist realism writers; it was championed in the works of such authors as Dmitri Furmanov, Alexander Serafimovich, Vsevolod Vishnevsky and Aleksandr Fadeyev; one of the best-known examples is the novel How the Steel Was Tempered by Nikolai Ostrovsky."
+   },
+   "videoQuery": [
+    "Russian Civil War In fiction",
+    "Russian Civil War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra civil rusa fue un conflicto armado múltiple que tuvo lugar entre 1917 y 1923 en el territorio del disuelto Imperio ruso, entre el gobierno bolchevique y su Ejército Rojo, en el poder desde la Revolución de Octubre de 1917, y del otro lado los militares del ex ejército zarista, agrupados en el denominado…",
+   "La contienda se desarrolló en tres frentes principales, Este, Sur y el Noroeste, y puede ser dividida en tres períodos: En primera instancia el periodo duró desde el estallido de la Revolución rusa hasta el fin de esta.",
+   "Los mongoles se vieron involucrados en la guerra cuando se proclamaron autónomos después que la Revolución de Xinhai pusiera fin a la dinastía Qing en 1911 e iniciara un periodo de inestabilidad política en la vecina China, país que hasta entonces había dominado Mongolia por varios siglos.",
+   "Tras la derrota de los blancos en Crimea el 17 de noviembre de 1920 la principal resistencia al régimen soviético vino de las numerosas rebeliones de campesinos."
+  ],
+  "en": [
+   "The Russian Civil War was a multi-party civil war in the former Russian Empire, lasting from 1917 to 1922, sparked by the overthrowing of the Russian Provisional Government in the October Revolution, as many factions vied to determine Russia's political future.",
+   "As a result, a coalition of centrist parties formed the Russian Provisional Government Soviets, elected councils of workers, soldiers, and peasants, were also organized throughout the country, leading to a situation of \"dual power\".",
+   "With the end of the war, the Russian Communist Party no longer faced an acute military threat to its existence and power.",
+   "The Civil War was a popular theme among the Socialist realism writers; it was championed in the works of such authors as Dmitri Furmanov, Alexander Serafimovich, Vsevolod Vishnevsky and Aleksandr Fadeyev; one of the best-known examples is the novel How the Steel Was Tempered by Nikolai Ostrovsky."
+  ]
+ }
+}

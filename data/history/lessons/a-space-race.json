@@ -1,0 +1,255 @@
+{
+ "id": "a-space-race",
+ "title": {
+  "es": "Carrera espacial",
+  "en": "Space Race"
+ },
+ "era": {
+  "year": [
+   1955,
+   1991
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Space Race",
+  "es:Carrera espacial"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Carrera espacial",
+    "en": "Space Race"
+   },
+   "year": 1957,
+   "card": {
+    "es": "1957",
+    "en": "1957"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La carrera espacial fue una guerra fria entre Estados Unidos y la URSS por la conquista del espacio que duró del 4 de octubre de 1957 al 17 de julio de 1975.",
+    "en": "The Space Race was a 20th-century competition between the Cold War rivals, the United States and the Soviet Union, to achieve superior spaceflight capability. It had its origins in the ballistic missile-based nuclear arms race between the two nations that followed World War II and the onset of the Cold War."
+   },
+   "photo": "Sputnik_asm.jpg",
+   "videoQuery": [
+    "Space Race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes de la carrera espacial",
+    "en": "Origins"
+   },
+   "year": 1957,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los cohetes han sido objeto de interés de científicos y aficionados desde hace siglos.",
+    "en": "Although Germans, Americans and Soviets experimented with small liquid-fuel rockets before World War II, launching satellites and humans into space required the development of larger ballistic missiles such as Wernher von Braun's Aggregat-4, which became known as the Vergeltungswaffe 2 developed by Nazi Germany to bomb the Allies in the war."
+   },
+   "videoQuery": [
+    "Space Race Origins",
+    "Space Race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Satélites artificiales",
+    "en": "ICBM capability, satellites, lunar probes (1955–1960)"
+   },
+   "year": 1955,
+   "card": {
+    "es": "1955",
+    "en": "1955"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el año 1955, tanto Estados Unidos como la Unión Soviética anunciaron públicamente su intención de lanzar satélites artificiales al espacio en el corto plazo, como contribución al Año Geofísico Internacional, que se daba lugar entre los años 1957 y 1958.",
+    "en": "In 1955, with both the United States and the Soviet Union building ballistic missiles that could be used to launch objects into space, the stage was set for nationalistic competition."
+   },
+   "videoQuery": [
+    "Space Race ICBM capability, satellites, lunar probes (1955–1960)",
+    "Space Race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Seres vivos en el espacio",
+    "en": "Human spaceflight, space treaties, interplanetary probes (1961–1968)"
+   },
+   "year": 1957,
+   "card": {
+    "es": "1957",
+    "en": "1957"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El primer animal que se puso en órbita fue la perra Laika, que viajó a bordo de la nave soviética Sputnik 2 en el año 1957. Laika murió de estrés y sobrecalentamiento poco después de llegar al espacio; no obstante, todavía no existía la tecnología para recuperarla de vuelta. En 1960, las perras Belka y…",
+    "en": "The period from 1961 to 1968 began with the first men sent to space, the first robotic explorations of other planets; with missions to Venus and Mars conducted by both the Soviet Union and the United States, robotic landings on the Moon, and the gestation of US ambition to land a man on the Moon."
+   },
+   "videoQuery": [
+    "Space Race Human spaceflight, space treaties, interplanetary probes (1961–1968)",
+    "Space Race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Misiones lunares",
+    "en": "Human spaceflight, space treaties, interplanetary probes (1961–1968)"
+   },
+   "year": 1957,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A pesar de los logros tecnológicos y políticos de ambas superpotencias, el clima ideológico entre estos países aseguró que la carrera espacial continuaría al menos hasta que el primer humano caminara sobre la Luna. Para lograrlo, en un primer momento enviaron naves no tripuladas para explorar la Luna y demostrar la capacidad de alunizar de forma segura.",
+    "en": "The 1960s saw significant advancements in crewed spaceflight by both Cold War adversaries, as well as the first nuclear detonation in space, research into anti-satellite technology, and the signing of historic international outer space treaties."
+   },
+   "videoQuery": [
+    "Space Race Human spaceflight, space treaties, interplanetary probes (1961–1968)",
+    "Space Race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Otros logros de la carrera espacial",
+    "en": "Men on the Moon, space stations, space shuttles (1969–1991)"
+   },
+   "year": 1960,
+   "card": {
+    "es": "1960",
+    "en": "1960"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Unión Soviética fue la primera en enviar sondas planetarias a Venus y a Marte, en 1960.",
+    "en": "The latter period of the space race began with the United States landing the first men on the Moon, and was followed by the Soviets operating the first space stations and putting the first robotic landers on Venus and Mars, the US space shuttles marking the first significant reusable space vehicles, and a cooling down…"
+   },
+   "videoQuery": [
+    "Space Race Men on the Moon, space stations, space shuttles (1969–1991)",
+    "Space Race"
+   ]
+  },
+  {
+   "title": {
+    "es": "Competencia militar",
+    "en": "Analysis and reception"
+   },
+   "year": 1960,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La campaña para desarrollar la tecnología espacial para usos militares siguió en paralelo los esfuerzos científicos de la carrera espacial.",
+    "en": "The question of who won the Space Race has sparked considerable debate among historians and analysts. The United States is widely seen as the victor due to the Apollo crewed landing and moonwalk missions, which achieved President John F. Kennedy's ambitious goal of landing a man on the Moon and returning him safely to Earth by the end of the 1960s."
+   },
+   "videoQuery": [
+    "Space Race Analysis and reception",
+    "Space Race"
+   ]
+  },
+  {
+   "title": {
+    "es": "El final de la carrera espacial",
+    "en": "Legacy"
+   },
+   "year": 1991,
+   "card": {
+    "es": "1991",
+    "en": "1991"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La NASA tenía planes ambiciosos con los que dar continuidad a la exploración espacial tripulada, una vez alcanzasen la Luna. Sin embargo, pronto descubrieron que ya habían consumido la mayor parte del capital político del que disponían para hacerlo.",
+    "en": "After the end of the Cold War in 1991, the assets of the USSR's space program passed mainly to Russia. Since then, the United States and Russia have cooperated in space with the Shuttle-Mir Program, and the International Space Station."
+   },
+   "videoQuery": [
+    "Space Race Legacy",
+    "Space Race"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La carrera espacial fue una guerra fria entre Estados Unidos y la URSS por la conquista del espacio que duró del 4 de octubre de 1957 al 17 de julio de 1975.",
+   "En el año 1955, tanto Estados Unidos como la Unión Soviética anunciaron públicamente su intención de lanzar satélites artificiales al espacio en el corto plazo, como contribución al Año Geofísico Internacional, que se daba lugar entre los años 1957 y 1958.",
+   "La Unión Soviética fue la primera en enviar sondas planetarias a Venus y a Marte, en 1960.",
+   "La NASA tenía planes ambiciosos con los que dar continuidad a la exploración espacial tripulada, una vez alcanzasen la Luna."
+  ],
+  "en": [
+   "The Space Race was a 20th-century competition between the Cold War rivals, the United States and the Soviet Union, to achieve superior spaceflight capability.",
+   "In 1955, with both the United States and the Soviet Union building ballistic missiles that could be used to launch objects into space, the stage was set for nationalistic competition.",
+   "The latter period of the space race began with the United States landing the first men on the Moon, and was followed by the Soviets operating the first space stations and putting the first robotic landers on Venus and Mars, the US space shuttles marking the first significant reusable space vehicles, and a cooling down…",
+   "After the end of the Cold War in 1991, the assets of the USSR's space program passed mainly to Russia."
+  ]
+ }
+}

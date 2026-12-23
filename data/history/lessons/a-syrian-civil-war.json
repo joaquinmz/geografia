@@ -1,0 +1,308 @@
+{
+ "id": "a-syrian-civil-war",
+ "title": {
+  "es": "Guerra civil siria",
+  "en": "Syrian civil war"
+ },
+ "era": {
+  "year": [
+   1963,
+   2024
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Syrian civil war",
+  "es:Guerra civil siria"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra civil siria",
+    "en": "Syrian civil war"
+   },
+   "year": 2011,
+   "card": {
+    "es": "2011",
+    "en": "2011"
+   },
+   "camera": {
+    "center": [
+     38,
+     35
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "760"
+   ],
+   "markers": [
+    {
+     "at": [
+      38,
+      35
+     ],
+     "label": {
+      "es": "Guerra civil siria",
+      "en": "Syrian civil war"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La guerra civil siria o guerra de Siria fue un conflicto armado que se inició en Siria tras unas protestas antigubernamentales en marzo de 2011 cuando el descontento popular con el régimen baazista gobernado por Bashar al-Ásad desencadenó protestas a gran escala y manifestaciones prodemocráticas en toda Siria, como parte de la Primavera Árabe más amplia.",
+    "en": "The Syrian civil war was an armed conflict that began with the Syrian revolution in March 2011, when popular discontent with the Ba'athist regime ruled by Bashar al-Assad triggered large-scale protests and pro-democracy rallies across Syria, as part of the wider Arab Spring."
+   },
+   "photo": "Bombed_out_vehicles_Aleppo.jpg",
+   "videoQuery": [
+    "Syrian civil war"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1963,
+   "card": {
+    "es": "1963",
+    "en": "1963"
+   },
+   "camera": {
+    "center": [
+     38,
+     35
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El gobierno secular de la rama siria del Partido Ba'ath llegó al poder a través de un golpe de Estado en 1963. Durante los años siguientes, Siria experimentó una serie de golpes de Estado y cambios de liderazgo, hasta que, en marzo de 1971, Hafez al-Assad, un alauí, se proclamó presidente.",
+    "en": "The Arab Socialist Ba'ath Party government came to power through a coup d'état in 1963 by overthrowing the Second Syrian Republic."
+   },
+   "videoQuery": [
+    "Syrian civil war Background",
+    "Syrian civil war"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El gobierno secular de la rama siria del Partido Ba'ath llegó al poder a través de un golpe de Estado en ____.»",
+     "en": "Which year is missing? “The Arab Socialist Ba'ath Party government came to power through a coup d'état in ____ by overthrowing the Second Syrian Republic.”"
+    },
+    "options": [
+     {
+      "es": "1970",
+      "en": "1970"
+     },
+     {
+      "es": "1971",
+      "en": "1971"
+     },
+     {
+      "es": "1963",
+      "en": "1963"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "El gobierno secular de la rama siria del Partido Ba'ath llegó al poder a través de un golpe de Estado en 1963.",
+     "en": "The Arab Socialist Ba'ath Party government came to power through a coup d'état in 1963 by overthrowing the Second Syrian Republic."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Cronología",
+    "en": "Overview"
+   },
+   "year": 2011,
+   "card": {
+    "es": "2011",
+    "en": "2011"
+   },
+   "camera": {
+    "center": [
+     38,
+     35
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En marzo de 2011, el descontento popular con el gobierno baazista del presidente Bashar al-Ásad provocó protestas a gran escala y manifestaciones prodemocráticas en toda Siria, como parte de las protestas más amplias de la Primavera Árabe en la región. Numerosas protestas fueron violentamente reprimidas por las fuerzas de seguridad en represiones mortales ordenadas por…",
+    "en": "The Syrian civil war was fought by several factions from 2011 to December 2024. The Syrian Arab Armed Forces, alongside its domestic and foreign allies, represented the Syrian Arab Republic ruled by Bashar al-Assad's Ba'athist government."
+   },
+   "videoQuery": [
+    "Syrian civil war Overview",
+    "Syrian civil war"
+   ]
+  },
+  {
+   "title": {
+    "es": "Beligerantes",
+    "en": "History"
+   },
+   "year": 2015,
+   "card": {
+    "es": "2015",
+    "en": "2015"
+   },
+   "camera": {
+    "center": [
+     38,
+     35
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Hay numerosas facciones, tanto extranjeras como nacionales, implicadas en la guerra civil siria. Estos pueden dividirse en cuatro grupos principales. Varias fuentes han señalado que, al menos a finales de 2015 y principios de 2016, el gobierno sirio dependía principalmente de una combinación de voluntarios y milicias en lugar de las Fuerzas Armadas Árabes Sirias.",
+    "en": "In March 2011, popular discontent with President Bashar al-Assad's Ba'athist government led to large-scale protests and pro-democracy rallies across Syria, as part of the wider Arab Spring protests in the region."
+   },
+   "videoQuery": [
+    "Syrian civil war History",
+    "Syrian civil war"
+   ]
+  },
+  {
+   "title": {
+    "es": "Participación de potencias extranjeras en la guerra",
+    "en": "Weaponry and warfare"
+   },
+   "year": 2013,
+   "card": {
+    "es": "2013",
+    "en": "2013"
+   },
+   "camera": {
+    "center": [
+     38,
+     35
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tanto el Gobierno sirio como la oposición han recibido apoyo militar y diplomático de países extranjeros que lideran el conflicto para ser descrito a menudo como una guerra de poder. Los principales aliados del gobierno sirio son Rusia, Irán y Hezbolá. El principal organismo de oposición sirio, recibe apoyo político, logístico y militar de Estados Unidos, Reino Unido y Francia.",
+    "en": "Sarin, mustard agent and chlorine gas have been used during the conflict. Numerous casualties led to an international reaction, especially the 2013 Ghouta chemical attack. The attack was the deadliest use of chemical weapons since the Iran–Iraq War."
+   },
+   "videoQuery": [
+    "Syrian civil war Weaponry and warfare",
+    "Syrian civil war"
+   ]
+  },
+  {
+   "title": {
+    "es": "Armamento",
+    "en": "Belligerents"
+   },
+   "year": 2013,
+   "card": {
+    "es": "2013",
+    "en": "2013"
+   },
+   "camera": {
+    "center": [
+     38,
+     35
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el conflicto se han utilizado Sarín, agente mostaza y gas de cloro, lo que produjo una reacción internacional, especialmente los ataques en Guta en 2013. En su momento, se solicitó a una misión de investigación de la ONU que investigara presuntos ataques con armas químicas.",
+    "en": "The Syrian opposition consisting of two alternative governments opposed to Assad's rule:"
+   },
+   "videoQuery": [
+    "Syrian civil war Belligerents",
+    "Syrian civil war"
+   ]
+  },
+  {
+   "title": {
+    "es": "Impacto humanitario",
+    "en": "Weaponry and warfare"
+   },
+   "year": 2013,
+   "card": {
+    "es": "2013",
+    "en": "2013"
+   },
+   "camera": {
+    "center": [
+     38,
+     35
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 2 de enero de 2013, la ONU declaró que 60 000 personas habían muerto desde el inicio de la guerra. Cuatro meses después, la cifra se incrementó a los 93 000. El 13 de junio de 2013, la actualizó a 92 901 hacia finales de abril de 2013. Uno de los problemas ha sido…",
+    "en": "A UN fact-finding mission was requested to investigate reported chemical weapons attacks. In four cases, UN inspectors confirmed the use of sarin gas."
+   },
+   "videoQuery": [
+    "Syrian civil war Weaponry and warfare",
+    "Syrian civil war"
+   ]
+  },
+  {
+   "title": {
+    "es": "Impacto cultural",
+    "en": "Sectarianism"
+   },
+   "year": 2013,
+   "card": {
+    "es": "2013",
+    "en": "2013"
+   },
+   "camera": {
+    "center": [
+     38,
+     35
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra ha inspirado su propia obra de arte particular, hecha por sirios. Una exposición a fines del verano de 2013 en Londres, en la Galería P21, mostró parte de este trabajo.",
+    "en": "This resulted in calls for persecution of the Alawites by parts of the opposition. A third of 250,000 Alawite men of military age have been killed fighting in the Syrian civil war."
+   },
+   "videoQuery": [
+    "Syrian civil war Sectarianism",
+    "Syrian civil war"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra civil siria o guerra de Siria fue un conflicto armado que se inició en Siria tras unas protestas antigubernamentales en marzo de 2011 cuando el descontento popular con el régimen baazista gobernado por Bashar al-Ásad desencadenó protestas a gran escala y manifestaciones prodemocráticas en toda Siria, como parte de la Primavera Árabe más amplia.",
+   "En marzo de 2011, el descontento popular con el gobierno baazista del presidente Bashar al-Ásad provocó protestas a gran escala y manifestaciones prodemocráticas en toda Siria, como parte de las protestas más amplias de la Primavera Árabe en la región. Numerosas protestas fueron violentamente reprimidas por las fuerzas de seguridad en represiones mortales ordenadas por…",
+   "Durante el conflicto se han utilizado Sarín, agente mostaza y gas de cloro, lo que produjo una reacción internacional, especialmente los ataques en Guta en 2013.",
+   "La guerra ha inspirado su propia obra de arte particular, hecha por sirios."
+  ],
+  "en": [
+   "The Syrian civil war was an armed conflict that began with the Syrian revolution in March 2011, when popular discontent with the Ba'athist regime ruled by Bashar al-Assad triggered large-scale protests and pro-democracy rallies across Syria, as part of the wider Arab Spring.",
+   "The Syrian civil war was fought by several factions from 2011 to December 2024.",
+   "The Syrian opposition consisting of two alternative governments opposed to Assad's rule:",
+   "This resulted in calls for persecution of the Alawites by parts of the opposition."
+  ]
+ }
+}

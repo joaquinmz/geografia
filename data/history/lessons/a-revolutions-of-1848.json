@@ -1,0 +1,305 @@
+{
+ "id": "a-revolutions-of-1848",
+ "title": {
+  "es": "Revoluciones de 1848",
+  "en": "Revolutions of 1848"
+ },
+ "era": {
+  "year": [
+   1848,
+   1860
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Revolutions of 1848",
+  "es:Revoluciones de 1848"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revoluciones de 1848",
+    "en": "Revolutions of 1848"
+   },
+   "year": 1848,
+   "card": {
+    "es": "1848",
+    "en": "1848"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Revolución o revoluciones de 1848, Primavera de los Pueblos o Año de las Revoluciones son denominaciones historiográficas de la oleada revolucionaria que acabó con la Europa de la Restauración. Se trató de una serie de revoluciones contra monarquías europeas que se extendieron por todo el continente a lo largo de más de un año, entre 1848 a 1849.",
+    "en": "The revolutions of 1848, also known as the springtime of the peoples, were a series of revolutions throughout Europe that spanned almost two years, between January 1848 and October 1849."
+   },
+   "photo": "Horace_Vernet-Barricade_rue_Soufflot.jpg",
+   "videoQuery": [
+    "Revolutions of 1848"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revoluciones de 1848",
+    "en": "Revolutions of 1848"
+   },
+   "year": 1848,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Sigue siendo la oleada revolucionaria más extendida de la historia europea hasta la fecha. Todas ellas acabaron en fracaso y represión política y fueron seguidas por una desilusión generalizada entre los liberales.",
+    "en": "They remain the most widespread revolutionary wave in European history to date. The revolutions varied widely in their aims but generally opposed conservative systems, such as absolute monarchy and feudalism, and sought to establish nation states, founded on constitutionalism and popular sovereignty."
+   },
+   "videoQuery": [
+    "Revolutions of 1848",
+    "Revolutions of 1848"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto político, económico y social",
+    "en": "Background"
+   },
+   "year": 1848,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las revoluciones surgieron de causas tan diversas que resulta difícil considerarlas resultado de un movimiento o conjunto de fenómenos sociales coherentes. Numerosos cambios se produjeron en la sociedad europea durante la primera mitad del siglo XIX, y tanto reformistas liberales como políticos radicales estaban reestructurando gobiernos nacionales.",
+    "en": "The revolutions were shaped by a wide variety of causes, which were linked to the short- and long-term socioeconomic transformations brought about by industrialization and the political legacy of the French Revolution."
+   },
+   "videoQuery": [
+    "Revolutions of 1848 Background",
+    "Revolutions of 1848"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto político, económico y social",
+    "en": "Chronology"
+   },
+   "year": 1848,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El cambio tecnológico estaba revolucionando la vida de las clases trabajadoras, al tiempo que la prensa popular expandía la conciencia política, y comenzaron a surgir nuevos valores e ideas como el liberalismo popular, el nacionalismo o el socialismo.",
+    "en": "The revolutionary events in 1848 began after the \"February Revolution\" in France, which overthrew the July Monarchy and led to the establishment of the French Second Republic. The revolution in France was not the first to occur, as a revolution had already occurred in January in the Kingdom of the Two Sicilies."
+   },
+   "videoQuery": [
+    "Revolutions of 1848 Chronology",
+    "Revolutions of 1848"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo",
+    "en": "Events by country or region"
+   },
+   "year": 1848,
+   "card": {
+    "es": "1848",
+    "en": "1848"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La primera de las numerosas revoluciones que se produjeron en 1848 en Italia tuvo lugar en Palermo, Sicilia, a partir de enero de 1848. Durante este período, Italia no era un país unificado y estaba dividida en numerosos Estados, que, en el norte de Italia, estaban gobernados directa o indirectamente por el Imperio austríaco.",
+    "en": "The first of the numerous revolutions to occur in 1848 in Italy came in Palermo, Sicily, starting in January 1848. There had been several previous revolts against Bourbon rule; this one produced an independent state that lasted only 16 months before the Bourbons were restored to the throne."
+   },
+   "videoQuery": [
+    "Revolutions of 1848 Events by country or region",
+    "Revolutions of 1848"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La primera de las numerosas revoluciones que se produjeron en ____ en Italia tuvo lugar en Palermo, Sicilia, a partir de enero de 1848.»",
+     "en": "Which year is missing? “The first of the numerous revolutions to occur in ____ in Italy came in Palermo, Sicily, starting in January 1848.”"
+    },
+    "options": [
+     {
+      "es": "1848",
+      "en": "1848"
+     },
+     {
+      "es": "1849",
+      "en": "1849"
+     },
+     {
+      "es": "1847",
+      "en": "1847"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La primera de las numerosas revoluciones que se produjeron en 1848 en Italia tuvo lugar en Palermo, Sicilia, a partir de enero de 1848.",
+     "en": "The first of the numerous revolutions to occur in 1848 in Italy came in Palermo, Sicily, starting in January 1848."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Desarrollo",
+    "en": "Aftermath and legacy"
+   },
+   "year": 1848,
+   "card": {
+    "es": "1848",
+    "en": "1848"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Antes de 1848, ya se habían producido varias revueltas contra el dominio borbónico en el sur de Italia. Las revoluciones de 1848 fueron lideradas por intelectuales y agitadores que deseaban un gobierno liberal.",
+    "en": "Liberal democrats looked to 1848 as a democratic revolution, which in the long run ensured liberty, equality, and fraternity. For nationalists, 1848 was the springtime of hope, when newly emerging nationalities rejected the old multinational empires, but the results were not as comprehensive as many had hoped."
+   },
+   "videoQuery": [
+    "Revolutions of 1848 Aftermath and legacy",
+    "Revolutions of 1848"
+   ]
+  },
+  {
+   "title": {
+    "es": "Legado",
+    "en": "Events by country or region"
+   },
+   "year": 1860,
+   "card": {
+    "es": "1860",
+    "en": "1860"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Socialmente, los distintos grupos que se unieron en los inicios de la revolución se alejaron luego al defender distintos objetivos.",
+    "en": "During those months, the constitution was quite advanced for its time in liberal democratic terms, as was the proposal of a unified Italian confederation of states. The revolt's failure was reversed 12 years later as the Bourbon Kingdom of the Two Sicilies collapsed in 1860–61 with the unification of Italy."
+   },
+   "videoQuery": [
+    "Revolutions of 1848 Events by country or region",
+    "Revolutions of 1848"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cronograma de las revoluciones de 1848",
+    "en": "Aftermath and legacy"
+   },
+   "year": 1848,
+   "card": {
+    "es": "1848",
+    "en": "1848"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "01848-01-12 12 de enero de 1848: Revolución de Palermo || 01848-03-25 25 de marzo de 1848: Declaración en Palermo de la Independencia de Sicilia || 01848-05-15 15 de mayo de 1848: sofocada por las tropas neopolitanas.",
+    "en": "Communists denounced 1848 as a betrayal of working-class ideals by a bourgeoisie indifferent to the legitimate demands of the proletariat. The view of the revolutions of 1848 as a bourgeois revolution is also common in non-Marxist scholarship."
+   },
+   "videoQuery": [
+    "Revolutions of 1848 Aftermath and legacy",
+    "Revolutions of 1848"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «01848-01-12 12 de enero de ____: Revolución de Palermo || 01848-03-25 25 de marzo de 1848: Declaración en Palermo de la Independencia de Sicilia || 01848-05-15 15 de mayo de 1848: sofocada por las tropas neopolitanas.»",
+     "en": "Which year is missing? “Communists denounced ____ as a betrayal of working-class ideals by a bourgeoisie indifferent to the legitimate demands of the proletariat.”"
+    },
+    "options": [
+     {
+      "es": "1848",
+      "en": "1848"
+     },
+     {
+      "es": "1849",
+      "en": "1849"
+     },
+     {
+      "es": "1847",
+      "en": "1847"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "01848-01-12 12 de enero de 1848: Revolución de Palermo || 01848-03-25 25 de marzo de 1848: Declaración en Palermo de la Independencia de Sicilia || 01848-05-15 15 de mayo de 1848: sofocada por las tropas neopolitanas.",
+     "en": "Communists denounced 1848 as a betrayal of working-class ideals by a bourgeoisie indifferent to the legitimate demands of the proletariat."
+    }
+   }
+  }
+ ],
+ "summary": {
+  "es": [
+   "Revolución o revoluciones de 1848, Primavera de los Pueblos o Año de las Revoluciones son denominaciones historiográficas de la oleada revolucionaria que acabó con la Europa de la Restauración. Se trató de una serie de revoluciones contra monarquías europeas que se extendieron por todo el continente a lo largo de más de un año, entre 1848 a 1849.",
+   "Las revoluciones surgieron de causas tan diversas que resulta difícil considerarlas resultado de un movimiento o conjunto de fenómenos sociales coherentes.",
+   "Antes de 1848, ya se habían producido varias revueltas contra el dominio borbónico en el sur de Italia.",
+   "01848-01-12 12 de enero de 1848: Revolución de Palermo || 01848-03-25 25 de marzo de 1848: Declaración en Palermo de la Independencia de Sicilia || 01848-05-15 15 de mayo de 1848: sofocada por las tropas neopolitanas."
+  ],
+  "en": [
+   "The revolutions of 1848, also known as the springtime of the peoples, were a series of revolutions throughout Europe that spanned almost two years, between January 1848 and October 1849.",
+   "The revolutions were shaped by a wide variety of causes, which were linked to the short- and long-term socioeconomic transformations brought about by industrialization and the political legacy of the French Revolution.",
+   "Liberal democrats looked to 1848 as a democratic revolution, which in the long run ensured liberty, equality, and fraternity.",
+   "Communists denounced 1848 as a betrayal of working-class ideals by a bourgeoisie indifferent to the legitimate demands of the proletariat."
+  ]
+ }
+}

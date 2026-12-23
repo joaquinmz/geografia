@@ -1,0 +1,272 @@
+{
+ "id": "a-the-holocaust",
+ "title": {
+  "es": "Holocausto",
+  "en": "The Holocaust"
+ },
+ "era": {
+  "year": [
+   1933,
+   1945
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:The Holocaust",
+  "es:Holocausto"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Holocausto",
+    "en": "The Holocaust"
+   },
+   "year": 1941,
+   "card": {
+    "es": "1941",
+    "en": "1941"
+   },
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Holocausto, conocido en hebreo como Shoá, fue el genocidio realizado por el régimen de la Alemania nazi contra los judíos de Europa durante el transcurso de la Segunda Guerra Mundial. Los asesinatos tuvieron lugar en todos los territorios ocupados por Alemania en Europa. Sería el desenlace de un concepto racista alemán puesto en práctica…",
+    "en": "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population."
+   },
+   "photo": "Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_1b.jpg",
+   "videoQuery": [
+    "The Holocaust"
+   ]
+  },
+  {
+   "title": {
+    "es": "Terminología",
+    "en": "Terminology and scope"
+   },
+   "year": 1941,
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La palabra «holocausto» proviene de la Septuaginta, traducción al griego del Antiguo Testamento, en la que el término griego olokaustos traduce una palabra hebrea que se refiere a un sacrificio consumido por el fuego.",
+    "en": "The term holocaust, derived from a Greek word meaning 'burnt offering', was an ordinary English word for centuries also meaning 'destruction or sacrifice by fire' or, figuratively, 'massacre'. During the 1950s, it started to become a proper noun and the most common word used to describe the Nazi extermination of Jews in English and many other languages."
+   },
+   "videoQuery": [
+    "The Holocaust Terminology and scope",
+    "The Holocaust"
+   ]
+  },
+  {
+   "title": {
+    "es": "La cuestión organizativa y el papel de Hitler",
+    "en": "Mass murder"
+   },
+   "year": 1941,
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La historiografía sobre el nazismo y el Holocausto ha discutido desde siempre el grado de diseño u organización previa con la que se llevó a cabo el genocidio y el grado de implicación de Hitler, tanto en lo que se refiere a si hubo una orden directa para que se iniciase, como en si hubo respaldos explícitos durante su ejecución.",
+    "en": "Most historians agree that Hitler issued an explicit order to kill all Jews across Europe, but there is disagreement as to when."
+   },
+   "videoQuery": [
+    "The Holocaust Mass murder",
+    "The Holocaust"
+   ]
+  },
+  {
+   "title": {
+    "es": "Orígenes históricos e ideológicos del Holocausto",
+    "en": "Background"
+   },
+   "year": 1941,
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Tercer Reich se impuso como uno de sus objetivos prioritarios la reestructuración racial de Europa. En ella, desempeñó un papel fundamental el antisemitismo, que se incardinó en",
+    "en": "In the 19th century many European countries granted full citizenship rights to Jews in hopes that they would assimilate. By the early 20th century, most Jews in central and western Europe were well integrated into society, while in eastern Europe, where emancipation had arrived later, many Jews continued to live in small towns, spoke Yiddish, and practiced Orthodox Judaism."
+   },
+   "videoQuery": [
+    "The Holocaust Background",
+    "The Holocaust"
+   ]
+  },
+  {
+   "title": {
+    "es": "El Holocausto",
+    "en": "Rise of Nazi Germany"
+   },
+   "year": 1938,
+   "card": {
+    "es": "1938",
+    "en": "1938"
+   },
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En marzo de 1938, Alemania se anexionó Austria, y con ellos incorporó a su población a los cerca de 200 000 judíos austriacos.",
+    "en": "Hitler was appointed chancellor in January 1933 in a backroom deal supported by right-wing politicians."
+   },
+   "videoQuery": [
+    "The Holocaust Rise of Nazi Germany",
+    "The Holocaust"
+   ]
+  },
+  {
+   "title": {
+    "es": "Las víctimas",
+    "en": "Start of World War II"
+   },
+   "year": 1938,
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Junto con los judíos, otros grupos humanos como gitanos, soviéticos, comunistas, Testigos de Jehová, polacos étnicos, pueblos eslavos, discapacitados, varones homosexuales y disidentes políticos y religiosos, fueron también objeto de persecución y asesinato durante el nazismo.",
+    "en": "Special units known as Einsatzgruppen followed the army to eliminate any possible resistance. Around 50,000 Polish and Polish Jewish leaders and intellectuals were arrested or executed. The Auschwitz concentration camp was established to hold those members of the Polish intelligentsia not killed in the purges."
+   },
+   "videoQuery": [
+    "The Holocaust Start of World War II",
+    "The Holocaust"
+   ]
+  },
+  {
+   "title": {
+    "es": "La resistencia ante el genocidio",
+    "en": "Mass murder"
+   },
+   "year": 1941,
+   "card": {
+    "es": "1941",
+    "en": "1941"
+   },
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "De acuerdo con lo anterior, ni el decreto que impuso a los judíos la estrella amarilla, ni las primeras deportaciones efectuadas en el otoño de 1941, fueron hechos respondidos por la población alemana de manera significativa.",
+    "en": "Some historians cite inflammatory statements by Hitler and other Nazi leaders as well as the concurrent mass shootings of Serbian Jews, plans for extermination camps in Poland, and the beginning of the deportation of German Jews as indicative of the final decision having been made before December 1941."
+   },
+   "videoQuery": [
+    "The Holocaust Mass murder",
+    "The Holocaust"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «De acuerdo con lo anterior, ni el decreto que impuso a los judíos la estrella amarilla, ni las primeras deportaciones efectuadas en el otoño de ____, fueron hechos respondidos por la población alemana de manera significativa.»",
+     "en": "Which year is missing? “Some historians cite inflammatory statements by Hitler and other Nazi leaders as well as the concurrent mass shootings of Serbian Jews, plans for extermination camps in Poland, and the beginning of the deportation of German Jews as indicative of the final decision having been made before December ____.”"
+    },
+    "options": [
+     {
+      "es": "1941",
+      "en": "1941"
+     },
+     {
+      "es": "1942",
+      "en": "1942"
+     },
+     {
+      "es": "1940",
+      "en": "1940"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "De acuerdo con lo anterior, ni el decreto que impuso a los judíos la estrella amarilla, ni las primeras deportaciones efectuadas en el otoño de 1941, fueron hechos respondidos por la población alemana de manera significativa.",
+     "en": "Some historians cite inflammatory statements by Hitler and other Nazi leaders as well as the concurrent mass shootings of Serbian Jews, plans for extermination camps in Poland, and the beginning of the deportation of German Jews as indicative of the final decision having been made before December 1941."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "La singularidad histórica del Holocausto",
+    "en": "The Holocaust"
+   },
+   "year": 1941,
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La eliminación física de los judíos se realizó de forma sistemática, meticulosa y efectiva conforme a una estrategia bien elaborada que se ha llegado a calificar de «industrial». De hecho, ningún otro genocidio en la historia se ha llevado a cabo mediante medios mecánicos en instalaciones especialmente construidas, como las cámaras de gas que funcionaron en Auschwitz o Treblinka.",
+    "en": "The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland."
+   },
+   "videoQuery": [
+    "The Holocaust",
+    "The Holocaust"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Holocausto, conocido en hebreo como Shoá, fue el genocidio realizado por el régimen de la Alemania nazi contra los judíos de Europa durante el transcurso de la Segunda Guerra Mundial.",
+   "La historiografía sobre el nazismo y el Holocausto ha discutido desde siempre el grado de diseño u organización previa con la que se llevó a cabo el genocidio y el grado de implicación de Hitler, tanto en lo que se refiere a si hubo una orden directa para que se iniciase, como en si hubo respaldos explícitos durante su ejecución.",
+   "Junto con los judíos, otros grupos humanos como gitanos, soviéticos, comunistas, Testigos de Jehová, polacos étnicos, pueblos eslavos, discapacitados, varones homosexuales y disidentes políticos y religiosos, fueron también objeto de persecución y asesinato durante el nazismo.",
+   "La eliminación física de los judíos se realizó de forma sistemática, meticulosa y efectiva conforme a una estrategia bien elaborada que se ha llegado a calificar de «industrial»."
+  ],
+  "en": [
+   "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population.",
+   "Most historians agree that Hitler issued an explicit order to kill all Jews across Europe, but there is disagreement as to when.",
+   "Special units known as Einsatzgruppen followed the army to eliminate any possible resistance.",
+   "The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland."
+  ]
+ }
+}

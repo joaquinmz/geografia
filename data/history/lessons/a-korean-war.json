@@ -1,0 +1,288 @@
+{
+ "id": "a-korean-war",
+ "title": {
+  "es": "Guerra de Corea",
+  "en": "Korean War"
+ },
+ "era": {
+  "year": [
+   1910,
+   1960
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Korean War",
+  "es:Guerra de Corea"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra de Corea",
+    "en": "Korean War"
+   },
+   "year": 1950,
+   "camera": {
+    "center": [
+     127,
+     40
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "408",
+    "410"
+   ],
+   "text": {
+    "es": "La guerra de Corea, también denominada como guerra civil coreana, fue un conflicto armado en la península de Corea que se libró entre Corea del Norte, Corea del Sur y sus respectivos aliados. Corea del Norte contaba con el apoyo de la República Popular China y la Unión Soviética, mientras que Corea del Sur contaba…",
+    "en": "The Korean War was an armed conflict fought on the Korean Peninsula between North Korea and South Korea and their allies. The first major armed theater of the Cold War, North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command."
+   },
+   "photo": "Chosin.jpg",
+   "videoQuery": [
+    "Korean War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra de Corea",
+    "en": "Aftermath"
+   },
+   "year": 1953,
+   "card": {
+    "es": "1953",
+    "en": "1953"
+   },
+   "camera": {
+    "center": [
+     127,
+     40
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El conflicto fue la primera gran guerra subsidiaria de la Guerra Fría. Los combates terminaron en 1953 con un armisticio pero sin un tratado de paz, lo que dio lugar al actual conflicto coreano.",
+    "en": "After the armistice, Kim Il Sung requested Soviet economic and industrial assistance. In September 1953, the Soviet government agreed to \"cancel or postpone repayment for all... outstanding debts,\" and promised to grant North Korea one billion rubles in monetary aid, industrial equipment and consumer goods."
+   },
+   "videoQuery": [
+    "Korean War Aftermath",
+    "Korean War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El conflicto fue la primera gran guerra subsidiaria de la Guerra Fría. Los combates terminaron en ____ con un armisticio pero sin un tratado de paz, lo que dio lugar al actual conflicto coreano.»",
+     "en": "Which year is missing? “In September ____, the Soviet government agreed to \"cancel or postpone repayment for all... outstanding debts,\" and promised to grant North Korea one billion rubles in monetary aid, industrial equipment and consumer goods.”"
+    },
+    "options": [
+     {
+      "es": "1953",
+      "en": "1953"
+     },
+     {
+      "es": "1951",
+      "en": "1951"
+     },
+     {
+      "es": "1950",
+      "en": "1950"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El conflicto fue la primera gran guerra subsidiaria de la Guerra Fría. Los combates terminaron en 1953 con un armisticio pero sin un tratado de paz, lo que dio lugar al actual conflicto coreano.",
+     "en": "In September 1953, the Soviet government agreed to \"cancel or postpone repayment for all... outstanding debts,\" and promised to grant North Korea one billion rubles in monetary aid, industrial equipment and consumer goods."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1910,
+   "card": {
+    "es": "1910",
+    "en": "1910"
+   },
+   "camera": {
+    "center": [
+     127,
+     40
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde 1910, Corea fue una colonia del Imperio japonés. El 8 de agosto de 1945, dos días después del lanzamiento de la bomba atómica de Hiroshima, los soviéticos lanzan la Operación Tormenta de Agosto, la invasión de Manchukuo, un Estado títere japonés creado en 1932 en China, donde todavía se encontraban numerosas fuerzas del Ejército…",
+    "en": "Korea was a colony ruled by the Empire of Japan from 1910 to 1945. The Empire of Japan diminished China's influence over Korea in the First Sino-Japanese War. A decade later, after defeating Imperial Russia in the Russo-Japanese War, Japan made the Korean Empire its protectorate with the Eulsa Treaty in 1905, and then annexed it with the Japan–Korea Treaty of 1910."
+   },
+   "videoQuery": [
+    "Korean War Background",
+    "Korean War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Course of the war"
+   },
+   "year": 1950,
+   "card": {
+    "es": "1950",
+    "en": "1950"
+   },
+   "camera": {
+    "center": [
+     127,
+     40
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 8 de septiembre, los estadounidenses -entonces aliados de los soviéticos- desembarcan en el sur de Corea, en la llamada Operación Cuarenta Lista Negra, para disputar el control del país, ninguna de las dos potencias y sus grupos subsidiarios reconocieron a la República Popular de Corea, un gobierno instaurado por Tokio para intentar una transición política.",
+    "en": "At 4:40 a.m. on 25 June 1950, the KPA crossed the 38th parallel behind artillery fire. The DPRK did not declare war before the invasion and rushed to encircle and eventually capture Seoul, the capital of South Korea, from the ROK within a week."
+   },
+   "videoQuery": [
+    "Korean War Course of the war",
+    "Korean War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo de la guerra",
+    "en": "Characteristics"
+   },
+   "year": 1948,
+   "card": {
+    "es": "1948",
+    "en": "1948"
+   },
+   "camera": {
+    "center": [
+     127,
+     40
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el año 1948 el bando del sur elige una Asamblea Nacional estableciendo el Gobierno de la República de Corea, en dichas elecciones el bando norcoreano se niega a participar y tras establecer la República Popular Democrática de Corea, comienza a preparar el ataque.",
+    "en": "The ground war saw armored offensives with the North's invasion and UN operations, and tunnel warfare by Chinese forces. The air war saw the first large jet aircraft battles, and an early use of US nuclear deterrence."
+   },
+   "videoQuery": [
+    "Korean War Characteristics",
+    "Korean War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Resultado",
+    "en": "Background"
+   },
+   "year": 1960,
+   "card": {
+    "es": "1960",
+    "en": "1960"
+   },
+   "camera": {
+    "center": [
+     127,
+     40
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La recuperación de la posguerra fue diferente en las dos Coreas. En el sur, Syngman Rhee gobernó de forma autoritaria hasta 1960, cuando se vio obligado a dimitir al descubrirse un fraude electoral. En 1962, el general Park Chung-hee da un golpe de Estado.",
+    "en": "Many Korean nationalists fled the country. The Provisional Government of the Republic of Korea was founded in 1919 in the Beiyang government. It failed to achieve international recognition, failed to unite the nationalist groups, and had a fractious relationship with its US-based founding president, Syngman Rhee."
+   },
+   "videoQuery": [
+    "Korean War Background",
+    "Korean War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Participación de países hispanoamericanos",
+    "en": "Violations of the laws of war"
+   },
+   "year": 1950,
+   "card": {
+    "es": "1950",
+    "en": "1950"
+   },
+   "camera": {
+    "center": [
+     127,
+     40
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 27 de junio de 1950, el secretario de la ONU formuló la petición de ayuda para las fuerzas aliadas desplegadas en la península. Respondieron a la llamada naciones como Australia, Bélgica, Luxemburgo, Grecia, Países Bajos, Francia, Turquía, Canadá, entre otras, llegando a un total de 18 naciones que ofrecieron apoyo militar.",
+    "en": "There were numerous atrocities and massacres of civilians throughout the war committed by all sides, starting in its first days, though the overwhelming majority of such atrocities have been attributed to acts by the South and the US."
+   },
+   "videoQuery": [
+    "Korean War Violations of the laws of war",
+    "Korean War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Representación artística",
+    "en": "Aftermath"
+   },
+   "year": 1950,
+   "camera": {
+    "center": [
+     127,
+     40
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La pintura del artista Pablo Picasso, Masacre en Corea, describió la violencia contra los civiles durante la guerra de Corea. Los asesinatos de civiles cometidos por las fuerzas estadounidenses en Shinchun, provincia de Hwanghae, fue el motivo de la pintura.",
+    "en": "UN bombardment had \"destroyed or forced underground virtually all of the north's heavy industry.\" \"By the end of the war, North Korea's industrial infrastructure had been knocked out. Electricity generation was only 17.2 percent of its 1949 output; coal was 17.7 percent; steel was 2.8 percent; and cement was 5 percent.\""
+   },
+   "videoQuery": [
+    "Korean War Aftermath",
+    "Korean War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra de Corea, también denominada como guerra civil coreana, fue un conflicto armado en la península de Corea que se libró entre Corea del Norte, Corea del Sur y sus respectivos aliados.",
+   "Desde 1910, Corea fue una colonia del Imperio japonés. El 8 de agosto de 1945, dos días después del lanzamiento de la bomba atómica de Hiroshima, los soviéticos lanzan la Operación Tormenta de Agosto, la invasión de Manchukuo, un Estado títere japonés creado en 1932 en China, donde todavía se encontraban numerosas fuerzas del Ejército…",
+   "La recuperación de la posguerra fue diferente en las dos Coreas.",
+   "La pintura del artista Pablo Picasso, Masacre en Corea, describió la violencia contra los civiles durante la guerra de Corea."
+  ],
+  "en": [
+   "The Korean War was an armed conflict fought on the Korean Peninsula between North Korea and South Korea and their allies.",
+   "Korea was a colony ruled by the Empire of Japan from 1910 to 1945.",
+   "Many Korean nationalists fled the country.",
+   "UN bombardment had \"destroyed or forced underground virtually all of the north's heavy industry.\" \"By the end of the war, North Korea's industrial infrastructure had been knocked out."
+  ]
+ }
+}

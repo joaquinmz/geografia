@@ -1,0 +1,289 @@
+{
+ "id": "a-attack-on-pearl-harbor",
+ "title": {
+  "es": "Ataque a Pearl Harbor",
+  "en": "Attack on Pearl Harbor"
+ },
+ "era": {
+  "year": [
+   1941,
+   1947
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Attack on Pearl Harbor",
+  "es:Ataque a Pearl Harbor"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Ataque a Pearl Harbor",
+    "en": "Attack on Pearl Harbor"
+   },
+   "year": 1941,
+   "card": {
+    "es": "1941",
+    "en": "1941"
+   },
+   "camera": {
+    "center": [
+     -157.95,
+     21.365
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "840"
+   ],
+   "markers": [
+    {
+     "place": "en:Attack on Pearl Harbor",
+     "label": {
+      "es": "Ataque a Pearl Harbor",
+      "en": "Attack on Pearl Harbor"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El ataque a Pearl Harbor fue una ofensiva militar sorpresiva efectuada por la Armada Imperial Japonesa contra la base naval de la Armada de los Estados Unidos en Pearl Harbor en la mañana del domingo 7 de diciembre de 1941.",
+    "en": "On December 7, 1941, the Empire of Japan launched a surprise military attack on the US Pacific Fleet at its naval base at Pearl Harbor in Oahu, Hawaii."
+   },
+   "photo": "Attack_on_Pearl_Harbor_Japanese_planes_view.jpg",
+   "videoQuery": [
+    "Attack on Pearl Harbor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Ataque a Pearl Harbor",
+    "en": "Background"
+   },
+   "year": 1941,
+   "camera": {
+    "center": [
+     -157.95,
+     21.365
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El ataque pretendía ser una acción preventiva destinada a evitar la intervención de la Flota del Pacífico de los Estados Unidos en las acciones militares que el Imperio del Japón estaba planeando realizar en el Sudeste Asiático contra las posesiones de ultramar del Reino Unido, Francia, Países Bajos y Estados Unidos.",
+    "en": "War between the Empire of Japan and the United States was seen as a possibility since the 1920s. Japan had been wary of American territorial and military expansion in the Pacific and Asia since the late 1890s, followed by the annexation of islands, such as Hawaii and the Philippines, which were close to or within Japan's perceived sphere of influence."
+   },
+   "videoQuery": [
+    "Attack on Pearl Harbor Background",
+    "Attack on Pearl Harbor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Approach and attack"
+   },
+   "year": 1941,
+   "camera": {
+    "center": [
+     -157.95,
+     21.365
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El ataque a Pearl Harbor buscaba neutralizar la Flota del Pacífico de los Estados Unidos y así proteger el avance de Japón en la Malasia británica y en las Indias Orientales Neerlandesas, donde pretendían acceder a recursos naturales como petróleo y caucho.",
+    "en": "The Japanese plan was for the fleet to steam to a position northwest of Hawaii, and attack Pearl Harbor with aircraft. The attack would consist of about 360 aircraft in two waves."
+   },
+   "videoQuery": [
+    "Attack on Pearl Harbor Approach and attack",
+    "Attack on Pearl Harbor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Plan de ataque",
+    "en": "Salvage"
+   },
+   "year": 1941,
+   "camera": {
+    "center": [
+     -157.95,
+     21.365
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El plan de ataque a Pearl Harbor fue obra del almirante jefe de la Flota Combinada, Isoroku Yamamoto, quien paradójicamente no creía que Japón pudiera ganar una guerra con Estados Unidos y así lo había advertido al Estado Mayor de la Armada — «No se debe librar una guerra con unas probabilidades tan pequeñas de victoria», había escrito en su informe —.",
+    "en": "After a systematic search for survivors, Captain Homer N. Wallin was ordered to lead a formal salvage operation. Around Pearl Harbor, divers from the Navy, the Pearl Harbor Naval Shipyard, and civilian contractors began work on the ships that could be refloated."
+   },
+   "videoQuery": [
+    "Attack on Pearl Harbor Salvage",
+    "Attack on Pearl Harbor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo",
+    "en": "Ships lost or damaged"
+   },
+   "year": 1947,
+   "card": {
+    "es": "1947",
+    "en": "1947"
+   },
+   "camera": {
+    "center": [
+     -157.95,
+     21.365
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 26 de noviembre de 1941 una fuerza de ataque japonesa compuesta por seis portaaviones al mando del vicealmirante Chuichi Nagumo zarpó en secreto de la bahía de Hitokappu, en la isla de Iturup del archipiélago de las Kuriles.",
+    "en": "Arizona: hit by four armor-piercing bombs, exploded; total loss, not salvaged. Oklahoma: hit by five torpedoes, capsized; total loss, salvaged, sank en route to scrapping May 1947."
+   },
+   "videoQuery": [
+    "Attack on Pearl Harbor Ships lost or damaged",
+    "Attack on Pearl Harbor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Buques destruidos o dañados",
+    "en": "Salvage"
+   },
+   "year": 1943,
+   "card": {
+    "es": "1943",
+    "en": "1943"
+   },
+   "camera": {
+    "center": [
+     -157.95,
+     21.365
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "USS Arizona: Explotó; pérdida total. USS Oklahoma: Volcó, 429 muertos. Reflotado en noviembre de 1943, volcó y se hundió mientras era remolcado al continente en mayo de 1947.",
+    "en": "They patched holes, cleared debris, and pumped water out of ships. Melvin Storer and other Navy divers worked inside the damaged ships. Within six months, five battleships and two cruisers were patched or refloated so they could be sent to shipyards in Pearl Harbor and on the mainland for extensive repair."
+   },
+   "videoQuery": [
+    "Attack on Pearl Harbor Salvage",
+    "Attack on Pearl Harbor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias",
+    "en": "News coverage"
+   },
+   "year": 1943,
+   "camera": {
+    "center": [
+     -157.95,
+     21.365
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Pocas horas después de que se iniciase el ataque a Pearl Harbor, las tropas japonesas iniciaron un ataque matutino en los Nuevos Territorios de Hong Kong, seguidos de ataques en las Filipinas, la isla Wake, Malasia, Tailandia así como el hundimiento del HMS Prince of Wales y del HMS Repulse.",
+    "en": "The initial announcement of the attack on Pearl Harbor was made by the White House Press Secretary, Stephen Early, at 2:22 p.m. Eastern time: \"The Japanese have attacked Pearl Harbor from the air and all naval and military activities on the island of Oahu, principal American base in the Hawaiian islands.\" As information developed, Early…"
+   },
+   "videoQuery": [
+    "Attack on Pearl Harbor News coverage",
+    "Attack on Pearl Harbor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Recreaciones en cine y videojuegos",
+    "en": "Approach and attack"
+   },
+   "year": 1941,
+   "card": {
+    "es": "1941",
+    "en": "1941"
+   },
+   "camera": {
+    "center": [
+     -157.95,
+     21.365
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "From Here to Eternity. Se trata de los asuntos sociales dentro del ejército. Tiene lugar en la ciudad de Honolulú en 1941, y el ataque desempeña un papel menor. Detallado y realista retrato cinematográfico del ataque de Pearl Harbor.",
+    "en": "On November 26, 1941, Kido Butai, the Mobile Strike Force of the Japanese Navy, departed Hittokapu Bay on Etorofu Island in the Kuril Islands: six aircraft carriers, two battleships, three cruisers, 11 destroyers, and eight oilers."
+   },
+   "videoQuery": [
+    "Attack on Pearl Harbor Approach and attack",
+    "Attack on Pearl Harbor"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Tiene lugar en la ciudad de Honolulú en ____, y el ataque desempeña un papel menor.»",
+     "en": "Which year is missing? “On November 26, ____, Kido Butai, the Mobile Strike Force of the Japanese Navy, departed Hittokapu Bay on Etorofu Island in the Kuril Islands: six aircraft carriers, two battleships, three cruisers, 11 destroyers, and eight oilers.”"
+    },
+    "options": [
+     {
+      "es": "1941",
+      "en": "1941"
+     },
+     {
+      "es": "1940",
+      "en": "1940"
+     },
+     {
+      "es": "1942",
+      "en": "1942"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Tiene lugar en la ciudad de Honolulú en 1941, y el ataque desempeña un papel menor.",
+     "en": "On November 26, 1941, Kido Butai, the Mobile Strike Force of the Japanese Navy, departed Hittokapu Bay on Etorofu Island in the Kuril Islands: six aircraft carriers, two battleships, three cruisers, 11 destroyers, and eight oilers."
+    }
+   }
+  }
+ ],
+ "summary": {
+  "es": [
+   "El ataque a Pearl Harbor fue una ofensiva militar sorpresiva efectuada por la Armada Imperial Japonesa contra la base naval de la Armada de los Estados Unidos en Pearl Harbor en la mañana del domingo 7 de diciembre de 1941.",
+   "El ataque a Pearl Harbor buscaba neutralizar la Flota del Pacífico de los Estados Unidos y así proteger el avance de Japón en la Malasia británica y en las Indias Orientales Neerlandesas, donde pretendían acceder a recursos naturales como petróleo y caucho.",
+   "USS Arizona: Explotó; pérdida total.",
+   "From Here to Eternity."
+  ],
+  "en": [
+   "On December 7, 1941, the Empire of Japan launched a surprise military attack on the US Pacific Fleet at its naval base at Pearl Harbor in Oahu, Hawaii.",
+   "The Japanese plan was for the fleet to steam to a position northwest of Hawaii, and attack Pearl Harbor with aircraft.",
+   "They patched holes, cleared debris, and pumped water out of ships.",
+   "On November 26, 1941, Kido Butai, the Mobile Strike Force of the Japanese Navy, departed Hittokapu Bay on Etorofu Island in the Kuril Islands: six aircraft carriers, two battleships, three cruisers, 11 destroyers, and eight oilers."
+  ]
+ }
+}

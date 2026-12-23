@@ -1,0 +1,297 @@
+{
+ "id": "a-empire-of-japan",
+ "title": {
+  "es": "Imperio del Japón",
+  "en": "Empire of Japan"
+ },
+ "era": {
+  "year": [
+   1854,
+   1947
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Empire of Japan",
+  "es:Imperio del Japón"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio del Japón",
+    "en": "Empire of Japan"
+   },
+   "year": 1868,
+   "card": {
+    "es": "1868",
+    "en": "1868"
+   },
+   "camera": {
+    "center": [
+     139.7528,
+     35.6825
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "392"
+   ],
+   "markers": [
+    {
+     "place": "en:Empire of Japan",
+     "label": {
+      "es": "Imperio del Japón",
+      "en": "Empire of Japan"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio del Japón, Imperio japonés, Imperio nipón o también conocido como Gran Imperio del Japón, fue el Estado nación japonés que existió desde la Restauración Meiji el 3 de enero de 1868, hasta la nueva Constitución de Japón, que tuvo efecto el 3 de mayo de 1947. De 1910 a 1945, incluía el archipiélago…",
+    "en": "The Empire of Japan, also known as the Japanese Empire or Imperial Japan, was the period of Japanese history spanning 79 years, starting with the Meiji Restoration on 3 January 1868, and ending with ratification of the Constitution of Japan on 3 May 1947."
+   },
+   "photo": "Flag_of_Japan_(1870–1999).svg",
+   "videoQuery": [
+    "Empire of Japan"
+   ]
+  },
+  {
+   "title": {
+    "es": "Etimología",
+    "en": "Empire of Japan"
+   },
+   "year": 1868,
+   "card": {
+    "es": "1868",
+    "en": "1868"
+   },
+   "camera": {
+    "center": [
+     139.7528,
+     35.6825
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Políticamente, cubre el antiguo período desde el Orden de la Restauración el 3 de enero de 1868, pasando por la expansión de Japón por el océano Pacífico y el océano Índico, hasta la rendición formal el 2 de septiembre de 1945, cuando se firmó el Instrumento de Rendición. Durante este período de 77 años fue…",
+    "en": "From August 1910 to September 1945, it included mainland Japan, Okinawa, the Kurils, Karafuto, Korea, and Taiwan. The South Seas Mandate and concessions were de jure not internal parts of the empire but dependent territories."
+   },
+   "videoQuery": [
+    "Empire of Japan",
+    "Empire of Japan"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Políticamente, cubre el antiguo período desde el Orden de la Restauración el 3 de enero de 1868, pasando por la expansión de Japón por el océano Pacífico y el océano Índico, hasta la rendición formal el 2 de septiembre de ____, cuando se firmó el Instrumento de Rendición. Durante este período de 77 años fue…»",
+     "en": "Which year is missing? “From August 1910 to September ____, it included mainland Japan, Okinawa, the Kurils, Karafuto, Korea, and Taiwan.”"
+    },
+    "options": [
+     {
+      "es": "1947",
+      "en": "1947"
+     },
+     {
+      "es": "1942",
+      "en": "1942"
+     },
+     {
+      "es": "1945",
+      "en": "1945"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Políticamente, cubre el antiguo período desde el Orden de la Restauración el 3 de enero de 1868, pasando por la expansión de Japón por el océano Pacífico y el océano Índico, hasta la rendición formal el 2 de septiembre de 1945, cuando se firmó el Instrumento de Rendición. Durante este período de 77 años fue…",
+     "en": "From August 1910 to September 1945, it included mainland Japan, Okinawa, the Kurils, Karafuto, Korea, and Taiwan."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Terminology"
+   },
+   "year": 1854,
+   "card": {
+    "es": "1854",
+    "en": "1854"
+   },
+   "camera": {
+    "center": [
+     139.7528,
+     35.6825
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Restauración Meiji estableció las habilidades prácticas y consolidó el sistema político bajo el emperador de Japón, que antes estaba en manos del shogunato Tokugawa. Las metas del gobierno restaurado fueron expresadas por el nuevo emperador en la Carta Juramento.",
+    "en": "Teikoku is itself composed of the nouns Tei \"referring to an emperor\" and -koku \"nation, state\", literally \"Imperial State\" or \"Imperial Realm\". The name \"Empire of Japan\" appeared for the first time in the 1854 Convention of Kanagawa between the United States and the Tokugawa shogunate."
+   },
+   "videoQuery": [
+    "Empire of Japan Terminology",
+    "Empire of Japan"
+   ]
+  },
+  {
+   "title": {
+    "es": "Expansionismo japonés",
+    "en": "Society"
+   },
+   "year": 1894,
+   "card": {
+    "es": "1894",
+    "en": "1894"
+   },
+   "camera": {
+    "center": [
+     139.7528,
+     35.6825
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Antes de su participación en la Primera Guerra Mundial, el Imperio de Japón luchó en dos guerras importantes después de su establecimiento durante la Restauración Meiji. La primera fue la primera guerra sino-japonesa, lucharon entre 1894 y 1895.",
+    "en": "Although there was a strong anti-Buddhist movement that occurred during the enforced separation of Buddhism and Shinto which led to the destruction of many Buddhist temples during the Meiji era, major Buddhist institutions, including the Japanese Zen and Nichiren Buddhism sects would subsequently overwhelmingly support militarism and wartime aggression."
+   },
+   "videoQuery": [
+    "Empire of Japan Society",
+    "Empire of Japan"
+   ]
+  },
+  {
+   "title": {
+    "es": "Colonias y territorios japoneses (1875-1952)",
+    "en": "Government"
+   },
+   "year": 1875,
+   "card": {
+    "es": "1875",
+    "en": "1875"
+   },
+   "camera": {
+    "center": [
+     139.7528,
+     35.6825
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Aquí figuran a manera de listado todos los territorios y colonias japonesas desde 1875 hasta 1952, año de firma del tratado de San Francisco que puso formalmente fin al estado de guerra entre Japón y las potencias aliadas.",
+    "en": "In the administration of Japan dominated by the military political movement during World War II, the civil central government was under the management of military men and their right-wing civilian allies, along with members of the nobility and Imperial Family."
+   },
+   "videoQuery": [
+    "Empire of Japan Government",
+    "Empire of Japan"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "Racial policy"
+   },
+   "year": 1875,
+   "camera": {
+    "center": [
+     139.7528,
+     35.6825
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La economía del Imperio del Japón comenzó con la política de un Estado rico y militar fuerte. Mediante esta política, la economía de estilo europeo fue importada y adaptada a Japón. El uso de ferrocarriles y teléfonos en Japón se inició durante el periodo imperial.",
+    "en": "During World War II, Japan's racial policy was rooted in the concept of Japanese supremacy as the \"Yamato race\", positioning itself as the leader of Asia, while promoting an \"Asia for the Asians\" propaganda aimed at ending Western colonialism in Asia."
+   },
+   "videoQuery": [
+    "Empire of Japan Racial policy",
+    "Empire of Japan"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cultura",
+    "en": "Society"
+   },
+   "year": 1875,
+   "camera": {
+    "center": [
+     139.7528,
+     35.6825
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La cultura del Imperio del Japón se caracterizó por las diferencias de las zonas urbanas y zonas rurales: el seudoeuropeísmo en las zonas urbanas y la cultura de papel en las zonas rurales.",
+    "en": "Religion in the Empire of Japan was characterized by the establishment of State Shinto, whereby the government used indigenous beliefs to promote imperial divinity and nationalism. While freedom of religion was technically recognized, Shinto was elevated to a non-religious, patriotic obligation."
+   },
+   "videoQuery": [
+    "Empire of Japan Society",
+    "Empire of Japan"
+   ]
+  },
+  {
+   "title": {
+    "es": "Educación",
+    "en": "Timeline (1926–1947)"
+   },
+   "year": 1926,
+   "card": {
+    "es": "1926",
+    "en": "1926"
+   },
+   "camera": {
+    "center": [
+     139.7528,
+     35.6825
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La educación del Imperio japonés fue un asunto de alta prioridad para el gobierno, cuando el liderazgo del joven gobierno Meiji se percató de la necesidad de una educación pública universal en pos de un Japón moderno y occidentalizado.",
+    "en": "1926: Emperor Taishō dies. 1927: Tanaka Giichi becomes prime minister. 1928: Emperor Shōwa is formally installed as emperor."
+   },
+   "videoQuery": [
+    "Empire of Japan Timeline (1926–1947)",
+    "Empire of Japan"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio del Japón, Imperio japonés, Imperio nipón o también conocido como Gran Imperio del Japón, fue el Estado nación japonés que existió desde la Restauración Meiji el 3 de enero de 1868, hasta la nueva Constitución de Japón, que tuvo efecto el 3 de mayo de 1947.",
+   "La Restauración Meiji estableció las habilidades prácticas y consolidó el sistema político bajo el emperador de Japón, que antes estaba en manos del shogunato Tokugawa.",
+   "La economía del Imperio del Japón comenzó con la política de un Estado rico y militar fuerte.",
+   "La educación del Imperio japonés fue un asunto de alta prioridad para el gobierno, cuando el liderazgo del joven gobierno Meiji se percató de la necesidad de una educación pública universal en pos de un Japón moderno y occidentalizado."
+  ],
+  "en": [
+   "The Empire of Japan, also known as the Japanese Empire or Imperial Japan, was the period of Japanese history spanning 79 years, starting with the Meiji Restoration on 3 January 1868, and ending with ratification of the Constitution of Japan on 3 May 1947.",
+   "Teikoku is itself composed of the nouns Tei \"referring to an emperor\" and -koku \"nation, state\", literally \"Imperial State\" or \"Imperial Realm\".",
+   "During World War II, Japan's racial policy was rooted in the concept of Japanese supremacy as the \"Yamato race\", positioning itself as the leader of Asia, while promoting an \"Asia for the Asians\" propaganda aimed at ending Western colonialism in Asia.",
+   "1926: Emperor Taishō dies."
+  ]
+ }
+}

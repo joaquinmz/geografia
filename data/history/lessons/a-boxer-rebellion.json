@@ -1,0 +1,308 @@
+{
+ "id": "a-boxer-rebellion",
+ "title": {
+  "es": "Levantamiento de los bóxers",
+  "en": "Boxer Rebellion"
+ },
+ "era": {
+  "year": [
+   1689,
+   1901
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Boxer Rebellion",
+  "es:Levantamiento de los bóxers"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Levantamiento de los bóxers",
+    "en": "Boxer Rebellion"
+   },
+   "year": 1898,
+   "card": {
+    "es": "1898",
+    "en": "1898"
+   },
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "156"
+   ],
+   "text": {
+    "es": "El levantamiento de los bóxers, conocido en China como movimiento Yihétuán, fue un movimiento, iniciado en el año 1898, coincidiendo con la Reforma de los Cien Días, y finalizado el 7 de septiembre de 1901.",
+    "en": "The Boxer Rebellion, also known as the Boxer Uprising, Boxer Movement, Yihetuan Movement, or Boxer War, was an uprising in North China between 1899 and 1901, towards the end of the Qing dynasty, by the Society of Righteous and Harmonious Fists."
+   },
+   "photo": "Taku_Forts_Landing.JPG",
+   "videoQuery": [
+    "Boxer Rebellion"
+   ]
+  },
+  {
+   "title": {
+    "es": "Levantamiento de los bóxers",
+    "en": "Qing forces"
+   },
+   "year": 1898,
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Surgido en la China de la dinastía Qing contra la intervención imperialista de las grandes potencias occidentales y el Imperio del Japón, en el territorio, política, economía, religión y cultura chinas, en los últimos años del siglo XIX, durante el período conocido como «el Siglo de la humillación».",
+    "en": "The military of the Qing dynasty had been dealt a severe blow by the First Sino-Japanese War and this had prompted military reform that was still in its early stages when the Boxer rebellion occurred and they were expected to fight."
+   },
+   "videoQuery": [
+    "Boxer Rebellion Qing forces",
+    "Boxer Rebellion"
+   ]
+  },
+  {
+   "title": {
+    "es": "Terminología",
+    "en": "Boxer War"
+   },
+   "year": 1898,
+   "card": {
+    "es": "1898",
+    "en": "1898"
+   },
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los primeros informes procedentes de China en 1898 se referían a los activistas de la aldea como «Yihequan». El primer uso conocido del término «Bóxer» fue en septiembre de 1899 en una carta de la misionera Grace Newton en Shandong.",
+    "en": "In December 1899, the Qing court responded to foreign pressure by removing Yuxian as governor of Shandong and replacing him with Yuan Shikai, who sought to suppress the movement. Yuxian, now governor of Shanxi following his removal in Shandong, continued to support the movement."
+   },
+   "videoQuery": [
+    "Boxer Rebellion Boxer War",
+    "Boxer Rebellion"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1898,
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los Puños Justos y Armoniosos surgieron en las secciones del interior de la provincia costera norteña de Shandong, conocida por disturbios sociales, sectas religiosas y sociedades marciales. Los misioneros cristianos estadounidenses fueron probablemente los primeros en referirse a los jóvenes atléticos y bien entrenados como «bóxers», debido a las artes marciales y el entrenamiento que practicaban con armas.",
+    "en": "The Righteous and Harmonious Fists arose in the inland sections of the northern coastal province of Shandong, a region which had long been plagued by social unrest, religious sects, and martial societies."
+   },
+   "videoQuery": [
+    "Boxer Rebellion Background",
+    "Boxer Rebellion"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo del conflicto",
+    "en": "Boxer War"
+   },
+   "year": 1900,
+   "card": {
+    "es": "1900",
+    "en": "1900"
+   },
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En enero de 1900, con una mayoría de conservadores en la corte imperial, la emperatriz viuda Cixi cambió su posición sobre los bóxers y emitió edictos en su defensa, lo que provocó las protestas de potencias extranjeras.",
+    "en": "In January 1900, with a majority of conservatives in the imperial court, Cixi changed her position on the Boxers and issued edicts in their defence, causing protests from foreign powers."
+   },
+   "videoQuery": [
+    "Boxer Rebellion Boxer War",
+    "Boxer Rebellion"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En enero de ____, con una mayoría de conservadores en la corte imperial, la emperatriz viuda Cixi cambió su posición sobre los bóxers y emitió edictos en su defensa, lo que provocó las protestas de potencias extranjeras.»",
+     "en": "Which year is missing? “In January ____, with a majority of conservatives in the imperial court, Cixi changed her position on the Boxers and issued edicts in their defence, causing protests from foreign powers.”"
+    },
+    "options": [
+     {
+      "es": "1899",
+      "en": "1899"
+     },
+     {
+      "es": "1901",
+      "en": "1901"
+     },
+     {
+      "es": "1900",
+      "en": "1900"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "En enero de 1900, con una mayoría de conservadores en la corte imperial, la emperatriz viuda Cixi cambió su posición sobre los bóxers y emitió edictos en su defensa, lo que provocó las protestas de potencias extranjeras.",
+     "en": "In January 1900, with a majority of conservatives in the imperial court, Cixi changed her position on the Boxers and issued edicts in their defence, causing protests from foreign powers."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Invasión rusa de Manchuria",
+    "en": "Russian invasion of Manchuria"
+   },
+   "year": 1689,
+   "card": {
+    "es": "1689",
+    "en": "1689"
+   },
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio ruso y el Imperio Qing habían mantenido una larga paz, comenzando con el Tratado de Nerchinsk en 1689, pero las fuerzas zaristas aprovecharon las derrotas chinas para imponer el Tratado de Aigun de 1858 y el Tratado de Pekín de 1860 que cedió el territorio anteriormente chino en Manchuria a Rusia, gran parte…",
+    "en": "The Russian Empire and the Qing dynasty had maintained a long peace, starting with the Treaty of Nerchinsk in 1689, but Russian forces took advantage of Chinese defeats to impose the Aigun Treaty of 1858 and the Treaty of Peking of 1860 which ceded formerly Chinese territory in Manchuria to Russia, much of which is held by Russia to the present day."
+   },
+   "videoQuery": [
+    "Boxer Rebellion Russian invasion of Manchuria",
+    "Boxer Rebellion"
+   ]
+  },
+  {
+   "title": {
+    "es": "Masacre de misioneros y chinos cristianos",
+    "en": "Massacre of missionaries and Chinese Christians"
+   },
+   "year": 1900,
+   "card": {
+    "es": "1900",
+    "en": "1900"
+   },
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Misioneros ortodoxos, protestantes y católicos y sus feligreses chinos fueron masacrados en todo el norte de China, algunos por bóxers y otros por tropas y autoridades gubernamentales. Después de la declaración de guerra a las potencias occidentales en junio de 1900, Yuxian, quien había sido nombrado gobernador de Shanxi en marzo de aquel año, implementó una brutal política antiextranjera y anticristiana.",
+    "en": "The Protestant dead were collectively termed the China Martyrs of 1900. Orthodox, Protestant, and Catholic missionaries and their Chinese parishioners were massacred throughout northern China, some by Boxers and others by government troops and authorities."
+   },
+   "videoQuery": [
+    "Boxer Rebellion Massacre of missionaries and Chinese Christians",
+    "Boxer Rebellion"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Después de la declaración de guerra a las potencias occidentales en junio de ____, Yuxian, quien había sido nombrado gobernador de Shanxi en marzo de aquel año, implementó una brutal política antiextranjera y anticristiana.»",
+     "en": "Which year is missing? “The Protestant dead were collectively termed the China Martyrs of ____.”"
+    },
+    "options": [
+     {
+      "es": "1899",
+      "en": "1899"
+     },
+     {
+      "es": "1901",
+      "en": "1901"
+     },
+     {
+      "es": "1900",
+      "en": "1900"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Después de la declaración de guerra a las potencias occidentales en junio de 1900, Yuxian, quien había sido nombrado gobernador de Shanxi en marzo de aquel año, implementó una brutal política antiextranjera y anticristiana.",
+     "en": "The Protestant dead were collectively termed the China Martyrs of 1900."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Consecuencias",
+    "en": "Aftermath"
+   },
+   "year": 1900,
+   "camera": {
+    "center": [
+     13.38,
+     52.52
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Alianza de las Ocho Naciones ocupó la provincia de Zhili, en tanto que Rusia ocupó Manchuria. El resto de China no fue ocupada debido a las acciones de varios gobernadores Han quienes conformaron la Protección Mutua del Sureste de China que se negó a obedecer la declaración de guerra, manteniendo a sus ejércitos y a sus provincias fuera de los combates.",
+    "en": "The Eight Nation Alliance occupied Zhili province while Russia occupied Manchuria, but the rest of China was not occupied due to the actions of several Han governors who formed the Mutual Protection of Southeast China that refused to obey the declaration of war and kept their armies and provinces out of the war."
+   },
+   "videoQuery": [
+    "Boxer Rebellion Aftermath",
+    "Boxer Rebellion"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El levantamiento de los bóxers, conocido en China como movimiento Yihétuán, fue un movimiento, iniciado en el año 1898, coincidiendo con la Reforma de los Cien Días, y finalizado el 7 de septiembre de 1901.",
+   "Los primeros informes procedentes de China en 1898 se referían a los activistas de la aldea como «Yihequan».",
+   "El Imperio ruso y el Imperio Qing habían mantenido una larga paz, comenzando con el Tratado de Nerchinsk en 1689, pero las fuerzas zaristas aprovecharon las derrotas chinas para imponer el Tratado de Aigun de 1858 y el Tratado de Pekín de 1860 que cedió el territorio anteriormente chino en Manchuria a Rusia, gran parte…",
+   "La Alianza de las Ocho Naciones ocupó la provincia de Zhili, en tanto que Rusia ocupó Manchuria."
+  ],
+  "en": [
+   "The Boxer Rebellion, also known as the Boxer Uprising, Boxer Movement, Yihetuan Movement, or Boxer War, was an uprising in North China between 1899 and 1901, towards the end of the Qing dynasty, by the Society of Righteous and Harmonious Fists.",
+   "In December 1899, the Qing court responded to foreign pressure by removing Yuxian as governor of Shandong and replacing him with Yuan Shikai, who sought to suppress the movement.",
+   "The Russian Empire and the Qing dynasty had maintained a long peace, starting with the Treaty of Nerchinsk in 1689, but Russian forces took advantage of Chinese defeats to impose the Aigun Treaty of 1858 and the Treaty of Peking of 1860 which ceded formerly Chinese territory in Manchuria to Russia, much of which is held by Russia to the present day.",
+   "The Eight Nation Alliance occupied Zhili province while Russia occupied Manchuria, but the rest of China was not occupied due to the actions of several Han governors who formed the Mutual Protection of Southeast China that refused to obey the declaration of war and kept their armies and provinces out of the war."
+  ]
+ }
+}
