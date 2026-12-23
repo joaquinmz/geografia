@@ -14,7 +14,7 @@
    "licenseUrl": null,
    "pageUrl": "https://commons.wikimedia.org/wiki/File:Gibraltar_iss_20130105HD.ogv",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Gibraltar_iss_20130105HD.ogv/1280px-Gibraltar_iss_20130105HD.ogv.jpg",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ed/Gibraltar_iss_20130105HD.ogv/Gibraltar_iss_20130105HD.ogv.480p.vp9.webm",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ed/Gibraltar_iss_20130105HD.ogv/Gibraltar_iss_20130105HD.ogv.480p.vp9.webm#t=8",
    "desc": "Satellite video of Gibraltar",
    "date": "2013-01-05",
    "cats": [
@@ -25,7 +25,8 @@
    "allowed": true,
    "caption": {},
    "source": "commons",
-   "via": "Gibraltar"
+   "via": "Gibraltar",
+   "srcBase": 0
   },
   {
    "file": "Gibraltar (1941).webm",
