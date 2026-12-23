@@ -1,0 +1,290 @@
+{
+ "id": "a-first-bulgarian-empire",
+ "title": {
+  "es": "Primer Imperio búlgaro",
+  "en": "First Bulgarian Empire"
+ },
+ "era": {
+  "year": [
+   681,
+   1018
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:First Bulgarian Empire",
+  "es:Primer Imperio búlgaro"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Primer Imperio búlgaro",
+    "en": "First Bulgarian Empire"
+   },
+   "year": 1018,
+   "card": {
+    "es": "1018",
+    "en": "1018"
+   },
+   "camera": {
+    "center": [
+     27.1167,
+     43.3667
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Primer Imperio búlgaro",
+     "label": {
+      "es": "Primer Imperio búlgaro",
+      "en": "First Bulgarian Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Primer Imperio búlgaro fue un Estado de Europa Oriental existente entre 681 d. C. y 1018, gobernado por una aristocracia de boyardos que reinaron a ambos lados del Bajo Danubio, sobre poblaciones eslavas, valacas, griegas, albanesas y otras ya cristianas.",
+    "en": "The First Bulgarian Empire was a medieval state that existed in Southeastern and southeastern Central Europe between the 7th and 11th centuries AD. It was founded in 680–681 after a group of Bulgars, led by Asparuh, moved south to the northeastern Balkans, and secured Byzantine recognition and their right to settle south of the Danube…"
+   },
+   "photo": "Southeastern_Europe_Late_Ninth_Century.png",
+   "videoQuery": [
+    "First Bulgarian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Designación",
+    "en": "Nomenclature"
+   },
+   "year": 681,
+   "card": {
+    "es": "681",
+    "en": "681"
+   },
+   "camera": {
+    "center": [
+     27.1167,
+     43.3667
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Primer Imperio búlgaro llegó a ser conocido simplemente como Bulgaria desde su reconocimiento por parte del Imperio bizantino en 681. Entre 681 y 864 el país también era conocido como el Janato Búlgaro.",
+    "en": "Between 681 and 864 the country is also called by modern historians as the Bulgarian Khanate, or the Bulgar Khaganate, from the Turkic title of khan/khagan borne by its rulers."
+   },
+   "videoQuery": [
+    "First Bulgarian Empire Nomenclature",
+    "First Bulgarian Empire"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El Primer Imperio búlgaro llegó a ser conocido simplemente como Bulgaria desde su reconocimiento por parte del Imperio bizantino en ____.»",
+     "en": "Which year is missing? “Between ____ and 864 the country is also called by modern historians as the Bulgarian Khanate, or the Bulgar Khaganate, from the Turkic title of khan/khagan borne by its rulers.”"
+    },
+    "options": [
+     {
+      "es": "681",
+      "en": "681"
+     },
+     {
+      "es": "680",
+      "en": "680"
+     },
+     {
+      "es": "678",
+      "en": "678"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El Primer Imperio búlgaro llegó a ser conocido simplemente como Bulgaria desde su reconocimiento por parte del Imperio bizantino en 681.",
+     "en": "Between 681 and 864 the country is also called by modern historians as the Bulgarian Khanate, or the Bulgar Khaganate, from the Turkic title of khan/khagan borne by its rulers."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Economy and urbanism"
+   },
+   "year": 681,
+   "camera": {
+    "center": [
+     27.1167,
+     43.3667
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el último período del Imperio romano, la zona de la Bulgaria contemporánea fue organizada en varias provincias: Escitia Menor, Moesia, Tracia, Macedonia, Dacia, Dardania, Ródope y Hemimont. Tenía una población mixta de getas y tracios.",
+    "en": "Agriculture was the most important sector of the economy, the development of which was facilitated by the fertile soils of Moesia, Thrace, and partly, Macedonia. The land was divided into \"lord's lands\" and \"village lands\"."
+   },
+   "videoQuery": [
+    "First Bulgarian Empire Economy and urbanism",
+    "First Bulgarian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Protobúlgaros",
+    "en": "Nomenclature"
+   },
+   "year": 681,
+   "card": {
+    "es": "681",
+    "en": "681"
+   },
+   "camera": {
+    "center": [
+     27.1167,
+     43.3667
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se conoce poco de los orígenes de los protobúlgaros que llegaron a la península balcánica en el siglo VII porque durante el tiempo los protobúlgaros originales se mezclaron con la población local de lo que es la Bulgaria contemporánea.",
+    "en": "The First Bulgarian Empire became known simply as Bulgaria since its recognition by the Byzantine Empire in 681. Some historians use the terms Danube Bulgaria, First Bulgarian State, or First Bulgarian Tsardom."
+   },
+   "videoQuery": [
+    "First Bulgarian Empire Nomenclature",
+    "First Bulgarian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Establecimiento del estado búlgaro",
+    "en": "Military"
+   },
+   "year": 681,
+   "camera": {
+    "center": [
+     27.1167,
+     43.3667
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Hay dos fechas diferentes para el año de establecimiento de la actual Bulgaria, según dos interpretaciones diferentes de la historia. Según la primera teoría, una tribu protobúlgara liderada por el kan Asparukh de Bulgaria, se desplazó al oeste ocupando el sur de la actual Besarabia.",
+    "en": "The Byzantine Empire never relinquished its claim over all lands to the south of the Danube and made several attempts to enforce that claim. Throughout the existence of the First Empire Bulgaria could expect Byzantine onslaughts aimed at its destruction."
+   },
+   "videoQuery": [
+    "First Bulgarian Empire Military",
+    "First Bulgarian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Bulgaria bajo Boris I",
+    "en": "Government"
+   },
+   "year": 864,
+   "card": {
+    "es": "864",
+    "en": "864"
+   },
+   "camera": {
+    "center": [
+     27.1167,
+     43.3667
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El reinado de Boris I empezó con numerosos contratiempos. Durante diez años el estado luchó contra los imperios bizantino y carolingio, la Gran Moravia, los croatas y los serbios.",
+    "en": "In the pagan period the title of the ruler was Khan. After 864 Boris I adopted the Slavic Knyaz, and since 913 the Bulgarian monarchs were recognised as Tsars. The authority of the Khan was limited by the leading noble families and the People's Council."
+   },
+   "videoQuery": [
+    "First Bulgarian Empire Government",
+    "First Bulgarian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Edad de Oro",
+    "en": "Military"
+   },
+   "year": 864,
+   "camera": {
+    "center": [
+     27.1167,
+     43.3667
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Entre finales del siglo IX y comienzos del siglo X, Bulgaria se extendió por el Epiro y Tesalónica al sur, por Bosnia al oeste y consiguió controlar el territorio de la actual Rumanía y el norte de la Hungría oriental.",
+    "en": "After the formation of the Bulgarian state the ruling elite harboured deep distrust towards the Byzantines, against whose perfidy and sudden attacks they had to maintain constant vigilance in all directions."
+   },
+   "videoQuery": [
+    "First Bulgarian Empire Military",
+    "First Bulgarian Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Decadencia",
+    "en": "Economy and urbanism"
+   },
+   "year": 927,
+   "card": {
+    "es": "927",
+    "en": "927"
+   },
+   "camera": {
+    "center": [
+     27.1167,
+     43.3667
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la muerte de Simeón el poderío búlgaro comenzó a declinar. En un tratado de paz datado en 927, los bizantinos reconocían oficialmente el título imperial de Pedro I, sucesor e hijo de Simeón, y el Patriarcado de Bulgaria.",
+    "en": "The most widespread cereals were wh"
+   },
+   "videoQuery": [
+    "First Bulgarian Empire Economy and urbanism",
+    "First Bulgarian Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Primer Imperio búlgaro fue un Estado de Europa Oriental existente entre 681 d. C. y 1018, gobernado por una aristocracia de boyardos que reinaron a ambos lados del Bajo Danubio, sobre poblaciones eslavas, valacas, griegas, albanesas y otras ya cristianas.",
+   "Durante el último período del Imperio romano, la zona de la Bulgaria contemporánea fue organizada en varias provincias: Escitia Menor, Moesia, Tracia, Macedonia, Dacia, Dardania, Ródope y Hemimont.",
+   "El reinado de Boris I empezó con numerosos contratiempos.",
+   "Tras la muerte de Simeón el poderío búlgaro comenzó a declinar."
+  ],
+  "en": [
+   "The First Bulgarian Empire was a medieval state that existed in Southeastern and southeastern Central Europe between the 7th and 11th centuries AD. It was founded in 680–681 after a group of Bulgars, led by Asparuh, moved south to the northeastern Balkans, and secured Byzantine recognition and their right to settle south of the Danube…",
+   "Agriculture was the most important sector of the economy, the development of which was facilitated by the fertile soils of Moesia, Thrace, and partly, Macedonia.",
+   "In the pagan period the title of the ruler was Khan.",
+   "The most widespread cereals were wh"
+  ]
+ }
+}

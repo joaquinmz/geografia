@@ -1,0 +1,265 @@
+{
+ "id": "a-umayyad-state-of-cordoba",
+ "title": {
+  "es": "Emirato de Córdoba",
+  "en": "Umayyad state of Córdoba"
+ },
+ "era": {
+  "year": [
+   711,
+   929
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Umayyad state of Córdoba",
+  "es:Emirato de Córdoba"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Emirato de Córdoba",
+    "en": "Umayyad state of Córdoba"
+   },
+   "year": 929,
+   "card": {
+    "es": "929",
+    "en": "929"
+   },
+   "camera": {
+    "center": [
+     -4.78,
+     37.88
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Umayyad state of Córdoba",
+     "label": {
+      "es": "Emirato de Córdoba",
+      "en": "Umayyad state of Córdoba"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Emirato de Córdoba, y desde 929, Califato de Córdoba, fue un Estado islámico árabe gobernado por la dinastía omeya entre 756 y 1031.",
+    "en": "The Emirate of Córdoba, and from 929, the Caliphate of Córdoba, was an Arab Islamic state ruled by the Umayyad dynasty from 756 to 1031. Its territory comprised most of the Iberian Peninsula, the Balearic Islands, and parts of North Africa, with its capital in Córdoba."
+   },
+   "photo": "Caliphate_of_Córdoba_under_Almanzor_-_1000_CE.png",
+   "videoQuery": [
+    "Umayyad state of Córdoba"
+   ]
+  },
+  {
+   "title": {
+    "es": "Emirato de Córdoba",
+    "en": "Umayyad state of Córdoba"
+   },
+   "year": 929,
+   "card": {
+    "es": "929",
+    "en": "929"
+   },
+   "camera": {
+    "center": [
+     -4.78,
+     37.88
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Su territorio comprendía la mayor parte de la península ibérica, las Islas Baleares y partes del norte de África, con capital en Córdoba. Desde el año 756 estuvo gobernado como emirato hasta que Abderramán III adoptó el título de califa en el año 929.",
+    "en": "From 756 it was ruled as an independent emirate until Abd al-Rahman III proclaimed himself as caliph in 929. The state was founded by Abd al-Rahman I, an Umayyad prince who fled the defeat and persecution of the Umayyad clan in Syria following the Abbasid revolution."
+   },
+   "videoQuery": [
+    "Umayyad state of Córdoba",
+    "Umayyad state of Córdoba"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Desde el año 756 estuvo gobernado como emirato hasta que Abderramán III adoptó el título de califa en el año ____.»",
+     "en": "Which year is missing? “From 756 it was ruled as an independent emirate until Abd al-Rahman III proclaimed himself as caliph in ____.”"
+    },
+    "options": [
+     {
+      "es": "975",
+      "en": "975"
+     },
+     {
+      "es": "929",
+      "en": "929"
+     },
+     {
+      "es": "947",
+      "en": "947"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "Desde el año 756 estuvo gobernado como emirato hasta que Abderramán III adoptó el título de califa en el año 929.",
+     "en": "From 756 it was ruled as an independent emirate until Abd al-Rahman III proclaimed himself as caliph in 929."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "La conquista musulmana y Valiato de al-Ándalus",
+    "en": "Political history"
+   },
+   "year": 711,
+   "card": {
+    "es": "711",
+    "en": "711"
+   },
+   "camera": {
+    "center": [
+     -4.78,
+     37.88
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la rápida conquista musulmana de la península ibérica en el período 711–718, esta se constituyó como provincia dependiente del Califato Omeya. Sus gobernantes fijaron su capital en Córdoba y recibieron del califa de Damasco el título de valí o emir.",
+    "en": "The Visigothic Kingdom had ruled Iberia for over two centuries when it was conquered by the Umayyad Caliphate. The Umayyads had previously conducted small raids on the southern tip of Iberia against the Visigoths, but full-scale conquest did not begin until April 711."
+   },
+   "videoQuery": [
+    "Umayyad state of Córdoba Political history",
+    "Umayyad state of Córdoba"
+   ]
+  },
+  {
+   "title": {
+    "es": "La conquista musulmana y Valiato de al-Ándalus",
+    "en": "Economy"
+   },
+   "year": 711,
+   "camera": {
+    "center": [
+     -4.78,
+     37.88
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En aquel momento la población musulmana peninsular estaba formada por los árabes instalados en las ciudades, los bereberes radicados en las zonas rurales y los sirios, que habían formado las primeras fuerzas invasoras.",
+    "en": "The economy of al-Andalus had been monetized by the end of the 8th century, but it was not until the 10th century that both gold and silver coins were minted, thanks in large part to the flow of gold from trans-Saharan trade."
+   },
+   "videoQuery": [
+    "Umayyad state of Córdoba Economy",
+    "Umayyad state of Córdoba"
+   ]
+  },
+  {
+   "title": {
+    "es": "Emires",
+    "en": "Economy"
+   },
+   "year": 750,
+   "card": {
+    "es": "750",
+    "en": "750"
+   },
+   "camera": {
+    "center": [
+     -4.78,
+     37.88
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 750, los abasíes derrocaron a los omeyas del Califato de Damasco y ordenan el asesinato de toda la familia omeya.",
+    "en": "A new mint was established at Madinat al-Zahra circa 947 CE, though it was moved back to Córdoba circa 975–976 CE. The state also benefited greatly from trade with the rest of the Islamic world to the east."
+   },
+   "videoQuery": [
+    "Umayyad state of Córdoba Economy",
+    "Umayyad state of Córdoba"
+   ]
+  },
+  {
+   "title": {
+    "es": "Emires",
+    "en": "List of rulers"
+   },
+   "year": 756,
+   "card": {
+    "es": "756",
+    "en": "756"
+   },
+   "camera": {
+    "center": [
+     -4.78,
+     37.88
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Seis años más tarde, en 756, Abderramán I –que había escapado del sangriento destino final de los omeyas logrando huir de Damasco– desembarcó en al-Ándalus y se proclamó emir tras conquistar Córdoba y en 773, se independiza de la nueva capital abasí ubicada en Bagdad.",
+    "en": "Abd al-Rahman I, son of Mu'awiya ibn Hisham, 756–788 Hisham I, son of Abd al-Rahman I, 788–796 Al-Hakam I, son of Hisham I, 796–822"
+   },
+   "videoQuery": [
+    "Umayyad state of Córdoba List of rulers",
+    "Umayyad state of Córdoba"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Seis años más tarde, en ____, Abderramán I –que había escapado del sangriento destino final de los omeyas logrando huir de Damasco– desembarcó en al-Ándalus y se proclamó emir tras conquistar Córdoba y en 773, se independiza de la nueva capital abasí ubicada en Bagdad.»",
+     "en": "Which year is missing? “Abd al-Rahman I, son of Mu'awiya ibn Hisham, ____–788 Hisham I, son of Abd al-Rahman I, 788–796 Al-Hakam I, son of Hisham I, 796–822”"
+    },
+    "options": [
+     {
+      "es": "756",
+      "en": "756"
+     },
+     {
+      "es": "750",
+      "en": "750"
+     },
+     {
+      "es": "773",
+      "en": "773"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Seis años más tarde, en 756, Abderramán I –que había escapado del sangriento destino final de los omeyas logrando huir de Damasco– desembarcó en al-Ándalus y se proclamó emir tras conquistar Córdoba y en 773, se independiza de la nueva capital abasí ubicada en Bagdad.",
+     "en": "Abd al-Rahman I, son of Mu'awiya ibn Hisham, 756–788 Hisham I, son of Abd al-Rahman I, 788–796 Al-Hakam I, son of Hisham I, 796–822"
+    }
+   }
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Emirato de Córdoba, y desde 929, Califato de Córdoba, fue un Estado islámico árabe gobernado por la dinastía omeya entre 756 y 1031.",
+   "Tras la rápida conquista musulmana de la península ibérica en el período 711–718, esta se constituyó como provincia dependiente del Califato Omeya.",
+   "En 750, los abasíes derrocaron a los omeyas del Califato de Damasco y ordenan el asesinato de toda la familia omeya.",
+   "Seis años más tarde, en 756, Abderramán I –que había escapado del sangriento destino final de los omeyas logrando huir de Damasco– desembarcó en al-Ándalus y se proclamó emir tras conquistar Córdoba y en 773, se independiza de la nueva capital abasí ubicada en Bagdad."
+  ],
+  "en": [
+   "The Emirate of Córdoba, and from 929, the Caliphate of Córdoba, was an Arab Islamic state ruled by the Umayyad dynasty from 756 to 1031.",
+   "The Visigothic Kingdom had ruled Iberia for over two centuries when it was conquered by the Umayyad Caliphate.",
+   "A new mint was established at Madinat al-Zahra circa 947 CE, though it was moved back to Córdoba circa 975–976 CE. The state also benefited greatly from trade with the rest of the Islamic world to the east.",
+   "Abd al-Rahman I, son of Mu'awiya ibn Hisham, 756–788 Hisham I, son of Abd al-Rahman I, 788–796 Al-Hakam I, son of Hisham I, 796–822"
+  ]
+ }
+}

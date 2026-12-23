@@ -1,0 +1,265 @@
+{
+ "id": "a-kingdom-of-bohemia",
+ "title": {
+  "es": "Reino de Bohemia",
+  "en": "Kingdom of Bohemia"
+ },
+ "era": {
+  "year": [
+   955,
+   1918
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Kingdom of Bohemia",
+  "es:Reino de Bohemia"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Reino de Bohemia",
+    "en": "Kingdom of Bohemia"
+   },
+   "year": 1198,
+   "camera": {
+    "center": [
+     14.4214,
+     50.0875
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Kingdom of Bohemia",
+     "label": {
+      "es": "Reino de Bohemia",
+      "en": "Kingdom of Bohemia"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Reino de Bohemia, a veces más tarde en la literatura inglesa referido como el Reino Checo, fue una monarquía de la época medieval y de la temprana Edad Moderna en Europa central, la predecesora de la moderna República Checa.",
+    "en": "The Kingdom of Bohemia, sometimes referenced in English literature as the Czech Kingdom, was a medieval and early modern monarchy in Central Europe. It was the predecessor state of the modern Czech Republic."
+   },
+   "photo": "Locator_Bohemia_within_the_Holy_Roman_Empire_(1618).svg",
+   "videoQuery": [
+    "Kingdom of Bohemia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reino de Bohemia",
+    "en": "History"
+   },
+   "year": 1356,
+   "card": {
+    "es": "1356",
+    "en": "1356"
+   },
+   "camera": {
+    "center": [
+     14.4214,
+     50.0875
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Fue un estado imperial en el Sacro Imperio Romano Germánico, y el rey de Bohemia fue un príncipe elector del imperio desde 1356. Los reyes de Bohemia, además de la propia región de Bohemia, también gobernaron otras tierras pertenecientes a la Corona de Bohemia, que en varias ocasiones incluyó a Moravia, Silesia, Lusacia y partes de Sajonia, Brandeburgo y Baviera.",
+    "en": "It was officially recognized in 1212 by the Golden Bull of Sicily issued by Emperor Frederick II, elevating the Duchy of Bohemia to Kingdom status and proclaiming its independence. This was to be reinforced over a century later by the future king of Bohemia and emperor Charles IV, with his golden bull of 1356."
+   },
+   "videoQuery": [
+    "Kingdom of Bohemia History",
+    "Kingdom of Bohemia"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Fue un estado imperial en el Sacro Imperio Romano Germánico, y el rey de Bohemia fue un príncipe elector del imperio desde ____.»",
+     "en": "Which year is missing? “This was to be reinforced over a century later by the future king of Bohemia and emperor Charles IV, with his golden bull of ____.”"
+    },
+    "options": [
+     {
+      "es": "1356",
+      "en": "1356"
+     },
+     {
+      "es": "1348",
+      "en": "1348"
+     },
+     {
+      "es": "1367",
+      "en": "1367"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Fue un estado imperial en el Sacro Imperio Romano Germánico, y el rey de Bohemia fue un príncipe elector del imperio desde 1356.",
+     "en": "This was to be reinforced over a century later by the future king of Bohemia and emperor Charles IV, with his golden bull of 1356."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1198,
+   "card": {
+    "es": "1198",
+    "en": "1198"
+   },
+   "camera": {
+    "center": [
+     14.4214,
+     50.0875
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Aunque algunos antiguos gobernantes del ducado de Bohemia ya habían disfrutado de un título real no hereditario durante los siglos XI y XII —Bratislao II y Ladislao II—, el reino fue establecido formalmente en 1198 por un miembro dinastía de los Premislidas, Otakar I, a quien Felipe de Suabia reconoció su estatus, a cambio de…",
+    "en": "Although some former rulers of Bohemia had enjoyed a non-hereditary royal title during the 11th and 12th centuries, the kingdom was formally established in 1198 by Přemysl Ottokar I, who had his status acknowledged by Philip of Swabia, elected King of the Romans, in return for his support against the rival Emperor Otto IV. In…"
+   },
+   "videoQuery": [
+    "Kingdom of Bohemia History",
+    "Kingdom of Bohemia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Lands of the Bohemian Crown"
+   },
+   "year": 1212,
+   "card": {
+    "es": "1212",
+    "en": "1212"
+   },
+   "camera": {
+    "center": [
+     14.4214,
+     50.0875
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Fue reconocido oficialmente en 1212 por la Bulla Áurea de Sicilia emitida por el nuevo emperador Federico II, elevando el ducado de Bohemia a la categoría de reino y proclamando su independencia, que también fue reforzada más tarde por el futuro rey de Bohemia y también emperador Carlos IV con su Bula de Oro de 1356.",
+    "en": "Bohemia proper with the County of Kladsko was the main area of the Kingdom of Bohemia. The Egerland was ultimately obtained by King Wenceslaus II between 1291 and 1305; given in pawn to Bohemia by King Louis IV of Germany in 1322 and subsequently joined in personal union with Bohemia proper."
+   },
+   "videoQuery": [
+    "Kingdom of Bohemia Lands of the Bohemian Crown",
+    "Kingdom of Bohemia"
+   ]
+  },
+  {
+   "title": {
+    "es": "Tierras de la corona",
+    "en": "Lands of the Bohemian Crown"
+   },
+   "year": 1348,
+   "card": {
+    "es": "1348",
+    "en": "1348"
+   },
+   "camera": {
+    "center": [
+     14.4214,
+     50.0875
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Bohemia y el Condado de Kladsko fueron las regiones principales del Reino de Bohemia y en 1348 Carlos IV creó las Tierras de la Corona de Bohemia, junto con las provincias incorporadas:",
+    "en": "In 1348 Charles IV created the Crown of Bohemia, together with the incorporated provinces: the Margraviate of Moravia, acquired by Přemyslid and Slavník Bohemian rulers after the 955 Battle of Lechfeld, lost in 999 to Poland and reconquered by Duke Bretislaus I in 1019/1029;"
+   },
+   "videoQuery": [
+    "Kingdom of Bohemia Lands of the Bohemian Crown",
+    "Kingdom of Bohemia"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Bohemia y el Condado de Kladsko fueron las regiones principales del Reino de Bohemia y en ____ Carlos IV creó las Tierras de la Corona de Bohemia, junto con las provincias incorporadas:»",
+     "en": "Which year is missing? “In ____ Charles IV created the Crown of Bohemia, together with the incorporated provinces: the Margraviate of Moravia, acquired by Přemyslid and Slavník Bohemian rulers after the 955 Battle of Lechfeld, lost in 999 to Poland and reconquered by Duke Bretislaus I in 1019/1029;”"
+    },
+    "options": [
+     {
+      "es": "1356",
+      "en": "1356"
+     },
+     {
+      "es": "1367",
+      "en": "1367"
+     },
+     {
+      "es": "1348",
+      "en": "1348"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Bohemia y el Condado de Kladsko fueron las regiones principales del Reino de Bohemia y en 1348 Carlos IV creó las Tierras de la Corona de Bohemia, junto con las provincias incorporadas:",
+     "en": "In 1348 Charles IV created the Crown of Bohemia, together with the incorporated provinces: the Margraviate of Moravia, acquired by Přemyslid and Slavník Bohemian rulers after the 955 Battle of Lechfeld, lost in 999 to Poland and reconquered by Duke Bretislaus I in 1019/1029;"
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Tierras de la corona",
+    "en": "Administrative division"
+   },
+   "year": 955,
+   "card": {
+    "es": "955",
+    "en": "955"
+   },
+   "camera": {
+    "center": [
+     14.4214,
+     50.0875
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La marca de Moravia, adquirida por los gobernantes premislidas Slavník de Bohemia después de la Batalla de Lechfeld en 955, perdida en el año 999 en favor del Reino de Polonia y reconquistada por el duque Bretislao I en 1019/1029;",
+    "en": "Prior to 1833, Bohemia was divided into seven to sixteen district units, known in Czech as Kraje and in German as Kreise. These included the following in different time periods:"
+   },
+   "videoQuery": [
+    "Kingdom of Bohemia Administrative division",
+    "Kingdom of Bohemia"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Reino de Bohemia, a veces más tarde en la literatura inglesa referido como el Reino Checo, fue una monarquía de la época medieval y de la temprana Edad Moderna en Europa central, la predecesora de la moderna República Checa.",
+   "Aunque algunos antiguos gobernantes del ducado de Bohemia ya habían disfrutado de un título real no hereditario durante los siglos XI y XII —Bratislao II y Ladislao II—, el reino fue establecido formalmente en 1198 por un miembro dinastía de los Premislidas, Otakar I, a quien Felipe de Suabia reconoció su estatus, a cambio de…",
+   "Bohemia y el Condado de Kladsko fueron las regiones principales del Reino de Bohemia y en 1348 Carlos IV creó las Tierras de la Corona de Bohemia, junto con las provincias incorporadas:",
+   "La marca de Moravia, adquirida por los gobernantes premislidas Slavník de Bohemia después de la Batalla de Lechfeld en 955, perdida en el año 999 en favor del Reino de Polonia y reconquistada por el duque Bretislao I en 1019/1029;"
+  ],
+  "en": [
+   "The Kingdom of Bohemia, sometimes referenced in English literature as the Czech Kingdom, was a medieval and early modern monarchy in Central Europe.",
+   "Although some former rulers of Bohemia had enjoyed a non-hereditary royal title during the 11th and 12th centuries, the kingdom was formally established in 1198 by Přemysl Ottokar I, who had his status acknowledged by Philip of Swabia, elected King of the Romans, in return for his support against the rival Emperor Otto IV. In…",
+   "In 1348 Charles IV created the Crown of Bohemia, together with the incorporated provinces: the Margraviate of Moravia, acquired by Přemyslid and Slavník Bohemian rulers after the 955 Battle of Lechfeld, lost in 999 to Poland and reconquered by Duke Bretislaus I in 1019/1029;",
+   "Prior to 1833, Bohemia was divided into seven to sixteen district units, known in Czech as Kraje and in German as Kreise."
+  ]
+ }
+}

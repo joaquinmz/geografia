@@ -1,0 +1,260 @@
+{
+ "id": "a-fall-of-constantinople",
+ "title": {
+  "es": "Caída de Constantinopla",
+  "en": "Fall of Constantinople"
+ },
+ "era": {
+  "year": [
+   1190,
+   1453
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Fall of Constantinople",
+  "es:Caída de Constantinopla"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Caída de Constantinopla",
+    "en": "Fall of Constantinople"
+   },
+   "year": 1453,
+   "card": {
+    "es": "1453",
+    "en": "1453"
+   },
+   "camera": {
+    "center": [
+     28.935,
+     41.03
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "792"
+   ],
+   "markers": [
+    {
+     "place": "en:Fall of Constantinople",
+     "label": {
+      "es": "Caída de Constantinopla",
+      "en": "Fall of Constantinople"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La caída de Constantinopla, también conocida como la conquista de Constantinopla, fue la captura de la ciudad de Constantinopla, la capital del Imperio bizantino, por parte del Imperio otomano. La ciudad fue capturada el 29 de mayo de 1453 como parte de la culminación de un asedio de 53 días que había comenzado el 6 de abril.",
+    "en": "Constantinople, the capital city of the Byzantine Empire, was captured by the Ottoman Empire on 29 May 1453 as part of the culmination of a 53-day siege which had begun on 6 April."
+   },
+   "photo": "Le_siège_de_Constantinople_(1453)_by_Jean_Le_Tavernier_after_1455.jpg",
+   "videoQuery": [
+    "Fall of Constantinople"
+   ]
+  },
+  {
+   "title": {
+    "es": "Caída de Constantinopla",
+    "en": "Fall of Constantinople"
+   },
+   "year": 1453,
+   "camera": {
+    "center": [
+     28.935,
+     41.03
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El ejército del Imperio otomano, que superaba significativamente en número a los defensores de Constantinopla, estaba comandado por el sultán Mehmed II, mientras que el ejército bizantino estaba liderado por el emperador Constantino XI Paleólogo.",
+    "en": "The attacking Ottoman Army, which significantly outnumbered Constantinople's defenders, was commanded by Sultan Mehmed II, while the Byzantine army was led by Emperor Constantine XI Palaiologos. After conquering the city, Mehmed II made Constantinople the new Ottoman capital, replacing Adrianople."
+   },
+   "videoQuery": [
+    "Fall of Constantinople",
+    "Fall of Constantinople"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Preparations"
+   },
+   "year": 1190,
+   "card": {
+    "es": "1190",
+    "en": "1190"
+   },
+   "camera": {
+    "center": [
+     28.935,
+     41.03
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Puede decirse que la decadencia del Imperio bizantino comenzó en 1190 durante los preparativos de la Tercera Cruzada en los reinos de Occidente. Creyendo que no había posibilidades de que los cruzados instalados en Tierra Santa vencieran a su principal enemigo el sultán de Egipto y Siria, Saladino, los bizantinos decidieron mantenerse neutrales.",
+    "en": "When Mehmed II succeeded his father in 1451, he was 19 years old. Many European courts assumed that the young Ottoman ruler would not seriously challenge Christian hegemony in the Balkans and the Aegean."
+   },
+   "videoQuery": [
+    "Fall of Constantinople Preparations",
+    "Fall of Constantinople"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1204,
+   "card": {
+    "es": "1204",
+    "en": "1204"
+   },
+   "camera": {
+    "center": [
+     28.935,
+     41.03
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Con esta reticencia bizantina como excusa, y con la codicia por los tesoros de Constantinopla como motor, los cruzados tomaron por asalto la ciudad en 1204, ya en la Cuarta Cruzada, lo cual dio origen al efímero Estado cruzado conocido como Imperio latino, que duró hasta 1261.",
+    "en": "Constantinople had been an imperial capital since its consecration in 330 under Roman emperor Constantine the Great. In the following eleven centuries, the city had been besieged many times but was captured only once: the Sack of Constantinople during the Fourth Crusade in 1204."
+   },
+   "videoQuery": [
+    "Fall of Constantinople Background",
+    "Fall of Constantinople"
+   ]
+  },
+  {
+   "title": {
+    "es": "El asedio de Constantinopla",
+    "en": "Atrocities"
+   },
+   "year": 1204,
+   "camera": {
+    "center": [
+     28.935,
+     41.03
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El cisma entre las iglesias cristianas católica y ortodoxa había mantenido a Constantinopla distante de las naciones occidentales e, incluso durante los asedios de los turcos musulmanes, no había conseguido más que indiferencia de Roma y sus aliados.",
+    "en": "According to the Encyclopædia Britannica, Mehmed II \"permitted an initial period of looting that saw the destruction of many Orthodox churches\", but tried to prevent a complete sack of the city."
+   },
+   "videoQuery": [
+    "Fall of Constantinople Atrocities",
+    "Fall of Constantinople"
+   ]
+  },
+  {
+   "title": {
+    "es": "El asedio de Constantinopla",
+    "en": "Aftermath"
+   },
+   "year": 1204,
+   "camera": {
+    "center": [
+     28.935,
+     41.03
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En un último intento de aproximación, teniendo en vista la constante amenaza turca, el emperador Juan VIII promovió un concilio en Ferrara, donde se resolvieron rápidamente las diferencias entre las dos confesiones.",
+    "en": "Mehmed II promised his soldiers three days of plunder, in accordance with Islamic law and the custom of the time. However subsequent sources state that he rode into the city on the first day and called an immediate halt to the looting."
+   },
+   "videoQuery": [
+    "Fall of Constantinople Aftermath",
+    "Fall of Constantinople"
+   ]
+  },
+  {
+   "title": {
+    "es": "Implicaciones",
+    "en": "Legacy"
+   },
+   "year": 1204,
+   "camera": {
+    "center": [
+     28.935,
+     41.03
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La caída de Constantinopla causó una gran conmoción en Occidente y se creía que sería el principio del fin del cristianismo. Tuvo una gran implicación simbólica, pues fue vista como la superioridad de una religión frente a otra.",
+    "en": "There are many legends in Greece surrounding the Fall of Constantinople. It was said that the partial lunar eclipse that occurred on 22 May 1453 represented a fulfilment of a prophecy of the city's demise."
+   },
+   "videoQuery": [
+    "Fall of Constantinople Legacy",
+    "Fall of Constantinople"
+   ]
+  },
+  {
+   "title": {
+    "es": "En las artes y la cultura popular",
+    "en": "Primary sources"
+   },
+   "year": 1204,
+   "camera": {
+    "center": [
+     28.935,
+     41.03
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El escritor austríaco Stefan Zweig trató, entre otros acontecimientos históricos, la conquista de Constantinopla por los turcos en Momentos estelares de la humanidad, bajo el título «La conquista de Bizancio».",
+    "en": "For the fall of Constantinople, Marios Philippides and Walter Hanak list 15 eyewitness accounts and 20 contemporary non-eyewitness accounts. Mehmed Şems el-Mille ve'd Din, Sufi holy man who gives an account in a letter"
+   },
+   "videoQuery": [
+    "Fall of Constantinople Primary sources",
+    "Fall of Constantinople"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La caída de Constantinopla, también conocida como la conquista de Constantinopla, fue la captura de la ciudad de Constantinopla, la capital del Imperio bizantino, por parte del Imperio otomano.",
+   "Puede decirse que la decadencia del Imperio bizantino comenzó en 1190 durante los preparativos de la Tercera Cruzada en los reinos de Occidente.",
+   "En un último intento de aproximación, teniendo en vista la constante amenaza turca, el emperador Juan VIII promovió un concilio en Ferrara, donde se resolvieron rápidamente las diferencias entre las dos confesiones.",
+   "El escritor austríaco Stefan Zweig trató, entre otros acontecimientos históricos, la conquista de Constantinopla por los turcos en Momentos estelares de la humanidad, bajo el título «La conquista de Bizancio»."
+  ],
+  "en": [
+   "Constantinople, the capital city of the Byzantine Empire, was captured by the Ottoman Empire on 29 May 1453 as part of the culmination of a 53-day siege which had begun on 6 April.",
+   "When Mehmed II succeeded his father in 1451, he was 19 years old.",
+   "Mehmed II promised his soldiers three days of plunder, in accordance with Islamic law and the custom of the time.",
+   "For the fall of Constantinople, Marios Philippides and Walter Hanak list 15 eyewitness accounts and 20 contemporary non-eyewitness accounts."
+  ]
+ }
+}

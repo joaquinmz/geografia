@@ -1,0 +1,261 @@
+{
+ "id": "a-holy-roman-empire",
+ "title": {
+  "es": "Sacro Imperio Romano Germánico",
+  "en": "Holy Roman Empire"
+ },
+ "era": {
+  "year": [
+   800,
+   1871
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Holy Roman Empire",
+  "es:Sacro Imperio Romano Germánico"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Sacro Imperio Romano Germánico",
+    "en": "Holy Roman Empire"
+   },
+   "year": 1871,
+   "card": {
+    "es": "1871",
+    "en": "1871"
+   },
+   "camera": {
+    "center": [
+     10,
+     50
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Sacro Imperio Romano Germánico",
+     "label": {
+      "es": "Sacro Imperio Romano Germánico",
+      "en": "Holy Roman Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Sacro Imperio Romano Germánico, a veces llamado Imperio antiguo para distinguirlo del Imperio alemán de 1871-1918, fue una agrupación política situada en la Europa Occidental y Central, cuyo ámbito de poder recayó en el emperador romano germánico desde la Edad Media hasta inicios de la Edad Contemporánea.",
+    "en": "The Holy Roman Empire, also known as the Holy Roman Empire of the German Nation after 1512, was a polity comprising and controlling much of Central Europe and Western Europe, headed by the Holy Roman Emperor and characterized by a decentralized political structure."
+   },
+   "photo": "Banner_of_the_Holy_Roman_Emperor_with_haloes_(1430-1806).svg",
+   "videoQuery": [
+    "Holy Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sacro Imperio Romano Germánico",
+    "en": "Name and general perception"
+   },
+   "year": 800,
+   "card": {
+    "es": "800",
+    "en": "800"
+   },
+   "camera": {
+    "center": [
+     10,
+     50
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Como abreviatura del nombre cuádruple se ha hecho uso en fuentes de lengua española de las siglas SIRG. Su nombre deriva de la pretensión de los gobernantes alemanes de continuar la tradición del Imperio carolingio, el cual había revivido el título de emperador romano en Occidente como una forma de conservar el prestigio del antiguo Imperio romano de Occidente.",
+    "en": "Initially, following Charlemagne's coronation in 800, the realm was simply referred to as the \"Roman Empire\". The term sacrum in connection with the medieval Roman Empire was used beginning in 1157 under Frederick Barbarossa, reflecting his ambition to dominate Italy and the Papacy."
+   },
+   "videoQuery": [
+    "Holy Roman Empire Name and general perception",
+    "Holy Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Naturaleza del Imperio",
+    "en": "Name and general perception"
+   },
+   "year": 1254,
+   "card": {
+    "es": "1254",
+    "en": "1254"
+   },
+   "camera": {
+    "center": [
+     10,
+     50
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Sacro Imperio Romano Germánico se originó en la Francia Oriental. Debido a su naturaleza prenacional y supranacional, el mismo nunca se convirtió en un Estado nación moderno, como en el caso de Francia Occidental, por lo que nunca se desarrolló un sentimiento nacionalista integral.",
+    "en": "The form \"Holy Roman Empire\" is attested from 1254 onward. Before this, it was referred to variously as universum regnum, imperium christianum, or Imperium Romanum, but the Emperor's legitimacy always rested on the concept of translatio imperii, that he held supreme power inherited from the ancient emperors of Rome."
+   },
+   "videoQuery": [
+    "Holy Roman Empire Name and general perception",
+    "Holy Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Naturaleza del Imperio",
+    "en": "History"
+   },
+   "year": 1254,
+   "camera": {
+    "center": [
+     10,
+     50
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio mantuvo una organización monárquica y corporativa, dirigida por un emperador, más los gobernantes de los Estados imperiales, con muy pocas instituciones comunes.",
+    "en": "As Roman power in Gaul declined during the 5th century, local Germanic tribes assumed control. In the late 5th and early 6th centuries, the Merovingians, under Clovis I and his successors, consolidated Frankish tribes and extended hegemony over others to gain control of northern Gaul and the middle Rhine river valley region."
+   },
+   "videoQuery": [
+    "Holy Roman Empire History",
+    "Holy Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Estructura e instituciones",
+    "en": "Demographics"
+   },
+   "year": 1254,
+   "camera": {
+    "center": [
+     10,
+     50
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde la Alta Edad Media, el Sacro Imperio se caracterizó por una peculiar coexistencia entre emperador y poderes locales. A diferencia de los gobernantes de la Francia Occidentalis, que más tarde se convertiría en Francia, el emperador nunca obtuvo el control directo sobre los Estados que oficialmente regentaba.",
+    "en": "Overall population figures for the Holy Roman Empire are extremely vague and vary widely. The empire of Charlemagne may have had as many as 20 million people. Given the political fragmentation of the later Empire, there were no central agencies that could compile such figures."
+   },
+   "videoQuery": [
+    "Holy Roman Empire Demographics",
+    "Holy Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cronología",
+    "en": "Demographics"
+   },
+   "year": 962,
+   "card": {
+    "es": "962",
+    "en": "962"
+   },
+   "camera": {
+    "center": [
+     10,
+     50
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Aunque existe una cierta polémica en el plano de las interpretaciones, el año 962 se suele aceptar como el de la fundación del Sacro Imperio. En ese año, Otón I el Grande era coronado emperador, recuperando de manera efectiva una institución desaparecida desde el siglo V en la Europa Occidental.",
+    "en": "Nevertheless, it is believed the demographic disaster of the Thirty Years' War meant that the population of the Empire in the early 17th century was similar to what it was in the early 18th century; by one estimate, the Empire did not exceed 1618 levels of population until 1750."
+   },
+   "videoQuery": [
+    "Holy Roman Empire Demographics",
+    "Holy Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Análisis",
+    "en": "Institutions"
+   },
+   "year": 962,
+   "camera": {
+    "center": [
+     10,
+     50
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El relato de la historia moderna de Alemania está generalmente determinado por tres factores clave: el Reich, la Reforma y, en su etapa final, la bicefalia entre Austria y Prusia.",
+    "en": "There were also some areas ruled directly by the Emperor."
+   },
+   "videoQuery": [
+    "Holy Roman Empire Institutions",
+    "Holy Roman Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Estados del Sacro Imperio",
+    "en": "Imperial families and dynasties"
+   },
+   "year": 962,
+   "camera": {
+    "center": [
+     10,
+     50
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La lista de estados es larga y extensa como para mostrarla en este artículo. Por ello se ha creado una lista de estados que recopila casi todos los estados con o sin inmediatez imperial.",
+    "en": "Some constituencies of the Holy Roman Empire had additional royal or imperial territories that were, sometimes from the outset, outside the jurisdiction of the Holy Roman Empire. Henry VI, inheriting both German aspirations for imperial sovereignty and the Norman Sicilian kings' dream of hegemony in the Mediterranean, had ambitious design for a world empire."
+   },
+   "videoQuery": [
+    "Holy Roman Empire Imperial families and dynasties",
+    "Holy Roman Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Sacro Imperio Romano Germánico, a veces llamado Imperio antiguo para distinguirlo del Imperio alemán de 1871-1918, fue una agrupación política situada en la Europa Occidental y Central, cuyo ámbito de poder recayó en el emperador romano germánico desde la Edad Media hasta inicios de la Edad Contemporánea.",
+   "El Sacro Imperio Romano Germánico se originó en la Francia Oriental.",
+   "Aunque existe una cierta polémica en el plano de las interpretaciones, el año 962 se suele aceptar como el de la fundación del Sacro Imperio.",
+   "La lista de estados es larga y extensa como para mostrarla en este artículo."
+  ],
+  "en": [
+   "The Holy Roman Empire, also known as the Holy Roman Empire of the German Nation after 1512, was a polity comprising and controlling much of Central Europe and Western Europe, headed by the Holy Roman Emperor and characterized by a decentralized political structure.",
+   "The form \"Holy Roman Empire\" is attested from 1254 onward.",
+   "Nevertheless, it is believed the demographic disaster of the Thirty Years' War meant that the population of the Empire in the early 17th century was similar to what it was in the early 18th century; by one estimate, the Empire did not exceed 1618 levels of population until 1750.",
+   "Some constituencies of the Holy Roman Empire had additional royal or imperial territories that were, sometimes from the outset, outside the jurisdiction of the Holy Roman Empire."
+  ]
+ }
+}

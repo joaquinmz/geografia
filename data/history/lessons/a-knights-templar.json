@@ -1,0 +1,251 @@
+{
+ "id": "a-knights-templar",
+ "title": {
+  "es": "Caballeros templarios",
+  "en": "Knights Templar"
+ },
+ "era": {
+  "year": [
+   1118,
+   2007
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Knights Templar",
+  "es:Caballeros templarios"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Caballeros templarios",
+    "en": "Knights Templar"
+   },
+   "year": 1120,
+   "camera": {
+    "center": [
+     12.49,
+     41.9
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Orden de los Pobres Compañeros de Cristo del Templo de Salomón, también llamada la Orden del Templo, cuyos miembros son conocidos como caballeros templarios, fue una de las órdenes monásticas militares católicas más poderosas de la Edad Media.",
+    "en": "The Poor Fellow-Soldiers of Christ and of the Temple of Solomon, mainly known as the Knights Templar, was a military order of the Catholic faith, and one of the most important military orders in Western Christianity."
+   },
+   "photo": "Bandeira_Templária.svg",
+   "videoQuery": [
+    "Knights Templar"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Knights Templar"
+   },
+   "year": 1118,
+   "card": {
+    "es": "1118",
+    "en": "1118"
+   },
+   "camera": {
+    "center": [
+     12.49,
+     41.9
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Controladas las invasiones musulmanas y vikingas, bien por vía militar, bien por asentamiento, en la Europa occidental comenzó una etapa expansiva. Aumentó la producción agraria, en paralelo al crecimiento de la población. Asimismo, el comercio experimentó un nuevo renacer, al igual que las ciudades.",
+    "en": "They were founded in 1118 to defend pilgrims on their way to Jerusalem, with their headquarters located there on the Temple Mount, and existed for nearly two centuries during the Middle Ages."
+   },
+   "videoQuery": [
+    "Knights Templar",
+    "Knights Templar"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Names"
+   },
+   "year": 1118,
+   "camera": {
+    "center": [
+     12.49,
+     41.9
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Apenas creado el reino de Jerusalén y elegido Balduino I como su segundo rey, tras la muerte de su hermano Godofredo de Bouillón, algunos de los caballeros que participaron en la Primera cruzada decidieron quedarse a defender los Santos Lugares y a los peregrinos cristianos que viajaban a ellos.",
+    "en": "The Poor Fellow-Soldiers of Christ and of the Temple of Solomon are also known as the Order of Solomon's Temple, and mainly the Knights Templar, or simply the Templars. The Temple Mount where they had their headquarters had a mystique because it was above what was believed to be the ruins of the Temple of Solomon."
+   },
+   "videoQuery": [
+    "Knights Templar Names",
+    "Knights Templar"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia por territorios",
+    "en": "History"
+   },
+   "year": 1130,
+   "card": {
+    "es": "1130",
+    "en": "1130"
+   },
+   "camera": {
+    "center": [
+     12.49,
+     41.9
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La orden comienza su implantación en la zona oriental de la península ibérica en la década de 1130. En 1131, el conde de Barcelona, Ramón Berenguer III, pide ingresar en la orden.",
+    "en": "After the Franks in the First Crusade captured Jerusalem from the Fatimid Caliphate in 1099, many Christians made pilgrimages to various sacred sites in the Holy Land. Although the city of Jerusalem was relatively secure under Christian control, the rest of Outremer was not."
+   },
+   "videoQuery": [
+    "Knights Templar History",
+    "Knights Templar"
+   ]
+  },
+  {
+   "title": {
+    "es": "El final de la Orden",
+    "en": "History"
+   },
+   "year": 1130,
+   "camera": {
+    "center": [
+     12.49,
+     41.9
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El último gran maestre, Jacques de Molay, se negó a aceptar el proyecto de fusión de las órdenes militares bajo un único rey soltero o viudo, a pesar de las presiones papales.",
+    "en": "Bandits and marauding highwaymen preyed upon these Christian pilgrims, who were routinely slaughtered, sometimes by the hundreds, as they attempted to make the journey from the coastline at Jaffa through to the interior of the Holy Land."
+   },
+   "videoQuery": [
+    "Knights Templar History",
+    "Knights Templar"
+   ]
+  },
+  {
+   "title": {
+    "es": "Creencias heréticas atribuidas a los templarios",
+    "en": "Organization"
+   },
+   "year": 1130,
+   "camera": {
+    "center": [
+     12.49,
+     41.9
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el proceso contra la Orden, se realizaron numerosas acusaciones, de las cuales la que incluye el culto a Baphomet es una de las que ha adquirido más popularidad, siendo recuperada por el ocultismo a partir del siglo XIX.",
+    "en": "Each country with a major Templar presence had a master of the Order for the Templars in that region. All of them were subject to the grand master, appointed for life, who oversaw both the order's military efforts in the East and their financial holdings in the West."
+   },
+   "videoQuery": [
+    "Knights Templar Organization",
+    "Knights Templar"
+   ]
+  },
+  {
+   "title": {
+    "es": "Processus contra Templarios",
+    "en": "Legacy"
+   },
+   "year": 2007,
+   "card": {
+    "es": "2007",
+    "en": "2007"
+   },
+   "camera": {
+    "center": [
+     12.49,
+     41.9
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El jueves 25 de octubre de 2007, los responsables del Archivo Vaticano publicaron el documento Processus contra Templarios, que recopila el Pergamino de Chinon, o las actas de exculpación de la Santa Sede a la Orden del Templo, precisamente el año en que se conmemoraba el 700.º aniversario del inicio de la persecución contra la Orden.",
+    "en": "With their military mission and extensive financial resources, the Knights Templar funded a large number of building projects around Europe and the Holy Land. Many of these structures are still standing."
+   },
+   "videoQuery": [
+    "Knights Templar Legacy",
+    "Knights Templar"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía de la Orden",
+    "en": "Legacy"
+   },
+   "year": 1220,
+   "card": {
+    "es": "1220",
+    "en": "1220"
+   },
+   "camera": {
+    "center": [
+     12.49,
+     41.9
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Hacia 1220, cien años más tarde de su fundación oficial, la Orden era la organización más grande de Occidente, en todos los sentidos, con más de 9000 encomiendas repartidas por toda Europa, unos 30 000 caballeros y sargentos, más de 50 castillos y fortalezas en Europa y Oriente Próximo, una flota propia anclada en puertos…",
+    "en": "Many sites also maintain the name \"Temple\" because of centuries-old associations with the Templars. For example, some of the Templars' lands in London were later rented to lawyers, which led to the names of the Temple Bar gateway and the Temple Underground station."
+   },
+   "videoQuery": [
+    "Knights Templar Legacy",
+    "Knights Templar"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Orden de los Pobres Compañeros de Cristo del Templo de Salomón, también llamada la Orden del Templo, cuyos miembros son conocidos como caballeros templarios, fue una de las órdenes monásticas militares católicas más poderosas de la Edad Media.",
+   "Apenas creado el reino de Jerusalén y elegido Balduino I como su segundo rey, tras la muerte de su hermano Godofredo de Bouillón, algunos de los caballeros que participaron en la Primera cruzada decidieron quedarse a defender los Santos Lugares y a los peregrinos cristianos que viajaban a ellos.",
+   "Durante el proceso contra la Orden, se realizaron numerosas acusaciones, de las cuales la que incluye el culto a Baphomet es una de las que ha adquirido más popularidad, siendo recuperada por el ocultismo a partir del siglo XIX.",
+   "Hacia 1220, cien años más tarde de su fundación oficial, la Orden era la organización más grande de Occidente, en todos los sentidos, con más de 9000 encomiendas repartidas por toda Europa, unos 30 000 caballeros y sargentos, más de 50 castillos y fortalezas en Europa y Oriente Próximo, una flota propia anclada en puertos…"
+  ],
+  "en": [
+   "The Poor Fellow-Soldiers of Christ and of the Temple of Solomon, mainly known as the Knights Templar, was a military order of the Catholic faith, and one of the most important military orders in Western Christianity.",
+   "The Poor Fellow-Soldiers of Christ and of the Temple of Solomon are also known as the Order of Solomon's Temple, and mainly the Knights Templar, or simply the Templars.",
+   "Each country with a major Templar presence had a master of the Order for the Templars in that region.",
+   "Many sites also maintain the name \"Temple\" because of centuries-old associations with the Templars."
+  ]
+ }
+}

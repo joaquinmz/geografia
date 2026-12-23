@@ -1,0 +1,265 @@
+{
+ "id": "a-al-andalus",
+ "title": {
+  "es": "Al-Ándalus",
+  "en": "Al-Andalus"
+ },
+ "era": {
+  "year": [
+   711,
+   1492
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Al-Andalus",
+  "es:Al-Ándalus"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Al-Ándalus",
+    "en": "Al-Andalus"
+   },
+   "year": 711,
+   "card": {
+    "es": "711",
+    "en": "711"
+   },
+   "camera": {
+    "center": [
+     -4,
+     37
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "724",
+    "620"
+   ],
+   "markers": [
+    {
+     "place": "en:Al-Andalus",
+     "label": {
+      "es": "Al-Ándalus",
+      "en": "Al-Andalus"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Al-Ándalus, también escrito al-Andalus, es el nombre de la sociedad islámica que se formó en la península ibérica en la Edad Media. Las fuentes árabes medievales utilizan el término al-ʾAndalus con un doble sentido: uno geográfico, para referirse a la península ibérica, y otro político, aplicado al territorio controlado por los musulmanes.",
+    "en": "Al-Andalus refers to the various Muslim ruled territories on the Iberian Peninsula that existed between 711 and 1492. At its height, it covered most of Spain and Portugal, as well as parts of southern France."
+   },
+   "photo": "Al-Andalus732.svg",
+   "videoQuery": [
+    "Al-Andalus"
+   ]
+  },
+  {
+   "title": {
+    "es": "Al-Ándalus",
+    "en": "Etymology"
+   },
+   "year": 716,
+   "card": {
+    "es": "716",
+    "en": "716"
+   },
+   "camera": {
+    "center": [
+     -4,
+     37
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Por su parte, las fuentes cristianas utilizan los términos Spania, Yspania o Ispania —derivados de Hispania— para designar a la península, aunque a partir del siglo XII aparece en ocasiones el término Alandaluf para referirse al dominio islámico.",
+    "en": "The toponym al-Andalus is first attested by inscriptions on coins minted in 716 by the new Muslim government of Iberia. These coins, called dinars, were inscribed in both Latin and Arabic."
+   },
+   "videoQuery": [
+    "Al-Andalus Etymology",
+    "Al-Andalus"
+   ]
+  },
+  {
+   "title": {
+    "es": "Etimología",
+    "en": "Etymology"
+   },
+   "year": 716,
+   "card": {
+    "es": "716",
+    "en": "716"
+   },
+   "camera": {
+    "center": [
+     -4,
+     37
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El nombre al-Ándalus, referido a la península ibérica, aparece documentado por primera vez en una moneda conservada en el Museo Arqueológico Nacional de España y datada en el año 98 de la Hégira/716-717 d. C., pocos años después de la conquista musulmana de la península ibérica.",
+    "en": "The etymology of the name al-Andalus has traditionally been derived from the name of the Vandals. Since the 1980s, several alternative etymologies have challenged this tradition. In 1986, Joaquín Vallvé proposed that al-Andalus was a corruption of the name Atlantis."
+   },
+   "videoQuery": [
+    "Al-Andalus Etymology",
+    "Al-Andalus"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 711,
+   "card": {
+    "es": "711",
+    "en": "711"
+   },
+   "camera": {
+    "center": [
+     -4,
+     37
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La arabista española Maribel Fierro ha señalado que la compleja historia de al-Ándalus, que «tiene un lugar relevante en la historia y la cultura universales», viene «determinada en gran medida, por la situación geográfica: periferia occidental del mundo islámico, frontera con la cristiandad latina, ambivalente relación con la otra orilla del Estrecho marcada por la…",
+    "en": "During the caliphate of the Umayyad Caliph Al-Walid I, the commander Tariq ibn-Ziyad led an army of 7,000 that landed at Gibraltar on 30 April 711, ostensibly to intervene in a Visigothic civil war."
+   },
+   "videoQuery": [
+    "Al-Andalus History",
+    "Al-Andalus"
+   ]
+  },
+  {
+   "title": {
+    "es": "Gobierno",
+    "en": "Science"
+   },
+   "year": 711,
+   "camera": {
+    "center": [
+     -4,
+     37
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el pensamiento político islámico se partía de la idea de que las leyes eran necesarias para hacer frente a los conflictos y para que fueran efectivas se requería que alguien se ocupase de asegurar su aplicación. Las discrepancias venían a la hora de determinar quién debía ser ese imam.",
+    "en": "There was much scientific activity in al-Andalus, especially in the fields of medicine, astronomy, mathematics, and agronomy. At the same time, Andalusi scholars were also highly active in philosophy, especially in the field of logic."
+   },
+   "videoQuery": [
+    "Al-Andalus Science",
+    "Al-Andalus"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "Science"
+   },
+   "year": 711,
+   "camera": {
+    "center": [
+     -4,
+     37
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde el punto de vista económico la conquista musulmana también supuso una ruptura con la Hispania visigoda, ya que se detuvo el proceso de ruralización iniciado en el Bajo Imperio romano.",
+    "en": "The earliest evidence of such activities in al-Andalus dates to the reign of Abd ar-Rahman II, when developments were spurred by exposure to older works translated from, Greek, Persian and other languages."
+   },
+   "videoQuery": [
+    "Al-Andalus Science",
+    "Al-Andalus"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sociedad",
+    "en": "Culture"
+   },
+   "year": 711,
+   "camera": {
+    "center": [
+     -4,
+     37
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "María Jesús Viguera ha definido la sociedad andalusí como una «sociedad tributaria estatal», así llamada porque «el Estado imponía y recaudaba las cargas fiscales a sus súbditos, con exclusión de cualquier otro captor; no hay \"señores\" entre súbditos y Estado andalusí».",
+    "en": "The Arab elite regarded non-Arab Muslims as second-class citizens; and they were particularly scornful of the Berbers. The ethnic structure of al-Andalus consisted of Arabs at the top of the social scale followed by, in descending order, Berbers, Muladies, Mozarabes, and Jews."
+   },
+   "videoQuery": [
+    "Al-Andalus Culture",
+    "Al-Andalus"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cultura",
+    "en": "Legacy"
+   },
+   "year": 711,
+   "camera": {
+    "center": [
+     -4,
+     37
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los andalusíes intentaron emular el esplendor cultural de Bagdad, la capital del califato abasí, y eruditos andalusíes viajaron al Oriente islámico para estudiar allí. Aunque pocos sabios orientales se desplazaron a al-Ándalus, eso no quiere decir que las aportaciones culturales de los andalusíes, como la poesía estrófica llamada moaxaja, no fueran conocidas fuera.",
+    "en": "As Andalusi cities were conquered by Leon, Castile, and other Christian Spanish kingdoms, Christian monarchs such as Alfonso X of Castile started translating the mountainous libraries of al-Andalus into Latin."
+   },
+   "videoQuery": [
+    "Al-Andalus Legacy",
+    "Al-Andalus"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Al-Ándalus, también escrito al-Andalus, es el nombre de la sociedad islámica que se formó en la península ibérica en la Edad Media.",
+   "El nombre al-Ándalus, referido a la península ibérica, aparece documentado por primera vez en una moneda conservada en el Museo Arqueológico Nacional de España y datada en el año 98 de la Hégira/716-717 d. C., pocos años después de la conquista musulmana de la península ibérica.",
+   "Desde el punto de vista económico la conquista musulmana también supuso una ruptura con la Hispania visigoda, ya que se detuvo el proceso de ruralización iniciado en el Bajo Imperio romano.",
+   "Los andalusíes intentaron emular el esplendor cultural de Bagdad, la capital del califato abasí, y eruditos andalusíes viajaron al Oriente islámico para estudiar allí. Aunque pocos sabios orientales se desplazaron a al-Ándalus, eso no quiere decir que las aportaciones culturales de los andalusíes, como la poesía estrófica llamada moaxaja, no fueran conocidas fuera."
+  ],
+  "en": [
+   "Al-Andalus refers to the various Muslim ruled territories on the Iberian Peninsula that existed between 711 and 1492.",
+   "The etymology of the name al-Andalus has traditionally been derived from the name of the Vandals.",
+   "The earliest evidence of such activities in al-Andalus dates to the reign of Abd ar-Rahman II, when developments were spurred by exposure to older works translated from, Greek, Persian and other languages.",
+   "As Andalusi cities were conquered by Leon, Castile, and other Christian Spanish kingdoms, Christian monarchs such as Alfonso X of Castile started translating the mountainous libraries of al-Andalus into Latin."
+  ]
+ }
+}
