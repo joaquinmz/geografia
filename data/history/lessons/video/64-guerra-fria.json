@@ -513,7 +513,7 @@
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "pageUrl": "https://commons.wikimedia.org/wiki/File:1962-10-25_The_Cuban_Crisis.ogg",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/1962-10-25_The_Cuban_Crisis.ogg/330px-1962-10-25_The_Cuban_Crisis.ogg.jpg",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/52/1962-10-25_The_Cuban_Crisis.ogg/1962-10-25_The_Cuban_Crisis.ogg.240p.vp9.webm#t=36",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/52/1962-10-25_The_Cuban_Crisis.ogg/1962-10-25_The_Cuban_Crisis.ogg.240p.vp9.webm#t=61",
    "desc": "1962 Universal newsreel about the Cuban Missile Crisis",
    "date": "1962-10-25",
    "cats": [
@@ -523,7 +523,8 @@
    "allowed": true,
    "caption": {},
    "source": "commons",
-   "via": "Cuban Missile Crisis"
+   "via": "Cuban Missile Crisis",
+   "srcBase": 36
   },
   {
    "file": "Newsreel - News of Iran - 122.webm",
@@ -617,7 +618,7 @@
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hungary_Free.mpg",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Hungary_Free.mpg/500px-Hungary_Free.mpg.jpg",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/03/Hungary_Free.mpg/Hungary_Free.mpg.480p.vp9.webm",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/03/Hungary_Free.mpg/Hungary_Free.mpg.480p.vp9.webm#t=25",
    "desc": "Magyarország szabad. Az 1956-os forradalom amerikai filmhíradóban.",
    "date": "2023-01-02",
    "cats": [
@@ -629,7 +630,8 @@
    "allowed": true,
    "caption": {},
    "source": "commons",
-   "via": "Hungarian Revolution of 1956"
+   "via": "Hungarian Revolution of 1956",
+   "srcBase": 0
   },
   {
    "file": "Berlin Airlift 40th Anniversary Airforce Now 1983.webm",

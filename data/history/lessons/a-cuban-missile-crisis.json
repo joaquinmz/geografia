@@ -1,0 +1,285 @@
+{
+ "id": "a-cuban-missile-crisis",
+ "title": {
+  "es": "Crisis de los misiles de Cuba",
+  "en": "Cuban Missile Crisis"
+ },
+ "era": {
+  "year": [
+   1958,
+   1962
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Cuban Missile Crisis",
+  "es:Crisis de los misiles de Cuba"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Crisis de los misiles de Cuba",
+    "en": "Cuban Missile Crisis"
+   },
+   "year": 1962,
+   "camera": {
+    "center": [
+     -82.3885,
+     23.1166
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "192"
+   ],
+   "markers": [
+    {
+     "place": "es:Crisis de los misiles de Cuba",
+     "label": {
+      "es": "Crisis de los misiles de Cuba",
+      "en": "Cuban Missile Crisis"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La crisis de los misiles de Cuba, también conocida como crisis de Octubre en Cuba o crisis del Caribe en Rusia, fue una crisis militar y política de 13 días entre los gobiernos de los Estados Unidos y la Unión Soviética, comenzó cuando Estados Unidos conoció del despliegue de instalaciones de lanzamiento de misiles de…",
+    "en": "The Cuban Missile Crisis, also known as the October Crisis in Cuba, or the Caribbean Crisis, was a 13-day confrontation between the governments of the United States and the Soviet Union, when American deployments of nuclear missiles in the United Kingdom, Italy and Turkey were matched by Soviet deployments of nuclear missiles in Cuba."
+   },
+   "photo": "PGM-19A_Jupiter_missile-02.jpg",
+   "videoQuery": [
+    "Cuban Missile Crisis"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Cuban Missile Crisis"
+   },
+   "year": 1958,
+   "card": {
+    "es": "1958",
+    "en": "1958"
+   },
+   "camera": {
+    "center": [
+     -82.3885,
+     23.1166
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los orígenes del conflicto residen en la siguiente cadena de hechos: En 1958 y 1959, bajo el gobierno de Dwight D. Eisenhower y en plena Guerra Fría, Washington desplegó misiles balísticos con ojivas nucleares en Italia y Turquía, países miembros de la OTAN, que buscaban detener la expansión soviética.",
+    "en": "The crisis lasted from 16 to 28 October 1962. The confrontation is widely considered the closest the Cold War came to escalating into full-scale nuclear war. In 1959, the US government deployed Thor nuclear missiles in England, an initiative known as Project Emily."
+   },
+   "videoQuery": [
+    "Cuban Missile Crisis",
+    "Cuban Missile Crisis"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Los orígenes del conflicto residen en la siguiente cadena de hechos: En 1958 y ____, bajo el gobierno de Dwight D. Eisenhower y en plena Guerra Fría, Washington desplegó misiles balísticos con ojivas nucleares en Italia y Turquía, países miembros de la OTAN, que buscaban detener la expansión soviética.»",
+     "en": "Which year is missing? “In ____, the US government deployed Thor nuclear missiles in England, an initiative known as Project Emily.”"
+    },
+    "options": [
+     {
+      "es": "1959",
+      "en": "1959"
+     },
+     {
+      "es": "1958",
+      "en": "1958"
+     },
+     {
+      "es": "1961",
+      "en": "1961"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Los orígenes del conflicto residen en la siguiente cadena de hechos: En 1958 y 1959, bajo el gobierno de Dwight D. Eisenhower y en plena Guerra Fría, Washington desplegó misiles balísticos con ojivas nucleares en Italia y Turquía, países miembros de la OTAN, que buscaban detener la expansión soviética.",
+     "en": "In 1959, the US government deployed Thor nuclear missiles in England, an initiative known as Project Emily."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "La Operación Anádir",
+    "en": "Prelude"
+   },
+   "year": 1962,
+   "card": {
+    "es": "1962",
+    "en": "1962"
+   },
+   "camera": {
+    "center": [
+     -82.3885,
+     23.1166
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Operación Anádir fue el código utilizado por la Unión Soviética para la operación secreta destinada a desplegar misiles balísticos de alcance medio, aviones caza, bombarderos y una división de infantería mecanizada en Cuba y crear una fuerza capaz de prevenir o defender una invasión de la isla por parte de las Fuerzas Armadas de los Estados Unidos.",
+    "en": "In May 1962, Soviet first secretary Nikita Khrushchev decided to counter the growing lead of the US in developing and deploying strategic missiles by placing Soviet intermediate-range nuclear missiles in Cuba, despite the misgivings of the Soviet Ambassador in Havana, Alexandr Ivanovich Alexeyev, who argued that Castro would not accept them."
+   },
+   "videoQuery": [
+    "Cuban Missile Crisis Prelude",
+    "Cuban Missile Crisis"
+   ]
+  },
+  {
+   "title": {
+    "es": "Comienza la crisis",
+    "en": "Background"
+   },
+   "year": 1962,
+   "card": {
+    "es": "1962",
+    "en": "1962"
+   },
+   "camera": {
+    "center": [
+     -82.3885,
+     23.1166
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La instalación del misil balístico de alcance medio R-12 por parte de personal militar soviético en Cuba fue descubierta por las fotografías de un tipo especial de avión espía estadounidense, el U-2, en vuelo sobre Cuba a mediados de 1962.",
+    "en": "In March 1962, Castro ordered the ousting of Anibal Escalante and his pro-Moscow comrades from Cuba's Integrated Revolutionary Organizations. This affair alarmed the Soviet leadership and raised fears of a possible US invasion."
+   },
+   "videoQuery": [
+    "Cuban Missile Crisis Background",
+    "Cuban Missile Crisis"
+   ]
+  },
+  {
+   "title": {
+    "es": "Participación de la OEA y de Estados latinoamericanos",
+    "en": "Operational plans"
+   },
+   "year": 1962,
+   "camera": {
+    "center": [
+     -82.3885,
+     23.1166
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al constatarse la instalación de bases de misiles balísticos soviéticos de medio rango en la isla de Cuba, la Organización de los Estados Americanos, bajo presión estadounidense, impuso sanciones al Gobierno cubano y determinó el bloqueo naval de aquella en una operación que se denominó «Cuarentena», y que tuvo como objetivo principal impedir la llegada…",
+    "en": "Two Operational Plans were considered. OPLAN 316 envisioned a full invasion of Cuba by Army and Marine units, supported by the Navy, following Air Force and naval airstrikes. Army units in the US would have had difficulty fielding mechanised and logistical assets, and the US Navy could not supply enough amphibious shipping to transport even a modest armoured contingent from the Army."
+   },
+   "videoQuery": [
+    "Cuban Missile Crisis Operational plans",
+    "Cuban Missile Crisis"
+   ]
+  },
+  {
+   "title": {
+    "es": "El Sábado Negro",
+    "en": "Resolution"
+   },
+   "year": 1962,
+   "camera": {
+    "center": [
+     -82.3885,
+     23.1166
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La posición estadounidense se enfrentaba a la soviética y la perspectiva de una guerra abierta entre ambos estados parecía cercana, sea con un mutuo ataque de misiles intercontinentales ICBM o atacando la Unión Soviética a los países aliados de EE. UU. en Europa Occidental, mientras los consejeros militares de John F. Kennedy consideraban seriamente el…",
+    "en": "On Saturday, 27 October, after much deliberation between the Soviet Union and Kennedy's cabinet, Kennedy secretly agreed to remove all missiles in Turkey, on the border of the Soviet Union, and possibly those in southern Italy, in exchange for Khrus"
+   },
+   "videoQuery": [
+    "Cuban Missile Crisis Resolution",
+    "Cuban Missile Crisis"
+   ]
+  },
+  {
+   "title": {
+    "es": "Fin de la crisis",
+    "en": "Secret negotiations"
+   },
+   "year": 1962,
+   "camera": {
+    "center": [
+     -82.3885,
+     23.1166
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "De esta forma pudo terminar la crisis, sin dar muestras de debilidad ni de derrota por ninguna de ambas potencias, ya que el teatro de la Guerra Fría quedó así igualado, y se volvió a evitar el conflicto directo; algo que tanto en Washington D. C. como en Moscú no se quiso ni imaginar, por…",
+    "en": "At 1:00 pm EDT on 26 October, John A. Scali of ABC News met Aleksandr Fomin, the cover name of Alexander Feklisov, the KGB station chief in Washington, at Fomin's request."
+   },
+   "videoQuery": [
+    "Cuban Missile Crisis Secret negotiations",
+    "Cuban Missile Crisis"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias",
+    "en": "Secret negotiations"
+   },
+   "year": 1962,
+   "camera": {
+    "center": [
+     -82.3885,
+     23.1166
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El acuerdo avergonzó a Jrushchov y a la Unión Soviética porque la retirada de los misiles estadounidenses de Italia y Turquía era un acuerdo secreto entre Kennedy y Jrushchov, y se consideraba que los soviéticos se estaban retractando de una situación que ellos mismos habían iniciado.",
+    "en": "Following the instructions of the Politburo of the CPSU, Fomin noted, \"War seems about to break out.\" He asked Scali to use his contacts to talk to his \"high-level friends\" at the State Department to see if the US would be interested in a diplomatic solution."
+   },
+   "videoQuery": [
+    "Cuban Missile Crisis Secret negotiations",
+    "Cuban Missile Crisis"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La crisis de los misiles de Cuba, también conocida como crisis de Octubre en Cuba o crisis del Caribe en Rusia, fue una crisis militar y política de 13 días entre los gobiernos de los Estados Unidos y la Unión Soviética, comenzó cuando Estados Unidos conoció del despliegue de instalaciones de lanzamiento de misiles de…",
+   "La Operación Anádir fue el código utilizado por la Unión Soviética para la operación secreta destinada a desplegar misiles balísticos de alcance medio, aviones caza, bombarderos y una división de infantería mecanizada en Cuba y crear una fuerza capaz de prevenir o defender una invasión de la isla por parte de las Fuerzas Armadas de los Estados Unidos.",
+   "La posición estadounidense se enfrentaba a la soviética y la perspectiva de una guerra abierta entre ambos estados parecía cercana, sea con un mutuo ataque de misiles intercontinentales ICBM o atacando la Unión Soviética a los países aliados de EE. UU. en Europa Occidental, mientras los consejeros militares de John F. Kennedy consideraban seriamente el…",
+   "El acuerdo avergonzó a Jrushchov y a la Unión Soviética porque la retirada de los misiles estadounidenses de Italia y Turquía era un acuerdo secreto entre Kennedy y Jrushchov, y se consideraba que los soviéticos se estaban retractando de una situación que ellos mismos habían iniciado."
+  ],
+  "en": [
+   "The Cuban Missile Crisis, also known as the October Crisis in Cuba, or the Caribbean Crisis, was a 13-day confrontation between the governments of the United States and the Soviet Union, when American deployments of nuclear missiles in the United Kingdom, Italy and Turkey were matched by Soviet deployments of nuclear missiles in Cuba.",
+   "In May 1962, Soviet first secretary Nikita Khrushchev decided to counter the growing lead of the US in developing and deploying strategic missiles by placing Soviet intermediate-range nuclear missiles in Cuba, despite the misgivings of the Soviet Ambassador in Havana, Alexandr Ivanovich Alexeyev, who argued that Castro would not accept them.",
+   "On Saturday, 27 October, after much deliberation between the Soviet Union and Kennedy's cabinet, Kennedy secretly agreed to remove all missiles in Turkey, on the border of the Soviet Union, and possibly those in southern Italy, in exchange for Khrus",
+   "Following the instructions of the Politburo of the CPSU, Fomin noted, \"War seems about to break out.\" He asked Scali to use his contacts to talk to his \"high-level friends\" at the State Department to see if the US would be interested in a diplomatic solution."
+  ]
+ }
+}

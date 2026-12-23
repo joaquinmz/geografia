@@ -1,0 +1,317 @@
+{
+ "id": "a-cold-war",
+ "title": {
+  "es": "Guerra Fría",
+  "en": "Cold War"
+ },
+ "era": {
+  "year": [
+   1945,
+   1991
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Cold War",
+  "es:Guerra Fría"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra Fría",
+    "en": "Cold War"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El término Guerra Fría hace referencia a un periodo histórico desarrollado en el siglo XX, entre los años 1945 y 1991, caracterizado por la búsqueda de dominio e influencia entre el bloque occidental y el bloque oriental. Se trató de un enfrentamiento en diversos órdenes como el político, económico, social, ideológico, militar y propagandístico que…",
+    "en": "The Cold War was a period of international geopolitical rivalry between the United States and the Soviet Union and their respective allies, the capitalist Western Bloc and communist Eastern Bloc."
+   },
+   "photo": "NATO_vs._Warsaw_Pact_(1949-1990).svg",
+   "videoQuery": [
+    "Cold War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Origen del término",
+    "en": "Terminology"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A fines de la Segunda Guerra Mundial el escritor inglés George Orwell usó «guerra fría» como un término general en su ensayo You and the Atomic Bomb, publicado el 19 de octubre de 1945 en el periódico británico Tribune. En un mundo amenazado por la guerra nuclear, Orwell se refirió a las predicciones del filósofo…",
+    "en": "Writer George Orwell used cold war, as a general term, in his essay \"You and the Atomic Bomb\", published 19 October 1945. Contemplating a world living in the shadow of the threat of nuclear warfare, Orwell looked at James Burnham's predictions of a polarized world, writing:"
+   },
+   "videoQuery": [
+    "Cold War Terminology",
+    "Cold War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «A fines de la Segunda Guerra Mundial el escritor inglés George Orwell usó «guerra fría» como un término general en su ensayo You and the Atomic Bomb, publicado el 19 de octubre de ____ en el periódico británico Tribune.»",
+     "en": "Which year is missing? “Writer George Orwell used cold war, as a general term, in his essay \"You and the Atomic Bomb\", published 19 October ____.”"
+    },
+    "options": [
+     {
+      "es": "1946",
+      "en": "1946"
+     },
+     {
+      "es": "1947",
+      "en": "1947"
+     },
+     {
+      "es": "1945",
+      "en": "1945"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "A fines de la Segunda Guerra Mundial el escritor inglés George Orwell usó «guerra fría» como un término general en su ensayo You and the Atomic Bomb, publicado el 19 de octubre de 1945 en el periódico británico Tribune.",
+     "en": "Writer George Orwell used cold war, as a general term, in his essay \"You and the Atomic Bomb\", published 19 October 1945."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Aunque entre los historiadores está ampliamente aceptado que la Guerra Fría se circunscribe al periodo entre los años 1945 y 1991 existe un cierto desacuerdo sobre su origen exacto.",
+    "en": "Animosity between the Allies of World War II predated the end of the war. The death of Franklin D. Roosevelt in April 1945 and the changeover to Harry Truman's presidential administration led to changes in US-Soviet relations as Truman and his staff began to take a harder diplomatic line."
+   },
+   "videoQuery": [
+    "Cold War Background",
+    "Cold War"
+   ]
+  },
+  {
+   "title": {
+    "es": "De la teoría de la contención a la guerra de Corea (1947-1953)",
+    "en": "Containment, Truman Doctrine, Korean War (1947–1953)"
+   },
+   "year": 1947,
+   "card": {
+    "es": "1947",
+    "en": "1947"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la finalización de la Segunda Guerra Mundial, hacia 1947, los consejeros del presidente estadounidense Harry S. Truman le urgieron a tomar acciones para contrarrestar la creciente influencia de la Unión Soviética.",
+    "en": "In February 1946, George F. Kennan's \"Long Telegram\" from Moscow to Washington helped to articulate the US government's increasingly hard line against the Soviets, which would become the basis for US strategy toward the Soviet Union."
+   },
+   "videoQuery": [
+    "Cold War Containment, Truman Doctrine, Korean War (1947–1953)",
+    "Cold War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Del aumento de las tensiones a la crisis de Cuba (1953-1962)",
+    "en": "Nuclear arms race and escalation (1953–1962)"
+   },
+   "year": 1953,
+   "card": {
+    "es": "1953",
+    "en": "1953"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1953 se produjeron cambios en el liderazgo político de ambos bandos, que dieron comienzo a una nueva fase en la Guerra Fría. En enero de 1953, Dwight D. Eisenhower fue investido presidente de EE. UU. Durante los últimos meses de la administración Truman, el presupuesto para Defensa se había cuadruplicado; Eisenhower pretendió reducir el…",
+    "en": "In 1953, changes in political leadership on both sides shifted the dynamic of the Cold War. Dwight D. Eisenhower was inaugurated president that January. During the last 18 months of the Truman administration, the American defense budget had quadrupled, and Eisenhower moved to reduce military spending by a third while continuing to fight the Cold War effectively."
+   },
+   "videoQuery": [
+    "Cold War Nuclear arms race and escalation (1953–1962)",
+    "Cold War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En ____ se produjeron cambios en el liderazgo político de ambos bandos, que dieron comienzo a una nueva fase en la Guerra Fría. En enero de 1953, Dwight D. Eisenhower fue investido presidente de EE. UU. Durante los últimos meses de la administración Truman, el presupuesto para Defensa se había cuadruplicado; Eisenhower pretendió reducir el…»",
+     "en": "Which year is missing? “In ____, changes in political leadership on both sides shifted the dynamic of the Cold War.”"
+    },
+    "options": [
+     {
+      "es": "1953",
+      "en": "1953"
+     },
+     {
+      "es": "1954",
+      "en": "1954"
+     },
+     {
+      "es": "1955",
+      "en": "1955"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "En 1953 se produjeron cambios en el liderazgo político de ambos bandos, que dieron comienzo a una nueva fase en la Guerra Fría. En enero de 1953, Dwight D. Eisenhower fue investido presidente de EE. UU. Durante los últimos meses de la administración Truman, el presupuesto para Defensa se había cuadruplicado; Eisenhower pretendió reducir el…",
+     "en": "In 1953, changes in political leadership on both sides shifted the dynamic of the Cold War."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Las détente (1962-1979)",
+    "en": "From confrontation to détente (1962–1979)"
+   },
+   "year": 1960,
+   "card": {
+    "es": "1960",
+    "en": "1960"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el transcurso de las décadas de 1960 y 1970, las superpotencias tuvieron que gestionar un nuevo modelo de geopolítica, en el que el mundo dejó de estar claramente dividido en dos bloques antagónicos. Europa y Japón se recuperaron rápidamente de la destrucción de la Segunda Guerra Mundial y su renta per cápita se acercaba a la de Estados Unidos.",
+    "en": "In the course of the 1960s and 1970s, Cold War participants struggled to adjust to a new, more complicated pattern of international relations in which the world was no longer divided into two clearly opposed blocs."
+   },
+   "videoQuery": [
+    "Cold War From confrontation to détente (1962–1979)",
+    "Cold War"
+   ]
+  },
+  {
+   "title": {
+    "es": "La etapa más tensa de la Guerra Fría: Reagan y su diplomacia con la URSS (1979-1989)",
+    "en": "Renewal of tensions (1979–1985)"
+   },
+   "year": 1978,
+   "card": {
+    "es": "1978",
+    "en": "1978"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En abril de 1978, el comunista Partido Democrático Popular de Afganistán se hizo con el poder en Afganistán tras la Revolución de Saur.",
+    "en": "The period in the late 1970s and early 1980s showed an intensive reawakening of Cold War tensions and conflicts. Tensions greatly increased between the major powers with both sides becoming more militant."
+   },
+   "videoQuery": [
+    "Cold War Renewal of tensions (1979–1985)",
+    "Cold War"
+   ]
+  },
+  {
+   "title": {
+    "es": "La caída del muro de Berlín y la disolución de la Unión Soviética (1989-1991)",
+    "en": "Final years (1985–1991)"
+   },
+   "year": 1989,
+   "card": {
+    "es": "1989",
+    "en": "1989"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A lo largo del verano de 1989, una serie de subterfugios legales permitieron a los ciudadanos de Alemania Oriental pasar a la Europa Occidental: la desaparición de controles en la frontera de Hungría con Austria permitía a los ciudadanos de Berlín Este salir como turistas a Hungría, y de allí a Austria. El Gobierno de…",
+    "en": "By the time the comparatively youthful Mikhail Gorbachev became General Secretary in 1985, the Soviet economy was stagnant and faced a sharp fall in foreign currency earnings as a result of the downward slide in oil prices in the 1980s."
+   },
+   "videoQuery": [
+    "Cold War Final years (1985–1991)",
+    "Cold War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El término Guerra Fría hace referencia a un periodo histórico desarrollado en el siglo XX, entre los años 1945 y 1991, caracterizado por la búsqueda de dominio e influencia entre el bloque occidental y el bloque oriental.",
+   "Aunque entre los historiadores está ampliamente aceptado que la Guerra Fría se circunscribe al periodo entre los años 1945 y 1991 existe un cierto desacuerdo sobre su origen exacto.",
+   "En el transcurso de las décadas de 1960 y 1970, las superpotencias tuvieron que gestionar un nuevo modelo de geopolítica, en el que el mundo dejó de estar claramente dividido en dos bloques antagónicos.",
+   "A lo largo del verano de 1989, una serie de subterfugios legales permitieron a los ciudadanos de Alemania Oriental pasar a la Europa Occidental: la desaparición de controles en la frontera de Hungría con Austria permitía a los ciudadanos de Berlín Este salir como turistas a Hungría, y de allí a Austria."
+  ],
+  "en": [
+   "The Cold War was a period of international geopolitical rivalry between the United States and the Soviet Union and their respective allies, the capitalist Western Bloc and communist Eastern Bloc.",
+   "Animosity between the Allies of World War II predated the end of the war.",
+   "In the course of the 1960s and 1970s, Cold War participants struggled to adjust to a new, more complicated pattern of international relations in which the world was no longer divided into two clearly opposed blocs.",
+   "By the time the comparatively youthful Mikhail Gorbachev became General Secretary in 1985, the Soviet economy was stagnant and faced a sharp fall in foreign currency earnings as a result of the downward slide in oil prices in the 1980s."
+  ]
+ }
+}

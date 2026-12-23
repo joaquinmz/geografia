@@ -1,0 +1,284 @@
+{
+ "id": "a-french-revolutionary-wars",
+ "title": {
+  "es": "Guerras revolucionarias francesas",
+  "en": "French Revolutionary Wars"
+ },
+ "era": {
+  "year": [
+   1791,
+   1802
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:French Revolutionary Wars",
+  "es:Guerras revolucionarias francesas"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerras revolucionarias francesas",
+    "en": "French Revolutionary Wars"
+   },
+   "year": 1801,
+   "card": {
+    "es": "1801",
+    "en": "1801"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las guerras revolucionarias francesas o guerras de Coalición fueron una sucesión de conflictos bélicos y políticos entre el gobierno revolucionario francés y Austria hasta la firma del Tratado de Luneville en 1801.",
+    "en": "The French Revolutionary Wars were a series of sweeping military conflicts resulting from the French Revolution that lasted from 1792 until 1802. They pitted France against Great Britain, Austria, Prussia, Russia, and several other countries."
+   },
+   "photo": "French_Revolutionary_Wars.jpg",
+   "videoQuery": [
+    "French Revolutionary Wars"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerras revolucionarias francesas",
+    "en": "French Revolutionary Wars"
+   },
+   "year": 1793,
+   "card": {
+    "es": "1793",
+    "en": "1793"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Normalmente, se dividen entre la Primera Coalición y la Segunda Coalición, aunque Francia estuvo constantemente en guerra con Gran Bretaña desde 1793 hasta el Tratado de Amiens. Estuvieron marcadas por el fervor revolucionario francés y por las innovaciones en el ámbito militar.",
+    "en": "The wars are divided into two periods: the War of the First Coalition and the War of the Second Coalition. Initially confined to Europe, the fighting gradually assumed a global dimension."
+   },
+   "videoQuery": [
+    "French Revolutionary Wars",
+    "French Revolutionary Wars"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto histórico",
+    "en": "Geopolitical context"
+   },
+   "year": 1793,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde el Tratado de Utrecht, Austria, Inglaterra y Francia habían quedado como las tres grandes potencias hegemónicas de Europa, pero Austria quería terminar con la influencia francesa en los Países Bajos e Inglaterra temía el poderío naval francés. España fue aliada de Francia contra Inglaterra mientras gobernaba la monarquía borbónica.",
+    "en": "When the French Revolution began at the end of the 18th century, the European continent had five great powers: Great Britain, France, Austria, Russia, and Prussia. Weak European states included Sweden, Spain, Poland-Lithuania, Dutch Republic, and the Ottoman Empire."
+   },
+   "videoQuery": [
+    "French Revolutionary Wars Geopolitical context",
+    "French Revolutionary Wars"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto histórico",
+    "en": "Geopolitical context"
+   },
+   "year": 1793,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A pesar de ello retenía solo parte de su superioridad en el mar. Sin embargo Francia contaba con otros aliados en las fronteras de Austria: Suecia en el norte, Polonia en el este, Baviera en el sur de Alemania, Prusia en el este y el Reino de Nápoles en Italia.",
+    "en": "Western Germany was divided into hundreds of principalities, cities, and minor states, some of which were independents while others were effectively controlled by Austria. The great powers had agrarian industries, except for Great Britain which was wealthy because of trade."
+   },
+   "videoQuery": [
+    "French Revolutionary Wars Geopolitical context",
+    "French Revolutionary Wars"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerras de la Primera Coalición",
+    "en": "War of the First Coalition"
+   },
+   "year": 1791,
+   "card": {
+    "es": "1791",
+    "en": "1791"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Ya en 1791, el resto de las monarquías europeas observaron con preocupación el desarrollo de los acontecimientos en Francia, y consideraron la conveniencia de intervenir, ya fuera en apoyo de Luis XVI o bien para sacar provecho del caos en el país. El principal protagonista fue Leopoldo II, hermano de María Antonieta, que inicialmente vio…",
+    "en": "On 27 August 1791, Leopold and King Frederick William II of Prussia, in consultation with emigrant French nobles, issued the Declaration of Pillnitz, which declared the interest of the monarchs of Europe in the well-being of King Louis XVI of France and his family, and threatened vague but severe consequences if anything should befall them."
+   },
+   "videoQuery": [
+    "French Revolutionary Wars War of the First Coalition",
+    "French Revolutionary Wars"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Ya en ____, el resto de las monarquías europeas observaron con preocupación el desarrollo de los acontecimientos en Francia, y consideraron la conveniencia de intervenir, ya fuera en apoyo de Luis XVI o bien para sacar provecho del caos en el país. El principal protagonista fue Leopoldo II, hermano de María Antonieta, que inicialmente vio…»",
+     "en": "Which year is missing? “On 27 August ____, Leopold and King Frederick William II of Prussia, in consultation with emigrant French nobles, issued the Declaration of Pillnitz, which declared the interest of the monarchs of Europe in the well-being of King Louis XVI of France and his family, and threatened vague but severe consequences if anything should befall them.”"
+    },
+    "options": [
+     {
+      "es": "1791",
+      "en": "1791"
+     },
+     {
+      "es": "1792",
+      "en": "1792"
+     },
+     {
+      "es": "1790",
+      "en": "1790"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Ya en 1791, el resto de las monarquías europeas observaron con preocupación el desarrollo de los acontecimientos en Francia, y consideraron la conveniencia de intervenir, ya fuera en apoyo de Luis XVI o bien para sacar provecho del caos en el país. El principal protagonista fue Leopoldo II, hermano de María Antonieta, que inicialmente vio…",
+     "en": "On 27 August 1791, Leopold and King Frederick William II of Prussia, in consultation with emigrant French nobles, issued the Declaration of Pillnitz, which declared the interest of the monarchs of Europe in the well-being of King Louis XVI of France and his family, and threatened vague but severe consequences if anything should befall them."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Guerras de la Primera Coalición",
+    "en": "War of the Second Coalition"
+   },
+   "year": 1798,
+   "card": {
+    "es": "1798",
+    "en": "1798"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 27 de agosto, el rey Leopoldo y Federico Guillermo II de Prusia, asesorados por nobles franceses exiliados, publicaron la Declaración de Pillnitz, que expresaba el interés de las monarquías europeas por el bienestar de Luis y su familia, y amenazaban vagamente con severas consecuencias si algo les sucediese.",
+    "en": "Britain and Austria organized a new coalition against France in 1798, including for the first time the Russian Empire, although no action occurred until 1799 except against the Kingdom of Naples."
+   },
+   "videoQuery": [
+    "French Revolutionary Wars War of the Second Coalition",
+    "French Revolutionary Wars"
+   ]
+  },
+  {
+   "title": {
+    "es": "Napoleón en Egipto",
+    "en": "War of the Second Coalition"
+   },
+   "year": 1798,
+   "card": {
+    "es": "1798",
+    "en": "1798"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Con solo los ingleses aún en guerra con Francia, y no disponiendo estos de una flota suficiente para una guerra directa, Napoleón concibió la invasión de Egipto en 1798, la cual satisfaría su deseo personal de gloria y el deseo del Directorio de tenerlo lejos de París. El objetivo militar de la expedición no estaba…",
+    "en": "In Egypt, Napoleon had consolidated his control of the country for the time being. Soon after the beginning of the year, he mounted an invasion of Ottoman Syria, capturing El Arish and Jaffa."
+   },
+   "videoQuery": [
+    "French Revolutionary Wars War of the Second Coalition",
+    "French Revolutionary Wars"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerras de la Segunda Coalición",
+    "en": "Influence"
+   },
+   "year": 1798,
+   "card": {
+    "es": "1798",
+    "en": "1798"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Inglaterra y Austria organizaron una nueva coalición contra Francia en 1798, que incluía por primera vez a Rusia, aunque no entraron en acción hasta 1799 excepto en Nápoles. Los aliados pusieron en marcha numerosas invasiones en Europa, incluyendo campañas en Italia y Suiza, y una invasión anglo-rusa de los Países Bajos.",
+    "en": "Eighteenth-century armies – with their rigid protocols, static operational strategy, unenthusiastic soldiers, and aristocratic officer classes – underwent massive remodeling as the French monarchy and nobility gave way to liberal assemblies obsessed with external threats."
+   },
+   "videoQuery": [
+    "French Revolutionary Wars Influence",
+    "French Revolutionary Wars"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Las guerras revolucionarias francesas o guerras de Coalición fueron una sucesión de conflictos bélicos y políticos entre el gobierno revolucionario francés y Austria hasta la firma del Tratado de Luneville en 1801.",
+   "Desde el Tratado de Utrecht, Austria, Inglaterra y Francia habían quedado como las tres grandes potencias hegemónicas de Europa, pero Austria quería terminar con la influencia francesa en los Países Bajos e Inglaterra temía el poderío naval francés. España fue aliada de Francia contra Inglaterra mientras gobernaba la monarquía borbónica.",
+   "El 27 de agosto, el rey Leopoldo y Federico Guillermo II de Prusia, asesorados por nobles franceses exiliados, publicaron la Declaración de Pillnitz, que expresaba el interés de las monarquías europeas por el bienestar de Luis y su familia, y amenazaban vagamente con severas consecuencias si algo les sucediese.",
+   "Inglaterra y Austria organizaron una nueva coalición contra Francia en 1798, que incluía por primera vez a Rusia, aunque no entraron en acción hasta 1799 excepto en Nápoles."
+  ],
+  "en": [
+   "The French Revolutionary Wars were a series of sweeping military conflicts resulting from the French Revolution that lasted from 1792 until 1802.",
+   "When the French Revolution began at the end of the 18th century, the European continent had five great powers: Great Britain, France, Austria, Russia, and Prussia.",
+   "Britain and Austria organized a new coalition against France in 1798, including for the first time the Russian Empire, although no action occurred until 1799 except against the Kingdom of Naples.",
+   "Eighteenth-century armies – with their rigid protocols, static operational strategy, unenthusiastic soldiers, and aristocratic officer classes – underwent massive remodeling as the French monarchy and nobility gave way to liberal assemblies obsessed with external threats."
+  ]
+ }
+}

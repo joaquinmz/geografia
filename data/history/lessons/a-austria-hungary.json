@@ -1,0 +1,261 @@
+{
+ "id": "a-austria-hungary",
+ "title": {
+  "es": "Imperio austrohúngaro",
+  "en": "Austria-Hungary"
+ },
+ "era": {
+  "year": [
+   1000,
+   1918
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Austria-Hungary",
+  "es:Imperio austrohúngaro"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio austrohúngaro",
+    "en": "Austria-Hungary"
+   },
+   "year": 1867,
+   "card": {
+    "es": "1867",
+    "en": "1867"
+   },
+   "camera": {
+    "center": [
+     16.365,
+     48.2075
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Austria-Hungary",
+     "label": {
+      "es": "Imperio austrohúngaro",
+      "en": "Austria-Hungary"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio austrohúngaro o Austria-Hungría fue un Estado europeo creado en 1867 tras la derrota del Imperio austríaco en la guerra austro-prusiana, que llevó al llamado compromiso austrohúngaro.",
+    "en": "Austria-Hungary, also referred to as the Austro-Hungarian Empire and officially as the Austro-Hungarian Monarchy, was a multinational empire in Central Europe under a constitutional dual monarchy that existed between 1867 and 1918."
+   },
+   "photo": "Coat_of_arms_of_Austria-Hungary_(1914).svg",
+   "videoQuery": [
+    "Austria-Hungary"
+   ]
+  },
+  {
+   "title": {
+    "es": "Nombre y terminología",
+    "en": "Name and terminology"
+   },
+   "year": 1867,
+   "camera": {
+    "center": [
+     16.365,
+     48.2075
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El nombre oficial del Estado era la Monarquía austrohúngara, si bien en asuntos de relaciones internacionales se utilizaba Austria-Hungría. La monarquía dual fue conocida por las siglas k. u. k..",
+    "en": "The dual monarchy has been anachronistically often called simply Austria, referring to the main hereditary lands of the ruling Austrian Habsburgs and particularly to the Austrian Empire, which the dual monarchy emerged from."
+   },
+   "videoQuery": [
+    "Austria-Hungary Name and terminology",
+    "Austria-Hungary"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "History"
+   },
+   "year": 1000,
+   "card": {
+    "es": "1000",
+    "en": "1000"
+   },
+   "camera": {
+    "center": [
+     16.365,
+     48.2075
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El reino de Hungría, creado en torno al año 1000, se convirtió durante la Edad Media en uno de los principales reinos europeos. Sin embargo, situado en la frontera de la cristiandad, sufrió frecuentes ataques de los turcos otomanos a lo largo de los siglos XIV y XV, que debilitaron su estructura social y económica.",
+    "en": "Following Hungary's defeat against the Ottoman Empire in the Battle of Mohács of 1526, the Habsburg Empire became more involved in the Kingdom of Hungary, and subsequently assumed the Hungarian throne."
+   },
+   "videoQuery": [
+    "Austria-Hungary History",
+    "Austria-Hungary"
+   ]
+  },
+  {
+   "title": {
+    "es": "Características del Imperio austrohúngaro",
+    "en": "Government"
+   },
+   "year": 1000,
+   "camera": {
+    "center": [
+     16.365,
+     48.2075
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio austrohúngaro tuvo características particulares y únicas, dado su conformación variada y plural. Podemos destacar ciertos aspectos resaltantes: Tuvieron un sistema político particular, el poder estaba bajo el mando del monarca que era emperador y rey al mismo tiempo.",
+    "en": "The Compromise of 1867 turned the Habsburg domains into a real union between the Austrian Empire in the western and northern half and the Kingdom of Hungary in the eastern half."
+   },
+   "videoQuery": [
+    "Austria-Hungary Government",
+    "Austria-Hungary"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cronología",
+    "en": "Geography"
+   },
+   "year": 1878,
+   "card": {
+    "es": "1878",
+    "en": "1878"
+   },
+   "camera": {
+    "center": [
+     16.365,
+     48.2075
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Autonomía para Galicia y Croacia. 1878: Austria-Hungría obtiene los territorios ocupados por los turcos de Bosnia-Herzegovina y Novi Pazar. 1879: Alianza de Austria-Hungría y el Imperio alemán.",
+    "en": "To the north, Austria-Hungary bordered Saxony, Prussia, and Russia; to the east, Romania and Russia; to the south, Romania, Serbia, the Ottoman Empire, Montenegro, and Italy, and it was washed by the Adriatic Sea; to the west, it bordered Italy, Switzerland, Liechtenstein, and Bavaria."
+   },
+   "videoQuery": [
+    "Austria-Hungary Geography",
+    "Austria-Hungary"
+   ]
+  },
+  {
+   "title": {
+    "es": "Política y gobernación",
+    "en": "Demographics"
+   },
+   "year": 1878,
+   "camera": {
+    "center": [
+     16.365,
+     48.2075
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El jefe del Estado era el emperador, de la familia de los Habsburgo, quien era a su vez jefe de los dos Estados, a saber, emperador de Austria y rey de Hungría. Esto motivaba que en territorios de la corona de Austria el gobierno fuese denominado «Imperial-Real» en señal de la identificación del monarca austriaco como rey y emperador simultáneamente.",
+    "en": "It was a liberal piece of legislation and offered extensive language and cultural rights. It did not recognize non-Hungarians to have rights to form states with any territorial autonomy. Article 19 of the 1867 \"Basic State Act\", valid only for the Cisleithanian part of Austria–Hungary, said:"
+   },
+   "videoQuery": [
+    "Austria-Hungary Demographics",
+    "Austria-Hungary"
+   ]
+  },
+  {
+   "title": {
+    "es": "División administrativa",
+    "en": "Administrative division"
+   },
+   "year": 1908,
+   "card": {
+    "es": "1908",
+    "en": "1908"
+   },
+   "camera": {
+    "center": [
+     16.365,
+     48.2075
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La monarquía dual se dividía en una serie de Estados que formaban parte de Austria o de Hungría, excepto Bosnia-Herzegovina que estaba bajo administración conjunta. La frontera quedó fijada en el río Leita, por lo que Austria recibía el nombre de Cisleitania y Hungría el de Transleitania.",
+    "en": "Informally, these two parts were referred to as Cisleithania and Transleithania respectively. The annexed Condominium of Bosnia and Herzegovina in 1908 was not included in either Cisleithania or Transleithania and was administered by special governing authorities."
+   },
+   "videoQuery": [
+    "Austria-Hungary Administrative division",
+    "Austria-Hungary"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "Education"
+   },
+   "year": 1908,
+   "camera": {
+    "center": [
+     16.365,
+     48.2075
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La economía austrohúngara cambió profundamente durante la época de la monarquía dual. El progreso tecnológico aceleró la industrialización y el crecimiento de las ciudades. Ante el desarrollo del capitalismo, las antiguas instituciones feudales comenzaron a desaparecer.",
+    "en": "The higher educational institutions were predominantly German, but beginning in the 1870s, language shifts began to occur. These establishments, which in the middle of the 19th century were predominantly of German character, underwent in Galicia a conversion into Polish national institutions, in Bohemia and Moravia a separation into German and Czech ones."
+   },
+   "videoQuery": [
+    "Austria-Hungary Education",
+    "Austria-Hungary"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio austrohúngaro o Austria-Hungría fue un Estado europeo creado en 1867 tras la derrota del Imperio austríaco en la guerra austro-prusiana, que llevó al llamado compromiso austrohúngaro.",
+   "El reino de Hungría, creado en torno al año 1000, se convirtió durante la Edad Media en uno de los principales reinos europeos.",
+   "El jefe del Estado era el emperador, de la familia de los Habsburgo, quien era a su vez jefe de los dos Estados, a saber, emperador de Austria y rey de Hungría. Esto motivaba que en territorios de la corona de Austria el gobierno fuese denominado «Imperial-Real» en señal de la identificación del monarca austriaco como rey y emperador simultáneamente.",
+   "La economía austrohúngara cambió profundamente durante la época de la monarquía dual."
+  ],
+  "en": [
+   "Austria-Hungary, also referred to as the Austro-Hungarian Empire and officially as the Austro-Hungarian Monarchy, was a multinational empire in Central Europe under a constitutional dual monarchy that existed between 1867 and 1918.",
+   "Following Hungary's defeat against the Ottoman Empire in the Battle of Mohács of 1526, the Habsburg Empire became more involved in the Kingdom of Hungary, and subsequently assumed the Hungarian throne.",
+   "It was a liberal piece of legislation and offered extensive language and cultural rights.",
+   "The higher educational institutions were predominantly German, but beginning in the 1870s, language shifts began to occur."
+  ]
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "id": "a-eastern-front-world-war-i",
+ "title": {
+  "es": "Frente oriental (Primera Guerra Mundial)",
+  "en": "Eastern Front (World War I)"
+ },
+ "era": {
+  "year": [
+   1914,
+   1918
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Eastern Front (World War I)",
+  "es:Frente oriental (Primera Guerra Mundial)"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Frente oriental (Primera Guerra Mundial)",
+    "en": "Eastern Front (World War I)"
+   },
+   "year": 1914,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El frente de Europa Oriental o frente oriental fue un frente europeo durante la Primera Guerra Mundial. Se encontraba localizado en Europa Central y en Europa Oriental, y era mucho más extenso que el occidental.",
+    "en": "The Eastern Front, or Eastern Theater, of World War I was a theater of operations that encompassed at its greatest extent the entire frontier between Russia and Romania on one side and Austria-Hungary, Bulgaria, the Ottoman Empire, and Germany on the other."
+   },
+   "photo": "Skoda_305_mm_Model_1911_LOC_War_of_the_Nations.jpg",
+   "videoQuery": [
+    "Eastern Front (World War I)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Background"
+   },
+   "year": 1914,
+   "card": {
+    "es": "1914",
+    "en": "1914"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras el asesinato del archiduque Francisco Fernando de Austria en el atentado de Sarajevo a manos de un nacionalista serbio, el Imperio austrohúngaro, aliado del Imperio alemán, invadió Serbia. El Imperio ruso, aliado de Serbia, declaró la guerra a ambos imperios y abrió este frente en agosto de 1914.",
+    "en": "The assassination of Archduke Franz Ferdinand eventually led to Austria-Hungary's ultimatum to Serbia on 23 July 1914 with German backing, and after the Serbian response to it was rejected, Austria-Hungary declared war against Serbia on 28 July."
+   },
+   "videoQuery": [
+    "Eastern Front (World War I) Background",
+    "Eastern Front (World War I)"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El Imperio ruso, aliado de Serbia, declaró la guerra a ambos imperios y abrió este frente en agosto de ____.»",
+     "en": "Which year is missing? “The assassination of Archduke Franz Ferdinand eventually led to Austria-Hungary's ultimatum to Serbia on 23 July ____ with German backing, and after the Serbian response to it was rejected, Austria-Hungary declared war against Serbia on 28 July.”"
+    },
+    "options": [
+     {
+      "es": "1914",
+      "en": "1914"
+     },
+     {
+      "es": "1915",
+      "en": "1915"
+     },
+     {
+      "es": "1916",
+      "en": "1916"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El Imperio ruso, aliado de Serbia, declaró la guerra a ambos imperios y abrió este frente en agosto de 1914.",
+     "en": "The assassination of Archduke Franz Ferdinand eventually led to Austria-Hungary's ultimatum to Serbia on 23 July 1914 with German backing, and after the Serbian response to it was rejected, Austria-Hungary declared war against Serbia on 28 July."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Primeras campañas: agosto-octubre de 1914",
+    "en": "Background"
+   },
+   "year": 1914,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Inicialmente el Imperio ruso obtuvo algunas victorias sobre Austria-Hungría e invadió Prusia Oriental en las primeras semanas de agosto. Luego, fue derrotado en la batalla de Tannenberg por los alemanes a finales de agosto.",
+    "en": "Russia had made a decision to support Serbia and defend its interests in the Balkans before that, and on 29 July Russian emperor Nicholas II ordered a partial mobilization of the Russian Army in the military districts that bordered Austria."
+   },
+   "videoQuery": [
+    "Eastern Front (World War I) Background",
+    "Eastern Front (World War I)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Entrada del Imperio otomano, invierno de 1914-1915",
+    "en": "1914"
+   },
+   "year": 1914,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Entonces el Imperio otomano se alió con Alemania y Austria, y atacó la Armenia rusa, pero fueron rechazados por los rusos, en su retirada por la Armenia turca los turcos realizaron el llamado Genocidio Armenio, donde mataron a 500.000 armenios.",
+    "en": "The Russian military was the largest in the world, consisting of 1,400,000 men. They could also mobilize up to 5 million men but only had 4.6 million rifles to give them."
+   },
+   "videoQuery": [
+    "Eastern Front (World War I) 1914",
+    "Eastern Front (World War I)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Avances austroalemanes: la ofensiva de Gorlice-Tarnów, 1915",
+    "en": "1915"
+   },
+   "year": 1915,
+   "card": {
+    "es": "1915",
+    "en": "1915"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Dispuestos a eliminar la amenaza rusa de invasión de sus territorios, en mayo de 1915, los ejércitos del Imperio alemán y del austrohúngaro llevaron a cabo la ofensiva de Gorlice-Tarnów y llegaron a Varsovia en agosto de 1915.",
+    "en": "In 1915 the Chief of German Great General Staff, General of Infantry Erich von Falkenhayn decided to make its main effort on the Eastern Front, and accordingly transferred considerable forces there."
+   },
+   "videoQuery": [
+    "Eastern Front (World War I) 1915",
+    "Eastern Front (World War I)"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Dispuestos a eliminar la amenaza rusa de invasión de sus territorios, en mayo de ____, los ejércitos del Imperio alemán y del austrohúngaro llevaron a cabo la ofensiva de Gorlice-Tarnów y llegaron a Varsovia en agosto de 1915.»",
+     "en": "Which year is missing? “In ____ the Chief of German Great General Staff, General of Infantry Erich von Falkenhayn decided to make its main effort on the Eastern Front, and accordingly transferred considerable forces there.”"
+    },
+    "options": [
+     {
+      "es": "1914",
+      "en": "1914"
+     },
+     {
+      "es": "1916",
+      "en": "1916"
+     },
+     {
+      "es": "1915",
+      "en": "1915"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Dispuestos a eliminar la amenaza rusa de invasión de sus territorios, en mayo de 1915, los ejércitos del Imperio alemán y del austrohúngaro llevaron a cabo la ofensiva de Gorlice-Tarnów y llegaron a Varsovia en agosto de 1915.",
+     "en": "In 1915 the Chief of German Great General Staff, General of Infantry Erich von Falkenhayn decided to make its main effort on the Eastern Front, and accordingly transferred considerable forces there."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Contraataque ruso: la ofensiva Brusilov, 1916",
+    "en": "1916"
+   },
+   "year": 1916,
+   "card": {
+    "es": "1916",
+    "en": "1916"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En la fase inicial de la guerra, las ofensivas de Rusia en Prusia del Este acabaron con bastantes tropas alemanas del frente occidental para permitir que los franceses, belgas y británicos pararan el avance alemán.",
+    "en": "This was to be accomplished by a series of Russian offensives which would force the Germans to deploy additional forces to counter them. The first such operation was the Lake Naroch Offensive in March–April 1916, the Germans repulsed the attacks, but the offensive achieved its main goal — the Germans stopped the attack on Verdun, giving the French a break."
+   },
+   "videoQuery": [
+    "Eastern Front (World War I) 1916",
+    "Eastern Front (World War I)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revoluciones en Rusia y fin del frente, 1917-1918",
+    "en": "1917"
+   },
+   "year": 1916,
+   "card": {
+    "es": "1916",
+    "en": "1916"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Debido a la gran pérdida de soldados por parte del Ejército ruso, en toda Rusia hubo huelgas por parte de todos los estratos de la sociedad contra la guerra y el zar, como ejemplo en otoño de 1916 miembros de la marina se amotinaron dos veces, una en el mar Báltico y otra en el mar Negro.",
+    "en": "Most modern observers believe that the Russian army was destined to lose the war after 1916. However, Russian General Aleksei Brusilov held a different opinion and wrote in his memoirs: \"People mistakenly believe that after the retreat of 1915, the Russian army could not fight, by the end of 1916 it was well trained and accomplished an incredible feat..."
+   },
+   "videoQuery": [
+    "Eastern Front (World War I) 1917",
+    "Eastern Front (World War I)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Bajas",
+    "en": "1918"
+   },
+   "year": 1916,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El extenso territorio en el que se libró la batalla significó el desarrollo de una guerra más dinámica, donde la guerra de trincheras jamás alcanzó la importancia que en el oeste.",
+    "en": "Lenin's new Bolshevik government tried to end the war, with a ceasefire being declared on 15 December 1917 along lines agreed in November. At the same time, the Bolsheviks launched a full-scale military offensive against its opponents: Ukraine and separatist governments in the Don region."
+   },
+   "videoQuery": [
+    "Eastern Front (World War I) 1918",
+    "Eastern Front (World War I)"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El frente de Europa Oriental o frente oriental fue un frente europeo durante la Primera Guerra Mundial.",
+   "Inicialmente el Imperio ruso obtuvo algunas victorias sobre Austria-Hungría e invadió Prusia Oriental en las primeras semanas de agosto.",
+   "En la fase inicial de la guerra, las ofensivas de Rusia en Prusia del Este acabaron con bastantes tropas alemanas del frente occidental para permitir que los franceses, belgas y británicos pararan el avance alemán.",
+   "El extenso territorio en el que se libró la batalla significó el desarrollo de una guerra más dinámica, donde la guerra de trincheras jamás alcanzó la importancia que en el oeste."
+  ],
+  "en": [
+   "The Eastern Front, or Eastern Theater, of World War I was a theater of operations that encompassed at its greatest extent the entire frontier between Russia and Romania on one side and Austria-Hungary, Bulgaria, the Ottoman Empire, and Germany on the other.",
+   "Russia had made a decision to support Serbia and defend its interests in the Balkans before that, and on 29 July Russian emperor Nicholas II ordered a partial mobilization of the Russian Army in the military districts that bordered Austria.",
+   "This was to be accomplished by a series of Russian offensives which would force the Germans to deploy additional forces to counter them.",
+   "Lenin's new Bolshevik government tried to end the war, with a ceasefire being declared on 15 December 1917 along lines agreed in November."
+  ]
+ }
+}

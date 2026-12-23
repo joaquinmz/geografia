@@ -1,0 +1,284 @@
+{
+ "id": "a-gulf-war",
+ "title": {
+  "es": "Guerra del Golfo",
+  "en": "Gulf War"
+ },
+ "era": {
+  "year": [
+   1980,
+   1991
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Gulf War",
+  "es:Guerra del Golfo"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra del Golfo",
+    "en": "Gulf War"
+   },
+   "year": 1990,
+   "card": {
+    "es": "1990",
+    "en": "1990"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra del Golfo fue un conflicto armado entre Irak y una coalición de 32 países liderada por Estados Unidos.",
+    "en": "The Gulf War was an armed conflict between Iraq and a 42-country coalition led by the United States in response to the Iraqi invasion of Kuwait on 2 August 1990."
+   },
+   "photo": "USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg",
+   "videoQuery": [
+    "Gulf War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra del Golfo",
+    "en": "Names"
+   },
+   "year": 1990,
+   "card": {
+    "es": "1990",
+    "en": "1990"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los esfuerzos de la coalición contra Irak se llevaron a cabo en dos fases clave: la Operación Escudo del Desierto, que marcó el aumento de la presencia militar desde agosto de 1990 hasta enero de 1991; y la Operación Tormenta del Desierto, que comenzó con la campaña de bombardeos aéreos contra Irak el 17 de…",
+    "en": "The war was named Umm al-Ma'arik by Iraqi officials. After the US invasion of Iraq in 2003, the Gulf War of 1990–1991 is often known as the \"First Iraq War\"."
+   },
+   "videoQuery": [
+    "Gulf War Names",
+    "Gulf War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Los esfuerzos de la coalición contra Irak se llevaron a cabo en dos fases clave: la Operación Escudo del Desierto, que marcó el aumento de la presencia militar desde agosto de ____ hasta enero de 1991; y la Operación Tormenta del Desierto, que comenzó con la campaña de bombardeos aéreos contra Irak el 17 de…»",
+     "en": "Which year is missing? “After the US invasion of Iraq in 2003, the Gulf War of ____–1991 is often known as the \"First Iraq War\".”"
+    },
+    "options": [
+     {
+      "es": "1991",
+      "en": "1991"
+     },
+     {
+      "es": "1988",
+      "en": "1988"
+     },
+     {
+      "es": "1990",
+      "en": "1990"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Los esfuerzos de la coalición contra Irak se llevaron a cabo en dos fases clave: la Operación Escudo del Desierto, que marcó el aumento de la presencia militar desde agosto de 1990 hasta enero de 1991; y la Operación Tormenta del Desierto, que comenzó con la campaña de bombardeos aéreos contra Irak el 17 de…",
+     "en": "After the US invasion of Iraq in 2003, the Gulf War of 1990–1991 is often known as the \"First Iraq War\"."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Origen del conflicto",
+    "en": "Background"
+   },
+   "year": 1980,
+   "card": {
+    "es": "1980",
+    "en": "1980"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Es posible que, en un principio, la invasión de Kuwait por parte de Irak estuviera relacionada con el negocio del petróleo, pero en realidad se dieron más factores. En meses anteriores, ambos países habían tenido una serie de disputas; Irak alegaba que, desde 1980, Kuwait había estado robando petróleo del yacimiento de Rumaila.",
+    "en": "The US also disliked Iraqi support for Palestinian militant groups, which led to Iraq's inclusion on the developing US list of State Sponsors of Terrorism in December 1979. The US remained officially neutral after Iraq's invasion of Iran in 1980, which became the Iran–Iraq War, although it provided resources, political support, and some \"non-military\" aircraft to Iraq."
+   },
+   "videoQuery": [
+    "Gulf War Background",
+    "Gulf War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Origen del conflicto",
+    "en": "Invasion of Kuwait"
+   },
+   "year": 1990,
+   "card": {
+    "es": "1990",
+    "en": "1990"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Por otra parte, Irak, que dependía del valor del combustible para pagar su deuda externa contraída en la guerra contra Irán — de casi 40 000 millones de dólares, con intereses de 3000 millones por año —, se sentía afectado por la superproducción de Kuwait y otros países del golfo, que mantenían un precio bajo del insumo.",
+    "en": "The result of the Jeddah talks was an Iraqi demand for $10 billion to cover the lost revenues from Rumaila. Kuwait offered $500 million. The Iraqi response was to immediately order an invasion, which started on 2 August 1990 with the bombing of Kuwait's capital, Kuwait City."
+   },
+   "videoQuery": [
+    "Gulf War Invasion of Kuwait",
+    "Gulf War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Diplomacia previa y rechazo internacional hacia la agresión iraquí",
+    "en": "Invasion of Kuwait"
+   },
+   "year": 1990,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Apenas se tuvo noticia de la invasión de Kuwait, el Consejo de Seguridad de las Naciones Unidas condenó este acto mediante una serie de resoluciones, de la misma forma que lo hizo la Liga Árabe.",
+    "en": "Before the invasion, the Kuwaiti military was believed to have numbered 16,000 men, arranged into three armored, one mechanized infantry and one under-strength artillery brigade. The pre-war strength of the Kuwait Air Force was around 2,200 Kuwaiti personnel, with 80 fixed-wing aircraft and 40 helicopters."
+   },
+   "videoQuery": [
+    "Gulf War Invasion of Kuwait",
+    "Gulf War"
+   ]
+  },
+  {
+   "title": {
+    "es": "El conflicto armado",
+    "en": "Early battles"
+   },
+   "year": 1991,
+   "card": {
+    "es": "1991",
+    "en": "1991"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Como respuesta a estos sucesos, el 16 de enero de 1991, una coalición internacional de 34 países encabezada por Estados Unidos y bajo mandato de la ONU, inició una campaña militar con el fin de obligar al ejército invasor a replegarse de Kuwait, atendiendo a la resolución n.º 660 del Consejo de Seguridad de Naciones Unidas.",
+    "en": "The Gulf War began with an extensive aerial bombing campaign on 16 January 1991. For 42 consecutive days and nights, the coalition forces subjected Iraq to one of the most intensive air bombardments in military history."
+   },
+   "videoQuery": [
+    "Gulf War Early battles",
+    "Gulf War"
+   ]
+  },
+  {
+   "title": {
+    "es": "La posguerra",
+    "en": "Counter reconnaissance for 2nd Armored Division"
+   },
+   "year": 1991,
+   "card": {
+    "es": "1991",
+    "en": "1991"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras el conflicto, la Organización de las Naciones Unidas impuso a Irak un severo embargo que produjo gravísimos trastornos sociales y económicos en el país. Murieron 148 estadounidenses parte de la coalisión en la guerra.",
+    "en": "Task Force 1–41 was the first coalition force to breach the Saudi Arabian border on 15 February 1991, and to conduct ground combat operations in Iraq against the enemy on 17 February 1991."
+   },
+   "videoQuery": [
+    "Gulf War Counter reconnaissance for 2nd Armored Division",
+    "Gulf War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias en el medio ambiente",
+    "en": "Breach"
+   },
+   "year": 1991,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El sabotaje a los pozos petrolíferos también afectó al medio ambiente del desierto. El petróleo formó unos trescientos lagos de crudo, que contaminaron alrededor de cuarenta millones de toneladas de arena y tierra.",
+    "en": "Prior to this action the Task Force's primary fire support battalion, 4th Battalion of the 3rd Field Artillery Regiment, participated in a massive artillery preparation. Around 300 guns from multiple countries participated in the artillery barrage."
+   },
+   "videoQuery": [
+    "Gulf War Breach",
+    "Gulf War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra del Golfo fue un conflicto armado entre Irak y una coalición de 32 países liderada por Estados Unidos.",
+   "Es posible que, en un principio, la invasión de Kuwait por parte de Irak estuviera relacionada con el negocio del petróleo, pero en realidad se dieron más factores.",
+   "Como respuesta a estos sucesos, el 16 de enero de 1991, una coalición internacional de 34 países encabezada por Estados Unidos y bajo mandato de la ONU, inició una campaña militar con el fin de obligar al ejército invasor a replegarse de Kuwait, atendiendo a la resolución n.º 660 del Consejo de Seguridad de Naciones Unidas.",
+   "El sabotaje a los pozos petrolíferos también afectó al medio ambiente del desierto."
+  ],
+  "en": [
+   "The Gulf War was an armed conflict between Iraq and a 42-country coalition led by the United States in response to the Iraqi invasion of Kuwait on 2 August 1990.",
+   "The US also disliked Iraqi support for Palestinian militant groups, which led to Iraq's inclusion on the developing US list of State Sponsors of Terrorism in December 1979.",
+   "The Gulf War began with an extensive aerial bombing campaign on 16 January 1991.",
+   "Prior to this action the Task Force's primary fire support battalion, 4th Battalion of the 3rd Field Artillery Regiment, participated in a massive artillery preparation."
+  ]
+ }
+}

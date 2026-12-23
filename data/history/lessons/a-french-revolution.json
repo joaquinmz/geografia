@@ -1,0 +1,312 @@
+{
+ "id": "a-french-revolution",
+ "title": {
+  "es": "Revolución francesa",
+  "en": "French Revolution"
+ },
+ "era": {
+  "year": [
+   1789,
+   1972
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:French Revolution",
+  "es:Revolución francesa"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución francesa",
+    "en": "French Revolution"
+   },
+   "year": 1789,
+   "card": {
+    "es": "1789",
+    "en": "1789"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "250"
+   ],
+   "text": {
+    "es": "La Revolución francesa fue un conflicto social y político, con diversos periodos de violencia, que convulsionó la Francia del Antiguo Régimen, y a otros países por extensión de sus implicaciones.",
+    "en": "The French Revolution was a period resulting in the political and societal changes in France that began with the Estates General of 1789 and ended with the Coup of 18 Brumaire on 9 November 1799."
+   },
+   "photo": "Anonymous_-_Prise_de_la_Bastille.jpg",
+   "videoQuery": [
+    "French Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución francesa",
+    "en": "Causes"
+   },
+   "year": 1789,
+   "card": {
+    "es": "1789",
+    "en": "1789"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se inició con la autoproclamación del Tercer Estado como Asamblea Nacional en 1789 y finalizó con el golpe de Estado de Napoleón Bonaparte en 1799, culminando un proceso de diez años.",
+    "en": "Between 1715 and 1789, the French population grew from 21 to 28 million, 20% of whom lived in towns or cities, Paris alone having over 600,000 inhabitants. This was accompanied by a tripling in the size of the middle class, which comprised almost 10% of the population by 1789."
+   },
+   "videoQuery": [
+    "French Revolution Causes",
+    "French Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Se inició con la autoproclamación del Tercer Estado como Asamblea Nacional en ____ y finalizó con el golpe de Estado de Napoleón Bonaparte en 1799, culminando un proceso de diez años.»",
+     "en": "Which year is missing? “Between 1715 and ____, the French population grew from 21 to 28 million, 20% of whom lived in towns or cities, Paris alone having over 600,000 inhabitants.”"
+    },
+    "options": [
+     {
+      "es": "1788",
+      "en": "1788"
+     },
+     {
+      "es": "1787",
+      "en": "1787"
+     },
+     {
+      "es": "1789",
+      "en": "1789"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Se inició con la autoproclamación del Tercer Estado como Asamblea Nacional en 1789 y finalizó con el golpe de Estado de Napoleón Bonaparte en 1799, culminando un proceso de diez años.",
+     "en": "Between 1715 and 1789, the French population grew from 21 to 28 million, 20% of whom lived in towns or cities, Paris alone having over 600,000 inhabitants."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes ideológicos",
+    "en": "Crisis of the Ancien Régime"
+   },
+   "year": 1789,
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el siglo XVIII se desarrolló el movimiento intelectual de la Ilustración, que propuso una forma de entender el mundo, la existencia, la sociedad, que no derivaba de los textos sagrados ni de la tradición cristiana sino que quería constituirse como alternativa a estos, al «iluminar» las sociedades europeas para que abandonaran definitivamente la ignorancia.",
+    "en": "France faced a series of budgetary crises during the 18th century as revenues failed to keep pace with expenditure. Despite solid economic growth, the use of tax farmers meant this was not reflected in a proportional growth in state tax income."
+   },
+   "videoQuery": [
+    "French Revolution Crisis of the Ancien Régime",
+    "French Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Causas",
+    "en": "Slavery and the colonies"
+   },
+   "year": 1972,
+   "card": {
+    "es": "1972",
+    "en": "1972"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1972 el historiador británico George Rudé se planteó la cuestión de «por qué en Francia hubo una revolución en 1789, y en otros países no la hubo», teniendo presente que «similares tensiones, crisis y frustraciones se dieron, bajo una u otra forma, en varios países europeos en esa época».",
+    "en": "In 1789, the most populous French colonies were Saint-Domingue, Martinique, Guadeloupe, the Île Bourbon and the"
+   },
+   "videoQuery": [
+    "French Revolution Slavery and the colonies",
+    "French Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Períodos",
+    "en": "First Republic (1792–1795)"
+   },
+   "year": 1791,
+   "card": {
+    "es": "1791",
+    "en": "1791"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La historia de la Revolución Francesa se suele dividir en tres períodos: Se caracteriza por el desmantelamiento del ancien régime y el nacimiento de un nuevo régimen basado en el principio de que la soberanía residía en la nación, entendida como el conjunto de los antiguos súbditos del rey ahora convertidos en ciudadanos.",
+    "en": "In late August, elections were held for the National Convention. Restrictions on the franchise meant the number of votes cast fell to 3.3 million, versus 4 million in 1791, while intimidation was widespread."
+   },
+   "videoQuery": [
+    "French Revolution First Republic (1792–1795)",
+    "French Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "La Asamblea Nacional Constituyente (1789-1791)",
+    "en": "French Directory (1795–1799)"
+   },
+   "year": 1791,
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 5 de mayo se celebraba la sesión de apertura de los Estados Generales presidida por el rey Luis XVI. En el discurso real dirigido a los representantes de los tres estamentos se vuelve a insistir en el motivo fundamental de la convocatoria y se advierte contra «un deseo exagerado de innovaciones»:",
+    "en": "Since the directors had no power to call new elections, the only way to break a deadlock was rule by decree or use force. As a result, the directory was characterised by \"chronic violence, ambivalent forms of justice, and repeated recourse to heavy-handed repression.\""
+   },
+   "videoQuery": [
+    "French Revolution French Directory (1795–1799)",
+    "French Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "La Asamblea Legislativa y la caída de la monarquía (1791-1792)",
+    "en": "French Revolutionary Wars"
+   },
+   "year": 1791,
+   "card": {
+    "es": "1791",
+    "en": "1791"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Constitución de 1791 se basaba en el principio de la soberanía nacional expresada por medio de un sistema representativo.",
+    "en": "The Revolution initiated a series of conflicts that began in 1792 and ended with Napoleon's defeat at Waterloo in 1815. In its early stages, this seemed unlikely; the 1791 Constitution specifically disavowed \"war for the purpose of conquest\", and although traditional tensions between France and Austria re-emerged in the 1780s, Emperor Joseph II cautiously welcomed the reforms."
+   },
+   "videoQuery": [
+    "French Revolution French Revolutionary Wars",
+    "French Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La Constitución de ____ se basaba en el principio de la soberanía nacional expresada por medio de un sistema representativo.»",
+     "en": "Which year is missing? “In its early stages, this seemed unlikely; the ____ Constitution specifically disavowed \"war for the purpose of conquest\", and although traditional tensions between France and Austria re-emerged in the 1780s, Emperor Joseph II cautiously welcomed the reforms.”"
+    },
+    "options": [
+     {
+      "es": "1791",
+      "en": "1791"
+     },
+     {
+      "es": "1792",
+      "en": "1792"
+     },
+     {
+      "es": "1789",
+      "en": "1789"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La Constitución de 1791 se basaba en el principio de la soberanía nacional expresada por medio de un sistema representativo.",
+     "en": "In its early stages, this seemed unlikely; the 1791 Constitution specifically disavowed \"war for the purpose of conquest\", and although traditional tensions between France and Austria re-emerged in the 1780s, Emperor Joseph II cautiously welcomed the reforms."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "La República radical (1792-1794)",
+    "en": "French Revolutionary Wars"
+   },
+   "year": 1792,
+   "card": {
+    "es": "1792",
+    "en": "1792"
+   },
+   "camera": {
+    "center": [
+     2,
+     47
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Esta nueva etapa de la Revolución se inicia con un episodio trágico: las masacres de septiembre. Entre el 2 y el 5 de ese mes de 1792 los revolucionarios asaltaron las cárceles de París — y de otras ciudades — y asesinaron a unos mil quinientos presos, la mayoría de ellos aristócratas o sacerdotes refractarios, pero también presos comunes.",
+    "en": "Austria was at war with the Ottomans, as were the Russians, while both were negotiating with Prussia over partitioning Poland. Most importantly, Britain preferred peace, and as Emperor Leopold II stated after the Declaration of Pillnitz, \"without England, there is no case\"."
+   },
+   "videoQuery": [
+    "French Revolution French Revolutionary Wars",
+    "French Revolution"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Revolución francesa fue un conflicto social y político, con diversos periodos de violencia, que convulsionó la Francia del Antiguo Régimen, y a otros países por extensión de sus implicaciones.",
+   "En el siglo XVIII se desarrolló el movimiento intelectual de la Ilustración, que propuso una forma de entender el mundo, la existencia, la sociedad, que no derivaba de los textos sagrados ni de la tradición cristiana sino que quería constituirse como alternativa a estos, al «iluminar» las sociedades europeas para que abandonaran definitivamente la ignorancia.",
+   "El 5 de mayo se celebraba la sesión de apertura de los Estados Generales presidida por el rey Luis XVI.",
+   "Esta nueva etapa de la Revolución se inicia con un episodio trágico: las masacres de septiembre."
+  ],
+  "en": [
+   "The French Revolution was a period resulting in the political and societal changes in France that began with the Estates General of 1789 and ended with the Coup of 18 Brumaire on 9 November 1799.",
+   "France faced a series of budgetary crises during the 18th century as revenues failed to keep pace with expenditure.",
+   "Since the directors had no power to call new elections, the only way to break a deadlock was rule by decree or use force.",
+   "Austria was at war with the Ottomans, as were the Russians, while both were negotiating with Prussia over partitioning Poland."
+  ]
+ }
+}

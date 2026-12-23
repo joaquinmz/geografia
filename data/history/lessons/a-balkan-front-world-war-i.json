@@ -1,0 +1,313 @@
+{
+ "id": "a-balkan-front-world-war-i",
+ "title": {
+  "es": "Frente balcánico (Primera Guerra Mundial)",
+  "en": "Balkan Front (World War I)"
+ },
+ "era": {
+  "year": [
+   1914,
+   1918
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Balkan Front (World War I)",
+  "es:Frente balcánico (Primera Guerra Mundial)"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Frente balcánico (Primera Guerra Mundial)",
+    "en": "Balkan Front (World War I)"
+   },
+   "year": 1914,
+   "card": {
+    "es": "1914",
+    "en": "1914"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el marco de la Primera Guerra Mundial, el frente balcánico o frente de los Balcanes hace referencia a una serie de campañas militares desarrolladas en la península balcánica que enfrentaron, por el lado de las Potencias Centrales a Austria Hungría, Alemania, a Bulgaria y al Imperio otomano, contra Serbia, Montenegro, Rusia, Reino Unido, Francia…",
+    "en": "The Balkan Front, Balkans theatre or Balkan campaign was a theatre of World War I fought between the Central Powers and the Allies. The offensive began in 1914 with three failed Austro-Hungarian offensives into Serbia costing the Austro-Hungarians 100,000 troops on the first day."
+   },
+   "photo": "Vojska_Ada_Ciganlija.jpg",
+   "videoQuery": [
+    "Balkan Front (World War I)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Descripción general",
+    "en": "Italian campaign"
+   },
+   "year": 1914,
+   "card": {
+    "es": "1914",
+    "en": "1914"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Considerando que el detonante de la Primera Guerra Mundial es la hostilidad entre Austria-Hungría y Serbia, y que la culminación de esta fue el asesinato del archiduque Francisco Fernando en Sarajevo en junio de 1914, no es de extrañar que algunos de los primeros combates tuvieron lugar entre Serbia y Austria-Hungría.",
+    "en": "Before direct intervention in the war, Italy had occupied the port of Vlorë in Albania in December 1914. Upon entering the war, Italy spread its occupation to the region of southern Albania beginning in the autumn of 1916."
+   },
+   "videoQuery": [
+    "Balkan Front (World War I) Italian campaign",
+    "Balkan Front (World War I)"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Considerando que el detonante de la Primera Guerra Mundial es la hostilidad entre Austria-Hungría y Serbia, y que la culminación de esta fue el asesinato del archiduque Francisco Fernando en Sarajevo en junio de ____, no es de extrañar que algunos de los primeros combates tuvieron lugar entre Serbia y Austria-Hungría.»",
+     "en": "Which year is missing? “Before direct intervention in the war, Italy had occupied the port of Vlorë in Albania in December ____.”"
+    },
+    "options": [
+     {
+      "es": "1914",
+      "en": "1914"
+     },
+     {
+      "es": "1915",
+      "en": "1915"
+     },
+     {
+      "es": "1916",
+      "en": "1916"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Considerando que el detonante de la Primera Guerra Mundial es la hostilidad entre Austria-Hungría y Serbia, y que la culminación de esta fue el asesinato del archiduque Francisco Fernando en Sarajevo en junio de 1914, no es de extrañar que algunos de los primeros combates tuvieron lugar entre Serbia y Austria-Hungría.",
+     "en": "Before direct intervention in the war, Italy had occupied the port of Vlorë in Albania in December 1914."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Campaña Serbia",
+    "en": "Serbian–Montenegrin campaign"
+   },
+   "year": 1914,
+   "card": {
+    "es": "1914",
+    "en": "1914"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El ejército serbio pudo rechazar con éxito al ejército austro-húngaro en 1914. En 1915, el Imperio Austro-Húngaro colocó soldados adicionales en el frente sur mientras lograba involucrar a Bulgaria uniéndose a las Potencias Centrales.",
+    "en": "The Serbian forces defended against the larger Austro-Hungarian Army due to a Russian invasion from the north. In 1915, Austria-Hungary placed additional soldiers on the southern front and brought Bulgaria as an ally for the Central Powers."
+   },
+   "videoQuery": [
+    "Balkan Front (World War I) Serbian–Montenegrin campaign",
+    "Balkan Front (World War I)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Campaña Rumana",
+    "en": "Italian campaign"
+   },
+   "year": 1916,
+   "card": {
+    "es": "1916",
+    "en": "1916"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras unos momentos de vacilación al comienzo de la guerra cuando la opinión pública rumana exigió al gobierno entrar en la guerra del lado de la Entente mientras que el rey se decantaba por cumplir su alianza con los Imperios Centrales, el país se mantuvo neutral hasta el verano de 1916, gracias a la postura…",
+    "en": "Italian forces in 1916 recruited Albanian irregulars to serve alongside them. Italy, with the permission of Allied command, occupied Northern Epirus on August 23, 1916, forcing the Greek military to withdraw its occupation forces in the area."
+   },
+   "videoQuery": [
+    "Balkan Front (World War I) Italian campaign",
+    "Balkan Front (World War I)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Campaña Búlgara",
+    "en": "Bulgaria"
+   },
+   "year": 1916,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de las guerras balcánicas la opinión general de los búlgaros se volvieron en contra de Rusia y de las potencias aliadas, de quienes el gobierno búlgaro se sintió traicionado por no ayudarles en la contienda.",
+    "en": "In the aftermath of the Balkan Wars, Bulgarian opinion turned against Russia and the Western powers, whom the Bulgarians felt had done nothing to help them. Russia blamed Bulgaria for breaking up the alliance it had forged and for starting the Second Balkan War against its former allies and now looked to Serbia as a more reliable Slavic ally against Austria-Hungary."
+   },
+   "videoQuery": [
+    "Balkan Front (World War I) Bulgaria",
+    "Balkan Front (World War I)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Campaña de Italia",
+    "en": "Results"
+   },
+   "year": 1914,
+   "card": {
+    "es": "1914",
+    "en": "1914"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Antes de la intervención directa en la guerra, Italia había ocupado el puerto de Vlorë en Albania en diciembre de 1914. Al entrar en guerra, Italia extendió su ocupación a la región del sur de Albania a partir del otoño de 1916. Las fuerzas italianas reclutaron en 1916 a irregulares albaneses para que sirvieran a…",
+    "en": "The French and British each kept six divisions on the Greek frontier from 1916 to late 1918. The French and British went to Greece to help Serbia, but with Serbia's conquest in the fall of 1915, their continued presence there did not have an effect, so they relocated their forces to the Western Front."
+   },
+   "videoQuery": [
+    "Balkan Front (World War I) Results",
+    "Balkan Front (World War I)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Frente Macedonio",
+    "en": "Macedonian Front"
+   },
+   "year": 1915,
+   "card": {
+    "es": "1915",
+    "en": "1915"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1915, los austríacos lograron el apoyo militar de Alemania y, mediante la diplomacia, la alianza con Bulgaria. Las fuerzas serbias fueron atacadas desde el norte y el sur, viéndose obligadas a retirarse.",
+    "en": "In 1915, the Austro-Hungarians gained the support of Germany and allied with Bulgaria. Serbian forces were attacked from both north and south, forcing them to retreat through Montenegro and Albania, with only 155,000 Serbs, mainly soldiers, reaching the coast of the Adriatic Sea and evacuating to Greece by Allied ships."
+   },
+   "videoQuery": [
+    "Balkan Front (World War I) Macedonian Front",
+    "Balkan Front (World War I)"
+   ]
+  },
+  {
+   "title": {
+    "es": "Resultados",
+    "en": "Results"
+   },
+   "year": 1916,
+   "card": {
+    "es": "1916",
+    "en": "1916"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Franceses y británicos mantuvieron seis divisiones cada uno en la frontera griega desde 1916 hasta finales de 1918. Franceses y británicos fueron a Grecia para ayudar a Serbia, pero con la conquista de Serbia en el otoño de 1915, su presencia continuada allí no surtió efecto, por lo que reubicaron sus fuerzas en el Frente Occidental.",
+    "en": "In mid-1918, led by General Franchet d'Esperey, those forces were added to in order to conduct a major offensive on the south flank of the Central Powers. After the successful offensive launched on September 10, 1918, they freed Belgrade, forcing Bulgaria to an armistice on September 29, threatening Austria-Hungary and the German political leadership."
+   },
+   "videoQuery": [
+    "Balkan Front (World War I) Results",
+    "Balkan Front (World War I)"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Franceses y británicos mantuvieron seis divisiones cada uno en la frontera griega desde 1916 hasta finales de ____.»",
+     "en": "Which year is missing? “In mid-____, led by General Franchet d'Esperey, those forces were added to in order to conduct a major offensive on the south flank of the Central Powers.”"
+    },
+    "options": [
+     {
+      "es": "1917",
+      "en": "1917"
+     },
+     {
+      "es": "1919",
+      "en": "1919"
+     },
+     {
+      "es": "1918",
+      "en": "1918"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Franceses y británicos mantuvieron seis divisiones cada uno en la frontera griega desde 1916 hasta finales de 1918.",
+     "en": "In mid-1918, led by General Franchet d'Esperey, those forces were added to in order to conduct a major offensive on the south flank of the Central Powers."
+    }
+   }
+  }
+ ],
+ "summary": {
+  "es": [
+   "En el marco de la Primera Guerra Mundial, el frente balcánico o frente de los Balcanes hace referencia a una serie de campañas militares desarrolladas en la península balcánica que enfrentaron, por el lado de las Potencias Centrales a Austria Hungría, Alemania, a Bulgaria y al Imperio otomano, contra Serbia, Montenegro, Rusia, Reino Unido, Francia…",
+   "El ejército serbio pudo rechazar con éxito al ejército austro-húngaro en 1914.",
+   "Antes de la intervención directa en la guerra, Italia había ocupado el puerto de Vlorë en Albania en diciembre de 1914.",
+   "Franceses y británicos mantuvieron seis divisiones cada uno en la frontera griega desde 1916 hasta finales de 1918."
+  ],
+  "en": [
+   "The Balkan Front, Balkans theatre or Balkan campaign was a theatre of World War I fought between the Central Powers and the Allies.",
+   "The Serbian forces defended against the larger Austro-Hungarian Army due to a Russian invasion from the north.",
+   "The French and British each kept six divisions on the Greek frontier from 1916 to late 1918.",
+   "In mid-1918, led by General Franchet d'Esperey, those forces were added to in order to conduct a major offensive on the south flank of the Central Powers."
+  ]
+ }
+}

@@ -1,0 +1,285 @@
+{
+ "id": "a-war-of-the-pacific",
+ "title": {
+  "es": "Guerra del Pacífico",
+  "en": "War of the Pacific"
+ },
+ "era": {
+  "year": [
+   1866,
+   1904
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:War of the Pacific",
+  "es:Guerra del Pacífico"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra del Pacífico",
+    "en": "War of the Pacific"
+   },
+   "year": 1879,
+   "card": {
+    "es": "1879",
+    "en": "1879"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "604",
+    "068",
+    "152"
+   ],
+   "text": {
+    "es": "La guerra del Pacífico fue un conflicto armado ocurrido entre 1879 y 1884 que enfrentó a Chile y a los aliados Bolivia y Perú. Se desarrolló en el océano Pacífico, en el desierto de Atacama y en las serranías y valles peruanos.",
+    "en": "The War of the Pacific, also known by multiple other names, was a war between Chile and a Bolivian–Peruvian alliance from 1879 to 1884. Fought over Chilean claims on coastal Bolivian territory in the Atacama Desert, the war ended with victory for Chile, which gained a significant amount of resource-rich territory from Peru and Bolivia."
+   },
+   "photo": "War_of_the_Pacific_LOC_map.png",
+   "videoQuery": [
+    "War of the Pacific"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "War of the Pacific"
+   },
+   "year": 1879,
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al iniciarse la época republicana, Bolivia y Chile aceptaban que sus fronteras debían ser las mismas de la administración hispánica, norma conocida como Uti possidetis iuris.",
+    "en": "The war demonstrated Chile's military-technological superiority over its opponents at the time. The direct cause of the war was a nitrate taxation dispute between Bolivia and Chile, with Peru being drawn in due to its secret alliance with Bolivia."
+   },
+   "videoQuery": [
+    "War of the Pacific",
+    "War of the Pacific"
+   ]
+  },
+  {
+   "title": {
+    "es": "Crisis",
+    "en": "Background"
+   },
+   "year": 1879,
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El municipio de Antofagasta ya había intentado imponer impuestos a la CFSA.",
+    "en": "When most of South America gained independence from Spain and Portugal in the 19th century the demarcation of frontiers was uncertain, particularly in remote, thinly populated portions of the newly independent nations."
+   },
+   "videoQuery": [
+    "War of the Pacific Background",
+    "War of the Pacific"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo",
+    "en": "Crisis"
+   },
+   "year": 1879,
+   "card": {
+    "es": "1879",
+    "en": "1879"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Es opinión entre los historiadores neutrales que ninguno de los beligerantes estaba preparado para la guerra, ni financiera ni militarmente. La población en Bolivia era de 1,2 millones, la de Chile 2,3 millones y la de Perú era 2,9 millones de habitantes en 1879.",
+    "en": "In 1868, a company named Compañía Melbourne Clark was established in Valparaíso, Chile, with 34% British capital provided by Antony Gibbs & Sons of London, which also held shares of salitreras in Peru."
+   },
+   "videoQuery": [
+    "War of the Pacific Crisis",
+    "War of the Pacific"
+   ]
+  },
+  {
+   "title": {
+    "es": "Fase final",
+    "en": "Peace"
+   },
+   "year": 1883,
+   "card": {
+    "es": "1883",
+    "en": "1883"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 18 de octubre de 1883, Chile reconoció oficialmente al gobierno de Iglesias sobre Perú y el 20 de octubre se firmó el Tratado de Ancón, que posteriormente fue aprobado por la Asamblea Constituyente del Perú. Este acuerdo estableció, entre otras cosas, la cesión definitiva de la región de Tarapacá a Chile y la ocupación…",
+    "en": "On 20 October 1883, hostilities between Chile and Peru formally came to an end under the Treaty of Ancón, whose terms had Peru formally cede Tarapacá to Chile, and the use of the guano and nitrate resources to repay Peru's debts were regulated."
+   },
+   "videoQuery": [
+    "War of the Pacific Peace",
+    "War of the Pacific"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El 18 de octubre de ____, Chile reconoció oficialmente al gobierno de Iglesias sobre Perú y el 20 de octubre se firmó el Tratado de Ancón, que posteriormente fue aprobado por la Asamblea Constituyente del Perú. Este acuerdo estableció, entre otras cosas, la cesión definitiva de la región de Tarapacá a Chile y la ocupación…»",
+     "en": "Which year is missing? “On 20 October ____, hostilities between Chile and Peru formally came to an end under the Treaty of Ancón, whose terms had Peru formally cede Tarapacá to Chile, and the use of the guano and nitrate resources to repay Peru's debts were regulated.”"
+    },
+    "options": [
+     {
+      "es": "1885",
+      "en": "1885"
+     },
+     {
+      "es": "1883",
+      "en": "1883"
+     },
+     {
+      "es": "1884",
+      "en": "1884"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "El 18 de octubre de 1883, Chile reconoció oficialmente al gobierno de Iglesias sobre Perú y el 20 de octubre se firmó el Tratado de Ancón, que posteriormente fue aprobado por la Asamblea Constituyente del Perú. Este acuerdo estableció, entre otras cosas, la cesión definitiva de la región de Tarapacá a Chile y la ocupación…",
+     "en": "On 20 October 1883, hostilities between Chile and Peru formally came to an end under the Treaty of Ancón, whose terms had Peru formally cede Tarapacá to Chile, and the use of the guano and nitrate resources to repay Peru's debts were regulated."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Análisis",
+    "en": "Peace"
+   },
+   "year": 1883,
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El control del mar fue esencial para la ocupación de una región desértica accesible casi solo por la costa: el abastecimiento de agua, alimento, munición, forraje, refuerzos y armas era más rápido y fácil por mar que a través del desierto o de las montañas. Pero mientras la armada chilena intentaba bloquear los puertos peruanos…",
+    "en": "Chile was also to occupy the provinces of Tacna and Arica for 10 years, when a plebiscite was to be held to determine nationality. For decades thereafter, the two countries failed to agree on the terms of the plebiscite."
+   },
+   "videoQuery": [
+    "War of the Pacific Peace",
+    "War of the Pacific"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias",
+    "en": "Military analysis"
+   },
+   "year": 1866,
+   "card": {
+    "es": "1866",
+    "en": "1866"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra del Pacífico tuvo una serie de consecuencias económicas, políticas, territoriales y sociales entre los beligerantes. Hubo cesiones de territorio definitivas y otras temporales, la pérdida o el acceso de nuevos recursos naturales, cierto grado de resentimiento en los países vencidos, y además provocó una serie de disputas y reclamaciones futuras entre los involucrados que serían resueltos con nuevos acuerdos internacionales.",
+    "en": "The artillery, with a total of 28 pieces, was composed mostly of British-made Blakely cannons and counted four machine guns. Much of the artillery dated from 1866 and had been bought for the Chincha Islands War against Spain."
+   },
+   "videoQuery": [
+    "War of the Pacific Military analysis",
+    "War of the Pacific"
+   ]
+  },
+  {
+   "title": {
+    "es": "Posguerra",
+    "en": "Looting, damages, and war reparations"
+   },
+   "year": 1904,
+   "card": {
+    "es": "1904",
+    "en": "1904"
+   },
+   "camera": {
+    "center": [
+     -76,
+     -9.4
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La paz definitiva entre Chile y Bolivia fue sellada con el «Tratado de 1904 entre Chile y Bolivia», por el cual Bolivia definitivamente reconoce la permanente soberanía chilena sobre el Departamento del Litoral, con lo que renunció a una salida soberana al Pacífico.",
+    "en": "The case of looting and war reparations done by Chilean occupation forces in Peru has caused controversy between historians. It is overlooked in Chile and a source of anti-Chilean sentiment in Peru."
+   },
+   "videoQuery": [
+    "War of the Pacific Looting, damages, and war reparations",
+    "War of the Pacific"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra del Pacífico fue un conflicto armado ocurrido entre 1879 y 1884 que enfrentó a Chile y a los aliados Bolivia y Perú. Se desarrolló en el océano Pacífico, en el desierto de Atacama y en las serranías y valles peruanos.",
+   "El municipio de Antofagasta ya había intentado imponer impuestos a la CFSA.",
+   "El control del mar fue esencial para la ocupación de una región desértica accesible casi solo por la costa: el abastecimiento de agua, alimento, munición, forraje, refuerzos y armas era más rápido y fácil por mar que a través del desierto o de las montañas. Pero mientras la armada chilena intentaba bloquear los puertos peruanos…",
+   "La paz definitiva entre Chile y Bolivia fue sellada con el «Tratado de 1904 entre Chile y Bolivia», por el cual Bolivia definitivamente reconoce la permanente soberanía chilena sobre el Departamento del Litoral, con lo que renunció a una salida soberana al Pacífico."
+  ],
+  "en": [
+   "The War of the Pacific, also known by multiple other names, was a war between Chile and a Bolivian–Peruvian alliance from 1879 to 1884.",
+   "When most of South America gained independence from Spain and Portugal in the 19th century the demarcation of frontiers was uncertain, particularly in remote, thinly populated portions of the newly independent nations.",
+   "Chile was also to occupy the provinces of Tacna and Arica for 10 years, when a plebiscite was to be held to determine nationality.",
+   "The case of looting and war reparations done by Chilean occupation forces in Peru has caused controversy between historians."
+  ]
+ }
+}

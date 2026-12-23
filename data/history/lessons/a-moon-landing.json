@@ -1,0 +1,251 @@
+{
+ "id": "a-moon-landing",
+ "title": {
+  "es": "Alunizaje",
+  "en": "Moon landing"
+ },
+ "era": {
+  "year": [
+   1958,
+   1959
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Moon landing",
+  "es:Alunizaje"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Alunizaje",
+    "en": "Moon landing"
+   },
+   "year": 1959,
+   "card": {
+    "es": "1959",
+    "en": "1959"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Alunizaje es el término que define el descenso controlado de un vehículo sobre la superficie de la Luna. Se distinguen dos tipos de alunizajes: alunizaje duro y alunizaje suave.",
+    "en": "A Moon landing is the arrival of a crewed or robotic lander on the Moon. The first human-made object to touch the Moon was Luna 2 in 1959, and the first crewed mission to land on the Moon was Apollo 11 in 1969."
+   },
+   "photo": "Moon_Soft_Landings.svg",
+   "videoQuery": [
+    "Moon landing"
+   ]
+  },
+  {
+   "title": {
+    "es": "Alunizaje",
+    "en": "Uncrewed landings"
+   },
+   "year": 1959,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se considera que un alunizaje ha sido duro cuando la nave toma contacto con la superficie lunar a una velocidad superior a los 10 m/s, y del tipo suave cuando el contacto con el suelo es inferior a esta velocidad.",
+    "en": "Six government space agencies, Interkosmos, NASA, CNSA, ISRO, JAXA and ESA, have reached the Moon with uncrewed missions. The Soviet Union, the United States, China, India, and Japan are the only five nations to have successfully achieved soft landings."
+   },
+   "videoQuery": [
+    "Moon landing Uncrewed landings",
+    "Moon landing"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto científico",
+    "en": "Uncrewed landings"
+   },
+   "year": 1959,
+   "card": {
+    "es": "1959",
+    "en": "1959"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Para llegar a la Luna, una nave espacial debe salir primero del pozo gravitatorio de la Tierra; actualmente, el único medio práctico es un cohete. A diferencia de los vehículos aéreos como los globos y los jets, un cohete puede seguir acelerando en el vacío fuera de la atmósfera.",
+    "en": "The Soviet Union performed the first hard Moon landing, in which the spacecraft intentionally crashed into the Moon at high speed, with the Luna 2 spacecraft in 1959, a feat the U.S. duplicated in 1962 with Ranger 4."
+   },
+   "videoQuery": [
+    "Moon landing Uncrewed landings",
+    "Moon landing"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto científico",
+    "en": "Scientific background"
+   },
+   "year": 1959,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al acercarse a la luna objetivo, una nave espacial se acercará cada vez más a su superficie a velocidades crecientes debido a la gravedad. Para aterrizar intacta, debe desacelerar a menos de 160 km/h y estar reforzada para soportar un impacto de \"aterrizaje duro\", o debe desacelerar a una velocidad insignificante en el momento del contacto para un \"aterrizaje suave\".",
+    "en": "Upon approach of the target moon, a spacecraft will be drawn ever closer to its surface at increasing speeds due to gravity. In order to land intact it must decelerate to less than about 160 kilometres per hour and be ruggedized to withstand a \"hard landing\" impact, or it must decelerate to negligible speed at contact for a \"soft landing\"."
+   },
+   "videoQuery": [
+    "Moon landing Scientific background",
+    "Moon landing"
+   ]
+  },
+  {
+   "title": {
+    "es": "Descripción del proceso",
+    "en": "Political background"
+   },
+   "year": 1959,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Un alunizaje del tipo que tuvieron las misiones Apolo se inicia a los 110 km de altura, separándose entonces el módulo de descenso ocupado por el comandante de la expedición y el piloto del LEM.",
+    "en": "World War II had introduced many new and deadly innovations including blitzkrieg-style surprise attacks used in the invasion of Poland and Finland, as well as in the attack on Pearl Harbor; the V-2 rocket, a ballistic missile which killed thousands in attacks on London and Antwerp; and the atom bomb, which killed hundreds of thousands…"
+   },
+   "videoQuery": [
+    "Moon landing Political background",
+    "Moon landing"
+   ]
+  },
+  {
+   "title": {
+    "es": "Descripción del proceso",
+    "en": "Early U.S. uncrewed lunar missions (1958–1965)"
+   },
+   "year": 1958,
+   "card": {
+    "es": "1958",
+    "en": "1958"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al cabo de media revolución, el motor de descenso entra en ignición, que disminuye la velocidad de la nave situándola en una órbita elíptica de 110 x 15 km.",
+    "en": "The U.S. was not able to reach the Moon with the Pioneer and Ranger programs, with fifteen consecutive U.S. uncrewed lunar missions from 1958 to 1964 failing their primary photographic missions."
+   },
+   "videoQuery": [
+    "Moon landing Early U.S. uncrewed lunar missions (1958–1965)",
+    "Moon landing"
+   ]
+  },
+  {
+   "title": {
+    "es": "Aterrizajes sin tripulación",
+    "en": "Soviet uncrewed soft landings (1966–1976)"
+   },
+   "year": 1959,
+   "card": {
+    "es": "1959",
+    "en": "1959"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras el fallido intento de Luna 1 de alunizar en 1959, la Unión Soviética realizó el primer alunizaje forzoso ese mismo año con la nave Luna 2, una hazaña que Estados Unidos logró después en 1962 con la Ranger 4.",
+    "en": "The Luna 9 spacecraft, launched by the Soviet Union, performed the first successful soft Moon landing on 3 February 1966. Airbags protected its 99-kilogram ejectable capsule which survived an impact speed of over 15 metres per second."
+   },
+   "videoQuery": [
+    "Moon landing Soviet uncrewed soft landings (1966–1976)",
+    "Moon landing"
+   ]
+  },
+  {
+   "title": {
+    "es": "Pruebas empíricas históricas",
+    "en": "Soviet circumlunar loop flights (1967–1970)"
+   },
+   "year": 1959,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Muchos conspiracionistas sostienen que los alunizajes del Apolo fueron un engaño; sin embargo, las pruebas empíricas están fácilmente disponibles para demostrar que los alunizajes humanos ocurrieron.",
+    "en": "It is possible to aim a spacecraft from Earth so it will loop around the Moon and return to Earth without entering lunar orbit, following the so-called free return trajectory."
+   },
+   "videoQuery": [
+    "Moon landing Soviet circumlunar loop flights (1967–1970)",
+    "Moon landing"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Alunizaje es el término que define el descenso controlado de un vehículo sobre la superficie de la Luna.",
+   "Para llegar a la Luna, una nave espacial debe salir primero del pozo gravitatorio de la Tierra; actualmente, el único medio práctico es un cohete.",
+   "Al cabo de media revolución, el motor de descenso entra en ignición, que disminuye la velocidad de la nave situándola en una órbita elíptica de 110 x 15 km.",
+   "Muchos conspiracionistas sostienen que los alunizajes del Apolo fueron un engaño; sin embargo, las pruebas empíricas están fácilmente disponibles para demostrar que los alunizajes humanos ocurrieron."
+  ],
+  "en": [
+   "A Moon landing is the arrival of a crewed or robotic lander on the Moon.",
+   "The Soviet Union performed the first hard Moon landing, in which the spacecraft intentionally crashed into the Moon at high speed, with the Luna 2 spacecraft in 1959, a feat the U.S. duplicated in 1962 with Ranger 4.",
+   "The U.S. was not able to reach the Moon with the Pioneer and Ranger programs, with fifteen consecutive U.S. uncrewed lunar missions from 1958 to 1964 failing their primary photographic missions.",
+   "It is possible to aim a spacecraft from Earth so it will loop around the Moon and return to Earth without entering lunar orbit, following the so-called free return trajectory."
+  ]
+ }
+}

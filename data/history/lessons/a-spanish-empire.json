@@ -1,0 +1,268 @@
+{
+ "id": "a-spanish-empire",
+ "title": {
+  "es": "Imperio español",
+  "en": "Spanish Empire"
+ },
+ "era": {
+  "year": [
+   867,
+   1899
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Spanish Empire",
+  "es:Imperio español"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio español",
+    "en": "Spanish Empire"
+   },
+   "year": 1492,
+   "card": {
+    "es": "1492",
+    "en": "1492"
+   },
+   "camera": {
+    "center": [
+     -3.6833,
+     40.4167
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "724"
+   ],
+   "markers": [
+    {
+     "place": "es:Imperio español",
+     "label": {
+      "es": "Imperio español",
+      "en": "Spanish Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Imperio español, en la historiografía moderna, hace referencia a la categoría política de imperio, utilizada para explicar un tipo de Estado expansivo y hegemónico, generador de nuevas sociedades y de procesos de reorganización territorial. Esta entidad se autodenominó oficialmente Monarquía de España, Española o Católica y, más tarde, Reino de España y de Indias, de…",
+    "en": "The Spanish Empire, sometimes referred to as the Hispanic Monarchy or the Catholic Monarchy, was a colonial empire that existed between 1492 and 1976. In conjunction with the Portuguese Empire, it ushered in the European Age of Discovery."
+   },
+   "photo": "Flag_of_Cross_of_Burgundy.svg",
+   "videoQuery": [
+    "Spanish Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desde sus orígenes hasta los Reyes Católicos",
+    "en": "Catholic Monarchs and origins of the empire"
+   },
+   "year": 867,
+   "card": {
+    "es": "867",
+    "en": "867"
+   },
+   "camera": {
+    "center": [
+     -3.6833,
+     40.4167
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El rey Alfonso III de Asturias fue uno de los primeros reyes en la península ibérica en adoptar la idea imperial durante el siglo IX. En 867 se tituló como Adefonsus totius Hispaniae imperator.",
+    "en": "With the marriage of the heirs apparent to their respective thrones Ferdinand of Aragon and Isabella of Castile created a personal union that most scholars view as the foundation of the Spanish monarchy."
+   },
+   "videoQuery": [
+    "Spanish Empire Catholic Monarchs and origins of the empire",
+    "Spanish Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "El imperio de los Austrias (1516-1700)",
+    "en": "The Spanish Habsburgs (1516–1700)"
+   },
+   "year": 867,
+   "camera": {
+    "center": [
+     -3.6833,
+     40.4167
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El periodo comprendido entre la segunda mitad del siglo XVI y la primera del XVII es conocido como el Siglo de Oro por el florecimiento de las artes y las ciencias que se produjo.",
+    "en": "As a result of the marriage politics of the Catholic Monarchs, their Habsburg grandson Charles inherited the Castilian empire in the Americas and the possessions of the Crown of Aragon in the Mediterranean, lands in Germany, the Low Countries, Franche-Comté, and Austria, starting the rule of the Spanish Habsburgs."
+   },
+   "videoQuery": [
+    "Spanish Empire The Spanish Habsburgs (1516–1700)",
+    "Spanish Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "El Imperio de los Borbones (1700-1833)",
+    "en": "The Spanish Habsburgs (1516–1700)"
+   },
+   "year": 1556,
+   "card": {
+    "es": "1556",
+    "en": "1556"
+   },
+   "camera": {
+    "center": [
+     -3.6833,
+     40.4167
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El nuevo rey no fue excesivamente bien recibido en España, aparte de los retrasos en su entrada en Madrid por el mal tiempo y las continuas recepciones, los cortesanos comenzaron a ver que era abúlico, casto, piadoso, muy seguidor de los deseos de su confesor y melancólico, redactándole una coplilla:",
+    "en": "The Austrian hereditary Habsburg domains were transferred to Ferdinand, brother of Holy Roman Emperor Charles V, whereas Spain and the remaining possessions were inherited by Charles's son, Philip II of Spain, at the abdication of the former in 1556."
+   },
+   "videoQuery": [
+    "Spanish Empire The Spanish Habsburgs (1516–1700)",
+    "Spanish Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "El Desastre del 1898 y la pérdida de las islas del Caribe y Filipinas",
+    "en": "The Spanish Bourbons (1700–1833)"
+   },
+   "year": 1556,
+   "camera": {
+    "center": [
+     -3.6833,
+     40.4167
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En lo que quedó del Imperio, la guerra de la Independencia fue seguida por una monarquía absoluta, conflictos dinásticos, levantamientos absolutistas, pronunciamientos liberales y luchas por el poder entre facciones liberales que solo permitieron ciertos periodos lo bastante estables para el desarrollo de una política exterior activa.",
+    "en": "He retained the Spanish overseas empire in the Americas and the Philippines. The settlement gave spoils to those who had backed a Habsburg for the Spanish monarchy, ceding European territory of the Spanish Netherlands, Naples, Milan, and Sardinia to Austria; Sicily and parts of Milan to the Duchy of Savoy, and Gibraltar and Menorca to the Kingdom of Great Britain."
+   },
+   "videoQuery": [
+    "Spanish Empire The Spanish Bourbons (1700–1833)",
+    "Spanish Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Los últimos territorios, África (1885-1975)",
+    "en": "Territories in Africa (1885–1976)"
+   },
+   "year": 1778,
+   "card": {
+    "es": "1778",
+    "en": "1778"
+   },
+   "camera": {
+    "center": [
+     -3.6833,
+     40.4167
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde 1778, con el Tratado de El Pardo, por el que los portugueses cedieron a España a cambio de territorios en Sudamérica la isla de Bioko y sus islotes cercanos así como los derechos comerciales del territorio entre los ríos Níger y Ogoué, España mantenía una presencia en el golfo de Guinea.",
+    "en": "In 1778, Fernando Pó, adjacent islets, and commercial rights to the mainland between the Niger and Ogooué rivers were ceded to Spain by the Portuguese in exchange for territory in South America."
+   },
+   "videoQuery": [
+    "Spanish Empire Territories in Africa (1885–1976)",
+    "Spanish Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Territorios del Imperio español",
+    "en": "Territories in Africa (1885–1976)"
+   },
+   "year": 1708,
+   "card": {
+    "es": "1708",
+    "en": "1708"
+   },
+   "camera": {
+    "center": [
+     -3.6833,
+     40.4167
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "No existe una postura unánime entre los historiadores sobre los territorios concretos de España porque, en ocasiones, resulta difícil delimitar si determinado lugar era parte de España o formaba parte de las posesiones del rey de España, o si el territorio era una posesión efectiva o jurídica, en épocas que abarcan siglos, incorporados por heredados…",
+    "en": "By the end of the 17th century, only Melilla, Alhucemas, Peñón de Vélez de la Gomera, and Ceuta, and Oran and Mers El Kébir remained Spanish territories in Africa. The latter cities were lost in 1708, reconquered in 1732 and sold by Charles IV in 1792."
+   },
+   "videoQuery": [
+    "Spanish Empire Territories in Africa (1885–1976)",
+    "Spanish Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Territorios bajo el área de influencia del Imperio",
+    "en": "Imperial economic policy"
+   },
+   "year": 1708,
+   "camera": {
+    "center": [
+     -3.6833,
+     40.4167
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Estos eran regiones bajo la Esfera de influencia española en una relación de Estado cliente, Protectorado informal o bajo alguna forma de Dominación social indirecta, pero que no necesariamente habían sido anexados formalmente a la Monarquía Española.",
+    "en": "The Spanish Empire benefited from favorable factor endowments from its overseas possessions with their large, exploitable indigenous populations and rich mining areas. Thus the crown attempted to create and maintain a classic closed mercantile system, warding off competitors and keeping wealth within the empire, specifically within the Crown of Castile."
+   },
+   "videoQuery": [
+    "Spanish Empire Imperial economic policy",
+    "Spanish Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Imperio español, en la historiografía moderna, hace referencia a la categoría política de imperio, utilizada para explicar un tipo de Estado expansivo y hegemónico, generador de nuevas sociedades y de procesos de reorganización territorial.",
+   "El periodo comprendido entre la segunda mitad del siglo XVI y la primera del XVII es conocido como el Siglo de Oro por el florecimiento de las artes y las ciencias que se produjo.",
+   "Desde 1778, con el Tratado de El Pardo, por el que los portugueses cedieron a España a cambio de territorios en Sudamérica la isla de Bioko y sus islotes cercanos así como los derechos comerciales del territorio entre los ríos Níger y Ogoué, España mantenía una presencia en el golfo de Guinea.",
+   "Estos eran regiones bajo la Esfera de influencia española en una relación de Estado cliente, Protectorado informal o bajo alguna forma de Dominación social indirecta, pero que no necesariamente habían sido anexados formalmente a la Monarquía Española."
+  ],
+  "en": [
+   "The Spanish Empire, sometimes referred to as the Hispanic Monarchy or the Catholic Monarchy, was a colonial empire that existed between 1492 and 1976.",
+   "As a result of the marriage politics of the Catholic Monarchs, their Habsburg grandson Charles inherited the Castilian empire in the Americas and the possessions of the Crown of Aragon in the Mediterranean, lands in Germany, the Low Countries, Franche-Comté, and Austria, starting the rule of the Spanish Habsburgs.",
+   "In 1778, Fernando Pó, adjacent islets, and commercial rights to the mainland between the Niger and Ogooué rivers were ceded to Spain by the Portuguese in exchange for territory in South America.",
+   "The Spanish Empire benefited from favorable factor endowments from its overseas possessions with their large, exploitable indigenous populations and rich mining areas."
+  ]
+ }
+}

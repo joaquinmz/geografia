@@ -1,0 +1,225 @@
+{
+ "id": "a-gulag",
+ "title": {
+  "es": "Gulag",
+  "en": "Gulag"
+ },
+ "era": {
+  "year": [
+   1918,
+   1929
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Gulag",
+  "es:Gulag"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Gulag",
+    "en": "Gulag"
+   },
+   "year": 1918,
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "810"
+   ],
+   "text": {
+    "es": "La Dirección General de Campos y Colonias de Trabajo Correccional, abreviado como GULAG, o también escrito a veces como gulag, era la rama del NKVD que dirigía el sistema penal de campos de trabajos forzados.",
+    "en": "The Gulag or the GULAG system was the system of labor camps in the Soviet Union operating from 1930s to the early 1950s."
+   },
+   "photo": "Gulag_Location_Map.svg",
+   "videoQuery": [
+    "Gulag"
+   ]
+  },
+  {
+   "title": {
+    "es": "Gulag",
+    "en": "Death toll"
+   },
+   "year": 1922,
+   "card": {
+    "es": "1922",
+    "en": "1922"
+   },
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Aunque los campos de trabajos forzados operaron en Rusia antes de esa fecha y del establecimiento de la Unión de Repúblicas Socialistas Soviéticas en 1922, el GULAG fue oficialmente creado el 25 de abril de 1930 y disuelto el 13 de enero de 1960.",
+    "en": "A 1993 study of archival Soviet data estimates 1,053,829 people died in the Gulag from 1934 to 1953. Mortality in Gulag camps in 1934–1940 was 4–6 times higher than average in the Soviet Union."
+   },
+   "videoQuery": [
+    "Gulag Death toll",
+    "Gulag"
+   ]
+  },
+  {
+   "title": {
+    "es": "Terminología",
+    "en": "Overview"
+   },
+   "year": 1929,
+   "card": {
+    "es": "1929",
+    "en": "1929"
+   },
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Algunos autores se refieren a todas las prisiones y campos de concentración de la historia soviética como los gulag. Además, últimamente el término se utiliza con frecuencia de un modo no relacionado con la Unión Soviética.",
+    "en": "Some historians estimate that 14 million people were imprisoned in the Gulag labor camps from 1929 to 1953. Other calculations, by historian Orlando Figes, refer to 25 million prisoners of the Gulag in 1928–1953."
+   },
+   "videoQuery": [
+    "Gulag Overview",
+    "Gulag"
+   ]
+  },
+  {
+   "title": {
+    "es": "Terminología",
+    "en": "History"
+   },
+   "year": 1929,
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Hay que tener en cuenta también que el acrónimo ruso, nunca en plural, no describe un campo particular, sino a la institución gubernamental encargada de todo el sistema de campos.",
+    "en": "The Tsardom of Russia and the Russian Empire both used exile and forced labour as forms of judicial punishment. Katorga, a category of punishment which was reserved for those who were convicted of the most serious crimes, had many of the features which were associated with labor-camp imprisonment: confinement, simplified facilities, and forced labor, usually involving hard, unskilled or semi-skilled work."
+   },
+   "videoQuery": [
+    "Gulag History",
+    "Gulag"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Geography"
+   },
+   "year": 1918,
+   "card": {
+    "es": "1918",
+    "en": "1918"
+   },
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las instalaciones de los distintos tipos de campos de detención fueron levantadas a partir de 1918, como una extensión reformada del antiguo sistema de campos de trabajo \"kátorgas\", que estuvieron operativos en Siberia como parte del sistema penal en la Rusia Zarista.",
+    "en": "The site on the Solovetsky Islands in the White Sea is one of the earliest and also most noteworthy, taking root soon after the Revolution in 1918. The colloquial name for the islands, \"Solovki\", entered the vernacular as a synonym for the labor camp in general."
+   },
+   "videoQuery": [
+    "Gulag Geography",
+    "Gulag"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Conditions"
+   },
+   "year": 1918,
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los dos tipos principales fueron los «Campos de propósito especial de Vecheká», y los campos de trabajo forzoso.",
+    "en": "For example, Victor Herman, in his memoirs, compares the Burepolom and the Nuksha 2 camps, which were both near Vyatka. In Burepolom there were roughly 3,000 prisoners, all non-political, in the central compound."
+   },
+   "videoQuery": [
+    "Gulag Conditions",
+    "Gulag"
+   ]
+  },
+  {
+   "title": {
+    "es": "Bibliografía adicional",
+    "en": "Geography"
+   },
+   "year": 1918,
+   "camera": {
+    "center": [
+     90,
+     65
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Gulag: Historia de los campos de concentración soviéticos. Republicanos españoles en los campos de concentración de Stalin. Cartas desde el Gulag. Julián Fuster Ribó, un español en la Unión Soviética de Stalin.",
+    "en": "In the early days of the Gulag, the locations for the camps were chosen primarily for the isolated conditions involved. Remote monasteries, in particular, were frequently reused as sites for new camps."
+   },
+   "videoQuery": [
+    "Gulag Geography",
+    "Gulag"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Dirección General de Campos y Colonias de Trabajo Correccional, abreviado como GULAG, o también escrito a veces como gulag, era la rama del NKVD que dirigía el sistema penal de campos de trabajos forzados.",
+   "Algunos autores se refieren a todas las prisiones y campos de concentración de la historia soviética como los gulag.",
+   "Las instalaciones de los distintos tipos de campos de detención fueron levantadas a partir de 1918, como una extensión reformada del antiguo sistema de campos de trabajo \"kátorgas\", que estuvieron operativos en Siberia como parte del sistema penal en la Rusia Zarista.",
+   "Gulag: Historia de los campos de concentración soviéticos."
+  ],
+  "en": [
+   "The Gulag or the GULAG system was the system of labor camps in the Soviet Union operating from 1930s to the early 1950s.",
+   "Some historians estimate that 14 million people were imprisoned in the Gulag labor camps from 1929 to 1953.",
+   "The site on the Solovetsky Islands in the White Sea is one of the earliest and also most noteworthy, taking root soon after the Revolution in 1918.",
+   "In the early days of the Gulag, the locations for the camps were chosen primarily for the isolated conditions involved."
+  ]
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "id": "a-edo-period",
+ "title": {
+  "es": "Período Edo",
+  "en": "Edo period"
+ },
+ "era": {
+  "year": [
+   1592,
+   1868
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Edo period",
+  "es:Período Edo"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Período Edo",
+    "en": "Edo period"
+   },
+   "year": 1603,
+   "card": {
+    "es": "1603",
+    "en": "1603"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "392"
+   ],
+   "markers": [
+    {
+     "place": "es:Período Edo",
+     "label": {
+      "es": "Período Edo",
+      "en": "Edo period"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Edo bakufu o período Edo, también conocido como período Tokugawa, o sogunato Tokugawa o era de la paz ininterrumpida, es una división de la historia de Japón que se extiende desde el 24 de marzo de 1603 hasta el 3 de mayo de 1868.",
+    "en": "The Edo period, also known as the Tokugawa period, is the period between 1600 or 1603 and 1868 in the history of Japan, when the country was under the rule of the Tokugawa shogunate and some 300 regional daimyo, or feudal lords."
+   },
+   "photo": "Tokugawa_Ieyasu2.JPG",
+   "videoQuery": [
+    "Edo period"
+   ]
+  },
+  {
+   "title": {
+    "es": "Gobierno del shōgun y los daimios",
+    "en": "Establishment of the shogunate"
+   },
+   "year": 1603,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Ieyasu Tokugawa, el principal beneficiado de los logros de Oda Nobunaga y de Hideyoshi Toyotomi, era un daimio sumamente poderoso de la rica región de Kantō. Poseía tierras que producían dos millones y medio de koku; posteriormente se estableció en Edo y añadió a sus posesiones nuevas tierras que generaban otros dos millones.",
+    "en": "Instrumental in the rise of the new bakufu was Tokugawa Ieyasu, the main beneficiary of the achievements of Oda Nobunaga and Toyotomi Hideyoshi. Already a powerful daimyo, Ieyasu profited by his transfer to the rich Kantō area."
+   },
+   "videoQuery": [
+    "Edo period Establishment of the shogunate",
+    "Edo period"
+   ]
+  },
+  {
+   "title": {
+    "es": "De la apertura al aislamiento",
+    "en": "Foreign relations and trade"
+   },
+   "year": 1592,
+   "card": {
+    "es": "1592",
+    "en": "1592"
+   },
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tal como lo hizo Hideyoshi, Ieyasu alentó el comercio con el exterior, pero mantenía recelo ante los extranjeros.",
+    "en": "To bring order to maritime relations, Hideyoshi inaugurated the Vermilion Seal permits in 1592, a practice Tokugawa Ieyasu continued and expanded. During this period, Japanese trading ships reached as far as Taiwan, Macao, Manila, and the Thai capital of Ayuthia, leading to the rise of \"Japantowns\" across the region."
+   },
+   "videoQuery": [
+    "Edo period Foreign relations and trade",
+    "Edo period"
+   ]
+  },
+  {
+   "title": {
+    "es": "Sociedad",
+    "en": "Governance"
+   },
+   "year": 1592,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después de un largo periodo de conflictos internos, el primer objetivo del recién establecido shogunato Tokugawa era pacificar el país. Creó un equilibrio en el poder que permaneció relativamente estable por los siguientes 250 años, influenciado por los principios del confucionismo de orden social.",
+    "en": "The Tokugawa period brought 250 years of stability to Japan. The political system evolved into what historians call bakuhan, a combination of the terms bakufu and han to describe the government and society of the period."
+   },
+   "videoQuery": [
+    "Edo period Governance",
+    "Edo period"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "Society"
+   },
+   "year": 1592,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El país estaba dividido económicamente según su estructura política: una serie de feudos autónomos de los que el principal era el grupo que formaban los de la familia Tokugawa y sus allegados. Estos controlaban tierras que producían unos siete millones de koku, aproximadamente la cuarta parte de la producción agrícola nacional. En el siglo XVII…",
+    "en": "During the Tokugawa period, the social order, based on inherited position rather than personal merits, was rigid and highly formalized. At the top were the emperor and court nobles, together with the shōgun and daimyo."
+   },
+   "videoQuery": [
+    "Edo period Society",
+    "Edo period"
+   ]
+  },
+  {
+   "title": {
+    "es": "Desarrollo artístico e intelectual",
+    "en": "Economic development"
+   },
+   "year": 1592,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Durante el periodo, Japón estudió progresivamente las técnicas y avances científicos occidentales a través de la información y libros recibidos de los comerciantes holandeses en Dejima. Las áreas de mayor estudio incluían la geografía, medicina, ciencias naturales, astronomía, arte, idiomas, conceptos de física tales como el estudio del fenómeno eléctrico y mecánica.",
+    "en": "The Edo period passed on a vital commercial sector in flourishing urban centers, a relatively well-educated elite, a sophisticated government bureaucracy, productive agriculture, a closely unified nation with highly developed financial and marketing systems, and a national infrastructure of roads."
+   },
+   "videoQuery": [
+    "Edo period Economic development",
+    "Edo period"
+   ]
+  },
+  {
+   "title": {
+    "es": "Fin del shogunato",
+    "en": "End of the shogunate"
+   },
+   "year": 1592,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El final de este periodo es llamado bakumatsu. Las causas del final de este periodo son objeto de una gran controversia, pero se puede ver que el factor común fue la apertura obligatoria de Japón hacia el resto del mundo por parte del comodoro Matthew Perry y su armada conocida como los «barcos negros», los cuales dispararon a la ciudad de Edo.",
+    "en": "The end of this period is specifically called the late Tokugawa shogunate. The cause for the end of this period is controversial but is often recounted as resulting from the forced opening of Japan to the world, by Commodore Matthew Perry of the US Navy, whose armada fired weapons from Edo Bay."
+   },
+   "videoQuery": [
+    "Edo period End of the shogunate",
+    "Edo period"
+   ]
+  },
+  {
+   "title": {
+    "es": "Acontecimientos del periodo Edo",
+    "en": "End of the shogunate"
+   },
+   "year": 1592,
+   "camera": {
+    "center": [
+     136,
+     35
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Ieyasu Tokugawa se convierte en shogun y establece el Shogunato Tokugawa Asedio de invierno en Osaka",
+    "en": "Several artificial land masses were created to block the range of the armada, and this land remains in what is presently called the Odaiba district. The Tokugawa did not eventually collapse simply because of intrinsic failures."
+   },
+   "videoQuery": [
+    "Edo period End of the shogunate",
+    "Edo period"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Edo bakufu o período Edo, también conocido como período Tokugawa, o sogunato Tokugawa o era de la paz ininterrumpida, es una división de la historia de Japón que se extiende desde el 24 de marzo de 1603 hasta el 3 de mayo de 1868.",
+   "Tal como lo hizo Hideyoshi, Ieyasu alentó el comercio con el exterior, pero mantenía recelo ante los extranjeros.",
+   "Durante el periodo, Japón estudió progresivamente las técnicas y avances científicos occidentales a través de la información y libros recibidos de los comerciantes holandeses en Dejima.",
+   "Ieyasu Tokugawa se convierte en shogun y establece el Shogunato Tokugawa Asedio de invierno en Osaka"
+  ],
+  "en": [
+   "The Edo period, also known as the Tokugawa period, is the period between 1600 or 1603 and 1868 in the history of Japan, when the country was under the rule of the Tokugawa shogunate and some 300 regional daimyo, or feudal lords.",
+   "To bring order to maritime relations, Hideyoshi inaugurated the Vermilion Seal permits in 1592, a practice Tokugawa Ieyasu continued and expanded.",
+   "The Edo period passed on a vital commercial sector in flourishing urban centers, a relatively well-educated elite, a sophisticated government bureaucracy, productive agriculture, a closely unified nation with highly developed financial and marketing systems, and a national infrastructure of roads.",
+   "Several artificial land masses were created to block the range of the armada, and this land remains in what is presently called the Odaiba district."
+  ]
+ }
+}

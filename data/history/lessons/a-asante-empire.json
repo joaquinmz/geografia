@@ -1,0 +1,153 @@
+{
+ "id": "a-asante-empire",
+ "title": {
+  "es": "Imperio asante",
+  "en": "Asante Empire"
+ },
+ "era": {
+  "year": [
+   1482,
+   1902
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Asante Empire",
+  "es:Imperio asante"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio asante",
+    "en": "Asante Empire"
+   },
+   "year": 1701,
+   "card": {
+    "es": "1701",
+    "en": "1701"
+   },
+   "camera": {
+    "center": [
+     -0.9667,
+     5.45
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "en:Asante Empire",
+     "label": {
+      "es": "Imperio asante",
+      "en": "Asante Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio asante, Imperio ashanti fue un imperio y reino creado por los ashanti o asantes, etnia perteneciente al grupo de los akan, desde 1701 hasta 1957.",
+    "en": "The Asante Empire, also known as the Ashanti Empire, was an Akan state that lasted from 1701 to 1902, in what is now modern-day Ghana. It expanded from the Ashanti Region to include most of Ghana and also parts of Ivory Coast and Togo."
+   },
+   "photo": "Asante_map.jpg",
+   "videoQuery": [
+    "Asante Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Imperio asante",
+    "en": "Etymology"
+   },
+   "year": 1701,
+   "camera": {
+    "center": [
+     -0.9667,
+     5.45
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Ocupó las tierras cercanas a la Costa de Oro, en el África Occidental, en lo que hoy es Ghana. Se expandió desde Ashanti hasta incluir la región de Brong-Ahafo, la región central, la región oriental y la región occidental de la actual Ghana, así como algunas partes de Costa de Marfil y Togo.",
+    "en": "The variant name \"Ashanti\" comes from British reports transcribing \"Asante\" as the British heard it pronounced, as-hanti. The hyphenation was subsequently dropped and the name Ashanti remained, with various spellings including Ashantee common into the early 20th century."
+   },
+   "videoQuery": [
+    "Asante Empire Etymology",
+    "Asante Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Etymology"
+   },
+   "year": 1701,
+   "camera": {
+    "center": [
+     -0.9667,
+     5.45
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los akan crearon su primer Estado en el siglo XIII. En el siglo XVII los akan fundaron tres reinos en el interior de lo que hoy es Ghana: Denkyira, Akyem y Akwamu.",
+    "en": "The name Asante means \"because of war\". The word derives from the Twi words ɔsa meaning \"war\" and nti meaning \"because of\". This name comes from the Asante's origin as a kingdom created to fight the Denkyira kingdom."
+   },
+   "videoQuery": [
+    "Asante Empire Etymology",
+    "Asante Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Economy"
+   },
+   "year": 1482,
+   "card": {
+    "es": "1482",
+    "en": "1482"
+   },
+   "camera": {
+    "center": [
+     -0.9667,
+     5.45
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Estos reinos, enfrentados entre sí, hacían frontera con los pequeños Estados ashanti, llamados oman, que estaban dirigidos por un jefe o hene. La presencia europea en la región comenzó con la erección del fuerte de San Jorge de la Mina, construido en la costa por los portugueses en 1482, a la que siguió la del de Santo Antonio de Axim en 1486.",
+    "en": "The lands within the Asante Kingdom were also rich in river-gold, cocoa and kola nuts, and the Asante were soon trading with the Portuguese at coastal fort Sao Jorge da Mina, later Elmina, and with the Hausa states."
+   },
+   "videoQuery": [
+    "Asante Empire Economy",
+    "Asante Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio asante, Imperio ashanti fue un imperio y reino creado por los ashanti o asantes, etnia perteneciente al grupo de los akan, desde 1701 hasta 1957.",
+   "Ocupó las tierras cercanas a la Costa de Oro, en el África Occidental, en lo que hoy es Ghana.",
+   "Los akan crearon su primer Estado en el siglo XIII.",
+   "Estos reinos, enfrentados entre sí, hacían frontera con los pequeños Estados ashanti, llamados oman, que estaban dirigidos por un jefe o hene."
+  ],
+  "en": [
+   "The Asante Empire, also known as the Ashanti Empire, was an Akan state that lasted from 1701 to 1902, in what is now modern-day Ghana.",
+   "The variant name \"Ashanti\" comes from British reports transcribing \"Asante\" as the British heard it pronounced, as-hanti.",
+   "The name Asante means \"because of war\".",
+   "The lands within the Asante Kingdom were also rich in river-gold, cocoa and kola nuts, and the Asante were soon trading with the Portuguese at coastal fort Sao Jorge da Mina, later Elmina, and with the Hausa states."
+  ]
+ }
+}

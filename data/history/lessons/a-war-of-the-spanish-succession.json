@@ -1,0 +1,291 @@
+{
+ "id": "a-war-of-the-spanish-succession",
+ "title": {
+  "es": "Guerra de sucesión española",
+  "en": "War of the Spanish Succession"
+ },
+ "era": {
+  "year": [
+   1685,
+   1714
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:War of the Spanish Succession",
+  "es:Guerra de sucesión española"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra de sucesión española",
+    "en": "War of the Spanish Succession"
+   },
+   "year": 1701,
+   "card": {
+    "es": "1701",
+    "en": "1701"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "840"
+   ],
+   "text": {
+    "es": "La guerra de sucesión española fue una guerra internacional entre grandes potencias europeas que duró desde 1701 hasta la firma del Tratado de Utrecht en 1714.",
+    "en": "The War of the Spanish Succession was a European great power conflict. The death of King Charles II of Spain in November 1700 without children led to a succession crisis between Philip of Anjou and Charles of Austria."
+   },
+   "photo": "Final_War_of_the_Spanish_Succession_Collage.jpg",
+   "videoQuery": [
+    "War of the Spanish Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra de sucesión española",
+    "en": "Background"
+   },
+   "year": 1700,
+   "card": {
+    "es": "1700",
+    "en": "1700"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tuvo como causa fundamental la muerte sin descendencia de Carlos II de España, último representante de la Casa de Habsburgo, en noviembre de 1700, lo que dio lugar a una lucha por el control del Imperio español entre los partidarios de las dinastías reclamantes de los Borbones y los Habsburgo.",
+    "en": "Charles II of Spain became king in 1665 at the age of four, and a combination of poor health and lack of children meant who succeeded him was a long-standing European diplomatic issue."
+   },
+   "videoQuery": [
+    "War of the Spanish Succession Background",
+    "War of the Spanish Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "Situación política previa",
+    "en": "Partition treaties"
+   },
+   "year": 1700,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "De las dos hijas de Felipe III de España, la mayor, Ana, se casó con Luis XIII de Francia, y la menor, María Ana, con el futuro emperador de los Habsburgo, Fernando III.",
+    "en": "Unlike France or Austria, the Spanish throne could be inherited by and through women. This allowed Charles' sisters Maria Theresa and Margaret Theresa to pass their rights onto the children of their respective marriages with Louis XIV and Emperor Leopold."
+   },
+   "videoQuery": [
+    "War of the Spanish Succession Partition treaties",
+    "War of the Spanish Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "Situación política previa",
+    "en": "Partition treaties"
+   },
+   "year": 1685,
+   "card": {
+    "es": "1685",
+    "en": "1685"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Dos hijos de estos matrimonios, Luis XIV y el emperador Leopoldo I, respectivamente, se casaron con sus primas españolas María Teresa y Margarita Teresa, hijas de Felipe IV y hermanas de Carlos II.",
+    "en": "Louis sought to secure his \"rights\" by ignoring the Spanish and negotiating directly with William III of England, main co-ordinator of the Grand Alliance. Leopold and Margaret had a daughter Maria Antonia, who married Maximilian II Emanuel, Elector of Bavaria in 1685, and in 1692, they had a son, Joseph Ferdinand."
+   },
+   "videoQuery": [
+    "War of the Spanish Succession Partition treaties",
+    "War of the Spanish Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "Felipe V sube al trono",
+    "en": "Strategic objectives by participant"
+   },
+   "year": 1701,
+   "card": {
+    "es": "1701",
+    "en": "1701"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Felipe de Anjou entró en España por Vera de Bidasoa, llegando a Madrid el 17 de febrero de 1701. El pueblo madrileño, hastiado del largo y agónico reinado de Carlos II, lo recibió con una alegría delirante y con esperanzas de renovación. Pronto el nuevo rey Felipe V de España, sería conocido, no sin cierta ironía, con el sobrenombre de el Animoso.",
+    "en": "The Spanish empire remained a global power in 1701, supported by large imports of silver bullion from mines in the Americas. However, most of this income was already committed to holders of government debt or foreign merchants, often years in advance."
+   },
+   "videoQuery": [
+    "War of the Spanish Succession Strategic objectives by participant",
+    "War of the Spanish Succession"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Felipe de Anjou entró en España por Vera de Bidasoa, llegando a Madrid el 17 de febrero de ____.»",
+     "en": "Which year is missing? “The Spanish empire remained a global power in ____, supported by large imports of silver bullion from mines in the Americas.”"
+    },
+    "options": [
+     {
+      "es": "1701",
+      "en": "1701"
+     },
+     {
+      "es": "1700",
+      "en": "1700"
+     },
+     {
+      "es": "1702",
+      "en": "1702"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Felipe de Anjou entró en España por Vera de Bidasoa, llegando a Madrid el 17 de febrero de 1701.",
+     "en": "The Spanish empire remained a global power in 1701, supported by large imports of silver bullion from mines in the Americas."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Felipe V sube al trono",
+    "en": "Military campaigns; 1701–1708"
+   },
+   "year": 1701,
+   "card": {
+    "es": "1701",
+    "en": "1701"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Fue ungido como rey en Toledo por el cardenal Portocarrero y proclamado como tal por las Cortes de Castilla reunidas el 8 de mayo de 1701 en el Real Monasterio de San Jerónimo. El 17 de septiembre Felipe V juró los Fueros del Reino de Aragón y luego se dirigió a Barcelona donde había convocado las Cortes catalanas.",
+    "en": "In 1701, French troops occupied both cities and Victor Amadeus II, Duke of Savoy, allied with France, his daughter Maria Luisa marrying Philip V. In May 1701, an Imperial army under Prince Eugene of Savoy moved into Northern Italy; by February 1702, victories at Carpi, Chiari and Cremona forced the French behind the Adda river."
+   },
+   "videoQuery": [
+    "War of the Spanish Succession Military campaigns; 1701–1708",
+    "War of the Spanish Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "El comienzo de la guerra (1701-1705)",
+    "en": "Towards peace; 1709–1715"
+   },
+   "year": 1708,
+   "card": {
+    "es": "1708",
+    "en": "1708"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Guerra de Sucesión Española tuvo la complejidad de cualquier gran guerra librada entre dos grupos de aliados cuyos intereses y ambiciones a veces estaban en marcado conflicto.",
+    "en": "By the end of 1708, the French had withdrawn from Northern Italy, while the maritime powers controlled the Spanish Netherlands, and secured the borders of the Dutch Republic; in the Mediterranean, the maritime powers had achieved naval supremacy, and Britain acquired permanent bases in Gibraltar and Menorca."
+   },
+   "videoQuery": [
+    "War of the Spanish Succession Towards peace; 1709–1715",
+    "War of the Spanish Succession"
+   ]
+  },
+  {
+   "title": {
+    "es": "La guerra se alarga (1706-1710)",
+    "en": "Aftermath"
+   },
+   "year": 1706,
+   "card": {
+    "es": "1706",
+    "en": "1706"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la rendición de Barcelona, Felipe V intentó recuperar la capital del Principado de Cataluña y un ejército borbónico integrado por 18 000 hombres a las órdenes del duque de Noailles y del mariscal Tessé inició el sitio de Barcelona de 1706 el 3 de abril, mientras el propio Felipe V se instalaba en Sarriá.…",
+    "en": "Article II of the Peace of Utrecht included the stipulation \"because of the great danger which threatened the liberty and safety of all Europe, from the too-close conjunction of the kingdoms of Spain and France,... the same person should never become King of both kingdoms.\" Some historians view this as a key point in the…"
+   },
+   "videoQuery": [
+    "War of the Spanish Succession Aftermath",
+    "War of the Spanish Succession"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra de sucesión española fue una guerra internacional entre grandes potencias europeas que duró desde 1701 hasta la firma del Tratado de Utrecht en 1714.",
+   "De las dos hijas de Felipe III de España, la mayor, Ana, se casó con Luis XIII de Francia, y la menor, María Ana, con el futuro emperador de los Habsburgo, Fernando III.",
+   "Fue ungido como rey en Toledo por el cardenal Portocarrero y proclamado como tal por las Cortes de Castilla reunidas el 8 de mayo de 1701 en el Real Monasterio de San Jerónimo.",
+   "Tras la rendición de Barcelona, Felipe V intentó recuperar la capital del Principado de Cataluña y un ejército borbónico integrado por 18 000 hombres a las órdenes del duque de Noailles y del mariscal Tessé inició el sitio de Barcelona de 1706 el 3 de abril, mientras el propio Felipe V se instalaba en Sarriá.…"
+  ],
+  "en": [
+   "The War of the Spanish Succession was a European great power conflict.",
+   "Unlike France or Austria, the Spanish throne could be inherited by and through women.",
+   "In 1701, French troops occupied both cities and Victor Amadeus II, Duke of Savoy, allied with France, his daughter Maria Luisa marrying Philip V. In May 1701, an Imperial army under Prince Eugene of Savoy moved into Northern Italy; by February 1702, victories at Carpi, Chiari and Cremona forced the French behind the Adda river.",
+   "Article II of the Peace of Utrecht included the stipulation \"because of the great danger which threatened the liberty and safety of all Europe, from the too-close conjunction of the kingdoms of Spain and France,... the same person should never become King of both kingdoms.\" Some historians view this as a key point in the…"
+  ]
+ }
+}

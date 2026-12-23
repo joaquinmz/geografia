@@ -1,0 +1,251 @@
+{
+ "id": "a-iron-curtain",
+ "title": {
+  "es": "Cortina de Hierro",
+  "en": "Iron Curtain"
+ },
+ "era": {
+  "year": [
+   1939,
+   1989
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Iron Curtain",
+  "es:Cortina de Hierro"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Cortina de Hierro",
+    "en": "Iron Curtain"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     15.8736,
+     48.8758
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "200",
+    "276",
+    "278",
+    "380",
+    "810",
+    "246"
+   ],
+   "markers": [
+    {
+     "at": [
+      15.8736,
+      48.8758
+     ],
+     "label": {
+      "es": "Cortina de Hierro",
+      "en": "Iron Curtain"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "Los términos cortina de hierro y telón de acero son dos locuciones históricas empleadas para traducir las expresiones Eiserner Vorhang y Iron Curtain, respectivamente. Ambas hacen referencia a la frontera política, ideológica y, en algunos casos, también física entre la Europa Occidental y la Europa Oriental, tras la Segunda Guerra Mundial.",
+    "en": "The Iron Curtain was the political and physical boundary that divided Europe from the end of World War II in 1945 until the end of the Cold War in 1990/1991."
+   },
+   "photo": "Iron_Curtain_map.svg",
+   "videoQuery": [
+    "Iron Curtain"
+   ]
+  },
+  {
+   "title": {
+    "es": "Origen",
+    "en": "Pre-Cold War usage"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     15.8736,
+     48.8758
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En Alemania, la locución fue usada por Joseph Goebbels, ministro de Propaganda nazi, y Lutz Schwerin von Krosigk, último canciller de Alemania antes de establecerse la Comisión Aliada de Control, en mayo de 1945.",
+    "en": "Historically, iron safety curtains were installed on theater stages to slow the spread of fire. Perhaps the first recorded application of the term \"iron curtain\" to Soviet Russia was in Vasily Rozanov's 1918 polemic The Apocalypse of Our Time."
+   },
+   "videoQuery": [
+    "Iron Curtain Pre-Cold War usage",
+    "Iron Curtain"
+   ]
+  },
+  {
+   "title": {
+    "es": "Origen",
+    "en": "Pre-Cold War usage"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     15.8736,
+     48.8758
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Goebbels declaró el 25 de febrero de 1945 en un artículo titulado «El Año 2000», en el periódico semanal Das Reich: A su vez, Winston Churchill utilizó la versión inglesa de la expresión para referirse a la frontera física e ideológica que dividió a Europa en dos bloques después de la Segunda Guerra Mundial.",
+    "en": "It is possible that Churchill read it there following the publication of the book's English translation in 1920. With clanging, creaking, and squeaking, an iron curtain is lowering over Russian History."
+   },
+   "videoQuery": [
+    "Iron Curtain Pre-Cold War usage",
+    "Iron Curtain"
+   ]
+  },
+  {
+   "title": {
+    "es": "Después de la Segunda Guerra Mundial",
+    "en": "During the Cold War"
+   },
+   "year": 1939,
+   "card": {
+    "es": "1939",
+    "en": "1939"
+   },
+   "camera": {
+    "center": [
+     15.8736,
+     48.8758
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La división también se hizo patente en dos sistemas militares contrapuestos, la Organización del Tratado del Atlántico Norte y el Pacto de Varsovia, así como en las alianzas económicas, el Plan Marshall por un lado y el Consejo de Ayuda Mutua Económica por otro.",
+    "en": "During the summer of 1939, after conducting negotiations both with a British-French group and with Nazi Germany regarding potential military and political agreements, the Soviet Union and Nazi Germany signed the German–Soviet Commercial Agreement and the Molotov–Ribbentrop Pact, named after the foreign secretaries of the two countries, which included a secret agreement to split Poland and Eastern Europe between the two states."
+   },
+   "videoQuery": [
+    "Iron Curtain During the Cold War",
+    "Iron Curtain"
+   ]
+  },
+  {
+   "title": {
+    "es": "Después de la Segunda Guerra Mundial",
+    "en": "Fall"
+   },
+   "year": 1989,
+   "card": {
+    "es": "1989",
+    "en": "1989"
+   },
+   "camera": {
+    "center": [
+     15.8736,
+     48.8758
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Esta división en dos bloques enfrentados en sus concepciones políticas, militares y económicas dio lugar a la situación conocida como Guerra Fría.",
+    "en": "He also initiated the policies of glasnost and perestroika. A wave of revolutions occurred throughout the Eastern Bloc in 1989."
+   },
+   "videoQuery": [
+    "Iron Curtain Fall",
+    "Iron Curtain"
+   ]
+  },
+  {
+   "title": {
+    "es": "Caída",
+    "en": "Fall"
+   },
+   "year": 1989,
+   "camera": {
+    "center": [
+     15.8736,
+     48.8758
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras un periodo de estancamiento económico y político bajo Brezhnev y sus sucesores inmediatos, la Unión Soviética disminuyó su intervención en la política del Bloque del Este.",
+    "en": "Following a period of economic and political stagnation under Brezhnev and his immediate successors, the Soviet Union decreased its intervention in Eastern Bloc politics. Mikhail Gorbachev decreased adherence to the Brezhnev Doctrine, which held that if socialism were threatened in any state then other socialist governments had an obligation to intervene to preserve it, in favor of the \"Sinatra Doctrine\"."
+   },
+   "videoQuery": [
+    "Iron Curtain Fall",
+    "Iron Curtain"
+   ]
+  },
+  {
+   "title": {
+    "es": "Caída",
+    "en": "Analogous terms"
+   },
+   "year": 1989,
+   "camera": {
+    "center": [
+     15.8736,
+     48.8758
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Mijaíl Gorbachov redujo la adhesión a la doctrina Brézhnev, que sostenía que si el socialismo se veía amenazado en algún estado, los demás gobiernos socialistas tenían la obligación de intervenir para preservarlo, en favor de la \"Doctrina Sinatra\".",
+    "en": "Throughout the Cold War the term \"curtain\" would become a common euphemism for boundaries – physical or ideological – between socialist and capitalist states. An analogue of the Iron Curtain, the Bamboo Curtain, surrounded the People's Republic of China."
+   },
+   "videoQuery": [
+    "Iron Curtain Analogous terms",
+    "Iron Curtain"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "Los términos cortina de hierro y telón de acero son dos locuciones históricas empleadas para traducir las expresiones Eiserner Vorhang y Iron Curtain, respectivamente.",
+   "Goebbels declaró el 25 de febrero de 1945 en un artículo titulado «El Año 2000», en el periódico semanal Das Reich: A su vez, Winston Churchill utilizó la versión inglesa de la expresión para referirse a la frontera física e ideológica que dividió a Europa en dos bloques después de la Segunda Guerra Mundial.",
+   "Esta división en dos bloques enfrentados en sus concepciones políticas, militares y económicas dio lugar a la situación conocida como Guerra Fría.",
+   "Mijaíl Gorbachov redujo la adhesión a la doctrina Brézhnev, que sostenía que si el socialismo se veía amenazado en algún estado, los demás gobiernos socialistas tenían la obligación de intervenir para preservarlo, en favor de la \"Doctrina Sinatra\"."
+  ],
+  "en": [
+   "The Iron Curtain was the political and physical boundary that divided Europe from the end of World War II in 1945 until the end of the Cold War in 1990/1991.",
+   "It is possible that Churchill read it there following the publication of the book's English translation in 1920.",
+   "He also initiated the policies of glasnost and perestroika.",
+   "Throughout the Cold War the term \"curtain\" would become a common euphemism for boundaries – physical or ideological – between socialist and capitalist states."
+  ]
+ }
+}

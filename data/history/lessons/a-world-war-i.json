@@ -1,0 +1,283 @@
+{
+ "id": "a-world-war-i",
+ "title": {
+  "es": "Primera Guerra Mundial",
+  "en": "World War I"
+ },
+ "era": {
+  "year": [
+   1914,
+   1919
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:World War I",
+  "es:Primera Guerra Mundial"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Primera Guerra Mundial",
+    "en": "World War I"
+   },
+   "year": 1918,
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "156"
+   ],
+   "text": {
+    "es": "La Primera Guerra Mundial, también conocida como la Gran Guerra, fue un conflicto mundial entre dos coaliciones: los Aliados y las Potencias Centrales. Los combates tuvieron lugar principalmente en Europa y Oriente Medio, así como en partes de África y Asia-Pacífico.",
+    "en": "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides."
+   },
+   "photo": "Bataille_de_Verdun_1916.jpg",
+   "videoQuery": [
+    "World War I"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primera Guerra Mundial",
+    "en": "Names"
+   },
+   "year": 1914,
+   "card": {
+    "es": "1914",
+    "en": "1914"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En Europa los combates se caracterizaron por la guerra de trincheras, el uso generalizado de artillería, ametralladoras, armas químicas y la introducción de tanques y aviones.",
+    "en": "Before World War II, the events of 1914–1918 were commonly referred to as the Great War or simply the World War. In August 1914, The Independent stated of the conflict, \"This is the Great War."
+   },
+   "videoQuery": [
+    "World War I Names",
+    "World War I"
+   ]
+  },
+  {
+   "title": {
+    "es": "Nombres",
+    "en": "Casualties"
+   },
+   "year": 1914,
+   "card": {
+    "es": "1914",
+    "en": "1914"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Antes de la Segunda Guerra Mundial, los acontecimientos de 1914-1918 se conocían comúnmente como la Gran Guerra o, simplemente, la Primera Guerra Mundial. En agosto de 1914, la revista The Independent escribió: «Esta es la Gran Guerra.",
+    "en": "The total number of deaths includes between 9 and 11 million military personnel, with an estimated civilian death toll of about 6 to 13 million. Of the 60 million European military personnel who were mobilised from 1914 to 1918, an estimated 8 million were killed, 7 million were permanently disabled, and 15 million were seriously injured."
+   },
+   "videoQuery": [
+    "World War I Casualties",
+    "World War I"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Prelude"
+   },
+   "year": 1914,
+   "card": {
+    "es": "1914",
+    "en": "1914"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1914, Europa estaba en el cenit de su dominio mundial. Tras la Revolución Industrial y la explosión demográfica, Europa había logrado establecer una dominación política, económica y militar a nivel mundial, basada en una abrumadora superioridad técnica e intelectual.",
+    "en": "On 28 June 1914, Archduke Franz Ferdinand of Austria, heir presumptive to Emperor Franz Joseph I of Austria, visited Sarajevo, the capital of the recently annexed Bosnia and Herzegovina. Cvjetko Popović, Gavrilo Princip, Nedeljko Čabrinović, Trifko Grabež, Vaso Čubrilović and Muhamed Mehmedbašić, from the movement known as Young Bosnia, took up positions along the Archduke's motorcade route, to assassinate him."
+   },
+   "videoQuery": [
+    "World War I Prelude",
+    "World War I"
+   ]
+  },
+  {
+   "title": {
+    "es": "Preludio",
+    "en": "Progress of the war"
+   },
+   "year": 1914,
+   "card": {
+    "es": "1914",
+    "en": "1914"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 28 de junio de 1914, el archiduque Francisco Fernando de Austria visitó Sarajevo, la capital de Bosnia. Allí, un grupo de seis militantes de la organización revolucionaria Joven Bosnia, grupo juvenil de la organización secreta Mano Negra, se habían reunido en la calle donde estaba previsto que pasara la caravana del archiduque con la intención de asesinarlo.",
+    "en": "Germany promised to support Austria-Hungary's invasion of Serbia, but interpretations of what this meant differed. Previously tested deployment plans had been replaced early in 1914, but those had never been tested in exercises."
+   },
+   "videoQuery": [
+    "World War I Progress of the war",
+    "World War I"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El 28 de junio de ____, el archiduque Francisco Fernando de Austria visitó Sarajevo, la capital de Bosnia.»",
+     "en": "Which year is missing? “Previously tested deployment plans had been replaced early in ____, but those had never been tested in exercises.”"
+    },
+    "options": [
+     {
+      "es": "1914",
+      "en": "1914"
+     },
+     {
+      "es": "1915",
+      "en": "1915"
+     },
+     {
+      "es": "1916",
+      "en": "1916"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "El 28 de junio de 1914, el archiduque Francisco Fernando de Austria visitó Sarajevo, la capital de Bosnia.",
+     "en": "Previously tested deployment plans had been replaced early in 1914, but those had never been tested in exercises."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "La guerra",
+    "en": "Aftermath"
+   },
+   "year": 1919,
+   "card": {
+    "es": "1919",
+    "en": "1919"
+   },
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los países beligerantes creyeron que se trataría de una guerra corta, y ambos bandos esperaban conseguir una victoria fácil y demoledora.",
+    "en": "Belgium and Serbia were badly damaged, as was France, with 1.4 million soldiers dead, not counting other casualties. Germany and Russia were similarly affected. A formal state of war between the two sides persisted for another seven months, until the signing of the Treaty of Versailles with Germany on 28 June 1919."
+   },
+   "videoQuery": [
+    "World War I Aftermath",
+    "World War I"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reclutamiento",
+    "en": "Soldiers' experiences"
+   },
+   "year": 1919,
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El reclutamiento fue común en la mayoría de países europeos. Sin embargo, este fue controvertido en los países anglosajones, especialmente entre los grupos minoritarios étnicos como los católicos en Irlanda y Australia y las zonas francófonas de Canadá.",
+    "en": "Conscription was common in most European countries, but was controversial in English-speaking countries. It was especially unpopular among minority ethnicities, especially the Irish Catholics in Ireland, Australia, and the French Catholics in Canada."
+   },
+   "videoQuery": [
+    "World War I Soldiers' experiences",
+    "World War I"
+   ]
+  },
+  {
+   "title": {
+    "es": "La experiencia de los soldados",
+    "en": "Economic effects"
+   },
+   "year": 1919,
+   "camera": {
+    "center": [
+     103.45,
+     35.84
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los soldados británicos fueron inicialmente voluntarios, aunque cada vez más fueron reclutados por la fuerza. A los veteranos que sobrevivían y regresaban a casa se les censuraba el relato de sus experiencias y con el tiempo formaron asociaciones de veteranos o «legiones».",
+    "en": "Macro- and micro-economic consequences devolved from the war. Families were altered by the departure of many men. With the death or absence of the primary wage earner, women were forced into the workforce in unprecedented numbers."
+   },
+   "videoQuery": [
+    "World War I Economic effects",
+    "World War I"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Primera Guerra Mundial, también conocida como la Gran Guerra, fue un conflicto mundial entre dos coaliciones: los Aliados y las Potencias Centrales.",
+   "Antes de la Segunda Guerra Mundial, los acontecimientos de 1914-1918 se conocían comúnmente como la Gran Guerra o, simplemente, la Primera Guerra Mundial.",
+   "Los países beligerantes creyeron que se trataría de una guerra corta, y ambos bandos esperaban conseguir una victoria fácil y demoledora.",
+   "Los soldados británicos fueron inicialmente voluntarios, aunque cada vez más fueron reclutados por la fuerza."
+  ],
+  "en": [
+   "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers.",
+   "The total number of deaths includes between 9 and 11 million military personnel, with an estimated civilian death toll of about 6 to 13 million.",
+   "Belgium and Serbia were badly damaged, as was France, with 1.4 million soldiers dead, not counting other casualties.",
+   "Macro- and micro-economic consequences devolved from the war."
+  ]
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "id": "a-mexican-war-of-independence",
+ "title": {
+  "es": "Independencia de México",
+  "en": "Mexican War of Independence"
+ },
+ "era": {
+  "year": [
+   1808,
+   1821
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Mexican War of Independence",
+  "es:Independencia de México"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Independencia de México",
+    "en": "Mexican War of Independence"
+   },
+   "year": 1810,
+   "camera": {
+    "center": [
+     -3.68,
+     40.42
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La independencia de México fue la consecuencia de un proceso político y social resuelto por las armas, que puso fin al dominio español mediante una guerra civil multifacética. Tuvo lugar en la mayor parte de los territorios de Nueva España, y dio como resultado el surgimiento del Primer Imperio mexicano.",
+    "en": "The Mexican War of Independence was an armed conflict and political movement that eventually resulted in Mexico's independence from the Spanish Empire. It was not a single, coherent event, but local and regional struggles that occurred within the same period, and can be considered a revolutionary civil war."
+   },
+   "photo": "Collage_Independencia.jpg",
+   "videoQuery": [
+    "Mexican War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Independencia de México",
+    "en": "Prior challenges to crown rule"
+   },
+   "year": 1810,
+   "card": {
+    "es": "1810",
+    "en": "1810"
+   },
+   "camera": {
+    "center": [
+     -3.68,
+     40.42
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La pérdida de esta posesión tuvo una importancia decisiva para la economía del Imperio español, ya que los ingresos mexicanos representaban el ochenta por ciento del total de los caudales americanos al final del periodo colonial. La guerra por la independencia mexicana comenzó el día 16 de septiembre de 1810, y terminó con la entrada…",
+    "en": "Despite these murmurings of independence, serious challenges to Spanish imperial power before 1810 were rare and relatively isolated. One early challenge to Spanish crown authority came after the introduction of the New Laws in 1542 by Charles V, Holy Roman Emperor."
+   },
+   "videoQuery": [
+    "Mexican War of Independence Prior challenges to crown rule",
+    "Mexican War of Independence"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La guerra por la independencia mexicana comenzó el día 16 de septiembre de ____, y terminó con la entrada…»",
+     "en": "Which year is missing? “Despite these murmurings of independence, serious challenges to Spanish imperial power before ____ were rare and relatively isolated.”"
+    },
+    "options": [
+     {
+      "es": "1811",
+      "en": "1811"
+     },
+     {
+      "es": "1809",
+      "en": "1809"
+     },
+     {
+      "es": "1810",
+      "en": "1810"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "La guerra por la independencia mexicana comenzó el día 16 de septiembre de 1810, y terminó con la entrada…",
+     "en": "Despite these murmurings of independence, serious challenges to Spanish imperial power before 1810 were rare and relatively isolated."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Prior challenges to crown rule"
+   },
+   "year": 1810,
+   "camera": {
+    "center": [
+     -3.68,
+     40.42
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La sociedad novohispana estaba dividida en varios estratos, cuya posición estaba condicionada por cuestiones de orden económico, cultural y político. Una de ellas era su papel respecto a la posesión de los bienes económicos.",
+    "en": "There is evidence that even from an early period in post-conquest Mexican history, some began articulating the idea of a separate Mexican identity, though at the time this would have occurred only among elite Creole circles."
+   },
+   "videoQuery": [
+    "Mexican War of Independence Prior challenges to crown rule",
+    "Mexican War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Age of Revolution, Spain and New Spain"
+   },
+   "year": 1808,
+   "card": {
+    "es": "1808",
+    "en": "1808"
+   },
+   "camera": {
+    "center": [
+     -3.68,
+     40.42
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Había un grupo muy pequeño de personas que controlaban la mayor parte de la riqueza, mientras que la gran parte de la población era pobre. Los pueblos indígenas debían pagar un tributo al gobierno y estaban sujetos a un régimen de autoridad que, por ambiguo, provocaba numerosas confrontaciones entre españoles, criollos y mestizos.",
+    "en": "In the early 19th century, the Age of Revolution was already underway when the 1808 Napoleonic invasion of the Iberian Peninsula destabilized not only Spain but also Spain's overseas possessions."
+   },
+   "videoQuery": [
+    "Mexican War of Independence Age of Revolution, Spain and New Spain",
+    "Mexican War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Crisis política de Nueva España en 1808-1810",
+    "en": "French invasion of Spain and political crisis in New Spain, 1808–1809"
+   },
+   "year": 1808,
+   "card": {
+    "es": "1808",
+    "en": "1808"
+   },
+   "camera": {
+    "center": [
+     -3.68,
+     40.42
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La noticia del Motín de Aranjuez llegó a Ciudad de México el 8 de junio de 1808. El virrey José de Iturrigaray, elegido por intervención del primer ministro Manuel Godoy, se mostró consternado por los sucesos y por el apoyo de los españoles peninsulares residentes en Nueva España al partido fernandista. No obstante, ordenó los…",
+    "en": "The Napoleonic invasion of the Iberian Peninsula destabilized not only Spain but also Spain's overseas possessions. The viceroy was the \"king's living image\" in New Spain. In 1808 viceroy José de Iturrigaray was in office when Napoleon's forces invaded Iberia and deposed the Spanish monarch Charles IV and Napoleon's brother Joseph was declared the monarch."
+   },
+   "videoQuery": [
+    "Mexican War of Independence French invasion of Spain and political crisis in New Spain, 1808–1809",
+    "Mexican War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Inicio de la guerra (1810-1811)",
+    "en": "The Hidalgo revolt, 1810–1811"
+   },
+   "year": 1810,
+   "card": {
+    "es": "1810",
+    "en": "1810"
+   },
+   "camera": {
+    "center": [
+     -3.68,
+     40.42
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La etapa de inicio de la Guerra de Independencia de México corresponde al levantamiento popular encabezado por Miguel Hidalgo y Costilla. Descubiertos por los españoles, los conspiradores de Querétaro no tuvieron otra alternativa que ir a las armas en una fecha anticipada a la planeada originalmente.",
+    "en": "Miguel Hidalgo y Costilla is now considered the father of the Mexican nation and its independence. His uprising on 16 September 1810 is considered the spark igniting the Mexican War of Independence."
+   },
+   "videoQuery": [
+    "Mexican War of Independence The Hidalgo revolt, 1810–1811",
+    "Mexican War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Segunda etapa: Organización (1811-1815)",
+    "en": "French invasion of Spain and political crisis in New Spain, 1808–1809"
+   },
+   "year": 1811,
+   "card": {
+    "es": "1811",
+    "en": "1811"
+   },
+   "camera": {
+    "center": [
+     -3.68,
+     40.42
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La llamada etapa de organización de la guerra independentista de México comprende los sucesos bélicos y políticos ocurridos entre el momento en que Ignacio López Rayón fue nombrado jefe de las fuerzas insurgentes en Saltillo el 16 de marzo de 1811 — poco antes de que Hidalgo, Allende, Aldama, Jiménez y otros jefes insurgentes fueran…",
+    "en": "This turn of events set off a crisis of legitimacy. Viceroy Iturrigaray had been appointed by Charles IV, so his legitimacy to rule was not in doubt. In Mexico City, the city council, a stronghold of American-born Spaniards, began promoting ideas of autonomy for New Spain, and declaring New Spain to be on an equal basis to Spain."
+   },
+   "videoQuery": [
+    "Mexican War of Independence French invasion of Spain and political crisis in New Spain, 1808–1809",
+    "Mexican War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Tercera etapa: Resistencia, guerra de guerrillas (1815-1820)",
+    "en": "The Hidalgo revolt, 1810–1811"
+   },
+   "year": 1811,
+   "camera": {
+    "center": [
+     -3.68,
+     40.42
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la muerte de Morelos, los grupos insurgentes lucharon de manera aislada; aproximadamente veinte mil rebeldes continuaron en pie de lucha. Las fuerzas más disciplinadas de los insurgentes se encontraban distribuidas de la siguiente manera: Manuel Mier y Terán en Tehuacán, Guadalupe Victoria en Puente de Rey, José Francisco Osorno en Zacatlán y los llanos…",
+    "en": "He inspired tens of thousands of ordinary men to follow him, but did not organize them into a disciplined fighting force or have a broad military strategy, but he did want to get rid of the old order."
+   },
+   "videoQuery": [
+    "Mexican War of Independence The Hidalgo revolt, 1810–1811",
+    "Mexican War of Independence"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La independencia de México fue la consecuencia de un proceso político y social resuelto por las armas, que puso fin al dominio español mediante una guerra civil multifacética.",
+   "La sociedad novohispana estaba dividida en varios estratos, cuya posición estaba condicionada por cuestiones de orden económico, cultural y político.",
+   "La etapa de inicio de la Guerra de Independencia de México corresponde al levantamiento popular encabezado por Miguel Hidalgo y Costilla.",
+   "Tras la muerte de Morelos, los grupos insurgentes lucharon de manera aislada; aproximadamente veinte mil rebeldes continuaron en pie de lucha."
+  ],
+  "en": [
+   "The Mexican War of Independence was an armed conflict and political movement that eventually resulted in Mexico's independence from the Spanish Empire.",
+   "There is evidence that even from an early period in post-conquest Mexican history, some began articulating the idea of a separate Mexican identity, though at the time this would have occurred only among elite Creole circles.",
+   "Miguel Hidalgo y Costilla is now considered the father of the Mexican nation and its independence.",
+   "He inspired tens of thousands of ordinary men to follow him, but did not organize them into a disciplined fighting force or have a broad military strategy, but he did want to get rid of the old order."
+  ]
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "id": "a-american-revolution",
+ "title": {
+  "es": "Revolución de las Trece Colonias",
+  "en": "American Revolution"
+ },
+ "era": {
+  "year": [
+   1763,
+   1830
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:American Revolution",
+  "es:Revolución de las Trece Colonias"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución de las Trece Colonias",
+    "en": "American Revolution"
+   },
+   "year": 1763,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "840"
+   ],
+   "text": {
+    "es": "La Revolución de las Trece Colonias, Revolución estadounidense, Revolución de Estados Unidos o Revolución Americana fue el proceso revolucionario de las Trece Colonias Británicas en Norteamérica que culminaría con la independencia de Estados Unidos.",
+    "en": "The American Revolution was a political movement in the Thirteen Colonies of Great Britain. It began as a colonial rebellion and evolved into a revolution, the result of which was the creation of the United States following the revolutionaries’ victory in the American Revolutionary War and British recognition of their sovereign independence in the Treaty of Paris."
+   },
+   "photo": "Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+   "videoQuery": [
+    "American Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Revolución de las Trece Colonias",
+    "en": "Origins"
+   },
+   "year": 1763,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al ser al mismo tiempo un proceso revolucionario y un proceso de descolonización, esta revolución significó transformaciones y conflictos internos y un conflicto exterior, entre las «Trece Colonias» británicas de América del Norte y su metrópoli. De este proceso surgiría una nueva nación, que se estableció jurídicamente en textos de gran trascendencia, como la Declaración de Independencia y la Constitución.",
+    "en": "After the Glorious Revolution in England, the British had adopted a strict trade policy of \"salutary neglect,\" whereby the Thirteen Colonies were largely left to govern themselves."
+   },
+   "videoQuery": [
+    "American Revolution Origins",
+    "American Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "«Injurias y usurpaciones»",
+    "en": "Military hostilities begin"
+   },
+   "year": 1775,
+   "card": {
+    "es": "1775",
+    "en": "1775"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La época revolucionaria se inició cuando llegó a su fin la amenaza militar francesa sobre las colonias británicas de América del Norte.",
+    "en": "King George III declared Massachusetts to be in a state of rebellion in February 1775 and the British garrison received orders to seize the rebels' weapons and arrest their leaders, resulting in the Battles of Lexington and Concord on April 19, 1775."
+   },
+   "videoQuery": [
+    "American Revolution Military hostilities begin",
+    "American Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "«Injurias y usurpaciones»",
+    "en": "Military hostilities begin"
+   },
+   "year": 1775,
+   "card": {
+    "es": "1775",
+    "en": "1775"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A pesar de la victoria del bando británico, en el que lucharon los colonos, quedaron frustradas las expectativas tanto de los minutemen y milicianos de a pie como de los colonos más ambiciosos que, habiendo demostrado en la guerra su capacidad y liderazgo, no tenían posibilidades de hacer carrera política o militar frente a los…",
+    "en": "The Patriots assembled a militia 15,000 strong and laid siege to Boston, occupied by 6500 British soldiers. The Second Continental Congress convened in Philadelphia on June 14, 1775. The congress was divided on the best course of action."
+   },
+   "videoQuery": [
+    "American Revolution Military hostilities begin",
+    "American Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra de Independencia",
+    "en": "From rebellion to revolution"
+   },
+   "year": 1775,
+   "card": {
+    "es": "1775",
+    "en": "1775"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Para reprimir a los \"continentales\", los británicos enviaron tropas de combate. En respuesta a ello se movilizaron las milicias de cada colonia, y las hostilidades comenzaron el 19 de abril de 1775.",
+    "en": "Following the Battle of Bunker Hill in June 1775, the Patriots had control of Massachusetts outside Boston's city limits, and the Loyalists suddenly found themselves on the defensive without the protection of the British army."
+   },
+   "videoQuery": [
+    "American Revolution From rebellion to revolution",
+    "American Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En respuesta a ello se movilizaron las milicias de cada colonia, y las hostilidades comenzaron el 19 de abril de ____.»",
+     "en": "Which year is missing? “Following the Battle of Bunker Hill in June ____, the Patriots had control of Massachusetts outside Boston's city limits, and the Loyalists suddenly found themselves on the defensive without the protection of the British army.”"
+    },
+    "options": [
+     {
+      "es": "1774",
+      "en": "1774"
+     },
+     {
+      "es": "1775",
+      "en": "1775"
+     },
+     {
+      "es": "1776",
+      "en": "1776"
+     }
+    ],
+    "answer": 1,
+    "reveal": {
+     "es": "En respuesta a ello se movilizaron las milicias de cada colonia, y las hostilidades comenzaron el 19 de abril de 1775.",
+     "en": "Following the Battle of Bunker Hill in June 1775, the Patriots had control of Massachusetts outside Boston's city limits, and the Loyalists suddenly found themselves on the defensive without the protection of the British army."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "El nuevo sistema político y social",
+    "en": "Defending the revolution"
+   },
+   "year": 1830,
+   "card": {
+    "es": "1830",
+    "en": "1830"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La revolución estadounidense supuso para esa joven sociedad una serie de grandes cambios intelectuales y sociales, como los nuevos ideales republicanos que, debatidos por los \"padres fundadores\", fueron asimilados por la población. La formación de partidos institucionalizados no se produjo hasta la década de 1830, pero en la época revolucionaria había dos tendencias marcadas, mientras…",
+    "en": "However, they seriously misunderstood the depth of support for the American Patriot position, misinterpreting the situation as merely a large-scale riot. The British government believed that they could overawe the Americans by sending a large military and naval force:"
+   },
+   "videoQuery": [
+    "American Revolution Defending the revolution",
+    "American Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historiografía",
+    "en": "Paris peace treaty"
+   },
+   "year": 1830,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La historiografía de la revolución estadounidense es abundantísima, como corresponde al periodo fundacional de una nación que ha pasado a ser el centro de la producción en todos los campos.",
+    "en": "During negotiations in Paris, the American delegation discovered that France supported American independence but no territorial gains, hoping to confine the new nation to the area east of the Appalachian Mountains."
+   },
+   "videoQuery": [
+    "American Revolution Paris peace treaty",
+    "American Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Arte y cultura. La Ilustración estadounidense",
+    "en": "Finance"
+   },
+   "year": 1830,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La mayor parte de los intelectuales y artistas de la época tuvieron un gran protagonismo institucional, y muchos han sido ya citados en el artículo; pero hubo muchos otros, en un verdadero florecimiento de la prensa, las artes, la ciencia y la tecnología.",
+    "en": "Britain's war against the Americans, the French, and the Spanish cost about £100 million. The Treasury borrowed 40 percent of the money that it needed. Britain had a sophisticated financial system based on the wealth of thousands of landowners who supported the government, together with banks and financiers in London."
+   },
+   "videoQuery": [
+    "American Revolution Finance",
+    "American Revolution"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Revolución de las Trece Colonias, Revolución estadounidense, Revolución de Estados Unidos o Revolución Americana fue el proceso revolucionario de las Trece Colonias Británicas en Norteamérica que culminaría con la independencia de Estados Unidos.",
+   "La época revolucionaria se inició cuando llegó a su fin la amenaza militar francesa sobre las colonias británicas de América del Norte.",
+   "La revolución estadounidense supuso para esa joven sociedad una serie de grandes cambios intelectuales y sociales, como los nuevos ideales republicanos que, debatidos por los \"padres fundadores\", fueron asimilados por la población. La formación de partidos institucionalizados no se produjo hasta la década de 1830, pero en la época revolucionaria había dos tendencias marcadas, mientras…",
+   "La mayor parte de los intelectuales y artistas de la época tuvieron un gran protagonismo institucional, y muchos han sido ya citados en el artículo; pero hubo muchos otros, en un verdadero florecimiento de la prensa, las artes, la ciencia y la tecnología."
+  ],
+  "en": [
+   "The American Revolution was a political movement in the Thirteen Colonies of Great Britain.",
+   "King George III declared Massachusetts to be in a state of rebellion in February 1775 and the British garrison received orders to seize the rebels' weapons and arrest their leaders, resulting in the Battles of Lexington and Concord on April 19, 1775.",
+   "However, they seriously misunderstood the depth of support for the American Patriot position, misinterpreting the situation as merely a large-scale riot.",
+   "Britain's war against the Americans, the French, and the Spanish cost about £100 million."
+  ]
+ }
+}

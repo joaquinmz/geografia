@@ -1,0 +1,313 @@
+{
+ "id": "a-second-opium-war",
+ "title": {
+  "es": "Segunda guerra del Opio",
+  "en": "Second Opium War"
+ },
+ "era": {
+  "year": [
+   1842,
+   1860
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Second Opium War",
+  "es:Segunda guerra del Opio"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Segunda guerra del Opio",
+    "en": "Second Opium War"
+   },
+   "year": 1856,
+   "card": {
+    "es": "1856",
+    "en": "1856"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La segunda guerra del Opio, segunda guerra anglo-china, segunda guerra de China o expedición anglo-francesa a China fue un conflicto armado entre el Reino Unido de Gran Bretaña e Irlanda y Francia, por un lado, y la dinastía Qing de China, por otro.",
+    "en": "The Second Opium War, also known as the Second Anglo-Chinese War or Arrow War, was fought between the United Kingdom and France against the Qing dynasty of China between 1856 and 1860."
+   },
+   "photo": "La_bataille_de_Palikiao.jpg",
+   "videoQuery": [
+    "Second Opium War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Preludio",
+    "en": "Prelude"
+   },
+   "year": 1842,
+   "card": {
+    "es": "1842",
+    "en": "1842"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra fue la continuación de la primera guerra del Opio. En 1842, el Tratado de Nankín concedió una indemnización y extraterritorialidad a Gran Bretaña, la apertura de cinco puertos y la cesión de la isla de Hong Kong.",
+    "en": "The war followed on from the First Opium War. In 1842, the Treaty of Nanking granted an indemnity and extraterritoriality to Britain, the opening of five treaty ports, and the cession of Hong Kong Island."
+   },
+   "videoQuery": [
+    "Second Opium War Prelude",
+    "Second Opium War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes históricos",
+    "en": "Names"
+   },
+   "year": 1850,
+   "card": {
+    "es": "1850",
+    "en": "1850"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En la década de 1850 se vio un rápido crecimiento del imperialismo. Algunos objetivos compartidos entre las potencias occidentales incluían expandir sus mercados ultramarinos y establecer nuevos puertos de escala.",
+    "en": "\"Arrow War\" refers to the name of the vessel which became the starting point of the conflict."
+   },
+   "videoQuery": [
+    "Second Opium War Names",
+    "Second Opium War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Segunda guerra del Opio (1856-1860)",
+    "en": "Outbreak"
+   },
+   "year": 1850,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Para conceder a los buques mercantes chinos que faenaban en los puertos del tratado los mismos privilegios que el Tratado de Nankín otorgaba a los barcos británicos, las autoridades británicas les concedieron el registro británico en Hong Kong.",
+    "en": "The 1850s saw the rapid growth of Western imperialism. Some of the shared goals of the Western powers were the expansion of their overseas markets and the establishment of new ports of call."
+   },
+   "videoQuery": [
+    "Second Opium War Outbreak",
+    "Second Opium War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Tratado de Tianjin",
+    "en": "Second phase (1858–1860)"
+   },
+   "year": 1858,
+   "card": {
+    "es": "1858",
+    "en": "1858"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En junio de 1858, la primera parte de la guerra concluyó con el Tratado de Tianjin, en el cual Francia, Rusia y los Estados Unidos tomaron parte. Los chinos inicialmente se negaron a firmar el tratado.",
+    "en": "On 2 June 1858, the Xianfeng Emperor ordered the Mongol general Sengge Rinchen to guard the Taku Forts near Tianjin. Sengge Rinchen reinforced the forts with additional artillery pieces. He also brought 4,000 Mongol cavalry from Chahar and Suiyuan."
+   },
+   "videoQuery": [
+    "Second Opium War Second phase (1858–1860)",
+    "Second Opium War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «En junio de ____, la primera parte de la guerra concluyó con el Tratado de Tianjin, en el cual Francia, Rusia y los Estados Unidos tomaron parte.»",
+     "en": "Which year is missing? “On 2 June ____, the Xianfeng Emperor ordered the Mongol general Sengge Rinchen to guard the Taku Forts near Tianjin.”"
+    },
+    "options": [
+     {
+      "es": "1857",
+      "en": "1857"
+     },
+     {
+      "es": "1859",
+      "en": "1859"
+     },
+     {
+      "es": "1858",
+      "en": "1858"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "En junio de 1858, la primera parte de la guerra concluyó con el Tratado de Tianjin, en el cual Francia, Rusia y los Estados Unidos tomaron parte.",
+     "en": "On 2 June 1858, the Xianfeng Emperor ordered the Mongol general Sengge Rinchen to guard the Taku Forts near Tianjin."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Tratado de Aigun",
+    "en": "Awards"
+   },
+   "year": 1858,
+   "card": {
+    "es": "1858",
+    "en": "1858"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 28 de mayo de 1858, el Tratado de Aigun fue firmado con Rusia para revisar la frontera entre aquella nación y China, según se determinaba en el Tratado de Nerchinsk de 1689.",
+    "en": "Both Britain and France issued campaign medals. The British medal had the following clasps: China 1842, Fatshan 1857, Canton 1857, Taku Forts 1858, Taku Forts 1860, Peking 1860."
+   },
+   "videoQuery": [
+    "Second Opium War Awards",
+    "Second Opium War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Continuación de la guerra",
+    "en": "Aftermath"
+   },
+   "year": 1859,
+   "card": {
+    "es": "1859",
+    "en": "1859"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1859, después de que China se negara a permitir el establecimiento de embajadas en Pekín como se había acordado en el Tratado de Tientsin, una fuerza naval bajo el mando del almirante Sir James Hope Grant bombardeó los fuertes ubicados en la boca del río Hai He. Un escuadrón naval comandado por el comodoro Josiah Tattnall los dañó gravemente.",
+    "en": "On 24 October, the emperor's brother, Prince Gong, conceded to the allied demands, the emperor having fled to Chengde on 22 September. British and French troops entered Beijing, where the Treaty of Tientsin was ratified by the Convention of Peking."
+   },
+   "videoQuery": [
+    "Second Opium War Aftermath",
+    "Second Opium War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Convención de Pekín",
+    "en": "Second phase (1858–1860)"
+   },
+   "year": 1858,
+   "card": {
+    "es": "1858",
+    "en": "1858"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Tratado de Beijing, firmado en junio de 1858, fue finalmente extendido y ratificado por el hermano del emperador, el príncipe Gong, en la Convención de Pekín del 18 de octubre de 1860, firmada mientras las potencias occidentales ocupaban Pekín y se incendiaba el Antiguo Palacio de Verano.",
+    "en": "On 20 May, the British were successful at the First Battle of Taku Forts, but the peace treaty returned the forts to the Qing army. In June 1858, shortly after the Qing imperial court agreed to the disadvantageous treaties, hawkish ministers prevailed upon the Xianfeng Emperor to resist Western encroachment."
+   },
+   "videoQuery": [
+    "Second Opium War Second phase (1858–1860)",
+    "Second Opium War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «El Tratado de Beijing, firmado en junio de ____, fue finalmente extendido y ratificado por el hermano del emperador, el príncipe Gong, en la Convención de Pekín del 18 de octubre de 1860, firmada mientras las potencias occidentales ocupaban Pekín y se incendiaba el Antiguo Palacio de Verano.»",
+     "en": "Which year is missing? “In June ____, shortly after the Qing imperial court agreed to the disadvantageous treaties, hawkish ministers prevailed upon the Xianfeng Emperor to resist Western encroachment.”"
+    },
+    "options": [
+     {
+      "es": "1857",
+      "en": "1857"
+     },
+     {
+      "es": "1859",
+      "en": "1859"
+     },
+     {
+      "es": "1858",
+      "en": "1858"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "El Tratado de Beijing, firmado en junio de 1858, fue finalmente extendido y ratificado por el hermano del emperador, el príncipe Gong, en la Convención de Pekín del 18 de octubre de 1860, firmada mientras las potencias occidentales ocupaban Pekín y se incendiaba el Antiguo Palacio de Verano.",
+     "en": "In June 1858, shortly after the Qing imperial court agreed to the disadvantageous treaties, hawkish ministers prevailed upon the Xianfeng Emperor to resist Western encroachment."
+    }
+   }
+  }
+ ],
+ "summary": {
+  "es": [
+   "La segunda guerra del Opio, segunda guerra anglo-china, segunda guerra de China o expedición anglo-francesa a China fue un conflicto armado entre el Reino Unido de Gran Bretaña e Irlanda y Francia, por un lado, y la dinastía Qing de China, por otro.",
+   "En la década de 1850 se vio un rápido crecimiento del imperialismo.",
+   "El 28 de mayo de 1858, el Tratado de Aigun fue firmado con Rusia para revisar la frontera entre aquella nación y China, según se determinaba en el Tratado de Nerchinsk de 1689.",
+   "El Tratado de Beijing, firmado en junio de 1858, fue finalmente extendido y ratificado por el hermano del emperador, el príncipe Gong, en la Convención de Pekín del 18 de octubre de 1860, firmada mientras las potencias occidentales ocupaban Pekín y se incendiaba el Antiguo Palacio de Verano."
+  ],
+  "en": [
+   "The Second Opium War, also known as the Second Anglo-Chinese War or Arrow War, was fought between the United Kingdom and France against the Qing dynasty of China between 1856 and 1860.",
+   "\"Arrow War\" refers to the name of the vessel which became the starting point of the conflict.",
+   "Both Britain and France issued campaign medals.",
+   "On 20 May, the British were successful at the First Battle of Taku Forts, but the peace treaty returned the forts to the Qing army."
+  ]
+ }
+}

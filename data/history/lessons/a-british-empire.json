@@ -1,0 +1,261 @@
+{
+ "id": "a-british-empire",
+ "title": {
+  "es": "Imperio británico",
+  "en": "British Empire"
+ },
+ "era": {
+  "year": [
+   1485,
+   1997
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:British Empire",
+  "es:Imperio británico"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Imperio británico",
+    "en": "British Empire"
+   },
+   "year": 1583,
+   "camera": {
+    "center": [
+     -0.1275,
+     51.5072
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "markers": [
+    {
+     "place": "es:Imperio británico",
+     "label": {
+      "es": "Imperio británico",
+      "en": "British Empire"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "El Imperio británico comprendió los dominios, colonias, protectorados, mandatos y otros territorios gobernados o administrados por el Reino de Inglaterra y su sucesor, el Reino Unido de Gran Bretaña e Irlanda, entre los siglos XVI y XX. Ha sido el imperio de mayor extensión hasta la fecha. Hoy en día, el legado tangible del Imperio…",
+    "en": "The British Empire comprised the dominions, Crown colonies, self-governing colonies, protectorates, League of Nations mandates, and other dependent territories ruled or administered by the United Kingdom and its predecessor states."
+   },
+   "photo": "Flag_of_Great_Britain_(1707–1800).svg",
+   "videoQuery": [
+    "British Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Origen",
+    "en": "Origins (1497–1583)"
+   },
+   "year": 1485,
+   "card": {
+    "es": "1485",
+    "en": "1485"
+   },
+   "camera": {
+    "center": [
+     -0.1275,
+     51.5072
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio británico de ultramar, — en el sentido de la exploración y los asentamientos británicos a lo largo y ancho de los océanos fuera de Europa y las islas británicas —, comienza a partir de la política marítima del rey Enrique VII, que reinó entre 1485 y 1509.",
+    "en": "The foundations of the overseas British Empire were laid when England and Scotland were separate kingdoms, and, at the time, ruled by different monarchs. In 1496 King Henry VII of England, following the successes of Spain and Portugal in overseas exploration, commissioned John Cabot to lead an expedition to discover a Northwest Passage to Asia via the North Atlantic."
+   },
+   "videoQuery": [
+    "British Empire Origins (1497–1583)",
+    "British Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Primer Imperio británico",
+    "en": "Origins (1497–1583)"
+   },
+   "year": 1577,
+   "card": {
+    "es": "1577",
+    "en": "1577"
+   },
+   "camera": {
+    "center": [
+     -0.1275,
+     51.5072
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La parte del reinado de Isabel I, entre 1577 y 1590, coincidió con una época de gran esplendor en la que se cimentaron los inicios del Imperio británico.",
+    "en": "Cabot sailed in 1497, five years after the first voyage of Christopher Columbus, and made landfall on the coast of Newfoundland. He believed he had reached Asia, and there was no attempt to found a colony."
+   },
+   "videoQuery": [
+    "British Empire Origins (1497–1583)",
+    "British Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Colonización de América",
+    "en": "Colonies and territories of Scotland (1629–1707)"
+   },
+   "year": 1577,
+   "camera": {
+    "center": [
+     -0.1275,
+     51.5072
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Imperio británico comenzó a tomar forma a principios del siglo XVII, mediante el establecimiento por parte de Inglaterra de las trece colonias de Norteamérica, que fueron el origen de los Estados Unidos así como de las provincias marítimas de Canadá. También se produjo la colonización de pequeñas islas en el mar Caribe como Jamaica y Barbados.",
+    "en": "Colonisation attempts by the Kingdom of Scotland predates the establishment of the United Kingdom of Great Britain and the British Empire. During the 17th century, the Kingdom of Scotland made attempts to establish trading schemes in Ireland and Canada."
+   },
+   "videoQuery": [
+    "British Empire Colonies and territories of Scotland (1629–1707)",
+    "British Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Colonización de Oceanía",
+    "en": "Consolidation and global dominance (1783–1815)"
+   },
+   "year": 1783,
+   "card": {
+    "es": "1783",
+    "en": "1783"
+   },
+   "camera": {
+    "center": [
+     -0.1275,
+     51.5072
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Después, los asentamientos en Australia y Nueva Zelanda crearon una nueva zona para la migración desde las islas británicas, por lo que las poblaciones indígenas tuvieron que sufrir guerras y, especialmente, enfermedades, reduciéndose su tamaño en alrededor de un 60–70 % en algo menos de un siglo. Estas colonias obtuvieron después autogobierno y se convirtieron en rentables exportadoras de lana y oro.",
+    "en": "Since 1718 transportation and exile to the American colonies had been a penalty for various offences in Britain, with about one thousand convicts transported per year. Forced to find an alternative location after the loss of the Thirteen Colonies in 1783, the British government looked for an alternative, eventually turning to Australia."
+   },
+   "videoQuery": [
+    "British Empire Consolidation and global dominance (1783–1815)",
+    "British Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Libre comercio, «imperio informal»",
+    "en": "Colonies and territories of Scotland (1629–1707)"
+   },
+   "year": 1783,
+   "camera": {
+    "center": [
+     -0.1275,
+     51.5072
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El antiguo sistema colonial británico comenzó a declinar durante el siglo XVIII. Fue un período de dominación whig en la vida política nacional, el Imperio se convirtió en algo de menor importancia, hasta que un intento de subir los impuestos en las colonias norteamericanas desató la guerra de Independencia y la independencia de las mismas.",
+    "en": "Nova Scotia, today a province of Canada, was a short lived scheme in the Mi'kmaq people territory. Additionally, there was a high number of Scots in Ireland, particularly in the region of Ulster, who settled there as planters."
+   },
+   "videoQuery": [
+    "British Empire Colonies and territories of Scotland (1629–1707)",
+    "British Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "El Imperio británico en Asia",
+    "en": "Expansion and colonial conflict (1707–1783)"
+   },
+   "year": 1783,
+   "camera": {
+    "center": [
+     -0.1275,
+     51.5072
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La victoria de las fuerzas de la Compañía Británica de las Indias Orientales en la batalla de Plassey en 1757 abrió la provincia india de Bengala al dominio británico, aunque la posterior hambruna exacerbada por las expropiaciones realizadas por el Gobierno provincial fue controvertida en la metrópoli.",
+    "en": "Philip V of Spain renounced his and his descendants' claim to the French throne, and Spain lost its empire in Europe. The British Empire was territorially enlarged: from France, Britain gained Newfoundland and Acadia, and from Spain, Gibraltar and Menorca."
+   },
+   "videoQuery": [
+    "British Empire Expansion and colonial conflict (1707–1783)",
+    "British Empire"
+   ]
+  },
+  {
+   "title": {
+    "es": "Ruptura de la Paz Británica",
+    "en": "Consolidation and global dominance (1783–1815)"
+   },
+   "year": 1769,
+   "card": {
+    "es": "1769",
+    "en": "1769"
+   },
+   "camera": {
+    "center": [
+     -0.1275,
+     51.5072
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En su condición de primer país industrializado, Reino Unido fue capaz de conseguir materias primas y mercado en la mayor parte del mundo accesible. Esta situación empeoró gradualmente a lo largo del siglo XIX en la medida en la que otras potencias comenzaron a industrializarse y a utilizar la maquinaria del Estado para garantizar sus mercados y fuentes de abastecimiento.",
+    "en": "On his first of three voyages commissioned by the government, James Cook reached New Zealand in October 1769. He was the first European to circumnavigate and map the country. From the late 18th century, the country was regularly visited by explorers and other sailors, missionaries, traders and adventurers but no attempt was made to settle the country or establish possession."
+   },
+   "videoQuery": [
+    "British Empire Consolidation and global dominance (1783–1815)",
+    "British Empire"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Imperio británico comprendió los dominios, colonias, protectorados, mandatos y otros territorios gobernados o administrados por el Reino de Inglaterra y su sucesor, el Reino Unido de Gran Bretaña e Irlanda, entre los siglos XVI y XX. Ha sido el imperio de mayor extensión hasta la fecha.",
+   "La parte del reinado de Isabel I, entre 1577 y 1590, coincidió con una época de gran esplendor en la que se cimentaron los inicios del Imperio británico.",
+   "El antiguo sistema colonial británico comenzó a declinar durante el siglo XVIII.",
+   "En su condición de primer país industrializado, Reino Unido fue capaz de conseguir materias primas y mercado en la mayor parte del mundo accesible."
+  ],
+  "en": [
+   "The British Empire comprised the dominions, Crown colonies, self-governing colonies, protectorates, League of Nations mandates, and other dependent territories ruled or administered by the United Kingdom and its predecessor states.",
+   "Cabot sailed in 1497, five years after the first voyage of Christopher Columbus, and made landfall on the coast of Newfoundland.",
+   "Nova Scotia, today a province of Canada, was a short lived scheme in the Mi'kmaq people territory.",
+   "On his first of three voyages commissioned by the government, James Cook reached New Zealand in October 1769."
+  ]
+ }
+}

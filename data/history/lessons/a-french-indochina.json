@@ -1,0 +1,297 @@
+{
+ "id": "a-french-indochina",
+ "title": {
+  "es": "Indochina francesa",
+  "en": "French Indochina"
+ },
+ "era": {
+  "year": [
+   1511,
+   1954
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:French Indochina",
+  "es:Indochina francesa"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Indochina francesa",
+    "en": "French Indochina"
+   },
+   "year": 1887,
+   "card": {
+    "es": "1887",
+    "en": "1887"
+   },
+   "camera": {
+    "center": [
+     105.85,
+     21.0333
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "highlight": [
+    "250"
+   ],
+   "markers": [
+    {
+     "place": "es:Indochina francesa",
+     "label": {
+      "es": "Indochina francesa",
+      "en": "French Indochina"
+     },
+     "kind": "star"
+    }
+   ],
+   "text": {
+    "es": "La Indochina francesa fue un territorio colonial francés situado en la región asiática de Indochina y la parte norte de la península de Leizhou. Fue oficialmente conocida como Unión Indochina desde 1887.",
+    "en": "French Indochina, officially known as the Indochinese Union and after 1941 as the Indochinese Federation, was a group of French-dependent territories in Southeast Asia from 1887 to 1954. It was initially a federation of French colonies, later a confederation of French associated states."
+   },
+   "photo": "Flag_of_France.svg",
+   "videoQuery": [
+    "French Indochina"
+   ]
+  },
+  {
+   "title": {
+    "es": "Indochina francesa",
+    "en": "French Indochina"
+   },
+   "year": 1941,
+   "card": {
+    "es": "1941",
+    "en": "1941"
+   },
+   "camera": {
+    "center": [
+     105.85,
+     21.0333
+    ],
+    "zoom": 6.3999999999999995,
+    "bearing": 12,
+    "pitch": 45,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A partir de 1941, recibió el nombre de Federación Indochina como parte de la Unión Francesa. Esta federación de territorios del Imperio colonial francés se formó en 1887 por la agrupación de las tres regiones vietnamitas con Camboya.",
+    "en": "It comprised Cambodia, Laos, Guangzhouwan of China, and the Vietnamese regions of Tonkin, Annam and Cochinchina. It was established in 1887 and was dissolved in 1954. In 1949, Vietnam was reunited and it regained Cochinchina."
+   },
+   "videoQuery": [
+    "French Indochina",
+    "French Indochina"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Esta federación de territorios del Imperio colonial francés se formó en ____ por la agrupación de las tres regiones vietnamitas con Camboya.»",
+     "en": "Which year is missing? “It was established in ____ and was dissolved in 1954.”"
+    },
+    "options": [
+     {
+      "es": "1887",
+      "en": "1887"
+     },
+     {
+      "es": "1893",
+      "en": "1893"
+     },
+     {
+      "es": "1898",
+      "en": "1898"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Esta federación de territorios del Imperio colonial francés se formó en 1887 por la agrupación de las tres regiones vietnamitas con Camboya.",
+     "en": "It was established in 1887 and was dissolved in 1954."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Administration"
+   },
+   "year": 1511,
+   "card": {
+    "es": "1511",
+    "en": "1511"
+   },
+   "camera": {
+    "center": [
+     105.85,
+     21.0333
+    ],
+    "zoom": 5.199999999999999,
+    "bearing": -10,
+    "pitch": 25,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los portugueses fueron los primeros que desembarcaron en las costas de Indochina en 1511. Los españoles llegaron poco tiempo después y mantuvieron un trato con los habitantes de la región, que se mantuvo estable durante largo tiempo.",
+    "en": "The government of French Indochina was headed by a governor-general and a number of French residents. The governor-general was assisted by a system of different government agencies; however, these agencies functioned only to be consultants to help the governor-general perform his role and exercise his powers."
+   },
+   "videoQuery": [
+    "French Indochina Administration",
+    "French Indochina"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Administration"
+   },
+   "year": 1615,
+   "card": {
+    "es": "1615",
+    "en": "1615"
+   },
+   "camera": {
+    "center": [
+     105.85,
+     21.0333
+    ],
+    "zoom": 6.8,
+    "bearing": 18,
+    "pitch": 50,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Más tarde los holandeses construyeron una factoría en Hanói, capital de Tonkín. Los primeros misioneros católicos desembarcaron en Cochinchina en el año 1615 y en Tonkín en 1626. Los comerciantes de la Compañía Holandesa de las Indias Orientales se establecieron en Tonkín en 1636, los ingleses en 1672 y los franceses en 1684.",
+    "en": "The protectorates of Cambodia, Annam, Tonkin, and Laos all had residents-superior while the colony of Cochinchina had a governor. In the protectorates the indigenous administrations were nominally combined with the French administration, but in the colony of Cochinchina as well as \"colonial cities\", such as Đà Nẵng in Annam, the French maintained direct rule."
+   },
+   "videoQuery": [
+    "French Indochina Administration",
+    "French Indochina"
+   ]
+  },
+  {
+   "title": {
+    "es": "Demografía",
+    "en": "Demographics"
+   },
+   "year": 1615,
+   "camera": {
+    "center": [
+     105.85,
+     21.0333
+    ],
+    "zoom": 5.8999999999999995,
+    "bearing": -6,
+    "pitch": 30,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los grupos étnicos vietnamitas, laosiana y jemer eran la mayoría de las poblaciones de sus respectivas colonias. Grupos minoritarios como los muong, tay, chams y jarai eran conocidos colectivamente como montagnards y residían principalmente en las regiones montañosas de Indochina.",
+    "en": "Mountain regions of northern Indochina was home to various ethnic groups, including the Muong, Khmu, Hmong, Yao, Tày, Nùng, and Thái. Ethnic Chinese were largely concentrated in major cities and towns, especially the Hoa in Cochinchina and the Chen in Cambodia, where they became heavily involved in trade and commerce."
+   },
+   "videoQuery": [
+    "French Indochina Demographics",
+    "French Indochina"
+   ]
+  },
+  {
+   "title": {
+    "es": "Demografía",
+    "en": "Economy"
+   },
+   "year": 1913,
+   "card": {
+    "es": "1913",
+    "en": "1913"
+   },
+   "camera": {
+    "center": [
+     105.85,
+     21.0333
+    ],
+    "zoom": 5,
+    "bearing": 8,
+    "pitch": 40,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los chinos Han se concentraron principalmente en las principales ciudades, especialmente en el sur de Vietnam y Camboya, donde se involucraron mucho en el comercio. Alrededor del 95% de la población de la Indochina francesa era rural según una estimación de 1913, aunque la urbanización creció lentamente en el transcurso del dominio francés.",
+    "en": "French Indochina was designated as a colonie d'exploitation by the French government. Funding for the colonial government came by means of taxes on locals and the French government established a near monopoly on the trade of opium, salt and rice alcohol."
+   },
+   "videoQuery": [
+    "French Indochina Economy",
+    "French Indochina"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "Architectural legacy"
+   },
+   "year": 1913,
+   "camera": {
+    "center": [
+     105.85,
+     21.0333
+    ],
+    "zoom": 6.5,
+    "bearing": -14,
+    "pitch": 20,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Con la llegada de la expedición francoespañola, comenzaron a circular monedas occidentales junto a las ya existentes. Para permitir su utilización, estas piezas se marcaron con un punzón circular que contenía un águila imperial, la letra «N» y en el pie el numeral III.",
+    "en": "The governments of Vietnam, Laos, and Cambodia have previously been reluctant to promote their colonial architecture as an asset for tourism."
+   },
+   "videoQuery": [
+    "French Indochina Architectural legacy",
+    "French Indochina"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "In popular culture"
+   },
+   "year": 1859,
+   "card": {
+    "es": "1859",
+    "en": "1859"
+   },
+   "camera": {
+    "center": [
+     105.85,
+     21.0333
+    ],
+    "zoom": 5.6,
+    "bearing": 0,
+    "pitch": 35,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El tamaño del punzón era de 15 milímetros. Se conocen monedas españolas, francesas, annamitas y austríacas con esta contramarca. Todas las monedas que contienen esta marca llevan fecha anterior a 1859, momento en el que se conquista Saigón por parte de Napoleón III.",
+    "en": "In the Walt Disney and Intermondia Films' film, Niok l'éléphant, a young Khmer boy from the French protectorate of Cambodia in French Indochina 'adopts' a baby elephant and raises it as a pet."
+   },
+   "videoQuery": [
+    "French Indochina In popular culture",
+    "French Indochina"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Indochina francesa fue un territorio colonial francés situado en la región asiática de Indochina y la parte norte de la península de Leizhou.",
+   "Los portugueses fueron los primeros que desembarcaron en las costas de Indochina en 1511.",
+   "Los chinos Han se concentraron principalmente en las principales ciudades, especialmente en el sur de Vietnam y Camboya, donde se involucraron mucho en el comercio.",
+   "El tamaño del punzón era de 15 milímetros."
+  ],
+  "en": [
+   "French Indochina, officially known as the Indochinese Union and after 1941 as the Indochinese Federation, was a group of French-dependent territories in Southeast Asia from 1887 to 1954.",
+   "The government of French Indochina was headed by a governor-general and a number of French residents.",
+   "French Indochina was designated as a colonie d'exploitation by the French government.",
+   "In the Walt Disney and Intermondia Films' film, Niok l'éléphant, a young Khmer boy from the French protectorate of Cambodia in French Indochina 'adopts' a baby elephant and raises it as a pet."
+  ]
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "id": "a-american-revolutionary-war",
+ "title": {
+  "es": "Guerra de Independencia de los Estados Unidos",
+  "en": "American Revolutionary War"
+ },
+ "era": {
+  "year": [
+   1763,
+   1787
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:American Revolutionary War",
+  "es:Guerra de Independencia de los Estados Unidos"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra de Independencia de los Estados Unidos",
+    "en": "American Revolutionary War"
+   },
+   "year": 1775,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra de Independencia de los Estados Unidos de América fue un conflicto armado que formó parte de la Revolución de las Trece Colonias, en la que las fuerzas independentistas estadounidenses organizadas como el Ejército Continental y comandadas por George Washington derrotaron al Ejército británico del Reino Unido. El conflicto se libró en América del Norte, el Caribe y el océano Atlántico.",
+    "en": "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army."
+   },
+   "photo": "Surrender_of_Lord_Cornwallis.jpg",
+   "videoQuery": [
+    "American Revolutionary War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra de Independencia de los Estados Unidos",
+    "en": "Prelude to war"
+   },
+   "year": 1763,
+   "card": {
+    "es": "1763",
+    "en": "1763"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra terminó con el Tratado de París, que dio como resultado que Gran Bretaña finalmente reconociera la independencia de los Estados Unidos.",
+    "en": "The French and Indian War, part of the wider global conflict known as the Seven Years' War, ended with the 1763 Peace of Paris, which expelled France from their possessions in New France."
+   },
+   "videoQuery": [
+    "American Revolutionary War Prelude to war",
+    "American Revolutionary War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto",
+    "en": "Prelude to war"
+   },
+   "year": 1763,
+   "card": {
+    "es": "1763",
+    "en": "1763"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Gran Bretaña obtuvo el triunfo parcial sobre Francia en la guerra de los Siete Años recibiendo gran ayuda económica y militar de las colonias, al igual que estas de la metrópoli, aunque dicha colaboración no les fue recompensada.",
+    "en": "The Royal Proclamation of 1763 was designed to refocus colonial expansion north into Nova Scotia and south into Florida, with the Mississippi River as the dividing line between British and Spanish possessions in America."
+   },
+   "videoQuery": [
+    "American Revolutionary War Prelude to war",
+    "American Revolutionary War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Contexto",
+    "en": "War breaks out"
+   },
+   "year": 1775,
+   "card": {
+    "es": "1775",
+    "en": "1775"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Aunque la guerra de los siete años acabó con la victoria británica, dejó endeudada a la corona. Ante esto se subieron los impuestos, sobre todo a las trece colonias, y este fue el detonante del inicio de la guerra de la independencia, en las medidas que impuso la Corona británica tras la guerra de los siete años.",
+    "en": "On April 14, 1775, Sir Thomas Gage, Commander-in-Chief, North America and Governor of Massachusetts, received orders to take action against the Patriots. He decided to destroy militia ordnance stored at Concord, Massachusetts, and capture John Hancock and Samuel Adams, who were considered the principal instigators of the rebellion."
+   },
+   "videoQuery": [
+    "American Revolutionary War War breaks out",
+    "American Revolutionary War"
+   ]
+  },
+  {
+   "title": {
+    "es": "La guerra de independencia",
+    "en": "Strategy and commanders"
+   },
+   "year": 1775,
+   "card": {
+    "es": "1775",
+    "en": "1775"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El 19 de abril del año 1775, soldados británicos salieron de Boston para impedir la rebelión de los colonos mediante la toma de un depósito de armas de estos últimos en la vecina ciudad de Concord.",
+    "en": "To win their insurrection, Washington and the Continental Army needed to outlast the British will to fight. To restore the territory of British America, the British had to defeat the Continental Army quickly and compel the Second Continental Congress to retract its claim to self-governance."
+   },
+   "videoQuery": [
+    "American Revolutionary War Strategy and commanders",
+    "American Revolutionary War"
+   ]
+  },
+  {
+   "title": {
+    "es": "La guerra de independencia",
+    "en": "Strategy and commanders"
+   },
+   "year": 1775,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En el poblado de Lexington se enfrentaron a setenta milicianos. Nadie sabe quién abrió fuego y dio comienzo de este modo la guerra de independencia. Los británicos tomaron Lexington y Concord, pero en su regreso hacia Boston fueron hostigados por cientos de voluntarios de Massachusetts, Lexington y Concord.",
+    "en": "Historian Terry M. Mays of The Citadel identifies three separate types of warfare during the Revolutionary War. The first was a colonial conflict in which objections to imperial trade regulation were as significant as taxation policy."
+   },
+   "videoQuery": [
+    "American Revolutionary War Strategy and commanders",
+    "American Revolutionary War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Tratado de Paz",
+    "en": "Revolution as civil war"
+   },
+   "year": 1775,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Reconocía la independencia de Estados Unidos de América y otorgó a la nueva nación todo el territorio al norte de Florida, al sur de Canadá y al este del río Misisipi.",
+    "en": "Approximately 25,000 Loyalists fought for the British throughout the war. Although Loyalists constituted about twenty percent of the colonial population, they were concentrated in distinct communities. Many of them lived among large plantation owners in the Tidewater region and South Carolina."
+   },
+   "videoQuery": [
+    "American Revolutionary War Revolution as civil war",
+    "American Revolutionary War"
+   ]
+  },
+  {
+   "title": {
+    "es": "La nueva constitución",
+    "en": "Peace negotiations"
+   },
+   "year": 1787,
+   "card": {
+    "es": "1787",
+    "en": "1787"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Una vez conquistada la independencia resultó muy complicado poner de acuerdo a todas las antiguas colonias. En 1787, cincuenta y cinco representantes de las antiguas colonias se reunieron en Filadelfia con el fin de redactar una constitución. Se creaba así un único gobierno federal, con un presidente de la república y dos cámaras legislativas.",
+    "en": "The terms presented by the Carlisle Peace Commission in 1778 included acceptance of the principle of self-government. Parliament would recognize Congress as the governing body, suspend any objectionable legislation, surrender its right to local colonial taxation, and discuss including American representatives in the House of Commons."
+   },
+   "videoQuery": [
+    "American Revolutionary War Peace negotiations",
+    "American Revolutionary War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra de Independencia de los Estados Unidos de América fue un conflicto armado que formó parte de la Revolución de las Trece Colonias, en la que las fuerzas independentistas estadounidenses organizadas como el Ejército Continental y comandadas por George Washington derrotaron al Ejército británico del Reino Unido.",
+   "Gran Bretaña obtuvo el triunfo parcial sobre Francia en la guerra de los Siete Años recibiendo gran ayuda económica y militar de las colonias, al igual que estas de la metrópoli, aunque dicha colaboración no les fue recompensada.",
+   "En el poblado de Lexington se enfrentaron a setenta milicianos.",
+   "Una vez conquistada la independencia resultó muy complicado poner de acuerdo a todas las antiguas colonias."
+  ],
+  "en": [
+   "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army.",
+   "The Royal Proclamation of 1763 was designed to refocus colonial expansion north into Nova Scotia and south into Florida, with the Mississippi River as the dividing line between British and Spanish possessions in America.",
+   "Historian Terry M. Mays of The Citadel identifies three separate types of warfare during the Revolutionary War.",
+   "The terms presented by the Carlisle Peace Commission in 1778 included acceptance of the principle of self-government."
+  ]
+ }
+}

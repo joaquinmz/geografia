@@ -1,0 +1,251 @@
+{
+ "id": "a-civil-rights-movements",
+ "title": {
+  "es": "Movimiento por los derechos civiles",
+  "en": "Civil rights movements"
+ },
+ "era": {
+  "year": [
+   1890,
+   1954
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:Civil rights movements",
+  "es:Movimiento por los derechos civiles"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Movimiento por los derechos civiles",
+    "en": "Civil rights movements"
+   },
+   "year": 1954,
+   "card": {
+    "es": "1954",
+    "en": "1954"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Históricamente, la expresión Movimiento por los derechos civiles hace referencia a un amplio conjunto de actividades sociales que, desarrolladas en todo el mundo durante el periodo aproximado que va de 1954 a 1980, estuvieron encaminadas a solicitar y promover determinados derechos civiles básicos.",
+    "en": "Civil rights movements are a worldwide series of political movements for equality before the law, that peaked in the 1960s. In many situations they have been characterized by nonviolent protests, or have taken the form of campaigns of civil resistance aimed at achieving change through nonviolent forms of resistance."
+   },
+   "photo": "Civil_Rights_March_on_Washington,_D.C._(Leaders_of_the_march_posing_in_front_of_the_statue_of_Abraham_Lincoln..._-_NARA_-_542063_(cropped).jpg",
+   "videoQuery": [
+    "Civil rights movements"
+   ]
+  },
+  {
+   "title": {
+    "es": "Movimiento por los derechos civiles",
+    "en": "Northern Ireland civil rights movement"
+   },
+   "year": 1954,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El proceso, que comportó la aparición de numerosos casos de rebelión popular ante el poder establecido, fue largo, complejo y conflictivo en varios países, con resultados divergentes entre ellos.",
+    "en": "The civil rights struggle in Northern Ireland can be traced to activists in Dungannon, led by Austin Currie, who were fighting for equal access to public housing for the members of the Catholic community."
+   },
+   "videoQuery": [
+    "Civil rights movements Northern Ireland civil rights movement",
+    "Civil rights movements"
+   ]
+  },
+  {
+   "title": {
+    "es": "Movimiento por los derechos civiles en Irlanda del Norte",
+    "en": "Northern Ireland civil rights movement"
+   },
+   "year": 1920,
+   "card": {
+    "es": "1920",
+    "en": "1920"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Irlanda del Norte es una parte del Reino Unido que ha sido testigo de la violencia durante muchas décadas, conocida como los Problemas, derivada de las tensiones entre la mayoría británica y la minoría irlandesa tras la Partición de Irlanda en 1920.",
+    "en": "Northern Ireland is a part of the United Kingdom which has witnessed violence over many decades, known as the Troubles, arising from tensions between the British majority and the Irish minority following the Partition of Ireland in 1920."
+   },
+   "videoQuery": [
+    "Civil rights movements Northern Ireland civil rights movement",
+    "Civil rights movements"
+   ]
+  },
+  {
+   "title": {
+    "es": "Movimiento por los derechos civiles en Irlanda del Norte",
+    "en": "LGBT rights and gay liberation"
+   },
+   "year": 1920,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La lucha por los derechos civiles en Irlanda del Norte tiene su origen en los activistas de Dungannon, liderados por Austin Currie, que luchaban por la igualdad de acceso a la vivienda pública para los miembros de la comunidad católica.",
+    "en": "Since the mid-19th century in Germany, social reformers have used the language of civil rights to argue against the oppression of same-sex sexuality, same-sex emotional intimacy, and gender variance."
+   },
+   "videoQuery": [
+    "Civil rights movements LGBT rights and gay liberation",
+    "Civil rights movements"
+   ]
+  },
+  {
+   "title": {
+    "es": "Movimientos por los derechos civiles en Estados Unidos",
+    "en": "Movements for civil rights in the United States"
+   },
+   "year": 1954,
+   "card": {
+    "es": "1954",
+    "en": "1954"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los movimientos a favor de los derechos civiles en Estados Unidos incluyen la legislación y los esfuerzos organizados para abolir los actos públicos y privados de discriminación racial contra los afroamericanos y otros grupos desfavorecidos entre 1954 y 1968, especialmente en el sur de Estados Unidos.",
+    "en": "Movements for civil rights in the United States include noted legislation and organized efforts to abolish public and private acts of racial discrimination against African Americans and other disadvantaged groups between 1954 and 1968, particularly in the southern United States."
+   },
+   "videoQuery": [
+    "Civil rights movements Movements for civil rights in the United States",
+    "Civil rights movements"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Los movimientos a favor de los derechos civiles en Estados Unidos incluyen la legislación y los esfuerzos organizados para abolir los actos públicos y privados de discriminación racial contra los afroamericanos y otros grupos desfavorecidos entre ____ y 1968, especialmente en el sur de Estados Unidos.»",
+     "en": "Which year is missing? “Movements for civil rights in the United States include noted legislation and organized efforts to abolish public and private acts of racial discrimination against African Americans and other disadvantaged groups between ____ and 1968, particularly in the southern United States.”"
+    },
+    "options": [
+     {
+      "es": "1948",
+      "en": "1948"
+     },
+     {
+      "es": "1964",
+      "en": "1964"
+     },
+     {
+      "es": "1954",
+      "en": "1954"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Los movimientos a favor de los derechos civiles en Estados Unidos incluyen la legislación y los esfuerzos organizados para abolir los actos públicos y privados de discriminación racial contra los afroamericanos y otros grupos desfavorecidos entre 1954 y 1968, especialmente en el sur de Estados Unidos.",
+     "en": "Movements for civil rights in the United States include noted legislation and organized efforts to abolish public and private acts of racial discrimination against African Americans and other disadvantaged groups between 1954 and 1968, particularly in the southern United States."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Movimientos por los derechos civiles en Estados Unidos",
+    "en": "Movements for civil rights in the United States"
+   },
+   "year": 1890,
+   "card": {
+    "es": "1890",
+    "en": "1890"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A veces se denomina la segunda era de la Reconstrucción, en alusión a las cuestiones no resueltas de la Era de la Reconstrucción. Después de 1890, el sistema de Jim Crow, la privación de derechos y la ciudadanía de segunda clase degradaron los derechos de ciudadanía de los afroamericanos, especialmente en el Sur.",
+    "en": "It is sometimes referred to as the Second Reconstruction era, alluding to the unresolved issues of the Reconstruction Era. After 1890, the system of Jim Crow, disenfranchisement, and second class citizenship degraded the citizenship rights of African Americans, especially in the South."
+   },
+   "videoQuery": [
+    "Civil rights movements Movements for civil rights in the United States",
+    "Civil rights movements"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «A veces se denomina la segunda era de la Reconstrucción, en alusión a las cuestiones no resueltas de la Era de la Reconstrucción. Después de ____, el sistema de Jim Crow, la privación de derechos y la ciudadanía de segunda clase degradaron los derechos de ciudadanía de los afroamericanos, especialmente en el Sur.»",
+     "en": "Which year is missing? “After ____, the system of Jim Crow, disenfranchisement, and second class citizenship degraded the citizenship rights of African Americans, especially in the South.”"
+    },
+    "options": [
+     {
+      "es": "1890",
+      "en": "1890"
+     },
+     {
+      "es": "1896",
+      "en": "1896"
+     },
+     {
+      "es": "1877",
+      "en": "1877"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "A veces se denomina la segunda era de la Reconstrucción, en alusión a las cuestiones no resueltas de la Era de la Reconstrucción. Después de 1890, el sistema de Jim Crow, la privación de derechos y la ciudadanía de segunda clase degradaron los derechos de ciudadanía de los afroamericanos, especialmente en el Sur.",
+     "en": "After 1890, the system of Jim Crow, disenfranchisement, and second class citizenship degraded the citizenship rights of African Americans, especially in the South."
+    }
+   }
+  }
+ ],
+ "summary": {
+  "es": [
+   "Históricamente, la expresión Movimiento por los derechos civiles hace referencia a un amplio conjunto de actividades sociales que, desarrolladas en todo el mundo durante el periodo aproximado que va de 1954 a 1980, estuvieron encaminadas a solicitar y promover determinados derechos civiles básicos.",
+   "Irlanda del Norte es una parte del Reino Unido que ha sido testigo de la violencia durante muchas décadas, conocida como los Problemas, derivada de las tensiones entre la mayoría británica y la minoría irlandesa tras la Partición de Irlanda en 1920.",
+   "Los movimientos a favor de los derechos civiles en Estados Unidos incluyen la legislación y los esfuerzos organizados para abolir los actos públicos y privados de discriminación racial contra los afroamericanos y otros grupos desfavorecidos entre 1954 y 1968, especialmente en el sur de Estados Unidos.",
+   "A veces se denomina la segunda era de la Reconstrucción, en alusión a las cuestiones no resueltas de la Era de la Reconstrucción. Después de 1890, el sistema de Jim Crow, la privación de derechos y la ciudadanía de segunda clase degradaron los derechos de ciudadanía de los afroamericanos, especialmente en el Sur."
+  ],
+  "en": [
+   "Civil rights movements are a worldwide series of political movements for equality before the law, that peaked in the 1960s.",
+   "Northern Ireland is a part of the United Kingdom which has witnessed violence over many decades, known as the Troubles, arising from tensions between the British majority and the Irish minority following the Partition of Ireland in 1920.",
+   "Movements for civil rights in the United States include noted legislation and organized efforts to abolish public and private acts of racial discrimination against African Americans and other disadvantaged groups between 1954 and 1968, particularly in the southern United States.",
+   "It is sometimes referred to as the Second Reconstruction era, alluding to the unresolved issues of the Reconstruction Era."
+  ]
+ }
+}

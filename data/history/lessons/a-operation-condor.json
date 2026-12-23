@@ -1,0 +1,288 @@
+{
+ "id": "a-operation-condor",
+ "title": {
+  "es": "Plan Cóndor",
+  "en": "Operation Condor"
+ },
+ "era": {
+  "year": [
+   1970,
+   1989
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Operation Condor",
+  "es:Plan Cóndor"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Plan Cóndor",
+    "en": "Operation Condor"
+   },
+   "year": 1975,
+   "card": {
+    "es": "1975",
+    "en": "1975"
+   },
+   "camera": {
+    "center": [
+     -56,
+     -33
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "858",
+    "032",
+    "076",
+    "152",
+    "600",
+    "068"
+   ],
+   "text": {
+    "es": "El Plan Cóndor, también conocido como Operación Cóndor, fue una campaña de represión política y terrorismo de Estado llevada a cabo a partir de 1975 por varias dictaduras latinoamericanas con el respaldo del gobierno de Estados Unidos, que incluía operaciones de inteligencia y el asesinato de opositores en el continente.",
+    "en": "Operation Condor was a transnational state-sponsored campaign of political repression and persecution by the right-wing dictatorships of the Southern Cone of South America, involving intelligence operations, coups, and assassinations of left-wing sympathizers in South America."
+   },
+   "photo": "Operation_Condor_participants.svg",
+   "videoQuery": [
+    "Operation Condor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Plan Cóndor",
+    "en": "Operation Condor"
+   },
+   "year": 1975,
+   "card": {
+    "es": "1975",
+    "en": "1975"
+   },
+   "camera": {
+    "center": [
+     -56,
+     -33
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Fue implementado oficial y formalmente el 25 de noviembre de 1975 por los líderes de los servicios de inteligencia militar de Argentina, Bolivia, Chile, Paraguay y Uruguay, e implementada luego por las cúpulas de los regímenes dictatoriales y gobiernos democráticos de América del Sur, a excepción de Surinam, Guyana y Trinidad y Tobago, así como…",
+    "en": "Operation Condor formally existed from 1975 to 1983. Condor was formally created in November 1975, when Chilean dictator Augusto Pinochet's spy chief, Manuel Contreras, invited 50 intelligence officers from Argentina, Brazil, Bolivia, Chile, Paraguay, and Uruguay to the Army War Academy in Santiago, Chile."
+   },
+   "videoQuery": [
+    "Operation Condor",
+    "Operation Condor"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Fue implementado oficial y formalmente el 25 de noviembre de ____ por los líderes de los servicios de inteligencia militar de Argentina, Bolivia, Chile, Paraguay y Uruguay, e implementada luego por las cúpulas de los regímenes dictatoriales y gobiernos democráticos de América del Sur, a excepción de Surinam, Guyana y Trinidad y Tobago, así como…»",
+     "en": "Which year is missing? “Operation Condor formally existed from ____ to 1983.”"
+    },
+    "options": [
+     {
+      "es": "1976",
+      "en": "1976"
+     },
+     {
+      "es": "1974",
+      "en": "1974"
+     },
+     {
+      "es": "1975",
+      "en": "1975"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "Fue implementado oficial y formalmente el 25 de noviembre de 1975 por los líderes de los servicios de inteligencia militar de Argentina, Bolivia, Chile, Paraguay y Uruguay, e implementada luego por las cúpulas de los regímenes dictatoriales y gobiernos democráticos de América del Sur, a excepción de Surinam, Guyana y Trinidad y Tobago, así como…",
+     "en": "Operation Condor formally existed from 1975 to 1983."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "History"
+   },
+   "year": 1970,
+   "card": {
+    "es": "1970",
+    "en": "1970"
+   },
+   "camera": {
+    "center": [
+     -56,
+     -33
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Con el antecedente del decreto Nacht und Nebel en la Alemania nazi y similitudes con la «estrategia de la tensión» utilizada en Italia en los años 1970, la doctrina encarnada en la Operación Cóndor surge, según la profesora estadounidense Joan Patrice McSherry, en la década de 1960 en la Escuela de las Américas y las…",
+    "en": "Cooperation among various security services had existed prior to the creation of Operation Condor, with the aim of \"eliminating Marxist subversion\". During the Conference of American Armies held in Caracas on 3 September 1973, Brazilian General Breno Borges Fortes, head of the Brazilian army, proposed to \"extend the exchange of information\" between various services to \"struggle against subversion\"."
+   },
+   "videoQuery": [
+    "Operation Condor History",
+    "Operation Condor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Notable cases and prosecutions"
+   },
+   "year": 1975,
+   "card": {
+    "es": "1975",
+    "en": "1975"
+   },
+   "camera": {
+    "center": [
+     -56,
+     -33
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Plan Cóndor fue establecido el 25 de noviembre de 1975 en una reunión realizada en Santiago de Chile entre Manuel Contreras, el jefe de la DINA, y los líderes de los servicios de inteligencia militar de Argentina, Bolivia, Chile, Paraguay y Uruguay. A partir de 1976, la DINA chilena y su par argentino, la SIDE, fueron la vanguardia del Plan Cóndor.",
+    "en": "The civic-military dictatorship of Argentina existed from 1976 to 1983 by the military juntas under Operation Condor. Within this period, the Intelligence Service of the United States reported \"Chile as being the Center of its operation\"."
+   },
+   "videoQuery": [
+    "Operation Condor Notable cases and prosecutions",
+    "Operation Condor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Casos notables",
+    "en": "Notable cases and prosecutions"
+   },
+   "year": 1975,
+   "camera": {
+    "center": [
+     -56,
+     -33
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El asesinato del general chileno Carlos Prats en Argentina y del exministro del gobierno de Salvador Allende, Orlando Letelier en Estados Unidos, fueron partes de la operación, además del atentado para asesinar en Roma a Bernardo Leighton, organizado por el terrorista italiano Stefano Delle Chiaie, quien era un miembro de la Operación Gladio.",
+    "en": "Whereas the operation members included Argentina, Paraguay, Uruguay, Bolivia, and Brazil. Countries who were most enthused about the course of the Operation were Argentina, Uruguay, and Chile."
+   },
+   "videoQuery": [
+    "Operation Condor Notable cases and prosecutions",
+    "Operation Condor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Intervención de otros países",
+    "en": "U.S. involvement"
+   },
+   "year": 1975,
+   "card": {
+    "es": "1975",
+    "en": "1975"
+   },
+   "camera": {
+    "center": [
+     -56,
+     -33
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Archivos desclasificados de la Agencia Central de Inteligencia estadounidense informan que Manuel Contreras, jefe de la DINA en Chile, fue invitado en 1975 al cuartel general de la CIA en Langley durante 15 días. Tras de esa visita, Contreras aparece como \"creador\" de la Operación Cóndor.",
+    "en": "Operation Condor also had the covert support of the US government. Washington provided Condor with military intelligence and training, financial assistance, advanced computers, sophisticated tracking technology, and access to the continental telecommunications system housed in the Panama Canal Zone."
+   },
+   "videoQuery": [
+    "Operation Condor U.S. involvement",
+    "Operation Condor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Consecuencias",
+    "en": "\"French connection\""
+   },
+   "year": 1975,
+   "camera": {
+    "center": [
+     -56,
+     -33
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Operación Silencio fue una operación para obstaculizar las investigaciones de los jueces chilenos mediante la eliminación de los testigos, que comenzó alrededor de un año antes de que los \"archivos del terror\" se encontrasen en Paraguay.",
+    "en": "French journalist Marie-Monique Robin found in the archives of the Quai d'Orsay, the French Ministry of Foreign Affairs, the original document proving that a 1959 agreement between Paris and Buenos Aires set up a \"permanent French military mission\" of officers to Argentina who had fought in the Algerian War."
+   },
+   "videoQuery": [
+    "Operation Condor \"French connection\"",
+    "Operation Condor"
+   ]
+  },
+  {
+   "title": {
+    "es": "Reacciones",
+    "en": "Europe"
+   },
+   "year": 1975,
+   "camera": {
+    "center": [
+     -56,
+     -33
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Los países democráticos en la región rechazaron y se opusieron a la Operación Cóndor en repetidas oportunidades, ofreciendo asilo a perseguidos políticos y recibiendo a miles de exiliados de las dictaduras.",
+    "en": "As showed in a declassified CIA document, in 1977 intelligence agencies from Britain, France and West Germany looked into using the tactics employed in Operation Condor against leftwing"
+   },
+   "videoQuery": [
+    "Operation Condor Europe",
+    "Operation Condor"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El Plan Cóndor, también conocido como Operación Cóndor, fue una campaña de represión política y terrorismo de Estado llevada a cabo a partir de 1975 por varias dictaduras latinoamericanas con el respaldo del gobierno de Estados Unidos, que incluía operaciones de inteligencia y el asesinato de opositores en el continente.",
+   "Con el antecedente del decreto Nacht und Nebel en la Alemania nazi y similitudes con la «estrategia de la tensión» utilizada en Italia en los años 1970, la doctrina encarnada en la Operación Cóndor surge, según la profesora estadounidense Joan Patrice McSherry, en la década de 1960 en la Escuela de las Américas y las…",
+   "Archivos desclasificados de la Agencia Central de Inteligencia estadounidense informan que Manuel Contreras, jefe de la DINA en Chile, fue invitado en 1975 al cuartel general de la CIA en Langley durante 15 días. Tras de esa visita, Contreras aparece como \"creador\" de la Operación Cóndor.",
+   "Los países democráticos en la región rechazaron y se opusieron a la Operación Cóndor en repetidas oportunidades, ofreciendo asilo a perseguidos políticos y recibiendo a miles de exiliados de las dictaduras."
+  ],
+  "en": [
+   "Operation Condor was a transnational state-sponsored campaign of political repression and persecution by the right-wing dictatorships of the Southern Cone of South America, involving intelligence operations, coups, and assassinations of left-wing sympathizers in South America.",
+   "Cooperation among various security services had existed prior to the creation of Operation Condor, with the aim of \"eliminating Marxist subversion\".",
+   "Operation Condor also had the covert support of the US government.",
+   "As showed in a declassified CIA document, in 1977 intelligence agencies from Britain, France and West Germany looked into using the tactics employed in Operation Condor against leftwing"
+  ]
+ }
+}

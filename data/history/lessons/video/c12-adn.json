@@ -358,7 +358,7 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "pageUrl": "https://commons.wikimedia.org/wiki/File:DNA_replication.theora.ogv",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/DNA_replication.theora.ogv/120px-DNA_replication.theora.ogv.jpg",
-   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0f/DNA_replication.theora.ogv/DNA_replication.theora.ogv.240p.vp9.webm",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0f/DNA_replication.theora.ogv/DNA_replication.theora.ogv.240p.vp9.webm#t=8",
    "desc": "Video clip showing the major steps og DNA replication",
    "date": "2010-11-04",
    "cats": [
@@ -373,7 +373,8 @@
    "allowed": true,
    "caption": {},
    "source": "commons",
-   "via": "DNA"
+   "via": "DNA",
+   "srcBase": 0
   },
   {
    "file": "Algorithmic-Self-Assembly-of-DNA-Sierpinski-Triangles-pbio.0020424.sv001.ogv",

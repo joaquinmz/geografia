@@ -1,0 +1,291 @@
+{
+ "id": "a-turkish-war-of-independence",
+ "title": {
+  "es": "Guerra de Independencia turca",
+  "en": "Turkish War of Independence"
+ },
+ "era": {
+  "year": [
+   1913,
+   1923
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Turkish War of Independence",
+  "es:Guerra de Independencia turca"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra de Independencia turca",
+    "en": "Turkish War of Independence"
+   },
+   "year": 1923,
+   "card": {
+    "es": "1923",
+    "en": "1923"
+   },
+   "camera": {
+    "center": [
+     36,
+     39
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "792"
+   ],
+   "text": {
+    "es": "La guerra de independencia turca, también conocida como Campaña Nacional, es un período de la historia de Turquía que se extiende desde la derrota del Imperio otomano a manos de los Aliados en la Primera Guerra Mundial hasta la declaración de la República de Turquía el 29 de octubre de 1923.",
+    "en": "The Turkish War of Independence was a series of military campaigns and a revolution waged by the Turkish National Movement, after the Ottoman Empire was occupied and partitioned following its defeat in World War I. The conflict was between the Turkish Nationalists and the Allied and separatist forces over the application of Wilsonian principles, especially…"
+   },
+   "photo": "Türk_Kurtuluş_Savaşı_-_kolaj.jpg",
+   "videoQuery": [
+    "Turkish War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Derrota, desmembramiento otomano y partición de Turquía",
+    "en": "Background"
+   },
+   "year": 1913,
+   "card": {
+    "es": "1913",
+    "en": "1913"
+   },
+   "camera": {
+    "center": [
+     36,
+     39
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la Primera Guerra Mundial y finalmente derrotado como los restantes \"Imperios Centrales\", se sucedió la partición del Imperio otomano.",
+    "en": "Following the chaotic politics of the Second Constitutional Era, the Ottoman Empire came under the control of the Committee of Union and Progress in a coup in 1913, and then further consolidated its control after the assassination of Mahmud Shevket Pasha."
+   },
+   "videoQuery": [
+    "Turkish War of Independence Background",
+    "Turkish War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Surgimiento de la resistencia nacionalista turca",
+    "en": "Organizational phase: May 1919 – March 1920"
+   },
+   "year": 1919,
+   "card": {
+    "es": "1919",
+    "en": "1919"
+   },
+   "camera": {
+    "center": [
+     36,
+     39
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En mayo de 1919 el vapor Bandırma entró en el puerto de Samsun. Mustafá Kemal Paşa viajaba en el barco, supuestamente para inspeccionar las tropas del IX Ejército, aunque su propósito era otro.",
+    "en": "Most historians mark the Greek landing at Smyrna on 15 May 1919 as the start date of the Turkish War of Independence as well as the start of the \"Kuva-yi Milliye Phase\"."
+   },
+   "videoQuery": [
+    "Turkish War of Independence Organizational phase: May 1919 – March 1920",
+    "Turkish War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Ocupación griega y organización de los nacionalistas",
+    "en": "Turkish War of Independence"
+   },
+   "year": 1919,
+   "card": {
+    "es": "1919",
+    "en": "1919"
+   },
+   "camera": {
+    "center": [
+     36,
+     39
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En mayo de 1919 los griegos desembarcaron en Esmirna. Estas asociaciones, reunidas primero en Erzurum y después en Sivas, eligieron como presidente a Mustafá Kemal. En este segundo congreso acordaron unirse en la Sociedad para la Defensa de los Derechos de Anatolia y Rumelia, germen del posterior Partido Republicano del Progreso.",
+    "en": "The revolution concluded the collapse of the Ottoman Empire and the Eastern question, ending the Ottoman sultanate and the Ottoman caliphate, and established the Republic of Turkey. After leading the nationalists to victory, Mustafa Kemal Atatürk introduced revolutionary reforms as president of the new republic."
+   },
+   "videoQuery": [
+    "Turkish War of Independence",
+    "Turkish War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Kemal presidente",
+    "en": "Jurisdictional conflict: March 1920 – January 1921"
+   },
+   "year": 1920,
+   "card": {
+    "es": "1920",
+    "en": "1920"
+   },
+   "camera": {
+    "center": [
+     36,
+     39
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Tras la disolución del parlamento en marzo de 1920 por la Entente los diputados que lograron escapar de Constantinopla se dirigieron a Ankara, en la que Mustafá Kemal había fijado su cuartel general. Allí se celebró la Gran Asamblea Nacional en abril, con 100 diputados provenientes de Constantinopla y otros 190 de las provincias, en…",
+    "en": "On 16 March 1920, the coup was carried out; several Royal Navy warships were anchored in the Gala"
+   },
+   "videoQuery": [
+    "Turkish War of Independence Jurisdictional conflict: March 1920 – January 1921",
+    "Turkish War of Independence"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Tras la disolución del parlamento en marzo de ____ por la Entente los diputados que lograron escapar de Constantinopla se dirigieron a Ankara, en la que Mustafá Kemal había fijado su cuartel general.»",
+     "en": "Which year is missing? “On 16 March ____, the coup was carried out; several Royal Navy warships were anchored in the Gala”"
+    },
+    "options": [
+     {
+      "es": "1920",
+      "en": "1920"
+     },
+     {
+      "es": "1919",
+      "en": "1919"
+     },
+     {
+      "es": "1921",
+      "en": "1921"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Tras la disolución del parlamento en marzo de 1920 por la Entente los diputados que lograron escapar de Constantinopla se dirigieron a Ankara, en la que Mustafá Kemal había fijado su cuartel general.",
+     "en": "On 16 March 1920, the coup was carried out; several Royal Navy warships were anchored in the Gala"
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "El Tratado de Sèvres",
+    "en": "The Armistice era"
+   },
+   "year": 1920,
+   "card": {
+    "es": "1920",
+    "en": "1920"
+   },
+   "camera": {
+    "center": [
+     36,
+     39
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En agosto de 1920, el gobierno del sultán rubricó el Tratado de Sèvres, muy desfavorable para los intereses territoriales turcos, lo que supuso su desprestigio definitivo. El tratado imponía el desmembramiento del Imperio, favoreciendo a las poblaciones árabes y a las potencias, sin contar con el deseo nacionalista turco. El tratado suponía la creación de…",
+    "en": "Vahdettin just ascended to the throne only months earlier with the death of Mehmed V Reşâd. He was disgusted with the policies of the CUP, and wished to be a more assertive sovereign than his diseased half brother."
+   },
+   "videoQuery": [
+    "Turkish War of Independence The Armistice era",
+    "Turkish War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Eliminación de Armenia, retirada francesa, acercamiento con la URSS",
+    "en": "Organizational phase: May 1919 – March 1920"
+   },
+   "year": 1920,
+   "card": {
+    "es": "1920",
+    "en": "1920"
+   },
+   "camera": {
+    "center": [
+     36,
+     39
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En 1920, Kazım Karabekir había eliminado el Estado independiente armenio, que se dividió en Armenia Oriental, convertida en una de las Repúblicas de la URSS, y Armenia Occidental, que pasó a Turquía.",
+    "en": "The occupation ceremony from the outset was tense from nationalist fervor, with Ottoman Greeks greeting the soldiers with an ecstatic welcome, and Ottoman Muslims protesting the landing. A miscommunication in Greek high command led to an Evzone column marching by the municipal Turkish barracks."
+   },
+   "videoQuery": [
+    "Turkish War of Independence Organizational phase: May 1919 – March 1920",
+    "Turkish War of Independence"
+   ]
+  },
+  {
+   "title": {
+    "es": "Combates contra Grecia",
+    "en": "Jurisdictional conflict: March 1920 – January 1921"
+   },
+   "year": 1920,
+   "camera": {
+    "center": [
+     36,
+     39
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Bajo el mando de İsmet, nombrado comandante en jefe de las recientemente formadas Fuerzas Armadas, estas derrotaron a los griegos en las dos Batallas de İnönü y la durísima de Sakarya, que tras 3 semanas de combates, libró a Ankara de la amenaza griega y puso fin al avance heleno. Los combates, sin embargo, agotaron…",
+    "en": "As they were negotiating the partition of the Ottoman Empire, the Allies were growing increasingly concerned about the Turkish National Movement. To this end, the Allied occupational authorities in Istanbul began to plan a raid to arrest nationalist politicians and journalists along with occupying military and police installations and government buildings."
+   },
+   "videoQuery": [
+    "Turkish War of Independence Jurisdictional conflict: March 1920 – January 1921",
+    "Turkish War of Independence"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra de independencia turca, también conocida como Campaña Nacional, es un período de la historia de Turquía que se extiende desde la derrota del Imperio otomano a manos de los Aliados en la Primera Guerra Mundial hasta la declaración de la República de Turquía el 29 de octubre de 1923.",
+   "En mayo de 1919 el vapor Bandırma entró en el puerto de Samsun.",
+   "En agosto de 1920, el gobierno del sultán rubricó el Tratado de Sèvres, muy desfavorable para los intereses territoriales turcos, lo que supuso su desprestigio definitivo.",
+   "Bajo el mando de İsmet, nombrado comandante en jefe de las recientemente formadas Fuerzas Armadas, estas derrotaron a los griegos en las dos Batallas de İnönü y la durísima de Sakarya, que tras 3 semanas de combates, libró a Ankara de la amenaza griega y puso fin al avance heleno."
+  ],
+  "en": [
+   "The Turkish War of Independence was a series of military campaigns and a revolution waged by the Turkish National Movement, after the Ottoman Empire was occupied and partitioned following its defeat in World War I. The conflict was between the Turkish Nationalists and the Allied and separatist forces over the application of Wilsonian principles, especially…",
+   "Most historians mark the Greek landing at Smyrna on 15 May 1919 as the start date of the Turkish War of Independence as well as the start of the \"Kuva-yi Milliye Phase\".",
+   "Vahdettin just ascended to the throne only months earlier with the death of Mehmed V Reşâd. He was disgusted with the policies of the CUP, and wished to be a more assertive sovereign than his diseased half brother.",
+   "As they were negotiating the partition of the Ottoman Empire, the Allies were growing increasingly concerned about the Turkish National Movement."
+  ]
+ }
+}

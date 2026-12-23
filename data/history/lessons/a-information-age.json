@@ -1,0 +1,297 @@
+{
+ "id": "a-information-age",
+ "title": {
+  "es": "Era de la información",
+  "en": "Information Age"
+ },
+ "era": {
+  "year": [
+   1945,
+   2007
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Information Age",
+  "es:Era de la información"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Era de la información",
+    "en": "Information Age"
+   },
+   "year": 1947,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La Era de la Información es un período histórico que comenzó a mediados del siglo XX.",
+    "en": "The Information Age is a historical period that began in the mid-20th century. It is characterized by a rapid shift from traditional industries, as established during the Industrial Revolution, to an economy centered on information technology."
+   },
+   "photo": "Schenker_VIA14_Laptop_asv2021-01.jpg",
+   "videoQuery": [
+    "Information Age"
+   ]
+  },
+  {
+   "title": {
+    "es": "Era de la información",
+    "en": "Information Age"
+   },
+   "year": 1947,
+   "card": {
+    "es": "1947",
+    "en": "1947"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Se caracteriza por un cambio rápido de las industrias tradicionales, tal como se establecieron durante la Revolución Industrial, hacia una economía centrada en la tecnología de la información. El comienzo de la Era de la Información se ha relacionado con el desarrollo del transistor en 1947 y del amplificador óptico en 1957. Estos avances tecnológicos…",
+    "en": "The onset of the Information Age has been linked to the development of the transistor in 1947. This technological advance has had a significant impact on the way information is processed and transmitted."
+   },
+   "videoQuery": [
+    "Information Age",
+    "Information Age"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Se caracteriza por un cambio rápido de las industrias tradicionales, tal como se establecieron durante la Revolución Industrial, hacia una economía centrada en la tecnología de la información. El comienzo de la Era de la Información se ha relacionado con el desarrollo del transistor en ____ y del amplificador óptico en 1957.»",
+     "en": "Which year is missing? “The onset of the Information Age has been linked to the development of the transistor in ____.”"
+    },
+    "options": [
+     {
+      "es": "1947",
+      "en": "1947"
+     },
+     {
+      "es": "1948",
+      "en": "1948"
+     },
+     {
+      "es": "1945",
+      "en": "1945"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Se caracteriza por un cambio rápido de las industrias tradicionales, tal como se establecieron durante la Revolución Industrial, hacia una economía centrada en la tecnología de la información. El comienzo de la Era de la Información se ha relacionado con el desarrollo del transistor en 1947 y del amplificador óptico en 1957.",
+     "en": "The onset of the Information Age has been linked to the development of the transistor in 1947."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Rise in digital technology and commercialization of computers"
+   },
+   "year": 2007,
+   "card": {
+    "es": "2007",
+    "en": "2007"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La revolución digital convirtió la tecnología del formato analógico al formato digital. Al hacer esto, fue posible hacer copias que fueran idénticas al original.",
+    "en": "In the late 1980s, less than 1% of the world's technologically stored information was in digital format. By 2007, this number increased to 94%, and to more than 99% by 2014."
+   },
+   "videoQuery": [
+    "Information Age Rise in digital technology and commercialization of computers",
+    "Information Age"
+   ]
+  },
+  {
+   "title": {
+    "es": "Historia",
+    "en": "Overview of early developments"
+   },
+   "year": 2007,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En las comunicaciones digitales, por ejemplo, el hardware repetidor podía amplificar la señal digital y transmitirla sin pérdida de información en la señal. Igualmente importante para la revolución fue la capacidad de mover fácilmente la información digital entre medios, y acceder o distribuirla remotamente.",
+    "en": "Rider did not foresee, however, the digital technology that would follow decades later to replace analog microform with digital imaging, storage, and transmission media, whereby vast increases in the rapidity of information growth would be made possible through automated, potentially-lossless digital technologies."
+   },
+   "videoQuery": [
+    "Information Age Overview of early developments",
+    "Information Age"
+   ]
+  },
+  {
+   "title": {
+    "es": "Visión general de los primeros avances",
+    "en": "Overview of early developments"
+   },
+   "year": 1945,
+   "card": {
+    "es": "1945",
+    "en": "1945"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La expansión de las bibliotecas fue calculada en 1945 por Fremont Rider para duplicar su capacidad cada 16 años cuando se dispusiera de espacio suficiente. Abogó por sustituir las voluminosas y decadentes obras impresas por microformas de fotografías analógicas miniaturizadas, que podían duplicarse a petición de los usuarios de bibliotecas y otras instituciones.",
+    "en": "Library expansion was calculated in 1945 by Fremont Rider to double in capacity every 16 years where sufficient space made available. He advocated replacing bulky, decaying printed works with miniaturized microform analog photographs, which could be duplicated on-demand for library patrons and other institutions."
+   },
+   "videoQuery": [
+    "Information Age Overview of early developments",
+    "Information Age"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La expansión de las bibliotecas fue calculada en ____ por Fremont Rider para duplicar su capacidad cada 16 años cuando se dispusiera de espacio suficiente.»",
+     "en": "Which year is missing? “Library expansion was calculated in ____ by Fremont Rider to double in capacity every 16 years where sufficient space made available.”"
+    },
+    "options": [
+     {
+      "es": "1947",
+      "en": "1947"
+     },
+     {
+      "es": "1948",
+      "en": "1948"
+     },
+     {
+      "es": "1945",
+      "en": "1945"
+     }
+    ],
+    "answer": 2,
+    "reveal": {
+     "es": "La expansión de las bibliotecas fue calculada en 1945 por Fremont Rider para duplicar su capacidad cada 16 años cuando se dispusiera de espacio suficiente.",
+     "en": "Library expansion was calculated in 1945 by Fremont Rider to double in capacity every 16 years where sufficient space made available."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Teoría de la revolución de la información",
+    "en": "The theory of information revolution"
+   },
+   "year": 1945,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El término revolución de la información puede estar relacionado o contrastar con términos ampliamente utilizados como Revolución Industrial y Revolución Agrícola. Sin embargo, cabe señalar que se puede preferir un paradigma mentalista en lugar de uno materialista.",
+    "en": "The term information revolution may relate to, or contrast with, such widely used terms as Industrial Revolution and Agricultural Revolution. Note, however, that you may prefer mentalist to materialist paradigm."
+   },
+   "videoQuery": [
+    "Information Age The theory of information revolution",
+    "Information Age"
+   ]
+  },
+  {
+   "title": {
+    "es": "Economía",
+    "en": "Economics"
+   },
+   "year": 1945,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Con el tiempo, las Tecnologías de la información y la comunicación, es decir, los ordenadores, la maquinaria informatizada, las fibra óptica, los satélites de comunicaciones, Internet y otras herramientas de las TIC, se convirtieron en una parte importante de la economía mundial, ya que el desarrollo de las redes ópticas y los microordenadores cambiaron en…",
+    "en": "Eventually, Information and communication technology — i.e. computers, computerized machinery, fiber optics, communication satellites, the Internet, and other ICT tools — became a significant part of the world economy, as the development of optical networking and microcomputers greatly changed many businesses and industries."
+   },
+   "videoQuery": [
+    "Information Age Economics",
+    "Information Age"
+   ]
+  },
+  {
+   "title": {
+    "es": "Problemas en la era digital",
+    "en": "Innovations"
+   },
+   "year": 1945,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Uno de los problemas que se han presentado como parte de la era digital, es el hecho de que ha traído dificultades para los individuos para localizar la información que es requerida, ya que el impacto de esta, sumada a los medios electrónicos ha generado una \"explosión en la información\".",
+    "en": "Revolutions in digital technology created the Information Age. These revolutions built on the developments of the Technological Revolution. The onset of the Information Age can be associated with the development of transistor technology."
+   },
+   "videoQuery": [
+    "Information Age Innovations",
+    "Information Age"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La Era de la Información es un período histórico que comenzó a mediados del siglo XX.",
+   "La revolución digital convirtió la tecnología del formato analógico al formato digital.",
+   "El término revolución de la información puede estar relacionado o contrastar con términos ampliamente utilizados como Revolución Industrial y Revolución Agrícola.",
+   "Uno de los problemas que se han presentado como parte de la era digital, es el hecho de que ha traído dificultades para los individuos para localizar la información que es requerida, ya que el impacto de esta, sumada a los medios electrónicos ha generado una \"explosión en la información\"."
+  ],
+  "en": [
+   "The Information Age is a historical period that began in the mid-20th century.",
+   "In the late 1980s, less than 1% of the world's technologically stored information was in digital format.",
+   "The term information revolution may relate to, or contrast with, such widely used terms as Industrial Revolution and Agricultural Revolution.",
+   "Revolutions in digital technology created the Information Age."
+  ]
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "id": "a-2008-financial-crisis",
+ "title": {
+  "es": "Crisis financiera de 2007-2008",
+  "en": "2008 financial crisis"
+ },
+ "era": {
+  "year": [
+   1990,
+   2009
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:2008 financial crisis",
+  "es:Crisis financiera de 2007-2008"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Crisis financiera de 2007-2008",
+    "en": "2008 financial crisis"
+   },
+   "year": 2007,
+   "card": {
+    "es": "2007",
+    "en": "2007"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La crisis financiera de 2007-2008 fue la crisis financiera más grave desde la Gran Depresión. La opinión predominante es que fue causada por la asunción de riesgos excesivos por parte de las instituciones financieras estadounidenses relacionados con los préstamos abusivos dirigidos a compradores de viviendas de bajos ingresos, que provocó el estallido de la burbuja inmobiliaria de los Estados Unidos.",
+    "en": "The 2008 financial crisis was a major worldwide financial crisis which started in the United States. The first phase was the subprime mortgage crisis, which began in early 2007 as mortgage-backed securities tied to U.S. real estate, and a vast web of derivatives linked to those MBS, collapsed in value."
+   },
+   "photo": "Lehman_Brothers_Times_Square_by_David_Shankbone.jpg",
+   "videoQuery": [
+    "2008 financial crisis"
+   ]
+  },
+  {
+   "title": {
+    "es": "Crisis financiera de 2007-2008",
+    "en": "Background"
+   },
+   "year": 2006,
+   "card": {
+    "es": "2006",
+    "en": "2006"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.4000000000000004,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Por lo tanto, es comprensible que esta crisis se desató de manera directa debido al colapso de la burbuja inmobiliaria en los Estados Unidos en el año 2006, que provocó aproximadamente en octubre de 2007 la llamada crisis de las hipotecas subprime.",
+    "en": "The crisis worsened the Great Recession, a global recession that began in mid-2007."
+   },
+   "videoQuery": [
+    "2008 financial crisis Background",
+    "2008 financial crisis"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Por lo tanto, es comprensible que esta crisis se desató de manera directa debido al colapso de la burbuja inmobiliaria en los Estados Unidos en el año 2006, que provocó aproximadamente en octubre de ____ la llamada crisis de las hipotecas subprime.»",
+     "en": "Which year is missing? “The crisis worsened the Great Recession, a global recession that began in mid-____.”"
+    },
+    "options": [
+     {
+      "es": "2007",
+      "en": "2007"
+     },
+     {
+      "es": "2008",
+      "en": "2008"
+     },
+     {
+      "es": "2006",
+      "en": "2006"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Por lo tanto, es comprensible que esta crisis se desató de manera directa debido al colapso de la burbuja inmobiliaria en los Estados Unidos en el año 2006, que provocó aproximadamente en octubre de 2007 la llamada crisis de las hipotecas subprime.",
+     "en": "The crisis worsened the Great Recession, a global recession that began in mid-2007."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Visión general",
+    "en": "Background"
+   },
+   "year": 2009,
+   "card": {
+    "es": "2009",
+    "en": "2009"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La crisis desencadenó la Gran Recesión, que, en ese momento, fue la recesión mundial más grave desde la Gran Depresión. También fue seguida por la crisis de la deuda europea, que comenzó con un déficit en Grecia a fines de 2009, y la crisis financiera islandesa de 2008-2011, que involucró la quiebra bancaria de los…",
+    "en": "It was also followed by the euro area crisis, which began with the start of the Greek government-debt crisis in late 2009, and the 2008–2011 Icelandic financial crisis, which involved the bank failure of all three of the major banks in Iceland and, relative to the size of its economy, was the largest economic collapse suffered by any country in history."
+   },
+   "videoQuery": [
+    "2008 financial crisis Background",
+    "2008 financial crisis"
+   ]
+  },
+  {
+   "title": {
+    "es": "Visión general",
+    "en": "Timeline"
+   },
+   "year": 1990,
+   "card": {
+    "es": "1990",
+    "en": "1990"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.8,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Fue una de las cinco peores crisis financieras que ha experimentado el mundo y provocó una pérdida de más de dos billones de dólares de la economía mundial. La deuda hipotecaria de viviendas de EE. UU. en relación con el PIB aumentó de un promedio del 46% durante la década de 1990 al 73% durante…",
+    "en": "April 28, 2004: A meeting is held in the basement of the Federal Reserve with the Gang of Five and the five members of the Securities and Exchange Commission to create an exemption for the five largest investment banks in the U.S. from having to adhere to the net capital rule."
+   },
+   "videoQuery": [
+    "2008 financial crisis Timeline",
+    "2008 financial crisis"
+   ]
+  },
+  {
+   "title": {
+    "es": "Evolución",
+    "en": "Causes"
+   },
+   "year": 2007,
+   "card": {
+    "es": "2007",
+    "en": "2007"
+   },
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.9000000000000001,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La crisis financiera de 2007-2008 se desató de manera directa debido al colapso de la burbuja inmobiliaria en los Estados Unidos en el año 2006, que provocó aproximadamente en octubre de 2007 la llamada crisis de las hipotecas subprime.",
+    "en": "While the causes of the bubble and subsequent crash are disputed, the precipitating factor for the Financial Crisis of 2007–2008 was the bursting of the United States housing bubble and the subsequent subprime mortgage crisis, which occurred due to a high default rate and resulting foreclosures of mortgage loans, particularly adjustable-rate mortgages."
+   },
+   "videoQuery": [
+    "2008 financial crisis Causes",
+    "2008 financial crisis"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «La crisis financiera de ____-2008 se desató de manera directa debido al colapso de la burbuja inmobiliaria en los Estados Unidos en el año 2006, que provocó aproximadamente en octubre de 2007 la llamada crisis de las hipotecas subprime.»",
+     "en": "Which year is missing? “While the causes of the bubble and subsequent crash are disputed, the precipitating factor for the Financial Crisis of ____–2008 was the bursting of the United States housing bubble and the subsequent subprime mortgage crisis, which occurred due to a high default rate and resulting foreclosures of mortgage loans, particularly adjustable-rate mortgages.”"
+    },
+    "options": [
+     {
+      "es": "2007",
+      "en": "2007"
+     },
+     {
+      "es": "2008",
+      "en": "2008"
+     },
+     {
+      "es": "2006",
+      "en": "2006"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "La crisis financiera de 2007-2008 se desató de manera directa debido al colapso de la burbuja inmobiliaria en los Estados Unidos en el año 2006, que provocó aproximadamente en octubre de 2007 la llamada crisis de las hipotecas subprime.",
+     "en": "While the causes of the bubble and subsequent crash are disputed, the precipitating factor for the Financial Crisis of 2007–2008 was the bursting of the United States housing bubble and the subsequent subprime mortgage crisis, which occurred due to a high default rate and resulting foreclosures of mortgage loans, particularly adjustable-rate mortgages."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Los inicios",
+    "en": "Causes"
+   },
+   "year": 2007,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La crisis inmobiliaria tiene sus orígenes en el conjunto de bonos de viviendas colocados en el mercado por los principales bancos en los Estados Unidos.",
+    "en": "Some or all of the following factors contributed to the crisis: In its January 2011 report, the Financial Crisis Inquiry Commission concluded that the financial crisis was avoidable and was caused by:"
+   },
+   "videoQuery": [
+    "2008 financial crisis Causes",
+    "2008 financial crisis"
+   ]
+  },
+  {
+   "title": {
+    "es": "Medidas",
+    "en": "Prediction by economists"
+   },
+   "year": 2007,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 2.5,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las autoridades económicas, desde el inicio de la crisis, han optado por diferentes soluciones: la inyección de liquidez desde los bancos centrales, la intervención y la nacionalización de bancos, la ampliación de la garantía de los depósitos, la creación de fondos millonarios para la compra de activos dañados o la garantía de la deuda bancaria.…",
+    "en": "Economists, particularly followers of mainstream economics, mostly failed to predict the crisis."
+   },
+   "videoQuery": [
+    "2008 financial crisis Prediction by economists",
+    "2008 financial crisis"
+   ]
+  },
+  {
+   "title": {
+    "es": "La crisis representada en el cine y el teatro",
+    "en": "IndyMac"
+   },
+   "year": 2007,
+   "camera": {
+    "center": [
+     10,
+     25
+    ],
+    "zoom": 1.6,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La crisis financiera del 2008 ha aparecido como argumento en numerosas películas y obras de teatro. Su utilización tiene como objetivo ilustrar las causas de la crisis, haciendo hincapié, de una manera didáctica, en los mecanismos de funcionamiento de los mercados financieros, la burbuja inmobiliaria, la especulación y la creación de las hipotecas subprime.",
+    "en": "The first visible institution to run into trouble in the United States was the Southern California–based IndyMac, a spin-off of Countrywide Financial. Before its failure, IndyMac Bank was the largest savings and loan association in the Los Angeles market and the seventh-largest mortgage loan originator in the United States."
+   },
+   "videoQuery": [
+    "2008 financial crisis IndyMac",
+    "2008 financial crisis"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La crisis financiera de 2007-2008 fue la crisis financiera más grave desde la Gran Depresión. La opinión predominante es que fue causada por la asunción de riesgos excesivos por parte de las instituciones financieras estadounidenses relacionados con los préstamos abusivos dirigidos a compradores de viviendas de bajos ingresos, que provocó el estallido de la burbuja inmobiliaria de los Estados Unidos.",
+   "La crisis desencadenó la Gran Recesión, que, en ese momento, fue la recesión mundial más grave desde la Gran Depresión. También fue seguida por la crisis de la deuda europea, que comenzó con un déficit en Grecia a fines de 2009, y la crisis financiera islandesa de 2008-2011, que involucró la quiebra bancaria de los…",
+   "La crisis inmobiliaria tiene sus orígenes en el conjunto de bonos de viviendas colocados en el mercado por los principales bancos en los Estados Unidos.",
+   "La crisis financiera del 2008 ha aparecido como argumento en numerosas películas y obras de teatro."
+  ],
+  "en": [
+   "The 2008 financial crisis was a major worldwide financial crisis which started in the United States.",
+   "It was also followed by the euro area crisis, which began with the start of the Greek government-debt crisis in late 2009, and the 2008–2011 Icelandic financial crisis, which involved the bank failure of all three of the major banks in Iceland and, relative to the size of its economy, was the largest economic collapse suffered by any country in history.",
+   "Some or all of the following factors contributed to the crisis: In its January 2011 report, the Financial Crisis Inquiry Commission concluded that the financial crisis was avoidable and was caused by:",
+   "The first visible institution to run into trouble in the United States was the Southern California–based IndyMac, a spin-off of Countrywide Financial."
+  ]
+ }
+}

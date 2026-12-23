@@ -1,0 +1,276 @@
+{
+ "id": "a-russian-revolution",
+ "title": {
+  "es": "Revolución rusa",
+  "en": "Russian Revolution"
+ },
+ "era": {
+  "year": [
+   1905,
+   1917
+  ]
+ },
+ "style": "night",
+ "auto": true,
+ "sources": [
+  "en:Russian Revolution",
+  "es:Revolución rusa"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Revolución rusa",
+    "en": "Russian Revolution"
+   },
+   "year": 1917,
+   "card": {
+    "es": "1917",
+    "en": "1917"
+   },
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El término Revolución rusa agrupa todos los sucesos que condujeron al derrocamiento del régimen zarista imperial durante la Revolución de Febrero, la posterior instauración de un Gobierno Provisional, entre febrero y octubre de 1917, que proclamó la República Rusa, y la disolución de la República Rusa tras la Revolución de Octubre que proclamó la República Socialista Federativa Soviética de Rusia.",
+    "en": "The Russian Revolution was a period of political and social change in Russia starting in 1917. This period saw Russia abolish its monarchy and adopt a socialist form of government following two successive revolutions and a civil war."
+   },
+   "photo": "Митинг_на_Невском_проспекте_(1917).jpg",
+   "videoQuery": [
+    "Russian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Situación de Rusia antes de la revolución de 1905",
+    "en": "Background"
+   },
+   "year": 1917,
+   "card": {
+    "es": "1917",
+    "en": "1917"
+   },
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Previamente a 1917, el antiguo Imperio ruso se regía bajo un régimen zarista, autocrático y represivo desde hacía tres siglos cuando, en 1613, se instauró en el país la dinastía Románov.",
+    "en": "The Russian Revolution of 1905 was a major factor contributing to the cause of the Revolutions of 1917. The events of Bloody Sunday triggered nationwide protests and soldier mutinies. A council of workers called the St. Petersburg Soviet was created in this chaos."
+   },
+   "videoQuery": [
+    "Russian Revolution Background",
+    "Russian Revolution"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Previamente a ____, el antiguo Imperio ruso se regía bajo un régimen zarista, autocrático y represivo desde hacía tres siglos cuando, en 1613, se instauró en el país la dinastía Románov.»",
+     "en": "Which year is missing? “The Russian Revolution of 1905 was a major factor contributing to the cause of the Revolutions of ____.”"
+    },
+    "options": [
+     {
+      "es": "1917",
+      "en": "1917"
+     },
+     {
+      "es": "1918",
+      "en": "1918"
+     },
+     {
+      "es": "1916",
+      "en": "1916"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Previamente a 1917, el antiguo Imperio ruso se regía bajo un régimen zarista, autocrático y represivo desde hacía tres siglos cuando, en 1613, se instauró en el país la dinastía Románov.",
+     "en": "The Russian Revolution of 1905 was a major factor contributing to the cause of the Revolutions of 1917."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Revolución de febrero de 1917",
+    "en": "Background"
+   },
+   "year": 1905,
+   "card": {
+    "es": "1905",
+    "en": "1905"
+   },
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las sucesivas derrotas rusas en la Primera Guerra Mundial fueron una de las causas de la Revolución de Febrero.",
+    "en": "While the 1905 Revolution was ultimately crushed and the leaders of the St. Petersburg Soviet arrested, the 1905 Revolution laid the groundwork for the later Petrograd Soviet and other revolutionary movements during the leadup to 1917."
+   },
+   "videoQuery": [
+    "Russian Revolution Background",
+    "Russian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "La dualidad de poderes",
+    "en": "February Revolution"
+   },
+   "year": 1905,
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El periodo posterior a la abdicación del zar fue a la vez confuso y de entusiasmo entre la población. El Gobierno provisional sucedió al zarismo rápidamente, mientras que la revolución ganaba profundidad y la masa de trabajadores y campesinos se politizaba.",
+    "en": "At the beginning of February, Petrograd workers began several strikes and demonstrations. On 7 March, Putilov, Petrograd's largest industrial plant was closed by a workers' strike. The next day, a series of meetings and rallies were held for International Women's Day, which gradually turned into economic and political gatherings."
+   },
+   "videoQuery": [
+    "Russian Revolution February Revolution",
+    "Russian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Las crisis repetitivas",
+    "en": "Dual power: Dvoyevlastiye"
+   },
+   "year": 1905,
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "A pesar de la voluntad popular de poner fin a la guerra, la participación en la Primera Guerra Mundial no varió. En abril, la publicación de una nota secreta del Gobierno a sus aliados, diciendo que no pondría en peligro los tratados zaristas y que continuaría con la guerra, provocó la ira entre los soldados…",
+    "en": "The effective power of the Provisional Government was challenged by the authority of an institution that claimed to represent the will of workers and soldiers and could, in fact, mobilize and control these groups during the early months of the revolution – the Petrograd Soviet Council of Workers' Deputies."
+   },
+   "videoQuery": [
+    "Russian Revolution Dual power: Dvoyevlastiye",
+    "Russian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Octubre de 1917",
+    "en": "October Revolution"
+   },
+   "year": 1917,
+   "card": {
+    "es": "1917",
+    "en": "1917"
+   },
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En octubre de 1917, Lenin y Trotski consideraron que había llegado el momento de terminar con la situación de doble poder. La coyuntura les era oportuna por el gran descrédito y el aislamiento del Gobierno provisional, ya reducido a la impotencia, así como por la impaciencia de los propios bolcheviques.",
+    "en": "The October Revolution, which unfolded on 7 November 1917, was organized by the Bolshevik party. Lenin did not have any direct role in the revolution and he was hiding for his personal safety."
+   },
+   "videoQuery": [
+    "Russian Revolution October Revolution",
+    "Russian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "Inicios del régimen bolchevique",
+    "en": "October Revolution"
+   },
+   "year": 1917,
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Al tomar el poder en Petrogrado, Lenin y Trotski no tenían intención de construir el socialismo solo en Rusia, subdesarrollada y atrasada. Esperaban ser la primera victoria obrera de una serie de revoluciones en los países industrializados de Europa — la llamada revolución mundial — que permitiría a la revolución sobrevivir.",
+    "en": "However, in late October, Lenin secretly and at great personal risk entered Petrograd and attended a private gathering of the Bolshevik Central Committee on the evening of 23 October. The Revolutionary Military Committee established by the Bolshevik party was organizing the insurrection and Leon Trotsky was the chairman."
+   },
+   "videoQuery": [
+    "Russian Revolution October Revolution",
+    "Russian Revolution"
+   ]
+  },
+  {
+   "title": {
+    "es": "De la Guerra Civil a la NEP (1918-1921)",
+    "en": "Russian Civil War"
+   },
+   "year": 1917,
+   "camera": {
+    "center": [
+     70.12,
+     58.65
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "La guerra civil rusa no enfrentó solamente al joven Ejército Rojo contra los «ejércitos blancos» monárquicos apoyados por los ejércitos extranjeros. Su violencia extrema no se debió tampoco al impacto entre el «terror blanco» y el «terror rojo».",
+    "en": "The October Revolution led by the Bolsheviks was not recognized by a variety of social and political groups, including army officers and cossacks, the \"bourgeoisie\" and the landowners, and political groups ranging from the far Right to the moderate socialists, the Socialist Revolutionaries and the Mensheviks, who opposed the drastic restructuring c"
+   },
+   "videoQuery": [
+    "Russian Revolution Russian Civil War",
+    "Russian Revolution"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "El término Revolución rusa agrupa todos los sucesos que condujeron al derrocamiento del régimen zarista imperial durante la Revolución de Febrero, la posterior instauración de un Gobierno Provisional, entre febrero y octubre de 1917, que proclamó la República Rusa, y la disolución de la República Rusa tras la Revolución de Octubre que proclamó la República Socialista Federativa Soviética de Rusia.",
+   "Las sucesivas derrotas rusas en la Primera Guerra Mundial fueron una de las causas de la Revolución de Febrero.",
+   "En octubre de 1917, Lenin y Trotski consideraron que había llegado el momento de terminar con la situación de doble poder.",
+   "La guerra civil rusa no enfrentó solamente al joven Ejército Rojo contra los «ejércitos blancos» monárquicos apoyados por los ejércitos extranjeros."
+  ],
+  "en": [
+   "The Russian Revolution was a period of political and social change in Russia starting in 1917.",
+   "While the 1905 Revolution was ultimately crushed and the leaders of the St. Petersburg Soviet arrested, the 1905 Revolution laid the groundwork for the later Petrograd Soviet and other revolutionary movements during the leadup to 1917.",
+   "The October Revolution, which unfolded on 7 November 1917, was organized by the Bolshevik party.",
+   "The October Revolution led by the Bolsheviks was not recognized by a variety of social and political groups, including army officers and cossacks, the \"bourgeoisie\" and the landowners, and political groups ranging from the far Right to the moderate socialists, the Socialist Revolutionaries and the Mensheviks, who opposed the drastic restructuring c"
+  ]
+ }
+}

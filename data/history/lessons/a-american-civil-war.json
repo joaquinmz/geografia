@@ -1,0 +1,287 @@
+{
+ "id": "a-american-civil-war",
+ "title": {
+  "es": "Guerra de Secesión",
+  "en": "American Civil War"
+ },
+ "era": {
+  "year": [
+   1860,
+   1865
+  ]
+ },
+ "style": "slate",
+ "auto": true,
+ "sources": [
+  "en:American Civil War",
+  "es:Guerra de Secesión"
+ ],
+ "scenes": [
+  {
+   "title": {
+    "es": "Guerra de Secesión",
+    "en": "American Civil War"
+   },
+   "year": 1861,
+   "card": {
+    "es": "1861",
+    "en": "1861"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "highlight": [
+    "840"
+   ],
+   "text": {
+    "es": "La guerra de Secesión o guerra civil estadounidense/de Estados Unidos fue una guerra civil que se libró en Estados Unidos desde el 12 de abril de 1861 al 26 de mayo de 1865, que enfrentó a los estados de la Unión con la Confederación, esta última formada poco antes por estados que se habían separado…",
+    "en": "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery."
+   },
+   "photo": "Battle_of_Gettysburg,_by_Currier_and_Ives.png",
+   "videoQuery": [
+    "American Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Guerra de Secesión",
+    "en": "American Civil War"
+   },
+   "year": 1860,
+   "card": {
+    "es": "1860",
+    "en": "1860"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.8,
+    "bearing": 12,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las décadas de controversia sobre la esclavitud llegaron a su punto crítico cuando Abraham Lincoln, que se oponía a la expansión de la esclavitud, ganó las elecciones presidenciales de Estados Unidos de 1860.",
+    "en": "The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans."
+   },
+   "videoQuery": [
+    "American Civil War",
+    "American Civil War"
+   ],
+   "ask": {
+    "q": {
+     "es": "¿Qué año falta? «Las décadas de controversia sobre la esclavitud llegaron a su punto crítico cuando Abraham Lincoln, que se oponía a la expansión de la esclavitud, ganó las elecciones presidenciales de Estados Unidos de ____.»",
+     "en": "Which year is missing? “The South saw slavery as threatened because of the election of Abraham Lincoln as president in ____, the abolitionist movement, and the growing electoral power of the North.”"
+    },
+    "options": [
+     {
+      "es": "1860",
+      "en": "1860"
+     },
+     {
+      "es": "1861",
+      "en": "1861"
+     },
+     {
+      "es": "1862",
+      "en": "1862"
+     }
+    ],
+    "answer": 0,
+    "reveal": {
+     "es": "Las décadas de controversia sobre la esclavitud llegaron a su punto crítico cuando Abraham Lincoln, que se oponía a la expansión de la esclavitud, ganó las elecciones presidenciales de Estados Unidos de 1860.",
+     "en": "The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North."
+    }
+   }
+  },
+  {
+   "title": {
+    "es": "Breve resumen",
+    "en": "Outbreak of the war"
+   },
+   "year": 1860,
+   "card": {
+    "es": "1860",
+    "en": "1860"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 3.6,
+    "bearing": -10,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "En las elecciones presidenciales de 1860, los republicanos, dirigidos por Abraham Lincoln, apoyaron la prohibición de la esclavitud en todos los territorios de EE. UU. Los estados del sur vieron esto como una violación de sus derechos constitucionales y como el primer paso en un gran plan republicano para finalmente abolir la esclavitud en todo…",
+    "en": "On December 20, 1860, the convention unanimously voted to secede and adopted a secession declaration. It argued in favor of states' rights for slave owners."
+   },
+   "videoQuery": [
+    "American Civil War Outbreak of the war",
+    "American Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Breve resumen",
+    "en": "Western theater"
+   },
+   "year": 1860,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 5.2,
+    "bearing": 18,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Partido Republicano, dominante en el Norte, aseguró una pluralidad de los votos populares y una mayoría de los votos electorales a nivel nacional, por lo que Lincoln fue elegido presidente constitucionalmente.",
+    "en": "The primary Union forces in this theater were the Army of the Tennessee and Army of the Cumberland, named for the two rivers, Tennessee River and Cumberland River. After Meade's inconclusive fall campaign, Lincoln turned to the western theater for new leadership."
+   },
+   "videoQuery": [
+    "American Civil War Western theater",
+    "American Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Eastern theater"
+   },
+   "year": 1861,
+   "card": {
+    "es": "1861",
+    "en": "1861"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.3,
+    "bearing": -6,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Las causas de la secesión fueron complejas y han sido controvertidas desde que comenzó la guerra, pero la mayoría de los académicos identifican la esclavitud como la causa central de la guerra. James C. Bradford escribió que el problema se ha complicado aún más por los revisionistas históricos, que han intentado ofrecer una variedad de…",
+    "en": "Gen. George B. McClellan took command of the Union Army of the Potomac on July 26, 1861. The 1862 Union strategy called for simultaneous advances along four axes: McClellan would lead the main thrust in Virginia towards Richmond."
+   },
+   "videoQuery": [
+    "American Civil War Eastern theater",
+    "American Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Antecedentes",
+    "en": "Conquest of Virginia"
+   },
+   "year": 1860,
+   "card": {
+    "es": "1860",
+    "en": "1860"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 3.4,
+    "bearing": 8,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "El Partido Republicano estaba decidido a evitar cualquier propagación de la esclavitud, y muchos líderes del sur habían amenazado con la secesión si el candidato republicano, Lincoln, ganaba las elecciones de 1860.",
+    "en": "At the beginning of 1864, Lincoln made Grant commander of all Union armies. Grant made his headquarters with the Army of the Potomac and put Maj. Gen. William Tecumseh Sherman in command of most of the western armies."
+   },
+   "videoQuery": [
+    "American Civil War Conquest of Virginia",
+    "American Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "El camino hacia la guerra",
+    "en": "Trans-Mississippi theater"
+   },
+   "year": 1860,
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4.9,
+    "bearing": -14,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Desde que se aprobó que cada estado tuviese el mismo número de senadores independientemente de la población, se acordó que hubiese tantos estados esclavistas como libres para mantener el equilibrio en el Senado, como ya se apuntó anteriormente.",
+    "en": "The Trans-Mississippi District was formed by the Confederate States Army to better coordinate Ben McCulloch's command of troops in Arkansas and Louisiana, Sterling Price's Missouri State Guard, as well as the portion of Earl Van Dorn's command that included the Indian Territory and excluded the Army of the West."
+   },
+   "videoQuery": [
+    "American Civil War Trans-Mississippi theater",
+    "American Civil War"
+   ]
+  },
+  {
+   "title": {
+    "es": "Comienza la secesión",
+    "en": "Lower seaboard theater"
+   },
+   "year": 1860,
+   "card": {
+    "es": "1860",
+    "en": "1860"
+   },
+   "camera": {
+    "center": [
+     -98.58,
+     39.83
+    ],
+    "zoom": 4,
+    "bearing": 0,
+    "pitch": 0,
+    "duration": 5000
+   },
+   "text": {
+    "es": "Carolina del Sur aprobó la «Declaración de causas inmediatas que inducen y justifican la Secesión de la Unión Federal» el 24 de diciembre de 1860. Afirmó que lucharía por los derechos de los poseedores de esclavos pero negaba el derecho a los estados del Norte a rechazar la Ley de Esclavos Fugitivos, alegando que éstos no cumplían con sus obligaciones federales.",
+    "en": "The lower seaboard theater refers to military and naval operations that occurred near the coastal areas of the Southeast as well as the southern part of the Mississippi. Union naval activities were dictated by the Anaconda Plan."
+   },
+   "videoQuery": [
+    "American Civil War Lower seaboard theater",
+    "American Civil War"
+   ]
+  }
+ ],
+ "summary": {
+  "es": [
+   "La guerra de Secesión o guerra civil estadounidense/de Estados Unidos fue una guerra civil que se libró en Estados Unidos desde el 12 de abril de 1861 al 26 de mayo de 1865, que enfrentó a los estados de la Unión con la Confederación, esta última formada poco antes por estados que se habían separado…",
+   "En las elecciones presidenciales de 1860, los republicanos, dirigidos por Abraham Lincoln, apoyaron la prohibición de la esclavitud en todos los territorios de EE. UU. Los estados del sur vieron esto como una violación de sus derechos constitucionales y como el primer paso en un gran plan republicano para finalmente abolir la esclavitud en todo…",
+   "El Partido Republicano estaba decidido a evitar cualquier propagación de la esclavitud, y muchos líderes del sur habían amenazado con la secesión si el candidato republicano, Lincoln, ganaba las elecciones de 1860.",
+   "Carolina del Sur aprobó la «Declaración de causas inmediatas que inducen y justifican la Secesión de la Unión Federal» el 24 de diciembre de 1860."
+  ],
+  "en": [
+   "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery.",
+   "On December 20, 1860, the convention unanimously voted to secede and adopted a secession declaration.",
+   "At the beginning of 1864, Lincoln made Grant commander of all Union armies.",
+   "The lower seaboard theater refers to military and naval operations that occurred near the coastal areas of the Southeast as well as the southern part of the Mississippi."
+  ]
+ }
+}
