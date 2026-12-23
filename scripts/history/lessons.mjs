@@ -247,7 +247,8 @@ async function fetchVideos() {
   for (const id of ids('')) {
     if (id === 'curriculum' || (only && id !== only)) continue;
     const path = join(DIR, 'video', `${id}.json`);
-    if (!only && existsSync(path)) continue;
+    // VIDEO_REDO_EMPTY=1: vuelve a buscar en las clases que se quedaron sin ningún vídeo.
+    if (!only && existsSync(path) && !(process.env.VIDEO_REDO_EMPTY && !readJson(path).items?.length)) continue;
     if (Date.now() > stopAt) { writeFileSync(MORE, 'more\n'); console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
     const lesson = readJson(join(DIR, `${id}.json`));
     const [y0, y1] = lesson.era.year ?? [-1e9, -1e9];
@@ -255,14 +256,15 @@ async function fetchVideos() {
     const items = [];
     for (const [i, s] of lesson.scenes.entries()) {
       // Clases automáticas: vídeo en una de cada tres escenas y una sola búsqueda (ahorra minutos de la Action).
-      if (lesson.auto && i % 3) continue;
+      const lite = lesson.auto && process.env.VIDEO_LITE;
+      if (lite && i % 3) continue;
       let got = 0;
-      for (const q of lesson.auto ? videoQueries(s).slice(0, 1) : videoQueries(s)) {
+      for (const q of lite ? videoQueries(s).slice(0, 1) : videoQueries(s)) {
         if (got >= 3) break;
         const found = [];
         found.push(...(await commonsVideos(q, have)));
         if (NASA_LESSONS.has(id)) found.push(...(await nasaItems({ scenes: [{ title: { en: q } }] })).filter((x) => x.type === 'video'));
-        if (y1 >= 1895 && !(lesson.auto && i)) found.push(...(await archiveItems({ era: lesson.era, scenes: [{ title: { en: q } }] })));
+        if (y1 >= 1895 && !(lesson.auto && process.env.VIDEO_LITE && i)) found.push(...(await archiveItems({ era: lesson.era, scenes: [{ title: { en: q } }] })));
         for (const it of found) {
           const key = it.file;
           if (have.has(key) || got >= 3) continue;
@@ -270,6 +272,14 @@ async function fetchVideos() {
           items.push({ ...it, scene: i, query: q });
           got++;
         }
+      }
+    }
+    // Sin nada por escena: una última búsqueda con el tema de la clase (título en inglés, luego en español), para la primera escena.
+    if (!items.length) {
+      for (const q of [...new Set([cleanQuery(lesson.title?.en), cleanQuery(lesson.title?.es)].filter(Boolean))]) {
+        const found = [...(await commonsVideos(q, have)), ...(y1 >= 1895 ? await archiveItems({ era: lesson.era, scenes: [{ title: { en: q } }] }) : [])];
+        for (const it of found.slice(0, 3)) { have.add(it.file); items.push({ ...it, scene: 0, query: q }); }
+        if (items.length) break;
       }
     }
     writeFileSync(path, JSON.stringify({ id, fetched: new Date().toISOString(), items }, null, 1));

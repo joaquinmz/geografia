@@ -62,6 +62,7 @@ jobs:
           MEDIA_MAX_SECONDS: 1200
           AUTO_MAX_SECONDS: 1200
           AUTO_LIMIT: 1000
+          VIDEO_LITE: 1
           MORE_FILE: ${{ runner.temp }}/history-more
         # Varios pasos seguidos separados por comas: "lessons-fetch,lessons-media,lessons-video".
         run: |
