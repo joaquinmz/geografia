@@ -1,0 +1,1245 @@
+{
+ "id": "g03-gengis-kan",
+ "voice": "supertonic-3 M2",
+ "heroes": {
+  "Mongol Empire": "#c8553d",
+  "Khwarazmian Empire": "#3d8f7c",
+  "Khwarezmid Empire": "#3d8f7c",
+  "Jin Dynasty (1115-1234)": "#c9a227",
+  "Great Jin": "#c9a227",
+  "Yuan dynasty": "#c8553d",
+  "Yuan Dynasty": "#c8553d",
+  "Golden Horde": "#c8553d",
+  "Ilkhanate": "#c8553d",
+  "Chagatai Khanate": "#c8553d"
+ },
+ "images": {
+  "genghis": {
+   "file": "YuanEmperorAlbumGenghisPortrait.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Genghis Khan, painted after his death",
+    "es": "Gengis Kan, pintado después de su muerte"
+   }
+  },
+  "onon": {
+   "file": "OnonRiver.jpg",
+   "author": "Chinneeb",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Onon River, Mongolia",
+    "es": "El río Onon, Mongolia"
+   }
+  },
+  "hoelun": {
+   "file": "The Hoelun Monument to Genghis Khan's Mother at the Mother Hoelun Memorial Complex in Tsonjin Boldog 02.jpg",
+   "author": "JukoFF",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Monument to Hoelun, Mongolia",
+    "es": "Monumento a Hoelun, Mongolia"
+   }
+  },
+  "burkhan": {
+   "file": "Burkhan Khaldun mount3.jpg",
+   "author": "Ganzorig Gavaa",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Burkhan Khaldun, Mongolia",
+    "es": "Burjan Jaldún, Mongolia"
+   }
+  },
+  "ong": {
+   "file": "Djengiz Khân et Toghril Ong Khan.jpeg",
+   "author": "Sayf al-Vâhidî. Hérât. Afghanistan",
+   "license": "Public domain",
+   "caption": {
+    "en": "Temüjin and Toghrul, Persian miniature",
+    "es": "Temuyín y Toghrul, miniatura persa"
+   }
+  },
+  "crowned": {
+   "file": "Temüjin proclaimed as Genghis Khan in 1206 Jami' al-tawarikh manuscript.jpg",
+   "author": "Sayf al-Vâhidî. Hérât. Afghanistan",
+   "license": "Public domain",
+   "caption": {
+    "en": "Temüjin is proclaimed Genghis Khan in 1206, Persian miniature",
+    "es": "Temuyín es proclamado Gengis Kan en 1206, miniatura persa"
+   }
+  },
+  "china": {
+   "file": "Bataille entre mongols & chinois (1211).jpeg",
+   "author": "Sayf al-Vâhidî. Hérât. Afghanistan",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mongols against the Jin, Persian miniature",
+    "es": "Mongoles contra los Jin, miniatura persa"
+   }
+  },
+  "battle": {
+   "file": "Chingiz Khan in battle - Collection of epic poems (1397-1398), f.49v - BL Or. 2780.jpg",
+   "author": "Autor desconocido",
+   "license": "CC0",
+   "caption": {
+    "en": "Genghis Khan in battle, manuscript of 1397",
+    "es": "Gengis Kan en la batalla, manuscrito de 1397"
+   }
+  },
+  "beijing": {
+   "file": "Siège de Beijing (1213-1214).jpeg",
+   "author": "Sayf al-Vâhidî. Hérât. Afghanistan",
+   "license": "Public domain",
+   "caption": {
+    "en": "The siege of Zhongdu, today Beijing",
+    "es": "El asedio de Zhongdu, hoy Pekín"
+   }
+  },
+  "indus": {
+   "file": "Jalal al-Din Khwarazm-Shah crossing the rapid Indus river, escaping Chinggis Khan and his army.jpg",
+   "author": "Banwarí Khúrd, Dharm Dás",
+   "license": "Public domain",
+   "caption": {
+    "en": "Prince Jalal al-Din escapes across the Indus",
+    "es": "El príncipe Jalal al-Din escapa cruzando el Indo"
+   }
+  },
+  "sons": {
+   "file": "Genghis Khan with sons (Marco Polo, 1400s).jpg",
+   "author": "Atelier de Maître de la Mazarine",
+   "license": "Public domain",
+   "caption": {
+    "en": "Genghis Khan and his sons, French miniature",
+    "es": "Gengis Kan y sus hijos, miniatura francesa"
+   }
+  },
+  "statue": {
+   "file": "Dschingis Khan in Zonjin Boldog 02.JPG",
+   "author": "Brücke-Osteuropa",
+   "license": "Public domain",
+   "caption": {
+    "en": "Statue of Genghis Khan at Tsonjin Boldog, Mongolia",
+    "es": "Estatua de Gengis Kan en Tsonjin Boldog, Mongolia"
+   }
+  },
+  "statue2": {
+   "file": "Monument to Genghis Khan.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC0",
+   "caption": {
+    "en": "Genghis Khan at the parliament, Ulaanbaatar",
+    "es": "Gengis Kan en el parlamento, Ulán Bator"
+   }
+  },
+  "coron": {
+   "file": "CoronationOfOgodei1229.jpg",
+   "author": "Rashid al-Din",
+   "license": "Public domain",
+   "caption": {
+    "en": "The coronation of Ögedei, 1229",
+    "es": "La coronación de Ogodei, 1229"
+   }
+  },
+  "baghdad": {
+   "file": "Fall Of Baghdad (Diez Albums).jpg",
+   "author": "14th century artist",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Mongols take Baghdad, 1258",
+    "es": "Los mongoles toman Bagdad, 1258"
+   }
+  },
+  "riders": {
+   "file": "DiezAlbumsArmedRiders II.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mongol riders, 14th century",
+    "es": "Jinetes mongoles, siglo XIV"
+   }
+  },
+  "kublai": {
+   "file": "YuanEmperorAlbumKhubilaiPortrait.jpg",
+   "author": "Araniko",
+   "license": "Public domain",
+   "caption": {
+    "en": "Kublai Khan",
+    "es": "Kublai Kan"
+   }
+  },
+  "pursuit": {
+   "file": "Pursuit by Mongol Warriors (Diez Albums).jpg",
+   "author": "14th-century artist",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mongol warriors, 14th century",
+    "es": "Guerreros mongoles, siglo XIV"
+   }
+  },
+  "helmet": {
+   "file": "Iron Helmet, Mongol Empire (19219750434).jpg",
+   "author": "Gary Todd from Xinzheng, China",
+   "license": "CC0",
+   "caption": {
+    "en": "Iron helmet, Mongol Empire",
+    "es": "Casco de hierro, Imperio mongol"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Somewhere near this mountain lies the most powerful man of his age.",
+     "es": "Cerca de esta montaña yace el hombre más poderoso de su tiempo."
+    },
+    {
+     "en": "Nobody has ever found the grave. The men who guarded it never told.",
+     "es": "Nadie ha encontrado nunca la tumba. Los hombres que la guardaban nunca lo contaron."
+    }
+   ],
+   "image": "burkhan",
+   "from": [
+    0.22,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.48,
+    0.6,
+    0.7
+   ],
+   "after": 1,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "That silence is what he had spent his whole life building. Because once, everybody had left him.",
+     "es": "Ese silencio es lo que se pasó la vida construyendo. Porque una vez lo abandonaron todos."
+    }
+   ],
+   "image": "onon",
+   "from": [
+    0.25,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Genghis Khan",
+    "es": "Gengis Kan"
+   },
+   "subtitle": {
+    "en": "The boy they left behind",
+    "es": "El niño al que abandonaron"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Mongolia, around 1170. A boy called Temüjin is eight or nine years old. His father is a chieftain.",
+     "es": "Mongolia, hacia 1170. Un niño llamado Temuyín tiene ocho o nueve años. Su padre es un jefe."
+    }
+   ],
+   "map": {
+    "year": 1160,
+    "from": [
+     105,
+     46,
+     2.6
+    ],
+    "to": [
+     110,
+     48,
+     4.4
+    ],
+    "date": {
+     "en": "Around 1170",
+     "es": "Hacia 1170"
+    },
+    "marks": [
+     {
+      "at": [
+       110,
+       48.6
+      ],
+      "label": {
+       "en": "Onon River",
+       "es": "Río Onon"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Abandoned",
+    "es": "Abandonado"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Riding home, the father stops to share a meal with strangers. On the steppe, you never refuse a guest.",
+     "es": "De vuelta a casa, el padre para a comer con unos desconocidos. En la estepa nunca se rechaza a un huésped."
+    },
+    {
+     "en": "But these are his old enemies. They poison the food.",
+     "es": "Pero son sus viejos enemigos. Envenenan la comida."
+    }
+   ],
+   "image": "riders",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "With the chief dead, the clan packs up its tents and rides away. A widow and her children are left behind.",
+     "es": "Muerto el jefe, el clan recoge las tiendas y se marcha. Atrás quedan una viuda y sus hijos."
+    }
+   ],
+   "image": "hoelun",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They live on roots, and fish, and anything they can catch. In that hunger, Temüjin kills his own half-brother.",
+     "es": "Viven de raíces, de pescado y de lo que consiguen cazar. En medio de esa hambre, Temuyín mata a su propio hermanastro."
+    }
+   ],
+   "image": "onon",
+   "from": [
+    0.7,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.65,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then the men who abandoned him come back, and take him prisoner.",
+     "es": "Luego vuelven los que lo abandonaron y lo hacen prisionero."
+    },
+    {
+     "en": "He escapes, and hides in the river.",
+     "es": "Se escapa y se esconde en el río."
+    }
+   ],
+   "image": "onon",
+   "from": [
+    0.3,
+    0.7,
+    0.55
+   ],
+   "to": [
+    0.6,
+    0.75,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "One of the hunters sees him. Their eyes meet.",
+     "es": "Uno de los que lo buscan lo ve."
+    },
+    {
+     "en": "And the man says nothing.",
+     "es": "Y el hombre no dice nada."
+    }
+   ],
+   "image": "helmet",
+   "from": [
+    0.42,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.35,
+    0.7
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "He hides the boy in his tent for three days. If they find him, he dies too. Temüjin will never forget it.",
+     "es": "Esconde al chico en su tienda tres días. Si lo encuentran, él también muere. Temuyín no lo olvidará nunca."
+    }
+   ],
+   "image": "genghis",
+   "from": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The steppe has a law for this.",
+     "es": "La estepa tiene una ley para esto."
+    },
+    {
+     "en": "“Good for good, evil for evil.”",
+     "es": "«Bien por bien, mal por mal.»"
+    }
+   ],
+   "image": "statue",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.36,
+    0.62
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He grows up, and he marries Börte. Soon three hundred raiders attack the camp and carry her off.",
+     "es": "Crece y se casa con Börte. Al poco tiempo, trescientos asaltantes atacan el campamento y se la llevan."
+    }
+   ],
+   "image": "pursuit",
+   "from": [
+    0.18,
+    0.5,
+    1
+   ],
+   "to": [
+    0.26,
+    0.5,
+    0.9
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Blood brothers",
+    "es": "Hermanos de sangre"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He has no army. So he turns to a powerful khan, and to a friend from childhood: Jamukha.",
+     "es": "No tiene ejército. Así que acude a un kan poderoso y a un amigo de la infancia: Jamuka."
+    },
+    {
+     "en": "At eleven, the two boys had sworn to be brothers for life.",
+     "es": "Con once años, los dos se habían jurado ser hermanos para siempre."
+    }
+   ],
+   "image": "ong",
+   "from": [
+    0.33,
+    0.5,
+    1
+   ],
+   "to": [
+    0.41,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Together they bring her home. They camp side by side, and sleep under one blanket.",
+     "es": "Juntos la traen de vuelta. Acampan el uno al lado del otro y duermen bajo la misma manta."
+    },
+    {
+     "en": "It lasts a year and a half.",
+     "es": "Dura un año y medio."
+    }
+   ],
+   "image": "ong",
+   "from": [
+    0.68,
+    0.5,
+    1
+   ],
+   "to": [
+    0.59,
+    0.5,
+    0.85
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Then they part, and nobody quite knows why. The great chiefs follow Jamukha. Temüjin gets the others.",
+     "es": "Luego se separan, y nadie sabe muy bien por qué. Los grandes jefes siguen a Jamuka. A Temuyín le quedan los demás."
+    },
+    {
+     "en": "Shepherds. Servants. A blacksmith's sons.",
+     "es": "Pastores. Criados. Los hijos de un herrero."
+    }
+   ],
+   "image": "riders",
+   "from": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In battle, an arrow brings down his horse. Afterwards, a young prisoner admits that he fired it.",
+     "es": "En una batalla, una flecha derriba a su caballo. Después, un joven prisionero admite que fue él."
+    },
+    {
+     "en": "Temüjin makes him a general.",
+     "es": "Temuyín lo hace general."
+    }
+   ],
+   "image": "china",
+   "from": [
+    0.65,
+    0.55,
+    1
+   ],
+   "to": [
+    0.32,
+    0.6,
+    0.8
+   ],
+   "after": 0.9,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And when two herdsmen overhear a plot to trap him, they come and warn him.",
+     "es": "Y cuando dos pastores oyen un complot para tenderle una trampa, van a avisarle."
+    }
+   ],
+   "image": "pursuit",
+   "from": [
+    0.84,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.82,
+    0.65,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He is beaten all the same. With a handful of men left, by a lake, he swears an oath to them.",
+     "es": "Aun así, lo derrotan. Con los pocos que le quedan, junto a un lago, les hace un juramento."
+    },
+    {
+     "en": "They come from nine different tribes. There are Christians among them, Muslims, and Buddhists.",
+     "es": "Son de nueve tribus distintas. Entre ellos hay cristianos, musulmanes y budistas."
+    }
+   ],
+   "image": "riders",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "By 1204 he has beaten everyone. Jamukha is on the run. Then Jamukha's own men betray him, and hand him over.",
+     "es": "En 1204 ha vencido a todos. Jamuka huye. Entonces los propios hombres de Jamuka lo traicionan y se lo entregan."
+    }
+   ],
+   "image": "battle",
+   "from": [
+    0.42,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.42,
+    0.5,
+    0.55
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "They have delivered your enemy, and they expect a reward. What do you do with them?",
+     "es": "Te han entregado a tu enemigo y esperan una recompensa. ¿Qué haces con ellos?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Reward them",
+       "es": "Recompensarlos"
+      },
+      "echo": {
+       "en": "He had them killed. They had betrayed their master.",
+       "es": "Él los mandó matar. Habían traicionado a su señor."
+      }
+     },
+     {
+      "text": {
+       "en": "Execute them",
+       "es": "Ejecutarlos"
+      },
+      "echo": {
+       "en": "So did he. They had betrayed their master.",
+       "es": "Eso hizo él. Habían traicionado a su señor."
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "One people",
+    "es": "Un solo pueblo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "One chronicle says that Jamukha asked his blood brother for an honourable death. And that he got it.",
+     "es": "Una crónica cuenta que Jamuka le pidió a su hermano de sangre una muerte honrosa. Y que la tuvo."
+    }
+   ],
+   "image": "statue",
+   "from": [
+    0.46,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.46,
+    0.5,
+    0.95
+   ],
+   "after": 1.3,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "1206. At the source of the river where he had starved, the tribes give him a new name.",
+     "es": "1206. En las fuentes del río donde había pasado hambre, las tribus le dan un nombre nuevo."
+    },
+    {
+     "en": "Genghis Khan.",
+     "es": "Gengis Kan."
+    }
+   ],
+   "image": "crowned",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.47,
+    0.5
+   ],
+   "after": 1.4,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "And then he abolishes the tribes. He mixes everyone together, in tens, in hundreds, in thousands.",
+     "es": "Y entonces acaba con las tribus. Los mezcla a todos, de diez en diez, de cien en cien, de mil en mil."
+    },
+    {
+     "en": "No clan will ever again be able to pack up and leave.",
+     "es": "Ningún clan podrá volver a recoger y marcharse."
+    }
+   ],
+   "image": "crowned",
+   "from": [
+    0.15,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.85,
+    0.55,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The blacksmith's sons command armies. So do the two herdsmen. What counts is what you did when he had nothing.",
+     "es": "Los hijos del herrero mandan tropas. Los dos pastores, también. Lo que cuenta es lo que hiciste cuando él no tenía nada."
+    }
+   ],
+   "image": "riders",
+   "from": [
+    0.35,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He turns on China, and in 1215 he takes the city that is now Beijing.",
+     "es": "Se lanza contra China, y en 1215 toma la ciudad que hoy es Pekín."
+    }
+   ],
+   "map": {
+    "year": 1210,
+    "from": [
+     108,
+     45,
+     3.4
+    ],
+    "to": [
+     113,
+     42.5,
+     4.2
+    ],
+    "date": {
+     "en": "1211–1215",
+     "es": "1211–1215"
+    },
+    "route": [
+     [
+      102.8478,
+      47.2103
+     ],
+     [
+      107,
+      45
+     ],
+     [
+      111,
+      43
+     ],
+     [
+      114,
+      41.3
+     ],
+     [
+      116.4,
+      39.9333
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       116.4,
+       39.9333
+      ],
+      "label": {
+       "en": "Zhongdu",
+       "es": "Zhongdu"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Evil for evil",
+    "es": "Mal por mal"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "His riders don't know how to take a walled city. So he recruits Chinese engineers, and puts them to work.",
+     "es": "Sus jinetes no saben tomar una ciudad amurallada. Así que recluta ingenieros chinos y los pone a trabajar."
+    }
+   ],
+   "image": "beijing",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.55,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the west, he only wants to trade. In 1218 he sends a caravan: four hundred and fifty merchants.",
+     "es": "Con el oeste solo quiere comerciar. En 1218 manda una caravana: cuatrocientos cincuenta mercaderes."
+    }
+   ],
+   "map": {
+    "year": 1210,
+    "from": [
+     95,
+     45,
+     2.8
+    ],
+    "to": [
+     72,
+     42.5,
+     3.6
+    ],
+    "date": {
+     "en": "1218",
+     "es": "1218"
+    },
+    "route": [
+     [
+      102.8478,
+      47.2103
+     ],
+     [
+      93,
+      46
+     ],
+     [
+      82,
+      45
+     ],
+     [
+      74,
+      43.3
+     ],
+     [
+      68.3,
+      42.85
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       68.3,
+       42.85
+      ],
+      "label": {
+       "en": "Otrar",
+       "es": "Otrar"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A governor has them killed as spies, and takes the goods. Genghis sends ambassadors to ask for justice.",
+     "es": "Un gobernador los mata acusándolos de espías y se queda la mercancía. Gengis manda embajadores a pedir justicia."
+    },
+    {
+     "en": "The Shah kills one of them.",
+     "es": "El sah mata a uno de ellos."
+    }
+   ],
+   "image": "statue2",
+   "from": [
+    0.5,
+    0.45,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1.3,
+   "cut": "hit",
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Harm a guest, and you are his father's murderer all over again.",
+     "es": "Quien hace daño a un huésped repite el asesinato de su padre."
+    }
+   ],
+   "image": "genghis",
+   "from": [
+    0.6,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.6,
+    0.48,
+    0.35
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "What follows is one of the bloodiest wars in history. Bukhara falls. Then Samarkand.",
+     "es": "Lo que sigue es una de las guerras más sangrientas de la historia. Cae Bujará. Luego, Samarcanda."
+    }
+   ],
+   "map": {
+    "year": 1220,
+    "from": [
+     72,
+     42,
+     3.6
+    ],
+    "to": [
+     63,
+     39,
+     4
+    ],
+    "date": {
+     "en": "1220–1221",
+     "es": "1220–1221"
+    },
+    "route": [
+     [
+      68.3,
+      42.85
+     ],
+     [
+      64.42,
+      39.77
+     ],
+     [
+      66.97,
+      39.65
+     ],
+     [
+      62.2,
+      37.6
+     ],
+     [
+      58.8,
+      36.2
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       64.42,
+       39.77
+      ],
+      "label": {
+       "en": "Bukhara",
+       "es": "Bujará"
+      }
+     },
+     {
+      "at": [
+       66.97,
+       39.65
+      ],
+      "label": {
+       "en": "Samarkand",
+       "es": "Samarcanda"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nishapur, Merv and Herat were among the richest cities on Earth. He wipes them out. More than a million people may have died.",
+     "es": "Nishapur, Merv y Herat estaban entre las ciudades más ricas del mundo. Las arrasa. Pudo morir más de un millón de personas."
+    }
+   ],
+   "image": "baghdad",
+   "from": [
+    0.2,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.6,
+    0.7
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Shah's son escapes across the Indus. The Shah himself dies on an island in the Caspian Sea, in poverty.",
+     "es": "El hijo del sah escapa cruzando el Indo. El sah muere en una isla del mar Caspio, en la miseria."
+    }
+   ],
+   "image": "indus",
+   "from": [
+    0.5,
+    0.45,
+    0.95
+   ],
+   "to": [
+    0.25,
+    0.42,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It is the same man. The one who forgives an arrow, and the one who erases a city.",
+     "es": "Es el mismo hombre. El que perdona una flecha y el que borra una ciudad."
+    }
+   ],
+   "image": "genghis",
+   "from": [
+    0.6,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "after": 1.2,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He dies in 1227, in the middle of another war. His men keep it secret until the enemy city falls.",
+     "es": "Muere en 1227, en mitad de otra guerra. Sus hombres lo guardan en secreto hasta que cae la ciudad enemiga."
+    }
+   ],
+   "image": "sons",
+   "from": [
+    0.62,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.7
+   ],
+   "after": 1,
+   "chapter": {
+    "en": "The secret",
+    "es": "El secreto"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "When his father died, the clan packed up and rode away. This time, nobody leaves.",
+     "es": "Cuando murió su padre, el clan recogió y se marchó. Esta vez, no se va nadie."
+    }
+   ],
+   "image": "coron",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.62,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "His sons and grandsons push on, to Baghdad, to Hungary, to the coast of China.",
+     "es": "Sus hijos y sus nietos siguen adelante, hasta Bagdad, hasta Hungría, hasta la costa de China."
+    },
+    {
+     "en": "It becomes the largest empire of connected land there has ever been.",
+     "es": "Se convierte en el mayor imperio de tierras unidas que ha existido jamás."
+    }
+   ],
+   "map": {
+    "year": 1280,
+    "from": [
+     85,
+     45,
+     2.6
+    ],
+    "to": [
+     80,
+     45,
+     1.7
+    ],
+    "date": {
+     "en": "1279",
+     "es": "1279"
+    },
+    "marks": [
+     {
+      "at": [
+       102.8478,
+       47.2103
+      ],
+      "label": {
+       "en": "Karakorum",
+       "es": "Karakórum"
+      }
+     },
+     {
+      "at": [
+       116.4,
+       39.9333
+      ],
+      "label": {
+       "en": "Khanbaliq",
+       "es": "Janbalic"
+      }
+     }
+    ]
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "People said a girl could cross it with gold on her head, and nobody would touch her.",
+     "es": "Se decía que una muchacha podía cruzarlo con oro en la cabeza sin que nadie la tocara."
+    },
+    {
+     "en": "Silk travelled that road. So did paper. And so did the plague.",
+     "es": "Por ese camino viajó la seda. También el papel. Y también la peste."
+    }
+   ],
+   "image": "kublai",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "But first, they carried him home, to the mountain where he used to hide.",
+     "es": "Pero antes lo llevaron a casa, a la montaña donde se escondía de joven."
+    },
+    {
+     "en": "They closed it to everyone, and set a guard.",
+     "es": "La cerraron a todo el mundo y pusieron una guardia."
+    }
+   ],
+   "image": "burkhan",
+   "from": [
+    0.7,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.58,
+    0.8
+   ],
+   "after": 1,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Eight hundred years later, we still don't know where he is.",
+     "es": "Ochocientos años después, seguimos sin saber dónde está."
+    },
+    {
+     "en": "The boy they left behind. Nobody ever gave him away.",
+     "es": "El niño al que abandonaron. Nadie lo delató nunca."
+    }
+   ],
+   "image": "burkhan",
+   "from": [
+    0.45,
+    0.6,
+    0.65
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}
