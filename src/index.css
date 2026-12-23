@@ -272,6 +272,10 @@ body.lesson-open .app-top-switch { display: none; }
 .doc-kb-a { animation: doc-kb-a 7s ease-out both; }
 .doc-kb-b { animation: doc-kb-b 7s ease-out both; }
 @keyframes doc-kb-a { from { transform: scale(1.04) translate(1.5%, 1%); } to { transform: scale(1.2) translate(-2%, -1.5%); } }
+@keyframes doc-kb-c { from { transform: scale(1.14) translate(3%, 0); } to { transform: scale(1.14) translate(-3%, 0); } }
+@keyframes doc-kb-d { from { transform: scale(1.0); } to { transform: scale(1.22); } }
+.doc-kb-c { animation: doc-kb-c 7s linear both; }
+.doc-kb-d { animation: doc-kb-d 7s cubic-bezier(0.25, 0.1, 0.25, 1) both; }
 @keyframes doc-kb-b { from { transform: scale(1.2) translate(-2%, 1.5%); } to { transform: scale(1.04) translate(1%, -1%); } }
 .doc-kicker { animation: film-line 0.8s ease-out 0.4s both; }
 .doc-title { text-shadow: 0 4px 24px rgba(0, 0, 0, 0.8); animation: film-title 1.3s cubic-bezier(0.2, 0.8, 0.2, 1) 0.6s both; }
@@ -315,3 +319,20 @@ body.lesson-open .app-top-switch { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .doc-chapter-rule, .doc-answer-pop, .doc-answer-shake, .streak-badge-pop, .doc-xp-float, .voice-eq span { animation: none; }
 }
+
+/* Movimiento documental: entrada por palabras, fuga de luz y barrido ambiente */
+.doc-word { display: inline-block; animation: doc-word 0.5s cubic-bezier(0.05, 0.7, 0.1, 1) both; }
+@keyframes doc-word { from { opacity: 0; transform: translateY(0.45em); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+.doc-tword { display: inline-block; text-shadow: 0 4px 24px rgba(0, 0, 0, 0.8); animation: doc-tword 0.9s cubic-bezier(0.05, 0.7, 0.1, 1) both; }
+@keyframes doc-tword { from { opacity: 0; transform: translateY(0.55em) scale(1.06); filter: blur(8px); letter-spacing: 0.08em; } to { opacity: 1; transform: none; filter: none; letter-spacing: 0; } }
+.doc-title { animation: none; }
+.doc-leak { pointer-events: none; mix-blend-mode: screen; background: radial-gradient(ellipse at 80% 20%, rgba(251, 191, 36, 0.55), rgba(251, 146, 60, 0.18) 40%, transparent 70%); animation: doc-leak 1.8s ease-out both; }
+@keyframes doc-leak { 0% { opacity: 0; } 15% { opacity: 1; } 100% { opacity: 0; } }
+.doc-sweep { pointer-events: none; mix-blend-mode: soft-light; background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.22) 50%, transparent 65%); background-size: 250% 100%; animation: doc-sweep 9s ease-in-out 1.2s infinite; }
+@keyframes doc-sweep { from { background-position: 130% 0; } to { background-position: -130% 0; } }
+.doc-stat-num { animation: doc-stat-num 1.8s ease-out 0.25s both; }
+@keyframes doc-stat-num { 0% { transform: scale(0.8); } 55% { transform: scale(1.12); } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .doc-word, .doc-tword, .doc-leak, .doc-sweep, .doc-stat-num, .doc-kb-c, .doc-kb-d { animation: none; } }
+
+/* Al pausar la clase, todo el movimiento se congela (Ken Burns, palabras, barrido, grano). */
+.doc-paused *, .doc-paused { animation-play-state: paused !important; }
