@@ -1,0 +1,155 @@
+{
+  "id": "r11-africa-reinos-comercio",
+  "title": {
+    "es": "Grandes reinos de África: Etiopía, Benín y Tombuctú",
+    "en": "Great kingdoms of Africa: Ethiopia, Benin and Timbuktu"
+  },
+  "era": {
+    "year": [1200, 1750]
+  },
+  "style": "parchment",
+  "books": [
+    { "title": "África: historia de un continente", "author": "John Iliffe", "year": 1995 }
+  ],
+  "aliases": {
+    "África": "Africa",
+    "Etiopía": "Ethiopia",
+    "Eritrea": "Eritrea",
+    "Abisinia": "Abyssinia",
+    "Lalibela": "Lalibela",
+    "Aksum": "Aksum",
+    "Benín": "Benin",
+    "Edo": "Edo",
+    "Nigeria": "Nigeria",
+    "Congo": "Kongo",
+    "Angola": "Angola",
+    "Gabón": "Gabon",
+    "Tombuctú": "Timbuktu",
+    "Malí": "Mali",
+    "Níger": "Niger",
+    "Imperio": "Empire",
+    "Reino": "Kingdom",
+    "Bronces": "Bronzes"
+  },
+  "sources": [
+    "es:Imperio etíope",
+    "es:Lalibela",
+    "es:Reino de Benín",
+    "es:Reino del Congo",
+    "es:Tombuctú",
+    "en:Ethiopian Empire",
+    "en:Lalibela",
+    "en:Kingdom of Benin",
+    "en:Benin Bronzes",
+    "en:Kingdom of Kongo",
+    "en:Timbuktu",
+    "en:Benin City",
+    "en:Addis Ababa"
+  ],
+  "scenes": [
+    {
+      "title": { "es": "El Imperio etíope y las iglesias de Lalibela", "en": "Ethiopia and the rock-cut churches of Lalibela" },
+      "year": 1270,
+      "card": { "es": "1270–1974 · Lalibela", "en": "1270–1974 · Lalibela" },
+      "camera": { "center": [39.04, 12.03], "zoom": 5.5, "duration": 4200 },
+      "zones": [
+        { "ids": ["231"], "color": "#34d399", "label": { "es": "Imperio etíope", "en": "Ethiopian Empire" } }
+      ],
+      "markers": [
+        { "label": { "es": "Lalibela (2500 m)", "en": "Lalibela" }, "place": "en:Lalibela", "kind": "star" }
+      ],
+      "text": {
+        "es": "En el noreste de África, el Imperio etíope (Abisinia) pervivió desde la dinastía establecida en 1270 hasta 1974. En sus montañas, a 2500 metros de altitud, la ciudad sagrada de Lalibela asombra con sus iglesias monolíticas excavadas en una sola roca.",
+        "en": "In East Africa, the Ethiopian Empire (Abyssinia) endured from 1270 until 1974. High in its northern mountains, the holy town of Lalibela is famed worldwide for its rock-cut monolithic churches carved straight into living stone."
+      },
+      "photo": "Lalibela,_san_giorgio,_esterno_24.jpg"
+    },
+    {
+      "title": { "es": "Tombuctú, faro del saber en el Sahel", "en": "Timbuktu, beacon of learning on the Niger" },
+      "year": 1450,
+      "card": { "es": "Malí · Río Níger", "en": "Mali · Niger River" },
+      "camera": { "center": [-3.0, 16.77], "zoom": 5.5, "duration": 4200 },
+      "arrows": [
+        { "path": [[-5.0, 32.0], [-4.0, 24.0], [-3.0, 16.77]], "color": "#fbbf24", "ms": 3400 }
+      ],
+      "markers": [
+        { "label": { "es": "Tombuctú", "en": "Timbuktu" }, "place": "en:Timbuktu", "kind": "star" }
+      ],
+      "text": {
+        "es": "Junto al río Níger en la actual Malí, Tombuctú unió las caravanas transaharianas de oro y sal con una brillante vida intelectual: sus mezquitas y escuelas conservaron miles de manuscritos de derecho, astronomía y medicina.",
+        "en": "North of the Niger River in Mali, Timbuktu linked trans-Saharan trade with vibrant Islamic scholarship, renowned across West Africa for its mosques, libraries and centuries of preserved manuscripts."
+      },
+      "photo": "Timbuktu_Mosque_Sankore.jpg"
+    },
+    {
+      "title": { "es": "El Reino de Benín y sus célebres bronces", "en": "The Kingdom of Benin and its famous bronzes" },
+      "year": 1500,
+      "card": { "es": "Edo · Actual Nigeria", "en": "Edo · Southern Nigeria" },
+      "clear": true,
+      "camera": { "center": [5.6222, 6.3333], "zoom": 5.8, "duration": 4200 },
+      "zones": [
+        { "ids": ["566"], "color": "#f59e0b", "label": { "es": "Reino de Benín (sur de Nigeria)", "en": "Kingdom of Benin (southern Nigeria)" } }
+      ],
+      "markers": [
+        { "label": { "es": "Ciudad de Benín", "en": "Benin City" }, "place": "en:Benin City", "kind": "star" }
+      ],
+      "text": {
+        "es": "En el sudoeste de la actual Nigeria floreció el poderoso Reino de Benín, con capital en Edo (Ciudad de Benín). Sus gremios de fundidores crearon miles de placas y esculturas de metal, los célebres Bronces de Benín, que decoraban el palacio real.",
+        "en": "In southern Nigeria flourished the Kingdom of Benin, centered on Edo (Benin City). Its royal guild of bronze casters forged thousands of intricate plaques and sculptures (the celebrated Benin Bronzes) for the royal palace."
+      },
+      "ask": {
+        "q": { "es": "¿Qué ciudad sagrada de Etiopía es célebre por sus iglesias monolíticas excavadas en la roca?", "en": "Which historic town in northern Ethiopia is famed for its rock-cut monolithic churches?" },
+        "options": [
+          { "es": "Lalibela", "en": "Lalibela" },
+          { "es": "Tombuctú", "en": "Timbuktu" },
+          { "es": "Ciudad de Benín", "en": "Benin City" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "Lalibela, en la región etíope de Amhara, a 2500 metros de altitud.",
+          "en": "Lalibela, in Ethiopia's Amhara Region, one of the great architectural wonders of Africa."
+        }
+      },
+      "photo": "Benin_brass_plaque_03_(cropped).jpg"
+    },
+    {
+      "title": { "es": "El Reino del Congo en África Central", "en": "The Kingdom of Kongo in Central Africa" },
+      "year": 1520,
+      "card": { "es": "África Central", "en": "Central Africa" },
+      "camera": { "center": [14.25, -6.2667], "zoom": 5.2, "duration": 4200 },
+      "markers": [
+        { "label": { "es": "Reino del Congo", "en": "Kingdom of Kongo" }, "place": "es:Reino del Congo", "kind": "star" }
+      ],
+      "text": {
+        "es": "Más al sur, el Reino del Congo se extendió por el norte de Angola y la cuenca occidental del Congo. Mantuvo intensos contactos diplomáticos y comerciales con Europa antes de verse golpeado por la expansión del tráfico atlántico.",
+        "en": "Further south, the Kingdom of Kongo spanned northern Angola and the western Congo basin, maintaining organized governance and early diplomatic ties with Europe before being destabilized by Atlantic trade pressures."
+      },
+      "ask": {
+        "q": { "es": "¿En qué país actual se encontraba la capital del histórico Reino de Benín, famoso por sus bronces reales?", "en": "In which present-day country was the capital of the historic Kingdom of Benin located?" },
+        "options": [
+          { "es": "Nigeria", "en": "Nigeria" },
+          { "es": "Etiopía", "en": "Ethiopia" },
+          { "es": "Malí", "en": "Mali" }
+        ],
+        "answer": 0,
+        "reveal": {
+          "es": "En el sur de Nigeria (actual estado de Edo), distinto de la moderna República de Benín.",
+          "en": "In southern Nigeria (present-day Edo State), historically distinct from the modern Republic of Benin."
+        }
+      },
+      "photo": "Benin_kingdom_Louvre_A97-4-1.jpg"
+    }
+  ],
+  "summary": {
+    "es": [
+      "El Imperio etíope (1270–1974) dejó maravillas arquitectónicas como las iglesias monolíticas de Lalibela.",
+      "Tombuctú, junto al río Níger, unió comercio transahariano y tradición universitaria.",
+      "El Reino de Benín (famoso por sus bronces reales) y el Reino del Congo demostraron la sofisticación estatal africana."
+    ],
+    "en": [
+      "The Ethiopian Empire (1270–1974) left architectural wonders like the rock-cut churches of Lalibela.",
+      "Timbuktu on the Niger River bridged trans-Saharan trade with renowned Islamic scholarship.",
+      "The Kingdom of Benin (famed for its bronzes) and the Kingdom of Kongo showcase Africa's rich precolonial statecraft."
+    ]
+  }
+}
