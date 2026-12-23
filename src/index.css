@@ -159,6 +159,11 @@ body.lesson-open .app-top-switch { display: none; }
 @media (prefers-reduced-motion: reduce) { .lesson-marker-dot, .lesson-marker-dot::after, .lesson-marker-label { animation: none; } .lesson-marker-dot::after { display: none; } }
 .lesson-vignette { background: radial-gradient(ellipse at center, transparent 55%, rgba(2, 6, 23, 0.55) 100%); }
 .lesson-rider { font-size: 26px; line-height: 1; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.7)); transition: opacity 0.3s; pointer-events: none; }
+.lesson-polity { display: block; text-align: center; font: italic 500 12px/1.15 var(--font-serif, Georgia, serif); color: #f1f5f9; text-shadow: 0 0 3px #07111f, 0 1px 3px #07111f, 0 0 8px rgba(7, 17, 31, 0.8); opacity: 0.85; animation: polity-in 0.9s ease-out; }
+.lesson-polity-hero { font-style: normal; font-weight: 600; font-size: 16px; letter-spacing: 0.06em; opacity: 1; }
+.lesson-parchment .lesson-polity { color: #3b2409; text-shadow: 0 0 3px #f3e4bf, 0 0 3px #f3e4bf, 0 0 6px #f3e4bf; }
+@keyframes polity-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .lesson-polity { animation: none; } }
 .lesson-marker-battle .lesson-marker-dot { width: 26px; height: 26px; background: #dc2626; display: flex; align-items: center; justify-content: center; font-size: 13px; animation: marker-pop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) var(--d, 0s) both, lesson-burst 1.4s ease-out calc(var(--d, 0s) + 0.6s) infinite; }
 .lesson-marker-star .lesson-marker-dot { width: 20px; height: 20px; background: #38bdf8; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 12px; }
 .lesson-marker-city .lesson-marker-dot { width: 11px; height: 11px; background: #f8fafc; animation: marker-pop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) var(--d, 0s) both; }

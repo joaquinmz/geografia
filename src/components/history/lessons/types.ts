@@ -55,7 +55,7 @@ export interface LessonMedia {
   from?: string;
   /** Pie de foto del artículo de Wikipedia, en el idioma de ese artículo. */
   caption?: { es?: string; en?: string };
-  /** Vídeo comprobado: es de este tema. Sin esto (o sin estar en videos.ts) el reproductor no lo enseña. */
+  /** Vídeo comprobado: es de este tema. Sin esto el reproductor no lo enseña. */
   checked?: boolean;
 }
 
