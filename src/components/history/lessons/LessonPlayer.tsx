@@ -26,6 +26,7 @@ import { lessonCover } from './data';
 import { Mascot, MASCOTS, type MascotSpecies, type MascotState } from './Mascot';
 import { pickAnswerReaction, profileOf } from './mascotVoice';
 import type { HistoryProgress } from './progress';
+import { addRelief, RELIEF_CREDITS } from './relief';
 import { sfx } from './sfx';
 
 const POINT_LAYERS = [1, 2, 3, 4].map((r) => `history-points-r${r}`);
@@ -61,9 +62,9 @@ const UI: Record<string, Text> = {
 };
 
 const STYLES = {
-  slate: { ocean: '#0b3a66', land: '#2b3f57', border: '#0a1626', grid: 'rgba(186, 230, 253, 0.10)' },
-  parchment: { ocean: '#8fb3bd', land: '#e7d3a4', border: '#8a6a3c', grid: 'rgba(120, 85, 40, 0.18)' },
-  night: { ocean: '#020617', land: '#1e293b', border: '#475569', grid: 'rgba(148, 163, 184, 0.08)' },
+  slate: { ocean: '#0b3a66', land: '#3a4f63', border: '#0a1626', grid: 'rgba(186, 230, 253, 0.10)', water: '#3d78a8', shadow: '#0b1626', light: '#9fb4c4', relief: 0.55 },
+  parchment: { ocean: '#8fb3bd', land: '#e7d3a4', border: '#8a6a3c', grid: 'rgba(120, 85, 40, 0.18)', water: '#6f9fae', shadow: '#7a5426', light: '#fff6dc', relief: 0.55 },
+  night: { ocean: '#020617', land: '#253247', border: '#475569', grid: 'rgba(148, 163, 184, 0.08)', water: '#2b5583', shadow: '#01040c', light: '#6b7f99', relief: 0.6 },
 } as const;
 
 function pickVoice(lang: Lang) {
@@ -555,11 +556,13 @@ export const LessonPlayer: React.FC<Props> = ({
         type: 'fill',
         source: 'countries',
         filter: ['in', ['get', 'countryId'], ['literal', []]],
-        paint: { 'fill-color': '#f59e0b', 'fill-opacity': 0.8 },
+        paint: { 'fill-color': '#f59e0b', 'fill-opacity': 0.72 },
       },
       before,
     );
+    const removeRelief = addRelief(map, { ...st, oldBorders: !lesson.era.year || lesson.era.year[1] < 1900 });
     return () => {
+      removeRelief();
       map.setPaintProperty('countries-fill', 'fill-color', saved.fill ?? ['get', 'atlasColor']);
       map.setPaintProperty('ocean', 'background-color', saved.ocean ?? '#0b4b83');
       map.setPaintProperty('countries-border', 'line-color', saved.border ?? '#07223e');
@@ -572,7 +575,7 @@ export const LessonPlayer: React.FC<Props> = ({
       for (const s of ['lesson-arrows', 'lesson-heads']) if (map.getSource(s)) map.removeSource(s);
       for (const l of POINT_LAYERS) if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', 'visible');
     };
-  }, [map, lesson.style]);
+  }, [map, lesson.style, lesson.era]);
 
   const curves = useMemo(
     () =>
@@ -1657,6 +1660,13 @@ export const LessonPlayer: React.FC<Props> = ({
                 </ul>
                 <p className="mt-1">
                   CC BY-SA 4.0 · {fmtNum(lesson.scenes.length, lang)} {lang === 'es' ? 'escenas' : 'scenes'}
+                </p>
+                <p className="mt-1">
+                  {lang === 'es' ? 'Relieve del mapa' : 'Map relief'}:{' '}
+                  <a className="underline" href={RELIEF_CREDITS} target="_blank" rel="noreferrer">
+                    USGS, NOAA, Copernicus EU-DEM {lang === 'es' ? 'y otros' : 'and others'}
+                  </a>
+                  . {lang === 'es' ? 'Ríos y lagos' : 'Rivers and lakes'}: Natural Earth.
                 </p>
               </details>
             </div>
