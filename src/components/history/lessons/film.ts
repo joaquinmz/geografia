@@ -1,15 +1,18 @@
+import type { Text } from '../../../lib/i18n';
 import type { LngLat } from './types';
 
 /**
- * Película de una clase: un guion narrado donde cada plano dura lo que tarda en decirse.
+ * Película de una clase: un guion narrado en inglés donde cada plano dura lo que tarda en decirse.
+ * Todos los textos van en inglés y en español: el espectador elige el idioma de los subtítulos.
  * El guion está en data/history/films/ y scripts/history/film.py le pone voz, música y tiempos.
  */
-export interface FilmImage {
+/** Cuadro, foto o vídeo de Wikimedia Commons. */
+export interface FilmMedia {
   url: string;
   file: string;
   author: string;
   license: string;
-  caption: string;
+  caption: Text;
 }
 
 /** Encuadre: centro (0–1) y parte de la altura de la imagen que se ve (1 = entera). */
@@ -20,42 +23,59 @@ export type MapFrame = [lon: number, lat: number, zoom: number];
 export interface FilmShot {
   t0: number;
   t1: number;
-  lines: { t0: number; t1: number; text: string }[];
+  lines: (Text & { t0: number; t1: number })[];
   image?: string;
   from?: Frame;
   to?: Frame;
+  /** Metraje real, sin su sonido, desde el segundo `start`. Si no carga, se ve `image`. */
+  video?: string;
+  start?: number;
   map?: {
     year: number;
     from: MapFrame;
     to: MapFrame;
     route?: LngLat[];
-    marks?: { at: LngLat; label: string }[];
-    date?: string;
+    marks?: { at: LngLat; label: Text }[];
+    date?: Text;
   };
-  title?: string;
-  subtitle?: string;
-  chapter?: string;
-  /** Las frases entre «» de este plano salen en grande. */
+  title?: Text;
+  subtitle?: Text;
+  chapter?: Text;
+  /** Las frases entre comillas de este plano salen en grande. */
   quote?: 1;
   /** Corte seco, con golpe de tambor. */
   cut?: 'hit';
   /** Al acabar el plano, la película espera a que se elija. No puntúa: el plano siguiente cuenta qué pasó. */
-  ask?: { q: string; options: string[] };
+  ask?: { q: Text; options: { text: Text; echo: Text }[] };
 }
 
 export interface Film {
   id: string;
   voice: string;
   duration: number;
-  images: Record<string, FilmImage>;
+  /** Estados que van en color en el mapa (nombre en Cliopatria → color). */
+  heroes: Record<string, string>;
+  images: Record<string, FilmMedia>;
+  videos?: Record<string, FilmMedia>;
   shots: FilmShot[];
 }
 
-/** Clases que ya tienen película (por ahora solo en español). */
-const FILMS = ['13-alejandro'];
+let films: string[] = [];
+/** ¿Tiene película esta clase? */
+export const hasFilm = (id: string) => films.includes(id);
+
+/** Lista de clases con película; la escribe scripts/history/film.py. */
+export async function loadFilms() {
+  try {
+    const res = await fetch('/history/films/index.json');
+    if (res.ok) films = await res.json();
+  } catch {
+    // Sin la lista, las clases se abren como siempre.
+  }
+}
 
 export async function loadFilm(id: string): Promise<Film | null> {
-  if (!FILMS.includes(id)) return null;
+  if (!hasFilm(id)) return null;
   try {
     const res = await fetch(`/history/films/${id}.json`);
     return res.ok ? await res.json() : null;

@@ -2,6 +2,7 @@
 
   python scripts/history/film.py 13-alejandro <carpeta de la voz> <carpeta del reconocedor>
 
+Se narra en inglés; cada texto del guion lleva también su traducción ({"en", "es"}) para los subtítulos en español.
 Lee data/history/films/<id>.json (el guion) y escribe en public/history/films/ el <id>.mp3 y el <id>.json con
 los tiempos de cada frase: el reproductor mueve la cámara y los subtítulos con el reloj del audio. Las imágenes
 se bajan de Wikimedia Commons una sola vez, despacio, y se guardan reducidas en public/history/films/img/.
@@ -26,11 +27,22 @@ SPEAKER = 6  # M2: voz de hombre grave
 TAKES = 3
 
 
-def spoken(text):
-    text = re.sub(r'(?<=\d)[\s\u00a0\u202f](?=\d{3}\b)', '', text)
-    # Los miles grandes, en número redondo; los años y edades, en palabras.
-    return re.sub(r'\d+', lambda m: num2words(int(m[0]), lang='es'), text).replace('«', '').replace('»', '')
+def year(n):
+    """334 → three thirty-four; 1934 → nineteen thirty-four."""
+    if n < 100 or 1000 <= n: return num2words(n, to='year')
+    head, tail = divmod(n, 100)
+    return f'{num2words(head)} ' + ('hundred' if not tail else f'oh {num2words(tail)}' if tail < 10 else num2words(tail))
 
+
+def spoken(text):
+    """El texto como se lee en voz alta, en inglés."""
+    text = re.sub(r'[“”"]', '', text).replace('’', "'")
+    text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text)
+    text = re.sub(r'\b(\d+)(?=(?: to \d+)? (?:BC|AD)\b)', lambda m: year(int(m[1])), text)
+    text = re.sub(r'\b(1\d{3}|20\d\d)(?![\d.])(?! \w+s\b)', lambda m: year(int(m[1])), text)
+    text = re.sub(r'(\d+)(st|nd|rd|th)\b', lambda m: num2words(int(m[1]), to='ordinal'), text)
+    text = re.sub(r'\d+', lambda m: num2words(int(m[0])), text)
+    return re.sub(r'\b(B)(C)\b\.?|\b(A)(D)\b\.?', lambda m: '.'.join(filter(None, m.groups())) + '.', text)
 
 def narrator(model):
     f = lambda n: str(Path(model) / n)
@@ -45,11 +57,11 @@ def narrator(model):
 def listener(model):
     f = lambda n: str(next(Path(model).glob(n)))
     return sherpa_onnx.OfflineRecognizer.from_whisper(
-        encoder=f('*-encoder.int8.onnx'), decoder=f('*-decoder.int8.onnx'), tokens=f('*-tokens.txt'), language='es', num_threads=4)
+        encoder=f('*-encoder.int8.onnx'), decoder=f('*-decoder.int8.onnx'), tokens=f('*-tokens.txt'), language='en', num_threads=4)
 
 
 def letters(text):
-    text = re.sub(r'(?<=\d)[ .,](?=\d{3}\b)', '', text).replace('a.C.', 'antes de Cristo')
+    text = re.sub(r'\bB\.C\.', 'BC', text)
     text = unicodedata.normalize('NFD', spoken(text).lower())
     return re.sub(r'[^a-z]', '', text)
 
@@ -57,7 +69,7 @@ def letters(text):
 def take(tts, text):
     g = sherpa_onnx.GenerationConfig()
     g.sid, g.num_steps, g.speed = SPEAKER, 12, 1.0
-    g.extra['lang'] = 'es'
+    g.extra['lang'] = 'en'
     x = np.array(tts.generate(spoken(text), g).samples, dtype='float32')
     loud = np.flatnonzero(np.abs(x) > 0.004)
     x = np.concatenate([x[max(0, loud[0] - 900):loud[-1] + 4400], np.zeros(2000, 'float32')])
@@ -93,7 +105,7 @@ def say(tts, asr, lines):
     """Graba el plano entero de una vez (la entonación sale mejor que frase a frase), en hasta TAKES tomas,
     y se queda con la que mejor entiende el reconocedor. Se guarda: al retocar el guion solo se graba lo que cambia."""
     text = ' '.join(lines)
-    cache = Path(tempfile.gettempdir()) / 'film-voice' / f'{hashlib.md5(f"{SPEAKER}|{TAKES}|{text}".encode()).hexdigest()}.npy'
+    cache = Path(tempfile.gettempdir()) / 'film-voice' / f'{hashlib.md5(f"{SPEAKER}|{TAKES}|{spoken(text)}".encode()).hexdigest()}.npy'
     if not cache.exists():
         takes, said, score = [], [], []
         while len(takes) < TAKES and max(score, default=0) < 0.985:
@@ -183,10 +195,10 @@ def main(film_id, voice_model, asr_model):
     tts, asr, t, parts = narrator(voice_model), listener(asr_model), 0.6, []
     for s in film['shots']:
         s['t0'], s['lines'] = round(t, 3), []
-        lines = s.pop('say')
+        said = s.pop('say'); lines = [l['en'] for l in said]
         if lines:
             x, times = say(tts, asr, lines)
-            s['lines'] = [{'t0': round(t + a, 3), 't1': round(t + b, 3), 'text': l} for l, (a, b) in zip(lines, times)]
+            s['lines'] = [{'t0': round(t + a, 3), 't1': round(t + b, 3), **l} for l, (a, b) in zip(said, times)]
             parts.append((t, x)); t += len(x) / SR
         t += s.pop('after', 0.5)
         s['t1'] = round(t, 3)
@@ -204,11 +216,12 @@ def main(film_id, voice_model, asr_model):
     with tempfile.NamedTemporaryFile(suffix='.raw') as raw:
         raw.write(mix.astype('<f4').tobytes()); raw.flush()
         subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', raw.name, '-af',
-                        'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-b:a', '96k', str(out / f'{film_id}.mp3')], check=True)
+                        'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-b:a', '64k', str(out / f'{film_id}.mp3')], check=True)
     for key, im in film['images'].items():
-        im['url'] = picture(film_id, key, im['file'], im.pop('width', 2000))
+        im['url'] = picture(film_id, key, im['file'], im.pop('width', 1600))
     film['duration'] = round(t, 3)
     (out / f'{film_id}.json').write_text(json.dumps(film, ensure_ascii=False, separators=(',', ':')))
+    (out / 'index.json').write_text(json.dumps(sorted(f.stem for f in out.glob('*.json') if f.stem != 'index')))
     print(f'{film_id}: {t:.0f} s, {len(film["shots"])} planos, {(out / f"{film_id}.mp3").stat().st_size / 1e6:.1f} MB')
 
 

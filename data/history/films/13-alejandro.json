@@ -1,135 +1,205 @@
 {
  "id": "13-alejandro",
  "voice": "supertonic-3 M2",
+ "heroes": {
+  "Macedonian Empire": "#f59e0b",
+  "Achaemenid Empire": "#c2503f"
+ },
  "images": {
   "mosaico": {
    "file": "Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg",
    "author": "Autor desconocido",
    "license": "Public domain",
-   "caption": "Mosaico de Alejandro, hallado en Pompeya (Museo Arqueológico Nacional de Nápoles)",
+   "caption": {
+    "en": "Alexander Mosaic, found in Pompeii (National Archaeological Museum, Naples)",
+    "es": "Mosaico de Alejandro, hallado en Pompeya (Museo Arqueológico Nacional de Nápoles)"
+   },
    "width": 3562
   },
   "alejandro": {
    "file": "Alexander_and_Bucephalus_-_Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_BW.jpg",
    "author": "Autor desconocido",
    "license": "Public domain",
-   "caption": "Alejandro y su caballo en el mosaico de Pompeya",
+   "caption": {
+    "en": "Alexander and his horse in the Pompeii mosaic",
+    "es": "Alejandro y su caballo en el mosaico de Pompeya"
+   },
    "width": 3400
   },
   "granico": {
    "file": "Charles_Le_Brun,_Le_Passage_du_Granique,_1665.png",
    "author": "Charles Le Brun / Abraham Genoels",
    "license": "Public domain",
-   "caption": "El paso del Gránico, de Charles Le Brun (1665)"
+   "caption": {
+    "en": "The Passage of the Granicus, by Charles Le Brun (1665)",
+    "es": "El paso del Gránico, de Charles Le Brun (1665)"
+   }
   },
   "filipo": {
    "file": "Philip_II_of_Macedon_Ny_Carlsberg_Glyptotek_IN2263.jpg",
    "author": "Marie-Lan Nguyen",
    "license": "Public domain",
-   "caption": "Busto de Filipo II (Ny Carlsberg Glyptotek, Copenhague)"
+   "caption": {
+    "en": "Bust of Philip II (Ny Carlsberg Glyptotek, Copenhagen)",
+    "es": "Busto de Filipo II (Ny Carlsberg Glyptotek, Copenhague)"
+   }
   },
   "caza": {
    "file": "0_Mosaïque_de_la_chasse_au_lion_-_Musée_archéologique_de_Pella.JPG",
    "author": "Jean-Pol GRANDMONT",
    "license": "CC BY 4.0",
-   "caption": "Mosaico de la caza del león, Pela (siglo IV a. C.)"
+   "caption": {
+    "en": "Lion hunt mosaic, Pella (4th century BC)",
+    "es": "Mosaico de la caza del león, Pela (siglo IV a. C.)"
+   }
   },
   "asesinato": {
    "file": "Pausanius_assassinates_Philip_during_the_procession_into_the_theatre_by_Andre_Castaigne_(1898-1899).jpg",
    "author": "André Castaigne",
    "license": "Public domain",
-   "caption": "El asesinato de Filipo, dibujo de André Castaigne (1899)"
+   "caption": {
+    "en": "The assassination of Philip, drawn by André Castaigne (1899)",
+    "es": "El asesinato de Filipo, dibujo de André Castaigne (1899)"
+   }
   },
   "tiro": {
    "file": "A_naval_action_during_the_siege_of_Tyre_by_Andre_Castaigne_(1898-1899).jpg",
    "author": "André Castaigne",
    "license": "Public domain",
-   "caption": "El asedio de Tiro, dibujo de André Castaigne (1899)"
+   "caption": {
+    "en": "The siege of Tyre, drawn by André Castaigne (1899)",
+    "es": "El asedio de Tiro, dibujo de André Castaigne (1899)"
+   }
   },
   "tiro1934": {
    "file": "Tyre-aerial-photo-by-France-Military-1934.jpg",
    "author": "work for France govenment",
    "license": "Public domain",
-   "caption": "Tiro desde el aire, 1934"
+   "caption": {
+    "en": "Tyre from the air, 1934",
+    "es": "Tiro desde el aire, 1934"
+   }
   },
   "gaugamela": {
    "file": "Pietro_da_Cortona_-_Battle_of_Alexander_versus_Darius_-_Google_Art_Project.jpg",
    "author": "Pietro da Cortona",
    "license": "Public domain",
-   "caption": "Batalla de Alejandro contra Darío, de Pietro da Cortona (siglo XVII)"
+   "caption": {
+    "en": "Alexander against Darius, by Pietro da Cortona (17th century)",
+    "es": "Batalla de Alejandro contra Darío, de Pietro da Cortona (siglo XVII)"
+   }
   },
   "babilonia": {
    "file": "Charles_Le_Brun_-_Entry_of_Alexander_into_Babylon_-_WGA12531.jpg",
    "author": "Charles Le Brun",
    "license": "Public domain",
-   "caption": "La entrada de Alejandro en Babilonia, de Charles Le Brun (1665)"
+   "caption": {
+    "en": "The Entry of Alexander into Babylon, by Charles Le Brun (1665)",
+    "es": "La entrada de Alejandro en Babilonia, de Charles Le Brun (1665)"
+   }
   },
   "persepolis": {
    "file": "History_History_Travel_from_Shiraz_to_Isfahan,_Iran_(40353041755).jpg",
    "author": "Ninara from Helsinki, Finland",
    "license": "CC BY 2.0",
-   "caption": "Ruinas de Persépolis, Irán"
+   "caption": {
+    "en": "Ruins of Persepolis, Iran",
+    "es": "Ruinas de Persépolis, Irán"
+   }
   },
   "ejercito": {
    "file": "Porus_awaits_the_attack_of_Alexander_july_326_B.C..jpg",
    "author": "Horace van Ruith",
    "license": "Public domain",
-   "caption": "Poros espera el ataque de Alejandro, grabado"
+   "caption": {
+    "en": "Porus awaits the attack of Alexander, engraving",
+    "es": "Poros espera el ataque de Alejandro, grabado"
+   }
   },
   "poros": {
    "file": "The_Victory_of_Alexander_over_Porus_LACMA_M.2000.179.13.jpg",
    "author": "Charles André van Loo",
    "license": "Public domain",
-   "caption": "La victoria de Alejandro sobre Poros, de Charles-André van Loo (siglo XVIII)"
+   "caption": {
+    "en": "The Victory of Alexander over Porus, by Charles-André van Loo (18th century)",
+    "es": "La victoria de Alejandro sobre Poros, de Charles-André van Loo (siglo XVIII)"
+   }
   },
   "soldados": {
    "file": "Le_Brun,_Alexander_and_Porus.jpg",
    "author": "Charles Le Brun",
    "license": "Public domain",
-   "caption": "Alejandro y Poros, de Charles Le Brun (1673)"
+   "caption": {
+    "en": "Alexander and Porus, by Charles Le Brun (1673)",
+    "es": "Alejandro y Poros, de Charles Le Brun (1673)"
+   }
   },
   "murallas": {
    "file": "The_Walls_of_Babylon_LACMA_65.37.292.jpg",
    "author": "Antonio Tempesta (Italy, Florence, 1555-1630)",
    "license": "Public domain",
-   "caption": "Las murallas de Babilonia, grabado antiguo"
+   "caption": {
+    "en": "The walls of Babylon, old engraving",
+    "es": "Las murallas de Babilonia, grabado antiguo"
+   }
   },
   "moneda": {
    "file": "KINGS_of_MACEDON_Alexander_III_the_Great_336-323_BC.jpg",
    "author": "CNG Coins",
    "license": "CC BY-SA 3.0",
-   "caption": "Moneda de plata del reinado de Alejandro"
+   "caption": {
+    "en": "Silver coin from the reign of Alexander",
+    "es": "Moneda de plata del reinado de Alejandro"
+   }
   },
   "sarcofago": {
    "file": "Alexander_Sarcophagus_Battle_of_Issus.jpg",
    "author": "Ronald Slabke",
    "license": "CC BY-SA 3.0",
-   "caption": "Alejandro a caballo en el sarcófago de Sidón (Museo Arqueológico de Estambul)"
+   "caption": {
+    "en": "Alexander on horseback, Sidon sarcophagus (Istanbul Archaeology Museums)",
+    "es": "Alejandro a caballo en el sarcófago de Sidón (Museo Arqueológico de Estambul)"
+   }
   },
   "faro": {
    "file": "Lighthouse_-_Thiersch.png",
    "author": "Prof. Hermann Thiersch (1874–1939)",
    "license": "Public domain",
-   "caption": "El Faro de Alejandría, reconstrucción de Hermann Thiersch (1909)"
+   "caption": {
+    "en": "The Lighthouse of Alexandria, reconstruction by Hermann Thiersch (1909)",
+    "es": "El Faro de Alejandría, reconstrucción de Hermann Thiersch (1909)"
+   }
   },
   "isla": {
    "file": "Siege_tryre.gif",
    "author": "Elaboración propia a partir del plano de Frank Martini (Academia Militar de EE. UU.)",
    "license": "Public domain",
-   "caption": "Tiro durante el asedio, plano aproximado"
+   "caption": {
+    "en": "Tyre during the siege, approximate plan",
+    "es": "Tiro durante el asedio, plano aproximado"
+   }
   },
   "dique": {
    "file": "Siege_tryre.gif",
    "author": "Elaboración propia a partir del plano de Frank Martini (Academia Militar de EE. UU.)",
    "license": "Public domain",
-   "caption": "Tiro durante el asedio, plano aproximado"
+   "caption": {
+    "en": "Tyre during the siege, approximate plan",
+    "es": "Tiro durante el asedio, plano aproximado"
+   }
   }
  },
  "shots": [
   {
    "say": [
-    "Año 334 antes de Cristo.",
-    "Un rey de 21 años está a punto de cruzar este estrecho."
+    {
+     "en": "The year is 334 BC.",
+     "es": "Año 334 antes de Cristo."
+    },
+    {
+     "en": "A 21-year-old king is about to cross this strait.",
+     "es": "Un rey de 21 años está a punto de cruzar este estrecho."
+    }
    ],
    "map": {
     "year": -335,
@@ -143,14 +213,23 @@
      40.2,
      6.4
     ],
-    "date": "334 a. C."
+    "date": {
+     "en": "334 BC",
+     "es": "334 a. C."
+    }
    },
    "after": 0.5
   },
   {
    "say": [
-    "Detrás deja Grecia.",
-    "Delante tiene todo esto: el Imperio persa."
+    {
+     "en": "Behind him lies Greece.",
+     "es": "Detrás deja Grecia."
+    },
+    {
+     "en": "Ahead of him, all of this: the Persian Empire.",
+     "es": "Delante tiene todo esto: el Imperio persa."
+    }
    ],
    "map": {
     "year": -335,
@@ -163,15 +242,20 @@
      46,
      33,
      2.7
-    ],
-    "hero": "persas"
+    ]
    },
    "after": 0.6
   },
   {
    "say": [
-    "Cruza con unos 48 000 soldados.",
-    "Al llegar, arroja una lanza contra la orilla y declara que Asia es un regalo de los dioses."
+    {
+     "en": "He crosses with some 48,000 soldiers.",
+     "es": "Cruza con unos 48 000 soldados."
+    },
+    {
+     "en": "As he reaches the shore, he hurls a spear into Asian soil and declares the whole continent a gift from the gods.",
+     "es": "Al llegar, clava una lanza en suelo asiático y declara que todo el continente es un regalo de los dioses."
+    }
    ],
    "image": "granico",
    "from": [
@@ -188,8 +272,14 @@
   },
   {
    "say": [
-    "Once años después habrá llegado hasta la India sin perder una sola batalla.",
-    "Y estará muerto."
+    {
+     "en": "Eleven years later, he will have made it all the way to India without losing a single battle.",
+     "es": "Once años después habrá llegado hasta la India sin perder una sola batalla."
+    },
+    {
+     "en": "And he will be dead.",
+     "es": "Y estará muerto."
+    }
    ],
    "image": "alejandro",
    "from": [
@@ -207,13 +297,22 @@
   },
   {
    "say": [],
-   "title": "Alejandro Magno",
-   "subtitle": "Un reino a su medida",
+   "title": {
+    "en": "Alexander the Great",
+    "es": "Alejandro Magno"
+   },
+   "subtitle": {
+    "en": "A kingdom big enough",
+    "es": "Un reino a su altura"
+   },
    "after": 4.6
   },
   {
    "say": [
-    "Todo empieza con un caballo."
+    {
+     "en": "It all begins with a horse.",
+     "es": "Todo empieza con un caballo."
+    }
    ],
    "image": "alejandro",
    "from": [
@@ -227,13 +326,25 @@
     0.62
    ],
    "after": 0.8,
-   "chapter": "El caballo"
+   "chapter": {
+    "en": "The horse",
+    "es": "El caballo"
+   }
   },
   {
    "say": [
-    "Alejandro tiene 10 años.",
-    "Un mercader quiere venderle a su padre, el rey Filipo de Macedonia, un animal que nadie consigue montar.",
-    "Filipo ordena que se lo lleven."
+    {
+     "en": "Alexander is ten.",
+     "es": "Alejandro tiene 10 años."
+    },
+    {
+     "en": "A trader wants to sell his father, King Philip of Macedon, an animal that nobody can ride.",
+     "es": "Un mercader quiere venderle a su padre, el rey Filipo de Macedonia, un animal que nadie consigue montar."
+    },
+    {
+     "en": "Philip orders it taken away.",
+     "es": "Filipo ordena que se lo lleven."
+    }
    ],
    "image": "filipo",
    "from": [
@@ -250,8 +361,14 @@
   },
   {
    "say": [
-    "Pero el niño ha visto algo que los demás no ven.",
-    "Al caballo le da miedo su propia sombra."
+    {
+     "en": "But the boy has noticed something that everyone else has missed.",
+     "es": "Pero el niño ha visto algo que los demás no ven."
+    },
+    {
+     "en": "The horse is frightened of its own shadow.",
+     "es": "Al caballo le da miedo su propia sombra."
+    }
    ],
    "image": "alejandro",
    "from": [
@@ -268,9 +385,18 @@
   },
   {
    "say": [
-    "Le gira la cabeza hacia el sol.",
-    "La sombra desaparece.",
-    "Y monta."
+    {
+     "en": "He turns its head towards the sun.",
+     "es": "Le gira la cabeza hacia el sol."
+    },
+    {
+     "en": "The shadow disappears.",
+     "es": "La sombra desaparece."
+    },
+    {
+     "en": "And he climbs on.",
+     "es": "Y monta."
+    }
    ],
    "image": "sarcofago",
    "from": [
@@ -287,8 +413,14 @@
   },
   {
    "say": [
-    "Cuenta Plutarco que Filipo lloró, y que le dijo:",
-    "«Hijo mío, busca un reino a tu medida. Macedonia es demasiado pequeña para ti.»"
+    {
+     "en": "Plutarch tells us that Philip wept, and said to him:",
+     "es": "Cuenta Plutarco que Filipo lloró, y que le dijo:"
+    },
+    {
+     "en": "“My boy, you must find a kingdom big enough for your ambitions. Macedon is too small for you.”",
+     "es": "«Hijo mío, busca un reino a la altura de tu ambición. Macedonia es demasiado pequeña para ti.»"
+    }
    ],
    "image": "filipo",
    "from": [
@@ -306,8 +438,14 @@
   },
   {
    "say": [
-    "El caballo se llamaba Bucéfalo.",
-    "Lo llevará hasta la India."
+    {
+     "en": "The horse was called Bucephalus.",
+     "es": "El caballo se llamaba Bucéfalo."
+    },
+    {
+     "en": "He will carry Alexander all the way to India.",
+     "es": "Lo llevará hasta la India."
+    }
    ],
    "image": "alejandro",
    "from": [
@@ -324,9 +462,18 @@
   },
   {
    "say": [
-    "Alejandro crece en Pela, la capital.",
-    "Aprende a montar, a luchar y a cazar.",
-    "Y tiene de maestro a Aristóteles."
+    {
+     "en": "Alexander grows up in Pella, the capital.",
+     "es": "Alejandro crece en Pela, la capital."
+    },
+    {
+     "en": "He learns to ride, to fight and to hunt.",
+     "es": "Aprende a montar, a luchar y a cazar."
+    },
+    {
+     "en": "And his tutor is none other than Aristotle.",
+     "es": "Y tiene de maestro a Aristóteles."
+    }
    ],
    "image": "caza",
    "from": [
@@ -340,13 +487,25 @@
     0.95
    ],
    "after": 0.5,
-   "chapter": "El heredero"
+   "chapter": {
+    "en": "The heir",
+    "es": "El heredero"
+   }
   },
   {
    "say": [
-    "En el 336, en la boda de su hija, un guardaespaldas asesina a Filipo.",
-    "Alejandro tiene 20 años.",
-    "El ejército lo proclama rey."
+    {
+     "en": "In 336 BC, at his daughter's wedding, Philip is murdered by one of his own bodyguards.",
+     "es": "En el 336, en la boda de su hija, un guardaespaldas asesina a Filipo."
+    },
+    {
+     "en": "Alexander is twenty.",
+     "es": "Alejandro tiene 20 años."
+    },
+    {
+     "en": "The army proclaims him king.",
+     "es": "El ejército lo proclama rey."
+    }
    ],
    "image": "asesinato",
    "from": [
@@ -364,8 +523,14 @@
   },
   {
    "say": [
-    "Ahora sí: cruza a Asia, vence junto al río Gránico y avanza por la actual Turquía.",
-    "En Isos se encuentra con el rey persa en persona."
+    {
+     "en": "And now he crosses into Asia, wins at the River Granicus, and pushes on across what is now Turkey.",
+     "es": "Ahora sí: cruza a Asia, vence junto al río Gránico y avanza por la actual Turquía."
+    },
+    {
+     "en": "At Issus, he comes face to face with the Persian king himself.",
+     "es": "En Isos se encuentra con el rey persa en persona."
+    }
    ],
    "map": {
     "year": -333,
@@ -419,25 +584,43 @@
        27.2811,
        40.3167
       ],
-      "label": "Gránico"
+      "label": {
+       "en": "Granicus",
+       "es": "Gránico"
+      }
      },
      {
       "at": [
        36.1923,
        36.7525
       ],
-      "label": "Isos"
+      "label": {
+       "en": "Issus",
+       "es": "Isos"
+      }
      }
     ],
-    "date": "333 a. C."
+    "date": {
+     "en": "333 BC",
+     "es": "333 a. C."
+    }
    },
    "after": 0.4,
-   "chapter": "Dos miradas"
+   "chapter": {
+    "en": "Two pairs of eyes",
+    "es": "Dos miradas"
+   }
   },
   {
    "say": [
-    "Este mosaico apareció en Pompeya.",
-    "Muestra el instante en que todo cambia."
+    {
+     "en": "This mosaic was unearthed in Pompeii.",
+     "es": "Este mosaico apareció en Pompeya."
+    },
+    {
+     "en": "It captures the very moment when everything changes.",
+     "es": "Muestra el instante en que todo cambia."
+    }
    ],
    "image": "mosaico",
    "from": [
@@ -454,7 +637,10 @@
   },
   {
    "say": [
-    "Aquí está Alejandro: a caballo, sin casco, con los ojos clavados en un solo hombre."
+    {
+     "en": "Here is Alexander: on horseback, bareheaded, his eyes fixed on one man.",
+     "es": "Aquí está Alejandro: a caballo, sin casco, con los ojos clavados en un solo hombre."
+    }
    ],
    "image": "mosaico",
    "from": [
@@ -486,8 +672,14 @@
   },
   {
    "say": [
-    "Darío.",
-    "Está a punto de huir."
+    {
+     "en": "Darius.",
+     "es": "Darío."
+    },
+    {
+     "en": "He is about to turn and run.",
+     "es": "Está a punto de huir."
+    }
    ],
    "image": "mosaico",
    "from": [
@@ -504,8 +696,14 @@
   },
   {
    "say": [
-    "Y huye.",
-    "Abandona a su ejército, su tesoro, y a su madre, a su mujer y a sus hijas."
+    {
+     "en": "And run he does.",
+     "es": "Y huye."
+    },
+    {
+     "en": "He abandons his army, his treasure, and his own mother, wife and daughters.",
+     "es": "Abandona a su ejército, su tesoro, y a su madre, a su mujer y a sus hijas."
+    }
    ],
    "image": "mosaico",
    "from": [
@@ -523,9 +721,18 @@
   },
   {
    "say": [
-    "Alejandro baja por la costa.",
-    "Quiere quitarle a Persia su último puerto en la zona.",
-    "Tiro."
+    {
+     "en": "Alexander heads down the coast.",
+     "es": "Alejandro baja por la costa."
+    },
+    {
+     "en": "He wants to strip Persia of its last harbour in the region.",
+     "es": "Quiere quitarle a Persia su último puerto en la zona."
+    },
+    {
+     "en": "Tyre.",
+     "es": "Tiro."
+    }
    ],
    "map": {
     "year": -332,
@@ -571,18 +778,33 @@
        35.1961,
        33.2708
       ],
-      "label": "Tiro"
+      "label": {
+       "en": "Tyre",
+       "es": "Tiro"
+      }
      }
     ],
-    "date": "332 a. C."
+    "date": {
+     "en": "332 BC",
+     "es": "332 a. C."
+    }
    },
    "after": 0.5,
-   "chapter": "La isla"
+   "chapter": {
+    "en": "The island",
+    "es": "La isla"
+   }
   },
   {
    "say": [
-    "Es una isla, a un kilómetro de tierra, con murallas hasta el mar.",
-    "Y Alejandro no tiene flota."
+    {
+     "en": "It is an island, a kilometre offshore, with walls right down to the sea.",
+     "es": "Es una isla, a un kilómetro de tierra, con murallas hasta el mar."
+    },
+    {
+     "en": "And Alexander has no fleet.",
+     "es": "Y Alejandro no tiene flota."
+    }
    ],
    "image": "isla",
    "from": [
@@ -599,7 +821,10 @@
   },
   {
    "say": [
-    "Así que construye un camino sobre el agua."
+    {
+     "en": "So he builds a road across the water.",
+     "es": "Así que construye un camino sobre el agua."
+    }
    ],
    "image": "dique",
    "from": [
@@ -616,10 +841,22 @@
   },
   {
    "say": [
-    "Tarda siete meses.",
-    "Y cuando entra, no perdona.",
-    "Según Arriano, mueren 8000 civiles.",
-    "Otras 30 000 personas acaban vendidas como esclavas."
+    {
+     "en": "It takes him seven months.",
+     "es": "Tarda siete meses."
+    },
+    {
+     "en": "And when he finally breaks in, he shows no mercy.",
+     "es": "Y cuando entra, no perdona."
+    },
+    {
+     "en": "According to Arrian, 8,000 civilians are killed.",
+     "es": "Según Arriano, mueren 8000 civiles."
+    },
+    {
+     "en": "Another 30,000 people are sold into slavery.",
+     "es": "Otras 30 000 personas acaban vendidas como esclavas."
+    }
    ],
    "image": "tiro",
    "from": [
@@ -637,8 +874,14 @@
   },
   {
    "say": [
-    "El camino de piedra sigue ahí.",
-    "Esta foto es de 1934: la isla ya no es una isla."
+    {
+     "en": "That road of stone is still there.",
+     "es": "El camino de piedra sigue ahí."
+    },
+    {
+     "en": "This photograph was taken in 1934: the island is no longer an island.",
+     "es": "Esta foto es de 1934: la isla ya no es una isla."
+    }
    ],
    "image": "tiro1934",
    "from": [
@@ -655,9 +898,18 @@
   },
   {
    "say": [
-    "Egipto lo recibe como a un libertador.",
-    "Allí funda una ciudad y le pone su nombre: Alejandría.",
-    "Acuérdate de ella."
+    {
+     "en": "Egypt welcomes him as a liberator.",
+     "es": "Egipto lo recibe como a un libertador."
+    },
+    {
+     "en": "There he founds a city, and gives it his own name: Alexandria.",
+     "es": "Allí funda una ciudad y le pone su nombre: Alejandría."
+    },
+    {
+     "en": "Remember it.",
+     "es": "Acuérdate de ella."
+    }
    ],
    "map": {
     "year": -331,
@@ -711,17 +963,29 @@
        29.8925,
        31.1975
       ],
-      "label": "Alejandría"
+      "label": {
+       "en": "Alexandria",
+       "es": "Alejandría"
+      }
      }
     ],
-    "date": "331 a. C."
+    "date": {
+     "en": "331 BC",
+     "es": "331 a. C."
+    }
    },
    "after": 0.8
   },
   {
    "say": [
-    "Entonces Darío le ofrece un trato.",
-    "Todas las tierras al oeste del Éufrates, la mano de su hija y una fortuna en plata."
+    {
+     "en": "Then Darius offers him a deal.",
+     "es": "Entonces Darío le ofrece un trato."
+    },
+    {
+     "en": "All the land west of the Euphrates, his daughter's hand in marriage, and a fortune in silver.",
+     "es": "Todas las tierras al oeste del Éufrates, la mano de su hija y una fortuna en plata."
+    }
    ],
    "image": "mosaico",
    "from": [
@@ -735,12 +999,21 @@
     0.17
    ],
    "after": 0.4,
-   "chapter": "La oferta"
+   "chapter": {
+    "en": "The offer",
+    "es": "La oferta"
+   }
   },
   {
    "say": [
-    "Uno de sus generales, Parmenión, lo tiene claro:",
-    "«Si yo fuera Alejandro, aceptaría.»"
+    {
+     "en": "One of his generals, Parmenion, has no doubts:",
+     "es": "Uno de sus generales, Parmenión, lo tiene claro:"
+    },
+    {
+     "en": "“If I were Alexander, I would accept.”",
+     "es": "«Si yo fuera Alejandro, aceptaría.»"
+    }
    ],
    "image": "babilonia",
    "from": [
@@ -756,17 +1029,44 @@
    "after": 0.6,
    "quote": 1,
    "ask": {
-    "q": "¿Y tú? ¿Qué harías?",
+    "q": {
+     "en": "What about you? What would you do?",
+     "es": "¿Y tú? ¿Qué harías?"
+    },
     "options": [
-     "Aceptar el trato",
-     "Seguir adelante"
+     {
+      "text": {
+       "en": "Take the deal",
+       "es": "Aceptar el trato"
+      },
+      "echo": {
+       "en": "You sided with Parmenion.",
+       "es": "Tú, como Parmenión."
+      }
+     },
+     {
+      "text": {
+       "en": "Press on",
+       "es": "Seguir adelante"
+      },
+      "echo": {
+       "en": "You sided with Alexander.",
+       "es": "Tú, como Alejandro."
+      }
+     }
     ]
    }
   },
   {
    "say": [
-    "Alejandro responde:",
-    "«Yo también, si fuera Parmenión.»"
+    {
+     "en": "Alexander replies:",
+     "es": "Alejandro responde:"
+    },
+    {
+     "en": "“So would I, if I were Parmenion.”",
+     "es": "«Yo también, si fuera Parmenión.»"
+    }
    ],
    "image": "alejandro",
    "from": [
@@ -784,8 +1084,14 @@
   },
   {
    "say": [
-    "Gaugamela.",
-    "Darío ha hecho allanar el terreno para que corran sus carros de guerra."
+    {
+     "en": "Gaugamela.",
+     "es": "Gaugamela."
+    },
+    {
+     "en": "Darius has had the ground levelled so that his war chariots can charge.",
+     "es": "Darío ha hecho allanar el terreno para que corran sus carros de guerra."
+    }
    ],
    "map": {
     "year": -331,
@@ -827,18 +1133,33 @@
        43.44,
        36.56
       ],
-      "label": "Gaugamela"
+      "label": {
+       "en": "Gaugamela",
+       "es": "Gaugamela"
+      }
      }
     ],
-    "date": "331 a. C."
+    "date": {
+     "en": "331 BC",
+     "es": "331 a. C."
+    }
    },
    "after": 0.4,
-   "chapter": "El fin de un imperio"
+   "chapter": {
+    "en": "The end of an empire",
+    "es": "El fin de un imperio"
+   }
   },
   {
    "say": [
-    "No le sirve de nada.",
-    "Alejandro carga directamente hacia él, y Darío huye por segunda vez."
+    {
+     "en": "It does him no good.",
+     "es": "No le sirve de nada."
+    },
+    {
+     "en": "Alexander charges straight at him, and Darius flees for the second time.",
+     "es": "Alejandro carga directamente hacia él, y Darío huye por segunda vez."
+    }
    ],
    "image": "gaugamela",
    "from": [
@@ -856,7 +1177,10 @@
   },
   {
    "say": [
-    "Alejandro entra en Babilonia."
+    {
+     "en": "Alexander enters Babylon.",
+     "es": "Alejandro entra en Babilonia."
+    }
    ],
    "image": "babilonia",
    "from": [
@@ -873,9 +1197,18 @@
   },
   {
    "say": [
-    "Y en Persépolis, la capital ceremonial, el fuego devora los palacios.",
-    "¿Venganza? ¿Una borrachera? Nadie lo sabe con certeza.",
-    "Sí cuentan que, al verla arder, Alejandro se arrepintió."
+    {
+     "en": "And in Persepolis, the ceremonial capital, fire devours the palaces.",
+     "es": "Y en Persépolis, la capital ceremonial, el fuego devora los palacios."
+    },
+    {
+     "en": "Revenge? A drunken whim? Nobody knows for sure.",
+     "es": "¿Venganza? ¿Una borrachera? Nadie lo sabe con certeza."
+    },
+    {
+     "en": "But they do say that, as he watched it burn, Alexander regretted it.",
+     "es": "Sí cuentan que, al verla arder, Alejandro se arrepintió."
+    }
    ],
    "image": "persepolis",
    "from": [
@@ -892,8 +1225,14 @@
   },
   {
    "say": [
-    "Podría parar.",
-    "Pero sigue cuatro años más, siempre hacia el este."
+    {
+     "en": "He could stop here.",
+     "es": "Podría parar."
+    },
+    {
+     "en": "Instead, he keeps going for four more years, always eastwards.",
+     "es": "Pero sigue cuatro años más, siempre hacia el este."
+    }
    ],
    "map": {
     "year": -326,
@@ -935,17 +1274,29 @@
        73.6389,
        32.8278
       ],
-      "label": "Hidaspes"
+      "label": {
+       "en": "Hydaspes",
+       "es": "Hidaspes"
+      }
      }
     ],
-    "date": "326 a. C."
+    "date": {
+     "en": "326 BC",
+     "es": "326 a. C."
+    }
    },
    "after": 0.5,
-   "chapter": "El fin del mundo"
+   "chapter": {
+    "en": "The ends of the earth",
+    "es": "El fin del mundo"
+   }
   },
   {
    "say": [
-    "En la India, junto al río Hidaspes, lo espera el rey Poros con sus elefantes."
+    {
+     "en": "In India, by the River Hydaspes, King Porus is waiting for him with his elephants.",
+     "es": "En la India, junto al río Hidaspes, lo espera el rey Poros con sus elefantes."
+    }
    ],
    "image": "ejercito",
    "from": [
@@ -962,9 +1313,18 @@
   },
   {
    "say": [
-    "Alejandro vence, y le pregunta cómo quiere que lo trate.",
-    "«Como un rey trata a otro rey.»",
-    "Y así lo hace: Poros conserva sus tierras."
+    {
+     "en": "Alexander wins, and asks Porus how he wishes to be treated.",
+     "es": "Alejandro vence, y le pregunta cómo quiere que lo trate."
+    },
+    {
+     "en": "“As a king would treat another king.”",
+     "es": "«Como un rey trata a otro rey.»"
+    },
+    {
+     "en": "And so he is: Porus keeps his lands.",
+     "es": "Y así lo hace: Poros conserva sus tierras."
+    }
    ],
    "image": "poros",
    "from": [
@@ -982,8 +1342,14 @@
   },
   {
    "say": [
-    "Allí muere Bucéfalo.",
-    "Alejandro le pone su nombre a una ciudad."
+    {
+     "en": "This is where Bucephalus dies.",
+     "es": "Allí muere Bucéfalo."
+    },
+    {
+     "en": "Alexander names a city after him.",
+     "es": "Alejandro le pone su nombre a una ciudad."
+    }
    ],
    "image": "alejandro",
    "from": [
@@ -1000,8 +1366,14 @@
   },
   {
    "say": [
-    "Quiere llegar hasta el fin del mundo.",
-    "Pero en este río ocurre lo que ningún enemigo había conseguido."
+    {
+     "en": "He wants to reach the ends of the earth.",
+     "es": "Quiere llegar hasta el fin del mundo."
+    },
+    {
+     "en": "But at this river he meets the one force he cannot defeat.",
+     "es": "Pero en este río se topa con la única fuerza a la que no puede vencer."
+    }
    ],
    "map": {
     "year": -326,
@@ -1031,7 +1403,10 @@
        75,
        31.5
       ],
-      "label": "Río Beas"
+      "label": {
+       "en": "River Beas",
+       "es": "Río Beas"
+      }
      }
     ]
    },
@@ -1039,9 +1414,18 @@
   },
   {
    "say": [
-    "Sus soldados se niegan a dar un paso más.",
-    "Echan de menos a sus familias.",
-    "Y Alejandro da media vuelta."
+    {
+     "en": "His own soldiers refuse to take another step.",
+     "es": "Sus soldados se niegan a dar un paso más."
+    },
+    {
+     "en": "They miss their families.",
+     "es": "Echan de menos a sus familias."
+    },
+    {
+     "en": "And Alexander turns back.",
+     "es": "Y Alejandro da media vuelta."
+    }
    ],
    "image": "soldados",
    "from": [
@@ -1058,9 +1442,18 @@
   },
   {
    "say": [
-    "Junio del 323. Babilonia.",
-    "Una fiebre lo deja sin voz.",
-    "Sus soldados pasan delante de él, y Alejandro solo puede saludarlos con la mano."
+    {
+     "en": "June, 323 BC. Babylon.",
+     "es": "Junio del 323. Babilonia."
+    },
+    {
+     "en": "A fever has robbed him of his voice.",
+     "es": "Una fiebre lo deja sin voz."
+    },
+    {
+     "en": "His soldiers file past him, and all he can do is raise a hand in greeting.",
+     "es": "Sus soldados pasan delante de él, y Alejandro solo puede saludarlos con la mano."
+    }
    ],
    "image": "murallas",
    "from": [
@@ -1074,13 +1467,25 @@
     0.7
    ],
    "after": 0.8,
-   "chapter": "Al más fuerte"
+   "chapter": {
+    "en": "To the strongest",
+    "es": "Al más fuerte"
+   }
   },
   {
    "say": [
-    "Le preguntan a quién deja su imperio.",
-    "Dicen que respondió:",
-    "«Al más fuerte.»"
+    {
+     "en": "They ask him who will inherit his empire.",
+     "es": "Le preguntan a quién deja su imperio."
+    },
+    {
+     "en": "The story goes that he answered:",
+     "es": "Dicen que respondió:"
+    },
+    {
+     "en": "“The strongest.”",
+     "es": "«Al más fuerte.»"
+    }
    ],
    "image": "moneda",
    "from": [
@@ -1098,7 +1503,10 @@
   },
   {
    "say": [
-    "Sus generales lucharán entre ellos durante 40 años."
+    {
+     "en": "His generals will fight over it for forty years.",
+     "es": "Sus generales lucharán entre ellos durante 40 años."
+    }
    ],
    "image": "sarcofago",
    "from": [
@@ -1116,9 +1524,18 @@
   },
   {
    "say": [
-    "Alejandro muere con 32 años.",
-    "Había encontrado un reino a su medida.",
-    "Apenas le sobrevivió."
+    {
+     "en": "Alexander dies at the age of 32.",
+     "es": "Alejandro muere con 32 años."
+    },
+    {
+     "en": "He had found a kingdom big enough for his ambitions.",
+     "es": "Había encontrado un reino a la altura de su ambición."
+    },
+    {
+     "en": "It barely outlived him.",
+     "es": "Apenas le sobrevivió."
+    }
    ],
    "map": {
     "year": -323,
@@ -1132,16 +1549,27 @@
      33,
      2.7
     ],
-    "hero": "alejandro",
-    "date": "323 a. C."
+    "date": {
+     "en": "323 BC",
+     "es": "323 a. C."
+    }
    },
    "after": 1.4
   },
   {
    "say": [
-    "Pero ¿te acuerdas de aquella ciudad de Egipto?",
-    "Tendría una de las mayores bibliotecas del mundo antiguo, y un faro de unos 100 metros.",
-    "Y todavía hoy se llama Alejandría."
+    {
+     "en": "But do you remember that city in Egypt?",
+     "es": "Pero ¿te acuerdas de aquella ciudad de Egipto?"
+    },
+    {
+     "en": "It would go on to have one of the greatest libraries of the ancient world, and a lighthouse some 100 metres tall.",
+     "es": "Tendría una de las mayores bibliotecas del mundo antiguo, y un faro de unos 100 metros."
+    },
+    {
+     "en": "And to this day, it is still called Alexandria.",
+     "es": "Y todavía hoy se llama Alejandría."
+    }
    ],
    "image": "faro",
    "from": [

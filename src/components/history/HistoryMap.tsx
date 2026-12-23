@@ -33,7 +33,7 @@ import { LessonsMenu } from './lessons/LessonsMenu';
 import { LessonPlayer } from './lessons/LessonPlayer';
 import { COURSES, lessonPlace } from './lessons/curriculum';
 import { lessonCover, loadDone, loadLesson, loadReady, markDone } from './lessons/data';
-import { loadFilm, type Film } from './lessons/film';
+import { loadFilm, loadFilms, type Film } from './lessons/film';
 import { FilmPlayer } from './lessons/FilmPlayer';
 import type { Lesson } from './lessons/types';
 import { tr, useLang } from '../../lib/i18n';
@@ -149,7 +149,7 @@ const HistoryMap: React.FC = () => {
   }, []);
 
   useEffect(() => {
-    loadReady().then(setReady);
+    void Promise.all([loadReady(), loadFilms()]).then(([r]) => setReady(r));
   }, []);
 
   const pointsById = useMemo(() => new Map(points.map((p) => [p.id, p])), [points]);
@@ -700,7 +700,7 @@ const HistoryMap: React.FC = () => {
       {lesson && mapRef.current && (() => {
         const nxt = lessonPlace(lesson.id)?.next;
         const nextLesson = nxt && ready.includes(nxt.id) ? { id: nxt.id, title: nxt.title, open: () => openLesson(nxt.id) } : undefined;
-        if (film?.id === lesson.id && lang === 'es')
+        if (film?.id === lesson.id)
           return (
             <FilmPlayer
               key={lesson.id}

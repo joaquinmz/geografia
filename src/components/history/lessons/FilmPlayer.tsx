@@ -1,15 +1,16 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import maplibregl from 'maplibre-gl';
-import { ArrowRight, Pause, Play, RotateCcw, RotateCw, X } from 'lucide-react';
+import { ArrowRight, Languages, Pause, Play, RotateCcw, RotateCw, X } from 'lucide-react';
+import { L, tr, useLang, type Lang, type Text } from '../../../lib/i18n';
 import { cumulative, easeInOut, partial, smoothPath } from './arrows';
 import { BORDERS_CREDITS, bordersOf } from './borders';
-import { clamp, clockText, frameTransform, glide, mapFrame, type Film } from './film';
+import { clamp, clockText, frameTransform, glide, mapFrame, type Film, type FilmShot } from './film';
 import { setupLessonMap, type Borders } from './mapLayers';
 import { RELIEF_CREDITS } from './relief';
 import type { Lesson } from './types';
 
 const FADE = 0.7;
-const HERO_COLORS = { 'Macedonian Empire': '#f59e0b', 'Achaemenid Empire': '#c2503f' };
+const SUBS_KEY = 'historia-subtitulos';
 const ROUTE = '#b91c1c';
 
 interface Props {
@@ -18,21 +19,25 @@ interface Props {
   lesson: Lesson;
   onClose: () => void;
   onDone: () => void;
-  next?: { title: { es: string }; open: () => void };
+  next?: { title: Text; open: () => void };
 }
 
 /**
  * Clase en formato documental. Todo lo que se ve se calcula a partir del reloj del audio (cámara, cuadros, mapa,
  * rutas y subtítulos), así que la imagen va siempre con la voz y pausar o saltar no necesita nada especial.
+ * Se narra en inglés; los subtítulos y rótulos, en inglés o en español.
  */
 export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone, next }) => {
+  useLang();
+  const [subs, setSubs] = useState<Lang>(() => (localStorage.getItem(SUBS_KEY) === 'es' ? 'es' : 'en'));
+  const say = (t: Text) => tr(t, subs);
   const audio = useRef<HTMLAudioElement>(null);
   const [started, setStarted] = useState(false);
   const [ended, setEnded] = useState(false);
   const [paused, setPaused] = useState(true);
   const [ui, setUi] = useState(false);
   const [idx, setIdx] = useState(0);
-  const [line, setLine] = useState('');
+  const [line, setLine] = useState<FilmShot['lines'][number] | null>(null);
   const [asking, setAsking] = useState<number | null>(null);
   const [choice, setChoice] = useState<{ shot: number; option: number } | null>(null);
   const answered = useRef(new Set<number>());
@@ -42,7 +47,7 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
 
   // ---------- Mapa ----------
   const borders = useRef<Borders | null>(null);
-  const marks = useRef<{ el: HTMLElement; shot: number; at: number }[]>([]);
+  const marks = useRef<{ el: HTMLElement; label: Text; shot: number; at: number }[]>([]);
   useEffect(() => {
     document.body.classList.add('lesson-open', 'lesson-parchment');
     map.stop();
@@ -52,9 +57,8 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
       (s.map?.marks ?? []).map((m, j, all) => {
         const el = document.createElement('div');
         el.innerHTML = '<div class="lesson-marker"><span class="lesson-marker-dot"></span><span class="lesson-marker-label"></span></div>';
-        el.querySelector('.lesson-marker-label')!.textContent = m.label;
         el.style.display = 'none';
-        marks.current.push({ el, shot: i, at: (j + 1) / all.length });
+        marks.current.push({ el, label: m.label, shot: i, at: (j + 1) / all.length });
         return new maplibregl.Marker({ element: el, anchor: 'left', offset: [-7, 0] }).setLngLat(m.at).addTo(map);
       }),
     );
@@ -66,6 +70,10 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
       document.body.classList.remove('lesson-open', 'lesson-parchment');
     };
   }, [map, shots]);
+  useEffect(() => {
+    localStorage.setItem(SUBS_KEY, subs);
+    for (const m of marks.current) m.el.querySelector('.lesson-marker-label')!.textContent = tr(m.label, subs);
+  }, [map, shots, subs]);
 
   const routes = useMemo(
     () =>
@@ -78,7 +86,8 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
   );
 
   // ---------- Cada fotograma ----------
-  const images = useRef<Record<string, HTMLImageElement | null>>({});
+  const images = useRef<Record<number, HTMLImageElement | null>>({});
+  const videos = useRef<Record<number, HTMLVideoElement | null>>({});
   const layers = useRef<Record<number, HTMLDivElement | null>>({});
   const bar = useRef<HTMLDivElement>(null);
   const shownYear = useRef<number | null>(null);
@@ -100,7 +109,7 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
         setAsking(q);
       }
       setIdx(i);
-      setLine(shots[i].lines.find((l) => t >= l.t0 - 0.05 && t < l.t1 + 0.3)?.text ?? '');
+      setLine(shots[i].lines.find((l) => t >= l.t0 - 0.05 && t < l.t1 + 0.3)?? null);
       if (bar.current) bar.current.style.transform = `scaleX(${t / film.duration})`;
 
       const view = { w: window.innerWidth, h: window.innerHeight };
@@ -123,6 +132,17 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
         }
       }
 
+      for (const [key, v] of Object.entries(videos.current)) {
+        const s = shots[Number(key)];
+        if (!v || !s) continue;
+        const on = t > s.t0 - FADE / 2 && t < s.t1 + FADE / 2;
+        const at = (s.start ?? 0) + Math.max(0, t - s.t0 + FADE / 2);
+        // Solo se corrige si se separa de la voz: saltar a cada fotograma lo haría ir a tirones.
+        if (v.readyState && Math.abs(v.currentTime - at) > 0.5 && !v.seeking) v.currentTime = at;
+        if (on && !a.paused && v.paused) void v.play().catch(() => {});
+        if ((!on || a.paused) && !v.paused) v.pause();
+      }
+
       // El mapa se coloca mientras aún lo tapa el cuadro anterior, para que llegue ya cargado.
       const m = shots[i].map && t > shots[i].t0 - 1 ? i : shots[i + 1]?.map && t > shots[i].t0 + FADE ? i + 1 : null;
       if (m == null) return;
@@ -134,7 +154,7 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
       const wide = view.w > view.h ? 0.7 : 0;
       if (shownYear.current !== spec.year) {
         shownYear.current = spec.year;
-        void bordersOf(spec.year, HERO_COLORS).then((b) => {
+        void bordersOf(spec.year, film.heroes).then((b) => {
           if (shownYear.current !== spec.year) return;
           borders.current?.neighbours(b.rest, true);
           borders.current?.heroes(b.heroes);
@@ -162,7 +182,7 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
     };
     raf = requestAnimationFrame(frame);
     return () => cancelAnimationFrame(raf);
-  }, [map, shots, routes, film.duration, calm]);
+  }, [map, shots, routes, film, calm]);
 
   // ---------- Controles ----------
   const play = useCallback(() => {
@@ -210,13 +230,14 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
 
   const chapter = [...shots.slice(0, idx + 1)].reverse().find((s) => s.chapter);
   const chapterNew = chapter === shot;
-  const image = shot.image ? film.images[shot.image] : null;
-  const big = shot.quote && line.startsWith('«');
+  const source = shot.video ? film.videos?.[shot.video] : shot.image ? film.images[shot.image] : null;
+  const big = shot.quote && line?.en.startsWith('“');
+  const echo = choice?.shot === idx - 1 ? shots[choice.shot].ask?.options[choice.option].echo : null;
   const near = shots.map((s, n) => ({ s, n })).filter(({ s, n }) => !s.map && Math.abs(n - idx) <= 2);
   const btn = 'pointer-events-auto flex h-11 w-11 items-center justify-center rounded-full bg-slate-950/70 text-white transition hover:bg-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-300';
 
   return (
-    <div className="pointer-events-none absolute inset-0 z-40 overflow-hidden" role="dialog" aria-label={`${lesson.title.es}, documental`}>
+    <div className="pointer-events-none absolute inset-0 z-40 overflow-hidden" role="dialog" aria-label={tr(lesson.title)}>
       <audio
         ref={audio}
         src={`/history/films/${film.id}.mp3`}
@@ -234,10 +255,21 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
           {s.image && (
             <img ref={(el) => void (images.current[n] = el)} src={film.images[s.image].url} alt="" className="absolute left-0 top-0 max-w-none origin-top-left will-change-transform" />
           )}
+          {s.video && film.videos?.[s.video] && (
+            <video
+              ref={(el) => void (videos.current[n] = el)}
+              src={film.videos[s.video].url}
+              muted
+              playsInline
+              preload="auto"
+              className="absolute inset-0 h-full w-full object-cover"
+              onError={(e) => (e.currentTarget.style.display = 'none')}
+            />
+          )}
           {s.title && (
             <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center">
-              <h2 className="font-serif text-5xl font-bold leading-tight text-white sm:text-7xl">{s.title}</h2>
-              <p className="mt-4 font-serif text-xl italic text-amber-200 sm:text-2xl">{s.subtitle}</p>
+              <h2 className="font-serif text-5xl font-bold leading-tight text-white sm:text-7xl">{say(s.title)}</h2>
+              <p className="mt-4 font-serif text-xl italic text-amber-200 sm:text-2xl">{s.subtitle && say(s.subtitle)}</p>
             </div>
           )}
         </div>
@@ -248,28 +280,26 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
         <div className="doc-subs-bg absolute inset-x-0 bottom-0 h-[38%]" />
         {!calm && <div className="film-grain absolute inset-0" />}
 
-        <button type="button" aria-label={paused ? 'Seguir' : 'Mostrar controles'} className="pointer-events-auto absolute inset-0 h-full w-full cursor-default" onClick={() => setUi((u) => !u)} />
+        <button type="button" aria-label={L('Mostrar los mandos', 'Show controls')} className="pointer-events-auto absolute inset-0 h-full w-full cursor-default" onClick={() => setUi((u) => !u)} />
 
         {/* Dónde y cuándo estamos */}
         {started && !ended && !shot.title && (
           <div className="absolute inset-x-5 top-0" style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 18px)' }}>
             {chapterNew && (
-              <p key={shot.chapter} className="film-line font-serif text-2xl font-semibold text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">{shot.chapter}</p>
+              <p key={`c${shot.t0}`} className="film-line font-serif text-2xl font-semibold text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">{say(shot.chapter!)}</p>
             )}
             {shot.map?.date && (
-              <p key={shot.t0} className="film-line w-fit rounded-lg bg-slate-950/70 px-3 py-1 font-serif text-xl font-semibold text-amber-200">{shot.map.date}</p>
+              <p key={shot.t0} className="film-line w-fit rounded-lg bg-slate-950/70 px-3 py-1 font-serif text-xl font-semibold text-amber-200">{say(shot.map.date)}</p>
             )}
-            {image && !chapterNew && <p key={shot.image} className="film-line w-fit max-w-[80%] rounded-lg bg-slate-950/60 px-2.5 py-1 text-xs leading-snug text-white">{image.caption}</p>}
+            {source && !chapterNew && <p key={source.file} className="film-line w-fit max-w-[80%] rounded-lg bg-slate-950/60 px-2.5 py-1 text-xs leading-snug text-white">{say(source.caption)}</p>}
           </div>
         )}
 
         {/* Lo que se dice */}
         {started && !ended && line && asking == null && (
           <div className="absolute inset-x-0 bottom-0 px-6 text-center" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 72px)' }}>
-            {choice && choice.shot === idx - 1 && !big && (
-              <p className="mb-2 text-sm font-semibold text-amber-200">{choice.option === 0 ? 'Tú, como Parmenión.' : 'Tú, como Alejandro.'}</p>
-            )}
-            <p key={line} className={`film-line doc-sub mx-auto max-w-xl text-balance text-white ${big ? 'font-serif text-3xl font-semibold italic leading-snug' : 'text-lg font-medium leading-snug sm:text-xl'}`}>{line}</p>
+            {echo && !big && <p className="mb-2 text-sm font-semibold text-amber-200">{say(echo)}</p>}
+            <p key={line.t0} lang={subs} className={`film-line doc-sub mx-auto max-w-xl text-balance text-white ${big ? 'font-serif text-3xl font-semibold italic leading-snug' : 'text-lg font-medium leading-snug sm:text-xl'}`}>{say(line)}</p>
           </div>
         )}
 
@@ -277,12 +307,19 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
         {!started && (
           <div className="pointer-events-auto absolute inset-0 flex flex-col items-center justify-center gap-6 bg-slate-950/70 px-6 text-center">
             <div>
-              <h2 className="font-serif text-4xl font-bold text-white sm:text-6xl">{lesson.title.es}</h2>
-              <p className="mt-2 text-base text-slate-200">Documental narrado, {Math.round(film.duration / 60)} minutos</p>
+              <h2 className="font-serif text-4xl font-bold text-white sm:text-6xl">{tr(lesson.title)}</h2>
+              <p className="mt-2 text-base text-slate-200">{L('Documental en inglés', 'Documentary in English')}, {Math.round(film.duration / 60)} {L('minutos', 'minutes')}</p>
             </div>
             <button type="button" autoFocus onClick={play} className="flex items-center gap-2 rounded-xl bg-amber-400 px-6 py-3.5 text-base font-bold text-slate-950 transition hover:bg-amber-300">
-              <Play size={18} aria-hidden="true" /> Ver
+              <Play size={18} aria-hidden="true" /> {L('Ver', 'Watch')}
             </button>
+            <div className="flex gap-2" role="group" aria-label={L('Subtítulos', 'Subtitles')}>
+              {(['en', 'es'] as const).map((l) => (
+                <button key={l} type="button" aria-pressed={subs === l} onClick={() => setSubs(l)} className={`min-h-11 rounded-xl border px-4 text-sm font-semibold transition ${subs === l ? 'border-amber-300 text-amber-200' : 'border-white/25 text-slate-200 hover:border-white/50'}`}>
+                  {l === 'en' ? L('Subtítulos en inglés', 'English subtitles') : L('En español', 'Spanish')}
+                </button>
+              ))}
+            </div>
           </div>
         )}
 
@@ -290,11 +327,11 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
         {asking != null && (
           <div className="pointer-events-auto absolute inset-0 flex flex-col justify-end bg-slate-950/60 px-5" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 64px)' }}>
             <div className="film-line mx-auto w-full max-w-md">
-              <p className="mb-4 text-center font-serif text-3xl font-semibold text-white">{shots[asking].ask!.q}</p>
+              <p className="mb-4 text-center font-serif text-3xl font-semibold text-white">{say(shots[asking].ask!.q)}</p>
               <div className="grid gap-3">
                 {shots[asking].ask!.options.map((o, k) => (
-                  <button key={o} type="button" onClick={() => answer(k)} className="rounded-xl border border-white/25 bg-slate-900 px-5 py-4 text-base font-semibold text-white transition hover:border-amber-300 hover:bg-slate-800">
-                    {o}
+                  <button key={o.text.en} type="button" onClick={() => answer(k)} className="rounded-xl border border-white/25 bg-slate-900 px-5 py-4 text-base font-semibold text-white transition hover:border-amber-300 hover:bg-slate-800">
+                    {say(o.text)}
                   </button>
                 ))}
               </div>
@@ -306,31 +343,31 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
         {ended && (
           <div className="pointer-events-auto absolute inset-0 overflow-y-auto bg-slate-950/90 px-6 py-16">
             <div className="mx-auto max-w-lg">
-              <h2 className="font-serif text-3xl font-bold text-white">{lesson.title.es}</h2>
+              <h2 className="font-serif text-3xl font-bold text-white">{tr(lesson.title)}</h2>
               <div className="mt-5 flex flex-wrap gap-3">
                 <button type="button" onClick={() => { answered.current.clear(); setChoice(null); seek(0); play(); }} className="flex items-center gap-2 rounded-xl border border-white/25 bg-slate-900 px-4 py-3 text-sm font-semibold text-white">
-                  <RotateCcw size={16} aria-hidden="true" /> Volver a verla
+                  <RotateCcw size={16} aria-hidden="true" /> {L('Volver a verla', 'Watch again')}
                 </button>
                 {next && (
                   <button type="button" onClick={next.open} className="flex items-center gap-2 rounded-xl bg-amber-400 px-4 py-3 text-sm font-bold text-slate-950">
-                    {next.title.es} <ArrowRight size={16} aria-hidden="true" />
+                    {tr(next.title)} <ArrowRight size={16} aria-hidden="true" />
                   </button>
                 )}
               </div>
-              <h3 className="mt-8 text-sm font-semibold text-slate-200">De dónde sale</h3>
+              <h3 className="mt-8 text-sm font-semibold text-slate-200">{L('De dónde sale', 'Sources')}</h3>
               <ul className="mt-2 space-y-1 text-sm text-slate-300">
                 {lesson.sources.map((s) => (
-                  <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer" className="underline">{s.title}</a> (Wikipedia, {s.lang === 'es' ? 'español' : 'inglés'})</li>
+                  <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer" className="underline">{s.title}</a> (Wikipedia, {s.lang === 'es' ? L('español', 'Spanish') : L('inglés', 'English')})</li>
                 ))}
               </ul>
-              <h3 className="mt-6 text-sm font-semibold text-slate-200">Imágenes</h3>
+              <h3 className="mt-6 text-sm font-semibold text-slate-200">{L('Imágenes', 'Images')}</h3>
               <ul className="mt-2 space-y-1 text-sm text-slate-300">
-                {Object.values(film.images).map((im) => (
-                  <li key={im.file}><a href={`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(im.file)}`} target="_blank" rel="noreferrer" className="underline">{im.caption}</a>. {im.author}, {im.license}</li>
+                {[...Object.values(film.images), ...Object.values(film.videos ?? {})].map((im) => (
+                  <li key={im.url}><a href={`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(im.file)}`} target="_blank" rel="noreferrer" className="underline">{tr(im.caption)}</a>. {im.author}, {im.license}</li>
                 ))}
               </ul>
               <p className="mt-6 text-sm text-slate-400">
-                Voz sintética. Mapa: <a href={BORDERS_CREDITS} target="_blank" rel="noreferrer" className="underline">fronteras de Cliopatria (CC BY 4.0)</a> y <a href={RELIEF_CREDITS} target="_blank" rel="noreferrer" className="underline">relieve</a>. Las fronteras antiguas son una reconstrucción.
+                {L('Voz sintética. Mapa: ', 'Synthetic voice. Map: ')}<a href={BORDERS_CREDITS} target="_blank" rel="noreferrer" className="underline">{L('fronteras de Cliopatria (CC BY 4.0)', 'Cliopatria borders (CC BY 4.0)')}</a> {L('y', 'and')} <a href={RELIEF_CREDITS} target="_blank" rel="noreferrer" className="underline">{L('relieve', 'relief')}</a>. {L('Las fronteras antiguas son una reconstrucción.', 'Ancient borders are a reconstruction.')}
               </p>
             </div>
           </div>
@@ -338,15 +375,15 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
 
         {/* Mandos */}
         {(ui || paused || ended) && (
-          <button type="button" onClick={onClose} aria-label="Cerrar" className={`${btn} absolute right-4`} style={{ top: 'calc(env(safe-area-inset-top, 0px) + 14px)' }}>
+          <button type="button" onClick={onClose} aria-label={L('Cerrar', 'Close')} className={`${btn} absolute right-4`} style={{ top: 'calc(env(safe-area-inset-top, 0px) + 14px)' }}>
             <X size={20} aria-hidden="true" />
           </button>
         )}
         {started && !ended && asking == null && (ui || paused) && (
           <div className="absolute inset-x-0 top-1/2 flex -translate-y-1/2 items-center justify-center gap-8">
-            <button type="button" onClick={() => seek((audio.current?.currentTime ?? 0) - 10)} aria-label="10 segundos atrás" className={btn}><RotateCcw size={20} aria-hidden="true" /></button>
-            <button type="button" onClick={toggle} aria-label={paused ? 'Seguir' : 'Pausa'} className={`${btn} !h-16 !w-16`}>{paused ? <Play size={28} aria-hidden="true" /> : <Pause size={28} aria-hidden="true" />}</button>
-            <button type="button" onClick={() => seek((audio.current?.currentTime ?? 0) + 10)} aria-label="10 segundos adelante" className={btn}><RotateCw size={20} aria-hidden="true" /></button>
+            <button type="button" onClick={() => seek((audio.current?.currentTime ?? 0) - 10)} aria-label={L('10 segundos atrás', 'Back 10 seconds')} className={btn}><RotateCcw size={20} aria-hidden="true" /></button>
+            <button type="button" onClick={toggle} aria-label={paused ? L('Seguir', 'Play') : L('Pausa', 'Pause')} className={`${btn} !h-16 !w-16`}>{paused ? <Play size={28} aria-hidden="true" /> : <Pause size={28} aria-hidden="true" />}</button>
+            <button type="button" onClick={() => seek((audio.current?.currentTime ?? 0) + 10)} aria-label={L('10 segundos adelante', 'Forward 10 seconds')} className={btn}><RotateCw size={20} aria-hidden="true" /></button>
           </div>
         )}
         {started && !ended && (
@@ -363,6 +400,14 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
               </div>
             </div>
             {(ui || paused) && <span className="text-xs tabular-nums text-white/80">{clockText(shot.t0)} / {clockText(film.duration)}</span>}
+            <button
+              type="button"
+              onClick={() => setSubs(subs === 'en' ? 'es' : 'en')}
+              aria-label={subs === 'en' ? L('Subtítulos en español', 'Spanish subtitles') : L('Subtítulos en inglés', 'English subtitles')}
+              className="pointer-events-auto flex h-11 items-center gap-1.5 rounded-lg px-2 text-xs font-bold text-white/90 transition hover:text-white"
+            >
+              <Languages size={16} aria-hidden="true" /> {subs.toUpperCase()}
+            </button>
           </div>
         )}
       </div>
