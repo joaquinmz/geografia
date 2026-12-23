@@ -26,6 +26,7 @@ import { lessonCover } from './data';
 import { Mascot, MASCOTS, type MascotSpecies, type MascotState } from './Mascot';
 import { pickAnswerReaction, profileOf } from './mascotVoice';
 import type { HistoryProgress } from './progress';
+import { addBorders, BORDERS_CREDITS, labelBorders, stageFor, type Stage } from './borders';
 import { addRelief, RELIEF_CREDITS } from './relief';
 import { sfx } from './sfx';
 
@@ -484,8 +485,10 @@ export const LessonPlayer: React.FC<Props> = ({
   }, [intro, ended, askOpen, scene.ask, picked, zoomPhoto, idx, total, onClose, go, handleAnswer, continueAfterAsk, finishLesson]);
 
   // ---------- Capas del mapa ----------
+  const bordersRef = useRef<ReturnType<typeof addBorders> | null>(null);
   useEffect(() => {
     document.body.classList.add('lesson-open');
+    document.body.classList.toggle('lesson-parchment', lesson.style === 'parchment');
     if (!map.hasImage('lesson-head')) map.addImage('lesson-head', arrowHeadImage(), { sdf: true, pixelRatio: 2 });
     const empty: GeoJSON.FeatureCollection = { type: 'FeatureCollection', features: [] };
     map.addSource('lesson-arrows', { type: 'geojson', data: empty });
@@ -561,14 +564,18 @@ export const LessonPlayer: React.FC<Props> = ({
       before,
     );
     const removeRelief = addRelief(map, { ...st, oldBorders: !lesson.era.year || lesson.era.year[1] < 1900 });
+    const borders = addBorders(map, st.shadow === STYLES.parchment.shadow ? '#6b4a1e' : '#cbd5e1');
+    bordersRef.current = borders;
     return () => {
+      bordersRef.current = null;
+      borders.remove();
       removeRelief();
       map.setPaintProperty('countries-fill', 'fill-color', saved.fill ?? ['get', 'atlasColor']);
       map.setPaintProperty('ocean', 'background-color', saved.ocean ?? '#0b4b83');
       map.setPaintProperty('countries-border', 'line-color', saved.border ?? '#07223e');
       map.setPaintProperty('graticule', 'line-color', saved.grid ?? 'rgba(186, 230, 253, 0.13)');
       if (map.getLayer('lesson-zones')) map.removeLayer('lesson-zones');
-      document.body.classList.remove('lesson-open');
+      document.body.classList.remove('lesson-open', 'lesson-parchment');
       window.speechSynthesis?.cancel();
       for (const l of ['lesson-heads', 'lesson-arrows-dash', 'lesson-arrows-line', 'lesson-arrows-glow', 'lesson-highlight'])
         if (map.getLayer(l)) map.removeLayer(l);
@@ -596,6 +603,8 @@ export const LessonPlayer: React.FC<Props> = ({
     [lesson],
   );
 
+  const langRef = useRef(lang);
+  langRef.current = lang;
   const pausedRef = useRef(false);
   /** Ms en que la foto a pantalla completa deja paso al mapa. */
   const photoEndRef = useRef(0);
@@ -715,6 +724,38 @@ export const LessonPlayer: React.FC<Props> = ({
     };
     let marked = false;
 
+    // Fronteras de la época: se cambian bajo la foto y, al salir el mapa, el territorio crece hasta el año de la escena.
+    let stage: Stage | null | undefined;
+    let step = -1;
+    let names: maplibregl.Marker[] | null = null;
+    let alive = true;
+    void stageFor(lesson, idx).then((x) => {
+      if (!alive) return;
+      stage = x;
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(frame);
+    });
+    /** Avanza las fronteras; devuelve true mientras quede algo por hacer. */
+    const drawBorders = () => {
+      if (stage === undefined) return false; // al cargar se vuelve a llamar
+      if (clock < Math.min(700, photoEndRef.current)) return true;
+      const steps = stage?.steps ?? [];
+      const from = photoEndRef.current + 500;
+      const span = Math.min(2800, steps.length * 380);
+      const k = reduced || steps.length < 2 ? 1 : Math.max(0, Math.min(1, (clock - from) / span));
+      const want = Math.max(0, Math.round(k * (steps.length - 1)));
+      if (step !== want) {
+        if (step < 0) bordersRef.current?.neighbours(stage?.rest ?? [], !!stage);
+        bordersRef.current?.heroes(steps[want] ?? []);
+        step = want;
+      }
+      if (!stage) return false;
+      if (!names && k === 1 && clock >= photoEndRef.current + 700) {
+        names = labelBorders(map, stage, (s.markers ?? []).map((m) => m.at), s.stat ? 290 : 130, langRef.current);
+      }
+      return !names;
+    };
+
     const frame = (t: number) => {
       if (!pausedRef.current) clock += t - last;
       last = t;
@@ -723,6 +764,7 @@ export const LessonPlayer: React.FC<Props> = ({
         addMarkers();
       }
       let running = !marked;
+      if (drawBorders()) running = true;
       const lines = [...oldLines];
       const tips = [...oldHeads];
       cur.forEach((c, i) => {
@@ -742,12 +784,17 @@ export const LessonPlayer: React.FC<Props> = ({
         heads.setData({ type: 'FeatureCollection', features: tips });
         drawn = true;
       }
-      if (running) raf = requestAnimationFrame(frame);
+      if (running) {
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(frame);
+      }
     };
     let drawn = false;
     raf = requestAnimationFrame(frame);
 
     return () => {
+      alive = false;
+      names?.forEach((m) => m.remove());
       cancelAnimationFrame(raf);
       cameraRef.current = null;
       markers.forEach((m) => m.remove());
@@ -1667,6 +1714,17 @@ export const LessonPlayer: React.FC<Props> = ({
                     USGS, NOAA, Copernicus EU-DEM {lang === 'es' ? 'y otros' : 'and others'}
                   </a>
                   . {lang === 'es' ? 'Ríos y lagos' : 'Rivers and lakes'}: Natural Earth.
+                </p>
+                <p className="mt-1">
+                  {lang === 'es' ? 'Fronteras de cada época (aproximadas, simplificadas)' : 'Borders of each period (approximate, simplified)'}:{' '}
+                  <a className="underline" href={BORDERS_CREDITS} target="_blank" rel="noreferrer">
+                    Cliopatria, Seshat Global History Databank
+                  </a>
+                  ,{' '}
+                  <a className="underline" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">
+                    CC BY 4.0
+                  </a>
+                  .
                 </p>
               </details>
             </div>
