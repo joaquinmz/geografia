@@ -134,6 +134,7 @@ interface Slot {
   start: number;
   end: number;
 }
+const KB = ['doc-kb-a', 'doc-kb-b', 'doc-kb-c', 'doc-kb-d'];
 const VIDEO_MS = 9000;
 const IMG_MS = 3400;
 const INSET_MS = 4600;
@@ -175,6 +176,20 @@ function planOf(s: LessonScene, speed: number) {
   return { full, insets, fullEnd };
 }
 
+/** Palabra a palabra con retraso escalonado (acción principal + secundaria desfasada). */
+const Words: React.FC<{ text: string; step?: number; base?: number; className: string }> = ({ text, step = 55, base = 0, className }) => (
+  <>
+    {text.split(' ').map((w, i, a) => (
+      <React.Fragment key={i}>
+        <span className={className} style={{ animationDelay: `${base + i * step}ms` }}>
+          {w}
+        </span>
+        {i < a.length - 1 ? ' ' : null}
+      </React.Fragment>
+    ))}
+  </>
+);
+
 const DocStat: React.FC<{ value: number; lang: Lang }> = ({ value, lang }) => {
   const [v, setV] = useState(0);
   useEffect(() => {
@@ -182,7 +197,9 @@ const DocStat: React.FC<{ value: number; lang: Lang }> = ({ value, lang }) => {
     let raf = 0;
     const step = (t: number) => {
       const k = Math.max(0, Math.min(1, (t - t0) / 1600));
-      setV(value * (1 - (1 - k) ** 3));
+      const c = 1.4; // sobreimpulso suave: la cifra pasa un pelín y se asienta
+      const e = 1 + (c + 1) * (k - 1) ** 3 + c * (k - 1) ** 2;
+      setV(value * (k >= 1 ? 1 : Math.min(e, 1.03)));
       if (k < 1) raf = requestAnimationFrame(step);
     };
     raf = requestAnimationFrame(step);
@@ -918,13 +935,15 @@ export const LessonPlayer: React.FC<Props> = ({
                 alt=""
                 className={`doc-layer absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
                   on ? 'opacity-100' : 'opacity-0'
-                } ${on && !calm ? ((k + idx) % 2 ? 'doc-kb-b' : 'doc-kb-a') : ''}`}
+                } ${on && !calm ? KB[(k + idx) % KB.length] : ''}`}
                 style={on ? { animationDuration: `${dur}ms` } : undefined}
                 onError={() => setBadUrl((b) => ({ ...b, [f.v.url]: true }))}
               />
             );
           })}
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/15 to-black/85" />
+          {!calm && <div key={`leak-${slotNow}`} className="doc-leak absolute inset-0" />}
+          {!calm && <div className="doc-sweep absolute inset-0" />}
           {slotNow <= 0 && (
             <div className={`absolute inset-x-0 top-[28%] mx-auto max-w-2xl px-6 ${closeUp(scene) ? 'doc-title-fade' : ''}`}>
               <p className="doc-kicker text-xs font-bold uppercase tracking-[0.35em] text-amber-300">
@@ -932,7 +951,7 @@ export const LessonPlayer: React.FC<Props> = ({
                 {scene.card && scene.title ? ` · ${tr(scene.title, lang)}` : ''}
               </p>
               <h2 className="doc-title mt-2 font-serif text-4xl font-bold leading-[1.08] text-white sm:text-5xl">
-                {tr(scene.card ?? scene.title ?? lesson.title, lang)}
+                {calm ? tr(scene.card ?? scene.title ?? lesson.title, lang) : <Words text={tr(scene.card ?? scene.title ?? lesson.title, lang)} base={650} step={110} className="doc-tword" />}
               </h2>
               <div className="doc-chapter-rule mt-3 h-0.5 w-20 rounded-full bg-amber-400" />
             </div>
@@ -1055,7 +1074,7 @@ export const LessonPlayer: React.FC<Props> = ({
           <div className="relative mx-auto max-w-xl px-5">
             {!inPhoto && mascotEl}
             <p key={`sub-${idx}-${subIndex}-${lang}`} className="doc-sub text-center text-lg font-semibold leading-snug text-white sm:text-xl">
-              {parts[subIndex]}
+              {calm ? parts[subIndex] : <Words text={parts[subIndex] ?? ''} step={38} className="doc-word" />}
             </p>
           </div>
         </div>
