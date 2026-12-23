@@ -515,8 +515,13 @@ function buildAll() {
   mkdirSync(OUT, { recursive: true });
   const ready = [];
   const covers = {};
+  // Una clase automática nueva no se publica hasta que se han revisado sus vídeos (aunque no haya ninguno válido).
+  const indexPath = join(OUT, 'index.json');
+  const published = new Set(existsSync(indexPath) ? readJson(indexPath).ready : []);
+  let waiting = 0;
   for (const id of ids('')) {
     const lesson = readJson(join(DIR, `${id}.json`));
+    if (lesson.auto && !published.has(id) && !VIDEOS_OK()[id]) { waiting++; continue; }
     const raw = readJson(join(DIR, 'raw', `${id}.json`));
     const problems = validateLesson(lesson, raw);
     if (problems.length) { console.log(`✗ ${id} no se publica (${problems.length} problemas)`); continue; }
@@ -557,6 +562,7 @@ function buildAll() {
   }
   writeFileSync(join(OUT, 'index.json'), JSON.stringify({ ready, covers }));
   writeAtlas(ready);
+  if (waiting) console.log(`${waiting} clases automáticas nuevas esperan a que se revisen sus vídeos`);
 }
 
 // ---------- Curso «Enciclopedia de la historia»: las clases automáticas (scripts/history/auto.mjs) ----------
