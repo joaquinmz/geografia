@@ -1,0 +1,1602 @@
+{
+ "id": "01-africa-al-mundo",
+ "voice": "supertonic-3 M2",
+ "heroes": {},
+ "images": {
+  "canoa": {
+   "file": "Priests_traveling_across_kealakekua_bay_for_first_contact_rituals.jpg",
+   "author": "John Webber",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hawaiian canoe, 18th-century engraving",
+    "es": "Canoa hawaiana, grabado del siglo XVIII"
+   }
+  },
+  "compas": {
+   "file": "Mau-star-compass.png",
+   "author": "Newportm",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Star compass of a Pacific navigator, laid out with shells",
+    "es": "Brújula de estrellas de un navegante del Pacífico, hecha con conchas"
+   }
+  },
+  "irhoud": {
+   "file": "Jebel_Irhoud-1_NMNH.jpg",
+   "author": "Jonathan Chen",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Jebel Irhoud skull, cast (Smithsonian, Washington)",
+    "es": "Cráneo de Jebel Irhoud, copia (Smithsonian, Washington)"
+   }
+  },
+  "blombos": {
+   "file": "Blombos.jpg",
+   "author": "Vincent Mourre / Inrap",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Blombos Cave, South Africa",
+    "es": "Cueva de Blombos, Sudáfrica"
+   }
+  },
+  "cuentas": {
+   "file": "BBC-shell-beads.jpg",
+   "author": "Christopher Henshilwood, Francesco d’Errico",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "Shell beads from Blombos Cave",
+    "es": "Cuentas de concha de la cueva de Blombos"
+   }
+  },
+  "neandertal": {
+   "file": "Homo_sapiens_neanderthalensis-Jäger.jpg",
+   "author": "Neanderthal-Museum, Mettmann",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Neanderthal hunter, reconstruction (Neanderthal Museum, Mettmann)",
+    "es": "Cazador neandertal, reconstrucción (Museo Neandertal, Mettmann)"
+   }
+  },
+  "madre": {
+   "file": "Brno,_Neanderthal_Mother_(detail_of_diorama).jpg",
+   "author": "Jaroslav A. Polák",
+   "license": "CC0",
+   "caption": {
+    "en": "Neanderthal mother, reconstruction (Anthropos Pavilion, Brno)",
+    "es": "Madre neandertal, reconstrucción (Pabellón Anthropos, Brno)"
+   }
+  },
+  "falange": {
+   "file": "Denisova_Phalanx_distalis.jpg",
+   "author": "Thilo Parg",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Denisovan finger bone, replica (Museum of Natural Sciences, Brussels)",
+    "es": "Hueso de un dedo denisovano, copia (Museo de Ciencias Naturales, Bruselas)"
+   }
+  },
+  "oase": {
+   "file": "Homo_sapiens_sapiens,_Oase,_Rumänien_(Daniela_Hitzemann).jpg",
+   "author": "Daniela Hitzemann",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Early European Homo sapiens, reconstruction (Neanderthal Museum, Mettmann)",
+    "es": "Homo sapiens de los primeros de Europa, reconstrucción (Museo Neandertal, Mettmann)"
+   }
+  },
+  "leones": {
+   "file": "18_PanneauDesLions(PartieDroite)BisonsPoursuivisParDesLions.jpg",
+   "author": "Claude Valette",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Lion Panel, replica of Chauvet Cave, France",
+    "es": "Panel de los leones, réplica de la cueva de Chauvet, Francia"
+   }
+  },
+  "mungo": {
+   "file": "Lake_Mungo.png",
+   "author": "NASA WorldWind",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lake Mungo from space, dry today",
+    "es": "El lago Mungo desde el espacio, hoy seco"
+   }
+  },
+  "huellas": {
+   "file": "Footprints_of_Human_Adolescent_and_Teen_(b47488a1-0f52-4d94-9da3-b7b8fea91d0e).JPG",
+   "author": "National Park Service",
+   "license": "Public domain",
+   "caption": {
+    "en": "Fossil human footprints, White Sands, New Mexico",
+    "es": "Huellas humanas fósiles, White Sands, Nuevo México"
+   }
+  },
+  "monteverde": {
+   "file": "Monte_Verde_2012.jpg",
+   "author": "Geología Valdivia",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The site of Monte Verde, Chile",
+    "es": "El yacimiento de Monte Verde, Chile"
+   }
+  },
+  "vaka": {
+   "file": "Double_hulled_vaka,_Rarotonga_2010.jpg",
+   "author": "Teinesavaii",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Double-hulled canoe, Rarotonga, 2010",
+    "es": "Canoa de doble casco, Rarotonga, 2010"
+   }
+  },
+  "tupaia": {
+   "file": "Tupaia's_map,_c._1769.jpg",
+   "author": "James Cook, after Tupaia",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tupaia’s chart of the islands around Tahiti, 1769",
+    "es": "Mapa de Tupaia con las islas que rodean Tahití, 1769"
+   }
+  },
+  "hokulea": {
+   "file": "Hokule'aSailing2009.jpg",
+   "author": "HongKongHuey",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Hōkūleʻa, a modern voyaging canoe, 2009",
+    "es": "Hōkūleʻa, canoa de viaje moderna, 2009"
+   }
+  },
+  "luna": {
+   "file": "A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg",
+   "author": "Neil Armstrong / NASA",
+   "license": "Public domain",
+   "caption": {
+    "en": "Buzz Aldrin on the Moon, 1969",
+    "es": "Buzz Aldrin en la Luna, 1969"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Around the year 1200, somewhere in the South Pacific,",
+     "es": "Hacia el año 1200, en algún lugar del Pacífico Sur,"
+    },
+    {
+     "en": "a canoe is sailing towards an empty horizon.",
+     "es": "una canoa navega hacia un horizonte vacío."
+    }
+   ],
+   "image": "canoa",
+   "from": [
+    0.3,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The people on board have no map and no compass.",
+     "es": "Los que van a bordo no llevan mapa ni brújula."
+    },
+    {
+     "en": "They read the stars, the waves and the birds.",
+     "es": "Leen las estrellas, las olas y los pájaros."
+    }
+   ],
+   "image": "compas",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Ahead of them lies New Zealand,",
+     "es": "Delante tienen Nueva Zelanda,"
+    },
+    {
+     "en": "one of the last great lands on Earth where no human being has ever set foot.",
+     "es": "una de las últimas grandes tierras del planeta que ningún ser humano ha pisado."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     182,
+     -35,
+     3.4
+    ],
+    "to": [
+     173,
+     -41,
+     4.6
+    ]
+   },
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "But this journey did not begin here.",
+     "es": "Pero este viaje no empezó aquí."
+    },
+    {
+     "en": "It began three hundred thousand years earlier, in Africa.",
+     "es": "Empezó trescientos mil años antes, en África."
+    },
+    {
+     "en": "And you are part of it.",
+     "es": "Y tú formas parte de él."
+    }
+   ],
+   "image": "irhoud",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.5,
+    0.8
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Out of Africa",
+    "es": "De África al mundo"
+   },
+   "subtitle": {
+    "en": "What lies on the other side?",
+    "es": "¿Qué hay al otro lado?"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Morocco, 1961.",
+     "es": "Marruecos, 1961."
+    },
+    {
+     "en": "At a place called Jebel Irhoud, human bones come out of the ground.",
+     "es": "En un lugar llamado Jebel Irhoud salen huesos humanos de la tierra."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     -4,
+     30,
+     3.6
+    ],
+    "to": [
+     -8.5,
+     31.6,
+     5.6
+    ],
+    "marks": [
+     {
+      "at": [
+       -8.8725,
+       31.855
+      ],
+      "label": {
+       "en": "Jebel Irhoud",
+       "es": "Jebel Irhoud"
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "The first of us",
+    "es": "Los primeros"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "At first, they are taken for Neanderthals.",
+     "es": "Al principio los toman por neandertales."
+    },
+    {
+     "en": "They are not.",
+     "es": "No lo son."
+    },
+    {
+     "en": "They are about 315,000 years old, and they are us.",
+     "es": "Tienen unos 315 000 años, y son de los nuestros."
+    }
+   ],
+   "image": "irhoud",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.85
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Homo sapiens: the oldest found so far.",
+     "es": "Homo sapiens: los más antiguos hallados hasta ahora."
+    },
+    {
+     "en": "For most of our story, there is only one place we can truly call home.",
+     "es": "Durante la mayor parte de nuestra historia, solo hay un sitio que podamos llamar casa."
+    },
+    {
+     "en": "Africa.",
+     "es": "África."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     10,
+     12,
+     2.2
+    ],
+    "to": [
+     20,
+     2,
+     2.6
+    ],
+    "marks": [
+     {
+      "at": [
+       -8.8725,
+       31.855
+      ],
+      "label": {
+       "en": "Jebel Irhoud",
+       "es": "Jebel Irhoud"
+      }
+     },
+     {
+      "at": [
+       35.9671,
+       4.8004
+      ],
+      "label": {
+       "en": "Omo",
+       "es": "Omo"
+      }
+     }
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "At the other end of the continent, in South Africa, people sheltered in this cave.",
+     "es": "En la otra punta del continente, en Sudáfrica, había gente que se refugiaba en esta cueva."
+    },
+    {
+     "en": "They ate shellfish here, and made tools.",
+     "es": "Aquí comían marisco y fabricaban herramientas."
+    },
+    {
+     "en": "And they did something else.",
+     "es": "Y hacían algo más."
+    }
+   ],
+   "image": "blombos",
+   "from": [
+    0.5,
+    0.8,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They pierced tiny shells, threaded them together, and wore them.",
+     "es": "Agujereaban conchas diminutas, las ensartaban y se las ponían."
+    },
+    {
+     "en": "You do not need beads to survive.",
+     "es": "Nadie necesita un collar para sobrevivir."
+    },
+    {
+     "en": "You need them to say: this is who I am.",
+     "es": "Lo necesitas para decir: esta soy yo."
+    }
+   ],
+   "image": "cuentas",
+   "from": [
+    0.7,
+    0.25,
+    0.55
+   ],
+   "to": [
+    0.7,
+    0.72,
+    0.55
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "By then, some had already tried to leave.",
+     "es": "Para entonces, algunos ya habían intentado salir."
+    },
+    {
+     "en": "In Misliya Cave, in Israel, a human jawbone is some 185,000 years old.",
+     "es": "En la cueva de Misliya, en Israel, hay una mandíbula humana de unos 185 000 años."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     36,
+     14,
+     3.4
+    ],
+    "to": [
+     35.5,
+     30,
+     4.8
+    ],
+    "route": [
+     [
+      37,
+      8
+     ],
+     [
+      36,
+      15
+     ],
+     [
+      33.5,
+      22
+     ],
+     [
+      32.5,
+      28
+     ],
+     [
+      34.2,
+      31
+     ],
+     [
+      34.97,
+      32.74
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       34.97,
+       32.74
+      ],
+      "label": {
+       "en": "Misliya",
+       "es": "Misliya"
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "False starts",
+    "es": "Salidas en falso"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But those first journeys led nowhere.",
+     "es": "Pero aquellos primeros viajes no llevaron a ninguna parte."
+    },
+    {
+     "en": "Almost all of those pioneers died out, or turned back.",
+     "es": "Casi todos aquellos pioneros se extinguieron o dieron media vuelta."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     35.5,
+     30,
+     4.8
+    ],
+    "to": [
+     33,
+     24,
+     3.6
+    ]
+   },
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Then, between 70,000 and 50,000 years ago, a group of people reaches this shore.",
+     "es": "Entonces, hace entre 70 000 y 50 000 años, un grupo llega a esta orilla."
+    },
+    {
+     "en": "On one side, Africa. On the other, Arabia.",
+     "es": "A un lado, África. Al otro, Arabia."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     42,
+     16,
+     4.2
+    ],
+    "to": [
+     43.3,
+     12.8,
+     6.4
+    ],
+    "marks": [
+     {
+      "at": [
+       43.33,
+       12.58
+      ],
+      "label": {
+       "en": "Bab-el-Mandeb",
+       "es": "Bab-el-Mandeb"
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "The strait",
+    "es": "El estrecho"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It is an ice age, and the sea is some 70 metres lower than today.",
+     "es": "Es una edad de hielo, y el mar está unos 70 metros más bajo que hoy."
+    },
+    {
+     "en": "The strait has shrunk, but it has not closed.",
+     "es": "El estrecho se ha encogido, pero no se ha cerrado."
+    },
+    {
+     "en": "You would need a raft.",
+     "es": "Haría falta una balsa."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     43.3,
+     12.8,
+     6.4
+    ],
+    "to": [
+     43.33,
+     12.6,
+     7.6
+    ]
+   },
+   "ask": {
+    "q": {
+     "en": "Would you cross?",
+     "es": "¿Tú cruzarías?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Build a raft and go",
+       "es": "Hacer una balsa e ir"
+      },
+      "echo": {
+       "en": "So did they.",
+       "es": "Ellos también."
+      }
+     },
+     {
+      "text": {
+       "en": "Stay in Africa",
+       "es": "Quedarme en África"
+      },
+      "echo": {
+       "en": "Africa stayed full of people, too.",
+       "es": "En África también se quedó mucha gente."
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They cross.",
+     "es": "Cruzan."
+    },
+    {
+     "en": "And they follow the coast: Arabia, Persia, India.",
+     "es": "Y siguen la costa: Arabia, Persia, la India."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     46,
+     14,
+     4.8
+    ],
+    "to": [
+     74,
+     16,
+     3.3
+    ],
+    "route": [
+     [
+      42.6,
+      11.8
+     ],
+     [
+      43.9,
+      13
+     ],
+     [
+      49,
+      14.6
+     ],
+     [
+      55,
+      17.2
+     ],
+     [
+      59.5,
+      22.5
+     ],
+     [
+      62,
+      25.3
+     ],
+     [
+      67,
+      24.8
+     ],
+     [
+      72.6,
+      19
+     ],
+     [
+      75.5,
+      12
+     ],
+     [
+      78,
+      8.6
+     ],
+     [
+      80.2,
+      13
+     ]
+    ]
+   },
+   "cut": "hit",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Almost everyone who lives outside Africa today descends mainly from that one expansion.",
+     "es": "Casi todos los que viven hoy fuera de África descienden sobre todo de aquella única expansión."
+    },
+    {
+     "en": "Whatever language you speak. Whatever you look like.",
+     "es": "Hables el idioma que hables. Tengas el aspecto que tengas."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     74,
+     16,
+     2.8
+    ],
+    "to": [
+     60,
+     20,
+     1.7
+    ]
+   },
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "But the world they walked into was not empty.",
+     "es": "Pero el mundo en el que entraron no estaba vacío."
+    },
+    {
+     "en": "Europe and western Asia belonged to the Neanderthals.",
+     "es": "Europa y el oeste de Asia eran de los neandertales."
+    }
+   ],
+   "image": "neandertal",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.42,
+    0.27,
+    0.5
+   ],
+   "chapter": {
+    "en": "The others",
+    "es": "Los otros"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They made tools. They used pigments.",
+     "es": "Hacían herramientas. Usaban pigmentos."
+    },
+    {
+     "en": "They may even have worn necklaces of shells, just as we did.",
+     "es": "Puede que incluso llevaran collares de conchas, igual que nosotros."
+    }
+   ],
+   "image": "madre",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.76,
+    0.38,
+    0.62
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And in 2008, in a Siberian cave, a scrap of finger bone no bigger than this",
+     "es": "Y en 2008, en una cueva de Siberia, un trocito de hueso de un dedo, no mayor que este,"
+    },
+    {
+     "en": "gave away a people that nobody knew had existed: the Denisovans.",
+     "es": "delató a un pueblo que nadie sabía que había existido: los denisovanos."
+    }
+   ],
+   "image": "falange",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.54,
+    0.48,
+    0.4
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "We met them.",
+     "es": "Nos encontramos con ellos."
+    },
+    {
+     "en": "And we had children with them.",
+     "es": "Y tuvimos hijos con ellos."
+    },
+    {
+     "en": "If your ancestors come from outside Africa, around 2% of your DNA may be Neanderthal.",
+     "es": "Si tus antepasados son de fuera de África, alrededor del 2 % de tu ADN puede ser neandertal."
+    }
+   ],
+   "image": "oase",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Some 40,000 years ago, the Neanderthals disappeared.",
+     "es": "Hace unos 40 000 años, los neandertales desaparecieron."
+    },
+    {
+     "en": "But not entirely. A little of them is still here.",
+     "es": "Pero no del todo. Algo de ellos sigue aquí."
+    },
+    {
+     "en": "In us.",
+     "es": "En nosotros."
+    }
+   ],
+   "image": "neandertal",
+   "from": [
+    0.45,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.42,
+    0.25,
+    0.3
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "The newcomers stayed. And in the dark of a French cave, they drew this.",
+     "es": "Los recién llegados se quedaron. Y en la oscuridad de una cueva francesa dibujaron esto."
+    },
+    {
+     "en": "A pride of lions, hunting.",
+     "es": "Una manada de leones, de caza."
+    }
+   ],
+   "image": "leones",
+   "from": [
+    0.8,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.25,
+    0.45,
+    0.75
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Others had kept going east, until the land ran out.",
+     "es": "Otros habían seguido hacia el este, hasta que se acabó la tierra."
+    },
+    {
+     "en": "Between Asia and Australia, there were up to 90 kilometres of open sea.",
+     "es": "Entre Asia y Australia había hasta 90 kilómetros de mar abierto."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     98,
+     8,
+     3.4
+    ],
+    "to": [
+     122,
+     -6,
+     3.4
+    ],
+    "route": [
+     [
+      80.2,
+      13
+     ],
+     [
+      88,
+      21
+     ],
+     [
+      94,
+      17
+     ],
+     [
+      98.5,
+      9
+     ],
+     [
+      103,
+      1.5
+     ],
+     [
+      108,
+      -6.8
+     ],
+     [
+      115,
+      -8.5
+     ],
+     [
+      120,
+      -8.8
+     ]
+    ]
+   },
+   "chapter": {
+    "en": "Across the water",
+    "es": "Al otro lado del agua"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They crossed that, too.",
+     "es": "También lo cruzaron."
+    },
+    {
+     "en": "Around 50,000 years ago, perhaps much earlier, people were living in Australia.",
+     "es": "Hace unos 50 000 años, quizá mucho antes, ya vivía gente en Australia."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     122,
+     -6,
+     3.4
+    ],
+    "to": [
+     132,
+     -14,
+     3.5
+    ],
+    "route": [
+     [
+      120,
+      -8.8
+     ],
+     [
+      125,
+      -9.2
+     ],
+     [
+      129,
+      -11
+     ],
+     [
+      132.9,
+      -12.5
+     ]
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "This was a lake once, full of fish and water birds.",
+     "es": "Esto fue un lago, lleno de peces y de aves acuáticas."
+    },
+    {
+     "en": "Beside it, somebody cremated a woman, and covered her bones in red ochre.",
+     "es": "A su orilla, alguien incineró a una mujer y cubrió sus huesos de ocre rojo."
+    },
+    {
+     "en": "It is one of the oldest cremations in the world.",
+     "es": "Es una de las incineraciones más antiguas del mundo."
+    },
+    {
+     "en": "Somebody wanted to say goodbye.",
+     "es": "Alguien quiso despedirse."
+    }
+   ],
+   "image": "mungo",
+   "from": [
+    0.4,
+    0.4,
+    1
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.6
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "In the far north, the ice had laid down a bridge.",
+     "es": "En el extremo norte, el hielo había tendido un puente."
+    },
+    {
+     "en": "So much water was frozen that Siberia and Alaska were joined by dry land: Beringia.",
+     "es": "Había tanta agua helada que Siberia y Alaska estaban unidas por tierra firme: Beringia."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     150,
+     60,
+     2.4
+    ],
+    "to": [
+     190,
+     64,
+     3.3
+    ],
+    "route": [
+     [
+      112,
+      54
+     ],
+     [
+      130,
+      61
+     ],
+     [
+      150,
+      64
+     ],
+     [
+      170,
+      66
+     ],
+     [
+      190,
+      65.5
+     ],
+     [
+      204,
+      65
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       190,
+       65.5
+      ],
+      "label": {
+       "en": "Beringia",
+       "es": "Beringia"
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "The bridge",
+    "es": "El puente"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And one day, in what is now New Mexico, a child and a teenager walked across the mud.",
+     "es": "Y un día, en lo que hoy es Nuevo México, un niño y un adolescente cruzaron el barro."
+    },
+    {
+     "en": "These are their footprints.",
+     "es": "Estas son sus huellas."
+    },
+    {
+     "en": "They may be up to 23,000 years old, although not all experts accept that date.",
+     "es": "Podrían tener hasta 23 000 años, aunque no todos los expertos aceptan esa fecha."
+    }
+   ],
+   "image": "huellas",
+   "from": [
+    0.25,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "From Alaska, people spread south, to the very end of the continent.",
+     "es": "Desde Alaska, la gente fue bajando hasta el final del continente."
+    },
+    {
+     "en": "By 14,500 years ago, they were camping here, in Monte Verde, Chile.",
+     "es": "Hace 14 500 años ya acampaban aquí, en Monte Verde, Chile."
+    }
+   ],
+   "map": {
+    "year": -60000,
+    "from": [
+     225,
+     50,
+     2.3
+    ],
+    "to": [
+     285,
+     -20,
+     2.3
+    ],
+    "route": [
+     [
+      204,
+      65
+     ],
+     [
+      222,
+      58
+     ],
+     [
+      234,
+      49
+     ],
+     [
+      241,
+      35
+     ],
+     [
+      254,
+      21
+     ],
+     [
+      270,
+      14.5
+     ],
+     [
+      280,
+      8
+     ],
+     [
+      280,
+      -3
+     ],
+     [
+      283,
+      -12
+     ],
+     [
+      288.5,
+      -28
+     ],
+     [
+      286.8,
+      -41.5
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       286.8,
+       -41.5
+      ],
+      "label": {
+       "en": "Monte Verde",
+       "es": "Monte Verde"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This quiet field forced historians to rewrite the story of the Americas.",
+     "es": "Este prado tranquilo obligó a reescribir la historia de América."
+    }
+   ],
+   "image": "monteverde",
+   "from": [
+    0.2,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Then the ice melted, and the sea swallowed the bridge.",
+     "es": "Después el hielo se fundió, y el mar se tragó el puente."
+    }
+   ],
+   "map": {
+    "year": -9000,
+    "from": [
+     190,
+     64,
+     3.3
+    ],
+    "to": [
+     190,
+     65,
+     3.9
+    ]
+   },
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Only one great space was left: the Pacific.",
+     "es": "Solo quedaba un gran vacío: el Pacífico."
+    },
+    {
+     "en": "The largest ocean on Earth.",
+     "es": "El océano más grande de la Tierra."
+    }
+   ],
+   "map": {
+    "year": 700,
+    "from": [
+     140,
+     2,
+     2.6
+    ],
+    "to": [
+     195,
+     -10,
+     1.9
+    ]
+   },
+   "chapter": {
+    "en": "The last horizon",
+    "es": "El último horizonte"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Polynesians set out in canoes with two hulls, side by side,",
+     "es": "Los polinesios salieron en canoas de dos cascos, uno junto al otro,"
+    },
+    {
+     "en": "with room between them for food, tools and nets.",
+     "es": "con sitio en medio para la comida, las herramientas y las redes."
+    }
+   ],
+   "image": "vaka",
+   "from": [
+    0.35,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Their navigators knew by heart where each star rises, and where it sets.",
+     "es": "Sus navegantes sabían de memoria por dónde sale cada estrella y por dónde se pone."
+    },
+    {
+     "en": "And when clouds hid the sky, they steered by the swell of the sea.",
+     "es": "Y si las nubes tapaban el cielo, se guiaban por el oleaje."
+    }
+   ],
+   "image": "compas",
+   "from": [
+    0.3,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.95
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "By the year 900, they had reached Hawaii.",
+     "es": "Hacia el año 900 habían llegado a Hawái."
+    },
+    {
+     "en": "By 1000, Easter Island.",
+     "es": "Hacia el 1000, a la isla de Pascua."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     205,
+     -12,
+     2.6
+    ],
+    "to": [
+     224,
+     -6,
+     2.1
+    ],
+    "route": [
+     [
+      188,
+      -14
+     ],
+     [
+      200,
+      -20.5
+     ],
+     [
+      210.5,
+      -17.5
+     ],
+     [
+      206,
+      2
+     ],
+     [
+      204.5,
+      19.5
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       210.5,
+       -17.5
+      ],
+      "label": {
+       "en": "Tahiti",
+       "es": "Tahití"
+      }
+     },
+     {
+      "at": [
+       204.5,
+       19.5
+      ],
+      "label": {
+       "en": "Hawaii",
+       "es": "Hawái"
+      }
+     },
+     {
+      "at": [
+       250.6,
+       -27.1
+      ],
+      "label": {
+       "en": "Easter Island",
+       "es": "Isla de Pascua"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Centuries later, a Polynesian navigator named Tupaia sailed with Captain Cook, and drew this chart.",
+     "es": "Siglos después, un navegante polinesio llamado Tupaia viajó con el capitán Cook y dibujó este mapa."
+    },
+    {
+     "en": "He knew of 130 islands.",
+     "es": "Conocía 130 islas."
+    }
+   ],
+   "image": "tupaia",
+   "from": [
+    0.35,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.45
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "And in our own time, sailors have made these voyages again, without a single instrument.",
+     "es": "Y en nuestra época hay quien ha repetido estos viajes sin un solo instrumento."
+    }
+   ],
+   "image": "hokulea",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Which brings us back to that canoe.",
+     "es": "Y así volvemos a aquella canoa."
+    },
+    {
+     "en": "Around the year 1200. An empty horizon.",
+     "es": "Hacia el año 1200. Un horizonte vacío."
+    }
+   ],
+   "image": "canoa",
+   "from": [
+    0.75,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.7,
+    0.55,
+    0.42
+   ],
+   "chapter": {
+    "en": "The other side",
+    "es": "El otro lado"
+   },
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "And then, land.",
+     "es": "Y entonces, tierra."
+    },
+    {
+     "en": "A journey that began on foot, in Africa, had reached almost every corner of the world.",
+     "es": "Un viaje que empezó a pie, en África, había llegado a casi todos los rincones del mundo."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     195,
+     -24,
+     3.2
+    ],
+    "to": [
+     173,
+     -40,
+     4.6
+    ],
+    "route": [
+     [
+      200.2,
+      -21.2
+     ],
+     [
+      190,
+      -27
+     ],
+     [
+      181,
+      -33
+     ],
+     [
+      176,
+      -37.5
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       176,
+       -37.5
+      ],
+      "label": {
+       "en": "New Zealand",
+       "es": "Nueva Zelanda"
+      }
+     }
+    ]
+   },
+   "cut": "hit",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Three hundred thousand years. Thousands of generations.",
+     "es": "Trescientos mil años. Miles de generaciones."
+    },
+    {
+     "en": "And, every time, somebody standing on a shore, asking the same question:",
+     "es": "Y, cada vez, alguien de pie en una orilla, haciéndose la misma pregunta:"
+    },
+    {
+     "en": "“What lies on the other side?”",
+     "es": "«¿Qué hay al otro lado?»"
+    }
+   ],
+   "image": "irhoud",
+   "from": [
+    0.4,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "quote": 1,
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "We are still asking.",
+     "es": "Todavía nos la hacemos."
+    }
+   ],
+   "image": "luna",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.52,
+    0.2,
+    0.42
+   ],
+   "after": 3.8
+  }
+ ]
+}

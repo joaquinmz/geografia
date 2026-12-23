@@ -13,7 +13,7 @@ Necesita: pip install "sherpa-onnx==1.13.8" numpy scipy num2words pillow, y ffmp
 """
 import difflib, hashlib, io, json, re, subprocess, sys, tempfile, time, unicodedata, urllib.request
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import urlencode
 
 import numpy as np
 import sherpa_onnx
@@ -39,7 +39,7 @@ def spoken(text):
     text = re.sub(r'[“”"]', '', text).replace('’', "'")
     text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text)
     text = re.sub(r'\b(\d+)(?=(?: to \d+)? (?:BC|AD)\b)', lambda m: year(int(m[1])), text)
-    text = re.sub(r'\b(1\d{3}|20\d\d)(?![\d.])(?! \w+s\b)', lambda m: year(int(m[1])), text)
+    text = re.sub(r'\b(1\d{3}|20\d\d)(?!\.?\d)(?! \w+s\b)', lambda m: year(int(m[1])), text)
     text = re.sub(r'(\d+)(st|nd|rd|th)\b', lambda m: num2words(int(m[1]), to='ordinal'), text)
     text = re.sub(r'\d+', lambda m: num2words(int(m[0])), text)
     return re.sub(r'\b(B)(C)\b\.?|\b(A)(D)\b\.?', lambda m: '.'.join(filter(None, m.groups())) + '.', text)
@@ -179,10 +179,10 @@ def score(total, shots):
 def picture(film_id, key, file, width):
     dest = ROOT / f'public/history/films/img/{film_id}-{key}.webp'
     if not dest.exists():
-        name = file.replace(' ', '_'); h = hashlib.md5(name.encode()).hexdigest()
-        url = f'https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/{quote(name)}'
-        time.sleep(5)
-        req = urllib.request.Request(url, headers={'User-Agent': 'geografia-historia-script/1.0 (proyecto personal sin ánimo de lucro)'.encode('ascii', 'ignore').decode()})
+        # Commons limita las descargas seguidas: miniaturas de tamaño normal, de una en una y con pausa.
+        url = 'https://commons.wikimedia.org/w/thumb.php?' + urlencode({'f': file.replace(' ', '_'), 'w': 1280 if width <= 1280 else 1920 if width <= 1920 else 3840})
+        time.sleep(6)
+        req = urllib.request.Request(url, headers={'User-Agent': 'geografia-historia-script/1.0'})
         im = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=60).read()))
         im = ImageOps.exif_transpose(im).convert('RGB')
         im.thumbnail((width, 10 * width))
