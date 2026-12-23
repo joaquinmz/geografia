@@ -5,9 +5,11 @@
 //   node scripts/history/lessons.mjs build     → public/history/lessons/<id>.json + index.json
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { getJson } from './lib/http.mjs';
-import { getMediaInfos, getPhotoInfos } from './lib/commons.mjs';
+import { getMediaInfos, getPhotoInfos, isAllowedLicense } from './lib/commons.mjs';
 import { checkLessonText } from './lib/lessons.mjs';
 
 const DIR = 'data/history/lessons';
@@ -197,68 +199,69 @@ async function fetchMediaExtra() {
 }
 
 // ---------- Vídeos: candidatos para revisar ----------
-// Parte de los artículos de la clase, no del título poético de la escena: artículo → elemento de Wikidata →
-// su categoría en Commons → vídeos de esa categoría, más los que llevan el nombre exacto del tema.
+// Parte de los artículos de la clase, no del título poético de la escena: pide a Commons los vídeos archivados
+// en la categoría que se llama como el artículo («Suez Crisis», «Videos of Suez Crisis»…). Una sola búsqueda
+// lleva unas 60 categorías, porque Commons limita mucho el número de peticiones.
 // Se guardan en video/<id>.json como CANDIDATOS. Ninguno se publica hasta estar en data/history/videos-ok.json.
 const JUNK_VIDEO = /(minecraft|roblox|gameplay|video ?game|let'?s play|tutorial|lecture|conference|interview|wikimania|wikipedia|editathon|trailer|karaoke|unboxing|webinar|podcast|slideshow|presentation|screencast|lyrics|pronunciation|spoken|sign language)/i;
 const ADULT = /(sexual|intercourse|\bsex\b|porn|erotic|\bnud(e|ity|ism)|naked|genital|masturbat|ejaculat|fetish|striptease|penis|vagina|vulva)/i;
+const COMMONS = 'https://commons.wikimedia.org/w/api.php?action=query&format=json';
 const stripTags = (x) => (x ?? '').replace(/<[^>]*>/g, ' ').replace(/&[a-z#0-9]+;/g, ' ').replace(/\s+/g, ' ').trim();
 const chunk = (list, n) => Array.from({ length: Math.ceil(list.length / n) }, (_, i) => list.slice(i * n, i * n + n));
 
-/** Títulos de Wikipedia en inglés → categoría principal del tema en Commons (propiedad P373 de Wikidata). */
-async function commonsCategories(titles) {
-  const out = {};
-  for (const batch of chunk(titles, 50)) {
-    const d = await getJson(`https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageprops&ppprop=wikibase_item&titles=${encodeURIComponent(batch.join('|'))}`);
-    const qids = Object.values(d.query?.pages ?? {}).map((p) => [p.title, p.pageprops?.wikibase_item]).filter(([, q]) => q);
-    if (!qids.length) continue;
-    const e = await getJson(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${[...new Set(qids.map(([, q]) => q))].join('|')}`);
-    for (const [t, q] of qids) {
-      const cat = e.entities?.[q]?.claims?.P373?.[0]?.mainsnak?.datavalue?.value;
-      if (cat) out[t] = cat;
+/** Respuestas ya pedidas, en la carpeta temporal: si el proceso se corta, al relanzarlo no se repiten. */
+const CACHE = join(tmpdir(), 'geografia-video-cache');
+async function cached(url) {
+  mkdirSync(CACHE, { recursive: true });
+  const path = join(CACHE, `${createHash('sha1').update(url).digest('hex')}.json`);
+  if (existsSync(path)) return readJson(path);
+  for (let tries = 0; ; tries++) {
+    const d = await getJson(url, { minGapMs: 1000, retries: 20 });
+    if (!d.error) {
+      writeFileSync(path, JSON.stringify(d));
+      return d;
     }
-  }
-  return out;
-}
-
-async function searchVideos(query, limit = 12) {
-  try {
-    const d = await getJson(`https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=${limit}&srsearch=${encodeURIComponent(`filetype:video ${query}`)}`);
-    return (d.query?.search ?? []).map((x) => x.title.replace(/^File:/, '')).filter((f) => /\.(webm|ogv)$/i.test(f));
-  } catch (e) {
-    console.log('  búsqueda fallida', query, e.message);
-    return [];
+    // El buscador de Commons a veces responde «saturado».
+    if (tries >= 10) throw new Error(d.error.code);
+    await new Promise((r) => setTimeout(r, 6000));
   }
 }
 
-/** Descripción, fecha y categorías de cada vídeo: lo que hace falta para decidir si trata del tema. */
+/** Vídeos de cualquiera de esas categorías. */
+async function videosInCategories(cats) {
+  const files = [];
+  let offset = 0;
+  while (offset !== undefined) {
+    const d = await cached(`${COMMONS}&list=search&srnamespace=6&srlimit=100&sroffset=${offset}&srsearch=${encodeURIComponent(`filetype:video incategory:"${cats.join('|')}"`)}`);
+    files.push(...d.query.search.map((x) => x.title.replace(/^File:/, '')));
+    offset = d.continue?.sroffset;
+  }
+  return files;
+}
+
+/** Datos de cada vídeo, incluidas descripción, fecha y categorías: lo que hace falta para decidir si trata del tema. */
 async function videoDetails(files) {
-  const out = {};
-  for (const batch of chunk(files, 25)) {
-    const d = await getJson(
-      `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&iiextmetadatalanguage=en` +
-        `&iiextmetadatafilter=ImageDescription|DateTimeOriginal|Categories&titles=${encodeURIComponent(batch.map((f) => `File:${f}`).join('|'))}`,
+  const out = [];
+  for (const batch of chunk(files, 40)) {
+    const d = await cached(
+      `${COMMONS}&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1280&iiextmetadatalanguage=en` +
+        `&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist|ImageDescription|DateTimeOriginal|Categories&titles=${encodeURIComponent(batch.map((f) => `File:${f}`).join('|'))}`,
     );
     for (const p of Object.values(d.query?.pages ?? {})) {
-      const md = p.imageinfo?.[0]?.extmetadata ?? {};
-      out[p.title.replace(/^File:/, '')] = {
-        desc: stripTags(md.ImageDescription?.value).slice(0, 300),
-        date: stripTags(md.DateTimeOriginal?.value).slice(0, 30),
-        cats: (md.Categories?.value ?? '').split('|').filter((c) => !/CC-|license|Media|Files|PD|Pages|Uploaded|YouTube|Videos by/i.test(c)).slice(0, 8),
-      };
+      const info = p.imageinfo?.[0];
+      if (!info) continue;
+      const md = info.extmetadata ?? {};
+      const license = stripTags(md.LicenseShortName?.value);
+      out.push({
+        file: p.title.replace(/^File:/, ''), type: 'video', w: info.width ?? null, h: info.height ?? null, duration: info.duration ?? null,
+        author: stripTags(md.Artist?.value) || 'Autor desconocido', license, licenseUrl: md.LicenseUrl?.value ?? null,
+        pageUrl: info.descriptionurl, thumb: info.thumburl?.split('?')[0] ?? null,
+        // La versión ligera (480p) se pide solo para los aprobados: paso «video-src».
+        src: null,
+        desc: stripTags(md.ImageDescription?.value).slice(0, 300), date: stripTags(md.DateTimeOriginal?.value).slice(0, 30),
+        cats: (md.Categories?.value ?? '').split('|'), allowed: isAllowedLicense(license), caption: {}, source: 'commons',
+      });
     }
-  }
-  return out;
-}
-
-/** Noticiarios y películas de dominio público de Internet Archive cuyo título lleva el nombre exacto del tema. */
-async function archiveByTitle(titles, era) {
-  if ((era?.[1] ?? 0) < 1895) return [];
-  const out = [];
-  for (const t of titles.slice(0, 6)) {
-    const found = await archiveItems({ era: { year: era }, scenes: [{ title: { en: t } }] });
-    const name = norm(t);
-    out.push(...found.filter((x) => norm(x.caption?.en ?? '').includes(name)));
   }
   return out;
 }
@@ -267,44 +270,80 @@ async function fetchVideos() {
   const only = process.argv[3];
   mkdirSync(join(DIR, 'video'), { recursive: true });
   const stopAt = Date.now() + Number(process.env.MEDIA_MAX_SECONDS ?? 1500) * 1000;
-  for (const id of ids('')) {
-    if (id === 'curriculum' || (only && id !== only)) continue;
-    const path = join(DIR, 'video', `${id}.json`);
-    // v: 2 = buscado con este método (los archivos sin esa marca son del buscador antiguo).
-    if (!only && existsSync(path) && readJson(path).v === 2) continue;
-    const rawPath = join(DIR, 'raw', `${id}.json`);
-    if (!existsSync(rawPath)) continue;
+  const videoPath = (id) => join(DIR, 'video', `${id}.json`);
+  // VIDEO_ONLY: expresión regular para repartir las clases entre dos ordenadores (por ejemplo «^a-»).
+  const wanted = new RegExp(process.env.VIDEO_ONLY ?? '.');
+  // v: 3 = buscado por categorías (los archivos sin esa marca son de los buscadores antiguos).
+  const todo = ids('').filter((id) => wanted.test(id) && (only ? id === only : !existsSync(videoPath(id)) || readJson(videoPath(id)).v !== 3) && existsSync(join(DIR, 'raw', `${id}.json`)));
+  for (const group of chunk(todo, 100)) {
     if (Date.now() > stopAt) { writeFileSync(MORE, 'more\n'); console.log('Tiempo agotado: el resto en la siguiente ejecución.'); break; }
-    const lesson = readJson(join(DIR, `${id}.json`));
-    const old = existsSync(path) ? readJson(path).items ?? [] : [];
-    try {
-      const titles = [...new Set(Object.values(readJson(rawPath).articles).filter((a) => a.lang === 'en').map((a) => a.title))].slice(0, 25);
-      const cats = titles.length ? await commonsCategories(titles) : {};
-      const via = new Map(); // archivo → tema por el que se encontró
-      for (const t of titles) {
-        const name = t.replace(/\s*\(.*\)$/, '');
-        const hits = [...(cats[t] ? await searchVideos(`deepcat:"${cats[t]}"`) : []), ...(await searchVideos(`intitle:"${name}"`, 6))];
-        for (const f of hits) if (!via.has(f) && !JUNK_VIDEO.test(f) && !ADULT.test(f)) via.set(f, t);
-      }
-      // Reparto justo entre temas (el primero no se lleva todos los huecos): como mucho 5 por tema y 20 por clase.
-      const per = {};
-      const files = [...via.keys()].filter((f) => (per[via.get(f)] = (per[via.get(f)] ?? 0) + 1) <= 5).slice(0, 20);
-      const det = files.length ? await videoDetails(files) : {};
-      const good = files.filter((f) => !ADULT.test(`${det[f]?.desc} ${det[f]?.cats}`));
-      const infos = good.length ? await getMediaInfos(good) : {};
-      const items = Object.values(infos)
-        .filter((x) => x.allowed && x.type === 'video' && x.src && !(x.duration && x.duration < 5))
-        .map((x) => ({ ...x, src: x.duration > 90 ? `${x.src}#t=${Math.round(x.duration * 0.1)}` : x.src, ...det[x.file], caption: {}, via: via.get(x.file), source: 'commons' }));
-      items.push(...(await archiveByTitle(titles.map((t) => t.replace(/\s*\(.*\)$/, '')), lesson.era.year)).map((x) => ({ ...x, via: 'título' })));
-      // Lo ya aprobado no se pierde aunque la búsqueda nueva no lo devuelva.
+    const topics = new Map(); // categoría → [{ id, topic }]
+    for (const id of group) {
+      const titles = new Set(Object.values(readJson(join(DIR, 'raw', `${id}.json`)).articles).filter((a) => a.lang === 'en').map((a) => a.title));
+      for (const t of titles)
+        for (const c of [t, `Videos of ${t}`, `Videos of the ${t}`, `Videos about ${t}`]) topics.set(c, [...(topics.get(c) ?? []), { id, topic: t }]);
+    }
+    // Lotes de menos de 1800 caracteres (el máximo de una búsqueda es 2048).
+    const lots = [[]];
+    for (const c of topics.keys()) {
+      if (/["|]/.test(c)) continue;
+      if ([...lots.at(-1), c].join('|').length > 1800) lots.push([]);
+      lots.at(-1).push(c);
+    }
+    const files = new Set();
+    for (const [i, lot] of lots.entries()) {
+      if (i % 10 === 0) console.log(`  búsqueda ${i + 1} de ${lots.length}`);
+      for (const f of await videosInCategories(lot)) if (!JUNK_VIDEO.test(f) && !ADULT.test(f)) files.add(f);
+    }
+    const found = Object.fromEntries(group.map((id) => [id, []]));
+    for (const x of await videoDetails([...files])) {
+      if (!x.allowed || (x.duration && x.duration < 5) || ADULT.test(`${x.desc} ${x.cats}`)) continue;
+      const cats = x.cats;
+      x.cats = cats.filter((c) => !/CC-|license|Media|Files|PD|Pages|Uploaded|YouTube|Videos by/i.test(c)).slice(0, 8);
+      const seen = new Set();
+      for (const c of cats) for (const { id, topic } of topics.get(c) ?? []) if (!seen.has(id)) { seen.add(id); found[id].push({ ...x, via: topic }); }
+    }
+    for (const id of group) {
       const approved = VIDEOS_OK()[id] ?? {};
-      for (const x of old) if (approved[x.file] && !items.some((y) => y.file === x.file)) items.push(x);
-      writeFileSync(path, JSON.stringify({ id, v: 2, fetched: new Date().toISOString(), items }, null, 1));
-      console.log(`${id}: ${items.length} candidatos`);
-    } catch (e) {
-      console.log(`${id}: error, se reintenta en la próxima ejecución (${e.message})`);
+      const old = existsSync(videoPath(id)) ? readJson(videoPath(id)).items ?? [] : [];
+      const kept = old.filter((x) => approved[x.file]);
+      const items = [...kept, ...found[id].filter((x) => !kept.some((y) => y.file === x.file))];
+      writeFileSync(videoPath(id), JSON.stringify({ id, v: 3, fetched: new Date().toISOString(), items }, null, 1));
+    }
+    console.log(`${group[0]} … ${group.at(-1)}: ${lots.length} búsquedas, ${files.size} vídeos, ${group.filter((id) => found[id].length).length} de ${group.length} clases con candidatos`);
+  }
+}
+
+/** Dirección de la versión ligera (WebM de ~480p) de los vídeos ya aprobados que aún no la tienen. */
+async function fetchVideoSrc() {
+  const ok = VIDEOS_OK();
+  const data = new Map(); // clase → su archivo de vídeos
+  const need = new Set();
+  for (const id of Object.keys(ok)) {
+    const path = join(DIR, 'video', `${id}.json`);
+    if (!existsSync(path)) continue;
+    data.set(id, readJson(path));
+    for (const x of data.get(id).items) if (ok[id][x.file] && !x.src) need.add(x.file);
+  }
+  const src = {};
+  for (const batch of chunk([...need], 20)) {
+    const d = await cached(`${COMMONS}&prop=videoinfo&viprop=derivatives&titles=${encodeURIComponent(batch.map((f) => `File:${f}`).join('|'))}`);
+    for (const p of Object.values(d.query?.pages ?? {})) {
+      const webm = (p.videoinfo?.[0]?.derivatives ?? []).filter((x) => /webm/.test(x.type ?? ''));
+      const best = webm.sort((a, b) => Math.abs((a.height ?? 0) - 480) - Math.abs((b.height ?? 0) - 480))[0];
+      if (best?.src) src[p.title.replace(/^File:/, '')] = best.src;
     }
   }
+  for (const [id, v] of data) {
+    for (const x of v.items) {
+      if (!ok[id][x.file] || x.src) continue;
+      // Películas largas: empezar pasado el rótulo inicial.
+      if (src[x.file]) x.src = x.duration > 90 ? `${src[x.file]}#t=${Math.round(x.duration * 0.1)}` : src[x.file];
+      else console.log(`  ! ${id}: sin versión reproducible: ${x.file}`);
+    }
+    writeFileSync(join(DIR, 'video', `${id}.json`), JSON.stringify(v, null, 1));
+  }
+  console.log(`${Object.keys(src).length} de ${need.size} vídeos aprobados con dirección`);
 }
 
 /**
@@ -433,11 +472,11 @@ function assignMedia(lesson, media, raw, videos) {
   const pool = new Map();
   for (const x of [...(videos?.items ?? []), ...(media?.items ?? [])]) {
     // El del artículo trae pie de foto; el del buscador, la descripción. Se queda con lo que haya de cada uno.
-    if (x.type === 'video') pool.set(x.file, { ...pool.get(x.file), ...x });
+    if (x.type === 'video') pool.set(x.file, { ...pool.get(x.file), ...x, src: x.src ?? pool.get(x.file)?.src });
   }
   for (const [file, n] of Object.entries(VIDEOS_OK()[lesson.id] ?? {})) {
     const it = pool.get(file);
-    if (it && per[n - 1]) per[n - 1].push({ it, sc: 100 - per[n - 1].length });
+    if (it?.src && per[n - 1]) per[n - 1].push({ it, sc: 100 - per[n - 1].length });
     else console.log(`  ! ${lesson.id}: vídeo revisado que no se encuentra: ${file} (escena ${n})`);
   }
   if (!media?.items?.length) return finish(per);
@@ -587,7 +626,8 @@ if (cmd === 'fetch') await fetchAll();
 else if (cmd === 'media') await fetchMedia();
 else if (cmd === 'media-extra') await fetchMediaExtra();
 else if (cmd === 'video') await fetchVideos();
+else if (cmd === 'video-src') await fetchVideoSrc();
 else if (cmd === 'video-list') listVideos();
 else if (cmd === 'validate') validateAll();
 else if (cmd === 'build') buildAll();
-else if (cmd) { console.error('Uso: lessons.mjs fetch|media|video|video-list|validate|build'); process.exit(1); }
+else if (cmd) { console.error('Uso: lessons.mjs fetch|media|video|video-src|video-list|validate|build'); process.exit(1); }

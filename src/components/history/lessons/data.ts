@@ -1,5 +1,4 @@
 import type { Lesson } from './types';
-import { withReviewedVideos } from './videos';
 
 const DONE_KEY = 'historia-clases-hechas';
 
@@ -19,10 +18,18 @@ export async function loadReady(): Promise<string[]> {
   }
 }
 
+/** Solo vídeos comprobados (`checked: true`, desde data/history/videos-ok.json): el buscador llegó a colar vídeos ajenos. */
+const checkedOnly = (lesson: Lesson): Lesson => ({
+  ...lesson,
+  scenes: lesson.scenes.map((s) =>
+    s.media ? { ...s, media: s.media.filter((m) => m.type !== 'video' || m.checked === true) } : s,
+  ),
+});
+
 export async function loadLesson(id: string): Promise<Lesson | null> {
   try {
     const res = await fetch(`/history/lessons/${id}.json`);
-    return res.ok ? withReviewedVideos(await res.json()) : null;
+    return res.ok ? checkedOnly(await res.json()) : null;
   } catch {
     return null;
   }
