@@ -1,0 +1,666 @@
+{
+ "id": "52-independencias-latam",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Spanish Empire": "#c9a13a",
+  "Republic of Haiti": "#c9493a"
+ },
+ "images": {
+  "bol": {
+   "file": "Simón_Bolívar,_1825.jpg",
+   "author": "José Gil de Castro",
+   "license": "Public domain",
+   "caption": {
+    "en": "Simón Bolívar in 1825",
+    "es": "Simón Bolívar en 1825"
+   }
+  },
+  "casa": {
+   "file": "Fachada_de_la_casa_natal_de_Simón_Bolívar.jpg",
+   "author": "Fhaidel Dominguez",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The house where he was born, Caracas",
+    "es": "La casa donde nació, Caracas"
+   }
+  },
+  "exodo": {
+   "file": "ÉxododeCaracasen1814.jpg",
+   "author": "Tito Salas",
+   "license": "Public domain",
+   "caption": {
+    "en": "Caracas empties, 1814",
+    "es": "Caracas se vacía, 1814"
+   }
+  },
+  "fuego": {
+   "file": "Révolte_des_esclaves_contre_les_armées_envoyées_par_Napoléon_Bonaparte_lors_de_l'expédition_de_Saint-Domingue_entre_1801_et_1803._Gravure_du_XIXe_siècle.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Haiti fights Napoleon’s army, 1802",
+    "es": "Haití lucha contra el ejército de Napoleón, 1802"
+   }
+  },
+  "campana": {
+   "file": "Palacio_Nacional._Campana_de_Dolores.jpg",
+   "author": "CPeralta",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The bell of Dolores, Mexico",
+    "es": "La campana de Dolores, México"
+   }
+  },
+  "hidalgo": {
+   "file": "Generalísimo_Miguel_Hidalgo_y_Costilla.png",
+   "author": "Joaquín Ramírez",
+   "license": "Public domain",
+   "caption": {
+    "en": "Miguel Hidalgo, a village priest",
+    "es": "Miguel Hidalgo, cura de pueblo"
+   }
+  },
+  "andes": {
+   "file": "El_cruce_de_los_Andes_por_el_Gral._San_Martín.JPG",
+   "author": "Julio Vila y Prades",
+   "license": "Public domain",
+   "caption": {
+    "en": "San Martín crosses the Andes, 1817",
+    "es": "San Martín cruza los Andes, 1817"
+   }
+  },
+  "sm": {
+   "file": "José_de_San_Martín_(retrato,_c.1828).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "José de San Martín",
+    "es": "José de San Martín"
+   }
+  },
+  "chaca": {
+   "file": "Battle_of_Chacabuco.jpg",
+   "author": "Pedro Subercaseaux",
+   "license": "Public domain",
+   "caption": {
+    "en": "Chacabuco, Chile, February 1817",
+    "es": "Chacabuco, Chile, febrero de 1817"
+   }
+  },
+  "paramo": {
+   "file": "Paso_de_Vencedores_por_Francisco_Antonio_Cano.jpg",
+   "author": "Francisco Antonio Cano",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bolívar’s army in the mountains, 1819",
+    "es": "El ejército de Bolívar en la montaña, 1819"
+   }
+  },
+  "boyaca": {
+   "file": "Batalla_de_Boyaca_de_Martin_Tovar_y_Tovar.jpg",
+   "author": "Martín Tovar y Tovar",
+   "license": "Public domain",
+   "caption": {
+    "en": "Boyacá, 7 August 1819",
+    "es": "Boyacá, 7 de agosto de 1819"
+   }
+  },
+  "ayacucho": {
+   "file": "Batalla_de_Ayacucho_by_Martín_Tovar_y_Tovar_(1827_-_1902).jpg",
+   "author": "Martín Tovar y Tovar",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ayacucho, Peru, December 1824",
+    "es": "Ayacucho, Perú, diciembre de 1824"
+   }
+  },
+  "muerte": {
+   "file": "Muerte_de_Simón_Bolívar.png",
+   "author": "Antonio Herrera Toro",
+   "license": "Public domain",
+   "caption": {
+    "en": "The death of Bolívar, 1830",
+    "es": "La muerte de Bolívar, 1830"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "January 1816. A man of thirty-two is asking for help. He has lost his country twice. He has no money, no ships, and no army.",
+     "es": "Enero de 1816. Un hombre de treinta y dos años pide ayuda. Ha perdido su país dos veces. No tiene dinero, ni barcos, ni ejército."
+    }
+   ],
+   "image": "bol",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.2,
+    0.5
+   ],
+   "music": "02_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "And he is not asking a king. He is asking a country that was made by its own slaves.",
+     "es": "Y no se la pide a un rey. Se la pide a un país que crearon sus propios esclavos."
+    }
+   ],
+   "image": "fuego",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.8
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Latin America breaks free",
+    "es": "Las independencias de América Latina"
+   },
+   "subtitle": {
+    "en": "The price of the guns",
+    "es": "El precio de las armas"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "Simón Bolívar was born here, in one of the richest families in Caracas. He lost his father, and then his mother. The person who brought him up was a slave. Her name was Hipólita.",
+     "es": "Simón Bolívar nació aquí, en una de las familias más ricas de Caracas. Perdió a su padre y luego a su madre. Quien lo crio fue una esclava. Se llamaba Hipólita."
+    }
+   ],
+   "image": "casa",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.85
+   ],
+   "chapter": {
+    "en": "The rich boy",
+    "es": "El niño rico"
+   },
+   "music": "01_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In 1808, Napoleon took the throne of Spain. And from Mexico to Buenos Aires, people began to ask: so who is in charge here?",
+     "es": "En 1808, Napoleón se quedó con el trono de España. Y desde México hasta Buenos Aires, la gente empezó a preguntarse: entonces, ¿aquí quién manda?"
+    }
+   ],
+   "map": {
+    "year": 1808,
+    "from": [
+     -20,
+     25,
+     1.5
+    ],
+    "to": [
+     -75,
+     5,
+     2.2
+    ],
+    "marks": [
+     {
+      "at": [
+       -99.1,
+       19.4
+      ],
+      "label": {
+       "en": "Mexico",
+       "es": "México"
+      }
+     },
+     {
+      "at": [
+       -66.9,
+       10.5
+      ],
+      "label": {
+       "en": "Caracas",
+       "es": "Caracas"
+      }
+     },
+     {
+      "at": [
+       -58.4,
+       -34.6
+      ],
+      "label": {
+       "en": "Buenos Aires",
+       "es": "Buenos Aires"
+      }
+     }
+    ],
+    "date": {
+     "en": "1808",
+     "es": "1808"
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In a Mexican village, a priest rang this bell in the middle of the night, and called his people to fight. He was shot the next summer. The bell is now in the president’s palace.",
+     "es": "En un pueblo de México, un cura tocó esta campana en plena noche y llamó a su gente a luchar. Lo fusilaron al verano siguiente. La campana está hoy en el palacio del presidente."
+    }
+   ],
+   "image": "campana",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "music": "09_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "In Caracas, the rich declared a republic. But everybody else had no rights in it. So many of the poor fought for the king. And in 1814, the city fell.",
+     "es": "En Caracas, los ricos declararon la república. Pero los demás no tenían derechos en ella. Así que muchos pobres lucharon por el rey. Y en 1814 cayó la ciudad."
+    }
+   ],
+   "image": "exodo",
+   "from": [
+    0.25,
+    0.55,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.85
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Haiti. Twelve years before, its people had beaten the army of Napoleon. France still refused to recognise them.",
+     "es": "Haití. Doce años antes, su gente había vencido al ejército de Napoleón. Francia seguía sin reconocerlos."
+    }
+   ],
+   "map": {
+    "year": 1816,
+    "from": [
+     -70,
+     15,
+     3
+    ],
+    "to": [
+     -72.7,
+     18.9,
+     5.2
+    ],
+    "marks": [
+     {
+      "at": [
+       -73.75,
+       18.2
+      ],
+      "label": {
+       "en": "Les Cayes",
+       "es": "Les Cayes"
+      }
+     },
+     {
+      "at": [
+       -66.9,
+       10.5
+      ],
+      "label": {
+       "en": "Caracas",
+       "es": "Caracas"
+      }
+     }
+    ],
+    "date": {
+     "en": "1816",
+     "es": "1816"
+    }
+   },
+   "chapter": {
+    "en": "The price",
+    "es": "El precio"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Its president, Alexandre Pétion, listened to him. He could give him guns, and ships, and money.",
+     "es": "Su presidente, Alexandre Pétion, lo escuchó. Podía darle armas, barcos y dinero."
+    }
+   ],
+   "image": "bol",
+   "from": [
+    0.5,
+    0.2,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.17,
+    0.4
+   ],
+   "ask": {
+    "q": {
+     "en": "You are Pétion. What do you ask for in return?",
+     "es": "Eres Pétion. ¿Qué le pides a cambio?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Land, or gold",
+       "es": "Tierras u oro"
+      },
+      "echo": {
+       "en": "He did not want that. He wanted one promise. Free every slave, in every place you take.",
+       "es": "No quería eso. Quería una promesa: que liberara a todos los esclavos allí donde llegara."
+      }
+     },
+     {
+      "text": {
+       "en": "A promise",
+       "es": "Una promesa"
+      },
+      "echo": {
+       "en": "Yes. Just one. Free every slave, in every place you take.",
+       "es": "Sí. Solo una: que liberara a todos los esclavos allí donde llegara."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Bolívar gave his word. And as soon as he landed, he declared that the slaves were free.",
+     "es": "Bolívar dio su palabra. Y en cuanto desembarcó, declaró libres a los esclavos."
+    }
+   ],
+   "image": "fuego",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In the south, another general was already doing it. José de San Martín freed the slaves who joined him, and then he took four thousand men over the Andes. They ate garlic and onions, against the thin air.",
+     "es": "En el sur, otro general ya lo estaba haciendo. José de San Martín liberó a los esclavos que se unían a él, y luego cruzó los Andes con cuatro mil hombres. Comían ajo y cebolla, por la falta de aire."
+    }
+   ],
+   "image": "andes",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.7
+   ],
+   "chapter": {
+    "en": "Two mountains",
+    "es": "Dos montañas"
+   },
+   "music": "06_intenso",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "One in three was lost on the way. The others came down into Chile, and won.",
+     "es": "Uno de cada tres se quedó por el camino. Los demás bajaron a Chile y vencieron."
+    }
+   ],
+   "image": "chaca",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Two years later, in the north, Bolívar did the same. Up, through the cold, where nobody was waiting for him.",
+     "es": "Dos años después, en el norte, Bolívar hizo lo mismo. Hacia arriba, con frío, por donde nadie lo esperaba."
+    }
+   ],
+   "image": "paramo",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.37,
+    0.4,
+    0.75
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "One month after that, he was in Bogotá. The viceroy had left so fast that he forgot the money.",
+     "es": "Un mes después estaba en Bogotá. El virrey se fue con tanta prisa que dejó allí el dinero."
+    }
+   ],
+   "image": "boyaca",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In July 1822, the two men finally met. They talked, behind a closed door. Nobody knows what they said. San Martín came out, gave up everything, and sailed to Europe.",
+     "es": "En julio de 1822, los dos se vieron por fin. Hablaron a puerta cerrada. Nadie sabe qué se dijeron. San Martín salió, lo dejó todo y se fue a Europa."
+    }
+   ],
+   "image": "sm",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "chapter": {
+    "en": "A closed door",
+    "es": "Una puerta cerrada"
+   },
+   "music": "02_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Bolívar went on alone. In December 1824, high in the mountains of Peru, his army beat the last great army of Spain.",
+     "es": "Bolívar siguió solo. En diciembre de 1824, en las montañas de Perú, su ejército venció al último gran ejército de España."
+    }
+   ],
+   "image": "ayacucho",
+   "from": [
+    0.25,
+    0.6,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.8
+   ],
+   "music": "06_intenso",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "He had freed six countries of today. He wanted them to be one. They did not.",
+     "es": "Había liberado seis países de los de hoy. Quería que fueran uno solo. Ellos no."
+    }
+   ],
+   "image": "bol",
+   "from": [
+    0.5,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.4,
+    1
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "He resigned, and he died on his way out, at forty-seven.",
+     "es": "Dimitió, y murió cuando se marchaba, a los cuarenta y siete años."
+    }
+   ],
+   "image": "muerte",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.75
+   ],
+   "music": "10_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "And the promise? The new countries had many reasons to wait. In most of them, slavery was not over until the 1850s.",
+     "es": "¿Y la promesa? Los países nuevos encontraron muchas razones para esperar. En casi todos, la esclavitud no acabó hasta la década de 1850."
+    }
+   ],
+   "image": "hidalgo",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Haiti paid too. In 1825, France sent the bill: a hundred and fifty million francs, for being free.",
+     "es": "Haití también pagó. En 1825, Francia le mandó la factura: ciento cincuenta millones de francos por ser libre."
+    }
+   ],
+   "map": {
+    "year": 1825,
+    "from": [
+     -72.5,
+     18.9,
+     5
+    ],
+    "to": [
+     -70,
+     8,
+     2.6
+    ],
+    "date": {
+     "en": "1825",
+     "es": "1825"
+    }
+   },
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "It had given its guns away for nothing. Just for a promise.",
+     "es": "Había dado sus armas a cambio de nada. Solo de una promesa."
+    }
+   ],
+   "image": "fuego",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}

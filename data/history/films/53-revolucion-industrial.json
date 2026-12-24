@@ -1,0 +1,627 @@
+{
+ "id": "53-revolucion-industrial",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "United Kingdom": "#c9493a"
+ },
+ "images": {
+  "jenny": {
+   "file": "Spinning_jenny_blackburn.JPG",
+   "author": "Geni",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A spinning jenny, Blackburn",
+    "es": "Una spinning jenny, Blackburn"
+   }
+  },
+  "telar": {
+   "file": "Hand-loom_weaving_(Bonhams).jpg",
+   "author": "William Hogarth",
+   "license": "Public domain",
+   "caption": {
+    "en": "Weaving by hand, by Hogarth",
+    "es": "Tejer a mano, de Hogarth"
+   }
+  },
+  "fabrica": {
+   "file": "Marshall's_flax-mill,_Holbeck,_Leeds_-_interior_-_c.1800.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Inside a mill in Leeds, c. 1800",
+    "es": "Dentro de una fábrica de Leeds, hacia 1800"
+   }
+  },
+  "cromford": {
+   "file": "Arkwright's_first_mill,_Cromford.jpg",
+   "author": "Alethe",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The first mill, Cromford",
+    "es": "La primera fábrica, Cromford"
+   }
+  },
+  "watt": {
+   "file": "James-watt-1736-1819-engineer-inventor-of-the-stea.jpg",
+   "author": "Antonia Reeve",
+   "license": "Public domain",
+   "caption": {
+    "en": "James Watt",
+    "es": "James Watt"
+   }
+  },
+  "maquina": {
+   "file": "Watt_steam_pumping_engine.JPG",
+   "author": "Robert H. Thurston",
+   "license": "Public domain",
+   "caption": {
+    "en": "One of Watt’s engines",
+    "es": "Una de las máquinas de Watt"
+   }
+  },
+  "tejedoras": {
+   "file": "Powerloom_weaving_in_1835.jpg",
+   "author": "T. Allom",
+   "license": "Public domain",
+   "caption": {
+    "en": "Power looms, 1835",
+    "es": "Telares mecánicos, 1835"
+   }
+  },
+  "bomull": {
+   "file": "Bomullsfabrik.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A cotton factory",
+    "es": "Una fábrica de algodón"
+   }
+  },
+  "ludd": {
+   "file": "Luddite.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "“General Ludd”, a cartoon of 1812",
+    "es": "El «general Ludd», caricatura de 1812"
+   }
+  },
+  "manch": {
+   "file": "Wyld,_William_-_Manchester_from_Kersal_Moor,_with_rustic_figures_and_goats_-_Google_Art_Project.jpg",
+   "author": "William Wyld",
+   "license": "Public domain",
+   "caption": {
+    "en": "Manchester, 1852",
+    "es": "Mánchester, 1852"
+   }
+  },
+  "tren": {
+   "file": "Opening_Liverpool_and_Manchester_Railway.jpg",
+   "author": "A. B. Clayton",
+   "license": "Public domain",
+   "caption": {
+    "en": "The opening of the railway, 15 September 1830",
+    "es": "Se inaugura el tren, 15 de septiembre de 1830"
+   }
+  },
+  "cristal": {
+   "file": "Crystal_Palace_interior.jpg",
+   "author": "J. McNeven",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Great Exhibition, London, 1851",
+    "es": "La Gran Exposición, Londres, 1851"
+   }
+  },
+  "dore": {
+   "file": "YCBA_London_a_Pilgrimage_06_(cropped).jpg",
+   "author": "Gustave Doré",
+   "license": "Public domain",
+   "caption": {
+    "en": "London, by Gustave Doré",
+    "es": "Londres, por Gustave Doré"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Lancashire, in the north of England, in the 1760s. A crowd breaks into a weaver’s house, and smashes this machine.",
+     "es": "Lancashire, en el norte de Inglaterra, en la década de 1760. Una multitud entra en casa de un tejedor y destroza esta máquina."
+    }
+   ],
+   "image": "jenny",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.7
+   ],
+   "music": "06_intenso",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "It does something very simple. It makes thread.",
+     "es": "Hace algo muy sencillo. Hace hilo."
+    }
+   ],
+   "image": "jenny",
+   "from": [
+    0.55,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.45
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Industrial Revolution",
+    "es": "La Revolución industrial"
+   },
+   "subtitle": {
+    "en": "A piece of thread",
+    "es": "Un trozo de hilo"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "Before this, every thread in the world had been pulled and twisted by somebody’s fingers. Usually a woman’s. One weaver needed the thread of four to eight people.",
+     "es": "Hasta entonces, cada hilo lo habían estirado y retorcido los dedos de alguien. Casi siempre, de una mujer. Un tejedor necesitaba el hilo de entre cuatro y ocho personas."
+    }
+   ],
+   "image": "telar",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "Eight threads",
+    "es": "Ocho hilos"
+   },
+   "music": "01_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "James Hargreaves made a machine that spun eight threads at once. Then the price of thread fell, and his neighbours came with hammers. He ran away, and built it again.",
+     "es": "James Hargreaves hizo una máquina que hilaba ocho hilos a la vez. Entonces bajó el precio del hilo y los vecinos se la destrozaron. Huyó y volvió a construirla."
+    }
+   ],
+   "image": "jenny",
+   "from": [
+    0.3,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Then a man called Arkwright put the machines next to a river, in one big building, and let the water turn them. It never stopped, day or night. He called it a mill. We would call it a factory.",
+     "es": "Luego, un tal Arkwright puso las máquinas junto a un río, en un solo edificio, y dejó que las moviera el agua. No paraban ni de día ni de noche. Hoy lo llamaríamos fábrica."
+    }
+   ],
+   "image": "cromford",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "But a river can freeze, and it cannot move to the city. James Watt repaired instruments in Glasgow. He saw that the steam engines of his time wasted most of their heat. He found out how to keep it.",
+     "es": "Pero un río no se puede llevar a la ciudad. James Watt hacía instrumentos en Glasgow. Vio que las máquinas de vapor de su época malgastaban muchísimo calor. Encontró la forma de no perderlo."
+    }
+   ],
+   "image": "watt",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "music": "10_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Now you could put a factory anywhere. All you needed was coal. And people.",
+     "es": "Ahora podías poner una fábrica en cualquier sitio. Solo hacía falta carbón. Y gente."
+    }
+   ],
+   "image": "maquina",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Who worked in it? In 1788, two workers out of three in the cotton mills were children.",
+     "es": "¿Quién trabajaba dentro? En 1788, dos de cada tres trabajadores de las fábricas de algodón con agua eran niños."
+    }
+   ],
+   "image": "fabrica",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.8
+   ],
+   "chapter": {
+    "en": "Small hands",
+    "es": "Manos pequeñas"
+   },
+   "music": "02_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In the first mill, the youngest were seven. They worked for twelve hours. When they finished, others took their place.",
+     "es": "En la primera fábrica, los más pequeños tenían siete años. Los turnos eran de doce horas. Cuando acababa uno, empezaba otro."
+    }
+   ],
+   "image": "tejedoras",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.55,
+    0.75
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In 1811, the hammers came back. The men left letters, signed by a General Ludd, who did not exist.",
+     "es": "En 1811 volvieron los martillos. Dejaban cartas firmadas por un tal general Ludd, que no existía."
+    }
+   ],
+   "image": "ludd",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "music": "09_parejo",
+   "ask": {
+    "q": {
+     "en": "You weave by hand. The new machine does your work, for less. What do you do?",
+     "es": "Tejes a mano. La máquina nueva hace tu trabajo por menos. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Break it",
+       "es": "Romperla"
+      },
+      "echo": {
+       "en": "Many did. The government sent twelve thousand soldiers. Some of the men were hanged.",
+       "es": "Muchos lo hicieron. El Gobierno mandó doce mil soldados. A algunos los ahorcaron."
+      }
+     },
+     {
+      "text": {
+       "en": "Go and work with it",
+       "es": "Irme a trabajar con ella"
+      },
+      "echo": {
+       "en": "Most people did, in the end. Those who broke them met twelve thousand soldiers, and some were hanged.",
+       "es": "Es lo que acabó haciendo casi todo el mundo. A los que las rompían les mandaron doce mil soldados, y a algunos los ahorcaron."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "But thread is made of something. And cotton does not grow in England. The more the machines wanted, the more slaves were sent to the fields of America.",
+     "es": "Pero el hilo se hace de algo. Y en Inglaterra no crece el algodón. Cuanto más pedían las máquinas, más plantaciones con esclavos había en América."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     -15,
+     40,
+     2.2
+    ],
+    "to": [
+     -84,
+     34,
+     3.4
+    ],
+    "marks": [
+     {
+      "at": [
+       -2.24,
+       53.48
+      ],
+      "label": {
+       "en": "Manchester",
+       "es": "Mánchester"
+      }
+     },
+     {
+      "at": [
+       -88,
+       33
+      ],
+      "label": {
+       "en": "Cotton",
+       "es": "Algodón"
+      }
+     }
+    ],
+    "date": {
+     "en": "1800",
+     "es": "1800"
+    }
+   },
+   "chapter": {
+    "en": "The other end",
+    "es": "La otra punta del hilo"
+   },
+   "music": "02_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In 1800, British factories used fifty-two million pounds of cotton. Fifty years later, they used five hundred and eighty-eight.",
+     "es": "En 1800, las fábricas británicas gastaban unos veinticuatro millones de kilos de algodón. Cincuenta años después, once veces más."
+    }
+   ],
+   "image": "bomull",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.8
+   ],
+   "music": "06_intenso",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "For centuries, the best cotton cloth in the world had come from here. India and China used to make most of the things on Earth. Not any more.",
+     "es": "Durante siglos, mucha de la mejor tela de algodón había salido de aquí. India y China fabricaban la mayor parte de las cosas del mundo. Ya no."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     60,
+     35,
+     2.2
+    ],
+    "to": [
+     79,
+     22,
+     3.6
+    ],
+    "marks": [
+     {
+      "at": [
+       79,
+       22
+      ],
+      "label": {
+       "en": "India",
+       "es": "India"
+      }
+     },
+     {
+      "at": [
+       -2.24,
+       53.48
+      ],
+      "label": {
+       "en": "Manchester",
+       "es": "Mánchester"
+      }
+     }
+    ]
+   },
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "All that cotton had to travel. So in 1830, they opened a railway, from Liverpool to Manchester. On the first day, a politician got down to say hello to the prime minister. There was another train on the other track, and it killed him.",
+     "es": "Todo ese algodón tenía que viajar. En 1830 abrieron un tren de Liverpool a Mánchester. El primer día, un político se bajó a saludar al primer ministro. Lo mató el tren que venía por la otra vía."
+    }
+   ],
+   "image": "tren",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.65,
+    0.75
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is Manchester in the middle of the century. Count the chimneys. Nobody had ever seen a place like it.",
+     "es": "Esto es Mánchester a mediados de siglo. Cuenta las chimeneas. Nadie había visto un sitio así."
+    }
+   ],
+   "image": "manch",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.7
+   ],
+   "chapter": {
+    "en": "Smoke",
+    "es": "Humo"
+   },
+   "music": "10_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "People were shorter than their grandparents had been, because they ate worse. But far more of their babies lived. Historians still argue about it.",
+     "es": "La gente era más baja que antes, porque comía peor. Pero se le morían muchos menos niños. Los historiadores siguen discutiéndolo."
+    }
+   ],
+   "image": "dore",
+   "from": [
+    0.7,
+    0.6,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.75
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "In 1851, six million people came to a palace of glass, to look at machines. They could watch raw cotton go in, and cloth come out.",
+     "es": "En 1851, seis millones de personas fueron a un palacio de cristal a ver máquinas. Veían entrar el algodón y salir la tela."
+    }
+   ],
+   "image": "cristal",
+   "from": [
+    0.25,
+    0.55,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "You are wearing some of that thread now. You probably do not know how many people it took, or where they are.",
+     "es": "Ahora mismo llevas puesto algo de ese hilo. Seguramente no sabes cuánta gente hizo falta, ni dónde está."
+    }
+   ],
+   "image": "jenny",
+   "from": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "music": "02_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Before the machine, you would have known her name.",
+     "es": "Antes de la máquina, habrías sabido cómo se llamaba."
+    }
+   ],
+   "image": "jenny",
+   "from": [
+    0.5,
+    0.45,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.35
+   ],
+   "after": 4.2
+  }
+ ]
+}
