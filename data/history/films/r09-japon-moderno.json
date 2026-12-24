@@ -1,0 +1,950 @@
+{
+ "id": "r09-japon-moderno",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Japan": "#b91c1c",
+  "Empire of Japan": "#b91c1c"
+ },
+ "images": {
+  "run": {
+   "file": "Yoshinori Sakai 1964.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Yoshinori Sakai, 10 October 1964",
+    "es": "Yoshinori Sakai, 10 de octubre de 1964"
+   }
+  },
+  "runb": {
+   "file": "Yoshinori Sakai 1964b.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Yoshinori Sakai, 1964",
+    "es": "Yoshinori Sakai, 1964"
+   }
+  },
+  "runc": {
+   "file": "Yoshinori Sakai 1964c.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Sakai climbs to the cauldron",
+    "es": "Sakai sube hacia el pebetero"
+   }
+  },
+  "open": {
+   "file": "TokyoOlympics1964Opening.jpg",
+   "author": "Keystone Press",
+   "license": "Public domain",
+   "caption": {
+    "en": "The flame enters the stadium, 1964",
+    "es": "La llama entra en el estadio, 1964"
+   }
+  },
+  "cloud": {
+   "file": "Atomic cloud over Hiroshima - NARA 542192 - Edit.jpg",
+   "author": "US Army Air Forces",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hiroshima, 6 August 1945",
+    "es": "Hiroshima, 6 de agosto de 1945"
+   }
+  },
+  "hiro52": {
+   "file": "City of Hiroshima 1952 SLNSW FL9760667.jpg",
+   "author": "Ray Olson",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hiroshima, 1952",
+    "es": "Hiroshima, 1952"
+   }
+  },
+  "kids": {
+   "file": "Japanese children Tokyo 1945 SLNSW FL9537385.jpg",
+   "author": "Ray Olson",
+   "license": "Public domain",
+   "caption": {
+    "en": "Children in Tokyo, 1945",
+    "es": "Niños en Tokio, 1945"
+   }
+  },
+  "mac": {
+   "file": "Emperor Hirohito and General MacArthur.jpg",
+   "author": "Gaetano Faillace",
+   "license": "Public domain",
+   "caption": {
+    "en": "MacArthur and the emperor, Hirohito, 1945",
+    "es": "MacArthur y el emperador Hirohito, 1945"
+   }
+  },
+  "women": {
+   "file": "First Japanese Congresswomen.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The first women in the Japanese parliament, 1946",
+    "es": "Las primeras diputadas de Japón, 1946"
+   }
+  },
+  "stall": {
+   "file": "Tokyo street stal 1945 SLNSW FL9537650.jpg",
+   "author": "Ray Olson",
+   "license": "Public domain",
+   "caption": {
+    "en": "A street stall in Tokyo, November 1945",
+    "es": "Un puesto callejero en Tokio, noviembre de 1945"
+   }
+  },
+  "ruin": {
+   "file": "Tokyo 1945-3-10-1.jpg",
+   "author": "米軍撮影",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tokyo after the raid of 10 March 1945",
+    "es": "Tokio tras el bombardeo del 10 de marzo de 1945"
+   }
+  },
+  "bullet": {
+   "file": "Shinkansen Series0 R67 JNRcolor.jpg",
+   "author": "ナダテ at Japanese Wikipedia (Nadate)",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The first bullet train",
+    "es": "El primer tren bala"
+   }
+  },
+  "kenpo": {
+   "file": "Nihon Kenpo01.jpg",
+   "author": "Japanese government",
+   "license": "Public domain",
+   "caption": {
+    "en": "The constitution of Japan",
+    "es": "La Constitución de Japón"
+   }
+  },
+  "close": {
+   "file": "Tokyo Olympic Closing Ceremony 19641024.jpg",
+   "author": "Project Kei",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Olympic stadium, Tokyo, 1964",
+    "es": "El estadio olímpico, Tokio, 1964"
+   }
+  },
+  "tse": {
+   "file": "The Tokyo Stock Exchange - main room 2.jpg",
+   "author": "Kakidai",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Tokyo Stock Exchange",
+    "es": "La Bolsa de Tokio"
+   }
+  },
+  "ginza": {
+   "file": "842b Ginza, Tokyo, Japan 1971 (51421452983).jpg",
+   "author": "wilford peloquin",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Ginza, Tokyo, 1971",
+    "es": "Ginza, Tokio, 1971"
+   }
+  },
+  "night": {
+   "file": "Tokyo Skytree at night (Iki) (cropped).jpg",
+   "author": "Kakidai",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Tokyo Skytree",
+    "es": "La torre Skytree de Tokio"
+   }
+  },
+  "yoyo": {
+   "file": "Kokuritsu Yoyogi Kyōgijō 1.jpg",
+   "author": "Arne Müseler",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "The Olympic pool by Kenzo Tange",
+    "es": "La piscina olímpica de Kenzo Tange"
+   }
+  },
+  "maru": {
+   "file": "View of Marunouchi circa 1960.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tokyo, about 1960",
+    "es": "Tokio, hacia 1960"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Tokyo, the tenth of October, 1964. Seventy-two thousand people stand up. A boy of nineteen comes in through the gate, with a torch.",
+     "es": "Tokio, 10 de octubre de 1964. Setenta y dos mil personas se ponen de pie. Por la puerta entra un chico de diecinueve años, con una antorcha."
+    }
+   ],
+   "image": "open",
+   "from": [
+    0.55,
+    0.6,
+    1
+   ],
+   "to": [
+    0.56,
+    0.68,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He isn't famous. He tried to get into these Olympics, and he wasn't fast enough. He hasn't been chosen for what he has done.",
+     "es": "No es famoso. Intentó entrar en estos Juegos y no fue lo bastante rápido. No lo han elegido por lo que ha hecho."
+    }
+   ],
+   "image": "run",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He has been chosen for his birthday.",
+     "es": "Lo han elegido por su cumpleaños."
+    }
+   ],
+   "image": "runb",
+   "from": [
+    0.52,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.53,
+    0.33,
+    0.5
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Modern Japan",
+    "es": "Japón contemporáneo"
+   },
+   "subtitle": {
+    "en": "The birthday",
+    "es": "El cumpleaños"
+   },
+   "after": 2.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "The sixth of August, 1945. A quarter past eight in the morning. One plane, one bomb, one city.",
+     "es": "6 de agosto de 1945. Las ocho y cuarto de la mañana. Un avión, una bomba, una ciudad."
+    }
+   ],
+   "image": "cloud",
+   "from": [
+    0.52,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.35,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Zero",
+    "es": "Cero"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "An hour and a half later, in a town in the same province, a woman has a baby. A boy. They call him Yoshinori Sakai.",
+     "es": "Una hora y media después, en un pueblo de la misma provincia, una mujer da a luz. Es un niño. Lo llaman Yoshinori Sakai."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     134,
+     35,
+     5
+    ],
+    "to": [
+     132.7,
+     34.6,
+     7.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "6 August 1945",
+     "es": "6 de agosto de 1945"
+    },
+    "marks": [
+     {
+      "at": [
+       132.4553,
+       34.3853
+      ],
+      "label": {
+       "en": "Hiroshima",
+       "es": "Hiroshima"
+      }
+     },
+     {
+      "at": [
+       132.852,
+       34.806
+      ],
+      "label": {
+       "en": "Miyoshi",
+       "es": "Miyoshi"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is the country he is born into. In a single night in March, the bombs had burned Tokyo and killed about a hundred thousand people.",
+     "es": "Este es el país en el que nace. En una sola noche de marzo, las bombas habían quemado Tokio y matado a unas cien mil personas."
+    }
+   ],
+   "image": "ruin",
+   "from": [
+    0.4,
+    0.55,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Japan had started this war. It had burned other cities, all over Asia. Now it surrenders, and there is almost nothing left.",
+     "es": "Japón había empezado esta guerra. Había quemado otras ciudades, por toda Asia. Ahora se rinde, y no queda casi nada."
+    }
+   ],
+   "image": "kids",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "An American general, Douglas MacArthur, comes to run the country. Look at this photograph. For the Japanese, one of these men was a god.",
+     "es": "Un general estadounidense, Douglas MacArthur, llega para gobernar el país. Mira esta foto. Para los japoneses, uno de estos dos hombres era un dios."
+    }
+   ],
+   "image": "mac",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "A week",
+    "es": "Una semana"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The emperor had sent millions to fight in his name. Now he is in the general's hands.",
+     "es": "Millones habían ido a luchar en nombre del emperador. Ahora está en manos del general."
+    }
+   ],
+   "image": "mac",
+   "from": [
+    0.72,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.72,
+    0.25,
+    0.35
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What would you do with the emperor?",
+     "es": "¿Qué harías con el emperador?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Put him on trial",
+       "es": "Llevarlo a juicio"
+      },
+      "echo": {
+       "en": "Many people wanted that. MacArthur said no. He needed him.",
+       "es": "Muchos lo querían. MacArthur dijo que no. Lo necesitaba."
+      }
+     },
+     {
+      "text": {
+       "en": "Leave him on the throne",
+       "es": "Dejarlo en el trono"
+      },
+      "echo": {
+       "en": "MacArthur did. No power, and no trial. He needed him.",
+       "es": "Eso hizo MacArthur. Sin poder y sin juicio. Lo necesitaba."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Then he orders a new constitution for Japan. He gives his people less than a week to write it.",
+     "es": "Después encarga una Constitución nueva para Japón. Le da a su equipo menos de una semana para escribirla."
+    }
+   ],
+   "image": "kenpo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "One of them is Beate Sirota. She is twenty-two. She writes the part that says men and women are equal.",
+     "es": "En el equipo está Beate Sirota. Tiene veintidós años. Escribe la parte que dice que hombres y mujeres son iguales."
+    }
+   ],
+   "image": "women",
+   "from": [
+    0.3,
+    0.6,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And there is Article Nine. Japan gives up war. For ever. It is still there today. Not a word of that constitution has ever been changed.",
+     "es": "Y está el artículo nueve. Japón renuncia a la guerra. Para siempre. Sigue ahí hoy. En esa Constitución no se ha cambiado nunca ni una palabra."
+    }
+   ],
+   "image": "kenpo",
+   "from": [
+    0.3,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "So the boy grows up in a country with no army and no money.",
+     "es": "Así que el niño crece en un país sin ejército y sin dinero."
+    }
+   ],
+   "image": "stall",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The machine",
+    "es": "La máquina"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Then there is a war next door, in Korea. The Americans need trucks, clothes, steel. They buy them in Japan. The factories open again.",
+     "es": "Entonces hay una guerra al lado, en Corea. Los estadounidenses necesitan camiones, ropa, acero. Lo compran en Japón. Las fábricas vuelven a abrir."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     133,
+     37,
+     3.8
+    ],
+    "to": [
+     132,
+     36,
+     4.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1950",
+     "es": "1950"
+    },
+    "route": [
+     [
+      [
+       135.5,
+       34.69
+      ],
+      [
+       127.5,
+       36.5
+      ]
+     ],
+     [
+      [
+       139.69,
+       35.68
+      ],
+      [
+       127.5,
+       36.5
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       135.5,
+       34.69
+      ],
+      "label": {
+       "en": "Osaka",
+       "es": "Osaka"
+      }
+     },
+     {
+      "at": [
+       139.69,
+       35.68
+      ],
+      "label": {
+       "en": "Tokyo",
+       "es": "Tokio"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And they don't stop. In 1960 the government promises to double the economy in ten years. They do it in less than seven.",
+     "es": "Y ya no paran. En 1960 el Gobierno promete duplicar la economía en diez años. Lo consiguen en menos de siete."
+    }
+   ],
+   "image": "maru",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And now they want the world to come and see. The Olympic Games. Tokyo digs itself up. New roads, new hotels, a new skyline.",
+     "es": "Y ahora quieren que el mundo venga a verlo. Los Juegos Olímpicos. Tokio se levanta entera. Calles nuevas, hoteles nuevos, otro horizonte."
+    }
+   ],
+   "image": "yoyo",
+   "from": [
+    0.4,
+    0.55,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.75
+   ],
+   "after": 0.6,
+   "music": "10_parejo",
+   "chapter": {
+    "en": "Nine days",
+    "es": "Nueve días"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Nine days before the opening, a train leaves Tokyo at two hundred and ten kilometres an hour. No train in the world was faster. It had cost twice what they said.",
+     "es": "Nueve días antes de la inauguración, sale de Tokio un tren a doscientos diez kilómetros por hora. No había un tren más rápido en el mundo. Había costado el doble de lo que dijeron."
+    }
+   ],
+   "image": "bullet",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "But who should light the flame? They look at the runners. And somebody sees a date of birth.",
+     "es": "Pero ¿quién debe encender la llama? Miran a los corredores. Y alguien ve una fecha de nacimiento."
+    }
+   ],
+   "image": "runb",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.35,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The foreign newspapers give him a name. “Atomic Boy.”",
+     "es": "Los periódicos extranjeros le ponen un nombre. «Atomic Boy», el chico atómico."
+    }
+   ],
+   "image": "hiro52",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.3,
+    0.55
+   ],
+   "after": 0.6,
+   "quote": 1,
+   "ask": {
+    "q": {
+     "en": "You are nineteen. The whole world wants to talk about the bomb. What do you tell them?",
+     "es": "Tienes diecinueve años. El mundo entero quiere hablar de la bomba. ¿Qué les dices?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "I am here for the dead",
+       "es": "Estoy aquí por los muertos"
+      },
+      "echo": {
+       "en": "Many people wanted him to say that. He said something else.",
+       "es": "Muchos querían que dijera eso. Él dijo otra cosa."
+      }
+     },
+     {
+      "text": {
+       "en": "I am here to run",
+       "es": "Estoy aquí para correr"
+      },
+      "echo": {
+       "en": "That was closer to it.",
+       "es": "Se acercaba más a eso."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "“The war has nothing to do with me,” he told them.",
+     "es": "«La guerra no tiene nada que ver conmigo», les dijo."
+    }
+   ],
+   "image": "runb",
+   "from": [
+    0.53,
+    0.33,
+    0.5
+   ],
+   "to": [
+    0.53,
+    0.3,
+    0.36
+   ],
+   "after": 1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So he runs. Round the track, past the emperor. The same emperor.",
+     "es": "Así que corre. Da la vuelta a la pista, por delante del emperador. El mismo emperador."
+    }
+   ],
+   "image": "run",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The stairs",
+    "es": "La escalera"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Then the stairs. A hundred and eighty-two of them.",
+     "es": "Luego, la escalera. Ciento ochenta y dos peldaños."
+    }
+   ],
+   "image": "runc",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "At the top he turns round, and holds the flame up. For the first time, people on the other side of the ocean are watching the Games by satellite.",
+     "es": "Arriba se da la vuelta y levanta la llama. Por primera vez, al otro lado del océano, hay gente viendo los Juegos por satélite."
+    }
+   ],
+   "image": "runc",
+   "from": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.4,
+    0.22,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“It was the best seat in the house,” he said.",
+     "es": "«Era el mejor asiento del estadio», dijo."
+    }
+   ],
+   "image": "close",
+   "from": [
+    0.4,
+    0.4,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Four years later, Japan is the second biggest economy in the capitalist world. Radios, cameras, cars. In the eighties, the Tokyo stock market is the largest on Earth.",
+     "es": "Cuatro años después, Japón es la segunda economía del mundo capitalista. Radios, cámaras, coches. En los ochenta, la Bolsa de Tokio es la mayor del planeta."
+    }
+   ],
+   "image": "ginza",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "After the party",
+    "es": "Después de la fiesta"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And then it bursts. The market that peaked at the end of 1989 needed thirty-four years to climb back.",
+     "es": "Y entonces estalla. La Bolsa, que tocó techo a finales de 1989, tardó treinta y cuatro años en volver a subir hasta allí."
+    }
+   ],
+   "image": "tse",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Sakai never ran in the Olympics. He became a journalist. He kept the torch at home, and took it with him when he went to speak to people.",
+     "es": "Sakai nunca compitió en unos Juegos. Se hizo periodista. Guardó la antorcha en casa, y se la llevaba cuando iba a dar charlas."
+    }
+   ],
+   "image": "run",
+   "from": [
+    0.4,
+    0.25,
+    0.45
+   ],
+   "to": [
+    0.36,
+    0.2,
+    0.3
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He wanted to see the flame come back to Tokyo, with his grandchildren. He died in 2014, too soon.",
+     "es": "Quería ver la llama volver a Tokio, con sus nietos. Murió en 2014, demasiado pronto."
+    }
+   ],
+   "image": "night",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A boy born on one of the worst days in the history of his country. Everybody wanted to talk about that day. He wanted them to look at the runner.",
+     "es": "Un chico nacido uno de los peores días de la historia de su país. Todos querían hablar de aquel día. Él quería que miraran al corredor."
+    }
+   ],
+   "image": "runb",
+   "from": [
+    0.53,
+    0.3,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 2.5
+  }
+ ]
+}

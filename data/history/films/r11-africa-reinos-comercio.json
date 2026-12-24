@@ -1,0 +1,1006 @@
+{
+ "id": "r11-africa-reinos-comercio",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Songhai Empire": "#b45309",
+  "Mali Empire": "#a16207",
+  "Ethiopian Empire": "#15803d",
+  "Kingdom of Kongo": "#7c3aed"
+ },
+ "images": {
+  "fort": {
+   "file": "Fortier 372 Timbuktu Djingereber Mosque.jpg",
+   "author": "Edmond Fortier",
+   "license": "Public domain",
+   "caption": {
+    "en": "The great mosque of Timbuktu, about 1906",
+    "es": "La gran mezquita de Tombuctú, hacia 1906"
+   }
+  },
+  "donk": {
+   "file": "Donkeys, Timbuktu.jpg",
+   "author": "Flickr user: Emilio Labrador Santiago de Chile https://www.flickr.com/people/3059349393/",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Timbuktu",
+    "es": "Tombuctú"
+   }
+  },
+  "sank": {
+   "file": "Sankore Madrasah.jpg",
+   "author": "Dr. Ondřej Havelka (cestovatel)",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The mosque of Sankoré, Timbuktu",
+    "es": "La mezquita de Sankoré, Tombuctú"
+   }
+  },
+  "barth": {
+   "file": "Barth 1858 Timbuktu from terrace.jpg",
+   "author": "Drawn by Martin Bernatz (1802–1878) after a sketch by Heinrich Barth (1821-1865). The lithograph was produced and printed by M. & N. Hanhart",
+   "license": "Public domain",
+   "caption": {
+    "en": "Timbuktu, by Heinrich Barth, 1858",
+    "es": "Tombuctú, por Heinrich Barth, 1858"
+   }
+  },
+  "camel": {
+   "file": "Bilma-Salzkarawane1.jpg",
+   "author": "Holger Reineccius",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A caravan in the Sahara",
+    "es": "Una caravana en el Sáhara"
+   }
+  },
+  "ms": {
+   "file": "Timbuktu-manuscripts-astronomy-mathematics.jpg",
+   "author": "Elias Altmimi",
+   "license": "Public domain",
+   "caption": {
+    "en": "A book of astronomy from Timbuktu",
+    "es": "Un libro de astronomía de Tombuctú"
+   }
+  },
+  "msb": {
+   "file": "Loc timbuktu manuscripts amm0001rs.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A manuscript from Timbuktu",
+    "es": "Un manuscrito de Tombuctú"
+   }
+  },
+  "msc": {
+   "file": "Timbuktu-139085.jpg",
+   "author": "UNESCO Bureau of Mali",
+   "license": "CC BY-SA 3.0 igo",
+   "caption": {
+    "en": "Old books in Timbuktu",
+    "es": "Libros antiguos en Tombuctú"
+   }
+  },
+  "ink": {
+   "file": "Timbuktu Ink.jpg",
+   "author": "Amy Maxmen",
+   "license": "Public domain",
+   "caption": {
+    "en": "A manuscript from Timbuktu",
+    "es": "Un manuscrito de Tombuctú"
+   }
+  },
+  "digi": {
+   "file": "Digitizing ancient documents.jpg",
+   "author": "Carosaun",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Copying the manuscripts, Timbuktu",
+    "es": "Copiando los manuscritos, Tombuctú"
+   }
+  },
+  "giorb": {
+   "file": "Lalibela, san giorgio, esterno 24.jpg",
+   "author": "Sailko",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The church of Saint George, Lalibela",
+    "es": "La iglesia de San Jorge, Lalibela"
+   }
+  },
+  "plaq": {
+   "file": "Benin brass plaque 03 (cropped).jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A brass plaque from Benin",
+    "es": "Una placa de latón de Benín"
+   }
+  },
+  "plaqb": {
+   "file": "Benin brass plaque 02.jpg",
+   "author": "Michel wal",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A brass plaque from Benin",
+    "es": "Una placa de latón de Benín"
+   }
+  },
+  "port": {
+   "file": "Bronze Figure of Portuguese Soldier.jpg",
+   "author": "Sonia Murillo Perales",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A Portuguese soldier, made in Benin",
+    "es": "Un soldado portugués, hecho en Benín"
+   }
+  },
+  "bmb": {
+   "file": "Benin bronzes british museum 2023.JPG",
+   "author": "Geni",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Plaques from Benin in the British Museum",
+    "es": "Placas de Benín en el Museo Británico"
+   }
+  },
+  "shrine": {
+   "file": "Ancestral shrine Royal Palace, Benin City, 1891 (cropped).jpg",
+   "author": "Cyril Punch (1857-1932)[1]",
+   "license": "Public domain",
+   "caption": {
+    "en": "The palace of Benin, 1891",
+    "es": "El palacio de Benín, 1891"
+   }
+  },
+  "draw": {
+   "file": "Drawing of Benin City made by an English officer 1897.jpg",
+   "author": "From H. Ling Roth, Great Benin, Barnes and Noble reprint. 1968.",
+   "license": "Public domain",
+   "caption": {
+    "en": "Benin City, drawn by an English officer in 1897",
+    "es": "La ciudad de Benín, dibujada por un oficial inglés en 1897"
+   }
+  },
+  "sign": {
+   "file": "Unterzeichnung Vereinbarung zur Eigentumsübertragung Benin-Bronzen der Stadt Köln an Nigeria-4679.jpg",
+   "author": "Raimond Spekking",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Cologne signs its Benin bronzes over to Nigeria",
+    "es": "Colonia entrega a Nigeria la propiedad de sus bronces de Benín"
+   }
+  },
+  "kongo": {
+   "file": "The Baptism of João I Nzinga a Nkuwu (King of Kongo).jpg",
+   "author": "Robert Benard",
+   "license": "Public domain",
+   "caption": {
+    "en": "The baptism of the king of Kongo",
+    "es": "El bautizo del rey del Congo"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Timbuktu, Mali, 2012. Before the sun is up, a man leads a donkey through the streets. On its back there is a metal trunk.",
+     "es": "Tombuctú, Mali, 2012. Antes de que salga el sol, un hombre lleva un burro por las calles. Encima va un baúl de metal."
+    }
+   ],
+   "image": "donk",
+   "from": [
+    0.35,
+    0.55,
+    1
+   ],
+   "to": [
+    0.42,
+    0.7,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "If the men with guns open it, they will burn what is inside. It isn't gold. It isn't weapons.",
+     "es": "Si los hombres armados lo abren, quemarán lo que hay dentro. No es oro. No son armas."
+    }
+   ],
+   "image": "sank",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It is a book.",
+     "es": "Es un libro."
+    }
+   ],
+   "image": "ink",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Great kingdoms of Africa",
+    "es": "Grandes reinos de África"
+   },
+   "subtitle": {
+    "en": "The trunks",
+    "es": "Los baúles"
+   },
+   "after": 2.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1963 a famous professor at Oxford said that there was no African history to teach. Only the history of the Europeans in Africa. The rest, he said, was darkness.",
+     "es": "En 1963 un famoso profesor de Oxford dijo que no había historia africana que enseñar. Solo la historia de los europeos en África. El resto, dijo, era oscuridad."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     10,
+     8,
+     1.6
+    ],
+    "to": [
+     14,
+     6,
+     2.1
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1500",
+     "es": "1500"
+    },
+    "marks": [
+     {
+      "at": [
+       -3.0,
+       16.77
+      ],
+      "label": {
+       "en": "Timbuktu",
+       "es": "Tombuctú"
+      }
+     },
+     {
+      "at": [
+       39.04,
+       12.03
+      ],
+      "label": {
+       "en": "Lalibela",
+       "es": "Lalibela"
+      }
+     },
+     {
+      "at": [
+       5.62,
+       6.33
+      ],
+      "label": {
+       "en": "Benin",
+       "es": "Benín"
+      }
+     },
+     {
+      "at": [
+       14.25,
+       -6.27
+      ],
+      "label": {
+       "en": "Kongo",
+       "es": "Congo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Darkness",
+    "es": "Oscuridad"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "So let's open the trunk.",
+     "es": "Pues vamos a abrir el baúl."
+    }
+   ],
+   "image": "msc",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Five hundred years ago, Timbuktu stands where the desert meets the river. Salt comes from the north, on camels. Gold comes from the south.",
+     "es": "Hace quinientos años, Tombuctú está donde el desierto se encuentra con el río. La sal llega del norte, en camellos. El oro llega del sur."
+    }
+   ],
+   "image": "camel",
+   "from": [
+    0.35,
+    0.55,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Timbuktu",
+    "es": "Tombuctú"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A traveller called Leo Africanus visits it. He sees the gold. But the best business in town, he writes, is something else.",
+     "es": "La visita un viajero llamado León el Africano. Ve el oro. Pero el mejor negocio de la ciudad, escribe, es otro."
+    }
+   ],
+   "image": "barth",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.45,
+    0.7
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What makes the most money in Timbuktu?",
+     "es": "¿Con qué se gana más dinero en Tombuctú?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Salt",
+       "es": "La sal"
+      },
+      "echo": {
+       "en": "It was worth a fortune. But Leo says no. Books.",
+       "es": "Valía una fortuna. Pero León dice que no. Los libros."
+      }
+     },
+     {
+      "text": {
+       "en": "Books",
+       "es": "Los libros"
+      },
+      "echo": {
+       "en": "Yes. That is what Leo wrote.",
+       "es": "Sí. Eso es lo que escribió León."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "“There is more profit made from this commerce than from all other merchandise.”",
+     "es": "«Se gana más con este comercio que con todas las demás mercancías»."
+    }
+   ],
+   "image": "msb",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.42,
+    0.6
+   ],
+   "after": 0.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "There are books about the stars. About mathematics, medicine, law. Families keep them at home, and leave them to their children, for centuries.",
+     "es": "Hay libros sobre las estrellas. Sobre matemáticas, medicina, leyes. Las familias los guardan en casa y se los dejan a sus hijos, durante siglos."
+    }
+   ],
+   "image": "ms",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And Timbuktu wasn't alone. In the mountains of Ethiopia there was a Christian kingdom. They say that its king, Lalibela, wanted a new Jerusalem.",
+     "es": "Y Tombuctú no estaba sola. En las montañas de Etiopía había un reino cristiano. Dicen que su rey, Lalibela, quería una nueva Jerusalén."
+    }
+   ],
+   "map": {
+    "year": 1300,
+    "from": [
+     30,
+     14,
+     3
+    ],
+    "to": [
+     38.5,
+     12,
+     5.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1200",
+     "es": "Hacia 1200"
+    },
+    "marks": [
+     {
+      "at": [
+       39.04,
+       12.03
+      ],
+      "label": {
+       "en": "Lalibela",
+       "es": "Lalibela"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Lalibela",
+    "es": "Lalibela"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "His builders didn't put one stone on top of another. They started at the roof, and dug down. This church is a single piece of rock.",
+     "es": "Sus constructores no pusieron una piedra encima de otra. Empezaron por el tejado y cavaron hacia abajo. Esta iglesia es una sola pieza de roca."
+    }
+   ],
+   "image": "giorb",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Look at the size of the person at the door. People still pray there today.",
+     "es": "Mira el tamaño de la persona de la puerta. Todavía hoy se reza allí."
+    }
+   ],
+   "image": "giorb",
+   "from": [
+    0.58,
+    0.58,
+    0.5
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.3
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And in the forest of the west there was a city called Benin. In 1691 a Portuguese captain said it was larger than Lisbon.",
+     "es": "Y en los bosques del oeste había una ciudad llamada Benín. En 1691 un capitán portugués dijo que era más grande que Lisboa."
+    }
+   ],
+   "image": "draw",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Benin",
+    "es": "Benín"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Its artists write history too. Not on paper. In brass. The kings, the wars, the visitors.",
+     "es": "Sus artistas también escriben historia. No en papel. En latón. Los reyes, las guerras, las visitas."
+    }
+   ],
+   "image": "plaq",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This visitor is Portuguese. He has a gun and a helmet. This is how Africa saw Europe arrive.",
+     "es": "Este visitante es portugués. Lleva casco y un arma de fuego. Así vio África llegar a Europa."
+    }
+   ],
+   "image": "port",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "At first they came to trade. In Kongo, further south, the king was baptised, and his son learned to read and write in Portuguese.",
+     "es": "Al principio venían a comerciar. En el Congo, más al sur, el rey se bautizó, y su hijo aprendió a leer y escribir en portugués."
+    }
+   ],
+   "image": "kongo",
+   "from": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The letter",
+    "es": "La carta"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1526 that son is King Afonso, and he writes to the king of Portugal. He calls him his brother. And he tells him what the traders are buying now.",
+     "es": "En 1526 ese hijo es el rey Afonso, y escribe al rey de Portugal. Lo llama hermano. Y le cuenta qué compran ahora los comerciantes."
+    }
+   ],
+   "map": {
+    "year": 1520,
+    "from": [
+     8,
+     2,
+     2.6
+    ],
+    "to": [
+     13.5,
+     -5.5,
+     4.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1526",
+     "es": "1526"
+    },
+    "marks": [
+     {
+      "at": [
+       14.25,
+       -6.27
+      ],
+      "label": {
+       "en": "Mbanza Kongo",
+       "es": "Mbanza Congo"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“They are taking every day our natives, sons of the land, and the sons of our noblemen.”",
+     "es": "«Se llevan cada día a nuestra gente, hijos de la tierra, y a los hijos de nuestros nobles»."
+    }
+   ],
+   "image": "kongo",
+   "from": [
+    0.75,
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.4,
+    0.35
+   ],
+   "after": 0.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He asked them to stop. They didn't. More than twelve million people were put on ships to America.",
+     "es": "Pidió que pararan. No pararon. A más de doce millones de personas las metieron en barcos rumbo a América."
+    }
+   ],
+   "image": "port",
+   "from": [
+    0.5,
+    0.3,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 1897 it was Benin's turn. The British army marched in, the city burned, and they took everything. The kings' whole library, in brass.",
+     "es": "En 1897 le tocó a Benín. Entró el ejército británico, la ciudad ardió, y se lo llevaron todo. La biblioteca entera de los reyes, en latón."
+    }
+   ],
+   "image": "shrine",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.7
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "chapter": {
+    "en": "Taken",
+    "es": "Robado"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "They sold a lot of it, to pay for the attack. So if you want to read the history of Benin, you go to a museum in London.",
+     "es": "Vendieron una buena parte, para pagar el ataque. Así que, si quieres leer la historia de Benín, vas a un museo de Londres."
+    }
+   ],
+   "image": "bmb",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It wasn't darkness. Somebody had taken the books out of the room.",
+     "es": "No era oscuridad. Alguien se había llevado los libros de la habitación."
+    }
+   ],
+   "image": "plaqb",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.27,
+    0.45
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And that is why, in 2012, a man in Timbuktu can't sleep.",
+     "es": "Y por eso, en 2012, un hombre de Tombuctú no puede dormir."
+    }
+   ],
+   "image": "fort",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.15,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The river",
+    "es": "El río"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Abdel Kader Haidara is a librarian. At seventeen he promised his family that he would look after their books. Now armed men have taken his city. They forbid music. They break the tombs of the saints.",
+     "es": "Abdel Kader Haidara es bibliotecario. A los diecisiete años prometió a su familia que cuidaría de sus libros. Ahora unos hombres armados han tomado su ciudad. Prohíben la música. Rompen las tumbas de los santos."
+    }
+   ],
+   "image": "sank",
+   "from": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.55,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He buys trunks. All the trunks in Timbuktu, and then more. Almost two thousand five hundred. At night, his friends fill them, and carry them away.",
+     "es": "Compra baúles. Todos los de Tombuctú, y luego más. Casi dos mil quinientos. De noche, sus amigos los llenan y se los llevan."
+    }
+   ],
+   "image": "msc",
+   "from": [
+    0.4,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.6,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "First by road, past the checkpoints, a few in every car. When the road is closed, by boat, on the river Niger.",
+     "es": "Primero por carretera, por los controles, unos pocos en cada coche. Cuando se cierra la carretera, en barca, por el río Níger."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     -3,
+     15.5,
+     5
+    ],
+    "to": [
+     -5.5,
+     14.7,
+     5.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "2012–2013",
+     "es": "2012-2013"
+    },
+    "route": [
+     [
+      -3.0,
+      16.77
+     ],
+     [
+      -3.4,
+      16.3
+     ],
+     [
+      -4.1,
+      14.9
+     ],
+     [
+      -6.2,
+      13.45
+     ],
+     [
+      -8.0,
+      12.64
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -3.0,
+       16.77
+      ],
+      "label": {
+       "en": "Timbuktu",
+       "es": "Tombuctú"
+      }
+     },
+     {
+      "at": [
+       -8.0,
+       12.64
+      ],
+      "label": {
+       "en": "Bamako",
+       "es": "Bamako"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In January 2013, before they run away, the armed men do burn books. Four thousand of them. But the shelves should have been full.",
+     "es": "En enero de 2013, antes de huir, los hombres armados sí queman libros. Cuatro mil. Pero los estantes deberían haber estado llenos."
+    }
+   ],
+   "image": "ink",
+   "from": [
+    0.6,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.4
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "About three hundred and fifty thousand manuscripts were already far away, in trunks.",
+     "es": "Unos trescientos cincuenta mil manuscritos estaban ya muy lejos, en baúles."
+    }
+   ],
+   "image": "msb",
+   "from": [
+    0.45,
+    0.42,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The brass is starting to come home too. In 2025 the Netherlands gave back a hundred and nineteen pieces to Nigeria. The museum in London still has hundreds.",
+     "es": "El latón también empieza a volver a casa. En 2025 Países Bajos devolvió ciento diecinueve piezas a Nigeria. El museo de Londres todavía tiene cientos."
+    }
+   ],
+   "image": "sign",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.85
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "There was always a history. You only had to know who was hiding it, and who had taken it.",
+     "es": "Siempre hubo una historia. Solo había que saber quién la estaba escondiendo, y quién se la había llevado."
+    }
+   ],
+   "image": "digi",
+   "from": [
+    0.8,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "after": 2.5
+  }
+ ]
+}
