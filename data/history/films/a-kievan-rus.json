@@ -1,0 +1,662 @@
+{
+ "id": "a-kievan-rus",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kievan Rus'": "#c9a24a"
+ },
+ "images": {
+  "onfim": {
+   "file": "Onfim.jpg",
+   "author": "Onfim",
+   "license": "Public domain",
+   "caption": {
+    "en": "A drawing by Onfim, 13th century",
+    "es": "Un dibujo de Onfim, siglo XIII"
+   }
+  },
+  "onfim2": {
+   "file": "Onfim2.jpg",
+   "author": "Onfim",
+   "license": "Public domain",
+   "caption": {
+    "en": "A drawing by Onfim, 13th century",
+    "es": "Un dibujo de Onfim, siglo XIII"
+   }
+  },
+  "jinete": {
+   "file": "Birch_bark_manuscript_200_Novgorod_GIM.jpg",
+   "author": "Лапоть",
+   "license": "CC0",
+   "caption": {
+    "en": "Onfim on his horse, 13th century",
+    "es": "Onfim a caballo, siglo XIII"
+   }
+  },
+  "bestia": {
+   "file": "Bb199.gif",
+   "author": "Onfim; gramoty.ru",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Onfim’s bark, copied line by line",
+    "es": "La corteza de Onfim, copiada línea a línea"
+   }
+  },
+  "lista202": {
+   "file": "Birch_bark_No_202_-_Novgorod_Kremlin_Museum.jpg",
+   "author": "Лапоть",
+   "license": "CC0",
+   "caption": {
+    "en": "Onfim’s homework, Novgorod",
+    "es": "Los deberes de Onfim, Nóvgorod"
+   }
+  },
+  "lista210": {
+   "file": "Birch_bark_No_210_-_Novgorod_Kremlin_Museum.jpg",
+   "author": "Лапоть",
+   "license": "CC0",
+   "caption": {
+    "en": "Onfim and his friends, Novgorod",
+    "es": "Onfim y sus amigos, Nóvgorod"
+   }
+  },
+  "carta": {
+   "file": "Новгородская_грамота_109_от_Жизномира_к_Микуле_12_век.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A letter on birch bark, 12th century",
+    "es": "Una carta en corteza de abedul, siglo XII"
+   }
+  },
+  "varegos": {
+   "file": "Варяги.jpg",
+   "author": "Viktor Vasnetsov",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Varangians, painted in 1909",
+    "es": "Los varegos, pintados en 1909"
+   }
+  },
+  "llamada": {
+   "file": "Calling_of_varangians_01.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Calling the Vikings, 15th-century copy",
+    "es": "La llamada a los vikingos, copia del siglo XV"
+   }
+  },
+  "pajaros": {
+   "file": "Revenge_of_S._Olga_(Radzivill_Chronicle).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Olga’s revenge, 15th-century copy",
+    "es": "La venganza de Olga, copia del siglo XV"
+   }
+  },
+  "bautizo": {
+   "file": "Vasnetsov_Bapt_Vladimir_fresco_in_Kiev.jpg",
+   "author": "Viktor Vasnetsov",
+   "license": "Public domain",
+   "caption": {
+    "en": "The baptism of Vladimir, Kyiv",
+    "es": "El bautismo de Vladímir, Kiev"
+   }
+  },
+  "puerta": {
+   "file": "Golden_Gate_Kiev_2018_G1.jpg",
+   "author": "George Chernilevsky",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Golden Gate, Kyiv, rebuilt",
+    "es": "La Puerta Dorada, Kiev, reconstruida"
+   }
+  },
+  "novgorod": {
+   "file": "DSC00281_2009_Великий_Новгород,_Кремль,_Софийский_собор.jpg",
+   "author": "Reshinna",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Saint Sophia, Novgorod, 11th century",
+    "es": "Santa Sofía, Nóvgorod, siglo XI"
+   }
+  },
+  "batalla": {
+   "file": "Igorsvyat.jpg",
+   "author": "Viktor Vasnetsov",
+   "license": "Public domain",
+   "caption": {
+    "en": "After a battle, painted in 1880",
+    "es": "Después de una batalla, pintado en 1880"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "About eight hundred years ago, a boy was doing his homework, on a piece of bark. He was six or seven.",
+     "es": "Hace unos ochocientos años, un niño hacía los deberes en un trozo de corteza. Tenía seis o siete años."
+    }
+   ],
+   "image": "lista202",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.7
+   ],
+   "music": "09_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "He began to write the alphabet. He got as far as the letter K. And he got bored.",
+     "es": "Empezó a escribir el alfabeto. Llegó hasta la letra K. Y se aburrió."
+    }
+   ],
+   "image": "jinete",
+   "from": [
+    0.69,
+    0.34,
+    0.36
+   ],
+   "to": [
+    0.69,
+    0.3,
+    0.26
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So he drew himself on a horse, killing an enemy. And next to it, so that there would be no doubt, he wrote his name. Onfim.",
+     "es": "Así que se dibujó a sí mismo a caballo, matando a un enemigo. Y al lado, para que no hubiera duda, escribió su nombre. Onfim."
+    }
+   ],
+   "image": "jinete",
+   "from": [
+    0.52,
+    0.5,
+    0.72
+   ],
+   "to": [
+    0.6,
+    0.46,
+    0.42
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Kievan Rus’",
+    "es": "La Rus de Kiev"
+   },
+   "subtitle": {
+    "en": "Greetings from Onfim",
+    "es": "Saludos de Onfim"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "He lived in Novgorod. It was one end of a road made of rivers. If you followed it to the other end, you came to Kyiv, and then to the Black Sea, and to Constantinople. Furs and slaves went south. Silver came north.",
+     "es": "Vivía en Nóvgorod. Era un extremo de un camino hecho de ríos. Si lo seguías hasta el otro extremo, llegabas a Kiev, y luego al mar Negro, y a Constantinopla. Las pieles y los esclavos iban al sur. La plata subía al norte."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     31.5,
+     58,
+     4.4
+    ],
+    "to": [
+     31,
+     54,
+     3.8
+    ],
+    "route": [
+     [
+      31.28,
+      58.52
+     ],
+     [
+      31.2,
+      55.2
+     ],
+     [
+      30.52,
+      50.45
+     ],
+     [
+      33.5,
+      46.7
+     ],
+     [
+      29.5,
+      43
+     ],
+     [
+      28.98,
+      41.01
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       31.28,
+       58.52
+      ],
+      "label": {
+       "en": "Novgorod",
+       "es": "Nóvgorod"
+      }
+     },
+     {
+      "at": [
+       30.52,
+       50.45
+      ],
+      "label": {
+       "en": "Kyiv",
+       "es": "Kiev"
+      }
+     },
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     }
+    ],
+    "date": {
+     "en": "around 1000",
+     "es": "hacia 1000"
+    }
+   },
+   "chapter": {
+    "en": "The chronicle",
+    "es": "La crónica"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The monks had a story about how it had begun. The tribes were always fighting, so they sent a message to some Vikings. Our land is big and rich, they said, and there is no order in it. Come, and rule us.",
+     "es": "Los monjes contaban cómo había empezado todo. Las tribus peleaban sin parar, así que mandaron un mensaje a unos vikingos. Nuestra tierra es grande y rica, decían, y no hay orden en ella. Venid a gobernarnos."
+    }
+   ],
+   "image": "llamada",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Historians do not quite believe it. But the Vikings came.",
+     "es": "Los historiadores no se lo acaban de creer. Pero los vikingos llegaron."
+    }
+   ],
+   "image": "varegos",
+   "from": [
+    0.2,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They had another one, about a widow called Olga. A tribe had killed her husband, the prince. Then they sent twenty men in a boat, to ask her to marry theirs. She had the boat carried to her palace, with great honour, and buried, with the men inside.",
+     "es": "Tenían otra, sobre una viuda llamada Olga. Una tribu había matado a su marido, el príncipe. Luego mandaron a veinte hombres en una barca, a pedirle que se casara con el suyo. Ella hizo llevar la barca a su palacio, con todos los honores, y la enterró con los hombres dentro."
+    }
+   ],
+   "image": "pajaros",
+   "from": [
+    0.25,
+    0.12,
+    0.24
+   ],
+   "to": [
+    0.6,
+    0.125,
+    0.22
+   ],
+   "music": "06_intenso",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And she had not finished. She has been outside the walls of their town for a year. They offer her honey and furs, if she will only go home. And you are Olga.",
+     "es": "Y no había terminado. Lleva un año ante las murallas de su ciudad. Le ofrecen miel y pieles si se vuelve a casa. Y tú eres Olga."
+    }
+   ],
+   "image": "pajaros",
+   "from": [
+    0.78,
+    0.875,
+    0.24
+   ],
+   "to": [
+    0.45,
+    0.88,
+    0.22
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you ask for?",
+     "es": "¿Qué pides?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Honey and furs",
+       "es": "Miel y pieles"
+      },
+      "echo": {
+       "en": "She said that she did not want to make them poor. Three pigeons and three sparrows from every house would do. She tied fire to the birds, and let them go. And they flew home.",
+       "es": "Ella dijo que no quería arruinarlos. Con tres palomas y tres gorriones por casa le bastaba. Ató fuego a los pájaros y los soltó. Y volaron a casa."
+      }
+     },
+     {
+      "text": {
+       "en": "Some birds",
+       "es": "Unos pájaros"
+      },
+      "echo": {
+       "en": "Yes. Three pigeons and three sparrows from every house. They were so relieved. She tied fire to the birds, and let them go. And they flew home.",
+       "es": "Sí. Tres palomas y tres gorriones por casa. Qué alivio sintieron. Ella ató fuego a los pájaros y los soltó. Y volaron a casa."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Today Olga is a saint. She became a Christian, and her grandson Vladimir did it for the whole country, around 988. They say that he compared religions first. He liked one of them, until he heard about the wine. We drink, he said. We cannot live without it.",
+     "es": "Hoy Olga es santa. Se hizo cristiana, y su nieto Vladímir lo hizo por todo el país, hacia 988. Cuentan que antes comparó religiones. Una le gustaba, hasta que oyó lo del vino. Nosotros bebemos, dijo. No podemos vivir sin eso."
+    }
+   ],
+   "image": "bautizo",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.45,
+    0.75
+   ],
+   "music": "02_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "His son Yaroslav made Kyiv one of the great cities of Europe. This was its gate. He married one daughter to the king of Norway, one to the king of Hungary, and one to the king of France. Princes and saints. That is what the monks wrote down.",
+     "es": "Su hijo Yaroslav hizo de Kiev una de las grandes ciudades de Europa. Esta era su puerta. Casó a una hija con el rey de Noruega, a otra con el de Hungría y a otra con el de Francia. Príncipes y santos. Eso es lo que escribieron los monjes."
+    }
+   ],
+   "image": "puerta",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "chapter": {
+    "en": "The mud",
+    "es": "El barro"
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Then, in 1951, some archaeologists were digging in the mud of Novgorod. It is a very good kind of mud. It keeps out the air, and nothing rots in it. And they found a roll of bark, with writing on it.",
+     "es": "Luego, en 1951, unos arqueólogos excavaban en el barro de Nóvgorod. Es un barro muy bueno. No deja pasar el aire, y en él no se pudre nada. Y encontraron un rollo de corteza con letras."
+    }
+   ],
+   "image": "novgorod",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.65
+   ],
+   "music": "01_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "There were more than a thousand of them. They were not from princes. Somebody is stealing the honey. Feed the horses. My Boris is dead, and who will take care of me and my children?",
+     "es": "Había más de mil. No eran de príncipes. Alguien roba la miel. Da de comer a los caballos. Mi Boris ha muerto, ¿y quién cuidará de mí y de mis hijos?"
+    }
+   ],
+   "image": "carta",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "“Marry me,” writes a man called Mikita. “I want you, and you want me.” And a woman, nine hundred years ago: “I have sent to you three times this week. What have you got against me, that you did not come?”",
+     "es": "«Cásate conmigo», escribe un hombre llamado Mikita. «Yo te quiero a ti, y tú a mí». Y una mujer, hace novecientos años: «Te he mandado recado tres veces esta semana. ¿Qué tienes contra mí, que no has venido?»."
+    }
+   ],
+   "image": "carta",
+   "from": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.6
+   ],
+   "music": "09_parejo",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "And seventeen pieces were from one boy. He had practised his letters, and copied some prayers.",
+     "es": "Y diecisiete trozos eran de un solo niño. Había practicado las letras y copiado algunas oraciones."
+    }
+   ],
+   "image": "lista210",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.42,
+    0.75
+   ],
+   "chapter": {
+    "en": "Onfim",
+    "es": "Onfim"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And he drew people. Some of them have three fingers on a hand, and some have eight. He could write, but he could not count yet.",
+     "es": "Y dibujó a gente. Unos tienen tres dedos en cada mano, y otros ocho. Sabía escribir, pero todavía no sabía contar."
+    }
+   ],
+   "image": "onfim2",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.42,
+    0.8
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Here is a monster with a long neck and a curly tail. Beside it, he wrote, “I am a wild beast.” And above, because he was a polite beast, “Greetings from Onfim to Danilo.”",
+     "es": "Aquí hay un monstruo de cuello largo y cola rizada. Al lado escribió: «Soy una bestia salvaje». Y encima, porque era una bestia educada: «Saludos de Onfim a Danilo»."
+    }
+   ],
+   "image": "bestia",
+   "from": [
+    0.78,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.42,
+    0.7
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "He was born in a bad century. The princes had divided the country, and they fought each other. In 1240, the Mongols came to Kyiv, and there was almost nothing left of it. That was the end of Rus.",
+     "es": "Nació en un mal siglo. Los príncipes se habían repartido el país y peleaban entre ellos. En 1240, los mongoles llegaron a Kiev, y no quedó casi nada de ella. Fue el fin de la Rus."
+    }
+   ],
+   "image": "batalla",
+   "from": [
+    0.7,
+    0.45,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.9
+   ],
+   "music": "01_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "They never reached Novgorod. It rained, the story says, and the roads turned into mud. Three countries now say that they come from Rus, Ukraine, Russia and Belarus. And they argue about its princes.",
+     "es": "A Nóvgorod nunca llegaron. Llovió, cuenta la historia, y los caminos se volvieron barro. Hoy tres países dicen venir de la Rus: Ucrania, Rusia y Bielorrusia. Y discuten por sus príncipes."
+    }
+   ],
+   "image": "novgorod",
+   "from": [
+    0.6,
+    0.5,
+    0.65
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody argues about this one. We do not know if he grew up.",
+     "es": "Por este no discute nadie. No sabemos si llegó a mayor."
+    }
+   ],
+   "image": "onfim",
+   "from": [
+    0.15,
+    0.72,
+    0.5
+   ],
+   "to": [
+    0.42,
+    0.75,
+    0.5
+   ],
+   "music": "09_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "But he wrote his name next to the hero, so that somebody would know. And we do.",
+     "es": "Pero escribió su nombre al lado del héroe, para que alguien lo supiera. Y lo sabemos."
+    }
+   ],
+   "image": "jinete",
+   "from": [
+    0.67,
+    0.42,
+    0.3
+   ],
+   "to": [
+    0.52,
+    0.5,
+    0.72
+   ],
+   "after": 4.2
+  }
+ ]
+}
