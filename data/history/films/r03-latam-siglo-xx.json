@@ -1,0 +1,994 @@
+{
+ "id": "r03-latam-siglo-xx",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Argentina": "#7fb2d9"
+ },
+ "images": {
+  "sep1": {
+   "file": "Ignacio Montoya Carlotto Septeto en Visión 7 resumen (15058671863).jpg",
+   "author": "Prensa TV Pública",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Ignacio Montoya Carlotto plays on television, 2014",
+    "es": "Ignacio Montoya Carlotto toca en televisión, 2014"
+   }
+  },
+  "sep2": {
+   "file": "Ignacio Montoya Carlotto Septeto en Visión 7 resumen (15492148759).jpg",
+   "author": "Prensa TV Pública",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Ignacio Montoya Carlotto, 2014",
+    "es": "Ignacio Montoya Carlotto, 2014"
+   }
+  },
+  "sep4": {
+   "file": "Ignacio Montoya Carlotto Septeto en Visión 7 resumen (15676110041).jpg",
+   "author": "Prensa TV Pública",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Ignacio Montoya Carlotto, 2014",
+    "es": "Ignacio Montoya Carlotto, 2014"
+   }
+  },
+  "junto": {
+   "file": "Junto con su Abuela Estela de Carlotto.jpg",
+   "author": "Anabela Gilardone",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Estela de Carlotto and her grandson",
+    "es": "Estela de Carlotto y su nieto"
+   }
+  },
+  "ecu": {
+   "file": "ESTELA DE CARLOTTO Y SU NIETO VISITAN ECUADOR (15512583446).jpg",
+   "author": "Agencia de Noticias ANDES",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Estela and Ignacio in Quito, October 2014",
+    "es": "Estela e Ignacio en Quito, octubre de 2014"
+   }
+  },
+  "estb": {
+   "file": "Entrevista Sra. Estela de Carlotto (7004245085).jpg",
+   "author": "Cancillería Ecuador",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Estela de Carlotto, 2012",
+    "es": "Estela de Carlotto, 2012"
+   }
+  },
+  "est": {
+   "file": "Estela de Carlotto.jpg",
+   "author": "Presidencia de la Nación Argentina",
+   "license": "CC BY 2.5 AR",
+   "caption": {
+    "en": "Estela de Carlotto in Paris, 2008",
+    "es": "Estela de Carlotto en París, 2008"
+   }
+  },
+  "fid": {
+   "file": "Fidel Castro and his men in the Sierra Maestra.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Fidel Castro and his men in the mountains of Cuba",
+    "es": "Fidel Castro y sus hombres en la sierra, Cuba"
+   }
+  },
+  "alzo": {
+   "file": "Allende supporters.jpg",
+   "author": "James N. Wallace",
+   "license": "Public domain",
+   "caption": {
+    "en": "A march for Salvador Allende, Chile, 1964",
+    "es": "Una marcha por Salvador Allende, Chile, 1964"
+   }
+  },
+  "golpe": {
+   "file": "Golpe de Estado 1973.jpg",
+   "author": "Biblioteca del Congreso Nacional de Chile",
+   "license": "CC BY 3.0 cl",
+   "caption": {
+    "en": "The presidential palace, Santiago, 11 September 1973",
+    "es": "El palacio presidencial, Santiago, 11 de septiembre de 1973"
+   }
+  },
+  "len": {
+   "file": "Lentes Salvador Allende.jpg",
+   "author": "Richard Espinoza.",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The glasses of Salvador Allende",
+    "es": "Las gafas de Salvador Allende"
+   }
+  },
+  "junta": {
+   "file": "Massera-Videla-Agosti-1978.jpg",
+   "author": "Télam",
+   "license": "Dominio público",
+   "caption": {
+    "en": "The military junta of Argentina",
+    "es": "La junta militar de Argentina"
+   }
+  },
+  "vid": {
+   "file": "Rafael Videla in 1978.jpg",
+   "author": "Télam",
+   "license": "Dominio público",
+   "caption": {
+    "en": "General Jorge Rafael Videla",
+    "es": "El general Jorge Rafael Videla"
+   }
+  },
+  "mund": {
+   "file": "Videla con plantel argentino 1978.jpg",
+   "author": "Autor desconocido",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Videla greets the Argentina team, 1978",
+    "es": "Videla saluda a la selección argentina, 1978"
+   }
+  },
+  "villa": {
+   "file": "Azucena Villaflor de De Vincenti.jpg",
+   "author": "Autor desconocido",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Azucena Villaflor",
+    "es": "Azucena Villaflor"
+   }
+  },
+  "wk1": {
+   "file": "WK-voetbal in Argentinië voorbij de Dwaze Moeders houden nog steeds elke donderdag om 15, Bestanddeelnr 333001 024.tif",
+   "author": "ASL, Anefo, Nationaal Archief",
+   "license": "CC0",
+   "caption": {
+    "en": "The Mothers in Plaza de Mayo, July 1978",
+    "es": "Las Madres en la Plaza de Mayo, julio de 1978"
+   }
+  },
+  "wk2": {
+   "file": "WK-voetbal in Argentinië voorbij de Dwaze Moeders houden nog steeds elke donderdag om 15, Bestanddeelnr 333001 026.tif",
+   "author": "ASL, Anefo, Nationaal Archief",
+   "license": "CC0",
+   "caption": {
+    "en": "The Mothers in Plaza de Mayo, July 1978",
+    "es": "Las Madres en la Plaza de Mayo, julio de 1978"
+   }
+  },
+  "res82": {
+   "file": "2ª Marcha de la Resistencia 9 y 10 diciembre 1982.jpg",
+   "author": "Archivo Hasenberg-Quaretti",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The March of Resistance, December 1982",
+    "es": "La Marcha de la Resistencia, diciembre de 1982"
+   }
+  },
+  "pan": {
+   "file": "Museo del Bicentenario - Pañuelo de las Madres de Plaza de Mayo.jpg",
+   "author": "Museo del Bicentenario",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The headscarf of the Mothers",
+    "es": "El pañuelo de las Madres"
+   }
+  },
+  "suelo": {
+   "file": "Un símbolo- pañuelo blanco.jpg",
+   "author": "Laurel toxico",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The headscarf, on the ground of a square in La Rioja, Argentina",
+    "es": "El pañuelo, en el suelo de una plaza de La Rioja, Argentina"
+   }
+  },
+  "dudas": {
+   "file": "Abuelas de Plaza de Mayo- Poster Dudas.png",
+   "author": "Roblespepe",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "If you have doubts, call the Grandmothers. A poster",
+    "es": "Si tenés dudas, llamá a las Abuelas. Un cartel"
+   }
+  },
+  "plaza": {
+   "file": "Plaza de Mayo y Pirámide de Mayo.jpg",
+   "author": "Lorena Cacciola",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Plaza de Mayo, Buenos Aires",
+    "es": "La Plaza de Mayo, Buenos Aires"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "August 2014. Olavarría, a quiet town in Argentina. A man of thirty-six is playing the piano. The phone rings.",
+     "es": "Agosto de 2014. Olavarría, una ciudad tranquila de Argentina. Un hombre de treinta y seis años está tocando el piano. Suena el teléfono."
+    }
+   ],
+   "image": "sep1",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.78,
+    0.45,
+    0.6
+   ],
+   "after": 0.8,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He knows what the call is about. In a minute, he's going to have another name, another birthday, and another family. And an old lady will be able to stop looking for him.",
+     "es": "Sabe de qué es la llamada. Dentro de un minuto va a tener otro nombre, otro cumpleaños, y otra familia. Y una mujer mayor va a poder dejar de buscarlo."
+    }
+   ],
+   "image": "sep2",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.36,
+    0.38,
+    0.5
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Latin America, 20th century",
+    "es": "América Latina, siglo XX"
+   },
+   "subtitle": {
+    "en": "The headscarf",
+    "es": "El pañuelo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "To understand that call, go back to an island. In 1959, a few hundred men with beards come down from the mountains and take over Cuba. All over Latin America, the poor look at them with hope. And the rich, the generals, and Washington, with fear.",
+     "es": "Para entender esa llamada hay que volver a una isla. En 1959, unos cientos de barbudos bajan de la sierra y se quedan con Cuba. En toda América Latina, los pobres los miran con esperanza. Y los ricos, los generales, y Washington, con miedo."
+    }
+   ],
+   "image": "fid",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.35,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The fear",
+    "es": "El miedo"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Chile does it another way, with votes. In 1970 it elects a socialist, a doctor, Salvador Allende.",
+     "es": "Chile lo hace de otra manera, con votos. En 1970 elige a un socialista, un médico, Salvador Allende."
+    }
+   ],
+   "image": "alzo",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.7
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "On the eleventh of September, 1973, the army bombs its own president.",
+     "es": "El 11 de septiembre de 1973, el ejército bombardea a su propio presidente."
+    }
+   ],
+   "image": "golpe",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.42,
+    0.75
+   ],
+   "after": 0.7,
+   "cut": "hit",
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "These are his glasses.",
+     "es": "Estas son sus gafas."
+    }
+   ],
+   "image": "len",
+   "from": [
+    0.5,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.52,
+    0.4
+   ],
+   "after": 2,
+   "cut": "hit",
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "One after another, the countries of the south fall into the hands of soldiers. Paraguay, Brazil, Bolivia, Uruguay, Chile. And they help each other. If you escape from one, the next one hands you back.",
+     "es": "Uno detrás de otro, los países del sur caen en manos de los militares. Paraguay, Brasil, Bolivia, Uruguay, Chile. Y se ayudan entre ellos. Si te escapas de uno, el de al lado te devuelve."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     -60,
+     -10,
+     2.4
+    ],
+    "to": [
+     -62,
+     -30,
+     3.2
+    ],
+    "date": {
+     "en": "1976",
+     "es": "1976"
+    },
+    "marks": [
+     {
+      "at": [
+       -57.6,
+       -25.3
+      ],
+      "label": {
+       "en": "Paraguay",
+       "es": "Paraguay"
+      }
+     },
+     {
+      "at": [
+       -47.9,
+       -15.8
+      ],
+      "label": {
+       "en": "Brazil",
+       "es": "Brasil"
+      }
+     },
+     {
+      "at": [
+       -68.1,
+       -16.5
+      ],
+      "label": {
+       "en": "Bolivia",
+       "es": "Bolivia"
+      }
+     },
+     {
+      "at": [
+       -56.2,
+       -34.9
+      ],
+      "label": {
+       "en": "Uruguay",
+       "es": "Uruguay"
+      }
+     },
+     {
+      "at": [
+       -70.66,
+       -33.45
+      ],
+      "label": {
+       "en": "Chile",
+       "es": "Chile"
+      }
+     }
+    ]
+   },
+   "after": 0.5,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "And on the twenty-fourth of March, 1976, Argentina. These three men take power, and in the middle is General Videla.",
+     "es": "Y el 24 de marzo de 1976, Argentina. Estos tres hombres toman el poder, y el del centro es el general Videla."
+    }
+   ],
+   "image": "junta",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.42,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The disappeared",
+    "es": "Los desaparecidos"
+   },
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They have learnt something from Chile. They don't fill the stadiums with prisoners, where everyone can see them. People simply stop being there. A car comes at night. And afterwards nobody knows anything. There is no body, no judge, no prison. A new word is needed. The disappeared.",
+     "es": "Han aprendido algo de Chile. No llenan los estadios de presos, a la vista de todos. La gente, simplemente, deja de estar. Llega un coche de noche. Y después nadie sabe nada. No hay cuerpo, ni juez, ni cárcel. Hace falta una palabra nueva. Los desaparecidos."
+    }
+   ],
+   "image": "vid",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.46,
+    0.2,
+    0.35
+   ],
+   "after": 1.2,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "One is called Laura Carlotto. She studies history. They take her in November 1977. Her mother is the head of a primary school, and until then she has never been interested in politics.",
+     "es": "Una se llama Laura Carlotto. Estudia Historia. Se la llevan en noviembre de 1977. Su madre es la directora de una escuela, y hasta entonces no le había interesado la política."
+    }
+   ],
+   "image": "estb",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.74,
+    0.34,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The mothers look for them in police stations, in hospitals, in barracks. They begin to recognise each other in the queues. And one of them, Azucena Villaflor, says that alone they'll get nowhere. They must go to the square, in front of the president's window.",
+     "es": "Las madres los buscan en comisarías, en hospitales, en cuarteles. Empiezan a reconocerse en las colas. Y una, Azucena Villaflor, dice que solas no van a conseguir nada. Que hay que ir a la plaza, delante de la ventana del presidente."
+    }
+   ],
+   "image": "villa",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.27,
+    0.45
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "The square",
+    "es": "La plaza"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the thirtieth of April, 1977, there are about a dozen of them. The police come at once. It's forbidden to stand in groups.",
+     "es": "El 30 de abril de 1977 son una docena. La policía llega enseguida. Está prohibido quedarse parados en grupo."
+    }
+   ],
+   "image": "plaza",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.51,
+    0.45,
+    0.9
+   ],
+   "after": 0.4,
+   "ask": {
+    "q": {
+     "en": "You can't stand here. What do you do?",
+     "es": "No os podéis quedar aquí paradas. ¿Qué hacéis?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Go home",
+       "es": "Volver a casa"
+      },
+      "echo": {
+       "en": "That is what the police expected.",
+       "es": "Eso esperaba la policía."
+      }
+     },
+     {
+      "text": {
+       "en": "Then we won't stand still",
+       "es": "Pues no nos quedamos paradas"
+      },
+      "echo": {
+       "en": "They took each other by the arm, two by two, and began to walk.",
+       "es": "Se cogieron del brazo, de dos en dos, y empezaron a andar."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "So they walk. Round and round the square, every Thursday, at half past three.",
+     "es": "Así que andan. Vueltas y vueltas a la plaza, todos los jueves, a las tres y media."
+    }
+   ],
+   "image": "wk2",
+   "from": [
+    0.75,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.9
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "To recognise each other in a crowd, they need something that every mother has at home. They cover their heads with a nappy. One of their children's.",
+     "es": "Para reconocerse entre la gente necesitan algo que toda madre tenga en casa. Se ponen en la cabeza un pañal. De los de sus hijos."
+    }
+   ],
+   "image": "pan",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.5
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "The generals laugh, and call them the madwomen. Then they stop laughing. In December, a car comes for Azucena. She disappears for looking for the disappeared.",
+     "es": "Los generales se ríen, y las llaman las locas. Luego dejan de reírse. En diciembre, un coche va a por Azucena. Desaparece por buscar a los desaparecidos."
+    }
+   ],
+   "image": "villa",
+   "from": [
+    0.55,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.57,
+    0.26,
+    0.28
+   ],
+   "after": 1.8,
+   "cut": "hit",
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The next Thursday, the others are in the square.",
+     "es": "El jueves siguiente, las demás están en la plaza."
+    }
+   ],
+   "image": "wk1",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.36,
+    0.6
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In June 1978 the whole world is looking at Argentina. It's the World Cup. The final is played less than a mile from the naval school, where they torture prisoners. Argentina wins.",
+     "es": "En junio de 1978 el mundo entero mira a Argentina. Es el Mundial. La final se juega a poco más de un kilómetro de la escuela de la Marina, donde torturan a los presos. Gana Argentina."
+    }
+   ],
+   "image": "mund",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.24,
+    0.42,
+    0.8
+   ],
+   "after": 0.5,
+   "chapter": {
+    "en": "The World Cup",
+    "es": "El Mundial"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "That night some of the guards put prisoners into cars, and drive them around the city, to see how happy everyone is.",
+     "es": "Esa noche, unos guardias meten a varios presos en coches, y les dan una vuelta por la ciudad, para que vean lo contentos que están todos."
+    }
+   ],
+   "image": "mund",
+   "from": [
+    0.24,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.24,
+    0.34,
+    0.4
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "It was the twenty-fifth of June. The day after, in a military hospital, a prisoner has a baby. A boy. She calls him Guido, after her father. Then they take him away.",
+     "es": "Era 25 de junio. Al día siguiente, en un hospital militar, una presa tiene un niño. Lo llama Guido, como su padre. Luego se lo quitan."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     -58.38,
+     -34.61,
+     6
+    ],
+    "to": [
+     -58.38,
+     -34.61,
+     9.5
+    ],
+    "date": {
+     "en": "26 June 1978",
+     "es": "26 de junio de 1978"
+    },
+    "marks": [
+     {
+      "at": [
+       -58.38,
+       -34.61
+      ],
+      "label": {
+       "en": "Buenos Aires",
+       "es": "Buenos Aires"
+      }
+     }
+    ]
+   },
+   "after": 1.4,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Two months later, they give Laura's mother back the body of her daughter. About the child, nobody tells her anything. She finds out from prisoners who got out alive.",
+     "es": "Dos meses después, a la madre de Laura le devuelven el cuerpo de su hija. Del niño nadie le dice nada. Se entera por presas que salieron vivas."
+    }
+   ],
+   "image": "estb",
+   "from": [
+    0.74,
+    0.32,
+    0.45
+   ],
+   "to": [
+    0.74,
+    0.28,
+    0.28
+   ],
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "They did it with hundreds of babies. They gave them to other families, with other names, some of them to the same men who had killed their parents. And so there was another group in the square. The grandmothers.",
+     "es": "Lo hicieron con cientos de bebés. Se los dieron a otras familias, con otros nombres, algunos a los mismos que habían matado a sus padres. Y así hubo otro grupo en la plaza. Las abuelas."
+    }
+   ],
+   "image": "res82",
+   "from": [
+    0.2,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.75,
+    0.45,
+    0.7
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "The grandmothers",
+    "es": "Las abuelas"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But how do you recognise a child you've never seen? In 1982 two of them, and one was Laura's mother, travel to New York with a question for the scientists. With no father, and no mother. Would a grandmother's blood be enough?",
+     "es": "Pero ¿cómo se reconoce a un niño que no has visto nunca? En 1982 dos de ellas, y una era la madre de Laura, viajan a Nueva York con una pregunta para los científicos. Sin padre, y sin madre. ¿Bastaría con la sangre de una abuela?"
+    }
+   ],
+   "image": "est",
+   "from": [
+    0.55,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.67,
+    0.24,
+    0.4
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody had ever tried it. In 1984 they have the answer, and it's a formula. It has a name that isn't in any other science book. The grandparent index.",
+     "es": "No lo había probado nadie. En 1984 tienen la respuesta, y es una fórmula. Con un nombre que no se había visto en ningún libro de ciencia. El índice de abuelidad."
+    }
+   ],
+   "image": "est",
+   "from": [
+    0.45,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The generals had already fallen. They had started a war with Britain over some islands, and lost it. In 1983 there were elections. In 1985, those three men were sitting in front of a judge.",
+     "es": "Los generales ya habían caído. Habían empezado una guerra con el Reino Unido por unas islas, y la habían perdido. En 1983 hubo elecciones. En 1985, esos tres hombres estaban sentados delante de un tribunal."
+    }
+   ],
+   "image": "junta",
+   "from": [
+    0.48,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.8,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The children grew up. So the grandmothers changed the question. They stopped looking for them, and asked them to look. If you have doubts about who you are, call us.",
+     "es": "Los niños crecieron. Así que las abuelas cambiaron la pregunta. Dejaron de buscarlos, y les pidieron que buscaran ellos. Si tienes dudas de quién eres, llámanos."
+    }
+   ],
+   "image": "dudas",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 2010 a pianist from a small town plays in a concert for the grandmothers. And on the way home, he starts to wonder. In June 2014, on his birthday, somebody tells him. The people who brought you up aren't your parents.",
+     "es": "En 2010, un pianista de una ciudad pequeña toca en un concierto de las abuelas. Y le entran dudas. En junio de 2014, el día de su cumpleaños, alguien se lo dice. Los que te criaron no son tus padres."
+    }
+   ],
+   "image": "sep4",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The call",
+    "es": "La llamada"
+   },
+   "music": "03_parejo",
+   "ask": {
+    "q": {
+     "en": "Do you want to know who they were?",
+     "es": "¿Quieres saber quiénes eran?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes",
+       "es": "Sí"
+      },
+      "echo": {
+       "en": "He went to have the blood test.",
+       "es": "Fue a hacerse el análisis de sangre."
+      }
+     },
+     {
+      "text": {
+       "en": "No",
+       "es": "No"
+      },
+      "echo": {
+       "en": "Some of them say no, for years. The grandmothers wait.",
+       "es": "Algunos dicen que no, durante años. Las abuelas esperan."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "And in August, while he's playing, the phone rings. The result is positive, says a woman. You're Estela's grandson. And you're my nephew.",
+     "es": "Y en agosto, mientras toca, suena el teléfono. El resultado es positivo, dice una mujer. Eres el nieto de Estela. Y eres mi sobrino."
+    }
+   ],
+   "image": "sep2",
+   "from": [
+    0.4,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.36,
+    0.36,
+    0.35
+   ],
+   "after": 2.6
+  },
+  {
+   "say": [
+    {
+     "en": "She had been looking for him for thirty-six years.",
+     "es": "Llevaba treinta y seis años buscándolo."
+    }
+   ],
+   "image": "junto",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.48,
+    0.52,
+    0.5
+   ],
+   "after": 3
+  },
+  {
+   "say": [
+    {
+     "en": "He had always been asked where he got the music from, because nobody in his house played anything. His father, they told him now, had been a drummer.",
+     "es": "Siempre le preguntaban de dónde le venía la música, porque en su casa nadie tocaba nada. Su padre, le contaron ahora, tocaba la batería."
+    }
+   ],
+   "image": "ecu",
+   "from": [
+    0.35,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.72,
+    0.42,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "They have found a hundred and forty. There are about three hundred left. They're nearly fifty now, and most of them don't know. And in the square, on Thursdays, at half past three, they still walk.",
+     "es": "Han encontrado a ciento cuarenta. Faltan unos trescientos. Tienen ya casi cincuenta años, y la mayoría no lo sabe. Y en la plaza, los jueves, a las tres y media, siguen andando."
+    }
+   ],
+   "image": "suelo",
+   "from": [
+    0.55,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

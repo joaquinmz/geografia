@@ -1,0 +1,1078 @@
+{
+ "id": "e05-constitucion-1812",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of Spain": "#c9973f",
+  "First French Empire": "#5a7fb5"
+ },
+ "images": {
+  "king": {
+   "file": "Fernando VII, by López.jpg",
+   "author": "Vicente López Portaña",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ferdinand VII, by Vicente López",
+    "es": "Fernando VII, de Vicente López"
+   }
+  },
+  "fam": {
+   "file": "La familia de Carlos IV, por Francisco de Goya.jpg",
+   "author": "Francisco Goya",
+   "license": "Public domain",
+   "caption": {
+    "en": "Charles IV and his family, 1800, by Francisco de Goya",
+    "es": "Carlos IV y su familia, 1800, de Francisco de Goya"
+   }
+  },
+  "nap": {
+   "file": "Napoleon I of France by Andrea Appiani.jpg",
+   "author": "Andrea Appiani",
+   "license": "Public domain",
+   "caption": {
+    "en": "Napoleon, by Andrea Appiani",
+    "es": "Napoleón, de Andrea Appiani"
+   }
+  },
+  "may2": {
+   "file": "El dos de mayo de 1808 en Madrid.jpg",
+   "author": "Francisco Goya",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Second of May 1808, by Francisco de Goya",
+    "es": "El dos de mayo de 1808, de Francisco de Goya"
+   }
+  },
+  "may3": {
+   "file": "El Tres de Mayo, by Francisco de Goya, from Prado thin black margin.jpg",
+   "author": "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg: Francisco de Goya derivative work: Papa Lima Whiskey 2",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Third of May 1808, by Francisco de Goya",
+    "es": "El tres de mayo de 1808, de Francisco de Goya"
+   }
+  },
+  "yo": {
+   "file": "Prado - Los Desastres de la Guerra - No. 44 - Yo lo vi.jpg",
+   "author": "Francisco Goya",
+   "license": "Public domain",
+   "caption": {
+    "en": "I saw it, from The Disasters of War, by Francisco de Goya",
+    "es": "Yo lo vi, de Los desastres de la guerra, de Francisco de Goya"
+   }
+  },
+  "mira": {
+   "file": "Prado - Los Desastres de la Guerra - No. 26 - No se puede mirar.jpg",
+   "author": "Francisco Goya",
+   "license": "Public domain",
+   "caption": {
+    "en": "One cannot look at this, from The Disasters of War, by Francisco de Goya",
+    "es": "No se puede mirar, de Los desastres de la guerra, de Francisco de Goya"
+   }
+  },
+  "emp": {
+   "file": "Juan Martín Díez.jpg",
+   "author": "Salvador Martínez Cubells",
+   "license": "Public domain",
+   "caption": {
+    "en": "Juan Martín, El Empecinado, by Salvador Martínez Cubells",
+    "es": "Juan Martín, el Empecinado, de Salvador Martínez Cubells"
+   }
+  },
+  "zar": {
+   "file": "Santa Engracia - Lejeune (cropped).jpg",
+   "author": "Louis-François, Baron Lejeune",
+   "license": "Public domain",
+   "caption": {
+    "en": "The siege of Zaragoza, by Louis-François Lejeune",
+    "es": "El sitio de Zaragoza, de Louis-François Lejeune"
+   }
+  },
+  "plan": {
+   "file": "17th century hand drawn map of Planta De Cadis. Cadiz, Spanien.jpg",
+   "author": "Leonardus de Ferrarys",
+   "license": "Public domain",
+   "caption": {
+    "en": "Cádiz, on a 17th-century map",
+    "es": "Cádiz, en un mapa del siglo XVII"
+   }
+  },
+  "jur": {
+   "file": "El juramento de las Cortes de Cádiz en 1810.jpg",
+   "author": "José Casado del Alisal",
+   "license": "Public domain",
+   "caption": {
+    "en": "The oath of the Cortes, 1810, by José Casado del Alisal",
+    "es": "El juramento de las Cortes, 1810, de José Casado del Alisal"
+   }
+  },
+  "mex": {
+   "file": "Vista de la gran plaza de México alrededor de 1800.jpg",
+   "author": "Theubet de Beauchamp",
+   "license": "Public domain",
+   "caption": {
+    "en": "The main square of Mexico City, around 1800",
+    "es": "La plaza mayor de México, hacia 1800"
+   }
+  },
+  "proc": {
+   "file": "Cortes de cadiz.jpg",
+   "author": "Salvador Viniegra",
+   "license": "Public domain",
+   "caption": {
+    "en": "The constitution is read out in Cádiz, by Salvador Viniegra",
+    "es": "Se lee la Constitución en Cádiz, de Salvador Viniegra"
+   }
+  },
+  "book": {
+   "file": "Constitucion Cadiz 1812.png",
+   "author": "Cortes de Cádiz",
+   "license": "Public domain",
+   "caption": {
+    "en": "The constitution of 1812",
+    "es": "La Constitución de 1812"
+   }
+  },
+  "alle": {
+   "file": "Truth, Time and History (Francisco Goya Y Lucientes) - Nationalmuseum - 22643.tif",
+   "author": "Francisco Goya",
+   "license": "Public domain",
+   "caption": {
+    "en": "Truth, Time and History, by Francisco de Goya",
+    "es": "La Verdad, el Tiempo y la Historia, de Francisco de Goya"
+   }
+  },
+  "derog": {
+   "file": "Derogación de la Constitución de 1812 por Fernando VII en el palacio de Cervelló 01.jpg",
+   "author": "Dorieo",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ferdinand VII abolishes the constitution, Valencia",
+    "es": "Fernando VII deroga la Constitución, Valencia"
+   }
+  },
+  "mon": {
+   "file": "Monumento a la Constitución de 1812, Cádiz, España, 2015-12-08, DD 80.JPG",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The monument to the constitution, Cádiz",
+    "es": "El monumento a la Constitución, Cádiz"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "A castle in France, the fifteenth of August, 1809. There is a party. It's Napoleon's birthday. The man who has organised it lives here, very comfortably. He raises his glass to the emperor, and to his victories.",
+     "es": "Un castillo en Francia, 15 de agosto de 1809. Hay fiesta. Es el cumpleaños de Napoleón. El hombre que la ha organizado vive aquí, muy cómodo. Levanta su copa por el emperador, y por sus victorias."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     2,
+     46,
+     5
+    ],
+    "to": [
+     1.565,
+     47.16,
+     8
+    ],
+    "date": {
+     "en": "15 August 1809",
+     "es": "15 de agosto de 1809"
+    },
+    "marks": [
+     {
+      "at": [
+       1.565,
+       47.16
+      ],
+      "label": {
+       "en": "Valençay",
+       "es": "Valençay"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "His victories in Spain. The man with the glass is Ferdinand the Seventh, king of Spain.",
+     "es": "Sus victorias en España. El hombre de la copa es Fernando VII, rey de España."
+    }
+   ],
+   "image": "king",
+   "from": [
+    0.52,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.2,
+    0.35
+   ],
+   "after": 1.4,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "And that same day, in his own country, there are people being shot who die shouting his name. They don't know about the party. They call him the Desired One.",
+     "es": "Y ese mismo día, en su país, hay gente a la que fusilan y que muere gritando su nombre. No saben nada de la fiesta. Lo llaman el Deseado."
+    }
+   ],
+   "image": "mira",
+   "from": [
+    0.4,
+    0.52,
+    0.8
+   ],
+   "to": [
+    0.58,
+    0.55,
+    0.6
+   ],
+   "after": 1.3,
+   "music": "07_parejo"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Constitution of 1812",
+    "es": "La Constitución de 1812"
+   },
+   "subtitle": {
+    "en": "The Desired One",
+    "es": "El Deseado"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Go back a year. This is the family. The father, King Charles. The mother, who gives the orders. On the left, in blue, the son. He has been waiting for the throne for a long time, and he is tired of waiting.",
+     "es": "Un año antes. Esta es la familia. El padre, el rey Carlos. La madre, que es la que manda. A la izquierda, de azul, el hijo. Lleva mucho tiempo esperando el trono, y se ha cansado de esperar."
+    }
+   ],
+   "image": "fam",
+   "from": [
+    0.62,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.2,
+    0.42,
+    0.45
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The family",
+    "es": "La familia"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In March 1808, he takes it. A riot, one night, at the palace of Aranjuez. The father signs, and then says that he was forced to. So the two of them go to complain to the same judge, the most powerful man in Europe, who already has an army inside Spain.",
+     "es": "En marzo de 1808 se lo queda. Un motín, una noche, en el palacio de Aranjuez. El padre firma, y luego dice que lo obligaron. Así que los dos van a quejarse al mismo juez, el hombre más poderoso de Europa, que ya tiene un ejército dentro de España."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     -3.7,
+     41,
+     6
+    ],
+    "to": [
+     -1.8,
+     43,
+     6.4
+    ],
+    "date": {
+     "en": "March – May 1808",
+     "es": "Marzo – mayo de 1808"
+    },
+    "route": [
+     [
+      [
+       -3.6,
+       40.03
+      ],
+      [
+       -3.7,
+       40.42
+      ],
+      [
+       -3.7,
+       42.34
+      ],
+      [
+       -1.474,
+       43.49
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -3.7,
+       40.42
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     },
+     {
+      "at": [
+       -1.474,
+       43.49
+      ],
+      "label": {
+       "en": "Bayonne",
+       "es": "Bayona"
+      }
+     },
+     {
+      "at": [
+       -3.6,
+       40.03
+      ],
+      "label": {
+       "en": "Aranjuez",
+       "es": "Aranjuez"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Napoleon listens to them both. He looks at the father, and he looks at the son. And in a week he takes the crown off the two of them, and gives it to his brother.",
+     "es": "Napoleón los escucha a los dos. Mira al padre, y mira al hijo. Y en una semana les quita la corona a los dos, y se la da a su hermano."
+    }
+   ],
+   "image": "nap",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.45
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In Madrid, the people have understood it before their kings. On the second of May, 1808, they go for the emperor's cavalry with knives.",
+     "es": "En Madrid, la gente lo ha entendido antes que sus reyes. El 2 de mayo de 1808 se lanzan contra la caballería del emperador con navajas."
+    }
+   ],
+   "image": "may2",
+   "from": [
+    0.62,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.36,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "06_intenso",
+   "chapter": {
+    "en": "The people",
+    "es": "El pueblo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "That night, they shoot anyone they find. This man has no name. He has a white shirt, he has his arms open, and he is looking at the people who are going to kill him.",
+     "es": "Esa noche fusilan a todo el que encuentran. Este hombre no tiene nombre. Tiene una camisa blanca, tiene los brazos abiertos, y está mirando a los que lo van a matar."
+    }
+   ],
+   "image": "may3",
+   "from": [
+    0.62,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.33,
+    0.47,
+    0.45
+   ],
+   "after": 1.8,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "There is no king, no government, and hardly any army. So everyone fights wherever they are. In the villages, in the mountains, in small groups, at night. The Spanish have a word for a little war. Guerrilla. The whole world has used it since.",
+     "es": "No hay rey, ni gobierno, ni casi ejército. Así que cada uno pelea donde está. En los pueblos, en los montes, en grupos pequeños, de noche. En español, una guerra pequeña se llama guerrilla. Desde entonces lo dice el mundo entero."
+    }
+   ],
+   "image": "emp",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.42
+   ],
+   "after": 0.7,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Zaragoza doesn't surrender. They have to take it street by street, and then room by room.",
+     "es": "Zaragoza no se rinde. Hay que tomarla calle a calle, y luego habitación a habitación."
+    }
+   ],
+   "image": "zar",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.75,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "An old, deaf painter draws what both sides are doing. Under one of the plates he writes only this. I saw it.",
+     "es": "Un pintor viejo y sordo dibuja lo que hacen los unos y los otros. Debajo de una de las láminas escribe solo esto. Yo lo vi."
+    }
+   ],
+   "image": "yo",
+   "from": [
+    0.24,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.62,
+    0.6,
+    0.62
+   ],
+   "after": 1.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "By 1810 the French have nearly everything. All that is left is this, in the south. A city on the end of a strip of sand, with the sea all round it, and the British ships behind.",
+     "es": "En 1810 los franceses lo tienen casi todo. Queda esto, en el sur. Una ciudad en la punta de una lengua de arena, con el mar por todas partes, y los barcos ingleses detrás."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     -4,
+     40,
+     5.4
+    ],
+    "to": [
+     -6.25,
+     36.5,
+     9.6
+    ],
+    "date": {
+     "en": "1810",
+     "es": "1810"
+    },
+    "marks": [
+     {
+      "at": [
+       -6.29,
+       36.53
+      ],
+      "label": {
+       "en": "Cádiz",
+       "es": "Cádiz"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The last city",
+    "es": "La última ciudad"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And there, with the country occupied and the king missing, some three hundred men come together to answer a question. If there is no king, who is in charge?",
+     "es": "Y allí, con el país ocupado y sin rey, se van juntando unos trescientos hombres para contestar a una pregunta. Si no hay rey, ¿quién manda?"
+    }
+   ],
+   "image": "jur",
+   "from": [
+    0.22,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.55,
+    0.8
+   ],
+   "after": 0.5,
+   "ask": {
+    "q": {
+     "en": "What would you have said?",
+     "es": "¿Tú qué habrías dicho?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The king, wherever he is",
+       "es": "El rey, esté donde esté"
+      },
+      "echo": {
+       "en": "Many of them thought so. They swore to be loyal to him, too.",
+       "es": "Muchos lo pensaban. Y también le juraron lealtad."
+      }
+     },
+     {
+      "text": {
+       "en": "The nation",
+       "es": "La nación"
+      },
+      "echo": {
+       "en": "They voted it the very first day. Nobody in Spain had ever said it out loud.",
+       "es": "Lo votaron el primer día. En España nadie lo había dicho nunca en voz alta."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "There are priests, lawyers, soldiers. And something that no parliament in Europe had. Deputies from America, who have crossed an ocean, or who are standing in for the ones who haven't arrived.",
+     "es": "Hay curas, abogados, militares. Y algo que no tenía ningún parlamento de Europa. Diputados de América, que han cruzado un océano, o que sustituyen a los que no han llegado."
+    }
+   ],
+   "image": "mex",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Outside, the French have built giant mortars. The shells fall short, or they don't go off. The women of Cádiz, people sang, used the lead from the bombs to curl their hair.",
+     "es": "Fuera, los franceses han construido unos morteros gigantes. Las bombas se quedan cortas, o no explotan. Con las bombas que tiran los fanfarrones, cantaban, se hacen las gaditanas tirabuzones."
+    }
+   ],
+   "image": "plan",
+   "from": [
+    0.35,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.65,
+    0.4,
+    0.7
+   ],
+   "after": 0.8,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the nineteenth of March, 1812, in the street, they read out the result.",
+     "es": "El 19 de marzo de 1812, en la calle, leen el resultado."
+    }
+   ],
+   "image": "proc",
+   "from": [
+    0.2,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.68,
+    0.45,
+    0.8
+   ],
+   "after": 1,
+   "cut": "hit",
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Three hundred and eighty-four articles. The king can't make the laws on his own. The judges aren't his. You can print what you think. And nearly every man, rich or poor, has a vote.",
+     "es": "Trescientos ochenta y cuatro artículos. El rey no puede hacer las leyes él solo. Los jueces no son suyos. Puedes imprimir lo que piensas. Y casi todos los hombres, ricos o pobres, votan."
+    }
+   ],
+   "image": "book",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.42,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Not the women. Not the slaves. They argued for days about the black and mixed-race people of America, and left most of them out. And there was to be one religion, for ever. It was one of the freest constitutions of its time, and it had all that inside.",
+     "es": "Las mujeres, no. Los esclavos, no. De los negros y mulatos de América discutieron durante días, y dejaron fuera a la mayoría. Y habría una sola religión, para siempre. Era una de las constituciones más libres de su época, y llevaba todo eso dentro."
+    }
+   ],
+   "image": "alle",
+   "from": [
+    0.42,
+    0.38,
+    0.6
+   ],
+   "to": [
+    0.36,
+    0.35,
+    0.42
+   ],
+   "after": 1,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It was Saint Joseph's day. In Spain, every José is a Pepe. So the people called it la Pepa, as if she were a neighbour.",
+     "es": "Era el día de San José. En España, todo José es Pepe. Así que la gente la llamó la Pepa, como si fuera una vecina."
+    }
+   ],
+   "image": "mon",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And they won the war. In 1814, Napoleon, who has nothing left, lets his guest go home. The Desired One is coming back.",
+     "es": "Y ganaron la guerra. En 1814, Napoleón, al que ya no le queda nada, deja irse a su invitado. Vuelve el Deseado."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     1.6,
+     46,
+     5
+    ],
+    "to": [
+     -0.4,
+     40.2,
+     6
+    ],
+    "date": {
+     "en": "Spring 1814",
+     "es": "Primavera de 1814"
+    },
+    "route": [
+     [
+      [
+       1.565,
+       47.16
+      ],
+      [
+       1.44,
+       43.6
+      ],
+      [
+       2.9,
+       42.4
+      ],
+      [
+       2.82,
+       41.98
+      ],
+      [
+       -0.88,
+       41.65
+      ],
+      [
+       -0.38,
+       39.47
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       1.565,
+       47.16
+      ],
+      "label": {
+       "en": "Valençay",
+       "es": "Valençay"
+      }
+     },
+     {
+      "at": [
+       -0.38,
+       39.47
+      ],
+      "label": {
+       "en": "Valencia",
+       "es": "Valencia"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The king",
+    "es": "El rey"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In Valencia, the people take the horses off his carriage, and pull it themselves. They have fought for six years to have him. And they say that some of them shouted, long live our chains.",
+     "es": "En Valencia, la gente desengancha los caballos de su carroza y tira de ella con sus brazos. Han peleado seis años por tenerlo. Y dicen que algunos gritaban: ¡vivan las cadenas!"
+    }
+   ],
+   "image": "king",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.52,
+    0.3,
+    0.5
+   ],
+   "after": 1.3,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the fourth of May he signs a decree. The constitution is worth nothing. It's as if all of that had never happened, it says, and had been taken out of time.",
+     "es": "El 4 de mayo firma un decreto. La Constitución no vale nada. Como si no hubiesen pasado jamás tales actos, dice, y se quitasen de en medio del tiempo."
+    }
+   ],
+   "image": "derog",
+   "from": [
+    0.32,
+    0.42,
+    0.62
+   ],
+   "to": [
+    0.62,
+    0.42,
+    0.55
+   ],
+   "after": 1.5
+  },
+  {
+   "say": [
+    {
+     "en": "A week later, at night, they go from door to door in Madrid, arresting the men who had voted. That same year, the deaf painter finishes this picture. It's for the king.",
+     "es": "Una semana después, de noche, van casa por casa en Madrid, deteniendo a los que habían votado. Ese mismo año, el pintor sordo termina este cuadro. Es para el rey."
+    }
+   ],
+   "image": "may3",
+   "from": [
+    0.75,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.33,
+    0.42,
+    0.28
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In 1820 some soldiers make him bring it back. Let us walk, says Ferdinand, and I the first, along the path of the constitution. Three years later he comes back with a French army, and hangs the soldier who began it.",
+     "es": "En 1820 unos militares le obligan a devolverla. Marchemos francamente, dice Fernando, y yo el primero, por la senda constitucional. Tres años después vuelve con un ejército francés, y ahorca al militar que lo empezó."
+    }
+   ],
+   "map": {
+    "year": 1820,
+    "from": [
+     -2,
+     43,
+     5.4
+    ],
+    "to": [
+     -5,
+     38,
+     5.8
+    ],
+    "date": {
+     "en": "1820 – 1823",
+     "es": "1820 – 1823"
+    },
+    "route": [
+     [
+      [
+       -1.474,
+       43.49
+      ],
+      [
+       -3.7,
+       42.34
+      ],
+      [
+       -3.7,
+       40.42
+      ],
+      [
+       -5.98,
+       37.39
+      ],
+      [
+       -6.29,
+       36.53
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -3.7,
+       40.42
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     },
+     {
+      "at": [
+       -6.29,
+       36.53
+      ],
+      "label": {
+       "en": "Cádiz",
+       "es": "Cádiz"
+      }
+     }
+    ]
+   },
+   "after": 1,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "But you can't take a book out of time. It had already got on a ship. Mexico looked at it to write its own. So did Portugal, and several states of Italy. Even Norway.",
+     "es": "Pero un libro no se puede quitar de en medio del tiempo. Ya había subido a un barco. México la miró para escribir la suya. Y Portugal, y varios Estados de Italia. Y hasta Noruega."
+    }
+   ],
+   "map": {
+    "year": 1820,
+    "from": [
+     -30,
+     38,
+     2.6
+    ],
+    "to": [
+     -40,
+     36,
+     2.2
+    ],
+    "date": {
+     "en": "After 1812",
+     "es": "Después de 1812"
+    },
+    "route": [
+     [
+      [
+       -6.29,
+       36.53
+      ],
+      [
+       -28,
+       30
+      ],
+      [
+       -66,
+       22
+      ],
+      [
+       -96.1,
+       19.2
+      ],
+      [
+       -99.13,
+       19.43
+      ]
+     ],
+     [
+      [
+       -6.29,
+       36.53
+      ],
+      [
+       -9.6,
+       37
+      ],
+      [
+       -9.14,
+       38.72
+      ]
+     ],
+     [
+      [
+       -6.29,
+       36.53
+      ],
+      [
+       -10.5,
+       40
+      ],
+      [
+       -6,
+       48.6
+      ],
+      [
+       3,
+       53
+      ],
+      [
+       8,
+       57.5
+      ],
+      [
+       10.75,
+       59.9
+      ]
+     ],
+     [
+      [
+       -6.29,
+       36.53
+      ],
+      [
+       0,
+       37.6
+      ],
+      [
+       14.25,
+       40.84
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -6.29,
+       36.53
+      ],
+      "label": {
+       "en": "Cádiz",
+       "es": "Cádiz"
+      }
+     },
+     {
+      "at": [
+       -99.13,
+       19.43
+      ],
+      "label": {
+       "en": "Mexico",
+       "es": "México"
+      }
+     },
+     {
+      "at": [
+       10.75,
+       59.9
+      ],
+      "label": {
+       "en": "Norway",
+       "es": "Noruega"
+      }
+     }
+    ]
+   },
+   "after": 0.8,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Its second article is one sentence long. They wrote it with the guns going off, for a king who was in a castle, drinking to the enemy. The Spanish nation is free and independent, and it is not, and can never be, the property of any family, or any person.",
+     "es": "El segundo artículo es una sola frase. La escribieron con los cañones sonando, para un rey que estaba en un castillo, brindando por el enemigo. La nación española es libre e independiente, y no es ni puede ser patrimonio de ninguna familia ni persona."
+    }
+   ],
+   "image": "proc",
+   "from": [
+    0.68,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "after": 3.5,
+   "music": "03_parejo"
+  }
+ ]
+}

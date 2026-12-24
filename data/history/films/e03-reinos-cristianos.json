@@ -1,0 +1,1190 @@
+{
+ "id": "e03-reinos-cristianos",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Emirate of Córdoba": "#3f8f6b",
+  "Caliphate of Córdoba": "#3f8f6b",
+  "Almoravid Dynasty": "#3f8f6b",
+  "Almohad Caliphate": "#3f8f6b",
+  "Emirate of Granada": "#3f8f6b",
+  "Taifa of Seville": "#3f8f6b",
+  "Kingdom of Asturias": "#c9973f",
+  "Kingdom of León": "#c9973f",
+  "Kingdom of Castile": "#c9973f",
+  "Crown of Castile": "#c9973f",
+  "Crown of Aragon": "#b5483a",
+  "Kingdom of Aragon": "#b5483a",
+  "Kingdom of Portugal": "#5a7fb5",
+  "Kingdom of Navarre": "#8a6bb0"
+ },
+ "images": {
+  "chess": {
+   "file": "ChristianAndMuslimPlayingChess-cropped2.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A game of chess, from the book of games of Alfonso X, 1283",
+    "es": "Una partida de ajedrez, del libro de los juegos de Alfonso X, 1283"
+   }
+  },
+  "pelayo": {
+   "file": "El rey Don Pelayo en Covadonga (Museo del Prado).jpg",
+   "author": "Luis de Madrazo",
+   "license": "Public domain",
+   "caption": {
+    "en": "Pelayo at Covadonga, by Luis de Madrazo, 19th century",
+    "es": "Pelayo en Covadonga, de Luis de Madrazo, siglo XIX"
+   }
+  },
+  "cave": {
+   "file": "Santa Cueva de Covadonga.jpg",
+   "author": "E. Corvilla",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The cave of Covadonga, Asturias",
+    "es": "La cueva de Covadonga, Asturias"
+   }
+  },
+  "hut": {
+   "file": "Somiedo.jpg",
+   "author": "No machine-readable author provided. Balasturias assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Somiedo, Asturias",
+    "es": "Somiedo, Asturias"
+   }
+  },
+  "mata": {
+   "file": "SantiagoMatamoros.jpg",
+   "author": "Photograph by Error",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Saint James as a soldier",
+    "es": "Santiago, vestido de soldado"
+   }
+  },
+  "codex": {
+   "file": "Codex Calixtinus.jpg",
+   "author": "Certo Xornal from Ribeira, Galicia, España",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Saint James, in a 12th-century book",
+    "es": "Santiago, en un libro del siglo XII"
+   }
+  },
+  "toledo": {
+   "file": "Alfonso VI reconquista Toledo.JPG",
+   "author": "CarlosVdeHabsburgo",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Alfonso VI enters Toledo, tiles in Seville, 20th century",
+    "es": "Alfonso VI entra en Toledo, azulejos de Sevilla, siglo XX"
+   }
+  },
+  "jaume": {
+   "file": "Jaume I, Cantigas de Santa Maria, s.XIII.jpg",
+   "author": "Alphonse X of Castile",
+   "license": "Public domain",
+   "caption": {
+    "en": "King James of Aragon and his Muslim subjects, 13th century",
+    "es": "Jaime I de Aragón y sus súbditos musulmanes, siglo XIII"
+   }
+  },
+  "navas": {
+   "file": "Batalla de las Navas de Tolosa, por Francisco van Halen.jpg",
+   "author": "Francisco de Paula Van Halen",
+   "license": "Public domain",
+   "caption": {
+    "en": "Las Navas de Tolosa, by Francisco van Halen, 19th century",
+    "es": "Las Navas de Tolosa, de Francisco van Halen, siglo XIX"
+   }
+  },
+  "sev": {
+   "file": "Capture de Séville par Ferdinand III.jpg",
+   "author": "Francisco Pacheco",
+   "license": "Public domain",
+   "caption": {
+    "en": "The surrender of Seville, by Francisco Pacheco",
+    "es": "La rendición de Sevilla, de Francisco Pacheco"
+   }
+  },
+  "ceil": {
+   "file": "Nasrid Palaces, Alhambra, Granada (Spain).jpg",
+   "author": "Heparina1985",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A ceiling in the Alhambra",
+    "es": "Un techo de la Alhambra"
+   }
+  },
+  "garden": {
+   "file": "Patio de la Acequia (Generalife) - DSC07863 (slightly cropped and sharpened).jpg",
+   "author": "Daderot",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Generalife, Granada",
+    "es": "El Generalife, Granada"
+   }
+  },
+  "wed": {
+   "file": "Ferdinand of Aragon, Isabella of Castile (cropped).jpg",
+   "author": "anonymous",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ferdinand and Isabella",
+    "es": "Fernando e Isabel"
+   }
+  },
+  "surr": {
+   "file": "La Rendición de Granada - Pradilla.jpg",
+   "author": "Francisco Pradilla y Ortiz",
+   "license": "Public domain",
+   "caption": {
+    "en": "The surrender of Granada, by Francisco Pradilla, 1882",
+    "es": "La rendición de Granada, de Francisco Pradilla, 1882"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "There is an army outside Seville. The king of the Christians, Alfonso, has come to take the city. And a man walks out of the gate, alone, with a box under his arm.",
+     "es": "Hay un ejército a las puertas de Sevilla. El rey de los cristianos, Alfonso, ha venido a quedarse con la ciudad. Y por la puerta sale un hombre, solo, con una caja debajo del brazo."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     -4.5,
+     41,
+     5.6
+    ],
+    "to": [
+     -5.9,
+     37.6,
+     8
+    ],
+    "date": {
+     "en": "Around 1080",
+     "es": "Hacia 1080"
+    },
+    "route": [
+     [
+      [
+       -5.57,
+       42.6
+      ],
+      [
+       -5.66,
+       40.96
+      ],
+      [
+       -6.34,
+       38.92
+      ],
+      [
+       -5.99,
+       37.39
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -5.99,
+       37.39
+      ],
+      "label": {
+       "en": "Seville",
+       "es": "Sevilla"
+      }
+     },
+     {
+      "at": [
+       -5.57,
+       42.6
+      ],
+      "label": {
+       "en": "León",
+       "es": "León"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It's a chess set. The most beautiful one that anybody has ever seen. The man is a poet, he is called Ibn Ammar, and he makes the king an offer. One game. The winner asks for whatever he wants.",
+     "es": "Es un ajedrez. El más bonito que nadie ha visto nunca. El hombre es poeta, se llama Ibn Ammar, y le hace una oferta al rey. Una partida. El que gane pide lo que quiera."
+    }
+   ],
+   "image": "chess",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Christian kingdoms",
+    "es": "Los reinos cristianos"
+   },
+   "subtitle": {
+    "en": "The game",
+    "es": "La partida"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "That's how a Moroccan historian told it, more than a century later. Perhaps it never happened. But keep the picture, because it explains the next eight hundred years better than any battle. Two people, sitting at the same table. And both of them want to win.",
+     "es": "Así lo contó un historiador marroquí, más de un siglo después. A lo mejor no pasó nunca. Pero quédate con la imagen, porque explica ocho siglos mejor que cualquier batalla. Dos personas, sentadas a la misma mesa. Y las dos quieren ganar."
+    }
+   ],
+   "image": "chess",
+   "from": [
+    0.18,
+    0.5,
+    1
+   ],
+   "to": [
+    0.84,
+    0.5,
+    1
+   ],
+   "after": 0.9,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Start again, with all the pieces on one side. In 711, an army crosses from Africa. In a few years it holds nearly all of the peninsula. On this board, there is only a corner left.",
+     "es": "Empecemos otra vez, con todas las piezas de un lado. En el 711, un ejército cruza desde África. En pocos años tiene casi toda la península. En este tablero queda solo una esquina."
+    }
+   ],
+   "map": {
+    "year": 700,
+    "from": [
+     -5,
+     36.5,
+     5.6
+    ],
+    "to": [
+     -5.3,
+     42.6,
+     6.4
+    ],
+    "date": {
+     "en": "711 – 722",
+     "es": "711 – 722"
+    },
+    "route": [
+     [
+      [
+       -5.5,
+       35.8
+      ],
+      [
+       -5.4,
+       36.2
+      ],
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       -5.57,
+       42.6
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -5.06,
+       43.31
+      ],
+      "label": {
+       "en": "Covadonga",
+       "es": "Covadonga"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The corner",
+    "es": "La esquina"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It rains a lot here, and there isn't much to steal. In 722, or near it, in these valleys, some people with a leader called Pelayo beat a group of soldiers who had come to collect.",
+     "es": "Aquí llueve mucho, y no hay gran cosa que robar. En el 722, más o menos, en estos valles, una gente con un jefe llamado Pelayo derrota a un grupo de soldados que venían a cobrar."
+    }
+   ],
+   "image": "hut",
+   "from": [
+    0.3,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "For one side, a skirmish. A Muslim chronicle says there were thirty savages on a rock, living on honey, and that it wasn't worth the climb.",
+     "es": "Para unos, una escaramuza. Una crónica musulmana dice que eran treinta salvajes en una peña, que vivían de miel, y que no merecía la pena subir."
+    }
+   ],
+   "image": "cave",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "For the other side, it was the beginning of everything. That's how they painted it, eleven hundred years later.",
+     "es": "Para los otros, fue el principio de todo. Así lo pintaron, mil cien años después."
+    }
+   ],
+   "image": "pelayo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.9,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They needed a story, and around the year 820 they found one. In a field at the end of the world, somebody finds an old tomb. The bishop looks at it and says that it is Saint James, one of the twelve.",
+     "es": "Les hacía falta una historia, y hacia el año 820 la encuentran. En un campo del fin del mundo aparece una tumba antigua. El obispo la mira y dice que es la de Santiago, uno de los doce."
+    }
+   ],
+   "image": "codex",
+   "from": [
+    0.42,
+    0.48,
+    0.75
+   ],
+   "to": [
+    0.42,
+    0.47,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Half of Europe comes on foot to see it. Bridges go up, and inns, and towns. With the pilgrims come masons, money and ideas. The corner has a door.",
+     "es": "Media Europa va andando a verla. Se levantan puentes, posadas, pueblos. Con los peregrinos llegan canteros, dinero e ideas. La esquina ya tiene una puerta."
+    }
+   ],
+   "map": {
+    "year": 1100,
+    "from": [
+     2.3,
+     45.5,
+     5
+    ],
+    "to": [
+     -5,
+     42.7,
+     5.8
+    ],
+    "date": {
+     "en": "The road to Santiago",
+     "es": "El Camino de Santiago"
+    },
+    "route": [
+     [
+      [
+       2.35,
+       48.85
+      ],
+      [
+       0.34,
+       46.58
+      ],
+      [
+       -0.57,
+       44.84
+      ],
+      [
+       -1.24,
+       43.16
+      ],
+      [
+       -1.64,
+       42.82
+      ],
+      [
+       -3.7,
+       42.34
+      ],
+      [
+       -5.57,
+       42.6
+      ],
+      [
+       -8.54,
+       42.88
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -8.54,
+       42.88
+      ],
+      "label": {
+       "en": "Santiago",
+       "es": "Santiago"
+      }
+     },
+     {
+      "at": [
+       2.35,
+       48.85
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     }
+    ]
+   },
+   "after": 0.5,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And in the war stories, the fisherman from Galilee gets a horse and a sword.",
+     "es": "Y en las historias de guerra, al pescador de Galilea le ponen un caballo y una espada."
+    }
+   ],
+   "image": "mata",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Around the year 1000, the south is still the great power. And then it breaks, by itself. The caliphate of Córdoba falls apart into more than twenty little kingdoms, each one with its own court, its own poets, and its own fear.",
+     "es": "Hacia el año 1000, el sur sigue siendo la gran potencia. Y entonces se rompe, él solo. El califato de Córdoba se deshace en más de veinte reinos pequeños, cada uno con su corte, sus poetas y su miedo."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     -4,
+     38.4,
+     5.6
+    ],
+    "to": [
+     -3.6,
+     39.2,
+     6.2
+    ],
+    "date": {
+     "en": "After 1031",
+     "es": "Después de 1031"
+    },
+    "marks": [
+     {
+      "at": [
+       -5.99,
+       37.39
+      ],
+      "label": {
+       "en": "Seville",
+       "es": "Sevilla"
+      }
+     },
+     {
+      "at": [
+       -4.02,
+       39.86
+      ],
+      "label": {
+       "en": "Toledo",
+       "es": "Toledo"
+      }
+     },
+     {
+      "at": [
+       -0.88,
+       41.65
+      ],
+      "label": {
+       "en": "Zaragoza",
+       "es": "Zaragoza"
+      }
+     },
+     {
+      "at": [
+       -3.6,
+       37.18
+      ],
+      "label": {
+       "en": "Granada",
+       "es": "Granada"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The rent",
+    "es": "El alquiler"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The kings of the north make a discovery. You don't have to conquer a rich man. You can charge him for not conquering him.",
+     "es": "Los reyes del norte hacen un descubrimiento. A un rico no hace falta conquistarlo. Le puedes cobrar por no conquistarlo."
+    }
+   ],
+   "image": "jaume",
+   "from": [
+    0.35,
+    0.55,
+    0.85
+   ],
+   "to": [
+    0.74,
+    0.65,
+    0.65
+   ],
+   "after": 0.5,
+   "ask": {
+    "q": {
+     "en": "You are king of Seville. They ask you for gold every year. What do you do?",
+     "es": "Eres el rey de Sevilla. Te piden oro todos los años. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Pay",
+       "es": "Pagar"
+      },
+      "echo": {
+       "en": "He paid. Every year the gold made the other side stronger.",
+       "es": "Pagó. Y cada año, ese oro hacía más fuerte al otro."
+      }
+     },
+     {
+      "text": {
+       "en": "Call for help from Africa",
+       "es": "Pedir ayuda a África"
+      },
+      "echo": {
+       "en": "That comes later. And it costs more.",
+       "es": "Eso viene después. Y sale más caro."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Thousands of gold coins, every year. With that gold they build churches, and pay armies. One day, in 1085, Alfonso stops charging, and keeps the house. Toledo, the old capital, is his.",
+     "es": "Miles de monedas de oro, todos los años. Con ese oro levantan iglesias y pagan ejércitos. Y un día de 1085, Alfonso deja de cobrar y se queda con la casa. Toledo, la vieja capital, es suya."
+    }
+   ],
+   "image": "toledo",
+   "from": [
+    0.38,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.8
+   ],
+   "after": 1,
+   "cut": "hit",
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In Seville, the king who loved poetry is frightened. He can call the Almoravids, from the desert. His own son warns him that they won't go home afterwards. And they say he answered, I would rather look after camels in Africa than pigs in Castile.",
+     "es": "En Sevilla, el rey que amaba la poesía tiene miedo. Puede llamar a los almorávides, los del desierto. Su propio hijo le avisa de que luego no se irán. Y dicen que contestó: prefiero cuidar camellos en África que cerdos en Castilla."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     -6,
+     34,
+     5.2
+    ],
+    "to": [
+     -5.8,
+     37.2,
+     6
+    ],
+    "date": {
+     "en": "1086",
+     "es": "1086"
+    },
+    "route": [
+     [
+      [
+       -7.99,
+       31.63
+      ],
+      [
+       -5.6,
+       33.9
+      ],
+      [
+       -5.4,
+       36.1
+      ],
+      [
+       -5.99,
+       37.39
+      ],
+      [
+       -6.97,
+       38.9
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -5.99,
+       37.39
+      ],
+      "label": {
+       "en": "Seville",
+       "es": "Sevilla"
+      }
+     },
+     {
+      "at": [
+       -7.99,
+       31.63
+      ],
+      "label": {
+       "en": "Marrakesh",
+       "es": "Marrakech"
+      }
+     }
+    ]
+   },
+   "after": 1,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They come. They crush Alfonso. And then they take Seville too. The poet king ends his days as a prisoner, in Africa, near the camels.",
+     "es": "Vienen. Aplastan a Alfonso. Y después se quedan también con Sevilla. El rey poeta acaba sus días prisionero, en África, cerca de los camellos."
+    }
+   ],
+   "map": {
+    "year": 1100,
+    "from": [
+     -5.5,
+     37.5,
+     5.4
+    ],
+    "to": [
+     -6.5,
+     34,
+     5.2
+    ],
+    "date": {
+     "en": "1091",
+     "es": "1091"
+    },
+    "route": [
+     [
+      [
+       -5.99,
+       37.39
+      ],
+      [
+       -5.5,
+       35.9
+      ],
+      [
+       -7.96,
+       31.38
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -5.99,
+       37.39
+      ],
+      "label": {
+       "en": "Seville",
+       "es": "Sevilla"
+      }
+     },
+     {
+      "at": [
+       -7.96,
+       31.38
+      ],
+      "label": {
+       "en": "Aghmat",
+       "es": "Agmat"
+      }
+     }
+    ]
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And who is on which side? Look at this man. Rodrigo Díaz, from a village near Burgos. His king throws him out. So he goes to Zaragoza, and works for a Muslim king, for five years. He fights Muslims for him, and he fights Christians. He takes the count of Barcelona prisoner.",
+     "es": "¿Y quién está en qué bando? Mira a este hombre. Rodrigo Díaz, de un pueblo cerca de Burgos. Su rey lo echa. Así que se va a Zaragoza y trabaja para un rey musulmán, cinco años. Por él pelea contra musulmanes, y pelea contra cristianos. Hace prisionero al conde de Barcelona."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     -3,
+     42,
+     6
+    ],
+    "to": [
+     -0.8,
+     40.8,
+     6.4
+    ],
+    "date": {
+     "en": "1081 – 1094",
+     "es": "1081 – 1094"
+    },
+    "route": [
+     [
+      [
+       -3.7,
+       42.34
+      ],
+      [
+       -2.47,
+       41.76
+      ],
+      [
+       -0.88,
+       41.65
+      ]
+     ],
+     [
+      [
+       -0.88,
+       41.65
+      ],
+      [
+       -0.1,
+       40.9
+      ],
+      [
+       -0.38,
+       39.47
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -3.7,
+       42.34
+      ],
+      "label": {
+       "en": "Burgos",
+       "es": "Burgos"
+      }
+     },
+     {
+      "at": [
+       -0.88,
+       41.65
+      ],
+      "label": {
+       "en": "Zaragoza",
+       "es": "Zaragoza"
+      }
+     },
+     {
+      "at": [
+       -0.38,
+       39.47
+      ],
+      "label": {
+       "en": "Valencia",
+       "es": "Valencia"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Both sides",
+    "es": "Los dos bandos"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In the end he takes Valencia, and keeps it for himself. Spain made him its great Christian hero. The name we know him by, the Cid, is Arabic. It means, my lord.",
+     "es": "Al final toma Valencia, y se la queda. España lo convirtió en su gran héroe cristiano. El nombre con el que lo conocemos, el Cid, es árabe. Significa mi señor."
+    }
+   ],
+   "image": "chess",
+   "from": [
+    0.84,
+    0.5,
+    1
+   ],
+   "to": [
+    0.2,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "July 1212. For once, the kings of Castile, Aragon and Navarre are on the same side. In front of them there is a new empire from Africa, the Almohads, on a mountain pass.",
+     "es": "Julio de 1212. Por una vez, los reyes de Castilla, Aragón y Navarra están en el mismo bando. Delante tienen un nuevo imperio de África, los almohades, en un paso de montaña."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     -3.7,
+     40,
+     5.8
+    ],
+    "to": [
+     -3.55,
+     38.28,
+     8
+    ],
+    "date": {
+     "en": "16 July 1212",
+     "es": "16 de julio de 1212"
+    },
+    "route": [
+     [
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       -3.9,
+       38.9
+      ],
+      [
+       -3.55,
+       38.28
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -3.55,
+       38.28
+      ],
+      "label": {
+       "en": "Las Navas de Tolosa",
+       "es": "Las Navas de Tolosa"
+      }
+     },
+     {
+      "at": [
+       -4.02,
+       39.86
+      ],
+      "label": {
+       "en": "Toledo",
+       "es": "Toledo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The centre of the board",
+    "es": "El centro del tablero"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "By nightfall the caliph is running away, and the road to the south is open.",
+     "es": "Al caer la noche el califa huye, y el camino del sur está abierto."
+    }
+   ],
+   "image": "navas",
+   "from": [
+    0.35,
+    0.55,
+    0.85
+   ],
+   "to": [
+    0.65,
+    0.6,
+    0.7
+   ],
+   "after": 1.1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Now it goes fast. Córdoba falls in 1236. Valencia, in 1238. And in 1248, after a siege of more than a year, Seville. There was no chess this time.",
+     "es": "Ahora va deprisa. En 1236 cae Córdoba. En 1238, Valencia. Y en 1248, después de un asedio de más de un año, Sevilla. Esta vez no hubo ajedrez."
+    }
+   ],
+   "image": "sev",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.74,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "One piece is left. Granada. It pays the rent, it plays one king against another, and it lasts for two hundred and fifty years more.",
+     "es": "Queda una pieza. Granada. Paga el alquiler, juega con unos reyes contra otros, y aguanta doscientos cincuenta años más."
+    }
+   ],
+   "map": {
+    "year": 1300,
+    "from": [
+     -4,
+     39,
+     5.6
+    ],
+    "to": [
+     -3.8,
+     37.2,
+     7
+    ],
+    "date": {
+     "en": "1300",
+     "es": "1300"
+    },
+    "marks": [
+     {
+      "at": [
+       -3.6,
+       37.18
+      ],
+      "label": {
+       "en": "Granada",
+       "es": "Granada"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The last piece",
+    "es": "La última pieza"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And with the money that is left, and knowing that it can't last, it builds this.",
+     "es": "Y con el dinero que le queda, y sabiendo que aquello no puede durar, construye esto."
+    }
+   ],
+   "image": "ceil",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.3,
+    0.5
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Up in the north, in 1469, two cousins get married, almost in secret. Isabella will have Castile. Ferdinand will have Aragon. Two crowns, two sets of laws, and one plan.",
+     "es": "Arriba, en el norte, en 1469, se casan dos primos, casi a escondidas. Isabel tendrá Castilla. Fernando tendrá Aragón. Dos coronas, dos leyes, y un plan."
+    }
+   ],
+   "image": "wed",
+   "from": [
+    0.24,
+    0.5,
+    1
+   ],
+   "to": [
+    0.76,
+    0.5,
+    1
+   ],
+   "after": 0.7,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Ten years of war. On the second of January, 1492, the last king, Boabdil, comes out of the city and hands over the keys. The agreement says that his people can keep their religion, their laws, and their mosques. For ever.",
+     "es": "Diez años de guerra. El 2 de enero de 1492, el último rey, Boabdil, sale de la ciudad y entrega las llaves. El acuerdo dice que su gente podrá conservar su religión, sus leyes y sus mezquitas. Para siempre."
+    }
+   ],
+   "image": "surr",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.9
+   ],
+   "after": 1,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "For ever lasted ten years. In 1502, the Muslims of Castile had to choose between being baptised and leaving. The Jews had been given that choice the same year Granada fell. They had four months.",
+     "es": "Para siempre duró diez años. En 1502, los musulmanes de Castilla tuvieron que elegir entre bautizarse o marcharse. A los judíos se lo habían dicho el mismo año en que cayó Granada. Tuvieron cuatro meses."
+    }
+   ],
+   "image": "garden",
+   "from": [
+    0.5,
+    0.6,
+    0.75
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "That is what neither of the two had understood about the game. While it lasted, they were both sitting at the table. They learned each other's words, each other's food, and each other's moves. This book was made for a Christian king, and the chess in it came from the Arabs.",
+     "es": "Eso es lo que ninguno de los dos había entendido de la partida. Mientras duraba, los dos estaban sentados a la mesa. Se aprendieron las palabras del otro, la comida del otro, las jugadas del otro. Este libro se hizo para un rey cristiano, y el ajedrez que lleva dentro lo trajeron los árabes."
+    }
+   ],
+   "image": "chess",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 1,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And Seville? They say that the king lost. He looked at the board for a long time, he stood up, and he kept his word. He went home, that year. And he took the chess set with him.",
+     "es": "¿Y Sevilla? Dicen que el rey perdió. Miró el tablero un buen rato, se levantó, y cumplió su palabra. Aquel año, se volvió a casa. Y se llevó el ajedrez."
+    }
+   ],
+   "image": "chess",
+   "from": [
+    0.18,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

@@ -1,0 +1,963 @@
+{
+ "id": "e09-segunda-republica",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "clara": {
+   "file": "Clara Campoamor-2.jpg",
+   "author": "Virgilio Muro (1891-1967)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Clara Campoamor",
+    "es": "Clara Campoamor"
+   }
+  },
+  "bust": {
+   "file": "El busto de Clara Campoamor regresa a la plaza de los Guardias de Corps 04 (cropped).jpg",
+   "author": "Diario de Madrid",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Clara Campoamor, in a square in Madrid",
+    "es": "Clara Campoamor, en una plaza de Madrid"
+   }
+  },
+  "tram": {
+   "file": "Bundesarchiv Bild 102-11543, Madrid, Ausrufung der Zweiten Spanischen Republik.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Madrid, April 1931",
+    "es": "Madrid, abril de 1931"
+   }
+  },
+  "alleg": {
+   "file": "República Española 1931, Teodoro Andreu.jpg",
+   "author": "Noulas",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Republic, by Teodoro Andreu, 1931",
+    "es": "La República, por Teodoro Andreu, 1931"
+   }
+  },
+  "consti": {
+   "file": "Cubierta constitucion1931.jpg",
+   "author": "España, en uso de su soberanía, y representada por las Cortes Constituyentes.",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Constitution of 1931",
+    "es": "La Constitución de 1931"
+   }
+  },
+  "azana": {
+   "file": "Manuel Azaña, 1933.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Manuel Azaña, 1933",
+    "es": "Manuel Azaña, 1933"
+   }
+  },
+  "arrest": {
+   "file": "Arrested workers during the Asturian Revolution, 1934.jpg",
+   "author": "Concern Illustrated Daily Courier - Illustration Archive",
+   "license": "Public domain",
+   "caption": {
+    "en": "Prisoners in Asturias, October 1934",
+    "es": "Detenidos en Asturias, octubre de 1934"
+   }
+  },
+  "civil": {
+   "file": "Column of Guardias Civiles during the 1934 Asturian Revolution, Brañosera.jpg",
+   "author": "Concern Illustrated Daily Courier - Illustration Archive",
+   "license": "Public domain",
+   "caption": {
+    "en": "Civil Guards with prisoners, October 1934",
+    "es": "Guardias civiles con detenidos, octubre de 1934"
+   }
+  },
+  "front": {
+   "file": "Frente-popular.png",
+   "author": "La Voz",
+   "license": "Public domain",
+   "caption": {
+    "en": "The newspaper La Voz after the elections of February 1936",
+    "es": "El diario La Voz tras las elecciones de febrero de 1936"
+   }
+  },
+  "sotelo": {
+   "file": "José Calvo Sotelo, retrato en Vida Gallega 1936.jpg",
+   "author": "Vida Gallega, 20-4-1936, p. 13",
+   "license": "Public domain",
+   "caption": {
+    "en": "José Calvo Sotelo",
+    "es": "José Calvo Sotelo"
+   }
+  },
+  "kent": {
+   "file": "VictoriaKent1931DGP.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Victoria Kent, 1931",
+    "es": "Victoria Kent, 1931"
+   }
+  },
+  "king": {
+   "file": "Alfonso XIII, con uniforme de capitán general de Artillería (Museo del Prado).jpg",
+   "author": "Víctor Morelli Sánchez-Gil",
+   "license": "Public domain",
+   "caption": {
+    "en": "King Alfonso XIII",
+    "es": "El rey Alfonso XIII"
+   }
+  },
+  "cortes": {
+   "file": "1e (première) séance des Cortès (le 14 juillet 1931) (Contreras) - btv1b53247908d.jpg",
+   "author": "Agence Rol",
+   "license": "Public domain",
+   "caption": {
+    "en": "The parliament on its first day, 14 July 1931",
+    "es": "El Congreso en su primer día, 14 de julio de 1931"
+   }
+  },
+  "vote": {
+   "file": "1933 elections, Purificación Castillo de Bidaburu.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Purificación Castillo, wife of the president, votes in 1933",
+    "es": "Purificación Castillo, esposa del presidente, vota en 1933"
+   }
+  },
+  "queue": {
+   "file": "1933 elections, Bilbao.jpg",
+   "author": "Espiga y Carte",
+   "license": "Public domain",
+   "caption": {
+    "en": "Waiting to vote in Bilbao, 1933",
+    "es": "Cola para votar en Bilbao, 1933"
+   }
+  },
+  "sestao": {
+   "file": "1933 elections in Sestao.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A civil guard outside a polling station, 1933",
+    "es": "Un guardia civil ante un colegio electoral, 1933"
+   }
+  },
+  "mision": {
+   "file": "Coro de las Misiones Pedagógicas 1932.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The choir of the Pedagogical Missions, 1932",
+    "es": "El coro de las Misiones Pedagógicas, 1932"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Madrid, the first of October, 1931. In a parliament of almost five hundred deputies, there are two women. And they are about to fight.",
+     "es": "Madrid, 1 de octubre de 1931. En un Parlamento de casi quinientos diputados hay dos mujeres. Y están a punto de enfrentarse."
+    }
+   ],
+   "image": "cortes",
+   "from": [
+    0.3,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.7,
+    0.6,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In this country a woman can be elected. But she can't vote. One of the two is going to stand up and ask for it. And her own party will vote against her.",
+     "es": "En este país una mujer puede ser elegida. Pero no puede votar. Una de las dos se va a levantar para pedirlo. Y su propio partido va a votar en contra."
+    }
+   ],
+   "image": "clara",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Later, she will call it her mortal sin.",
+     "es": "Más tarde, ella lo llamará su pecado mortal."
+    }
+   ],
+   "image": "clara",
+   "from": [
+    0.57,
+    0.31,
+    0.48
+   ],
+   "to": [
+    0.58,
+    0.28,
+    0.36
+   ],
+   "after": 1.5,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Second Republic",
+    "es": "La Segunda República"
+   },
+   "subtitle": {
+    "en": "My mortal sin",
+    "es": "Mi pecado mortal"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Her name is Clara Campoamor. Her mother is a dressmaker. Her father dies when she is a child, and she leaves school to work. She sews. She serves in a shop. She answers the telephone.",
+     "es": "Se llama Clara Campoamor. Su madre es costurera. Su padre muere cuando ella es una niña, y deja la escuela para trabajar. Cose. Atiende en una tienda. Contesta al teléfono."
+    }
+   ],
+   "image": "bust",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The dressmaker’s daughter",
+    "es": "La hija de la costurera"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "At thirty-two she goes back to her books. At thirty-six she is a lawyer. One of the very few in Spain.",
+     "es": "Con treinta y dos años vuelve a los libros. Con treinta y seis es abogada. Una de las pocas que hay en España."
+    }
+   ],
+   "image": "clara",
+   "from": [
+    0.5,
+    0.45,
+    0.85
+   ],
+   "to": [
+    0.55,
+    0.32,
+    0.55
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Then, in April 1931, there are local elections, and in the big cities the king's friends lose. In a small town in the north, somebody raises a new flag at half past six in the morning. By the evening, it is everywhere.",
+     "es": "Entonces, en abril de 1931, hay elecciones municipales, y en las grandes ciudades pierden los amigos del rey. En un pueblo del norte alguien iza una bandera nueva a las seis y media de la mañana. Por la tarde está en todas partes."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -3,
+     42.8,
+     5.6
+    ],
+    "to": [
+     -3.4,
+     41.2,
+     5.4
+    ],
+    "date": {
+     "en": "14 April 1931",
+     "es": "14 de abril de 1931"
+    },
+    "marks": [
+     {
+      "at": [
+       -2.4715,
+       43.1849
+      ],
+      "label": {
+       "en": "Eibar",
+       "es": "Éibar"
+      }
+     },
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They tell the king to be gone before sunset. That night he drives to the coast, and never comes back.",
+     "es": "Al rey le dicen que se vaya antes de que se ponga el sol. Esa noche sale en coche hacia la costa, y no vuelve nunca."
+    }
+   ],
+   "image": "king",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.22,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "People climb onto the trams and sing. Spain is a republic, with hardly a shot fired.",
+     "es": "La gente se sube a los tranvías y canta. España es una república, y casi sin un disparo."
+    }
+   ],
+   "image": "tram",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.55,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "So much has to be done. In five years there are thirteen thousand more teachers. They let people divorce. They try to give land to those who work it.",
+     "es": "Hay tanto por hacer. En cinco años hay trece mil maestros más. Permiten el divorcio. Intentan dar tierra a quienes la trabajan."
+    }
+   ],
+   "image": "alleg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.3,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The new country",
+    "es": "El país nuevo"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And young people go out to the villages, with books, and songs, and a projector. Teachers, students, poets. They want everybody to have what until then only the cities had.",
+     "es": "Y gente joven sale hacia los pueblos, con libros, canciones y un proyector. Maestros, estudiantes, poetas. Quieren que todos tengan lo que hasta entonces solo tenían las ciudades."
+    }
+   ],
+   "image": "mision",
+   "from": [
+    0.25,
+    0.62,
+    0.7
+   ],
+   "to": [
+    0.7,
+    0.62,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "But first they need a constitution. Equal before the law, men and women. Everybody agrees. Until they get to the vote.",
+     "es": "Pero primero hace falta una Constitución. Iguales ante la ley, hombres y mujeres. Todos están de acuerdo. Hasta que llegan al voto."
+    }
+   ],
+   "image": "consti",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "On the left, they are afraid. Women go to church, they say. They'll vote for whoever the priest tells them.",
+     "es": "En la izquierda tienen miedo. Las mujeres van a misa, dicen. Votarán a quien les diga el cura."
+    }
+   ],
+   "image": "cortes",
+   "from": [
+    0.65,
+    0.65,
+    0.6
+   ],
+   "to": [
+    0.4,
+    0.65,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The first of October",
+    "es": "El primero de octubre"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And they send the other woman to say it. Victoria Kent. A lawyer too, brave, on the left. She believes in it as well, but not yet. Wait a few years, she says. They aren't ready.",
+     "es": "Y mandan a decirlo a la otra mujer. Victoria Kent. También abogada, valiente, de izquierdas. Ella también cree en ese derecho, pero todavía no. Esperemos unos años, dice. No están preparadas."
+    }
+   ],
+   "image": "kent",
+   "from": [
+    0.52,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.36,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You want the Republic to live. How do you vote?",
+     "es": "Quieres que la República viva. ¿Qué votas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Not yet. It is too risky",
+       "es": "Todavía no. Es arriesgado"
+      },
+      "echo": {
+       "en": "A hundred and twenty-one deputies thought like you.",
+       "es": "Ciento veintiún diputados pensaron como tú."
+      }
+     },
+     {
+      "text": {
+       "en": "Yes. Today",
+       "es": "Sí. Hoy"
+      },
+      "echo": {
+       "en": "Then you are with Clara.",
+       "es": "Entonces estás con Clara."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Clara answers her. “The only way to become ready for freedom is to walk inside it.”",
+     "es": "Clara le contesta. «La única manera de madurarse para el ejercicio de la libertad es caminar dentro de ella»."
+    }
+   ],
+   "image": "clara",
+   "from": [
+    0.55,
+    0.33,
+    0.55
+   ],
+   "to": [
+    0.57,
+    0.29,
+    0.4
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "“Don't make a mistake in history that you'll never have enough time to cry over.”",
+     "es": "«No cometáis un error histórico que no tendréis nunca bastante tiempo para llorar»."
+    }
+   ],
+   "image": "clara",
+   "from": [
+    0.57,
+    0.3,
+    0.42
+   ],
+   "to": [
+    0.58,
+    0.28,
+    0.34
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They vote. A hundred and twenty-one say no. A hundred and sixty-one say yes. Her own party said no, all but four.",
+     "es": "Votan. Ciento veintiuno dicen que no. Ciento sesenta y uno dicen que sí. Su propio partido dijo que no, menos cuatro."
+    }
+   ],
+   "image": "cortes",
+   "from": [
+    0.5,
+    0.58,
+    0.75
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.5
+   ],
+   "after": 1.4,
+   "cut": "hit",
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Six million women can vote. Before the women of France. Before the women of Italy.",
+     "es": "Seis millones de mujeres pueden votar. Antes que las francesas. Antes que las italianas."
+    }
+   ],
+   "image": "queue",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "But the Republic has made enemies quickly. Convents have burned while the government looked on. The army is angry. The poor are still waiting for their land, and at Casas Viejas, the police kill peasants who got tired of waiting.",
+     "es": "Pero la República se ha hecho enemigos deprisa. Han ardido conventos y el Gobierno tardó en actuar. El ejército está furioso. Los pobres siguen esperando la tierra, y en Casas Viejas los guardias matan a unos campesinos que se cansaron de esperar."
+    }
+   ],
+   "image": "azana",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.65
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The bill",
+    "es": "La factura"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "November 1933. For the first time, the women of Spain vote. And the right wins.",
+     "es": "Noviembre de 1933. Por primera vez votan las mujeres de España. Y gana la derecha."
+    }
+   ],
+   "image": "vote",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.55
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They look for someone to blame. It is easy to find her. Both women lose their seats, Victoria Kent as well.",
+     "es": "Buscan a quién echarle la culpa. Es fácil encontrarla. Las dos mujeres pierden su escaño, Victoria Kent también."
+    }
+   ],
+   "image": "bust",
+   "from": [
+    0.5,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.42
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "It wasn't true. The left had gone to the polls divided, and the right, together. Three years later, with the same women voting, the left would win.",
+     "es": "No era verdad. La izquierda había ido dividida, y la derecha, unida. Menos de tres años después, con las mismas mujeres votando, ganaría la izquierda."
+    }
+   ],
+   "image": "sestao",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But before that comes October 1934. In Asturias the miners rise up, with dynamite, against the new government. For two weeks they hold the valleys. The army brings soldiers from Africa.",
+     "es": "Pero antes llega octubre de 1934. En Asturias se levantan los mineros, con dinamita, contra el nuevo Gobierno. Durante dos semanas son dueños de los valles. El ejército trae soldados de África."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -4.8,
+     42.6,
+     5.6
+    ],
+    "to": [
+     -5.8,
+     43.2,
+     7.6
+    ],
+    "date": {
+     "en": "October 1934",
+     "es": "Octubre de 1934"
+    },
+    "marks": [
+     {
+      "at": [
+       -5.8448,
+       43.3614
+      ],
+      "label": {
+       "en": "Oviedo",
+       "es": "Oviedo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Two halves",
+    "es": "Dos mitades"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "More than a thousand people die. The jails are full.",
+     "es": "Mueren más de mil personas. Las cárceles se llenan."
+    }
+   ],
+   "image": "civil",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.58,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Clara leaves her party, because of what it has allowed.",
+     "es": "Clara deja su partido, por lo que ha permitido."
+    }
+   ],
+   "image": "arrest",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "She asks to join another one, on the left. They vote on it, and the answer is no. They haven't forgotten.",
+     "es": "Pide entrar en otro, de izquierdas. Lo votan, y la respuesta es no. No lo han olvidado."
+    }
+   ],
+   "image": "azana",
+   "from": [
+    0.55,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So she writes a book. “The women's vote and I. My mortal sin.” Then, in February 1936, the left wins. And in the streets, they are killing each other.",
+     "es": "Así que escribe un libro. «El voto femenino y yo. Mi pecado mortal». Entonces, en febrero de 1936, gana la izquierda. Y en las calles se están matando."
+    }
+   ],
+   "image": "front",
+   "from": [
+    0.2,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.8,
+    0.4,
+    0.9
+   ],
+   "after": 0.6,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In July, gunmen kill a policeman of the left. Hours later, his friends go to the house of a leader of the right, and kill him. The generals already have their plan. Now they have their reason.",
+     "es": "En julio unos pistoleros matan a un guardia de izquierdas. Horas después, sus compañeros van a casa de un líder de la derecha y lo matan. Los generales ya tienen su plan. Ahora tienen su motivo."
+    }
+   ],
+   "image": "sotelo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "after": 1.2,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "When the war comes, she gets out on a German ship, with her old mother and her niece. On board there are five young fascists who know who she is. They plan to throw her into the sea. The captain talks them out of it.",
+     "es": "Cuando llega la guerra sale en un barco alemán, con su madre anciana y su sobrina. A bordo van cinco jóvenes falangistas que saben quién es. Planean tirarla al mar. El capitán los convence de que no lo hagan."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     2,
+     39.6,
+     4.6
+    ],
+    "to": [
+     5,
+     41.6,
+     4.8
+    ],
+    "date": {
+     "en": "1936",
+     "es": "1936"
+    },
+    "route": [
+     [
+      [
+       -0.483,
+       38.338
+      ],
+      [
+       3.4,
+       40.2
+      ],
+      [
+       8.92,
+       44.4
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -0.483,
+       38.338
+      ],
+      "label": {
+       "en": "Alicante",
+       "es": "Alicante"
+      }
+     },
+     {
+      "at": [
+       8.92,
+       44.4
+      ],
+      "label": {
+       "en": "Genoa",
+       "es": "Génova"
+      }
+     },
+     {
+      "at": [
+       6.63,
+       46.52
+      ],
+      "label": {
+       "en": "Lausanne",
+       "es": "Lausana"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The sentence",
+    "es": "La condena"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Years later, she asks to come home. She once belonged to the Freemasons, and Franco's judges give her a choice. Give us their names, or twelve years in prison. She gives no names.",
+     "es": "Años después pide volver a casa. Había sido masona, y los jueces de Franco le dan a elegir. Denos sus nombres, o doce años de cárcel. Ella no da ningún nombre."
+    }
+   ],
+   "image": "bust",
+   "from": [
+    0.5,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "She dies in Switzerland in 1972. Seventeen days later, her ashes cross the border. It was the only way back.",
+     "es": "Muere en Suiza en 1972. Diecisiete días después, sus cenizas cruzan la frontera. Era la única forma de volver."
+    }
+   ],
+   "image": "clara",
+   "from": [
+    0.57,
+    0.3,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.48,
+    0.9
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In 1977 Spain votes again, and nobody asks if women are ready. That was her sin. She had been right too soon.",
+     "es": "En 1977 España vuelve a votar, y nadie pregunta si las mujeres están preparadas. Ese fue su pecado. Tener razón demasiado pronto."
+    }
+   ],
+   "image": "tram",
+   "from": [
+    0.62,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 3.5,
+   "music": "05_parejo"
+  }
+ ]
+}

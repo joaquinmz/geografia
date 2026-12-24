@@ -1,0 +1,1009 @@
+{
+ "id": "r02-revolucion-mexicana",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Mexico": "#c9973f"
+ },
+ "images": {
+  "silla3": {
+   "file": "Villa y zapata.jpg",
+   "author": "Agustín Víctor Casasola",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Villa in the president's chair, 6 December 1914",
+    "es": "Villa en la silla presidencial, 6 de diciembre de 1914"
+   }
+  },
+  "silla2": {
+   "file": "Gral. Urbina, Gral. Villa, Gral. Emiliano Zapata. Mexico. 12-6-14 (29803803913).jpg",
+   "author": "SMU Central University Libraries",
+   "license": "Sin restricciones conocidas",
+   "caption": {
+    "en": "Urbina, Villa and Zapata, 6 December 1914",
+    "es": "Urbina, Villa y Zapata, 6 de diciembre de 1914"
+   }
+  },
+  "zap": {
+   "file": "Emiliano Zapata4.jpg",
+   "author": "Agustín Casasola",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Emiliano Zapata",
+    "es": "Emiliano Zapata"
+   }
+  },
+  "banq": {
+   "file": "Pancho Villa, el presidente provisional Eulalio Gutiérrez y Emiliano Zapata.jpg",
+   "author": "Autor desconocido",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Villa, Eulalio Gutiérrez and Zapata, December 1914",
+    "es": "Villa, Eulalio Gutiérrez y Zapata, diciembre de 1914"
+   }
+  },
+  "ride": {
+   "file": "Pancho Villa Riding 1914.jpg",
+   "author": "Bain News Service",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Pancho Villa, 1914",
+    "es": "Pancho Villa, 1914"
+   }
+  },
+  "muj": {
+   "file": "Insurrectos & their women, Mexico (LOC).jpg",
+   "author": "The Library of Congress",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Rebels and their women",
+    "es": "Rebeldes y sus mujeres"
+   }
+  },
+  "dec": {
+   "file": "Decena trágica.JPG",
+   "author": "Osuna",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Ten Tragic Days, February 1913",
+    "es": "La Decena Trágica, febrero de 1913"
+   }
+  },
+  "cons": {
+   "file": "Congreso Constituyente de 1917.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The oath of the constitution, 1917",
+    "es": "El juramento de la Constitución, 1917"
+   }
+  },
+  "camisa": {
+   "file": "Camisa con la que fue asesinado Venustiano Carranza.jpg",
+   "author": "Mario Yaír TS",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The shirt Carranza was killed in",
+    "es": "La camisa con la que mataron a Carranza"
+   }
+  },
+  "ases": {
+   "file": "Asesinato De Francisco Villa (4990765590).jpg",
+   "author": "SMU Central University Libraries",
+   "license": "Sin restricciones conocidas",
+   "caption": {
+    "en": "A song about the murder of Villa, 1923",
+    "es": "Un corrido sobre el asesinato de Villa, 1923"
+   }
+  },
+  "juar": {
+   "file": "Revolutionists entering Juarez (LOC).jpg",
+   "author": "Bain News Service",
+   "license": "Dominio público",
+   "caption": {
+    "en": "The rebels enter Ciudad Juárez, 1911",
+    "es": "Los rebeldes entran en Ciudad Juárez, 1911"
+   }
+  },
+  "tort": {
+   "file": "Rebels eating tortillas (LOC).jpg",
+   "author": "Bain News Service",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Rebels eating tortillas",
+    "es": "Rebeldes comiendo tortillas"
+   }
+  },
+  "diaz": {
+   "file": "Porfirio diaz.jpg",
+   "author": "Aurelio Escobar Castellanos, Archive",
+   "license": "Public domain",
+   "caption": {
+    "en": "Porfirio Díaz",
+    "es": "Porfirio Díaz"
+   }
+  },
+  "cre": {
+   "file": "Creelman04.jpg",
+   "author": "Percy Cox",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Porfirio Díaz in Pearson's Magazine, 1908",
+    "es": "Porfirio Díaz en Pearson's Magazine, 1908"
+   }
+  },
+  "huer": {
+   "file": "Huerta y Orozco.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Victoriano Huerta embraces an ally",
+    "es": "Victoriano Huerta abraza a un aliado"
+   }
+  },
+  "carr": {
+   "file": "Portrait of Venustiano Carranza (cropped).jpg",
+   "author": "Harris & Ewing",
+   "license": "Public domain",
+   "caption": {
+    "en": "Venustiano Carranza",
+    "es": "Venustiano Carranza"
+   }
+  },
+  "obr": {
+   "file": "Obregón Salido, Álvaro.jpg",
+   "author": "Harris & Ewing",
+   "license": "Public domain",
+   "caption": {
+    "en": "Álvaro Obregón",
+    "es": "Álvaro Obregón"
+   }
+  },
+  "sanb": {
+   "file": "Jefes Zapatistas en el restaurante Sanborns.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Zapatistas have breakfast in Sanborns, December 1914",
+    "es": "Zapatistas desayunan en Sanborns, diciembre de 1914"
+   }
+  },
+  "nino": {
+   "file": "Niño Soldado.jpg",
+   "author": "Presumably Agustín Víctor Casasola (1874-1938)",
+   "license": "Public domain",
+   "caption": {
+    "en": "A child soldier",
+    "es": "Un niño soldado"
+   }
+  },
+  "pmad": {
+   "file": "Presidente Francisco I. Madero.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "President Francisco I. Madero",
+    "es": "El presidente Francisco I. Madero"
+   }
+  },
+  "entr": {
+   "file": "Pancho and his followers.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Pancho Villa, in the centre, and his men",
+    "es": "Pancho Villa, en el centro, y sus hombres"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "The sixth of December, 1914. The National Palace, in Mexico City. Look at the chair. The big one, with the eagle on it. It's the president's.",
+     "es": "6 de diciembre de 1914. El Palacio Nacional, en Ciudad de México. Mira la silla. La grande, la del águila. Es la del presidente."
+    }
+   ],
+   "image": "silla3",
+   "from": [
+    0.45,
+    0.4,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The man who is sitting in it isn't the president. He used to be a bandit. He's trying it on, like a hat, and he is laughing.",
+     "es": "El hombre que está sentado no es el presidente. Ha sido bandolero. Se la está probando, como un sombrero, y se ríe."
+    }
+   ],
+   "image": "silla2",
+   "from": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.57,
+    0.25,
+    0.28
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And the one next to him isn't laughing. They had offered him the chair, and he didn't want it. They say that he said, whoever sits there goes mad.",
+     "es": "Y el de al lado no se ríe. Le ofrecieron la silla, y no la quiso. Cuentan que dijo: el que se sienta ahí se vuelve loco."
+    }
+   ],
+   "image": "silla2",
+   "from": [
+    0.7,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.745,
+    0.31,
+    0.24
+   ],
+   "after": 1.6,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Mexican Revolution",
+    "es": "La Revolución mexicana"
+   },
+   "subtitle": {
+    "en": "The chair",
+    "es": "La silla"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Until 1911, the chair had an owner. Porfirio Díaz sat down in 1876, and he hardly ever got up. He brought trains, and electric light, and money from abroad.",
+     "es": "Hasta 1911, la silla tenía dueño. Porfirio Díaz se sentó en 1876, y casi no se volvió a levantar. Trajo trenes, y luz eléctrica, y dinero de fuera."
+    }
+   ],
+   "image": "diaz",
+   "from": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The old man",
+    "es": "El viejo"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The price is the land. The big estates grow, and swallow up the villages. There are more than nine million peasants who work for somebody else.",
+     "es": "El precio es la tierra. Las grandes haciendas crecen, y se tragan los pueblos. Hay más de nueve millones de campesinos que trabajan para otro."
+    }
+   ],
+   "image": "tort",
+   "from": [
+    0.2,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.48,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In one of those villages, Anenecuilco, they choose a new leader in 1909. He's thirty, he trains horses, and he doesn't talk much. He is put in charge of the village papers. They are very old, and they say whose land it is.",
+     "es": "En uno de esos pueblos, Anenecuilco, eligen un jefe nuevo en 1909. Tiene treinta años, doma caballos, y habla poco. Le confían los papeles del pueblo. Son viejísimos, y dicen de quién es la tierra."
+    }
+   ],
+   "map": {
+    "year": 1900,
+    "from": [
+     -101,
+     22,
+     4.4
+    ],
+    "to": [
+     -99,
+     18.9,
+     8.2
+    ],
+    "date": {
+     "en": "1909",
+     "es": "1909"
+    },
+    "marks": [
+     {
+      "at": [
+       -99.13,
+       19.43
+      ],
+      "label": {
+       "en": "Mexico City",
+       "es": "Ciudad de México"
+      }
+     },
+     {
+      "at": [
+       -98.98,
+       18.77
+      ],
+      "label": {
+       "en": "Anenecuilco",
+       "es": "Anenecuilco"
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "His name is Emiliano Zapata.",
+     "es": "Se llama Emiliano Zapata."
+    }
+   ],
+   "image": "zap",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.45
+   ],
+   "after": 1.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1908, the old man had told an American journalist that he wouldn't stand again. Mexico was ready for democracy, he said. He didn't imagine that anyone would believe him.",
+     "es": "En 1908, el viejo le había dicho a un periodista americano que no se presentaría más. México estaba listo para la democracia, dijo. No se imaginaba que alguien se lo creería."
+    }
+   ],
+   "image": "cre",
+   "from": [
+    0.45,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.43,
+    0.4,
+    0.35
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Francisco Madero believes him. He's rich, he's kind, and he talks to spirits. He stands for president, and Díaz puts him in prison. So he announces a revolution, with a date, like someone who invites you to a wedding. The twentieth of November, 1910.",
+     "es": "Francisco Madero se lo cree. Es rico, es buena persona, y habla con los espíritus. Se presenta, y Díaz lo mete en la cárcel. Así que anuncia una revolución, con fecha, como quien invita a una boda. El 20 de noviembre de 1910."
+    }
+   ],
+   "image": "pmad",
+   "from": [
+    0.55,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.64,
+    0.17,
+    0.35
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The good man",
+    "es": "El bueno"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And people come. In May 1911 the rebels take Ciudad Juárez, on the border, and the old man leaves for France.",
+     "es": "Y la gente va. En mayo de 1911 los rebeldes toman Ciudad Juárez, en la frontera, y el viejo se marcha a Francia."
+    }
+   ],
+   "image": "juar",
+   "from": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.53,
+    0.44,
+    0.4
+   ],
+   "after": 0.5,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Madero has unleashed a tiger, he says. Let's see if he can control it.",
+     "es": "Madero ha soltado un tigre, dice. A ver si puede con él."
+    }
+   ],
+   "image": "diaz",
+   "from": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.52,
+    0.32,
+    0.28
+   ],
+   "after": 1.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Zapata comes to see Madero, with his rifle in his hand. And they say that he pointed to his gold watch. If I take that from you, because I'm armed, and one day we meet again, and you're armed too, can you ask me to give it back? Of course, says Madero. Well, that is what has happened to our land.",
+     "es": "Zapata va a ver a Madero, con el rifle en la mano. Y cuentan que le señaló el reloj de oro. Si yo se lo quito, porque voy armado, y un día nos vemos otra vez, y va armado usted, ¿me puede pedir que se lo devuelva? Claro, dice Madero. Pues eso es lo que ha pasado con nuestra tierra."
+    }
+   ],
+   "image": "zap",
+   "from": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.3
+   ],
+   "after": 0.8,
+   "ask": {
+    "q": {
+     "en": "You are Madero. Zapata wants the land now. What do you tell him?",
+     "es": "Eres Madero. Zapata quiere la tierra ya. ¿Qué le dices?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Take it today",
+       "es": "Cógela hoy"
+      },
+      "echo": {
+       "en": "The owners, and the army, would have been against you by the evening.",
+       "es": "Los dueños, y el ejército, habrían estado en tu contra esa misma tarde."
+      }
+     },
+     {
+      "text": {
+       "en": "Be patient, there are laws",
+       "es": "Ten paciencia, hay leyes"
+      },
+      "echo": {
+       "en": "That was his answer. Zapata was patient until November.",
+       "es": "Eso le contestó. Zapata tuvo paciencia hasta noviembre."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Madero sits down in the chair, and leaves almost everything as it was. The army is still the old man's army. In February 1913, it rises up. Ten days of cannons in the middle of the city.",
+     "es": "Madero se sienta en la silla, y lo deja casi todo como estaba. El ejército sigue siendo el ejército del viejo. En febrero de 1913 se subleva. Diez días de cañonazos en mitad de la ciudad."
+    }
+   ],
+   "image": "dec",
+   "from": [
+    0.75,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.48,
+    0.75
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Madero puts his best general in charge of stopping it. The one with the white head, Victoriano Huerta. And the general changes sides.",
+     "es": "Madero pone a pararlo a su mejor general. El de la cabeza blanca, Victoriano Huerta. Y el general cambia de bando."
+    }
+   ],
+   "image": "huer",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.42,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Huerta sits down in the chair. A few nights later, Madero is taken out in a car, and shot. They said that he was trying to escape.",
+     "es": "Huerta se sienta en la silla. Unas noches después, a Madero lo sacan en un coche, y lo matan a tiros. Dijeron que intentaba huir."
+    }
+   ],
+   "image": "pmad",
+   "from": [
+    0.6,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.63,
+    0.15,
+    0.25
+   ],
+   "after": 2,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Now the tiger is really loose. In the north there is Pancho Villa. He was a sharecropper, and then an outlaw. Now he has an army that travels by train.",
+     "es": "Ahora sí que anda suelto el tigre. En el norte está Pancho Villa. Fue aparcero, y luego forajido. Ahora tiene un ejército que viaja en tren."
+    }
+   ],
+   "image": "ride",
+   "from": [
+    0.8,
+    0.5,
+    1
+   ],
+   "to": [
+    0.49,
+    0.35,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The tiger",
+    "es": "El tigre"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The women go with the soldiers. They find the food, they cook it, they look after the wounded. And some of them fight.",
+     "es": "Con los soldados van las mujeres. Buscan la comida, la cocinan, cuidan a los heridos. Y algunas pelean."
+    }
+   ],
+   "image": "muj",
+   "from": [
+    0.2,
+    0.75,
+    0.6
+   ],
+   "to": [
+    0.75,
+    0.72,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And so do some children.",
+     "es": "Y algunos niños también."
+    }
+   ],
+   "image": "nino",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.51,
+    0.25,
+    0.4
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1914 Huerta runs away, and everyone marches on the capital. Villa from the north. Zapata from the south. And a third man, Carranza, who doesn't trust either of them, and gets out before they come.",
+     "es": "En 1914 Huerta se escapa, y todos van hacia la capital. Villa desde el norte. Zapata desde el sur. Y un tercero, Carranza, que no se fía de ninguno de los dos, y se va antes de que lleguen."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -103,
+     26,
+     4.2
+    ],
+    "to": [
+     -100,
+     20.5,
+     5.6
+    ],
+    "date": {
+     "en": "1914",
+     "es": "1914"
+    },
+    "route": [
+     [
+      -106.49,
+      31.69
+     ],
+     [
+      -106.1,
+      28.6
+     ],
+     [
+      -103.67,
+      25.54
+     ],
+     [
+      -102.6,
+      22.8
+     ],
+     [
+      -99.13,
+      19.43
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -106.49,
+       31.69
+      ],
+      "label": {
+       "en": "Villa",
+       "es": "Villa"
+      }
+     },
+     {
+      "at": [
+       -98.98,
+       18.77
+      ],
+      "label": {
+       "en": "Zapata",
+       "es": "Zapata"
+      }
+     },
+     {
+      "at": [
+       -99.13,
+       19.43
+      ],
+      "label": {
+       "en": "Mexico City",
+       "es": "Ciudad de México"
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "The rich lock their doors. They have read in the papers that Zapata's men are savages. And in they come, and they knock, with their hats in their hands, and ask for something to eat. This is the smartest café in the city.",
+     "es": "Los ricos cierran las puertas. Han leído en los periódicos que los de Zapata son unos salvajes. Y entran, y llaman, con el sombrero en la mano, y piden algo de comer. Este es el café más elegante de la ciudad."
+    }
+   ],
+   "image": "sanb",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.5,
+    0.75
+   ],
+   "after": 1,
+   "chapter": {
+    "en": "The chair",
+    "es": "La silla"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And then, the palace, the lunch, the photograph. They have won. They have the city, the palace, and the chair. And neither of the two wants to be president.",
+     "es": "Y luego, el palacio, la comida, la foto. Han ganado. Tienen la ciudad, el palacio, y la silla. Y ninguno de los dos quiere ser presidente."
+    }
+   ],
+   "image": "banq",
+   "from": [
+    0.38,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.84,
+    0.6,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You've won. What do you do with the chair?",
+     "es": "Has ganado. ¿Qué haces con la silla?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Sit down in it",
+       "es": "Sentarme"
+      },
+      "echo": {
+       "en": "Villa did, for a photograph.",
+       "es": "Villa lo hizo, para una foto."
+      }
+     },
+     {
+      "text": {
+       "en": "Go home",
+       "es": "Volver a casa"
+      },
+      "echo": {
+       "en": "They both did. And the chair was empty.",
+       "es": "Los dos volvieron. Y la silla se quedó vacía."
+      }
+     },
+     {
+      "text": {
+       "en": "Burn it",
+       "es": "Quemarla"
+      },
+      "echo": {
+       "en": "They say that this was Zapata's idea.",
+       "es": "Dicen que esa era la idea de Zapata."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "So somebody else sits down. Venustiano Carranza. His general, Obregón, is waiting for Villa in Celaya. Villa charges. In a few days he loses ten thousand men, dead or captured.",
+     "es": "Así que se sienta otro. Venustiano Carranza. Su general, Obregón, espera a Villa en Celaya. Villa carga. En unos días pierde diez mil hombres, entre muertos y prisioneros."
+    }
+   ],
+   "image": "carr",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.52,
+    0.33,
+    0.4
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The ones who sat down",
+    "es": "Los que se sentaron"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1917 there is a new constitution. It promises schools, rights for the workers, and land for the villages. On paper, Zapata has won.",
+     "es": "En 1917 hay una Constitución nueva. Promete escuelas, derechos para los obreros, y tierra para los pueblos. Sobre el papel, ha ganado Zapata."
+    }
+   ],
+   "image": "cons",
+   "from": [
+    0.2,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.75,
+    0.6,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But he's still in his hills, asking for it. In April 1919, a colonel who says that he wants to change sides invites him to an estate. The guard is lined up at the door to salute him. And they shoot.",
+     "es": "Pero él sigue en sus montes, pidiéndola. En abril de 1919, un coronel que dice que quiere cambiar de bando lo invita a una hacienda. La guardia está formada en la puerta para saludarlo. Y disparan."
+    }
+   ],
+   "image": "zap",
+   "from": [
+    0.5,
+    0.42,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.22
+   ],
+   "after": 2.4,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A year later. This is Carranza's shirt. You can see his initials.",
+     "es": "Un año después. Esta es la camisa de Carranza. Se ven sus iniciales."
+    }
+   ],
+   "image": "camisa",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.4,
+    0.9
+   ],
+   "after": 1.8,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "1923. Villa has a ranch and doesn't bother anyone. They shoot him in his car.",
+     "es": "1923. Villa tiene un rancho y no molesta a nadie. Le disparan en su coche."
+    }
+   ],
+   "image": "ases",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.38,
+    0.4,
+    0.45
+   ],
+   "after": 1.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "And Obregón, who had won every battle, sat in the chair, and got up, and then wanted to sit in it again. In 1928 he is having lunch. A young man comes to the table, to draw his portrait.",
+     "es": "Y Obregón, que había ganado todas las batallas, se sentó en la silla, y se levantó, y luego quiso volver a sentarse. En 1928 está comiendo. Un joven se acerca a la mesa, para dibujarle el retrato."
+    }
+   ],
+   "image": "obr",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.26,
+    0.35
+   ],
+   "after": 2.4,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "About a million people had died. And the land? It was shared out, in the end, when almost all of them were dead. It took another twenty years.",
+     "es": "Había muerto alrededor de un millón de personas. ¿Y la tierra? Al final se repartió, cuando ya estaban casi todos muertos. Tardó otros veinte años."
+    }
+   ],
+   "image": "entr",
+   "from": [
+    0.1,
+    0.5,
+    1
+   ],
+   "to": [
+    0.88,
+    0.5,
+    1
+   ],
+   "after": 1,
+   "chapter": {
+    "en": "The one who didn't",
+    "es": "El que no se sentó"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Look at the photograph again. Everyone who wanted that chair is in the history books. But go to any village in Mexico, and ask whose face is painted on the wall.",
+     "es": "Mira otra vez la foto. Todos los que quisieron esa silla están en los libros de historia. Pero ve a cualquier pueblo de México, y pregunta de quién es la cara que hay pintada en la pared."
+    }
+   ],
+   "image": "silla3",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.46,
+    0.3
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "It's his. The one who didn't sit down.",
+     "es": "Es la suya. La del que no se sentó."
+    }
+   ],
+   "image": "zap",
+   "from": [
+    0.5,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

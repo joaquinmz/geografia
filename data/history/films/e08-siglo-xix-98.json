@@ -1,0 +1,1035 @@
+{
+ "id": "e08-siglo-xix-98",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "churchold": {
+   "file": "The church of Baler from \"Under the red and gold\".jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The church of Baler, in a drawing of the time",
+    "es": "La iglesia de Baler, en un dibujo de la época"
+   }
+  },
+  "barca": {
+   "file": "Los defensores de Baler en Barcelona (septiembre de 1899, La Ilustración Artística, Laureano).jpg",
+   "author": "Laureano",
+   "license": "Public domain",
+   "caption": {
+    "en": "The men of Baler, Barcelona, September 1899",
+    "es": "Los hombres de Baler, Barcelona, septiembre de 1899"
+   }
+  },
+  "cerezo": {
+   "file": "Saturnino Martín Cerezo from \"Under the red and gold\".jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Saturnino Martín Cerezo",
+    "es": "Saturnino Martín Cerezo"
+   }
+  },
+  "trio": {
+   "file": "El médico Vigil de Quiñones, el segundo teniente Martín Cerezo y el asistente del teniente (septiembre de 1899, IRIS).jpg",
+   "author": "Iris",
+   "license": "Public domain",
+   "caption": {
+    "en": "The doctor, the lieutenant and his orderly, September 1899",
+    "es": "El médico, el teniente y su asistente, septiembre de 1899"
+   }
+  },
+  "morenas": {
+   "file": "Comandante Las Morenas (Blanco y Negro, 20 de mayo de 1899).jpg",
+   "author": "Blanco y Negro",
+   "license": "Public domain",
+   "caption": {
+    "en": "Captain Enrique de las Morenas",
+    "es": "El capitán Enrique de las Morenas"
+   }
+  },
+  "aguilar": {
+   "file": "El teniente coronel Aguilar en Baler (mayo de 1899, La Ilustración Artística, M. Arias y Rodríguez).jpg",
+   "author": "M. Arias y Rodríguez",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lieutenant Colonel Aguilar in Baler, May 1899",
+    "es": "El teniente coronel Aguilar en Baler, mayo de 1899"
+   }
+  },
+  "flechero": {
+   "file": "Flechero filipino en Baler (mayo de 1899, La Ilustración Artística, M. Arias y Rodríguez).jpg",
+   "author": "M. Arias y Rodríguez",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Filipino archer in Baler, May 1899",
+    "es": "Un flechero filipino en Baler, mayo de 1899"
+   }
+  },
+  "tecson": {
+   "file": "Las tropas del teniente coronel Tecsón en Baler (mayo de 1899, La Ilustración Artística, M. Arias y Rodríguez).jpg",
+   "author": "M. Arias y Rodríguez",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Filipino troops of Simón Tecson in Baler, May 1899",
+    "es": "Las tropas filipinas de Simón Tecson en Baler, mayo de 1899"
+   }
+  },
+  "repub": {
+   "file": "Madrid, proclamación de la república por la Asamblea nacional, de Pellicer.jpg",
+   "author": "Josep Lluis Pellicer / Bernardo Rico",
+   "license": "Public domain",
+   "caption": {
+    "en": "Madrid, February 1873, by Pellicer",
+    "es": "Madrid, febrero de 1873, por Pellicer"
+   }
+  },
+  "alfxii": {
+   "file": "El rey Alfonso XII de España (Museo del Prado).jpg",
+   "author": "Enrique Estevan y Vicente",
+   "license": "Public domain",
+   "caption": {
+    "en": "King Alfonso XII",
+    "es": "El rey Alfonso XII"
+   }
+  },
+  "fallera": {
+   "file": "La fallera de l'oncle Sam.JPG",
+   "author": "Manuel Moliné i Muns",
+   "license": "Public domain",
+   "caption": {
+    "en": "Uncle Sam and Cuba, a Catalan cartoon of 1896 by Moliné",
+    "es": "El tío Sam y Cuba, viñeta catalana de 1896, por Moliné"
+   }
+  },
+  "vizcaya": {
+   "file": "Vizcayaexplodes (cropped).JPG",
+   "author": "Detroit Publishing Co.",
+   "license": "Public domain",
+   "caption": {
+    "en": "The cruiser Vizcaya explodes, 3 July 1898",
+    "es": "Explota el crucero Vizcaya, 3 de julio de 1898"
+   }
+  },
+  "planta": {
+   "file": "Map of church.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The plan of the church",
+    "es": "El plano de la iglesia"
+   }
+  },
+  "cerezo1": {
+   "file": "Cerezo1.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Saturnino Martín Cerezo",
+    "es": "Saturnino Martín Cerezo"
+   }
+  },
+  "landing": {
+   "file": "Aguardando el desembarco de los héroes de Baler (septiembre de 1899, Iris).jpg",
+   "author": "Iris",
+   "license": "Public domain",
+   "caption": {
+    "en": "Barcelona waits for the men of Baler, September 1899",
+    "es": "Barcelona espera a los hombres de Baler, septiembre de 1899"
+   }
+  },
+  "maine": {
+   "file": "Wreck of the U.S.S. Maine, ca. 1898 - NARA - 512929.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The wreck of the Maine, Havana",
+    "es": "Los restos del Maine, La Habana"
+   }
+  },
+  "blown": {
+   "file": "18980216 Blown Up By Spain - USS Maine - The Evening Times (Washington, D.C.).jpg",
+   "author": "The Evening Times (Washington, D.C. newspaper, 1898)",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Evening Times, Washington, 16 February 1898",
+    "es": "The Evening Times, Washington, 16 de febrero de 1898"
+   }
+  },
+  "fleet": {
+   "file": "Almirante Oquendo April 1898.jpg",
+   "author": "Naval Historical Center photo",
+   "license": "Public domain",
+   "caption": {
+    "en": "The cruiser Almirante Oquendo, April 1898",
+    "es": "El crucero Almirante Oquendo, abril de 1898"
+   }
+  },
+  "wreck": {
+   "file": "Almirante Oquendo.jpg",
+   "author": "Murat Halstead",
+   "license": "Public domain",
+   "caption": {
+    "en": "What was left of the Almirante Oquendo",
+    "es": "Lo que quedó del Almirante Oquendo"
+   }
+  },
+  "paris": {
+   "file": "Jules Cambon signs Treaty of Paris, 1899.JPG",
+   "author": "Frances Benjamin Johnston",
+   "license": "Public domain",
+   "caption": {
+    "en": "Signing the treaty for Spain, Washington, 1899",
+    "es": "La firma del tratado en nombre de España, Washington, 1899"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "The Philippines, the second of June, 1899. In a small stone church there are Spanish soldiers who have been fighting for eleven months. They are eating crows, and rats.",
+     "es": "Filipinas, 2 de junio de 1899. En una pequeña iglesia de piedra hay soldados españoles que llevan once meses luchando. Comen cuervos y ratas."
+    }
+   ],
+   "image": "churchold",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.42,
+    0.65
+   ],
+   "after": 0.7,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The war ended ten months ago. People have come to the door to tell them. With letters, with officers, with newspapers. They don't believe a word.",
+     "es": "La guerra terminó hace diez meses. Han ido hasta la puerta a decírselo. Con cartas, con oficiales, con periódicos. No se creen ni una palabra."
+    }
+   ],
+   "image": "trio",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.33,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And today, a few lines in one of those papers are going to defeat them.",
+     "es": "Y hoy, unas pocas líneas de uno de esos periódicos los van a vencer."
+    }
+   ],
+   "image": "cerezo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.33,
+    0.5
+   ],
+   "after": 1.5,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The end of an empire",
+    "es": "El siglo XIX y el 98"
+   },
+   "subtitle": {
+    "en": "A few lines in the paper",
+    "es": "Unas líneas en el periódico"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "How does a country lose an empire without noticing? Slowly. When the century begins, half of America is Spanish. Twenty-five years later, almost all of it has gone.",
+     "es": "¿Cómo pierde un país un imperio sin darse cuenta? Poco a poco. Cuando empieza el siglo, media América es española. Veinticinco años después, casi toda se ha ido."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     -80,
+     18,
+     2.6
+    ],
+    "to": [
+     -70,
+     -5,
+     2.6
+    ],
+    "date": {
+     "en": "1800",
+     "es": "1800"
+    },
+    "marks": [
+     {
+      "at": [
+       -99.13,
+       19.43
+      ],
+      "label": {
+       "en": "Mexico",
+       "es": "México"
+      }
+     },
+     {
+      "at": [
+       -77.04,
+       -12.05
+      ],
+      "label": {
+       "en": "Lima",
+       "es": "Lima"
+      }
+     },
+     {
+      "at": [
+       -58.38,
+       -34.6
+      ],
+      "label": {
+       "en": "Buenos Aires",
+       "es": "Buenos Aires"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The long goodbye",
+    "es": "La larga despedida"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "At home, a girl of two becomes queen, and her uncle starts a war to stop her. It will come back twice. There are generals who take power, and lose it, and take it again.",
+     "es": "En casa, una niña de dos años es reina, y su tío empieza una guerra para impedirlo. La guerra volverá dos veces. Hay generales que toman el poder, lo pierden y lo vuelven a tomar."
+    }
+   ],
+   "map": {
+    "year": 1840,
+    "from": [
+     -3,
+     41.5,
+     5
+    ],
+    "to": [
+     -2.2,
+     42.7,
+     6.6
+    ],
+    "date": {
+     "en": "1833",
+     "es": "1833"
+    },
+    "marks": [
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     },
+     {
+      "at": [
+       -2.935,
+       43.263
+      ],
+      "label": {
+       "en": "Bilbao",
+       "es": "Bilbao"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1873 they try a republic. It has four presidents in eleven months.",
+     "es": "En 1873 prueban con una república. Tiene cuatro presidentes en once meses."
+    }
+   ],
+   "image": "repub",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.85
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So they bring the king back, and two parties agree to take turns. First yours, then mine. The elections are arranged beforehand, and the newspapers print the result. It is calm. It is also a lie.",
+     "es": "Así que traen de vuelta al rey, y dos partidos acuerdan turnarse. Primero el tuyo, luego el mío. Las elecciones se arreglan antes, y los periódicos publican el resultado. Hay calma. También es mentira."
+    }
+   ],
+   "image": "alfxii",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.25,
+    0.48
+   ],
+   "after": 0.8,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Two pieces of the empire are still there. Cuba, and the Philippines. And both of them want to leave.",
+     "es": "Quedan dos trozos del imperio. Cuba y Filipinas. Y los dos se quieren ir."
+    }
+   ],
+   "map": {
+    "year": 1880,
+    "from": [
+     -60,
+     24,
+     2.2
+    ],
+    "to": [
+     -78,
+     21.5,
+     5
+    ],
+    "date": {
+     "en": "1895",
+     "es": "1895"
+    },
+    "marks": [
+     {
+      "at": [
+       -82.38,
+       23.13
+      ],
+      "label": {
+       "en": "Havana",
+       "es": "La Habana"
+      }
+     },
+     {
+      "at": [
+       -75.82,
+       20.02
+      ],
+      "label": {
+       "en": "Santiago",
+       "es": "Santiago"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The newspapers",
+    "es": "Los periódicos"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In Cuba, the Spanish army shuts country people up in camps, and many of them die there. American newspapers sell it every morning. In Barcelona, this is how they draw it.",
+     "es": "En Cuba, el ejército español encierra a los campesinos en campos, y muchos mueren allí. Los periódicos estadounidenses lo venden cada mañana. En Barcelona lo dibujan así."
+    }
+   ],
+   "image": "fallera",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "February 1898. An American warship blows up in the port of Havana. Two hundred and sixty-six men die. To this day, nobody has proved why.",
+     "es": "Febrero de 1898. Un barco de guerra estadounidense explota en el puerto de La Habana. Mueren doscientos sesenta y seis hombres. Aún hoy, nadie ha demostrado por qué."
+    }
+   ],
+   "image": "maine",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.6,
+    0.8
+   ],
+   "after": 0.8,
+   "cut": "hit",
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The next morning, this newspaper already knows. “Blown up by Spain.”",
+     "es": "A la mañana siguiente, este periódico ya lo sabe. «Volado por España»."
+    }
+   ],
+   "image": "blown",
+   "from": [
+    0.27,
+    0.45,
+    1
+   ],
+   "to": [
+    0.27,
+    0.45,
+    0.8
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And so there is a war. In Madrid, the papers say it will be easy. The admiral, Cervera, knows his ships, and he has written to tell them the truth. Nobody listens.",
+     "es": "Y así llega la guerra. En Madrid, los periódicos dicen que será fácil. El almirante, Cervera, conoce sus barcos y ha escrito para decirles la verdad. Nadie lo escucha."
+    }
+   ],
+   "image": "fleet",
+   "from": [
+    0.55,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.7
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are the admiral. The order is to go out and fight.",
+     "es": "Eres el almirante. La orden es salir a luchar."
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Obey",
+       "es": "Obedecer"
+      },
+      "echo": {
+       "en": "That is what he did.",
+       "es": "Eso hizo él."
+      }
+     },
+     {
+      "text": {
+       "en": "Refuse, and save the men",
+       "es": "Negarte y salvar a los hombres"
+      },
+      "echo": {
+       "en": "They would have found another admiral.",
+       "es": "Habrían buscado otro almirante."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "On the third of July, he takes them out, one by one. In four hours there is no fleet.",
+     "es": "El 3 de julio los saca, uno a uno. En cuatro horas no queda escuadra."
+    }
+   ],
+   "image": "vizcaya",
+   "from": [
+    0.22,
+    0.5,
+    1
+   ],
+   "to": [
+    0.22,
+    0.5,
+    0.75
+   ],
+   "after": 0.8,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "More than three hundred Spaniards are dead. On the other side, one man.",
+     "es": "Hay más de trescientos españoles muertos. En el otro bando, uno."
+    }
+   ],
+   "image": "wreck",
+   "from": [
+    0.3,
+    0.55,
+    1
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.75
+   ],
+   "after": 1.4,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the other side of the world, a few nights earlier, about fifty Spanish soldiers have shut themselves in a church. The village is called Baler. Outside, there are hundreds of Filipinos who want their country back.",
+     "es": "Al otro lado del mundo, unas noches antes, unos cincuenta soldados españoles se han encerrado en una iglesia. El pueblo se llama Baler. Fuera hay cientos de filipinos que quieren recuperar su país."
+    }
+   ],
+   "map": {
+    "year": 1880,
+    "from": [
+     118,
+     16,
+     3.6
+    ],
+    "to": [
+     121.4,
+     15.6,
+     7.4
+    ],
+    "date": {
+     "en": "30 June 1898",
+     "es": "30 de junio de 1898"
+    },
+    "marks": [
+     {
+      "at": [
+       121.56,
+       15.76
+      ],
+      "label": {
+       "en": "Baler",
+       "es": "Baler"
+      }
+     },
+     {
+      "at": [
+       120.98,
+       14.6
+      ],
+      "label": {
+       "en": "Manila",
+       "es": "Manila"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The church",
+    "es": "La iglesia"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "They close the windows with sacks. They dig a well. The food goes bad in the heat, and an illness called beriberi begins to kill them, one after another.",
+     "es": "Tapan las ventanas con sacos. Cavan un pozo. La comida se pudre con el calor, y una enfermedad llamada beriberi empieza a matarlos, uno detrás de otro."
+    }
+   ],
+   "image": "planta",
+   "from": [
+    0.5,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In November it kills the captain. The man in charge now is a lieutenant. Saturnino Martín Cerezo. And he has decided one thing. Nobody is going to trick him.",
+     "es": "En noviembre mata al capitán. Ahora manda un teniente. Saturnino Martín Cerezo. Y ha decidido una cosa. A él no lo engaña nadie."
+    }
+   ],
+   "image": "morenas",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "That same autumn, someone leaves newspapers on the steps. Spain has lost, they say. The lieutenant reads them. A trap, he thinks. Very well made.",
+     "es": "Ese mismo otoño, alguien deja unos periódicos en los escalones. España ha perdido, dicen. El teniente los lee. Una trampa, piensa. Muy bien hecha."
+    }
+   ],
+   "image": "cerezo1",
+   "from": [
+    0.5,
+    0.45,
+    0.85
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.8,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And in Paris, they have signed. Cuba, gone. Puerto Rico, gone. And the Philippines, for twenty million dollars, are now American. The church is on land that isn't Spanish any more.",
+     "es": "Y en París han firmado. Cuba, perdida. Puerto Rico, perdido. Y Filipinas, por veinte millones de dólares, ya es estadounidense. La iglesia está en una tierra que ya no es española."
+    }
+   ],
+   "image": "paris",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.55,
+    0.85
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Inside, they plant pumpkins. When there are no more pumpkins, they eat dogs, and snails, and crows.",
+     "es": "Dentro plantan calabazas. Cuando se acaban las calabazas, comen perros, y caracoles, y cuervos."
+    }
+   ],
+   "image": "trio",
+   "from": [
+    0.3,
+    0.4,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Outside, they get bored. A photographer comes. They have won their war long ago, and there is still a Spanish flag on the tower.",
+     "es": "Fuera se aburren. Llega un fotógrafo. Hace mucho que ganaron su guerra, y en la torre sigue habiendo una bandera española."
+    }
+   ],
+   "image": "tecson",
+   "from": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.6,
+    0.8
+   ],
+   "after": 1,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In May 1899 Spain sends an officer, in uniform, to get them out. It is true, he says. It's over. The lieutenant looks at him. Very good, he thinks. Even the uniform.",
+     "es": "En mayo de 1899 España manda a un oficial, de uniforme, a sacarlos de allí. Es verdad, dice. Se acabó. El teniente lo mira. Qué bien, piensa. Hasta el uniforme."
+    }
+   ],
+   "image": "aguilar",
+   "from": [
+    0.56,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.58,
+    0.65,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "A few lines",
+    "es": "Unas líneas"
+   },
+   "ask": {
+    "q": {
+     "en": "You are the lieutenant. Do you open the door?",
+     "es": "Eres el teniente. ¿Abres la puerta?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes. He is one of ours",
+       "es": "Sí. Es de los nuestros"
+      },
+      "echo": {
+       "en": "Then you go home a few days earlier.",
+       "es": "Entonces vuelves a casa unos días antes."
+      }
+     },
+     {
+      "text": {
+       "en": "No. It is another trick",
+       "es": "No. Es otro engaño"
+      },
+      "echo": {
+       "en": "He thought the same.",
+       "es": "Él pensó lo mismo."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The officer gives up, and leaves him a bundle of newspapers. That night the lieutenant turns the pages, looking for the mistake.",
+     "es": "El oficial se rinde y le deja un paquete de periódicos. El teniente pasa las páginas, buscando el fallo."
+    }
+   ],
+   "image": "cerezo",
+   "from": [
+    0.5,
+    0.45,
+    0.85
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.55
+   ],
+   "after": 0.8,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And he finds this. A lieutenant called Francisco Díaz Navarro has been sent to Málaga. It is nothing. Two lines. But Francisco is his friend, and he had once told him that he would ask for Málaga. He had a girl there.",
+     "es": "Y encuentra esto. Un teniente llamado Francisco Díaz Navarro ha sido destinado a Málaga. No es nada. Dos líneas. Pero Francisco es su amigo, y una vez le había dicho que pediría Málaga. Allí tenía novia."
+    }
+   ],
+   "image": "cerezo1",
+   "from": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "to": [
+    0.5,
+    0.33,
+    0.45
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "No Filipino could have made that up. So it is all true. The fleet. Cuba. Everything. He called it a ray of light.",
+     "es": "Eso no se lo podía inventar ningún filipino. Así que todo es verdad. La escuadra. Cuba. Todo. Él lo llamó un rayo de luz."
+    }
+   ],
+   "image": "wreck",
+   "from": [
+    0.55,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 1.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "After three hundred and thirty-seven days, they lower the flag. They expect the worst. But the president of the Filipinos has written an order. They are to be treated “not as prisoners, but as friends.”",
+     "es": "Después de trescientos treinta y siete días, arrían la bandera. Esperan lo peor. Pero el presidente de los filipinos ha escrito una orden. Hay que tratarlos «no como prisioneros, sino como amigos»."
+    }
+   ],
+   "image": "flechero",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "after": 1.4,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the first of September, a ship brings them into Barcelona.",
+     "es": "El 1 de septiembre, un barco los trae a Barcelona."
+    }
+   ],
+   "image": "landing",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.9
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Home",
+    "es": "En casa"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Here they are. The hats are from the other side of the world. Look at their faces. They have just learned what everybody else already knew.",
+     "es": "Aquí están. Los sombreros son del otro lado del mundo. Mírales la cara. Acaban de enterarse de lo que todos los demás ya sabían."
+    }
+   ],
+   "image": "barca",
+   "from": [
+    0.2,
+    0.55,
+    0.75
+   ],
+   "to": [
+    0.8,
+    0.5,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In Spain they called that year the Disaster. And young writers began to ask what nobody had printed. What is this country, now that it is only a country?",
+     "es": "En España llamaron a aquel año el Desastre. Y unos escritores jóvenes empezaron a preguntar lo que nadie había publicado. ¿Qué es este país, ahora que es solo un país?"
+    }
+   ],
+   "map": {
+    "year": 1900,
+    "from": [
+     -3,
+     39.6,
+     4.4
+    ],
+    "to": [
+     -3.7,
+     40.3,
+     5.4
+    ],
+    "date": {
+     "en": "1898",
+     "es": "1898"
+    },
+    "marks": [
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     }
+    ]
+   },
+   "after": 0.8,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It would be easy to laugh at the men in the church. But for a whole century, Spain had been inside it too, reading the news, and not believing it.",
+     "es": "Sería fácil reírse de los hombres de la iglesia. Pero durante todo un siglo, España también había estado dentro, leyendo las noticias sin creérselas."
+    }
+   ],
+   "image": "churchold",
+   "from": [
+    0.45,
+    0.4,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 3.5,
+   "music": "05_parejo"
+  }
+ ]
+}
