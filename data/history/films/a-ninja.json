@@ -1,0 +1,631 @@
+{
+ "id": "a-ninja",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "kurogo": {
+   "file": "005-1134.jpg",
+   "author": "Utagawa Kuniyoshi",
+   "license": "Public domain",
+   "caption": {
+    "en": "An actor and three stagehands, 1832",
+    "es": "Un actor y tres tramoyistas, 1832"
+   }
+  },
+  "escena": {
+   "file": "Kurogo.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A theatre in Tokyo, 1932",
+    "es": "Un teatro de Tokio, 1932"
+   }
+  },
+  "hokusai": {
+   "file": "Hokusai-sketches---hokusai-manga-vol6-crop.jpg",
+   "author": "Katsushika Hokusai",
+   "license": "Public domain",
+   "caption": {
+    "en": "A ninja, by Hokusai",
+    "es": "Un ninja, por Hokusai"
+   }
+  },
+  "iga": {
+   "file": "ReizanView.JPG",
+   "author": "Outside147",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The valley of Iga",
+    "es": "El valle de Iga"
+   }
+  },
+  "foso": {
+   "file": "Kumawakamaru_by_kuniyoshi_-_24_paragons_of_filial_piety.jpg",
+   "author": "Utagawa Kuniyoshi",
+   "license": "Public domain",
+   "caption": {
+    "en": "A boy escapes over a moat, by Kuniyoshi",
+    "es": "Un chico escapa saltando un foso, por Kuniyoshi"
+   }
+  },
+  "manual": {
+   "file": "Kanrinseiyo_Middle_Volume_Ninja_Manual_1748.png",
+   "author": "Koka clan",
+   "license": "Public domain",
+   "caption": {
+    "en": "A ninja manual, copied in 1748",
+    "es": "Un manual ninja, copiado en 1748"
+   }
+  },
+  "komuso": {
+   "file": "Identified!_Japanese_Komuso_(虚無僧),_monks_-_street_scene,_early_1900s_(2464882703).jpg",
+   "author": "whatsthatpicture",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Wandering monks, about 1900",
+    "es": "Monjes errantes, hacia 1900"
+   }
+  },
+  "nobunaga": {
+   "file": "Odanobunaga.jpg",
+   "author": "Kano Soshu",
+   "license": "Public domain",
+   "caption": {
+    "en": "Oda Nobunaga, 1583",
+    "es": "Oda Nobunaga, 1583"
+   }
+  },
+  "hanzo": {
+   "file": "Hattori_Hanzo.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hattori Hanzo",
+    "es": "Hattori Hanzo"
+   }
+  },
+  "asedio": {
+   "file": "Shimabara_Rebellion_Battle_Folding_Screen_by_Saito_Shuho.jpg",
+   "author": "Saito Shuho",
+   "license": "Public domain",
+   "caption": {
+    "en": "The siege of Hara, painted in 1837",
+    "es": "El asedio de Hara, pintado en 1837"
+   }
+  },
+  "hara": {
+   "file": "Remains_of_Hara_castle_as_seen_from_the_sea.JPG",
+   "author": "Chris 73",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "What is left of Hara castle",
+    "es": "Lo que queda del castillo de Hara"
+   }
+  },
+  "rata": {
+   "file": "Nikki_Danjo_Naonori_Changing_into_a_Rat_LACMA_M.84.31.55.jpg",
+   "author": "Tsukioka Yoshitoshi",
+   "license": "Public domain",
+   "caption": {
+    "en": "A villain turns into a rat, 1865",
+    "es": "Un malvado se convierte en rata, 1865"
+   }
+  },
+  "rana": {
+   "file": "Jiraiya_Riding_a_Frog_LACMA_M.84.31.364.jpg",
+   "author": "Tsukioka Yoshitoshi",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jiraiya rides a frog, 1866",
+    "es": "Jiraiya monta en una rana, 1866"
+   }
+  },
+  "genji": {
+   "file": "Ninja-and-Prince-Genji-Ukiyoe-Utagawa-Kunisada.png",
+   "author": "Utagawa Kunisada",
+   "license": "Public domain",
+   "caption": {
+    "en": "A ninja in a print by Kunisada",
+    "es": "Un ninja en una estampa de Kunisada"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Look at this actor, on a stage in Japan. Now look behind the actor. There are three men in black. They hold things, and they move things. And the audience has agreed not to see them.",
+     "es": "Mira a este actor, en un escenario de Japón. Ahora mira detrás del actor. Hay tres hombres de negro. Sujetan cosas, y mueven cosas. Y el público ha acordado no verlos."
+    }
+   ],
+   "image": "kurogo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.67,
+    0.66
+   ],
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They work in the theatre. Every play has them. So imagine what happens if, one day, one of these men takes out a sword, and kills the hero.",
+     "es": "Trabajan en el teatro. Salen en todas las obras. Así que imagina lo que pasa si un día uno de estos hombres saca una espada y mata al protagonista."
+    }
+   ],
+   "image": "escena",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.5,
+    0.7
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Ninja",
+    "es": "Los ninjas"
+   },
+   "subtitle": {
+    "en": "The men you agreed not to see",
+    "es": "Los hombres que acordaste no ver"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "There were real ones. Most of them came from here, from Iga and Koka. Two small regions, close to the capital, and very hard to reach.",
+     "es": "Los hubo de verdad. La mayoría venía de aquí, de Iga y de Koka. Dos regiones pequeñas, cerca de la capital y muy difíciles de alcanzar."
+    }
+   ],
+   "map": {
+    "year": 1580,
+    "from": [
+     137,
+     36.5,
+     4.2
+    ],
+    "to": [
+     136.0,
+     34.9,
+     7.0
+    ],
+    "marks": [
+     {
+      "at": [
+       135.77,
+       35.01
+      ],
+      "label": {
+       "en": "Kyoto",
+       "es": "Kioto"
+      }
+     },
+     {
+      "at": [
+       136.13,
+       34.77
+      ],
+      "label": {
+       "en": "Iga",
+       "es": "Iga"
+      }
+     },
+     {
+      "at": [
+       136.17,
+       34.97
+      ],
+      "label": {
+       "en": "Koka",
+       "es": "Koka"
+      }
+     }
+    ],
+    "date": {
+     "en": "16th century",
+     "es": "siglo XVI"
+    }
+   },
+   "chapter": {
+    "en": "The lantern",
+    "es": "El farol"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There was no great lord in these mountains. There were farmers with swords, who protected each other. And when all of Japan was at war, they found that they had something to sell.",
+     "es": "En estas montañas no había un gran señor. Había campesinos con espada que se protegían unos a otros. Y cuando todo Japón estaba en guerra, descubrieron que tenían algo que vender."
+    }
+   ],
+   "image": "iga",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They would get inside a castle, at night. A samurai fought so that people would remember his name. These people did not want to be remembered. They were called shinobi, from a word that means “to hide”.",
+     "es": "Entraban en un castillo, de noche. Un samurái luchaba para que se recordara su nombre. Esta gente no quería que la recordaran. Los llamaban shinobi, de una palabra que significa «esconderse»."
+    }
+   ],
+   "image": "foso",
+   "from": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.58,
+    0.42,
+    0.7
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Lords like this one paid for them. In 1558, one lord could not take a castle called Sawayama. So he hired forty-eight ninja. And they did not climb the wall.",
+     "es": "Señores como este pagaban por ellos. En 1558, un señor no conseguía tomar un castillo llamado Sawayama. Así que contrató a cuarenta y ocho ninjas. Y no escalaron el muro."
+    }
+   ],
+   "image": "nobunaga",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "First, they stole one paper lantern, with the sign of the enemy on it. They made copies. Then they walked up to the gate, with their lanterns, and the guards let them in. Soon, the castle was on fire.",
+     "es": "Primero robaron un farol de papel, con el escudo del enemigo. Hicieron copias. Luego se acercaron a la puerta con sus faroles, y los guardias los dejaron pasar. Al poco, el castillo estaba ardiendo."
+    }
+   ],
+   "image": "hokusai",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.55,
+    0.7
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Now it is your turn. You have to cross the land of an enemy, on foot, in the middle of the day.",
+     "es": "Ahora te toca a ti. Tienes que cruzar la tierra de un enemigo, a pie y en pleno día."
+    }
+   ],
+   "image": "iga",
+   "from": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.35,
+    0.5,
+    1
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you wear?",
+     "es": "¿Qué te pones?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Black clothes and a mask",
+       "es": "Ropa negra y una máscara"
+      },
+      "echo": {
+       "en": "Everybody in the village will remember you. The real ones went as monks, as merchants, and as musicians.",
+       "es": "Todo el pueblo se acordará de ti. Los de verdad iban de monjes, de mercaderes y de músicos."
+      }
+     },
+     {
+      "text": {
+       "en": "The robe of a monk",
+       "es": "El hábito de un monje"
+      },
+      "echo": {
+       "en": "Good. The real ones went as monks, as merchants, and as musicians.",
+       "es": "Bien. Los de verdad iban de monjes, de mercaderes y de músicos."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "There was even one kind of monk who walked around playing the flute, with a basket over his head. Nobody could see his face. And nobody thought that it was strange.",
+     "es": "Había incluso una clase de monjes que iban por ahí tocando la flauta con una cesta en la cabeza. Nadie podía verles la cara. Y a nadie le parecía raro."
+    }
+   ],
+   "image": "komuso",
+   "from": [
+    0.45,
+    0.5,
+    0.82
+   ],
+   "to": [
+    0.4,
+    0.56,
+    0.5
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "But this man, Oda Nobunaga, was taking all of Japan, piece by piece. And he did not want a piece that nobody ruled. In 1581, his army went into Iga, and destroyed it.",
+     "es": "Pero este hombre, Oda Nobunaga, se estaba quedando con todo Japón, trozo a trozo. Y no quería un trozo que no mandara nadie. En 1581, su ejército entró en Iga y la destruyó."
+    }
+   ],
+   "image": "nobunaga",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.42
+   ],
+   "chapter": {
+    "en": "The last job",
+    "es": "El último trabajo"
+   },
+   "music": "06_intenso",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Hattori Hanzo is the most famous ninja of all. They say that he guided the next ruler of Japan home, through those mountains. But he was a samurai. And the part with the ninja was only written down in the eighteenth century.",
+     "es": "Hattori Hanzo es el ninja más famoso de todos. Cuentan que guio al siguiente señor de Japón hasta su casa por aquellas montañas. Pero era un samurái. Y la parte de los ninjas no se escribió hasta el siglo XVIII."
+    }
+   ],
+   "image": "hanzo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.4,
+    0.65
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Their last big job was here, in 1638. Thousands of hungry farmers, many of them Christians, had locked themselves in an old castle called Hara. More than a hundred thousand soldiers were outside.",
+     "es": "Su último gran trabajo fue aquí, en 1638. Miles de campesinos hambrientos, muchos de ellos cristianos, se habían encerrado en un castillo viejo llamado Hara. Fuera había más de cien mil soldados."
+    }
+   ],
+   "image": "asedio",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    1
+   ],
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The men from Koka went in at night. They measured the walls. They stole the food, and the passwords. And they came out with a flag, with a cross on it.",
+     "es": "Los hombres de Koka entraron de noche. Midieron los muros. Robaron la comida y las contraseñas. Y salieron con una bandera que llevaba una cruz."
+    }
+   ],
+   "image": "hara",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In April, the castle fell. Almost everybody inside was killed. After that, there was peace in Japan for more than two hundred years. And nobody needs a ninja in peace.",
+     "es": "En abril cayó el castillo. Mataron a casi todos los que había dentro. Después hubo paz en Japón durante más de doscientos años. Y en la paz nadie necesita a un ninja."
+    }
+   ],
+   "image": "hara",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.86,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Some became guards. Some became doctors, or merchants, or thieves. Some spied for the shogun, under a very quiet name: the men of the garden. And in 1676, when it was almost over, somebody wrote it all down.",
+     "es": "Unos se hicieron guardias. Otros, médicos, mercaderes o ladrones. Algunos espiaron para el sogún, con un nombre muy discreto: los hombres del jardín. Y en 1676, cuando ya casi se había acabado, alguien lo puso todo por escrito."
+    }
+   ],
+   "image": "manual",
+   "from": [
+    0.9,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "chapter": {
+    "en": "The stage",
+    "es": "El escenario"
+   },
+   "music": "09_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Then the theatre found them. And in the theatre, they learned to do things that no spy had ever done. This one turns into a rat.",
+     "es": "Entonces los descubrió el teatro. Y en el teatro aprendieron a hacer cosas que ningún espía había hecho nunca. Este se convierte en rata."
+    }
+   ],
+   "image": "rata",
+   "from": [
+    0.3,
+    0.72,
+    0.55
+   ],
+   "to": [
+    0.45,
+    0.42,
+    0.8
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "This one came to work on a giant frog.",
+     "es": "Este iba a trabajar en una rana gigante."
+    }
+   ],
+   "image": "rana",
+   "from": [
+    0.5,
+    0.72,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "But the theatre had one real problem. How do you show somebody that nobody can see? And the answer had been on the stage the whole time.",
+     "es": "Pero el teatro tenía un problema de verdad. ¿Cómo enseñas a alguien a quien nadie puede ver? Y la respuesta llevaba todo el tiempo en el escenario."
+    }
+   ],
+   "image": "genji",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.55,
+    0.72
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They dressed him like the stagehands. In black. The clothes did not mean “night”. They meant: “you cannot see me”.",
+     "es": "Lo vistieron como a los tramoyistas. De negro. Aquella ropa no quería decir «noche». Quería decir «no me ves»."
+    }
+   ],
+   "image": "kurogo",
+   "from": [
+    0.6,
+    0.67,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "So now you know this man, everywhere in the world. And that is how you can be sure. If you can see that he is a ninja, he is an actor.",
+     "es": "Así que ahora conoces a este hombre, en cualquier parte del mundo. Y por eso puedes estar seguro. Si se le nota que es un ninja, es un actor."
+    }
+   ],
+   "image": "hokusai",
+   "from": [
+    0.4,
+    0.55,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}

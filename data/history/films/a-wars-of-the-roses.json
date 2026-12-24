@@ -1,0 +1,707 @@
+{
+ "id": "a-wars-of-the-roses",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of England": "#a85a5a"
+ },
+ "images": {
+  "margarita": {
+   "file": "Meynnart_Wewyck_Lady_Margaret_Beaufort.jpg",
+   "author": "Meynnart Wewyck",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lady Margaret Beaufort",
+    "es": "Lady Margaret Beaufort"
+   }
+  },
+  "nino": {
+   "file": "Edmund_Blair_Leighton_-_A_little_prince_likely_in_time_to_bless_a_royal_throne.jpg",
+   "author": "Edmund Blair Leighton",
+   "license": "Public domain",
+   "caption": {
+    "en": "Margaret and her son, painted in 1904",
+    "es": "Margarita y su hijo, pintados en 1904"
+   }
+  },
+  "pembroke": {
+   "file": "Main_keep_and_outer_wall,_Pembroke_Castle_-_geograph.org.uk_-_7341618.jpg",
+   "author": "Jeff Gogarty",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Pembroke Castle, Wales",
+    "es": "El castillo de Pembroke, Gales"
+   }
+  },
+  "enrique6": {
+   "file": "Henry_VI_of_England.png",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Henry VI, the last king of Lancaster",
+    "es": "Enrique VI, el último rey de Lancaster"
+   }
+  },
+  "york": {
+   "file": "Richard_of_York_Talbot_Shrewsbury_Book.jpeg",
+   "author": "Talbot Master",
+   "license": "Public domain",
+   "caption": {
+    "en": "Richard, duke of York",
+    "es": "Ricardo, duque de York"
+   }
+  },
+  "rosas": {
+   "file": "Plucking_the_Red_and_White_Roses,_by_Henry_Payne.jpg",
+   "author": "Henry Payne",
+   "license": "Public domain",
+   "caption": {
+    "en": "A scene from Shakespeare, painted about 1908",
+    "es": "Una escena de Shakespeare, pintada hacia 1908"
+   }
+  },
+  "towton": {
+   "file": "Richard_Caton_Woodville's_The_Battle_of_Towton.jpg",
+   "author": "Richard Caton Woodville",
+   "license": "Public domain",
+   "caption": {
+    "en": "Towton, 29 March 1461",
+    "es": "Towton, 29 de marzo de 1461"
+   }
+  },
+  "eduardo4": {
+   "file": "King_Edward_IV.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Edward IV, the first king of York",
+    "es": "Eduardo IV, el primer rey de York"
+   }
+  },
+  "isabel": {
+   "file": "ElizabethWoodville.JPG",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Elizabeth Woodville",
+    "es": "Isabel Woodville"
+   }
+  },
+  "barnet": {
+   "file": "MS_Ghent_-_Battle_of_Barnet_retouched.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Barnet, 14 April 1471",
+    "es": "Barnet, 14 de abril de 1471"
+   }
+  },
+  "tewkesbury": {
+   "file": "MS_Ghent_-_Battle_of_Tewkesbury.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tewkesbury, 4 May 1471",
+    "es": "Tewkesbury, 4 de mayo de 1471"
+   }
+  },
+  "principes": {
+   "file": "The_Princes_in_the_Tower_by_John_Everett_Millais_(1878).png",
+   "author": "John Everett Millais",
+   "license": "Public domain",
+   "caption": {
+    "en": "The princes in the Tower, by Millais",
+    "es": "Los príncipes de la Torre, de Millais"
+   }
+  },
+  "ricardo3": {
+   "file": "Richard_III_portrait.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Richard III",
+    "es": "Ricardo III"
+   }
+  },
+  "bosworth": {
+   "file": "Battle_of_Bosworth_by_Philip_James_de_Loutherbourg.jpg",
+   "author": "Philip James de Loutherbourg",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bosworth, 22 August 1485",
+    "es": "Bosworth, 22 de agosto de 1485"
+   }
+  },
+  "corona": {
+   "file": "Henry_VII_Crowned_at_Bosworth.jpg",
+   "author": "Richard Caton Woodville",
+   "license": "Public domain",
+   "caption": {
+    "en": "Stanley and the crown",
+    "es": "Stanley y la corona"
+   }
+  },
+  "hija": {
+   "file": "Elizabeth_of_York,_right_facing_portrait.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Elizabeth of York",
+    "es": "Isabel de York"
+   }
+  },
+  "nieto": {
+   "file": "1491_Henry_VIII.jpg",
+   "author": "Joos van Cleve",
+   "license": "Public domain",
+   "caption": {
+    "en": "Henry VIII, her grandson",
+    "es": "Enrique VIII, su nieto"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Look at this woman. She is praying, and she looks harmless. In the next thirty years, almost every man with a claim to the crown of England is going to be killed. She is going to count them.",
+     "es": "Mira a esta mujer. Está rezando, y parece inofensiva. En los próximos treinta años, casi todos los hombres con derecho a la corona de Inglaterra van a morir de forma violenta. Ella los va a ir contando."
+    }
+   ],
+   "image": "margarita",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.4,
+    0.6
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Because she has a son. And at the beginning, nobody has even thought of him.",
+     "es": "Porque tiene un hijo. Y al principio nadie ha pensado siquiera en él."
+    }
+   ],
+   "image": "nino",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.36,
+    0.55
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Wars of the Roses",
+    "es": "La guerra de las Dos Rosas"
+   },
+   "subtitle": {
+    "en": "The one who counted",
+    "es": "La que llevaba la cuenta"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Her name was Margaret Beaufort. They married her at twelve. At thirteen, she was already a widow, and pregnant, in this castle in Wales. The boy was born in January. She never had another child.",
+     "es": "Se llamaba Margaret Beaufort. La casaron con doce años. A los trece ya era viuda y estaba embarazada, en este castillo de Gales. El niño nació en enero. No tuvo más hijos."
+    }
+   ],
+   "image": "pembroke",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.42,
+    0.8
+   ],
+   "chapter": {
+    "en": "The boy",
+    "es": "El niño"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The king was a cousin, Henry the Sixth, from the house of Lancaster. He was gentle, and he was ill. Once, for more than a year, he did not recognise anybody. Not even his own newborn son.",
+     "es": "El rey era un primo suyo, Enrique VI, de la casa de Lancaster. Era un hombre dulce, y estaba enfermo. Una vez, durante más de un año, no reconoció a nadie. Ni siquiera a su hijo recién nacido."
+    }
+   ],
+   "image": "enrique6",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.42,
+    0.65
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Somebody had to rule for him. The duke of York offered. And then he said that the crown was really his. He had an argument. He also had an army.",
+     "es": "Alguien tenía que gobernar por él. El duque de York se ofreció. Y luego dijo que la corona, en realidad, era suya. Tenía un argumento. También tenía un ejército."
+    }
+   ],
+   "image": "york",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.36,
+    0.55
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "You may know this scene. In a garden, the lords choose a white rose or a red one. It never happened. Shakespeare invented it. York did use a white rose. The red one came later, and we will see who needed it.",
+     "es": "Quizá conozcas esta escena. En un jardín, los nobles eligen una rosa blanca o una roja. No pasó nunca. Se la inventó Shakespeare. York sí usaba una rosa blanca. La roja llegó después, y ya veremos a quién le hacía falta."
+    }
+   ],
+   "image": "rosas",
+   "from": [
+    0.7,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.35,
+    0.42,
+    0.75
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "York was the first to go. He was killed in 1460. His son Edward was eighteen, and he did not want to be a duke. Three months later, he met the king’s army at Towton, in the snow.",
+     "es": "York fue el primero en caer. Lo mataron en 1460. Su hijo Eduardo tenía dieciocho años, y no quería ser duque. Tres meses después se encontró con el ejército del rey en Towton, bajo la nieve."
+    }
+   ],
+   "map": {
+    "year": 1460,
+    "from": [
+     -1.5,
+     53.2,
+     5.2
+    ],
+    "to": [
+     -1.3,
+     53.4,
+     6.2
+    ],
+    "marks": [
+     {
+      "at": [
+       -1.27,
+       53.84
+      ],
+      "label": {
+       "en": "Towton",
+       "es": "Towton"
+      }
+     },
+     {
+      "at": [
+       -0.12,
+       51.5
+      ],
+      "label": {
+       "en": "London",
+       "es": "Londres"
+      }
+     },
+     {
+      "at": [
+       -4.92,
+       51.68
+      ],
+      "label": {
+       "en": "Pembroke",
+       "es": "Pembroke"
+      }
+     }
+    ],
+    "date": {
+     "en": "29 March 1461",
+     "es": "29 de marzo de 1461"
+    }
+   },
+   "chapter": {
+    "en": "The list",
+    "es": "La lista"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The wind was blowing in the faces of the men of Lancaster. Their arrows fell short. The others picked them up, and shot them back. It was probably the bloodiest day in the history of England.",
+     "es": "El viento les daba en la cara a los de Lancaster. Sus flechas se quedaban cortas. Los otros las recogían y se las devolvían. Probablemente fue el día más sangriento de la historia de Inglaterra."
+    }
+   ],
+   "image": "towton",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "So now there was a king from York, Edward the Fourth. He gave Margaret’s son to another family, to bring up. He was four years old. She was allowed to write to him.",
+     "es": "Así que ahora había un rey de York, Eduardo IV. Le dio el hijo de Margarita a otra familia para que lo criara. Tenía cuatro años. A ella le dejaban escribirle."
+    }
+   ],
+   "image": "eduardo4",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.42,
+    0.65
+   ],
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Then the king married this woman, in secret. She was a widow, with two sons, and her husband had died fighting for the other side. His greatest ally, the earl of Warwick, was planning a wedding with France. He felt like a fool, and he changed sides.",
+     "es": "Entonces el rey se casó con esta mujer, en secreto. Era viuda, con dos hijos, y su marido había muerto luchando por el otro bando. Su mejor aliado, el conde de Warwick, estaba preparándole una boda con Francia. Se sintió un idiota, y se cambió de bando."
+    }
+   ],
+   "image": "isabel",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.38,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Ten years after Towton, they met in a fog so thick that Warwick’s men shot at their own friends. Warwick was killed.",
+     "es": "Diez años después de Towton se enfrentaron en una niebla tan espesa que los hombres de Warwick dispararon contra sus propios amigos. A Warwick lo mataron."
+    }
+   ],
+   "image": "barnet",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Three weeks later, the only son of the old king was killed too. And a few days after that, the old king died in the Tower. They said that it was sadness.",
+     "es": "Tres semanas después mataron también al único hijo del viejo rey. Y unos días más tarde, el viejo rey murió en la Torre. Dijeron que de tristeza."
+    }
+   ],
+   "image": "tewkesbury",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And now, count again. In the house of Lancaster, there was almost nobody left. There was a boy of fourteen. His uncle put him on a boat, to France, that same year. His mother would not see him for fourteen years.",
+     "es": "Y ahora vuelve a contar. En la casa de Lancaster ya no quedaba casi nadie. Quedaba un chico de catorce años. Su tío lo metió ese mismo año en un barco rumbo a Francia. Su madre tardaría catorce años en volver a verlo."
+    }
+   ],
+   "image": "nino",
+   "from": [
+    0.45,
+    0.36,
+    0.55
+   ],
+   "to": [
+    0.45,
+    0.27,
+    0.4
+   ],
+   "cut": "hit",
+   "music": "09_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In 1483, King Edward died in his bed. His sons were twelve and nine. Their uncle Richard took them to the Tower, to keep them safe. That summer, people saw them playing in the garden. Then, they saw them less. And then, never.",
+     "es": "En 1483, el rey Eduardo murió en su cama. Sus hijos tenían doce y nueve años. Su tío Ricardo los llevó a la Torre, para protegerlos. Ese verano la gente los veía jugar en el jardín. Luego los veían menos. Y luego, nunca."
+    }
+   ],
+   "image": "principes",
+   "from": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.5
+   ],
+   "chapter": {
+    "en": "The uncle",
+    "es": "El tío"
+   },
+   "music": "01_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The uncle was now King Richard the Third. At his coronation, somebody had to carry the queen’s train. It was Margaret. She served one queen in public, and she wrote in secret to another.",
+     "es": "El tío era ahora el rey Ricardo III. En su coronación, alguien tenía que llevarle la cola a la reina. Fue Margarita. Servía a una reina en público, y le escribía en secreto a otra."
+    }
+   ],
+   "image": "ricardo3",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The other was the mother of the two boys. A doctor carried the messages between them. I have a son, said one. I have a daughter, said the other.",
+     "es": "La otra era la madre de los dos niños. Un médico llevaba los mensajes entre ellas. Yo tengo un hijo, decía una. Yo tengo una hija, decía la otra."
+    }
+   ],
+   "image": "isabel",
+   "from": [
+    0.47,
+    0.38,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "August 1485. Her son has landed, with a small army. Now you are Lord Stanley, her husband. You have thousands of men, on a hill. The king has your eldest son. Attack, he says, or I will cut off his head.",
+     "es": "Agosto de 1485. Su hijo ha desembarcado con un ejército pequeño. Ahora tú eres lord Stanley, el marido de ella. Tienes miles de hombres en una colina. El rey tiene a tu hijo mayor. Ataca, te dice, o le corto la cabeza."
+    }
+   ],
+   "image": "bosworth",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.42,
+    0.8
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you answer?",
+     "es": "¿Qué contestas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Obey the king",
+       "es": "Obedecer al rey"
+      },
+      "echo": {
+       "en": "It would have been the end of Margaret’s son. But the story says that Stanley answered, I have other sons. And he did not move.",
+       "es": "Habría sido el final del hijo de Margarita. Pero cuentan que Stanley contestó: tengo más hijos. Y no se movió."
+      }
+     },
+     {
+      "text": {
+       "en": "Do nothing",
+       "es": "No hacer nada"
+      },
+      "echo": {
+       "en": "That is what he did. The story says that he answered, I have other sons. In the end, nobody touched the boy.",
+       "es": "Eso hizo. Cuentan que contestó: tengo más hijos. Al final, nadie tocó al muchacho."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Richard saw Henry, with only a few men around him. So he charged, and he got close enough to kill the man who was holding the flag. And then the Stanleys chose. He was the last king of England to die in battle.",
+     "es": "Ricardo vio a Enrique, con pocos hombres a su alrededor. Así que cargó, y llegó tan cerca que mató al que llevaba la bandera. Y entonces los Stanley eligieron. Fue el último rey de Inglaterra que murió en una batalla."
+    }
+   ],
+   "image": "bosworth",
+   "from": [
+    0.42,
+    0.42,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.6
+   ],
+   "chapter": {
+    "en": "The last one",
+    "es": "El último"
+   },
+   "music": "06_intenso",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They say that the crown was found on the ground, and that it was Stanley who put it on the head of his wife’s son.",
+     "es": "Cuentan que encontraron la corona en el suelo, y que fue Stanley quien se la puso en la cabeza al hijo de su mujer."
+    }
+   ],
+   "image": "corona",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.38,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Henry the Seventh married the daughter, as the mothers had agreed. She was the white rose. So he needed another one. He took a red rose, he put the two together, and people came to believe that the war had always been about flowers.",
+     "es": "Enrique VII se casó con la hija, como habían acordado las madres. Ella era la rosa blanca. Así que le hacía falta otra. Cogió una rosa roja, juntó las dos, y la gente acabó creyendo que la guerra siempre había ido de flores."
+    }
+   ],
+   "image": "hija",
+   "from": [
+    0.5,
+    0.42,
+    0.65
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "music": "09_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Margaret lived long enough to bury her son, and to see her grandson crowned. He was Henry the Eighth. She died five days later.",
+     "es": "Margarita vivió lo bastante para enterrar a su hijo y para ver coronado a su nieto. Era Enrique VIII. Murió cinco días después."
+    }
+   ],
+   "image": "nieto",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "She had never fought in a battle. She had never been queen. But in her last years, she signed her letters like this. Margaret, R.",
+     "es": "Nunca había luchado en una batalla. Nunca había sido reina. Pero en sus últimos años firmaba así sus cartas. Margaret, R."
+    }
+   ],
+   "image": "margarita",
+   "from": [
+    0.47,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}

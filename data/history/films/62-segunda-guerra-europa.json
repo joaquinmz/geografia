@@ -1,0 +1,750 @@
+{
+ "id": "62-segunda-guerra-europa",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Nazi Germany": "#7a7a7a",
+  "Union of Soviet Socialist Republics": "#a85a5a"
+ },
+ "images": {
+  "pacto": {
+   "file": "MolotovRibbentropStalin.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Moscow, August 1939: Stalin is the second from the right",
+    "es": "Moscú, agosto de 1939: Stalin es el segundo por la derecha"
+   }
+  },
+  "mapas": {
+   "file": "Bundesarchiv_Bild_146-1972-045-02,_Frankreich,_Erwin_Rommel_und_Offiziere_mit_Karten.jpg",
+   "author": "Bundesarchiv",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "German officers in France, 1940",
+    "es": "Oficiales alemanes en Francia, 1940"
+   }
+  },
+  "dunk": {
+   "file": "The_Withdrawal_from_Dunkirk,_June_1940_Art.IWMARTLD305.jpg",
+   "author": "Charles Cundall",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Withdrawal from Dunkirk, by Charles Cundall",
+    "es": "La retirada de Dunkerque, de Charles Cundall"
+   }
+  },
+  "paris": {
+   "file": "Hitler,_Speer_y_Breker_en_París,_23_de_junio_de_1940.jpg",
+   "author": "Heinrich Hoffmann",
+   "license": "Public domain",
+   "caption": {
+    "en": "Paris, June 1940",
+    "es": "París, junio de 1940"
+   }
+  },
+  "radar": {
+   "file": "Chain_Home_radar_installation_at_Poling,_Sussex,_1945._CH15173.jpg",
+   "author": "Royal Air Force",
+   "license": "Public domain",
+   "caption": {
+    "en": "Radar towers on the English coast",
+    "es": "Torres de radar en la costa inglesa"
+   }
+  },
+  "mesa": {
+   "file": "Interior_of_RAF_Fighter_Command's_Sector_'G'_Operations_Room_at_Duxford,_Cambridgeshire,_September_1940._CH1401.jpg",
+   "author": "Royal Air Force",
+   "license": "Public domain",
+   "caption": {
+    "en": "An operations room, September 1940",
+    "es": "Una sala de operaciones, septiembre de 1940"
+   }
+  },
+  "cruce": {
+   "file": "German_troops_crossing_the_Soviet_border.jpg",
+   "author": "Johannes Hähle",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Soviet border, 22 June 1941",
+    "es": "La frontera soviética, 22 de junio de 1941"
+   }
+  },
+  "agua": {
+   "file": "RIAN_archive_907_Leningradians_queueing_up_for_water.jpg",
+   "author": "Boris Kudoyarov",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Leningrad: people looking for water",
+    "es": "Leningrado: gente buscando agua"
+   }
+  },
+  "stalin": {
+   "file": "RIAN_archive_44732_Soviet_soldiers_attack_house.jpg",
+   "author": "Georgy Zelma",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Stalingrad",
+    "es": "Stalingrado"
+   }
+  },
+  "pilecki": {
+   "file": "Witold_Pilecki_in_color.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Witold Pilecki",
+    "es": "Witold Pilecki"
+   }
+  },
+  "puerta": {
+   "file": "Bundesarchiv_Bild_146-1992-101-026A,_KZ_Auschwitz,_Einfahrt.jpg",
+   "author": "Bundesarchiv",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Auschwitz-Birkenau, 1945",
+    "es": "Auschwitz-Birkenau, 1945"
+   }
+  },
+  "rampa": {
+   "file": "Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_1a.jpg",
+   "author": "Bernhard Walter",
+   "license": "Public domain",
+   "caption": {
+    "en": "The ramp at Birkenau, 1944",
+    "es": "El andén de Birkenau, 1944"
+   }
+  },
+  "telegrama": {
+   "file": "Telegram,_Vrba_and_Wetzler_escape,_Auschwitz,_8_April_1944.jpg",
+   "author": "Gestapo Auschwitz",
+   "license": "Public domain",
+   "caption": {
+    "en": "The telegram about the two escaped men, April 1944",
+    "es": "El telegrama sobre los dos fugados, abril de 1944"
+   }
+  },
+  "fusag": {
+   "file": "Ghost_Army.jpg",
+   "author": "U.S. Army",
+   "license": "Public domain",
+   "caption": {
+    "en": "Badges of units that did not exist, 1944",
+    "es": "Insignias de unidades que no existían, 1944"
+   }
+  },
+  "omaha": {
+   "file": "Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+   "author": "Robert F. Sargent",
+   "license": "Public domain",
+   "caption": {
+    "en": "Omaha Beach, 6 June 1944",
+    "es": "Playa de Omaha, 6 de junio de 1944"
+   }
+  },
+  "berlin": {
+   "file": "Destruction_in_a_Berlin_street.jpg",
+   "author": "A. Wilkes",
+   "license": "Public domain",
+   "caption": {
+    "en": "Berlin, June 1945",
+    "es": "Berlín, junio de 1945"
+   }
+  },
+  "ninos": {
+   "file": "Child_survivors_of_Auschwitz.jpeg",
+   "author": "Alexander Vorontsov",
+   "license": "Public domain",
+   "caption": {
+    "en": "Children in Auschwitz after the liberation",
+    "es": "Niños en Auschwitz tras la liberación"
+   }
+  },
+  "bug": {
+   "file": "Przeprawa_wojsk_niemieckich_przez_Dniepr_(2-733).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "German soldiers cross a river in the Soviet Union, 1941",
+    "es": "Soldados alemanes cruzan un río en la Unión Soviética, 1941"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "June 1941. It is night, on the river Bug. On this side, there is the Soviet Union. On the other side, there is the biggest army that has ever got ready to attack. And some of its soldiers are swimming across.",
+     "es": "Junio de 1941. Es de noche, en el río Bug. A este lado está la Unión Soviética. Al otro, el mayor ejército que se ha preparado nunca para atacar. Y algunos de sus soldados están cruzando a nado."
+    }
+   ],
+   "map": {
+    "year": 1941,
+    "from": [
+     24,
+     50,
+     3.6
+    ],
+    "to": [
+     23.6,
+     52,
+     5.2
+    ],
+    "marks": [
+     {
+      "at": [
+       23.65,
+       52.08
+      ],
+      "label": {
+       "en": "River Bug",
+       "es": "Río Bug"
+      }
+     }
+    ],
+    "date": {
+     "en": "June 1941",
+     "es": "Junio de 1941"
+    }
+   },
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They are Germans, and they have come to warn the Russians. The Russians shoot them, as spies.",
+     "es": "Son alemanes, y vienen a avisar a los rusos. Los rusos los fusilan, por espías."
+    }
+   ],
+   "image": "cruce",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.45,
+    0.6,
+    0.7
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Second World War in Europe",
+    "es": "La Segunda Guerra Mundial en Europa"
+   },
+   "subtitle": {
+    "en": "They had been told",
+    "es": "Estaban avisados"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "It had begun two years before, in this room. Germany and the Soviet Union promised not to fight each other. And in a secret page, they shared out Poland. The man smiling at the back is Stalin.",
+     "es": "Todo había empezado dos años antes, en esta sala. Alemania y la Unión Soviética se prometieron no luchar entre ellas. Y en una página secreta se repartieron Polonia. El que sonríe al fondo es Stalin."
+    }
+   ],
+   "image": "pacto",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.62,
+    0.5
+   ],
+   "chapter": {
+    "en": "The forest",
+    "es": "El bosque"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Now Hitler could turn to France. The French were waiting for him in the north. In the middle, there was only a forest, the Ardennes. Tanks could not cross it. Everybody knew that.",
+     "es": "Ahora Hitler podía ir a por Francia. Los franceses lo esperaban en el norte. En medio solo había un bosque, las Ardenas. Los tanques no podían cruzarlo. Eso lo sabía todo el mundo."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     12,
+     50.5,
+     3.6
+    ],
+    "to": [
+     5.6,
+     49.8,
+     5.6
+    ],
+    "marks": [
+     {
+      "at": [
+       5.5,
+       50.0
+      ],
+      "label": {
+       "en": "Ardennes",
+       "es": "Ardenas"
+      }
+     },
+     {
+      "at": [
+       4.95,
+       49.7
+      ],
+      "label": {
+       "en": "Sedan",
+       "es": "Sedán"
+      }
+     }
+    ],
+    "date": {
+     "en": "1940",
+     "es": "1940"
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Not quite everybody. A French officer in Switzerland sent the place and the week: Sedan, between the eighth and the tenth of May. A pilot saw a hundred kilometres of vehicles at the border. The commander did not believe it. It was not in his plan.",
+     "es": "No todo el mundo. Un oficial francés en Suiza mandó el lugar y la semana: Sedán, entre el 8 y el 10 de mayo. Un piloto vio cien kilómetros de vehículos en la frontera. El comandante no lo creyó. No estaba en su plan."
+    }
+   ],
+   "image": "mapas",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They came on the tenth. Three weeks later, the British army was standing on a beach, waiting for a boat. Eight hundred came. They saved three hundred and thirty-eight thousand men.",
+     "es": "Llegaron el día 10. Tres semanas después, el ejército británico estaba de pie en una playa, esperando un barco. Llegaron ochocientos. Salvaron a trescientos treinta y ocho mil hombres."
+    }
+   ],
+   "image": "dunk",
+   "from": [
+    0.2,
+    0.45,
+    1
+   ],
+   "to": [
+    0.68,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And in June, Hitler was a tourist in Paris.",
+     "es": "Y en junio, Hitler era un turista en París."
+    }
+   ],
+   "image": "paris",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.6,
+    0.65
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Now Britain was alone. But this country had built something for being told. These towers could see the planes coming.",
+     "es": "Ahora Gran Bretaña estaba sola. Pero este país había construido algo para que le avisaran. Estas torres veían llegar los aviones."
+    }
+   ],
+   "image": "radar",
+   "from": [
+    0.85,
+    0.55,
+    1
+   ],
+   "to": [
+    0.2,
+    0.5,
+    0.85
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "And when the towers said it, somebody in a room like this one believed them. By September, Hitler had put off the invasion.",
+     "es": "Y cuando las torres avisaban, alguien, en una sala como esta, se lo creía. En septiembre, Hitler había aplazado la invasión."
+    }
+   ],
+   "image": "mesa",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.55,
+    0.75
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "So he turned east. In the spring of 1941, you are Stalin. The British tell you that Hitler is going to attack. Your best spy, in Tokyo, sends you the exact date. And now, some Germans have swum across a river.",
+     "es": "Así que se volvió hacia el este. Primavera de 1941. Eres Stalin. Los británicos te dicen que Hitler va a atacar. Tu mejor espía, en Tokio, te manda la fecha exacta. Y ahora, unos alemanes han cruzado un río a nado."
+    }
+   ],
+   "image": "pacto",
+   "from": [
+    0.66,
+    0.62,
+    0.55
+   ],
+   "to": [
+    0.66,
+    0.6,
+    0.4
+   ],
+   "chapter": {
+    "en": "The river",
+    "es": "El río"
+   },
+   "music": "02_parejo",
+   "ask": {
+    "q": {
+     "en": "What do you do?",
+     "es": "¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Wake up the army",
+       "es": "Despertar al ejército"
+      },
+      "echo": {
+       "en": "He did not. He thought that it was a trick, to pull him into Britain’s war.",
+       "es": "Él no lo hizo. Creyó que era un truco para meterlo en la guerra de Gran Bretaña."
+      }
+     },
+     {
+      "text": {
+       "en": "Nothing. It is a trick",
+       "es": "Nada. Es un truco"
+      },
+      "echo": {
+       "en": "That is what he thought: a trick, to pull him into Britain’s war.",
+       "es": "Eso pensó él: un truco para meterlo en la guerra de Gran Bretaña."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "It was the exact date. On the first day, he lost more than eighteen hundred planes, many of them still on the ground. In five weeks, he lost about a million men.",
+     "es": "Era la fecha exacta. El primer día perdió más de mil ochocientos aviones, muchos sin despegar. En cinco semanas perdió alrededor de un millón de hombres."
+    }
+   ],
+   "image": "bug",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.8
+   ],
+   "music": "06_intenso",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But the country did not fall. Moscow held. Leningrad was closed in for almost nine hundred days, and it starved, and it held.",
+     "es": "Pero el país no cayó. Moscú aguantó. Leningrado estuvo cercada casi novecientos días, se murió de hambre, y aguantó."
+    }
+   ],
+   "image": "agua",
+   "from": [
+    0.8,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And at Stalingrad, they fought for every street, every house, every staircase. The Germans lost a whole army there. By the end, about twenty-six million Soviet people were dead.",
+     "es": "Y en Stalingrado pelearon por cada calle, cada casa, cada escalera. Allí los alemanes perdieron un ejército entero. Al final de la guerra habían muerto unos veintiséis millones de soviéticos."
+    }
+   ],
+   "image": "stalin",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.25,
+    0.45,
+    0.9
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And there was one more thing that the world had been told. In September 1940, this Polish officer let the Germans arrest him. He did it on purpose. He wanted to get into a camp called Auschwitz, and send out the news.",
+     "es": "Y había otra cosa de la que habían avisado al mundo. En septiembre de 1940, este oficial polaco se dejó detener por los alemanes. Lo hizo a propósito. Quería entrar en un campo llamado Auschwitz y mandar noticias desde dentro."
+    }
+   ],
+   "image": "pilecki",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "chapter": {
+    "en": "The letter",
+    "es": "La carta"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Within months, London had a letter from the prisoners. They were asking for one thing: bomb us. The answer was that it could not be done without hurting them.",
+     "es": "En pocos meses, Londres tenía una carta de los presos. Pedían una sola cosa: que bombardearan el campo. La respuesta fue que no se podía hacer sin herirlos a ellos."
+    }
+   ],
+   "image": "puerta",
+   "from": [
+    0.6,
+    0.6,
+    1
+   ],
+   "to": [
+    0.48,
+    0.3,
+    0.55
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Then came the trains, from all over Europe. More than a million people were murdered here. Nearly all of them were Jews, and most of them were dead a few hours after this. When the news reached London, many newspapers put it on the inside pages.",
+     "es": "Luego llegaron los trenes, desde toda Europa. Aquí asesinaron a más de un millón de personas. Casi todas eran judías, y la mayoría moría unas horas después de esto. Cuando la noticia llegó a Londres, muchos periódicos la pusieron en las páginas de dentro."
+    }
+   ],
+   "image": "rampa",
+   "from": [
+    0.15,
+    0.55,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.8
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In April 1944, two prisoners escaped: Rudolf Vrba and Alfred Wetzler. This is the telegram that the guards sent to catch them. They got to Slovakia, and they dictated everything that they had seen.",
+     "es": "En abril de 1944 se escaparon dos presos: Rudolf Vrba y Alfred Wetzler. Este es el telegrama que mandaron los guardias para cazarlos. Llegaron a Eslovaquia y contaron todo lo que habían visto."
+    }
+   ],
+   "image": "telegrama",
+   "from": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And this time, somebody read it. It was printed, and it helped to stop the trains from Hungary. More than four hundred thousand people had already gone. About two hundred and fifty thousand lived.",
+     "es": "Y esta vez, alguien lo leyó. Se publicó, y ayudó a parar los trenes de Hungría. Ya se habían llevado a más de cuatrocientas mil personas. Unas doscientas cincuenta mil vivieron."
+    }
+   ],
+   "image": "rampa",
+   "from": [
+    0.85,
+    0.6,
+    0.75
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "That summer, it was the Germans who did not know what to believe. These are the badges of an army that did not exist. It was going to land at Calais, with tanks that were not real.",
+     "es": "Aquel verano fueron los alemanes los que no sabían qué creer. Estas son las insignias de un ejército que no existía. Iba a desembarcar en Calais, con tanques de mentira."
+    }
+   ],
+   "image": "fusag",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.5
+   ],
+   "chapter": {
+    "en": "The beach",
+    "es": "La playa"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The real one came to Normandy, on the sixth of June. The German forecast had said two weeks of storms. Their general, Rommel, had gone home. It was his wife’s birthday.",
+     "es": "El de verdad llegó a Normandía, el 6 de junio. El parte alemán anunciaba dos semanas de temporal. Su general, Rommel, se había ido a casa. Era el cumpleaños de su mujer."
+    }
+   ],
+   "image": "omaha",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.65
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Eleven months later, Hitler was dead, and Germany looked like this. His country signed the end twice, because Stalin wanted to see it done in Berlin.",
+     "es": "Once meses después, Hitler estaba muerto y Alemania estaba así. Su país firmó el final dos veces, porque Stalin quería que se hiciera en Berlín."
+    }
+   ],
+   "image": "berlin",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "music": "09_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "The Soviets opened the gates of Auschwitz in January 1945. Around six million Jews had been murdered in Europe. After that, nobody could say that they had not been told.",
+     "es": "Los soviéticos abrieron las puertas de Auschwitz en enero de 1945. En Europa habían asesinado a unos seis millones de judíos. Después de aquello, nadie podía decir que no estaba avisado."
+    }
+   ],
+   "image": "ninos",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.75
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "We do not know the names of the men who swam across the river. We only know that they were right.",
+     "es": "No sabemos cómo se llamaban los que cruzaron el río a nado. Solo sabemos que tenían razón."
+    }
+   ],
+   "map": {
+    "year": 1941,
+    "from": [
+     23.6,
+     52,
+     5.2
+    ],
+    "to": [
+     24,
+     50,
+     3.6
+    ],
+    "date": {
+     "en": "June 1941",
+     "es": "Junio de 1941"
+    }
+   },
+   "after": 4.2
+  }
+ ]
+}

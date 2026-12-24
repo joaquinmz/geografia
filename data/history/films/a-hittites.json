@@ -1,0 +1,643 @@
+{
+ "id": "a-hittites",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Hittites": "#a8743a",
+  "New Kingdom of Egypt": "#c9a24a"
+ },
+ "images": {
+  "frase": {
+   "file": "1._rozluštěná_věta.JPG",
+   "author": "archive of Jiří Klíma, redrawn",
+   "license": "Public domain",
+   "caption": {
+    "en": "The first sentence that was read",
+    "es": "La primera frase que se leyó"
+   }
+  },
+  "hrozny": {
+   "file": "Bedřich_Hrozný.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bedřich Hrozný",
+    "es": "Bedřich Hrozný"
+   }
+  },
+  "texier": {
+   "file": "1_Porte_à_Pterium,_2_Acropole_à_Pterium_-_Texier_Charles_Félix_Marie_-_1882.jpg",
+   "author": "Charles Texier",
+   "license": "Public domain",
+   "caption": {
+    "en": "The gate, drawn by Texier",
+    "es": "La puerta, dibujada por Texier"
+   }
+  },
+  "leones": {
+   "file": "Hattusa_-_Lion_Gate.jpg",
+   "author": "Alena Belova / Exhibo",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Lion Gate, Hattusa",
+    "es": "La Puerta de los Leones, Hattusa"
+   }
+  },
+  "winckler": {
+   "file": "Hugo_Winckler_01.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hugo Winckler",
+    "es": "Hugo Winckler"
+   }
+  },
+  "tratado": {
+   "file": "Istanbul_-_Museo_archeol._-_Trattato_di_Qadesh_fra_ittiti_ed_egizi_(1269_a.C.)_-_Foto_G._Dall'Orto_28-5-2006.jpg",
+   "author": "Giovanni Dall'Orto",
+   "license": "Attribution",
+   "caption": {
+    "en": "The treaty, found in Hattusa",
+    "es": "El tratado, encontrado en Hattusa"
+   }
+  },
+  "viuda": {
+   "file": "Ankhesenamun_offering_flowers_to_Tutankhamun.jpg",
+   "author": "AnnekeBart",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Tutankhamun and his wife",
+    "es": "Tutankamón y su mujer"
+   }
+  },
+  "puno": {
+   "file": "Drinking_cup_in_the_shape_of_a_fist,_MFA,_Boston_(11244059164).jpg",
+   "author": "Ryan Baumann",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A Hittite silver cup",
+    "es": "Una copa hitita de plata"
+   }
+  },
+  "dioses": {
+   "file": "Yazilikaya_B_12erGruppe.jpg",
+   "author": "Klaus-Peter Simon",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "Twelve gods of the underworld, Yazılıkaya",
+    "es": "Doce dioses del inframundo, Yazılıkaya"
+   }
+  },
+  "espias": {
+   "file": "Ancient_carving_-_Shasu_spies_being_beaten_by_Egyptians.png",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The spies, in an Egyptian relief",
+    "es": "Los espías, en un relieve egipcio"
+   }
+  },
+  "kadesh": {
+   "file": "Ramses_IIs_seger_över_Chetafolket_och_stormningen_av_Dapur,_Nordisk_familjebok.png",
+   "author": "Nordisk familjebok",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ramesses fights the Hittites",
+    "es": "Ramsés lucha contra los hititas"
+   }
+  },
+  "carta": {
+   "file": "Letter_of_friendship_from_Naptera_to_Puduhepa.jpg",
+   "author": "Isabeau",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A letter from the queen of Egypt",
+    "es": "Una carta de la reina de Egipto"
+   }
+  },
+  "rey": {
+   "file": "Hattusa_reliefs1.jpg",
+   "author": "travellingrunes",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The room of the last king, Hattusa",
+    "es": "La sala del último rey, Hattusa"
+   }
+  },
+  "puesta": {
+   "file": "Hattusa_-_View_over_the_ruins_at_sunset.jpg",
+   "author": "Alena Belova / Exhibo",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Hattusa today",
+    "es": "Hattusa hoy"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "For three thousand years, nobody could read this. It is one sentence, from an empire that had disappeared so completely that people had forgotten its capital.",
+     "es": "Durante tres mil años, nadie pudo leer esto. Es una sola frase, de un imperio que había desaparecido tan por completo que se había olvidado hasta su capital."
+    }
+   ],
+   "image": "frase",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.88
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But if you say it out loud, there is one word that you already know. Watar.",
+     "es": "Pero si la lees en voz alta, hay una palabra que en inglés ya conoces. Watar."
+    }
+   ],
+   "image": "frase",
+   "from": [
+    0.5,
+    0.46,
+    0.88
+   ],
+   "to": [
+    0.48,
+    0.45,
+    0.72
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Hittites",
+    "es": "Los hititas"
+   },
+   "subtitle": {
+    "en": "One word",
+    "es": "Una palabra"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1834, a French traveller was looking for a Roman town, in the middle of Turkey. He found this instead. A wall, and a gate with two lions. It was not Roman. It was not Greek. He had no idea what it was.",
+     "es": "En 1834, un viajero francés buscaba una ciudad romana en el centro de Turquía. En su lugar encontró esto. Una muralla y una puerta con dos leones. No era romana. No era griega. No tenía ni idea de qué era."
+    }
+   ],
+   "image": "texier",
+   "from": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "chapter": {
+    "en": "The gate",
+    "es": "La puerta"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Bible mentions a people called the Hittites. It names them in a list, between other small tribes. Nobody imagined a city.",
+     "es": "La Biblia menciona a un pueblo llamado los hititas. Los nombra en una lista, entre otras tribus pequeñas. Nadie se imaginaba una ciudad."
+    }
+   ],
+   "image": "leones",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In 1906, this man began to dig there, and he found the archive of a government. About ten thousand clay tablets.",
+     "es": "En 1906, este hombre empezó a excavar allí, y encontró el archivo de un gobierno. Unas diez mil tablillas de barro."
+    }
+   ],
+   "image": "winckler",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.44,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Some were in Akkadian, the language of diplomats, and he could read it. One day, he read this one. And he already knew the text. It was on the wall of a temple, in Egypt. A peace treaty between Ramesses the Great and the king of the Hittites. So this was the other copy. And this was their capital.",
+     "es": "Algunas estaban en acadio, la lengua de los diplomáticos, y ese lo sabía leer. Un día leyó esta. Y ya conocía el texto. Estaba en la pared de un templo, en Egipto. Un tratado de paz entre Ramsés el Grande y el rey de los hititas. Así que esta era la otra copia. Y esta era su capital."
+    }
+   ],
+   "image": "tratado",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "But most of the tablets were in another language. You could say the words, and they meant nothing. Then, during the First World War, a Czech professor in a soldier’s uniform sat down with this sentence.",
+     "es": "Pero la mayoría de las tablillas estaban en otra lengua. Se podían pronunciar las palabras, y no significaban nada. Entonces, durante la Primera Guerra Mundial, un profesor checo con uniforme de soldado se sentó delante de esta frase."
+    }
+   ],
+   "image": "hrozny",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "chapter": {
+    "en": "The sentence",
+    "es": "La frase"
+   },
+   "music": "09_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "There was one sign that he could read. Bread. And what do you do with bread? You eat it. The next word was ezzatteni. In German, essen. In Latin, edo. In English, eat. And then, watar.",
+     "es": "Había un signo que sí sabía leer. Pan. ¿Y qué se hace con el pan? Se come. La palabra siguiente era ezzatteni. En alemán, essen. En latín, edo. En inglés, eat. Y después, watar."
+    }
+   ],
+   "image": "frase",
+   "from": [
+    0.5,
+    0.36,
+    0.7
+   ],
+   "to": [
+    0.48,
+    0.47,
+    0.72
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "“Now you will eat bread, and you will drink water.” It was not a strange language at all. It was a cousin of ours, the oldest one that has ever been written down. And ten thousand tablets began to talk.",
+     "es": "«Ahora comeréis pan y beberéis agua». No era una lengua extraña. Era prima de la nuestra, la más antigua que se ha puesto por escrito. Y diez mil tablillas empezaron a hablar."
+    }
+   ],
+   "image": "hrozny",
+   "from": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.45
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is what they said. There had been a third great power, next to Egypt and Babylon. Around 1320 before Christ, its king was besieging a city in Syria, when a messenger brought him a letter. It was from the queen of Egypt.",
+     "es": "Esto es lo que contaban. Había habido una tercera gran potencia, junto a Egipto y Babilonia. Hacia el 1320 antes de Cristo, su rey estaba asediando una ciudad de Siria cuando un mensajero le trajo una carta. Era de la reina de Egipto."
+    }
+   ],
+   "map": {
+    "year": -1300,
+    "from": [
+     33.5,
+     37.0,
+     4.0
+    ],
+    "to": [
+     35.0,
+     36.0,
+     4.8
+    ],
+    "marks": [
+     {
+      "at": [
+       34.62,
+       40.02
+      ],
+      "label": {
+       "en": "Hattusa",
+       "es": "Hattusa"
+      }
+     },
+     {
+      "at": [
+       36.51,
+       34.56
+      ],
+      "label": {
+       "en": "Kadesh",
+       "es": "Kadesh"
+      }
+     },
+     {
+      "at": [
+       32.65,
+       25.7
+      ],
+      "label": {
+       "en": "Thebes",
+       "es": "Tebas"
+      }
+     }
+    ],
+    "date": {
+     "en": "around 1320 BC",
+     "es": "hacia 1320 a. C."
+    }
+   },
+   "chapter": {
+    "en": "The letter",
+    "es": "La carta"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "It was probably the woman in this picture, the widow of Tutankhamun. My husband has died, she wrote, and I have no son. People say that you have many. Send me one, and he will be king of Egypt. I will never marry a servant.",
+     "es": "Era probablemente la mujer de esta imagen, la viuda de Tutankamón. Mi marido ha muerto, escribía, y no tengo hijos. Dicen que tú tienes muchos. Mándame uno, y será rey de Egipto. Jamás me casaré con un sirviente."
+    }
+   ],
+   "image": "viuda",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.45,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The king wrote that nothing like this had ever happened to him in his whole life. And now you are the king. Egypt is your enemy. And she is offering you Egypt.",
+     "es": "El rey escribió que en toda su vida le había pasado algo así. Y ahora el rey eres tú. Egipto es tu enemigo. Y ella te está ofreciendo Egipto."
+    }
+   ],
+   "image": "puno",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.47,
+    0.85
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you do?",
+     "es": "¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Send a son at once",
+       "es": "Mandar un hijo enseguida"
+      },
+      "echo": {
+       "en": "He did not dare. He sent a man to find out if it was a trap. By the time he believed her, months had gone by.",
+       "es": "No se atrevió. Mandó a un hombre a averiguar si era una trampa. Cuando por fin la creyó, habían pasado meses."
+      }
+     },
+     {
+      "text": {
+       "en": "Suspect a trap",
+       "es": "Sospechar una trampa"
+      },
+      "echo": {
+       "en": "So did he. He sent a man to find out. She was furious. Why do you say that I am deceiving you? By the time he believed her, months had gone by.",
+       "es": "Él también. Mandó a un hombre a averiguarlo. Ella se puso furiosa. ¿Por qué dices que te engaño? Cuando por fin la creyó, habían pasado meses."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Then he sent a son. The boy was killed, perhaps before he even saw Egypt. The king attacked, and he brought back prisoners. And the prisoners brought a plague. It lasted for twenty years. It killed the king. It killed the next king too.",
+     "es": "Entonces mandó a un hijo. Al muchacho lo mataron, quizá antes de llegar a ver Egipto. El rey atacó, y se trajo prisioneros. Y los prisioneros trajeron una peste. Duró veinte años. Mató al rey. Y también mató al rey siguiente."
+    }
+   ],
+   "image": "dioses",
+   "from": [
+    0.2,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.65,
+    0.42,
+    0.75
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Fifty years later, a young pharaoh came north to take Kadesh. Two men told him that the Hittites were far away, and afraid. They were spies. The Hittite army was just behind the city.",
+     "es": "Cincuenta años después, un joven faraón subió al norte a tomar Kadesh. Dos hombres le dijeron que los hititas estaban lejos, y asustados. Eran espías. El ejército hitita estaba justo detrás de la ciudad."
+    }
+   ],
+   "image": "espias",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "chapter": {
+    "en": "The wall",
+    "es": "El muro"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Thousands of chariots. Ramesses almost died there. Then he went home, and he covered his temples with his great victory. The Hittites also wrote that they had won. To know who was lying, look at the map. They kept the city.",
+     "es": "Miles de carros. Ramsés estuvo a punto de morir allí. Luego volvió a casa y llenó sus templos con su gran victoria. Los hititas también escribieron que habían ganado. Para saber quién mentía, mira el mapa. La ciudad se la quedaron ellos."
+    }
+   ],
+   "image": "kadesh",
+   "from": [
+    0.12,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "It took them fifteen years to get tired. Then they signed. And look at this. It is a letter from the queen of Egypt to the queen of the Hittites. She calls her my sister. She says that she is well. She hopes that her sister is well too.",
+     "es": "Tardaron quince años en cansarse. Entonces firmaron. Y mira esto. Es una carta de la reina de Egipto a la reina de los hititas. La llama hermana. Le dice que está bien. Espera que su hermana también lo esté."
+    }
+   ],
+   "image": "carta",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.6
+   ],
+   "music": "09_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Two generations later, the letters stop. Around 1190, people began to leave the city. We do not know why. Drought, hunger, war, perhaps all of them. This room belongs to the last king that we know. He had his victories carved in it.",
+     "es": "Dos generaciones después, las cartas se acaban. Hacia el 1190, la gente empezó a irse de la ciudad. No sabemos por qué. La sequía, el hambre, la guerra, quizá todo a la vez. Esta sala es del último rey que conocemos. Mandó grabar en ella sus victorias."
+    }
+   ],
+   "image": "rey",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.42,
+    0.75
+   ],
+   "chapter": {
+    "en": "The silence",
+    "es": "El silencio"
+   },
+   "music": "01_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Grass grew over the archive. And then everybody forgot them. A Greek, Herodotus, saw one of their vassal kings, carved on a rock. He told his readers that it was an Egyptian.",
+     "es": "La hierba creció sobre el archivo. Y después todos los olvidaron. Un griego, Heródoto, vio a uno de sus reyes vasallos tallado en una roca. Les contó a sus lectores que era un egipcio."
+    }
+   ],
+   "image": "leones",
+   "from": [
+    0.5,
+    0.42,
+    0.75
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "They had left us their gods, their wars and their kings, and none of that was any use. What brought them back was something that somebody says at a table.",
+     "es": "Nos habían dejado sus dioses, sus guerras y sus reyes, y nada de eso sirvió. Lo que los trajo de vuelta fue algo que se dice en la mesa."
+    }
+   ],
+   "image": "puesta",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Eat your bread. Drink your water.",
+     "es": "Comed vuestro pan. Bebed vuestra agua."
+    }
+   ],
+   "image": "frase",
+   "from": [
+    0.48,
+    0.45,
+    0.72
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}
