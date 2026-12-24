@@ -1,0 +1,539 @@
+{
+ "id": "a-tibetan-empire",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Tibetan Empire": "#b5563f"
+ },
+ "images": {
+  "pilar": {
+   "file": "Tang-Tibetan_alliance_stele.jpg",
+   "author": "Inhorw",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The treaty stone, Lhasa",
+    "es": "La piedra del tratado, Lhasa"
+   }
+  },
+  "gar": {
+   "file": "Yan_Liben._Emperor_Taizong_gives_an_audience_to_Gar,_the_ambassador_of_Tibet._Palace_Museum,_Beijing.jpg",
+   "author": "Yan Liben",
+   "license": "Public domain",
+   "caption": {
+    "en": "The emperor of China receives Gar, 641",
+    "es": "El emperador de China recibe a Gar, 641"
+   }
+  },
+  "rey": {
+   "file": "King_Songtsen_Gampo,_Tibet,_Neoteric_Times_-_Sichuan_Provincial_Museum_-_Chengdu,_China_-_DSC04519.jpg",
+   "author": "Daderot",
+   "license": "CC0",
+   "caption": {
+    "en": "King Songtsen Gampo",
+    "es": "El rey Songtsen Gampo"
+   }
+  },
+  "jokhang": {
+   "file": "Front_Of_Jokhang_Temple.jpg",
+   "author": "Phurbutsering",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Jokhang temple, Lhasa",
+    "es": "El templo de Jokhang, Lhasa"
+   }
+  },
+  "placa": {
+   "file": "Plaque_tibétaine_(Collection_Al_Thani,_Paris).jpg",
+   "author": "Jean-Pierre Dalbéra",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A plaque from the empire",
+    "es": "Una placa de la época del imperio"
+   }
+  },
+  "fuerte": {
+   "file": "Tbetan_fort_near_Miran.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Tibetan fort in the desert, Miran",
+    "es": "Un fuerte tibetano en el desierto, Miran"
+   }
+  },
+  "leon": {
+   "file": "Stone_lion_on_burial_mound_of_King_Ralpachan_in_Chyongye_valley.jpg",
+   "author": "Hugh Richardson",
+   "license": "Public domain",
+   "caption": {
+    "en": "The lion on the grave of the king who signed",
+    "es": "El león en la tumba del rey que firmó"
+   }
+  },
+  "danza": {
+   "file": "Cham_Dance_Spituk_Monastry_Gustor_Festival.JPG",
+   "author": "Bodhisattwa",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A masked dance, Ladakh",
+    "es": "Una danza de máscaras, Ladakh"
+   }
+  },
+  "danza2": {
+   "file": "Buddhist_monks_dancing_the_Cham_in_the_Himalayan_monastery_of_Lamayuru.jpg",
+   "author": "Ondřej Havelka",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Monks dancing, Lamayuru",
+    "es": "Monjes bailando, Lamayuru"
+   }
+  },
+  "dunhuang": {
+   "file": "Dunhuang_Zhang_Yichao_army.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The army that took Dunhuang back, 9th century",
+    "es": "El ejército que recuperó Dunhuang, siglo IX"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This stone is in Lhasa, in Tibet. It has the same text in two languages, Tibetan and Chinese. It is a promise. There will be no smoke, it says, and no dust. Nobody will even say the word enemy. For ten thousand years.",
+     "es": "Esta piedra está en Lhasa, en el Tíbet. Tiene el mismo texto en dos lenguas, tibetano y chino. Es una promesa. No habrá humo, dice, ni polvo. Nadie pronunciará siquiera la palabra enemigo. Durante diez mil años."
+    }
+   ],
+   "image": "pilar",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.65
+   ],
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "You only write that when there has been a lot of smoke. Fifty-eight years earlier, a Tibetan army had ridden into the capital of China, and had chosen a new emperor.",
+     "es": "Eso solo se escribe cuando ha habido mucho humo. Cincuenta y ocho años antes, un ejército tibetano había entrado a caballo en la capital de China y había elegido un emperador nuevo."
+    }
+   ],
+   "image": "fuerte",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Tibetan Empire",
+    "es": "El Imperio tibetano"
+   },
+   "subtitle": {
+    "en": "Ten thousand years",
+    "es": "Diez mil años"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "The highest country in the world. There were small tribes up here, in cold valleys, and nobody paid much attention to them. Around the year 620, one boy became king of a valley, and in a few years he was king of all of them.",
+     "es": "El país más alto del mundo. Aquí arriba había tribus pequeñas, en valles fríos, y nadie les hacía mucho caso. Hacia el año 620, un chaval se convirtió en rey de un valle, y en pocos años era rey de todos."
+    }
+   ],
+   "map": {
+    "year": 625,
+    "from": [
+     90,
+     31,
+     3.4
+    ],
+    "to": [
+     91.5,
+     29.8,
+     4.8
+    ],
+    "marks": [
+     {
+      "at": [
+       91.13,
+       29.65
+      ],
+      "label": {
+       "en": "Lhasa",
+       "es": "Lhasa"
+      }
+     }
+    ],
+    "date": {
+     "en": "around 620",
+     "es": "hacia 620"
+    }
+   },
+   "chapter": {
+    "en": "The princess",
+    "es": "La princesa"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Songtsen Gampo wanted to be treated as an equal. So he asked the emperor of China for a princess. The emperor said no. So he sent an army to ask again.",
+     "es": "Songtsen Gampo quería que lo trataran de igual a igual. Así que le pidió una princesa al emperador de China. El emperador dijo que no. Así que mandó un ejército a pedirla otra vez."
+    }
+   ],
+   "image": "rey",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.5
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "This is what happened next. The big man, on the right, is the emperor. And there on the left, very small, in a flowered coat, is Gar, the king’s minister. The painter was Chinese. Gar could not read. The Chinese wrote that he was wise, and that he did not give way.",
+     "es": "Esto es lo que pasó luego. El hombre grande, a la derecha, es el emperador. Y ahí a la izquierda, muy pequeño, con un abrigo de flores, está Gar, el ministro del rey. El pintor era chino. Gar no sabía leer. Los chinos escribieron que era sabio y que no cedía."
+    }
+   ],
+   "image": "gar",
+   "from": [
+    0.77,
+    0.52,
+    1
+   ],
+   "to": [
+    0.2,
+    0.55,
+    0.9
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Tibetans tell the rest like this. Other kings wanted her too, so there was a competition. On the last day there are a hundred women in a line, all dressed the same. One is the princess. You are Gar, and you have never seen her.",
+     "es": "Los tibetanos cuentan el resto así. Otros reyes también la querían, así que hubo un concurso. El último día hay cien mujeres en fila, todas vestidas igual. Una es la princesa. Tú eres Gar, y nunca la has visto."
+    }
+   ],
+   "image": "gar",
+   "from": [
+    0.2,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.19,
+    0.6,
+    0.7
+   ],
+   "ask": {
+    "q": {
+     "en": "How do you find her?",
+     "es": "¿Cómo la encuentras?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Choose the most beautiful",
+       "es": "Elegir a la más guapa"
+      },
+      "echo": {
+       "en": "The others tried that. Gar had made friends with the woman who kept his lodgings, and she knew the palace. She told him what to look for. He walked up to the right one, and took her home.",
+       "es": "Eso probaron los otros. Gar se había hecho amigo de la mujer que lo alojaba, y ella conocía el palacio. Le dijo en qué fijarse. Fue directo a la buena y se la llevó a casa."
+      }
+     },
+     {
+      "text": {
+       "en": "Ask somebody first",
+       "es": "Preguntar antes"
+      },
+      "echo": {
+       "en": "Exactly. Gar had made friends with the woman who kept his lodgings, and she knew the palace. She told him what to look for. He walked up to the right one, and took her home.",
+       "es": "Exacto. Gar se había hecho amigo de la mujer que lo alojaba, y ella conocía el palacio. Le dijo en qué fijarse. Fue directo a la buena y se la llevó a casa."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "They say that she brought a statue of the Buddha with her, and it is still in this temple. The king sent for paper, and ink, and people who could make them. And he sent a man to India, who came back with an alphabet.",
+     "es": "Dicen que ella trajo una estatua de Buda, y que sigue en este templo. El rey pidió papel, y tinta, y gente que supiera hacerlos. Y envió a un hombre a la India, que volvió con un alfabeto."
+    }
+   ],
+   "image": "jokhang",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "music": "09_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "With an alphabet you can write orders. In a hundred years, the Tibetans had the roads of the Silk Road, and the passes to India. And then a rebellion broke China in two.",
+     "es": "Con un alfabeto se pueden escribir órdenes. En cien años, los tibetanos tenían los caminos de la Ruta de la Seda y los pasos hacia la India. Y entonces una rebelión partió China en dos."
+    }
+   ],
+   "map": {
+    "year": 755,
+    "from": [
+     95,
+     33,
+     3.8
+    ],
+    "to": [
+     99,
+     33,
+     3.7
+    ],
+    "marks": [
+     {
+      "at": [
+       91.13,
+       29.65
+      ],
+      "label": {
+       "en": "Lhasa",
+       "es": "Lhasa"
+      }
+     },
+     {
+      "at": [
+       94.8,
+       40.1
+      ],
+      "label": {
+       "en": "Dunhuang",
+       "es": "Dunhuang"
+      }
+     },
+     {
+      "at": [
+       108.95,
+       34.27
+      ],
+      "label": {
+       "en": "Chang’an",
+       "es": "Chang’an"
+      }
+     }
+    ],
+    "date": {
+     "en": "755",
+     "es": "755"
+    }
+   },
+   "chapter": {
+    "en": "The smoke",
+    "es": "El humo"
+   },
+   "music": "06_intenso",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In the winter of 763, they came to the capital, the biggest city in the world. Somebody opened the gates. The emperor had run away, so they put another one on the throne. After about two weeks they went home. They had made their point.",
+     "es": "En el invierno de 763 llegaron a la capital, la ciudad más grande del mundo. Alguien abrió las puertas. El emperador se había escapado, así que pusieron a otro en el trono. Al cabo de unas dos semanas se fueron a casa. Ya había quedado claro."
+    }
+   ],
+   "image": "placa",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.57,
+    0.42,
+    0.72
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then came sixty years of small wars, in places like this. They signed a peace in 783. They needed animals for the ceremony, and there was not a pig to be found, so a general caught a wild sheep. The peace lasted about three years.",
+     "es": "Luego vinieron sesenta años de guerras pequeñas, en sitios como este. Firmaron una paz en 783. Hacían falta animales para la ceremonia, y no había manera de encontrar un cerdo, así que un general cazó una oveja salvaje. La paz duró unos tres años."
+    }
+   ],
+   "image": "fuerte",
+   "from": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "music": "01_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "So in 821, they tried again, and this time they put it on stone. Everybody keeps what he has. “Tibetans shall be happy in Tibet, and Chinese shall be happy in China.” And both sides swore it, with the sun, the moon and the stars as witnesses.",
+     "es": "Así que en 821 lo intentaron otra vez, y esta vez lo pusieron en piedra. Cada uno se queda con lo que tiene. «Los tibetanos serán felices en el Tíbet, y los chinos serán felices en China». Y los dos lo juraron, con el sol, la luna y las estrellas de testigos."
+    }
+   ],
+   "image": "pilar",
+   "from": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.48,
+    0.5,
+    0.5
+   ],
+   "chapter": {
+    "en": "The stone",
+    "es": "La piedra"
+   },
+   "music": "02_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "It worked. For about twenty years there was no smoke and no dust. The danger was not on the frontier any more. This lion looks after the grave of the king who signed. The next one, his brother, was called Langdarma, and the monks hated him.",
+     "es": "Funcionó. Durante unos veinte años no hubo humo ni polvo. El peligro ya no estaba en la frontera. Este león cuida la tumba del rey que firmó. El siguiente, su hermano, se llamaba Langdarma, y los monjes lo odiaban."
+    }
+   ],
+   "image": "leon",
+   "from": [
+    0.5,
+    0.47,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.44,
+    0.65
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 842, they say, a man came to dance for him. He had a black hat, and a black coat with long sleeves. The king leaned forward to see him better. There was a bow in the sleeve.",
+     "es": "En 842, cuentan, un hombre fue a bailar para él. Llevaba un sombrero negro y un abrigo negro de mangas largas. El rey se inclinó para verlo mejor. En la manga había un arco."
+    }
+   ],
+   "image": "danza",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.48,
+    0.66
+   ],
+   "cut": "hit",
+   "music": "06_intenso",
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "He escaped on a black horse. He crossed a river, and the black came off, because it was only soot. He turned his coat inside out. And the soldiers, who were looking for a black rider, met a white one. He was a monk.",
+     "es": "Escapó en un caballo negro. Cruzó un río, y el negro se fue, porque solo era hollín. Le dio la vuelta al abrigo. Y los soldados, que buscaban a un jinete negro, se cruzaron con uno blanco. Era un monje."
+    }
+   ],
+   "image": "danza2",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "There was no clear heir. There were two, and then there were a hundred lords. This is the army that took the desert back from them, a few years later. The empire had fallen apart without losing a war.",
+     "es": "No había un heredero claro. Hubo dos, y luego hubo cien señores. Este es el ejército que les quitó el desierto, unos años después. El imperio se había deshecho sin perder una guerra."
+    }
+   ],
+   "image": "dunhuang",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "music": "01_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "The stone is still standing. Of the two countries that signed it, one was gone in twenty years, and the other in less than a hundred. Ten thousand is a long time. But nobody has rubbed it out.",
+     "es": "La piedra sigue en pie. De los dos países que la firmaron, uno desapareció en veinte años, y el otro en menos de cien. Diez mil es mucho tiempo. Pero nadie la ha borrado."
+    }
+   ],
+   "image": "pilar",
+   "from": [
+    0.48,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "music": "09_parejo",
+   "after": 4.2
+  }
+ ]
+}

@@ -1,0 +1,569 @@
+{
+ "id": "a-clovis-culture",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "huellas": {
+   "file": "Black_and_White_Footprints_(b0d6859c-17a5-4254-8901-cc116f9893e4).JPG",
+   "author": "National Park Service",
+   "license": "Public domain",
+   "caption": {
+    "en": "Human footprints, White Sands",
+    "es": "Huellas humanas, White Sands"
+   }
+  },
+  "huellas2": {
+   "file": "Ice_Age_Human_Footprints_(a45c5031-d519-43f0-8d64-7b81d653c3ff).JPG",
+   "author": "National Park Service",
+   "license": "Public domain",
+   "caption": {
+    "en": "Footprints from the ice age, White Sands",
+    "es": "Huellas de la edad de hielo, White Sands"
+   }
+  },
+  "huellas3": {
+   "file": "Footprints_of_Human_Adolescent_and_Teen_(b47488a1-0f52-4d94-9da3-b7b8fea91d0e).JPG",
+   "author": "National Park Service",
+   "license": "Public domain",
+   "caption": {
+    "en": "The feet of two young people",
+    "es": "Los pies de dos jóvenes"
+   }
+  },
+  "zanja": {
+   "file": "Footprints_in_the_Trench_(102bfaa8-3486-4923-8999-dc7f9b565a00).JPG",
+   "author": "National Park Service",
+   "license": "Public domain",
+   "caption": {
+    "en": "The layers under the footprints",
+    "es": "Las capas debajo de las huellas"
+   }
+  },
+  "tierra": {
+   "file": "Human_fossil_tracks_at_White_Sands_New_Mexico.jpg",
+   "author": "U.S. Geological Survey",
+   "license": "Public domain",
+   "caption": {
+    "en": "Human footprints, White Sands",
+    "es": "Huellas humanas, White Sands"
+   }
+  },
+  "arenas": {
+   "file": "White_Sands_New_Mexico_USA.jpg",
+   "author": "davebluedevil",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "White Sands, New Mexico",
+    "es": "White Sands, Nuevo México"
+   }
+  },
+  "puntas": {
+   "file": "Clovis_spearpoints_-_Cleveland_Museum_of_Natural_History.jpg",
+   "author": "Tim Evanson",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Clovis points",
+    "es": "Puntas Clovis"
+   }
+  },
+  "mamut": {
+   "file": "Columbian_mammoth.jpg",
+   "author": "Charles R. Knight",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Columbian mammoth, by Charles Knight",
+    "es": "Un mamut colombino, por Charles Knight"
+   }
+  },
+  "caza": {
+   "file": "A_Mammoth_Hunt.jpg",
+   "author": "John Steeple Davis",
+   "license": "Public domain",
+   "caption": {
+    "en": "A mammoth hunt, as we imagine it",
+    "es": "La caza del mamut, como la imaginamos"
+   }
+  },
+  "perezoso": {
+   "file": "La_terre_avant_le_déluge,_1863_\"Mylodon_robustus\"._(4513818881).jpg",
+   "author": "Édouard Riou",
+   "license": "Public domain",
+   "caption": {
+    "en": "A giant sloth, printed in 1863",
+    "es": "Un perezoso gigante, impreso en 1863"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Somebody walked across this mud, during the last ice age, and never thought about it again. In one place, there is a woman, probably. She is in a hurry. And now and then, beside her feet, there are some tiny ones.",
+     "es": "Alguien cruzó este barro, durante la última edad de hielo, y no volvió a pensar en ello. En un sitio hay una mujer, probablemente. Tiene prisa. Y de vez en cuando, al lado de sus pies, hay otros diminutos."
+    }
+   ],
+   "image": "tierra",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.75
+   ],
+   "music": "09_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "We will come back to her. First, you need to know why some people did not believe in footprints like these. They had already decided who the first Americans were. And they had the proof in their hands.",
+     "es": "Volveremos a ella. Antes tienes que saber por qué algunos no se creían huellas como estas. Ya habían decidido quiénes fueron los primeros americanos. Y tenían la prueba en la mano."
+    }
+   ],
+   "image": "huellas2",
+   "from": [
+    0.3,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.65,
+    0.42,
+    0.7
+   ],
+   "cut": "hit",
+   "music": "01_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Clovis Culture",
+    "es": "La cultura Clovis"
+   },
+   "subtitle": {
+    "en": "The first ones",
+    "es": "Los primeros"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Clovis is a small town in New Mexico. In 1929, a boy of nineteen called Ridgely Whiteman was walking in a dry valley near there. He found the bones of a mammoth. And with the bones, he found this.",
+     "es": "Clovis es un pueblo de Nuevo México. En 1929, un chico de diecinueve años llamado Ridgely Whiteman paseaba por un valle seco cerca de allí. Encontró huesos de mamut. Y con los huesos encontró esto."
+    }
+   ],
+   "map": {
+    "year": -10000,
+    "from": [
+     -103.5,
+     35,
+     8
+    ],
+    "to": [
+     -103.3,
+     34.3,
+     4
+    ],
+    "marks": [
+     {
+      "at": [
+       -103.2,
+       34.4
+      ],
+      "label": {
+       "en": "Clovis",
+       "es": "Clovis"
+      }
+     }
+    ],
+    "date": {
+     "en": "1929",
+     "es": "1929"
+    }
+   },
+   "chapter": {
+    "en": "The point",
+    "es": "La punta"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "It is the point of a spear, thirteen thousand years old. Look at the middle. Somebody has taken off one long piece, from the bottom, with a single blow. It is terribly difficult. Many of them broke at that moment, when all the rest of the work was done.",
+     "es": "Es la punta de una lanza, de hace trece mil años. Mira el centro. Alguien ha arrancado una sola lasca larga, desde abajo, de un golpe. Es dificilísimo. Muchas se rompían en ese momento, cuando ya estaba hecho todo lo demás."
+    }
+   ],
+   "image": "puntas",
+   "from": [
+    0.55,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.415,
+    0.5,
+    0.62
+   ],
+   "music": "02_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Then they began to find them everywhere. In Canada, in Florida, in Mexico. The same point, the same groove, and all of them made within a few hundred years.",
+     "es": "Luego empezaron a encontrarlas por todas partes. En Canadá, en Florida, en México. La misma punta, el mismo surco, y todas hechas en unos pocos siglos."
+    }
+   ],
+   "map": {
+    "year": -10000,
+    "from": [
+     -100,
+     44,
+     2.8
+    ],
+    "to": [
+     -98,
+     39,
+     3.2
+    ],
+    "marks": [
+     {
+      "at": [
+       -103.2,
+       34.4
+      ],
+      "label": {
+       "en": "Clovis",
+       "es": "Clovis"
+      }
+     },
+     {
+      "at": [
+       -110.7,
+       45.9
+      ],
+      "label": {
+       "en": "Anzick",
+       "es": "Anzick"
+      }
+     },
+     {
+      "at": [
+       -77.4,
+       37
+      ],
+      "label": {
+       "en": "Virginia",
+       "es": "Virginia"
+      }
+     },
+     {
+      "at": [
+       -110.1,
+       31.5
+      ],
+      "label": {
+       "en": "Arizona",
+       "es": "Arizona"
+      }
+     }
+    ],
+    "date": {
+     "en": "11,000 BC",
+     "es": "11 000 a. C."
+    }
+   },
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "So it was a wonderful story. Hunters come from Siberia, on foot, when the sea is low. They find a continent full of animals that have never seen a man. They go south, killing mammoths, and in a few centuries they fill it. They are the first.",
+     "es": "Así que era una historia estupenda. Unos cazadores llegan de Siberia, a pie, cuando el mar está bajo. Encuentran un continente lleno de animales que nunca han visto a un hombre. Van hacia el sur, matando mamuts, y en unos siglos lo llenan. Son los primeros."
+    }
+   ],
+   "image": "mamut",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.85
+   ],
+   "music": "06_intenso",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "We have only ever found one of those people. In 1968, two builders were digging on a ranch in Montana, and there was red powder on the stones. Under more than a hundred tools, there was a child. He was not yet two.",
+     "es": "De aquella gente solo hemos encontrado a una persona. En 1968, dos obreros cavaban en un rancho de Montana, y había polvo rojo en las piedras. Debajo de más de cien herramientas había un niño. No había cumplido dos años."
+    }
+   ],
+   "image": "puntas",
+   "from": [
+    0.2,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "chapter": {
+    "en": "The child",
+    "es": "El niño"
+   },
+   "music": "01_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Some of those tools had taken days to make, and nobody had ever used them. They put them in the ground with him. In 2014 they read his DNA. A great many of the native people of America today come from his family.",
+     "es": "Algunas de aquellas herramientas habían costado días de trabajo, y nadie las había usado nunca. Las enterraron con él. En 2014 leyeron su ADN. Muchísimos de los nativos americanos de hoy vienen de su familia."
+    }
+   ],
+   "image": "puntas",
+   "from": [
+    0.85,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "His bones say something about his mother, too. She was still feeding him. And what she had been eating, more than anything else, was mammoth. That summer, they put him back in the ground, with a ceremony, near the same place.",
+     "es": "Sus huesos dicen algo también de su madre. Todavía le daba el pecho. Y lo que ella comía, más que ninguna otra cosa, era mamut. Aquel verano volvieron a enterrarlo, con una ceremonia, cerca del mismo sitio."
+    }
+   ],
+   "image": "caza",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.58
+   ],
+   "music": "09_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "But were they the first? In Chile, a team finds a camp, with wood, and rope, and it seems to be a thousand years older than Clovis. That would ruin the story. You are the expert that they call.",
+     "es": "¿Pero eran los primeros? En Chile, un equipo encuentra un campamento, con madera y cuerda, y parece mil años más antiguo que Clovis. Eso arruinaría la historia. Tú eres el experto al que llaman."
+    }
+   ],
+   "image": "zanja",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.75
+   ],
+   "chapter": {
+    "en": "The feet",
+    "es": "Los pies"
+   },
+   "music": "02_parejo",
+   "ask": {
+    "q": {
+     "en": "Do you believe it?",
+     "es": "¿Te lo crees?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes. The story was wrong",
+       "es": "Sí. La historia estaba mal"
+      },
+      "echo": {
+       "en": "It took the experts twenty years to say yes, and it went into all the books. Then, in 2026, another team dated it again. They say that it is only half as old. They are still arguing.",
+       "es": "A los expertos les costó veinte años decir que sí, y entró en todos los libros. Luego, en 2026, otro equipo lo volvió a fechar. Dicen que solo tiene la mitad de años. Siguen discutiendo."
+      }
+     },
+     {
+      "text": {
+       "en": "No. I need more proof",
+       "es": "No. Necesito más pruebas"
+      },
+      "echo": {
+       "en": "So did the experts, for twenty years. Then they said yes, and it went into all the books. And in 2026 another team dated it again. They say that it is only half as old. They are still arguing.",
+       "es": "También los expertos, durante veinte años. Luego dijeron que sí, y entró en todos los libros. Y en 2026 otro equipo lo volvió a fechar. Dicen que solo tiene la mitad de años. Siguen discutiendo."
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And then there is this, in the white desert of New Mexico, not very far from Clovis.",
+     "es": "Y luego está esto, en el desierto blanco de Nuevo México, no muy lejos de Clovis."
+    }
+   ],
+   "image": "arenas",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.9
+   ],
+   "cut": "hit",
+   "music": "06_intenso",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The footprints of children and teenagers, by a lake that dried up long ago. In the mud above them and below them, there are seeds. The seeds seem to be more than twenty-one thousand years old.",
+     "es": "Huellas de niños y adolescentes, junto a un lago que se secó hace mucho. En el barro, por encima y por debajo, hay semillas. Las semillas parecen tener más de veintiún mil años."
+    }
+   ],
+   "image": "huellas3",
+   "from": [
+    0.15,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "That is eight thousand years before Clovis. Some people said that the seeds must be wrong. So they tested the pollen, and then the mud. It keeps giving more or less the same answer. Not everybody is convinced, of course.",
+     "es": "Eso es ocho mil años antes de Clovis. Algunos dijeron que las semillas tenían que estar mal. Así que probaron con el polen, y luego con el barro. Sigue saliendo más o menos la misma respuesta. No todos están convencidos, claro."
+    }
+   ],
+   "image": "zanja",
+   "from": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "music": "02_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Now, the woman. She is carrying the child on one side, and when her arm gets tired, she puts it down, and it stands there. She goes on like that for more than a kilometre, in a straight line.",
+     "es": "Ahora, la mujer. Lleva al niño a un lado, y cuando se le cansa el brazo lo deja en el suelo, y él se queda de pie. Sigue así más de un kilómetro, en línea recta."
+    }
+   ],
+   "image": "huellas",
+   "from": [
+    0.27,
+    0.45,
+    0.65
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.9
+   ],
+   "music": "09_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "After she has passed, a mammoth walks over her tracks. It does not care. Then comes a giant sloth. It stops, and it stands up on its back legs, to smell the air. It knows what has been there.",
+     "es": "Cuando ya ha pasado, un mamut pisa sus huellas. Le da igual. Luego viene un perezoso gigante. Se para y se levanta sobre las patas de atrás, para oler el aire. Sabe lo que ha pasado por ahí."
+    }
+   ],
+   "image": "perezoso",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.32,
+    0.6
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "A few hours later she comes back, the same way, on top of the animals. There are no small feet now. She has left the child with somebody.",
+     "es": "Unas horas después vuelve por el mismo camino, por encima de los animales. Ya no hay pies pequeños. Ha dejado al niño con alguien."
+    }
+   ],
+   "image": "huellas2",
+   "from": [
+    0.65,
+    0.42,
+    0.7
+   ],
+   "to": [
+    0.35,
+    0.5,
+    1
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Whoever the first ones were, they did not know it. They had a long way to go, and it was getting late.",
+     "es": "Fueran quienes fueran los primeros, no lo sabían. Les quedaba mucho camino, y se hacía tarde."
+    }
+   ],
+   "image": "tierra",
+   "from": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.35,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}

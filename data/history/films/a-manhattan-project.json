@@ -1,0 +1,477 @@
+{
+ "id": "a-manhattan-project",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "United States of America": "#4a78b5"
+ },
+ "images": {
+  "chicas2": {
+   "file": "Y12_Calutron_Operators.jpg",
+   "author": "Ed Westcott",
+   "license": "Public domain",
+   "caption": {
+    "en": "Oak Ridge, Tennessee, 1944",
+    "es": "Oak Ridge, Tennessee, 1944"
+   }
+  },
+  "chicas": {
+   "file": "Calutrons_at_Oak_Ridge.jpg",
+   "author": "Ed Westcott",
+   "license": "Public domain",
+   "caption": {
+    "en": "The control room",
+    "es": "La sala de control"
+   }
+  },
+  "racetrack": {
+   "file": "Alpha_1_racetrack,_Uranium_235_electromagnetic_separation_plant,_Manhattan_Project,_Y-12_Oak_Ridge.jpg",
+   "author": "Ed Westcott",
+   "license": "Public domain",
+   "caption": {
+    "en": "The machine on the other side of the wall",
+    "es": "La máquina del otro lado de la pared"
+   }
+  },
+  "puerta": {
+   "file": "Elza-Gate-MP-1945-Oak-Ridge-Tennessee.jpg",
+   "author": "Ed Westcott",
+   "license": "Public domain",
+   "caption": {
+    "en": "The gate of Oak Ridge, 1945",
+    "es": "La puerta de Oak Ridge, 1945"
+   }
+  },
+  "carnet": {
+   "file": "Oppenheimer-j_r_ID_badge.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The pass of J. Robert Oppenheimer",
+    "es": "El pase de J. Robert Oppenheimer"
+   }
+  },
+  "bola": {
+   "file": "LA-Trinity_Fireball_(35592703636).jpg",
+   "author": "U.S. Department of Energy",
+   "license": "Public domain",
+   "caption": {
+    "en": "16 July 1945",
+    "es": "16 de julio de 1945"
+   }
+  },
+  "littleboy": {
+   "file": "Little_Boy_bomb.jpg",
+   "author": "U.S. Government",
+   "license": "Public domain",
+   "caption": {
+    "en": "The uranium bomb, August 1945",
+    "es": "La bomba de uranio, agosto de 1945"
+   }
+  },
+  "hiroshima": {
+   "file": "AtomicEffects-Hiroshima.jpg",
+   "author": "U.S. Navy",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hiroshima, 1945",
+    "es": "Hiroshima, 1945"
+   }
+  },
+  "picnic": {
+   "file": "Blankenship_Family_Enjoying_a_Picnic_in_Oak_Ridge_(8785041858).jpg",
+   "author": "Ed Westcott",
+   "license": "Public domain",
+   "caption": {
+    "en": "A family in Oak Ridge",
+    "es": "Una familia de Oak Ridge"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Tennessee, 1944. These girls have just finished school. They sit on a stool, for eight hours, and watch a needle. If it goes too far to one side, they turn a knob, and bring it back. They have been told that it will help to end the war.",
+     "es": "Tennessee, 1944. Estas chicas acaban de terminar el instituto. Se sientan en un taburete, ocho horas, y vigilan una aguja. Si se va demasiado a un lado, giran un mando y la traen de vuelta. Les han dicho que eso ayudará a terminar la guerra."
+    }
+   ],
+   "image": "chicas2",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.76,
+    0.52,
+    0.9
+   ],
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They have not been told how. We can teach you what to do, the manager said. But we cannot tell you what you are doing.",
+     "es": "No les han dicho cómo. Podemos enseñaros lo que hay que hacer, dijo el jefe. Pero no podemos deciros qué estáis haciendo."
+    }
+   ],
+   "image": "chicas",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.9
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Manhattan Project",
+    "es": "El proyecto Manhattan"
+   },
+   "subtitle": {
+    "en": "The needle",
+    "es": "La aguja"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Two years before, this was a valley with farms in it. Then the army came, and gave the families a few weeks to leave. A town grew up behind a fence, with seventy-five thousand people. It was not on any map.",
+     "es": "Dos años antes, esto era un valle con granjas. Entonces llegó el ejército y les dio a las familias unas semanas para irse. Detrás de una valla creció una ciudad de setenta y cinco mil personas. No salía en ningún mapa."
+    }
+   ],
+   "image": "puerta",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The valley",
+    "es": "El valle"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "It was one of three. In this desert, they were designing something. By this river, in the north, they were making something else. A hundred and thirty thousand people were working on it, and only a few hundred knew what it was.",
+     "es": "Era una de tres. En este desierto estaban diseñando algo. Junto a este río, en el norte, fabricaban otra cosa. En ello trabajaban ciento treinta mil personas, y solo unos cientos sabían qué era."
+    }
+   ],
+   "map": {
+    "year": 1944,
+    "from": [
+     -98,
+     40,
+     3.4
+    ],
+    "to": [
+     -101.8,
+     41,
+     2.8
+    ],
+    "marks": [
+     {
+      "at": [
+       -84.27,
+       36.01
+      ],
+      "label": {
+       "en": "Oak Ridge",
+       "es": "Oak Ridge"
+      }
+     },
+     {
+      "at": [
+       -106.3,
+       35.88
+      ],
+      "label": {
+       "en": "Los Alamos",
+       "es": "Los Álamos"
+      }
+     },
+     {
+      "at": [
+       -119.5,
+       46.6
+      ],
+      "label": {
+       "en": "Hanford",
+       "es": "Hanford"
+      }
+     }
+    ],
+    "date": {
+     "en": "1944",
+     "es": "1944"
+    }
+   },
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "This was behind the wall with the needles. Magnets, as tall as a house. There was no copper, because of the war, so they borrowed fourteen thousand tons of silver from the national treasury. And all of that was for a grey powder, that came out a little at a time.",
+     "es": "Esto estaba detrás de la pared de las agujas. Imanes, altos como una casa. No había cobre, por la guerra, así que le pidieron prestadas al tesoro nacional catorce mil toneladas de plata. Y todo eso era para un polvo gris, que salía poquito a poco."
+    }
+   ],
+   "image": "racetrack",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "music": "01_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "The scientists who had built the machine did not trust the girls with it. So the colonel had an idea. A race. One week, the scientists on one side, and the girls on the other. Who gets more powder?",
+     "es": "Los científicos que habían construido la máquina no se fiaban de las chicas. Así que al coronel se le ocurrió una idea. Una carrera. Una semana, los científicos por un lado y las chicas por otro. ¿Quién saca más polvo?"
+    }
+   ],
+   "image": "chicas",
+   "from": [
+    0.4,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.7
+   ],
+   "chapter": {
+    "en": "The race",
+    "es": "La carrera"
+   },
+   "music": "10_parejo",
+   "ask": {
+    "q": {
+     "en": "Who wins?",
+     "es": "¿Quién gana?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The scientists",
+       "es": "Los científicos"
+      },
+      "echo": {
+       "en": "The girls won. When the needle did something strange, the scientists wanted to know why, and they played with the machine. The girls just brought it back. They were better at it because nobody had told them that it was interesting.",
+       "es": "Ganaron las chicas. Cuando la aguja hacía algo raro, los científicos querían saber por qué y se ponían a trastear. Las chicas la devolvían a su sitio. Lo hacían mejor porque nadie les había dicho que era interesante."
+      }
+     },
+     {
+      "text": {
+       "en": "The girls",
+       "es": "Las chicas"
+      },
+      "echo": {
+       "en": "Yes, they did. When the needle did something strange, the scientists wanted to know why, and they played with the machine. The girls just brought it back. They were better at it because nobody had told them that it was interesting.",
+       "es": "Sí, ganaron ellas. Cuando la aguja hacía algo raro, los científicos querían saber por qué y se ponían a trastear. Las chicas la devolvían a su sitio. Lo hacían mejor porque nadie les había dicho que era interesante."
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There were signs along the road. What you see here, let it stay here. If a girl asked too many questions, one day her stool was empty. The others learned not to ask about that, either.",
+     "es": "Había carteles en la carretera. Lo que veas aquí, que se quede aquí. Si una chica hacía demasiadas preguntas, un día su taburete aparecía vacío. Las demás aprendieron a no preguntar tampoco por eso."
+    }
+   ],
+   "image": "puerta",
+   "from": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "music": "02_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "A few people did know. This was one of them. Oppenheimer’s team, in the desert, had two bombs to build. They tested one, before dawn, on the sixteenth of July, 1945. The other kind used the powder from Tennessee, and there was not enough of it to test.",
+     "es": "Unos pocos sí lo sabían. Este era uno. El equipo de Oppenheimer, en el desierto, tenía que construir dos bombas. Probaron una, antes del amanecer, el dieciséis de julio de 1945. La otra usaba el polvo de Tennessee, y no había bastante para probarla."
+    }
+   ],
+   "image": "carnet",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "chapter": {
+    "en": "The light",
+    "es": "La luz"
+   },
+   "music": "01_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "This picture was taken in the first part of a second. Some of the people watching laughed. Some of them cried. Most of them, Oppenheimer said, were silent.",
+     "es": "Esta foto se hizo en la primera fracción de un segundo. De los que miraban, algunos se rieron. Algunos lloraron. La mayoría, dijo Oppenheimer, se quedó en silencio."
+    }
+   ],
+   "image": "bola",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "cut": "hit",
+   "music": "06_intenso",
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "And this is where the powder went. A year of work, by thousands of girls, day and night. It was about sixty-four kilos. On the sixth of August, a plane took it to Hiroshima.",
+     "es": "Y aquí es donde fue a parar el polvo. Un año de trabajo de miles de chicas, día y noche. Eran unos sesenta y cuatro kilos. El seis de agosto, un avión lo llevó a Hiroshima."
+    }
+   ],
+   "image": "littleboy",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "music": "01_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "About seventy thousand people died that day, or in the days that followed. By the end of the year, it was perhaps twice as many.",
+     "es": "Unas setenta mil personas murieron aquel día o en los siguientes. A final de año eran quizá el doble."
+    }
+   ],
+   "image": "hiroshima",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "after": 2.4
+  },
+  {
+   "say": [
+    {
+     "en": "In Oak Ridge, they heard it at work, or on the radio. So that was it. People ran out into the street, and danced. The war was going to end, and their brothers would come home.",
+     "es": "En Oak Ridge se enteraron en el trabajo o por la radio. Así que era eso. La gente salió corriendo a la calle y se puso a bailar. La guerra iba a terminar, y sus hermanos volverían a casa."
+    }
+   ],
+   "image": "picnic",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.42,
+    0.85
+   ],
+   "chapter": {
+    "en": "The news",
+    "es": "La noticia"
+   },
+   "music": "02_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Ruth Huddleston was one of them. She was happy that day. Then she began to think. “I felt that I had helped to end the war,” she said, when she was old. “But I kept thinking that I had a part in killing those people.”",
+     "es": "Ruth Huddleston era una de ellas. Aquel día estaba contenta. Luego empezó a pensar. «Sentía que había ayudado a terminar la guerra», dijo de mayor. «Pero no dejaba de pensar que yo había tenido parte en la muerte de aquella gente»."
+    }
+   ],
+   "image": "chicas2",
+   "from": [
+    0.76,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "music": "09_parejo",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "Most of us work on a small piece of something. It is always a good idea to ask what is behind the wall.",
+     "es": "Casi todos trabajamos en un trocito de algo. Siempre es buena idea preguntar qué hay detrás de la pared."
+    }
+   ],
+   "image": "chicas",
+   "from": [
+    0.62,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}
