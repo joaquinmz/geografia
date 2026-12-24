@@ -1,0 +1,708 @@
+{
+ "id": "23-al-andalus",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Caliphate of Córdoba": "#5f9a6a",
+  "Emirate of Córdoba": "#5f9a6a",
+  "Emirate of Granada": "#5f9a6a",
+  "Umayyad Caliphate": "#5f9a6a"
+ },
+ "images": {
+  "corte": {
+   "file": "La_civilització_del_califat_de_Còrdova_en_temps_d'Abd-al-Rahman_III.jpg",
+   "author": "Dionisio Baixeras",
+   "license": "Public domain",
+   "caption": {
+    "en": "The court of Abd al-Rahman III, a modern painting",
+    "es": "La corte de Abderramán III, cuadro moderno"
+   }
+  },
+  "salon": {
+   "file": "Hall_of_Abd_al-Rahman_III_-_Madinat_al-Zahra.JPG",
+   "author": "José Luiz",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The throne room of Medina Azahara",
+    "es": "El salón del trono de Medina Azahara"
+   }
+  },
+  "ruinas": {
+   "file": "Medina_Azahara_2020.jpg",
+   "author": "kallerna",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Medina Azahara, Córdoba",
+    "es": "Medina Azahara, Córdoba"
+   }
+  },
+  "guadalete": {
+   "file": "The_battle_of_Guadelete.jpg",
+   "author": "Salvador Martínez Cubells",
+   "license": "Public domain",
+   "caption": {
+    "en": "The battle of Guadalete, a modern painting",
+    "es": "La batalla de Guadalete, cuadro moderno"
+   }
+  },
+  "arcos": {
+   "file": "Mezquita_de_Córdoba_(28890229187).jpg",
+   "author": "Ángel M. Felicísimo",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The mosque of Córdoba",
+    "es": "La mezquita de Córdoba"
+   }
+  },
+  "bosque": {
+   "file": "Mezquita-catedral_de_Córdoba_interior_4.jpg",
+   "author": "kallerna",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The columns of the mosque of Córdoba",
+    "es": "Las columnas de la mezquita de Córdoba"
+   }
+  },
+  "mihrab": {
+   "file": "Mezquita_de_Cordoba_Mihrab.jpg",
+   "author": "Ingo Mehling",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The mihrab, with its golden mosaics",
+    "es": "El mihrab, con sus mosaicos de oro"
+   }
+  },
+  "ciervo": {
+   "file": "Cordoba_Stag_DSCF6459.jpg",
+   "author": "R Prazeres",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A bronze deer from Medina Azahara",
+    "es": "Ciervo de bronce de Medina Azahara"
+   }
+  },
+  "medico": {
+   "file": "Albucasis_blistering_a_patient_in_the_hospital_at_Cordova._Wellcome_L0015000.jpg",
+   "author": "Ernest Board",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "A doctor of Córdoba, a modern painting",
+    "es": "Un médico de Córdoba, cuadro moderno"
+   }
+  },
+  "toda": {
+   "file": "Toda_Aznares_-_The_Portuguese_Genealogy_(Genealogia_dos_Reis_de_Portugal).jpg",
+   "author": "António de Holanda",
+   "license": "Public domain",
+   "caption": {
+    "en": "Queen Toda of Navarre",
+    "es": "La reina Toda de Navarra"
+   }
+  },
+  "averroes": {
+   "file": "Averroes_(3701015945).jpg",
+   "author": "Marco Chiesa",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Averroes, Córdoba",
+    "es": "Averroes, Córdoba"
+   }
+  },
+  "nave": {
+   "file": "Cathedral–Mosque_of_Córdoba_(6933169868).jpg",
+   "author": "Michal Osmenda",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The cathedral inside the mosque",
+    "es": "La catedral dentro de la mezquita"
+   }
+  },
+  "alhambra": {
+   "file": "Granada's_sunset.jpg",
+   "author": "Alejandro Mantecón",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Alhambra, Granada",
+    "es": "La Alhambra, Granada"
+   }
+  },
+  "adios": {
+   "file": "Salida_de_la_familia_de_Boabdil_de_la_Alhambra.jpg",
+   "author": "Manuel Gómez-Moreno",
+   "license": "Public domain",
+   "caption": {
+    "en": "Boabdil’s family leaves the Alhambra",
+    "es": "La familia de Boabdil sale de la Alhambra"
+   }
+  }
+ },
+ "videos": {
+  "leones": {
+   "file": "Patio_de_los_Leones.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/97/Patio_de_los_Leones.webm/Patio_de_los_Leones.webm.480p.vp9.webm",
+   "author": "Jynus",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Court of the Lions, Alhambra",
+    "es": "El Patio de los Leones, Alhambra"
+   }
+  },
+  "cine": {
+   "file": "The_Alhambra_of_Granada_(1914).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b6/The_Alhambra_of_Granada_%281914%29.webm/The_Alhambra_of_Granada_%281914%29.webm.480p.vp9.webm",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Alhambra, filmed in 1914",
+    "es": "La Alhambra, filmada en 1914"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Córdoba, in the tenth century. This man rules for almost fifty years. He has everything that a person can have.",
+     "es": "Córdoba, siglo X. Este hombre gobierna casi cincuenta años. Tiene todo lo que se puede tener."
+    }
+   ],
+   "image": "corte",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And he keeps a strange kind of diary. Every time he has a day of real, complete happiness, he writes down the date.",
+     "es": "Y lleva una especie de diario muy raro. Cada vez que tiene un día de felicidad completa, apunta la fecha."
+    }
+   ],
+   "image": "salon",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "When he died, somebody counted them.",
+     "es": "Cuando murió, alguien los contó."
+    }
+   ],
+   "image": "salon",
+   "from": [
+    0.42,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.42,
+    0.5,
+    0.42
+   ],
+   "cut": "hit",
+   "after": 1.4
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Al-Andalus",
+    "es": "Al-Ándalus"
+   },
+   "subtitle": {
+    "en": "The happy days of a caliph",
+    "es": "Los días felices de un califa"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "Two hundred years earlier, an army had crossed from Africa. The kingdom that ruled Spain fell in one battle, and most of the country in five years.",
+     "es": "Doscientos años antes, un ejército había cruzado desde África. El reino que gobernaba España cayó en una batalla, y casi todo el país en cinco años."
+    }
+   ],
+   "image": "guadalete",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The forest",
+    "es": "El bosque"
+   },
+   "music": "09_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Then, in Damascus, the ruling family was murdered. One young prince got away. He ran for years, all along Africa, until he came to the last place where they could not reach him.",
+     "es": "Luego, en Damasco, asesinaron a la familia que mandaba. Un príncipe joven escapó. Huyó durante años, por toda África, hasta llegar al último sitio donde no podían alcanzarlo."
+    }
+   ],
+   "map": {
+    "year": 755,
+    "from": [
+     20,
+     35,
+     1.9
+    ],
+    "to": [
+     2,
+     37.5,
+     3.2
+    ],
+    "route": [
+     [
+      36.31,
+      33.51
+     ],
+     [
+      34.5,
+      31.4
+     ],
+     [
+      30,
+      31
+     ],
+     [
+      20,
+      31.5
+     ],
+     [
+      10.3,
+      35.5
+     ],
+     [
+      -3,
+      35
+     ],
+     [
+      -4.78,
+      37.88
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       36.31,
+       33.51
+      ],
+      "label": {
+       "en": "Damascus",
+       "es": "Damasco"
+      }
+     },
+     {
+      "at": [
+       -4.78,
+       37.88
+      ],
+      "label": {
+       "en": "Córdoba",
+       "es": "Córdoba"
+      }
+     }
+    ],
+    "date": {
+     "en": "755 AD",
+     "es": "755 d. C."
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And there he built this. The columns are old: he took them from Roman and Visigothic buildings. Some people say that it looks like the palm trees he had lost.",
+     "es": "Y allí levantó esto. Las columnas son viejas: las sacó de edificios romanos y visigodos. Hay quien dice que recuerda a las palmeras que había perdido."
+    }
+   ],
+   "image": "bosque",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.9
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "The man with the diary was his descendant: Abd al-Rahman the Third. His mother was a prisoner from the north. He had blue eyes and reddish hair, and he dyed his beard black, to look more Arab.",
+     "es": "El hombre del diario era su descendiente: Abderramán III. Su madre era una cautiva del norte. Tenía los ojos azules y el pelo rojizo, y se teñía la barba de negro para parecer más árabe."
+    }
+   ],
+   "image": "corte",
+   "from": [
+    0.36,
+    0.55,
+    0.75
+   ],
+   "to": [
+    0.33,
+    0.62,
+    0.42
+   ],
+   "chapter": {
+    "en": "The caliph",
+    "es": "El califa"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He built a whole city just for his court. They said that one of its rooms had a pool of mercury, and that when somebody touched it, light ran all over the walls.",
+     "es": "Levantó una ciudad entera solo para su corte. Contaban que una sala tenía una alberca de mercurio y que, al moverlo, la luz corría por las paredes."
+    }
+   ],
+   "image": "ruinas",
+   "from": [
+    0.7,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.3,
+    0.72,
+    0.5
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "His son covered the mosque in gold. They said that he had four hundred thousand books.",
+     "es": "Su hijo cubrió la mezquita de oro. Decían que tenía cuatrocientos mil libros."
+    }
+   ],
+   "image": "mihrab",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Spain learned to grow oranges, lemons, rice and cotton. There was so much money that everybody wanted to be a friend.",
+     "es": "España aprendió a cultivar naranjas, limones, arroz y algodón. Había tanto dinero que todos querían ser amigos."
+    }
+   ],
+   "image": "ciervo",
+   "from": [
+    0.32,
+    0.3,
+    0.65
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Even his enemies came to him. The king of León had become so fat that his own nobles threw him out. So his grandmother, Queen Toda, brought him to Córdoba, to see the doctor.",
+     "es": "Hasta sus enemigos acudían a él. Al rey de León, Sancho, tan gordo que lo apodaban el Craso, lo habían echado sus nobles. Así que su abuela, la reina Toda, lo llevó a Córdoba, al médico."
+    }
+   ],
+   "image": "toda",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It was a Jewish doctor, in a Muslim court, and his patient was a Christian king. It worked. He lost the weight, and he got his kingdom back.",
+     "es": "Era un médico judío, en una corte musulmana, y su paciente era un rey cristiano. Funcionó. Perdió peso y recuperó el reino."
+    }
+   ],
+   "image": "medico",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.38,
+    0.65
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "But in this throne room, he also had his own son killed, for plotting against him. He made the whole court watch.",
+     "es": "Pero en su salón del trono también mandó matar a su propio hijo, por conspirar contra él. Obligó a mirar a toda la corte."
+    }
+   ],
+   "image": "salon",
+   "from": [
+    0.3,
+    0.55,
+    0.75
+   ],
+   "to": [
+    0.42,
+    0.5,
+    0.5
+   ],
+   "cut": "hit",
+   "ask": {
+    "q": {
+     "en": "Fifty years of power. How many happy days did he write down?",
+     "es": "Casi cincuenta años de poder. ¿Cuántos días felices apuntó?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Fourteen",
+       "es": "Catorce"
+      },
+      "echo": {
+       "en": "Fourteen. In a whole life.",
+       "es": "Catorce. En toda una vida."
+      }
+     },
+     {
+      "text": {
+       "en": "About a thousand",
+       "es": "Unos mil"
+      },
+      "echo": {
+       "en": "Fourteen. In a whole life.",
+       "es": "Catorce. En toda una vida."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "His city lasted about seventy years. There was a civil war, and it was destroyed. The caliphate broke into little kingdoms.",
+     "es": "Su ciudad duró unos setenta años. Hubo una guerra civil y la destruyeron. El califato se rompió en reinos pequeños."
+    }
+   ],
+   "image": "ruinas",
+   "from": [
+    0.55,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.3,
+    0.7,
+    0.4
+   ],
+   "chapter": {
+    "en": "The end",
+    "es": "El final"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then came stricter rulers. Averroes, the great philosopher of Córdoba, had to leave, and they burned his books. The family of Maimonides, the great Jewish thinker, had already gone.",
+     "es": "Luego llegaron gobernantes más duros. Averroes, el gran filósofo de Córdoba, tuvo que irse, y quemaron sus libros. La familia de Maimónides, el gran pensador judío, ya se había marchado."
+    }
+   ],
+   "image": "averroes",
+   "from": [
+    0.5,
+    0.35,
+    0.9
+   ],
+   "to": [
+    0.47,
+    0.2,
+    0.45
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "The Christian kings took Córdoba in 1236. Later, they put a cathedral in the middle of the mosque. Even the emperor who had allowed it was sorry.",
+     "es": "Los reyes cristianos tomaron Córdoba en 1236. Más tarde metieron una catedral en medio de la mezquita. Hasta el emperador que lo había permitido se arrepintió."
+    }
+   ],
+   "image": "nave",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "“You have destroyed something that was unique in the world.”",
+     "es": "«Habéis destruido lo que era único en el mundo.»"
+    }
+   ],
+   "image": "arcos",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "cut": "hit",
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Only one kingdom was left, in the mountains: Granada. It paid its enemies in gold, and it lasted for two hundred and fifty years more.",
+     "es": "Solo quedaba un reino, entre montañas: Granada. Pagaba en oro a sus enemigos, y aguantó doscientos cincuenta años más."
+    }
+   ],
+   "video": "leones",
+   "start": 2,
+   "image": "alhambra",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "music": "10_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And while they waited for the end, they made this. On the walls, thousands of times, they wrote the same words: there is no victor but God.",
+     "es": "Y mientras esperaban el final, hicieron esto. En las paredes repitieron una y otra vez las mismas palabras: no hay más vencedor que Dios."
+    }
+   ],
+   "video": "cine",
+   "start": 20,
+   "image": "alhambra",
+   "from": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "On the second of January, 1492, the last king, Boabdil, gave up his keys. That same year, the Jews had to become Christians, or leave. Ten years later, it was the Muslims.",
+     "es": "El 2 de enero de 1492, el último rey, Boabdil, entregó la ciudad. Aquel mismo año, los judíos tuvieron que hacerse cristianos o marcharse. Diez años después les tocó a los musulmanes."
+    }
+   ],
+   "image": "adios",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Nearly eight hundred years.",
+     "es": "Casi ochocientos años."
+    },
+    {
+     "en": "I wonder who wrote down the happy days.",
+     "es": "Me pregunto quién apuntó los días felices."
+    }
+   ],
+   "image": "alhambra",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.8
+   ],
+   "after": 4.0
+  }
+ ]
+}

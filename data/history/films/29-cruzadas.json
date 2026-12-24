@@ -1,0 +1,663 @@
+{
+ "id": "29-cruzadas",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of Jerusalem": "#4f7fa8",
+  "Ayyubid Sultanate": "#5f9a6a",
+  "Great Seljuk Empire": "#5f9a6a",
+  "Byzantine Empire": "#8a4f9a"
+ },
+ "images": {
+  "duelo": {
+   "file": "Husam_al-Din_Yuluq_Arslan,_Mardin,_589_H_(1193_CE)._Four_women_mourning_the_death_of_Saladin.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "Coin of 1193: women weep for Saladin",
+    "es": "Moneda de 1193: unas mujeres lloran a Saladino"
+   }
+  },
+  "saladino": {
+   "file": "Saladin_the_Victorious.jpg",
+   "author": "Gustave Doré",
+   "license": "Public domain",
+   "caption": {
+    "en": "Saladin, by Gustave Doré",
+    "es": "Saladino, de Gustave Doré"
+   }
+  },
+  "clermont": {
+   "file": "Passages_d'outremer_Fr5594,_fol._19r,_Concile_de_Clermont.jpg",
+   "author": "Jean Colombe",
+   "license": "Public domain",
+   "caption": {
+    "en": "The council of Clermont, 15th-century picture",
+    "es": "El concilio de Clermont, imagen del siglo XV"
+   }
+  },
+  "pedro": {
+   "file": "Peter_the_Hermit.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Peter the Hermit, medieval picture",
+    "es": "Pedro el Ermitaño, imagen medieval"
+   }
+  },
+  "masacre": {
+   "file": "PeoplesCrusadeMassacre.jpg",
+   "author": "Jean Colombe",
+   "license": "Public domain",
+   "caption": {
+    "en": "The end of the People’s Crusade",
+    "es": "El final de la cruzada de los pobres"
+   }
+  },
+  "toma": {
+   "file": "Taking_of_Jerusalem_by_the_Crusaders,_15th_July_1099.jpg",
+   "author": "Émile Signol",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Crusaders in Jerusalem, 19th-century painting",
+    "es": "Los cruzados en Jerusalén, cuadro del siglo XIX"
+   }
+  },
+  "ciudad": {
+   "file": "Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg",
+   "author": "askii",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Jerusalem",
+    "es": "Jerusalén"
+   }
+  },
+  "sepulcro": {
+   "file": "The_Church_of_the_Holy_Sepulchre-Jerusalem.JPG",
+   "author": "Jorge Láscar",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The church of the Holy Sepulchre, Jerusalem",
+    "es": "La iglesia del Santo Sepulcro, Jerusalén"
+   }
+  },
+  "cruces": {
+   "file": "Crusader_Graffiti_in_the_Church_of_the_holy_supulchure_Jerusalem_Victor_2011_-1-21.jpg",
+   "author": "Victorgrigas",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Crosses cut into the church wall, Jerusalem",
+    "es": "Cruces grabadas en la pared de la iglesia, Jerusalén"
+   }
+  },
+  "ejercito": {
+   "file": "L'armée_de_Saladin.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The army of Saladin, medieval picture",
+    "es": "El ejército de Saladino, imagen medieval"
+   }
+  },
+  "hattin": {
+   "file": "Saladin_Guy.jpg",
+   "author": "Matthew Paris",
+   "license": "Public domain",
+   "caption": {
+    "en": "Saladin takes the True Cross at Hattin, 13th century",
+    "es": "Saladino toma la Vera Cruz en Hattin, siglo XIII"
+   }
+  },
+  "acre": {
+   "file": "Loutherbourg-Richard_Coeur_de_Lion_à_la_bataille_de_Saint-Jean_d'Acre.jpg",
+   "author": "Philip James de Loutherbourg",
+   "license": "Public domain",
+   "caption": {
+    "en": "Richard the Lionheart at Acre, a modern painting",
+    "es": "Ricardo Corazón de León en Acre, cuadro moderno"
+   }
+  },
+  "constantinopla": {
+   "file": "ConquestOfConstantinopleByTheCrusadersIn1204.jpg",
+   "author": "Loyset Liédet",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Crusaders take Constantinople, 15th-century picture",
+    "es": "Los cruzados toman Constantinopla, imagen del siglo XV"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Damascus, March 1193. The most powerful man between Egypt and Iraq has just died. His people go to his treasury, to pay for the funeral.",
+     "es": "Damasco, marzo de 1193. Acaba de morir el hombre más poderoso entre Egipto e Irak. Los suyos van al tesoro a buscar dinero para el entierro."
+    }
+   ],
+   "image": "duelo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They find one piece of gold, and forty pieces of silver.",
+     "es": "Encuentran una moneda de oro y cuarenta de plata."
+    }
+   ],
+   "image": "duelo",
+   "from": [
+    0.45,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.4
+   ],
+   "cut": "hit",
+   "after": 1.3
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Crusades",
+    "es": "Las cruzadas"
+   },
+   "subtitle": {
+    "en": "One piece of gold",
+    "es": "Una moneda de oro"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "It begins a century earlier. In 1095, in a field in France, the pope asks Christians to march to Jerusalem. He promises them that their sins will be forgiven.",
+     "es": "Todo empieza un siglo antes. En 1095, en Francia, el papa pide a los cristianos que marchen a Jerusalén. Les promete el perdón de sus pecados."
+    }
+   ],
+   "image": "clermont",
+   "from": [
+    0.5,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.5
+   ],
+   "chapter": {
+    "en": "1099",
+    "es": "1099"
+   },
+   "music": "09_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "The first to go were the poor, behind a preacher. On the way, along the Rhine, some of them murdered their Jewish neighbours.",
+     "es": "Los primeros en salir fueron los pobres, detrás de un predicador. Por el camino, junto al Rin, algunos asesinaron a sus vecinos judíos."
+    }
+   ],
+   "image": "pedro",
+   "from": [
+    0.75,
+    0.35,
+    0.9
+   ],
+   "to": [
+    0.35,
+    0.65,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Almost all of them died in Turkey, before they had seen the Holy Land.",
+     "es": "Casi todos murieron en Anatolia, sin haber visto Tierra Santa."
+    }
+   ],
+   "image": "masacre",
+   "from": [
+    0.5,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.38,
+    0.45
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Then came the knights. It took them three years. They were hungry, they were far from home, and they were fighting each other. But they got there.",
+     "es": "Luego fueron los caballeros. Tardaron tres años. Pasaban hambre, estaban lejos de casa y se peleaban entre ellos. Pero llegaron."
+    }
+   ],
+   "map": {
+    "year": 1099,
+    "from": [
+     22,
+     42,
+     2.7
+    ],
+    "to": [
+     34,
+     34,
+     3.9
+    ],
+    "route": [
+     [
+      16,
+      46
+     ],
+     [
+      21,
+      43.5
+     ],
+     [
+      28.98,
+      41.01
+     ],
+     [
+      31.5,
+      38.5
+     ],
+     [
+      36.16,
+      36.2
+     ],
+     [
+      35.8,
+      33.9
+     ],
+     [
+      35.23,
+      31.78
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     },
+     {
+      "at": [
+       36.16,
+       36.2
+      ],
+      "label": {
+       "en": "Antioch",
+       "es": "Antioquía"
+      }
+     },
+     {
+      "at": [
+       35.23,
+       31.78
+      ],
+      "label": {
+       "en": "Jerusalem",
+       "es": "Jerusalén"
+      }
+     }
+    ],
+    "date": {
+     "en": "1096 to 1099",
+     "es": "1096 a 1099"
+    }
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "They walked around the walls of the city, barefoot, singing. And on the fifteenth of July, they broke in.",
+     "es": "Dieron la vuelta a las murallas descalzos, cantando. Y el 15 de julio entraron."
+    }
+   ],
+   "image": "ciudad",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They killed the Muslims. They killed the Jews. Christian writers, who were proud of it, said that the blood reached their ankles.",
+     "es": "Mataron a los musulmanes. Mataron a los judíos. Los cronistas cristianos, orgullosos, escribieron que la sangre llegaba a los tobillos."
+    }
+   ],
+   "image": "toma",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.8
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then they went to church, and prayed. These are their crosses. You can still put your finger in them.",
+     "es": "Luego fueron a la iglesia a rezar. Estas son sus cruces. Todavía puedes meter el dedo en ellas."
+    }
+   ],
+   "image": "cruces",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.6
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Eighty years passed. The Christians had a kingdom there, with castles, and a king. And then a man of Kurdish family joined Egypt and Syria, and put himself all around them. In Europe, they called him Saladin.",
+     "es": "Pasaron ochenta años. Los cristianos tenían allí un reino, con castillos y rey. Y entonces un hombre de familia kurda unió Egipto y Siria, y los rodeó. En Europa lo llamaron Saladino."
+    }
+   ],
+   "image": "saladino",
+   "from": [
+    0.5,
+    0.35,
+    0.9
+   ],
+   "to": [
+    0.52,
+    0.3,
+    0.5
+   ],
+   "chapter": {
+    "en": "1187",
+    "es": "1187"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In July 1187, he made them come out and fight in the heat, far from any water. At night, his men beat their drums, and set fire to the dry grass.",
+     "es": "En julio de 1187 los hizo salir a luchar con calor, lejos del agua. Por la noche, sus hombres tocaban los tambores y prendían fuego a la hierba seca."
+    }
+   ],
+   "image": "ejercito",
+   "from": [
+    0.3,
+    0.4,
+    1
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In the morning, there was no army left. The road to Jerusalem was open.",
+     "es": "A la mañana siguiente ya no quedaba ejército. El camino a Jerusalén estaba abierto."
+    }
+   ],
+   "image": "hattin",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "ask": {
+    "q": {
+     "en": "The city gives up. He knows what happened there in 1099. What does he do?",
+     "es": "La ciudad se rinde. Él sabe lo que pasó allí en 1099. ¿Qué hace?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The same to them",
+       "es": "Lo mismo"
+      },
+      "echo": {
+       "en": "At first, he would not promise them anything. But in the end, he made a deal.",
+       "es": "Al principio no quiso prometer nada. Pero al final hizo un trato."
+      }
+     },
+     {
+      "text": {
+       "en": "He lets them pay, and go",
+       "es": "Les deja pagar e irse"
+      },
+      "echo": {
+       "en": "Yes. In the end, he made a deal.",
+       "es": "Sí. Al final hizo un trato."
+      }
+     }
+    ]
+   },
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "Everybody who paid could walk away. The price was low, and his own family bought people just to set them free. But fifteen thousand could not pay. They were sold.",
+     "es": "Quien pagara podía marcharse. El precio era bajo, y su propio hermano pidió mil cautivos solo para liberarlos. Pero quince mil no pudieron pagar. Los vendieron."
+    }
+   ],
+   "image": "sepulcro",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.7,
+    0.6,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "It was not a kind world. But there was no river of blood. And the Jews were invited to come back.",
+     "es": "No era un mundo amable. Pero no hubo un río de sangre. Y a los judíos los invitó a volver."
+    }
+   ],
+   "image": "ciudad",
+   "from": [
+    0.87,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "music": "10_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Europe sent its best soldier against him: Richard of England, the Lionheart. He spent perhaps six months of his whole reign in England.",
+     "es": "Europa mandó contra él a su mejor soldado: Ricardo de Inglaterra, Corazón de León. En todo su reinado pasó en Inglaterra quizá seis meses."
+    }
+   ],
+   "image": "acre",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "chapter": {
+    "en": "The end",
+    "es": "El final"
+   },
+   "music": "09_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "He won his battles. He never took Jerusalem. The two men admired each other, and in the end, they signed a peace. Muslims would keep the city. Christians could visit, without weapons.",
+     "es": "Ganó sus batallas, pero nunca tomó Jerusalén. Los dos se admiraban, y al final firmaron la paz. Los musulmanes se quedaban con la ciudad. Los cristianos podían visitarla, sin armas."
+    }
+   ],
+   "image": "acre",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "There were more crusades. One of them never even got there. It destroyed Constantinople, the greatest Christian city in the world. In 1291, the last castle fell.",
+     "es": "Hubo más cruzadas. Una ni siquiera llegó. Saqueó Constantinopla, la mayor ciudad cristiana del mundo. En 1291 cayó la última gran plaza."
+    }
+   ],
+   "image": "constantinopla",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.85
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Richard went home, and Saladin went back to Damascus. He was tired, and he died a few months later.",
+     "es": "Ricardo se fue a casa y Saladino volvió a Damasco. Murió pocos meses después."
+    }
+   ],
+   "image": "saladino",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "music": "10_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "They did not find his money, because he had given it all away. There was not enough left to bury him.",
+     "es": "No encontraron su dinero porque lo había repartido. No quedaba ni para pagar el entierro."
+    }
+   ],
+   "image": "duelo",
+   "from": [
+    0.5,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Later, in Italy, Dante wrote a poem about hell. Among the good men, he put one of his enemies, alone, in a corner.",
+     "es": "Más tarde, en Italia, Dante escribió un poema sobre el infierno. Entre los hombres justos puso a un enemigo, solo, en un rincón."
+    },
+    {
+     "en": "It was Saladin.",
+     "es": "Era Saladino."
+    }
+   ],
+   "image": "cruces",
+   "from": [
+    0.42,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}
