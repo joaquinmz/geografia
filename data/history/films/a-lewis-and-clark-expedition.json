@@ -1,0 +1,607 @@
+{
+ "id": "a-lewis-and-clark-expedition",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "United States of America": "#5b83b5"
+ },
+ "images": {
+  "columbia": {
+   "file": "Lewis_and_clark-expedition.jpg",
+   "author": "Charles Marion Russell",
+   "license": "Public domain",
+   "caption": {
+    "en": "On the Columbia River, painted in 1905",
+    "es": "En el río Columbia, pintado en 1905"
+   }
+  },
+  "ross": {
+   "file": "Lewis_and_Clark_Meeting_the_Flatheads_in_Ross_Hole,_September_4,_1805.jpg",
+   "author": "Charles Marion Russell",
+   "license": "Public domain",
+   "caption": {
+    "en": "Meeting the Salish, painted in 1912",
+    "es": "El encuentro con los salish, pintado en 1912"
+   }
+  },
+  "consejo": {
+   "file": "Captain_Lewis_&_Clark_holding_a_council_with_the_Indians_LCCN2001699652.jpg",
+   "author": "Patrick Gass",
+   "license": "Public domain",
+   "caption": {
+    "en": "A council, printed in 1810",
+    "es": "Un consejo, impreso en 1810"
+   }
+  },
+  "paxson": {
+   "file": "Detail_Lewis_&_Clark_at_Three_Forks.jpg",
+   "author": "Edgar Samuel Paxson",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lewis, Clark and Sacagawea, painted in 1912",
+    "es": "Lewis, Clark y Sacagawea, pintados en 1912"
+   }
+  },
+  "sacaj": {
+   "file": "Sacagawea_Detail_Lewis_&_Clark_at_Three_Forks_(cropped).jpg",
+   "author": "Edgar Samuel Paxson",
+   "license": "Public domain",
+   "caption": {
+    "en": "Sacagawea, painted in 1912",
+    "es": "Sacagawea, pintada en 1912"
+   }
+  },
+  "mandan": {
+   "file": "001_Fort_Mandan_Interior.jpg",
+   "author": "Chris Light",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Fort Mandan, rebuilt",
+    "es": "Fort Mandan, reconstruido"
+   }
+  },
+  "clatsop": {
+   "file": "Fort_Clatsop_replica_2007.jpg",
+   "author": "Glenn Scofield Williams",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Fort Clatsop, rebuilt",
+    "es": "Fort Clatsop, reconstruido"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "November 1805. Thirty-odd people are standing in the rain, at the other end of a continent. They have to decide where to spend the winter. And somebody has an idea. Let us ask everyone.",
+     "es": "Noviembre de 1805. Unas treinta personas están bajo la lluvia, en la otra punta de un continente. Tienen que decidir dónde pasar el invierno. Y a alguien se le ocurre una idea. Preguntemos a todos."
+    }
+   ],
+   "image": "columbia",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.85
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Captain Clark writes down the names, one under the other, and what each of them wants. Near the bottom, there is one without a surname. York. He says, let us go and look. And York belongs to Captain Clark.",
+     "es": "El capitán Clark apunta los nombres, uno debajo de otro, y lo que quiere cada uno. Casi abajo del todo hay uno sin apellido. York. Dice: vamos a mirar. Y York es propiedad del capitán Clark."
+    }
+   ],
+   "image": "paxson",
+   "from": [
+    0.45,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.45,
+    0.24,
+    0.42
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Lewis and Clark",
+    "es": "Lewis y Clark"
+   },
+   "subtitle": {
+    "en": "York said, let us look",
+    "es": "York dijo: vamos a mirar"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Two years earlier, the president had bought half a continent from Napoleon, without asking the people who lived in it. He sent two captains to see what was there, Meriwether Lewis and William Clark. They were to go up the Missouri, find the mountains, cross them, and find the sea.",
+     "es": "Dos años antes, el presidente le había comprado medio continente a Napoleón, sin preguntar a la gente que vivía en él. Mandó a dos capitanes a ver qué había, Meriwether Lewis y William Clark. Tenían que subir por el Misuri, encontrar las montañas, cruzarlas y encontrar el mar."
+    }
+   ],
+   "map": {
+    "year": 1805,
+    "from": [
+     -100,
+     42.5,
+     3.6
+    ],
+    "to": [
+     -107,
+     44.5,
+     3
+    ],
+    "route": [
+     [
+      -90.1,
+      38.8
+     ],
+     [
+      -94.6,
+      39.1
+     ],
+     [
+      -96,
+      41.3
+     ],
+     [
+      -98.5,
+      43.5
+     ],
+     [
+      -101,
+      47.3
+     ],
+     [
+      -104,
+      48
+     ],
+     [
+      -109,
+      47.7
+     ],
+     [
+      -111.5,
+      47.4
+     ],
+     [
+      -112,
+      45.9
+     ],
+     [
+      -113.6,
+      45
+     ],
+     [
+      -114,
+      46.7
+     ],
+     [
+      -116.3,
+      46.4
+     ],
+     [
+      -119,
+      46.1
+     ],
+     [
+      -121.2,
+      45.6
+     ],
+     [
+      -123.9,
+      46.2
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -90.1,
+       38.8
+      ],
+      "label": {
+       "en": "St. Louis",
+       "es": "San Luis"
+      }
+     },
+     {
+      "at": [
+       -101,
+       47.3
+      ],
+      "label": {
+       "en": "Mandan",
+       "es": "Mandan"
+      }
+     },
+     {
+      "at": [
+       -123.9,
+       46.2
+      ],
+      "label": {
+       "en": "Pacific Ocean",
+       "es": "Océano Pacífico"
+      }
+     }
+    ],
+    "date": {
+     "en": "1804–1805",
+     "es": "1804–1805"
+    }
+   },
+   "chapter": {
+    "en": "Up the river",
+    "es": "Río arriba"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Lewis was clever, quiet, and often sad. Clark was good with maps, and he could not spell. They had about forty men, a dog, and one man who had not signed anything. York had been Clark’s since they were boys.",
+     "es": "Lewis era listo, callado y a menudo triste. Clark era bueno con los mapas y escribía con faltas. Llevaban unos cuarenta hombres, un perro y un hombre que no había firmado nada. York era de Clark desde que los dos eran niños."
+    }
+   ],
+   "image": "paxson",
+   "from": [
+    0.2,
+    0.28,
+    0.55
+   ],
+   "to": [
+    0.46,
+    0.26,
+    0.5
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "They spent the first winter with the Mandan, in what is now North Dakota. Nobody there had ever seen a black man. One chief wet his finger, and tried to rub the colour off. They called him the Great Medicine. For the first time in his life, York was the most important person in the room.",
+     "es": "Pasaron el primer invierno con los mandan, en lo que hoy es Dakota del Norte. Allí nadie había visto nunca a un hombre negro. Un jefe se mojó el dedo e intentó quitarle el color frotando. Lo llamaban la Gran Medicina. Por primera vez en su vida, York era la persona más importante de la sala."
+    }
+   ],
+   "image": "mandan",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And there they found the one person who could take them over the mountains. She was about sixteen, and she had a baby. She was called Sacagawea. She had been stolen from her people when she was twelve, and sold.",
+     "es": "Y allí encontraron a la única persona que podía llevarlos al otro lado de las montañas. Tenía unos dieciséis años y un bebé. Se llamaba Sacagawea. A los doce años la habían robado de su pueblo y la habían vendido."
+    }
+   ],
+   "image": "sacaj",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "music": "09_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In August 1805, they were at the foot of the mountains, without horses. A chief came to talk. Sacagawea sat down to translate. She looked at him. Then she jumped up, and put her blanket around him, and cried. It was her brother.",
+     "es": "En agosto de 1805 estaban al pie de las montañas, sin caballos. Un jefe vino a hablar. Sacagawea se sentó a traducir. Lo miró. Entonces se levantó de un salto, lo envolvió con su manta y se echó a llorar. Era su hermano."
+    }
+   ],
+   "image": "consejo",
+   "from": [
+    0.3,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The mountains",
+    "es": "Las montañas"
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They got their horses. Eleven days in the snow, and they ate the smaller ones. And on the other side there were more people, who gave them fish. They were never alone. Without somebody’s corn, or somebody’s horses, nobody would know their names.",
+     "es": "Consiguieron los caballos. Once días por la nieve, y se comieron los más pequeños. Y al otro lado había más gente, que les dio pescado. Nunca estuvieron solos. Sin el maíz de alguien, o los caballos de alguien, nadie sabría cómo se llamaban."
+    }
+   ],
+   "image": "ross",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.85
+   ],
+   "music": "06_intenso",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And now it is November, and it has been raining for two weeks. Their clothes are rotting. They can go back up the river, where it is dry, or cross to the south side, where people say that there are elk. You have a vote. So does York.",
+     "es": "Y ahora es noviembre, y lleva dos semanas lloviendo. La ropa se les pudre. Pueden volver río arriba, donde está seco, o cruzar a la orilla sur, donde dicen que hay alces. Tú tienes voto. York también."
+    }
+   ],
+   "image": "columbia",
+   "from": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.3,
+    0.5,
+    1
+   ],
+   "ask": {
+    "q": {
+     "en": "Where do you go?",
+     "es": "¿Adónde vas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Back up the river",
+       "es": "Río arriba"
+      },
+      "echo": {
+       "en": "A few of them wanted that. But most wanted to see the other side first, and York was one of them. So they crossed. They built a fort, and it rained all winter.",
+       "es": "Unos cuantos querían eso. Pero la mayoría prefería ver antes la otra orilla, y York era uno de ellos. Así que cruzaron. Construyeron un fuerte, y llovió todo el invierno."
+      }
+     },
+     {
+      "text": {
+       "en": "Across, to look",
+       "es": "Cruzar, a mirar"
+      },
+      "echo": {
+       "en": "That is what York said, and most of the others. So they crossed. They built a fort, and it rained all winter.",
+       "es": "Eso dijo York, y casi todos los demás. Así que cruzaron. Construyeron un fuerte, y llovió todo el invierno."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "It rained on all but twelve days. Sacagawea had an opinion too. She wanted a place with plenty of potatoes. Clark wrote that down as well. It was sixty years before a black man could vote in most of the country, and more than a hundred before a woman could.",
+     "es": "Solo hubo doce días sin lluvia. Sacagawea también tenía una opinión. Quería un sitio con muchas patatas. Clark lo apuntó también. Faltaban sesenta años para que un hombre negro pudiera votar en casi todo el país, y más de cien para que pudiera una mujer."
+    }
+   ],
+   "image": "clatsop",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1806, they came home. People had thought that they were dead. The men were given money and land. Lewis was made a governor. Clark drew the map.",
+     "es": "En 1806 volvieron a casa. La gente los daba por muertos. A los hombres les dieron dinero y tierras. A Lewis lo nombraron gobernador. Clark dibujó el mapa."
+    }
+   ],
+   "map": {
+    "year": 1805,
+    "from": [
+     -107,
+     44.5,
+     3
+    ],
+    "to": [
+     -101,
+     43,
+     3.6
+    ],
+    "route": [
+     [
+      -123.9,
+      46.2
+     ],
+     [
+      -121.2,
+      45.6
+     ],
+     [
+      -119,
+      46.1
+     ],
+     [
+      -116.3,
+      46.4
+     ],
+     [
+      -114,
+      46.7
+     ],
+     [
+      -111.5,
+      47.4
+     ],
+     [
+      -109,
+      47.7
+     ],
+     [
+      -104,
+      48
+     ],
+     [
+      -101,
+      47.3
+     ],
+     [
+      -98.5,
+      43.5
+     ],
+     [
+      -96,
+      41.3
+     ],
+     [
+      -94.6,
+      39.1
+     ],
+     [
+      -90.1,
+      38.8
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -90.1,
+       38.8
+      ],
+      "label": {
+       "en": "St. Louis",
+       "es": "San Luis"
+      }
+     }
+    ],
+    "date": {
+     "en": "1806",
+     "es": "1806"
+    }
+   },
+   "chapter": {
+    "en": "Home",
+    "es": "En casa"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "York was given nothing. He had a wife in Kentucky, who belonged to somebody else, and he asked for his freedom, so that he could live near her.",
+     "es": "A York no le dieron nada. Tenía una mujer en Kentucky, que era propiedad de otro, y pidió su libertad para poder vivir cerca de ella."
+    }
+   ],
+   "image": "columbia",
+   "from": [
+    0.6,
+    0.62,
+    0.75
+   ],
+   "to": [
+    0.72,
+    0.62,
+    0.5
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Clark wrote to his brother about it. York is “insolent and sulky”, he said. He would rather be sold than come back to me. And he had him beaten, and put in jail.",
+     "es": "Clark se lo contó a su hermano por carta. York está «insolente y de mal humor», decía. Prefiere que lo venda a volver conmigo. Y mandó que lo azotaran y lo metieran en la cárcel."
+    }
+   ],
+   "image": "paxson",
+   "from": [
+    0.46,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.46,
+    0.22,
+    0.35
+   ],
+   "cut": "hit",
+   "music": "01_parejo",
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "Many years later, a writer asked Clark what had happened to York. I set him free, he said, and he was sorry that I had. Nobody has ever found the paper.",
+     "es": "Muchos años después, un escritor le preguntó a Clark qué había sido de York. Le di la libertad, dijo, y él lo lamentó. Nadie ha encontrado nunca ese papel."
+    }
+   ],
+   "image": "clatsop",
+   "from": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.3,
+    0.5,
+    1
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "But we do have the other one. It is still in the notebook, in Clark’s own hand, among the names of the free men. York. Look out.",
+     "es": "Pero el otro sí lo tenemos. Sigue en el cuaderno, escrito a mano por Clark, entre los nombres de los hombres libres. York. Ir a mirar."
+    }
+   ],
+   "image": "columbia",
+   "from": [
+    0.25,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "music": "09_parejo",
+   "after": 4.2
+  }
+ ]
+}

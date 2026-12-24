@@ -518,10 +518,13 @@ function buildAll() {
   // Una clase automática nueva no se publica hasta que se han revisado sus vídeos (aunque no haya ninguno válido).
   const indexPath = join(OUT, 'index.json');
   const published = new Set(existsSync(indexPath) ? readJson(indexPath).ready : []);
+  // Las que ya tienen documental (scripts/history/film.py) también están revisadas.
+  const filmIndex = 'public/history/films/index.json';
+  const films = new Set(existsSync(filmIndex) ? readJson(filmIndex) : []);
   let waiting = 0;
   for (const id of ids('')) {
     const lesson = readJson(join(DIR, `${id}.json`));
-    if (lesson.auto && !published.has(id) && !VIDEOS_OK()[id]) { waiting++; continue; }
+    if (lesson.auto && !published.has(id) && !VIDEOS_OK()[id] && !films.has(id)) { waiting++; continue; }
     const raw = readJson(join(DIR, 'raw', `${id}.json`));
     const problems = validateLesson(lesson, raw);
     if (problems.length) { console.log(`✗ ${id} no se publica (${problems.length} problemas)`); continue; }

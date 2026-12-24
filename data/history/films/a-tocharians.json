@@ -1,0 +1,674 @@
+{
+ "id": "a-tocharians",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "kizil": {
+   "file": "2026年10月的克孜尔千佛洞_Kizil_Cave-Temple_Complex_in_October_2026.jpg",
+   "author": "HaziiDozen",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The caves of Kizil, near Kucha",
+    "es": "Las cuevas de Kizil, cerca de Kucha"
+   }
+  },
+  "poema": {
+   "file": "Tocharian_B_Love_Poem.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A love poem, around 600",
+    "es": "Un poema de amor, hacia 600"
+   }
+  },
+  "familia": {
+   "file": "Royal_family,_Cave_17,_Kizil_(family_detail,_retouched).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A royal family of Kucha, Kizil",
+    "es": "Una familia real de Kucha, Kizil"
+   }
+  },
+  "noble": {
+   "file": "Figure_of_nobility,_Cave_17,_Kizil.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A noble of Kucha, Kizil",
+    "es": "Un noble de Kucha, Kizil"
+   }
+  },
+  "espadas": {
+   "file": "Kizil_16,_sword-bearers.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Men with swords, Kizil",
+    "es": "Hombres con espadas, Kizil"
+   }
+  },
+  "hipo": {
+   "file": "Devotees_of_the_Cave_of_the_Hippocampi,_Kizil_Caves.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "People praying, Kizil, 5th century",
+    "es": "Gente rezando, Kizil, siglo V"
+   }
+  },
+  "rey": {
+   "file": "King_Suvarnapusa_of_Kucha,_Cave_69,_Kizil.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A king of Kucha, Kizil",
+    "es": "Un rey de Kucha, Kizil"
+   }
+  },
+  "pintor": {
+   "file": "Se_pañäkte_saṅketavattse_ṣarsa_papaiykau.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A painter’s signature, Kizil",
+    "es": "La firma de un pintor, Kizil"
+   }
+  },
+  "embajador": {
+   "file": "Kucha_ambassador_to_the_Southern_Liang_court_516-520_CE.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "An ambassador from Kucha in China, 6th century",
+    "es": "Un embajador de Kucha en China, siglo VI"
+   }
+  },
+  "cueva": {
+   "file": "A_cave_at_Kizil.jpg",
+   "author": "Charles Nouette",
+   "license": "Public domain",
+   "caption": {
+    "en": "Inside a cave at Kizil, 1907",
+    "es": "Dentro de una cueva de Kizil, 1907"
+   }
+  },
+  "pelliot": {
+   "file": "Cave_92-121,_Paul_Pelliot,_1907.jpg",
+   "author": "Paul Pelliot",
+   "license": "Public domain",
+   "caption": {
+    "en": "Kizil in 1907",
+    "es": "Kizil en 1907"
+   }
+  },
+  "estatua": {
+   "file": "Kumarajiva_at_Kizil_Caves,_Kuqa.jpg",
+   "author": "Yoshi Canopus",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Kumarajiva, modern statue at Kizil",
+    "es": "Kumarajiva, estatua moderna en Kizil"
+   }
+  },
+  "diamante": {
+   "file": "Jingangjing.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Diamond Sutra, 868",
+    "es": "El Sutra del Diamante, 868"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Around 1900, in the desert of western China, some travellers found pages in the sand and in the caves. They could read the letters, one by one. But nobody on earth knew the language.",
+     "es": "Hacia 1900, en el desierto del oeste de China, unos viajeros encontraron páginas en la arena y en las cuevas. Podían leer las letras, una por una. Pero nadie en el mundo conocía aquella lengua."
+    }
+   ],
+   "image": "pelliot",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.47,
+    0.8
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then they began to understand it, and it made no sense. A horse was “yakwe”, almost like Latin. Honey was “mit”, like the English drink, mead. At the gates of China, somebody had been speaking a cousin of our own languages.",
+     "es": "Luego empezaron a entenderla, y no tenía sentido. Caballo era «yakwe», casi como en latín. Miel era «mit», como la bebida inglesa «mead». A las puertas de China, alguien había hablado una prima de nuestras lenguas."
+    }
+   ],
+   "image": "poema",
+   "from": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.42
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Tocharians",
+    "es": "Los tocarios"
+   },
+   "subtitle": {
+    "en": "The tongue that did not burn",
+    "es": "La lengua que no ardió"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is where they lived. In the middle there is a desert, and nobody crosses it. Around it, there is a ring of green towns, where the rivers come down from the snow. And one of the richest was Kucha.",
+     "es": "Aquí es donde vivían. En medio hay un desierto, y nadie lo cruza. A su alrededor, un anillo de ciudades verdes, donde los ríos bajan de la nieve. Y una de las más ricas era Kucha."
+    }
+   ],
+   "map": {
+    "year": 400,
+    "from": [
+     85,
+     40.5,
+     3.8
+    ],
+    "to": [
+     84,
+     41,
+     4.6
+    ],
+    "marks": [
+     {
+      "at": [
+       82.96,
+       41.72
+      ],
+      "label": {
+       "en": "Kucha",
+       "es": "Kucha"
+      }
+     },
+     {
+      "at": [
+       82.9,
+       38.9
+      ],
+      "label": {
+       "en": "The desert",
+       "es": "El desierto"
+      }
+     }
+    ],
+    "date": {
+     "en": "around 350",
+     "es": "hacia 350"
+    }
+   },
+   "chapter": {
+    "en": "The oasis",
+    "es": "El oasis"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They painted themselves on the walls of their caves. Red hair, or fair. Long coats, and belts, and swords. Some of them have blue eyes, or green.",
+     "es": "Se pintaron en las paredes de sus cuevas. Pelo rojo, o rubio. Abrigos largos, cinturones y espadas. Algunos tienen los ojos azules, o verdes."
+    }
+   ],
+   "image": "familia",
+   "from": [
+    0.5,
+    0.48,
+    0.95
+   ],
+   "to": [
+    0.55,
+    0.27,
+    0.5
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Most of the pages are prayers, and accounts, and permits for caravans. But there is one love poem. Nobody was dearer to me than you, it says, and nobody will be. Then a god got jealous, and took you away. The end is missing.",
+     "es": "La mayoría de las páginas son oraciones, cuentas y permisos para caravanas. Pero hay un poema de amor. Nadie me fue más querido que tú, dice, ni nadie lo será. Entonces un dios tuvo celos y te apartó de mí. Falta el final."
+    }
+   ],
+   "image": "poema",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "music": "09_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 344, a boy was born in Kucha. He was called Kumarajiva. His mother was the king’s sister. When he was seven, she left the palace to become a nun, and she took him with her.",
+     "es": "En 344 nació en Kucha un niño. Se llamaba Kumarajiva. Su madre era la hermana del rey. Cuando él tenía siete años, ella dejó el palacio para hacerse monja, y se lo llevó con ella."
+    }
+   ],
+   "image": "hipo",
+   "from": [
+    0.38,
+    0.5,
+    1
+   ],
+   "to": [
+    0.16,
+    0.45,
+    0.85
+   ],
+   "chapter": {
+    "en": "The monk",
+    "es": "El monje"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He became the most famous monk in that part of the world. Before she left him for good, his mother told him that he ought to take his books to China. It would be good for everybody, she said, except for him.",
+     "es": "Se convirtió en el monje más famoso de aquella parte del mundo. Antes de separarse para siempre, su madre le dijo que debía llevar sus libros a China. Sería bueno para todos, le dijo, menos para él."
+    }
+   ],
+   "image": "familia",
+   "from": [
+    0.4,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.25,
+    0.42
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "China had heard of him too. One of its emperors wanted that monk so badly that he sent an army. The order was simple. As soon as you take Kucha, send him to me.",
+     "es": "En China también habían oído hablar de él. Uno de sus emperadores quería tanto a ese monje que mandó un ejército. La orden era sencilla. En cuanto toméis Kucha, enviádmelo."
+    }
+   ],
+   "map": {
+    "year": 400,
+    "from": [
+     100,
+     38,
+     3.6
+    ],
+    "to": [
+     88,
+     40.5,
+     4.4
+    ],
+    "route": [
+     [
+      108.9,
+      34.3
+     ],
+     [
+      103.8,
+      36.1
+     ],
+     [
+      98.5,
+      39.7
+     ],
+     [
+      94.66,
+      40.14
+     ],
+     [
+      89.2,
+      42.9
+     ],
+     [
+      82.96,
+      41.72
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       108.9,
+       34.3
+      ],
+      "label": {
+       "en": "Chang’an",
+       "es": "Chang’an"
+      }
+     },
+     {
+      "at": [
+       82.96,
+       41.72
+      ],
+      "label": {
+       "en": "Kucha",
+       "es": "Kucha"
+      }
+     }
+    ],
+    "date": {
+     "en": "382 – 384",
+     "es": "382 – 384"
+    }
+   },
+   "music": "06_intenso",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 384, Kucha fell. The general looked at his prisoner, and laughed. Was this it? They say that he put him on wild horses, to see him fall. And that he made him drink.",
+     "es": "En 384 cayó Kucha. El general miró a su prisionero y se rio. ¿Esto era? Cuentan que lo montaba en caballos salvajes para verlo caer. Y que lo obligaba a beber."
+    }
+   ],
+   "image": "espadas",
+   "from": [
+    0.15,
+    0.45,
+    0.95
+   ],
+   "to": [
+    0.6,
+    0.33,
+    0.62
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And now, the most famous part of the story. You are the monk. The general has locked you in a room with a princess, your own cousin. You will marry her, he says, or she dies. You swore, when you were a boy, that you would never touch a woman.",
+     "es": "Y ahora, la parte más famosa de la historia. Tú eres el monje. El general te ha encerrado en una habitación con una princesa, tu propia prima. O te casas con ella, dice, o ella muere. De niño juraste que nunca tocarías a una mujer."
+    }
+   ],
+   "image": "noble",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.3,
+    0.55
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you do?",
+     "es": "¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Keep my word",
+       "es": "Cumplir mi palabra"
+      },
+      "echo": {
+       "en": "He did not. He broke it, and she lived. And for the rest of his life, people reminded him of it.",
+       "es": "Él no la cumplió. La rompió, y ella vivió. Y durante el resto de su vida se lo recordaron."
+      }
+     },
+     {
+      "text": {
+       "en": "Break it",
+       "es": "Romperla"
+      },
+      "echo": {
+       "en": "So did he, and she lived. And for the rest of his life, people reminded him of it.",
+       "es": "Él también la rompió, y ella vivió. Y durante el resto de su vida se lo recordaron."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "On the way back, they heard the news. The emperor who wanted him was dead. So the general made a kingdom of his own, and kept the monk, like a fine horse. For more than fifteen years. And all that time, he listened, and he learned Chinese.",
+     "es": "En el camino de vuelta se enteraron de la noticia. El emperador que lo quería había muerto. Así que el general se hizo un reino propio y se quedó con el monje, como quien guarda un buen caballo. Durante más de quince años. Y todo ese tiempo escuchó, y aprendió chino."
+    }
+   ],
+   "image": "embajador",
+   "from": [
+    0.74,
+    0.55,
+    0.88
+   ],
+   "to": [
+    0.78,
+    0.45,
+    0.7
+   ],
+   "music": "01_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 401, another emperor sent another army, and this time he arrived. He was fifty-seven. They gave him a house, and hundreds of monks to help him. In about twelve years, he put thirty-five books into Chinese.",
+     "es": "En 401, otro emperador mandó otro ejército, y esta vez sí llegó. Tenía cincuenta y siete años. Le dieron una casa y cientos de monjes para ayudarlo. En unos doce años pasó al chino treinta y cinco libros."
+    }
+   ],
+   "image": "estatua",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.42,
+    0.7
+   ],
+   "chapter": {
+    "en": "The words",
+    "es": "Las palabras"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He was never happy with them. To translate, he said, is like giving somebody rice that you have already chewed.",
+     "es": "Nunca quedó contento. Traducir, decía, es como dar a otro un arroz que ya has masticado."
+    }
+   ],
+   "image": "cueva",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The emperor wanted sons as clever as him, so he sent him ten women, and he was not allowed to say no. The young monks were shocked. A lotus grows in the mud, he told them. Take the flower. Leave the mud.",
+     "es": "El emperador quería hijos tan listos como él, así que le mandó diez mujeres, y no le dejaron decir que no. Los monjes jóvenes estaban escandalizados. El loto crece en el barro, les dijo. Coged la flor. Dejad el barro."
+    }
+   ],
+   "image": "rey",
+   "from": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.4,
+    0.28,
+    0.5
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And when he was dying, he made one last promise. If I have not changed the meaning of the books, he said, let my tongue not burn. They burned his body. And the story says that, in the ashes, there was a tongue.",
+     "es": "Y cuando se moría, hizo una última promesa. Si no he cambiado el sentido de los libros, dijo, que mi lengua no arda. Quemaron su cuerpo. Y cuenta la historia que, entre las cenizas, había una lengua."
+    }
+   ],
+   "image": "estatua",
+   "from": [
+    0.52,
+    0.42,
+    0.7
+   ],
+   "to": [
+    0.51,
+    0.36,
+    0.42
+   ],
+   "cut": "hit",
+   "music": "09_parejo",
+   "after": 2.2
+  },
+  {
+   "say": [
+    {
+     "en": "The other tongue, the language of his mother, was not so lucky. In 648, a Chinese army killed eleven thousand people in Kucha. Later the Uyghurs came, and little by little, everybody spoke like them.",
+     "es": "La otra lengua, la de su madre, no tuvo tanta suerte. En 648, un ejército chino mató a once mil personas en Kucha. Más tarde llegaron los uigures y, poco a poco, todos hablaron como ellos."
+    }
+   ],
+   "image": "pelliot",
+   "from": [
+    0.3,
+    0.47,
+    0.8
+   ],
+   "to": [
+    0.8,
+    0.45,
+    0.8
+   ],
+   "chapter": {
+    "en": "The two tongues",
+    "es": "Las dos lenguas"
+   },
+   "music": "01_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The last ones left us their names, at least. Under a picture in the caves, there is a line. “This Buddha was painted by the hand of Sanketava.”",
+     "es": "Algunos nos dejaron al menos su nombre. Bajo una pintura de las cuevas hay una línea. «Este buda lo pintó la mano de Sanketava»."
+    }
+   ],
+   "image": "pintor",
+   "from": [
+    0.12,
+    0.5,
+    1
+   ],
+   "to": [
+    0.88,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And this is the oldest printed book in the world with a date on it. It is from China, from the year 868. The words are his.",
+     "es": "Y este es el libro impreso con fecha más antiguo del mundo. Es de China, del año 868. Las palabras son de él."
+    }
+   ],
+   "image": "diamante",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.64,
+    0.45,
+    0.8
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody has spoken the language of Kucha for about a thousand years. But this morning, in China, in Japan, in Korea, thousands of people said his sentences aloud, in somebody else’s language.",
+     "es": "Hace unos mil años que nadie habla la lengua de Kucha. Pero esta mañana, en China, en Japón, en Corea, miles de personas han dicho en voz alta sus frases, en la lengua de otros."
+    }
+   ],
+   "image": "kizil",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "It still has not burned.",
+     "es": "Todavía no ha ardido."
+    }
+   ],
+   "image": "poema",
+   "from": [
+    0.45,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "after": 4.2
+  }
+ ]
+}
