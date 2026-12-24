@@ -241,20 +241,15 @@
    "cut": "hit"
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "The Valley of the Kings",
-    "El Valle de los Reyes"
-   ],
-   "subtitle": [
-    "A secret with too many people in it",
-    "Un secreto con demasiada gente dentro"
-   ],
+   "say": [],
+   "title": {
+    "en": "The Valley of the Kings",
+    "es": "El Valle de los Reyes"
+   },
+   "subtitle": {
+    "en": "A secret with too many people in it",
+    "es": "Un secreto con demasiada gente dentro"
+   },
    "image": "valle",
    "from": [
     0.5,
@@ -266,7 +261,7 @@
     0.4,
     0.7
    ],
-   "after": 0.6,
+   "after": 4.6,
    "music": "05_intenso"
   },
   {

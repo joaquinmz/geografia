@@ -1,0 +1,965 @@
+{
+ "id": "a-ethiopian-empire",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Ethiopian Empire": "#15803d",
+  "Ethiopia": "#15803d",
+  "Abyssinia": "#15803d",
+  "Adal Sultanate": "#a16207",
+  "Italy": "#7f1d1d",
+  "Ottoman Empire": "#a16207"
+ },
+ "images": {
+  "e1": {
+   "file": "Yekuno Amlak.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Yekuno Amlak, in an old manuscript",
+    "es": "Yekuno Amlak, en un manuscrito antiguo"
+   }
+  },
+  "e2": {
+   "file": "Cristofano dell’Altissimo, Portrait of Lebnä-Dengel. c. 1552-1568.jpg",
+   "author": "Cristofano dell'Altissimo",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lebna Dengel, painted in Florence",
+    "es": "Lebna Dengel, pintado en Florencia"
+   }
+  },
+  "e3": {
+   "file": "Fasilides Palace 02.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The castle of Fasilides, Gondar",
+    "es": "El castillo de Fasilides, Gondar"
+   }
+  },
+  "e4": {
+   "file": "Menelik - Adoua-2 (cropped).jpg",
+   "author": "Menelik_-_Adoua.jpg: Le Petit Journal - F. Méaulle, scan by Vob08 derivative work: Zheim (talk)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Menelik II at Adwa, in a French newspaper",
+    "es": "Menelik II en Adua, en un periódico francés"
+   }
+  },
+  "e5": {
+   "file": "Haile Selassie (1969).jpg",
+   "author": "Eric Koch for Anefo",
+   "license": "CC BY-SA 3.0 nl",
+   "caption": {
+    "en": "Haile Selassie, 1969",
+    "es": "Haile Selassie, 1969"
+   }
+  },
+  "e6": {
+   "file": "Books in the monastery museum (5494269533).jpg",
+   "author": "Katie Hunt from St Albans, UK",
+   "license": "Public domain",
+   "caption": {
+    "en": "Old books in an Ethiopian monastery",
+    "es": "Libros antiguos en un monasterio etíope"
+   }
+  },
+  "e8": {
+   "file": "Zara Yacob.png",
+   "author": "Autor desconocido",
+   "license": "CC0",
+   "caption": {
+    "en": "King Zara Yaqob, in a 17th century painting",
+    "es": "El rey Zara Yaqob, en una pintura del siglo XVII"
+   }
+  },
+  "t1": {
+   "file": "Tewodros II of Ethiopia in the 1860s.jpg",
+   "author": "Étienne Neurdein",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tewodros II",
+    "es": "Tewodros II"
+   }
+  },
+  "t2": {
+   "file": "Tewodros II Sebastopol.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Dragging Sebastopol, an engraving",
+    "es": "Arrastrando a Sebastopol, un grabado"
+   }
+  },
+  "t6": {
+   "file": "Amuleto di re tewodros II, preso da un soldato inglese nel 1868 e restituito nel 2003.jpg",
+   "author": "Sailko",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "An amulet taken from Tewodros, given back in 2003",
+    "es": "Un amuleto quitado a Tewodros, devuelto en 2003"
+   }
+  },
+  "t7": {
+   "file": "Tewodros II seal.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The seal of Tewodros",
+    "es": "El sello de Tewodros"
+   }
+  },
+  "t9": {
+   "file": "Magdala burning.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Magdala on fire",
+    "es": "Magdala en llamas"
+   }
+  },
+  "ta": {
+   "file": "InteriorOfMagdalaShowingSIllasieInDistance1868BritishExpedition.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Magdala, photographed by the expedition, 1868",
+    "es": "Magdala, fotografiada por la expedición, 1868"
+   }
+  },
+  "al": {
+   "file": "Prince Alamayou in western clothes.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Prince Alemayehu, in England",
+    "es": "El príncipe Alemayehu, en Inglaterra"
+   }
+  },
+  "ac": {
+   "file": "Déjatch Alámayou, King Theodore's Son, by Julia Margaret Cameron.jpg",
+   "author": "Julia Margaret Cameron",
+   "license": "Public domain",
+   "caption": {
+    "en": "Alemayehu in 1868, by Julia Margaret Cameron",
+    "es": "Alemayehu en 1868, por Julia Margaret Cameron"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "London, 1872. A letter has come from the king of Ethiopia. He isn't asking for guns. He isn't asking for money. He wants them to give him back a book.",
+     "es": "Londres, 1872. Ha llegado una carta del rey de Etiopía. No pide armas. No pide dinero. Quiere que le devuelvan un libro."
+    }
+   ],
+   "image": "e6",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.5,
+    0.75
+   ],
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "There is a book which contains the law of the whole of Ethiopia.",
+     "es": "Hay un libro que contiene la ley de toda Etiopía."
+    }
+   ],
+   "image": "e6",
+   "from": [
+    0.38,
+    0.5,
+    0.75
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.55
+   ],
+   "after": 0.5,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And he explains why he needs it so much. Without that book, he says, his people won't obey him.",
+     "es": "Y explica por qué le hace tanta falta. Sin ese libro, dice, su gente no le va a obedecer."
+    }
+   ],
+   "image": "e6",
+   "from": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Ethiopian Empire",
+    "es": "El Imperio etíope"
+   },
+   "subtitle": {
+    "en": "The book",
+    "es": "El libro"
+   },
+   "image": "e8",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    0.8
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "What can a book say, to give that much power? It tells a love story. The Queen of Sheba goes to Jerusalem to meet King Solomon. And she comes home with a son. Menelik.",
+     "es": "¿Qué puede decir un libro para dar tanto poder? Cuenta una historia de amor. La reina de Saba va a Jerusalén a conocer al rey Salomón. Y vuelve a casa con un hijo. Menelik."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     38,
+     22,
+     3.4
+    ],
+    "to": [
+     38,
+     14,
+     4.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "The legend",
+     "es": "La leyenda"
+    },
+    "route": [
+     [
+      [
+       35.23,
+       31.77
+      ],
+      [
+       35.2,
+       28
+      ],
+      [
+       38.5,
+       21
+      ],
+      [
+       40.5,
+       16.5
+      ],
+      [
+       38.72,
+       14.13
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       35.23,
+       31.77
+      ],
+      "label": {
+       "en": "Jerusalem",
+       "es": "Jerusalén"
+      }
+     },
+     {
+      "at": [
+       38.72,
+       14.13
+      ],
+      "label": {
+       "en": "Aksum",
+       "es": "Aksum"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The son of Solomon",
+    "es": "El hijo de Salomón"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1270, this man takes the throne, Yekuno Amlak. And he says that he comes from that boy. Historians don't believe it. It makes no difference. For seven hundred years, to be king here you had to belong to that family.",
+     "es": "En 1270 se queda con el trono este hombre, Yekuno Amlak. Y dice que viene de aquel niño. Los historiadores no se lo creen. Da igual. Durante setecientos años, para ser rey aquí había que ser de esa familia."
+    }
+   ],
+   "image": "e1",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.84,
+    0.5,
+    0.95
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It is a kingdom up in the mountains, and it's Christian. Almost all its neighbours are Muslims. And around 1530, one of them, the imam Ahmed, comes up with cannons, and burns the churches.",
+     "es": "Es un reino en lo alto de las montañas, y es cristiano. Casi todos sus vecinos son musulmanes. Y hacia 1530 uno de ellos, el imán Ahmed, sube con cañones, y quema las iglesias."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     40,
+     11,
+     4.6
+    ],
+    "to": [
+     39,
+     11.3,
+     5.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1530",
+     "es": "Hacia 1530"
+    },
+    "route": [
+     [
+      [
+       42.1,
+       9.3
+      ],
+      [
+       40.5,
+       9.6
+      ],
+      [
+       39.5,
+       10.5
+      ],
+      [
+       38.6,
+       12
+      ],
+      [
+       37.47,
+       12.6
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       42.1,
+       9.3
+      ],
+      "label": {
+       "en": "Harar",
+       "es": "Harar"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The king is Lebna Dengel. A painter in Florence did his portrait without ever having seen him. He asked the Portuguese for help. When they came, he was already dead. But they beat the imam, in 1543. And the kingdom went on.",
+     "es": "El rey es Lebna Dengel. Un pintor de Florencia le hizo el retrato sin haberlo visto nunca. Les pidió ayuda a los portugueses. Cuando llegaron, ya había muerto. Pero vencieron al imán, en 1543. Y el reino siguió."
+    }
+   ],
+   "image": "e2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.42,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A hundred years later its kings lived here, in Gondar. Later still they were shut up inside, giving orders to nobody. Each province had its own lord.",
+     "es": "Cien años después, sus reyes vivían aquí, en Gondar. Y más tarde estaban encerrados dentro, sin mandar en nadie. Cada provincia tenía su señor."
+    }
+   ],
+   "image": "e3",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.9
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Until 1855. Tewodros was a nobleman's son who had grown up with nothing. He beat the lords, one after another, and he was crowned. He wanted roads, judges with a salary, an army like the ones in Europe. And he wanted cannons.",
+     "es": "Hasta 1855. Tewodros era hijo de un noble y había crecido sin nada. Venció a los señores, uno detrás de otro, y se coronó. Quería carreteras, jueces con sueldo, un ejército como los de Europa. Y quería cañones."
+    }
+   ],
+   "image": "t1",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The first letter",
+    "es": "La primera carta"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "So he writes a letter too. To Queen Victoria. He asks her for people who can teach his people to make them. In London, somebody puts the letter away in a file. And nobody answers.",
+     "es": "Así que él también escribe una carta. A la reina Victoria. Le pide gente que enseñe a la suya a fabricarlos. En Londres, alguien guarda la carta en una carpeta. Y nadie contesta."
+    }
+   ],
+   "image": "t7",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.75
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are Tewodros. You have been waiting for two years. The British consul is still in your country. What do you do?",
+     "es": "Eres Tewodros. Llevas dos años esperando. El cónsul británico sigue en tu país. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "I write another letter",
+       "es": "Escribo otra carta"
+      },
+      "echo": {
+       "en": "Another king will do it, years later. And it will work better for him.",
+       "es": "Eso hará otro rey, años después. Y le irá mejor."
+      }
+     },
+     {
+      "text": {
+       "en": "I lock up the consul",
+       "es": "Encierro al cónsul"
+      },
+      "echo": {
+       "en": "That is what he did. Now they were going to answer.",
+       "es": "Eso hizo. Ahora sí le iban a contestar."
+      }
+     },
+     {
+      "text": {
+       "en": "I forget about Europe",
+       "es": "Me olvido de Europa"
+      },
+      "echo": {
+       "en": "Perhaps he would have died in his bed.",
+       "es": "Quizá se habría muerto en su cama."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He locked up the consul, and all the Europeans he could find. And he made some of them build this. Almost seven tonnes. He called it Sebastopol. It took up to eight hundred men six months to drag it over the mountains, to his fortress in Magdala.",
+     "es": "Encerró al cónsul, y a todos los europeos que encontró. Y a algunos les hizo fabricar esto. Casi siete toneladas. Lo llamó Sebastopol. Hasta ochocientos hombres tardaron seis meses en arrastrarlo por las montañas, a su fortaleza de Magdala."
+    }
+   ],
+   "image": "t2",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.85
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And now they did answer him. Thirteen thousand soldiers, two hundred and eighty ships, forty-four elephants. More than six hundred kilometres of mountains, to get a few prisoners out.",
+     "es": "Y ahora sí le contestaron. Trece mil soldados, doscientos ochenta barcos, cuarenta y cuatro elefantes. Más de seiscientos kilómetros de montañas, para sacar a unos cuantos presos."
+    }
+   ],
+   "map": {
+    "year": 1860,
+    "from": [
+     41,
+     14,
+     5
+    ],
+    "to": [
+     39.5,
+     13,
+     6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1868",
+     "es": "1868"
+    },
+    "route": [
+     [
+      [
+       43.5,
+       12.6
+      ],
+      [
+       42,
+       14.5
+      ],
+      [
+       39.75,
+       15.2
+      ],
+      [
+       39.4,
+       14.2
+      ],
+      [
+       39.5,
+       13.4
+      ],
+      [
+       39.4,
+       12.4
+      ],
+      [
+       39.28,
+       11.2
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       39.75,
+       15.2
+      ],
+      "label": {
+       "en": "The ships",
+       "es": "Los barcos"
+      }
+     },
+     {
+      "at": [
+       39.28,
+       11.2
+      ],
+      "label": {
+       "en": "Magdala",
+       "es": "Magdala"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The answer",
+    "es": "La respuesta"
+   },
+   "music": "06_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "April 1868. Tewodros has let the prisoners go. But the soldiers come up anyway. When they get inside, he shoots himself. The pistol was a present, from Queen Victoria.",
+     "es": "Abril de 1868. Tewodros ha soltado a los presos. Pero los soldados suben igual. Cuando entran, se pega un tiro. La pistola era un regalo, de la reina Victoria."
+    }
+   ],
+   "image": "ta",
+   "from": [
+    0.3,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.65,
+    0.6,
+    0.75
+   ],
+   "after": 1.2,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They burned the fortress. And first they took everything that was in it. They needed fifteen elephants and almost two hundred mules to carry it down.",
+     "es": "Quemaron la fortaleza. Y antes se llevaron todo lo que había. Hicieron falta quince elefantes y casi doscientas mulas para bajarlo."
+    }
+   ],
+   "image": "t9",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.4,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Crowns. Crosses. Hundreds of books. A lock of the dead king's hair. And a child.",
+     "es": "Coronas. Cruces. Cientos de libros. Un mechón del pelo del rey muerto. Y un niño."
+    }
+   ],
+   "image": "t6",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.55
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "This is Alemayehu, the son. He was seven. They took him to England, and Queen Victoria met him. She wrote in her diary that he was very unhappy, because everybody stared at him.",
+     "es": "Este es Alemayehu, el hijo. Tenía siete años. Lo llevaron a Inglaterra, y la reina Victoria lo conoció. Ella escribió en su diario que era muy desgraciado, porque todo el mundo se le quedaba mirando."
+    }
+   ],
+   "image": "ac",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The boy",
+    "es": "El niño"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He never went back. He died in Leeds, when he was eighteen. They buried him in the queen's castle, in Windsor. And they put up a plaque.",
+     "es": "No volvió nunca. Murió en Leeds, con dieciocho años. Lo enterraron en el castillo de la reina, en Windsor. Y le pusieron una placa."
+    }
+   ],
+   "image": "al",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "I was a stranger, and ye took me in.",
+     "es": "Fui forastero, y me acogisteis."
+    }
+   ],
+   "image": "al",
+   "from": [
+    0.5,
+    0.32,
+    0.65
+   ],
+   "to": [
+    0.5,
+    0.22,
+    0.42
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And the book? The new king was called Yohannes, and he wrote his letter. This time somebody opened it. In December 1872 the museum sent him his book back. One, out of hundreds.",
+     "es": "¿Y el libro? El rey nuevo se llamaba Yohannes, y escribió su carta. Esta vez alguien la abrió. En diciembre de 1872 el museo le devolvió su libro. Uno, de cientos."
+    }
+   ],
+   "image": "e6",
+   "from": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The second letter",
+    "es": "La segunda carta"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The next king also got a paper to sign, from Italy. In his language it said that he could use Italy to talk to other countries. In Italian, it said that he had to. One verb. And Italy told all of Europe that Ethiopia was hers.",
+     "es": "Al rey siguiente también le trajeron un papel para firmar, de Italia. En su idioma decía que podía usar a Italia para hablar con otros países. En italiano, decía que tenía que hacerlo. Un verbo. E Italia le contó a toda Europa que Etiopía era suya."
+    }
+   ],
+   "map": {
+    "year": 1880,
+    "from": [
+     30,
+     28,
+     3
+    ],
+    "to": [
+     36,
+     13,
+     4.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1889",
+     "es": "1889"
+    },
+    "marks": [
+     {
+      "at": [
+       12.5,
+       41.9
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     },
+     {
+      "at": [
+       38.75,
+       9.02
+      ],
+      "label": {
+       "en": "Ethiopia",
+       "es": "Etiopía"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "That king was called Menelik, like the boy in the book. In 1896, in Adwa, he destroyed the Italian army. Almost the whole of Africa ended up under a European flag. Ethiopia didn't.",
+     "es": "Aquel rey se llamaba Menelik, como el niño del libro. En 1896, en Adua, destrozó al ejército italiano. Casi toda África acabó bajo una bandera europea. Etiopía no."
+    }
+   ],
+   "image": "e4",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And this is the last of the family. Haile Selassie. In 1955 the law still said that he came from Solomon and the Queen of Sheba.",
+     "es": "Y este es el último de la familia. Haile Selassie. En 1955 la ley todavía decía que venía de Salomón y de la reina de Saba."
+    }
+   ],
+   "image": "e5",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The last one",
+    "es": "El último"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In September 1974 some soldiers came for him. They took the king of kings out of his palace in a Volkswagen. And nobody asked what the book said.",
+     "es": "En septiembre de 1974 unos soldados fueron a por él. Al rey de reyes lo sacaron de su palacio en un Volkswagen. Y nadie preguntó qué decía el libro."
+    }
+   ],
+   "image": "e5",
+   "from": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.4
+   ],
+   "after": 1.2,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 2019, a museum in London gave back the lock of the king's hair. In 2023, another came home, the boy's. The boy himself is still in Windsor. Ethiopia has asked for him. They have said no.",
+     "es": "En 2019, un museo de Londres devolvió el mechón del rey. En 2023 volvió a casa otro, el del niño. El niño sigue en Windsor. Etiopía lo ha pedido. Le han dicho que no."
+    }
+   ],
+   "image": "t6",
+   "from": [
+    0.5,
+    0.5,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The third letter",
+    "es": "La tercera carta"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Most of the books are still in London too. They look after them well. Each one has its number.",
+     "es": "La mayoría de los libros también sigue en Londres. Los cuidan bien. Cada uno tiene su número."
+    }
+   ],
+   "image": "e6",
+   "from": [
+    0.3,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But a king once wrote that without one of them nobody would obey him. And somebody read the letter, went down to the storeroom, and gave it back to him. So it can be done.",
+     "es": "Pero un rey escribió una vez que sin uno de ellos nadie le iba a obedecer. Y alguien leyó la carta, bajó al almacén, y se lo devolvió. Así que se puede."
+    }
+   ],
+   "image": "e6",
+   "from": [
+    0.4,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}
