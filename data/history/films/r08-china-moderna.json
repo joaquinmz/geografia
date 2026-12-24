@@ -1,0 +1,1156 @@
+{
+ "id": "r08-china-moderna",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Republic of China": "#1d4ed8",
+  "People's Republic of China": "#b91c1c",
+  "Qing Dynasty": "#b45309"
+ },
+ "images": {
+  "xuan": {
+   "file": "Xuantong.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Puyi, the last emperor of China",
+    "es": "Puyi, el último emperador de China"
+   }
+  },
+  "cixi": {
+   "file": "The Qing Dynasty Cixi Imperial Dowager Empress of China On Throne 5.PNG",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Empress Dowager Cixi",
+    "es": "La emperatriz viuda Cixí"
+   }
+  },
+  "fc": {
+   "file": "2017-05-07 The Forbidden City.jpg",
+   "author": "Windmemories",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Forbidden City, Beijing",
+    "es": "La Ciudad Prohibida, Pekín"
+   }
+  },
+  "corner": {
+   "file": "Corner Tower of the Forbidden City, Beijing.jpg",
+   "author": "ZhengZhou",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A corner tower of the Forbidden City",
+    "es": "Una torre de la Ciudad Prohibida"
+   }
+  },
+  "johns": {
+   "file": "Puyi and Reginald Johnston in the Forbidden city.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Puyi and his tutor, Reginald Johnston",
+    "es": "Puyi y su tutor, Reginald Johnston"
+   }
+  },
+  "fcw": {
+   "file": "Puyi, Runqi, and Wanrong in the Forbidden City.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Puyi and his wife in the Forbidden City, 1920s",
+    "es": "Puyi y su esposa en la Ciudad Prohibida, años 20"
+   }
+  },
+  "john": {
+   "file": "Johnston, Puyi and Wanrong in the Zhang Garden.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Johnston, Wanrong and Puyi in Tianjin, 1920s",
+    "es": "Johnston, Wanrong y Puyi en Tianjin, años 20"
+   }
+  },
+  "young": {
+   "file": "Wanrong and Puyi 1920s-1930s.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Wanrong and Puyi",
+    "es": "Wanrong y Puyi"
+   }
+  },
+  "man": {
+   "file": "Puyi-Manchukuo.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Puyi as emperor of Manchukuo",
+    "es": "Puyi, emperador de Manchukuo"
+   }
+  },
+  "last": {
+   "file": "Pu Yi, Qing dynasty, China, Last emperor.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Puyi as emperor of Manchukuo",
+    "es": "Puyi, emperador de Manchukuo"
+   }
+  },
+  "palace": {
+   "file": "Bedroom of Emperor Puyi at Jixi Building, Manchurian Regime Palace (20230722133313).jpg",
+   "author": "N509FZ",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Puyi's bedroom in Manchukuo",
+    "es": "El dormitorio de Puyi en Manchukuo"
+   }
+  },
+  "hiro": {
+   "file": "Emperor Hirohito Handshakes Emperor Puyi of Manchukuo 26 June 1940.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hirohito and Puyi, Tokyo, 1940",
+    "es": "Hirohito y Puyi, Tokio, 1940"
+   }
+  },
+  "mao": {
+   "file": "Mao Proclaiming New China.JPG",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mao proclaims the People's Republic, 1 October 1949",
+    "es": "Mao proclama la República Popular, 1 de octubre de 1949"
+   }
+  },
+  "fush": {
+   "file": "Puyi in Fushun.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Puyi in Fushun prison, 1956",
+    "es": "Puyi en la prisión de Fushun, 1956"
+   }
+  },
+  "son": {
+   "file": "Songbinbin2.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Red Guard gives Mao an armband, 1966",
+    "es": "Una guardia roja le pone un brazalete a Mao, 1966"
+   }
+  },
+  "tam": {
+   "file": "Události na náměstí Tian an men, Čína 1989, foto Jiří Tondl.jpg",
+   "author": "Jiří Tondl",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Tiananmen Square, 1989",
+    "es": "La plaza de Tiananmén, 1989"
+   }
+  },
+  "sz": {
+   "file": "20201112 The skyline at Shenzhen Bay.jpg",
+   "author": "Windmemories",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Shenzhen, 2020",
+    "es": "Shenzhen, 2020"
+   }
+  },
+  "szf": {
+   "file": "Electronic Factory in Shenzhen.jpg",
+   "author": "Lint1729",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "An electronics factory in Shenzhen",
+    "es": "Una fábrica de electrónica en Shenzhen"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Beijing, the winter of 1959. A thin man in glasses walks round the Forbidden City, with all the other visitors.",
+     "es": "Pekín, invierno de 1959. Un hombre delgado, con gafas, recorre la Ciudad Prohibida con los demás visitantes."
+    }
+   ],
+   "image": "fc",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He keeps stopping, and telling people about the things on show. This one, he says, I used when I was young.",
+     "es": "Se para una y otra vez, y le habla a la gente de los objetos expuestos. Este, dice, lo usaba yo de joven."
+    }
+   ],
+   "image": "fush",
+   "from": [
+    0.5,
+    0.3,
+    0.75
+   ],
+   "to": [
+    0.5,
+    0.24,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It is true. This was his house. And so, they told him, was all of China.",
+     "es": "Es verdad. Esta era su casa. Y también, le decían, toda China."
+    }
+   ],
+   "image": "corner",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.52,
+    0.4,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Modern China",
+    "es": "China moderna"
+   },
+   "subtitle": {
+    "en": "The owner",
+    "es": "El dueño"
+   },
+   "after": 2.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Fifty-one years earlier. The empire is sick. It has lost wars to Britain, to France and to Japan. One rebellion alone killed more than twenty million people.",
+     "es": "Cincuenta y un años antes. El imperio está enfermo. Ha perdido guerras contra Gran Bretaña, Francia y Japón. Una sola rebelión mató a más de veinte millones de personas."
+    }
+   ],
+   "map": {
+    "year": 1900,
+    "from": [
+     108,
+     34,
+     2.6
+    ],
+    "to": [
+     112,
+     36,
+     3.3
+    ],
+    "date": {
+     "en": "1908",
+     "es": "1908"
+    },
+    "marks": [
+     {
+      "at": [
+       116.397,
+       39.917
+      ],
+      "label": {
+       "en": "Beijing",
+       "es": "Pekín"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The son of heaven",
+    "es": "El hijo del cielo"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The Empress Dowager Cixi has ruled it for nearly half a century, and she is dying. She sends for a boy of two.",
+     "es": "La emperatriz viuda Cixí lleva casi medio siglo mandando, y se está muriendo. Manda traer a un niño de dos años."
+    }
+   ],
+   "image": "cixi",
+   "from": [
+    0.42,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.4,
+    0.2,
+    0.36
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In December 1908 they put him on the throne, in front of the whole court. He cries for his nurse. His father whispers, “Don't cry. It'll be over soon.”",
+     "es": "En diciembre de 1908 lo sientan en el trono, delante de toda la corte. Llora por su nodriza. Su padre le susurra: «No llores. Enseguida se acaba»."
+    }
+   ],
+   "image": "fc",
+   "from": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.52,
+    0.5,
+    0.45
+   ],
+   "after": 0.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He was right. Three years later there is a revolution. Sun Yat-sen, a doctor, proclaims a republic. After two thousand years, China has no emperor.",
+     "es": "Tenía razón. Tres años después hay una revolución. Sun Yat-sen, un médico, proclama la república. Después de dos mil años, China no tiene emperador."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     112,
+     34,
+     3
+    ],
+    "to": [
+     116,
+     35,
+     3.8
+    ],
+    "date": {
+     "en": "February 1912",
+     "es": "Febrero de 1912"
+    },
+    "marks": [
+     {
+      "at": [
+       116.397,
+       39.917
+      ],
+      "label": {
+       "en": "Beijing",
+       "es": "Pekín"
+      }
+     },
+     {
+      "at": [
+       118.78,
+       32.06
+      ],
+      "label": {
+       "en": "Nanjing",
+       "es": "Nankín"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But nobody tells the emperor.",
+     "es": "Pero al emperador no se lo dice nadie."
+    }
+   ],
+   "image": "xuan",
+   "from": [
+    0.5,
+    0.25,
+    0.42
+   ],
+   "to": [
+    0.5,
+    0.2,
+    0.28
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They let him keep the palace, and the servants. So he goes on being served. If he is angry, he has them flogged. He is a child who has never been told no.",
+     "es": "Le dejan quedarse con el palacio y los criados. Así que le siguen sirviendo. Si se enfada, los manda azotar. Es un niño al que nunca le han dicho que no."
+    }
+   ],
+   "image": "xuan",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Behind the wall",
+    "es": "Detrás del muro"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A Scottish tutor arrives, and with him the outside world. Glasses. A bicycle. A telephone.",
+     "es": "Llega un tutor escocés, y con él el mundo de fuera. Unas gafas. Una bicicleta. Un teléfono."
+    }
+   ],
+   "image": "johns",
+   "from": [
+    0.65,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.65,
+    0.42,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He rings numbers in Beijing at random, just to hear how other people talk.",
+     "es": "Marca números de Pekín al azar, solo para oír cómo habla la gente."
+    }
+   ],
+   "image": "johns",
+   "from": [
+    0.595,
+    0.4,
+    0.4
+   ],
+   "to": [
+    0.595,
+    0.36,
+    0.26
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In November 1924 a warlord's soldiers come in. He has three hours to leave. He is eighteen, and he has never lived anywhere else.",
+     "es": "En noviembre de 1924 entran los soldados de un señor de la guerra. Tiene tres horas para irse. Tiene dieciocho años y nunca ha vivido en otro sitio."
+    }
+   ],
+   "image": "fcw",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.55
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "He runs to the Japanese. They let him live in Tianjin, under their protection, and they wait.",
+     "es": "Corre a refugiarse con los japoneses. Le dejan vivir en Tianjin, bajo su protección, y esperan."
+    }
+   ],
+   "image": "john",
+   "from": [
+    0.64,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.42,
+    0.62
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1931 Japan takes Manchuria, the land his family came from. It needs somebody to sit on the throne.",
+     "es": "En 1931 Japón se queda con Manchuria, la tierra de la que vino su familia. Necesita a alguien que se siente en el trono."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     116,
+     38,
+     3.8
+    ],
+    "to": [
+     121,
+     41,
+     4.4
+    ],
+    "date": {
+     "en": "1931",
+     "es": "1931"
+    },
+    "route": [
+     [
+      117.2,
+      39.13
+     ],
+     [
+      119.5,
+      38.4
+     ],
+     [
+      121.24,
+      38.81
+     ],
+     [
+      125.32,
+      43.88
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       117.2,
+       39.13
+      ],
+      "label": {
+       "en": "Tianjin",
+       "es": "Tianjin"
+      }
+     },
+     {
+      "at": [
+       125.32,
+       43.88
+      ],
+      "label": {
+       "en": "Changchun",
+       "es": "Changchun"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "They offer to make you emperor again. What do you say?",
+     "es": "Te ofrecen volver a ser emperador. ¿Qué dices?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes. It is mine",
+       "es": "Sí. Es mío"
+      },
+      "echo": {
+       "en": "So did he. He left his house hidden in the boot of a car.",
+       "es": "Eso dijo él. Salió de su casa escondido en el maletero de un coche."
+      }
+     },
+     {
+      "text": {
+       "en": "No. It is a trap",
+       "es": "No. Es una trampa"
+      },
+      "echo": {
+       "en": "It was. He went, hidden in the boot of a car.",
+       "es": "Lo era. Él fue, escondido en el maletero de un coche."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They give him a uniform, medals, and a country called Manchukuo.",
+     "es": "Le dan un uniforme, medallas y un país llamado Manchukuo."
+    }
+   ],
+   "image": "man",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.62
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The puppet",
+    "es": "La marioneta"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He can't leave the palace without permission. They bring him papers, and he signs them. All of them.",
+     "es": "No puede salir del palacio sin permiso. Le traen papeles, y los firma. Todos."
+    }
+   ],
+   "image": "palace",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Outside, in his name, peasants are thrown off their land. A unit of Japanese doctors experiments on living prisoners.",
+     "es": "Fuera, en su nombre, echan a los campesinos de sus tierras. Una unidad de médicos japoneses experimenta con prisioneros vivos."
+    }
+   ],
+   "image": "hiro",
+   "from": [
+    0.4,
+    0.45,
+    1
+   ],
+   "to": [
+    0.44,
+    0.32,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1945 Japan loses the war, and the Soviets catch him at an airfield. At the trial in Tokyo he says he was a prisoner. Years later he admits it: he lied to save himself.",
+     "es": "En 1945 Japón pierde la guerra, y los soviéticos lo atrapan en un aeródromo. En el juicio de Tokio dice que era un prisionero. Años después lo admite: mintió para salvarse."
+    }
+   ],
+   "image": "last",
+   "from": [
+    0.52,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.53,
+    0.22,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Meanwhile China fights itself. And on the first of October, 1949, Mao Zedong stands at the gate of the Forbidden City, and proclaims a new country.",
+     "es": "Mientras tanto, China lucha contra sí misma. Y el 1 de octubre de 1949, Mao Zedong, en la puerta de la Ciudad Prohibida, proclama un país nuevo."
+    }
+   ],
+   "image": "mao",
+   "from": [
+    0.55,
+    0.55,
+    1
+   ],
+   "to": [
+    0.67,
+    0.42,
+    0.6
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "06_intenso",
+   "chapter": {
+    "en": "Number one prisoner",
+    "es": "El preso más famoso"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "A year later, Stalin sends him the last emperor, by train.",
+     "es": "Un año después, Stalin le manda al último emperador, en tren."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     128,
+     46,
+     3.6
+    ],
+    "to": [
+     126,
+     44,
+     4.6
+    ],
+    "date": {
+     "en": "1950",
+     "es": "1950"
+    },
+    "route": [
+     [
+      135.07,
+      48.48
+     ],
+     [
+      131,
+      45.6
+     ],
+     [
+      123.95,
+      41.88
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       135.07,
+       48.48
+      ],
+      "label": {
+       "en": "Khabarovsk",
+       "es": "Jabárovsk"
+      }
+     },
+     {
+      "at": [
+       123.95,
+       41.88
+      ],
+      "label": {
+       "en": "Fushun",
+       "es": "Fushun"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "In Russia they had shot the last tsar. What would you do with him?",
+     "es": "En Rusia habían fusilado al último zar. ¿Qué harías tú con él?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Shoot him too",
+       "es": "Fusilarlo también"
+      },
+      "echo": {
+       "en": "He was afraid of exactly that. Mao had another idea.",
+       "es": "Eso mismo temía él. Mao tenía otra idea."
+      }
+     },
+     {
+      "text": {
+       "en": "Turn him into a citizen",
+       "es": "Convertirlo en ciudadano"
+      },
+      "echo": {
+       "en": "That was the idea. Prison first, and then a job.",
+       "es": "Esa era la idea. Primero la cárcel, y luego un trabajo."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "In prison he is forty-four years old, and he can't tie his own shoes. He has never brushed his own teeth.",
+     "es": "En la cárcel tiene cuarenta y cuatro años, y no sabe atarse los zapatos. Nunca se ha lavado él los dientes."
+    }
+   ],
+   "image": "fush",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They take him to the villages. He meets a woman whose family lost their home so that settlers from Japan could have it. He asks her to forgive him.",
+     "es": "Lo llevan a los pueblos. Conoce a una mujer cuya familia perdió su casa para dársela a colonos japoneses. Le pide perdón."
+    }
+   ],
+   "image": "fush",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.52,
+    0.24,
+    0.36
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“It's all over now,” she says. “Let's not talk about it.” And the emperor cries.",
+     "es": "«Ya pasó todo», le dice ella. «No hablemos de eso». Y el emperador llora."
+    }
+   ],
+   "image": "fush",
+   "from": [
+    0.52,
+    0.22,
+    0.3
+   ],
+   "to": [
+    0.53,
+    0.2,
+    0.24
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In December 1959 they let him go. But he walks out into a hungry country. Mao wanted to catch up with the West in one great leap. The grain ran out, and tens of millions died.",
+     "es": "En diciembre de 1959 lo sueltan. Pero sale a un país hambriento. Mao quería alcanzar a Occidente de un gran salto. Se acabó el grano, y murieron decenas de millones de personas."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     108,
+     34,
+     2.8
+    ],
+    "to": [
+     112,
+     33,
+     3.4
+    ],
+    "date": {
+     "en": "1959",
+     "es": "1959"
+    },
+    "marks": [
+     {
+      "at": [
+       116.397,
+       39.917
+      ],
+      "label": {
+       "en": "Beijing",
+       "es": "Pekín"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "09_parejo",
+   "chapter": {
+    "en": "The gardener",
+    "es": "El jardinero"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They give him a broom. On his first day sweeping the streets he gets lost, and has to ask the way. “I'm Puyi,” he says. “The last emperor of the Qing dynasty.”",
+     "es": "Le dan una escoba. El primer día que barre las calles se pierde, y tiene que preguntar. «Soy Puyi», dice. «El último emperador de la dinastía Qing»."
+    }
+   ],
+   "image": "corner",
+   "from": [
+    0.55,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.52,
+    0.42,
+    0.5
+   ],
+   "after": 0.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Then he becomes a gardener. He is clumsy at it, and he is happy. He marries a nurse.",
+     "es": "Después se hace jardinero. Es torpe, y es feliz. Se casa con una enfermera."
+    }
+   ],
+   "image": "corner",
+   "from": [
+    0.3,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.6,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And he writes: “I, along with my six hundred and fifty million compatriots, was now the owner of our land.”",
+     "es": "Y escribe: «Yo, junto con mis seiscientos cincuenta millones de compatriotas, era ahora el dueño de nuestra tierra»."
+    }
+   ],
+   "image": "fc",
+   "from": [
+    0.4,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.65
+   ],
+   "after": 1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 1966 Mao calls on the students to destroy everything old. And he is the oldest thing in China. The Red Guards come looking for him. The police protect him.",
+     "es": "En 1966 Mao llama a los estudiantes a destruir todo lo viejo. Y no hay nada más viejo en China que él. Los guardias rojos lo buscan. La policía lo protege."
+    }
+   ],
+   "image": "son",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.42,
+    0.35,
+    0.7
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "He dies the next year, in Beijing, at sixty-one.",
+     "es": "Muere al año siguiente, en Pekín, a los sesenta y un años."
+    }
+   ],
+   "image": "xuan",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Mao dies in 1976. And Deng Xiaoping, a man who had lost everything in those years, opens the door. Farmers may sell what they grow. Foreigners may build factories.",
+     "es": "Mao muere en 1976. Y Deng Xiaoping, un hombre que lo había perdido todo en esos años, abre la puerta. Los campesinos pueden vender lo que cultivan. Los extranjeros pueden abrir fábricas."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     112,
+     30,
+     3.4
+    ],
+    "to": [
+     113.6,
+     23.4,
+     5.4
+    ],
+    "date": {
+     "en": "1979",
+     "es": "1979"
+    },
+    "marks": [
+     {
+      "at": [
+       114.06,
+       22.54
+      ],
+      "label": {
+       "en": "Shenzhen",
+       "es": "Shenzhen"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The door",
+    "es": "La puerta"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Shenzhen was mostly villages. Today more than eighteen million people live there.",
+     "es": "En Shenzhen había casi solo aldeas. Hoy viven allí más de dieciocho millones de personas."
+    }
+   ],
+   "image": "sz",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.42,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In forty years, eight hundred million people stopped being extremely poor. No country had ever done that on such a scale.",
+     "es": "En cuarenta años, ochocientos millones de personas salieron de la pobreza extrema. Ningún país lo había hecho nunca a esa escala."
+    }
+   ],
+   "image": "szf",
+   "from": [
+    0.35,
+    0.6,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But that door only opened so far. In 1989, people filled this square, asking for a say in their own country. The army came with tanks.",
+     "es": "Pero esa puerta solo se abrió hasta cierto punto. En 1989, la gente llenó esta plaza y pidió voz en su propio país. El ejército llegó con tanques."
+    }
+   ],
+   "image": "tam",
+   "from": [
+    0.6,
+    0.6,
+    1
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 1995 the emperor's ashes were moved to a private cemetery, next to the tombs of his family. It sells graves to the rich. An emperor is good for business.",
+     "es": "En 1995 llevaron las cenizas del emperador a un cementerio privado, junto a las tumbas de su familia. Vende sepulturas a los ricos. Un emperador es bueno para el negocio."
+    }
+   ],
+   "image": "young",
+   "from": [
+    0.68,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.7,
+    0.45,
+    0.35
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "One man was told that China was his. Then he was told that it was everybody's. The question is still the same. Who is the owner?",
+     "es": "A un hombre le dijeron que China era suya. Después le dijeron que era de todos. La pregunta sigue siendo la misma. ¿Quién es el dueño?"
+    }
+   ],
+   "image": "fc",
+   "from": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.5
+  }
+ ]
+}
