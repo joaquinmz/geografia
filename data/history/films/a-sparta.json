@@ -1,0 +1,967 @@
+{
+ "id": "a-sparta",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Peloponnesian League": "#b91c1c",
+  "Sparta": "#b91c1c"
+ },
+ "images": {
+  "wall": {
+   "file": "The last remaining section of wall thats surrounded ancient Sparta.jpg",
+   "author": "StanTravels",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "What is left of the wall of Sparta",
+    "es": "Lo que queda de la muralla de Esparta"
+   }
+  },
+  "thea": {
+   "file": "Ancient sparta theater.jpg",
+   "author": "Original uploader was Nickthegreek82 (Κούμαρης Νικόλαος) at el.wikipedia",
+   "license": "Attribution",
+   "caption": {
+    "en": "The ruins of Sparta",
+    "es": "Las ruinas de Esparta"
+   }
+  },
+  "euro": {
+   "file": "Eurotas.JPG",
+   "author": "Aeleftherios",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The river Eurotas, near Sparta",
+    "es": "El río Eurotas, cerca de Esparta"
+   }
+  },
+  "ours": {
+   "file": "Jean-Pierre Saint-Ours - Gericht über die Neugeborenen Spartas - 2358 - Bavarian State Painting Collections.jpg",
+   "author": "Jean-Pierre Saint-Ours",
+   "license": "Public domain",
+   "caption": {
+    "en": "The elders judge a new baby, by Jean-Pierre Saint-Ours, 18th century",
+    "es": "Los ancianos juzgan a un recién nacido, de Jean-Pierre Saint-Ours, siglo XVIII"
+   }
+  },
+  "hopl": {
+   "file": "Helmed Hoplite Sparta.JPG",
+   "author": "de:Benutzer:Ticinese",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A soldier, 5th century BC. Sparta",
+    "es": "Un soldado, siglo V a. C. Esparta"
+   }
+  },
+  "leon": {
+   "file": "Leónidas en las Termópilas, por Jacques-Louis David.jpg",
+   "author": "Jacques-Louis David",
+   "license": "Public domain",
+   "caption": {
+    "en": "Leonidas at Thermopylae, by Jacques-Louis David, 1814",
+    "es": "Leónidas en las Termópilas, de Jacques-Louis David, 1814"
+   }
+  },
+  "orth": {
+   "file": "The remains of the Temple of Artemis Orthia in Sparta on 15 May 2019.jpg",
+   "author": "George E. Koronaios",
+   "license": "CC0",
+   "caption": {
+    "en": "The temple of Artemis Orthia, Sparta",
+    "es": "El templo de Artemisa Ortia, Esparta"
+   }
+  },
+  "ridr": {
+   "file": "Rider BM B1.jpg",
+   "author": "Rider Painter",
+   "license": "Public domain",
+   "caption": {
+    "en": "A rider, on a cup made in Sparta",
+    "es": "Un jinete, en una copa hecha en Esparta"
+   }
+  },
+  "ilot": {
+   "file": "Fernand Sabatté - Un Spartiate montre à ses fils un ilote ivre (1900).jpg",
+   "author": "Fernand Sabatté",
+   "license": "Public domain",
+   "caption": {
+    "en": "A helot who has been made drunk, by Fernand Sabatté, 1900",
+    "es": "Un ilota al que han emborrachado, de Fernand Sabatté, 1900"
+   }
+  },
+  "muss": {
+   "file": "(Montauban) L'éducation à Sparte - Luigi Mussini.jpg",
+   "author": "Archaeodontosaurus",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "«Education in Sparta», by Luigi Mussini",
+    "es": "«La educación en Esparta», de Luigi Mussini"
+   }
+  },
+  "march": {
+   "file": "March of the Spartan army across the mountains.jpg",
+   "author": "Ward",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Spartan army on the march, 1881",
+    "es": "El ejército espartano en marcha, 1881"
+   }
+  },
+  "pelo": {
+   "file": "Pelopidas leading the Thebans at the battle of Leuctra.jpg",
+   "author": "Edmund Ollier",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Thebans at Leuctra, 1882",
+    "es": "Los tebanos en Leuctra, 1882"
+   }
+  },
+  "leuc": {
+   "file": "The victory monument of the Thebans at Leuctra (tropaion).jpg",
+   "author": "George E. Koronaios",
+   "license": "CC0",
+   "caption": {
+    "en": "The monument on the field of Leuctra",
+    "es": "El monumento en el campo de Leuctra"
+   }
+  },
+  "shld": {
+   "file": "3195 - Athens - Stoà of Attalus Museum - Spartan shield (425 BC) - Photo by Giovanni Dall'Orto, Nov 9 2009.jpg",
+   "author": "Giovanni Dall'Orto",
+   "license": "Attribution",
+   "caption": {
+    "en": "A Spartan shield, taken in 425 BC. Athens",
+    "es": "Un escudo espartano, capturado en el 425 a. C. Atenas"
+   }
+  },
+  "g2": {
+   "file": "Inside the Arcadian Gate (Ancient Messene) on October 29, 2020.jpg",
+   "author": "George E. Koronaios",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Inside the gate of Messene",
+    "es": "Dentro de la puerta de Mesene"
+   }
+  },
+  "g3": {
+   "file": "Messini walls 01.JPG",
+   "author": "Dimkoa",
+   "license": "Public domain",
+   "caption": {
+    "en": "A tower of Messene",
+    "es": "Una torre de Mesene"
+   }
+  },
+  "g4": {
+   "file": "20190507 190 messene.jpg",
+   "author": "Jean Housen",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The walls of Messene",
+    "es": "Las murallas de Mesene"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "A visitor comes to Sparta. It is the most feared city in Greece. And he looks around, and he asks a very good question. Where are the walls?",
+     "es": "Un visitante llega a Esparta. Es la ciudad más temida de Grecia. Mira alrededor, y hace una pregunta muy buena. ¿Dónde están las murallas?"
+    }
+   ],
+   "image": "thea",
+   "from": [
+    0.35,
+    0.55,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Every city had walls. Athens had them. Troy had them. And they say that the king of Sparta pointed at his soldiers, and said: those are the walls.",
+     "es": "Todas las ciudades tenían murallas. Atenas las tenía. Troya las tenía. Y cuentan que el rey de Esparta señaló a sus soldados, y dijo: esas son las murallas."
+    }
+   ],
+   "image": "hopl",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.32,
+    0.55
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "",
+     "es": ""
+    }
+   ],
+   "title": [
+    "Sparta",
+    "Esparta"
+   ],
+   "subtitle": [
+    "A city without walls",
+    "Una ciudad sin murallas"
+   ],
+   "image": "euro",
+   "from": [
+    0.6,
+    0.4,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "It is a wonderful answer. And it hides something. Because walls are for enemies who come from outside. And Sparta had its enemies at home. They cooked its dinner.",
+     "es": "Es una respuesta maravillosa. Y esconde algo. Porque las murallas son para los enemigos que vienen de fuera. Y Esparta tenía a sus enemigos en casa. Le hacían la cena."
+    }
+   ],
+   "image": "muss",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.7,
+    0.55
+   ],
+   "after": 0.6,
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "This is Sparta. Some villages by a river. And on the other side of the mountains there is a better land, with better soil. Messenia. So one day the Spartans crossed the mountains, and took it.",
+     "es": "Esto es Esparta. Unas aldeas junto a un río. Y al otro lado de las montañas hay una tierra mejor, más fértil. Mesenia. Así que un día los espartanos cruzaron las montañas, y se la quedaron."
+    }
+   ],
+   "map": {
+    "year": -700,
+    "from": [
+     22.3,
+     37.4,
+     6.6
+    ],
+    "to": [
+     22.1,
+     37.1,
+     8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "8th – 7th century BC",
+     "es": "Siglos VIII – VII a. C."
+    },
+    "route": [
+     [
+      [
+       22.43,
+       37.08
+      ],
+      [
+       22.2,
+       37.12
+      ],
+      [
+       21.92,
+       37.18
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       22.43,
+       37.08
+      ],
+      "label": {
+       "en": "Sparta",
+       "es": "Esparta"
+      }
+     },
+     {
+      "at": [
+       21.92,
+       37.18
+      ],
+      "label": {
+       "en": "Messenia",
+       "es": "Mesenia"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The price of the land",
+    "es": "El precio de la tierra"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They didn't only take the land. They took the people. They called them helots. The helots ploughed, and planted, and gave the food to their masters. They were not allowed to leave. Nor were their children.",
+     "es": "No se quedaron solo con la tierra. Se quedaron con la gente. Los llamaron ilotas. Los ilotas araban, y sembraban, y les daban la comida a sus amos. No podían irse. Y sus hijos tampoco."
+    }
+   ],
+   "image": "euro",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.6,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So a Spartan didn't have to work, not one day in his life. He was free to do one thing. And he needed to do it. Because Herodotus counts seven helots for every Spartan.",
+     "es": "Así que un espartano no tenía que trabajar ni un solo día de su vida. Tenía todo el tiempo para una cosa. Y le hacía falta. Porque Heródoto cuenta siete ilotas por cada espartano."
+    }
+   ],
+   "image": "hopl",
+   "from": [
+    0.4,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Seven to one. Now everything that you have heard about Sparta makes sense.",
+     "es": "Siete contra uno. Ahora todo lo que habéis oído sobre Esparta tiene sentido."
+    }
+   ],
+   "image": "march",
+   "from": [
+    0.35,
+    0.65,
+    0.8
+   ],
+   "to": [
+    0.28,
+    0.7,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "05_parejo",
+   "chapter": {
+    "en": "Seven to one",
+    "es": "Siete contra uno"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They say that the old men looked at every new baby, and decided if it would live. Only one writer says so, and he lived centuries later. In the place where the bodies should be, they have found only adults.",
+     "es": "Cuentan que los ancianos miraban a cada recién nacido, y decidían si iba a vivir. Solo lo dice un escritor, y vivió siglos después. En el sitio donde deberían estar los cuerpos, solo han encontrado adultos."
+    }
+   ],
+   "image": "ours",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But this is true. At seven, a boy left his house, and the army brought him up. He slept outside, he was always hungry, and he learned to steal his food. If they caught him, they beat him. Not for stealing. For being caught.",
+     "es": "Pero esto sí. A los siete años, el niño se iba de casa, y lo criaba el ejército. Dormía al raso, siempre tenía hambre, y aprendía a robar la comida. Si lo pillaban, le pegaban. No por robar. Por dejarse pillar."
+    }
+   ],
+   "image": "orth",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And the girls? They ran, they wrestled, they ate the same food as their brothers. They could own land. In the rest of Greece, people were scandalised.",
+     "es": "¿Y las chicas? Corrían, luchaban, comían lo mismo que sus hermanos. Podían tener tierras. En el resto de Grecia estaban escandalizados."
+    }
+   ],
+   "image": "muss",
+   "from": [
+    0.3,
+    0.35,
+    0.55
+   ],
+   "to": [
+    0.32,
+    0.3,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And every year, the government of Sparta did something very strange. It declared war. On its own servants. It was a matter of law. If you are at war, killing a man is not a crime.",
+     "es": "Y cada año, el gobierno de Esparta hacía algo muy raro. Declaraba la guerra. A sus propios siervos. Era una cuestión legal. Si estás en guerra, matar a un hombre no es un delito."
+    }
+   ],
+   "image": "ours",
+   "from": [
+    0.75,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.45
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The secret",
+    "es": "El secreto"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Some nights, the best young men went out into the fields with a knife. They looked for the helots who were strong. Or clever. Sometimes they made one of them drink, and showed him to the boys. Look at him. That is what they are.",
+     "es": "Algunas noches, los mejores jóvenes salían al campo con un cuchillo. Buscaban a los ilotas fuertes. O a los listos. A veces emborrachaban a uno, y se lo enseñaban a los niños. Miradlo. Eso es lo que son."
+    }
+   ],
+   "image": "ilot",
+   "from": [
+    0.55,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.57,
+    0.52,
+    0.4
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Now you are one of them. There is a war, and you have fought for Sparta, and fought well. And one day there is an announcement.",
+     "es": "Ahora tú eres uno de ellos. Hay una guerra, y has luchado por Esparta, y has luchado bien. Y un día hay un anuncio."
+    }
+   ],
+   "image": "march",
+   "from": [
+    0.65,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.5
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Choose the bravest among you, they say, and we will set them free. What do you do?",
+     "es": "Elegid a los más valientes de entre vosotros, dicen, y los haremos libres. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "I step forward",
+       "es": "Doy un paso al frente"
+      },
+      "echo": {
+       "en": "Two thousand did. Listen to what happened.",
+       "es": "Lo dieron dos mil. Escucha lo que pasó."
+      }
+     },
+     {
+      "text": {
+       "en": "I say nothing",
+       "es": "Me callo"
+      },
+      "echo": {
+       "en": "Then you will live. And you will never know what to say to the families of the others.",
+       "es": "Entonces vivirás. Y nunca sabrás qué decirles a las familias de los otros."
+      }
+     },
+     {
+      "text": {
+       "en": "I ask why now",
+       "es": "Pregunto que por qué ahora"
+      },
+      "echo": {
+       "en": "It is the right question. But a helot who asks questions is on the list too.",
+       "es": "Es la pregunta correcta. Pero un ilota que hace preguntas también está en la lista."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They chose two thousand. They put flowers on their heads, and they walked them round the temples, free. And then, writes Thucydides, they disappeared. And nobody ever knew how each of them died.",
+     "es": "Eligieron a dos mil. Les pusieron coronas de flores, y los pasearon por los templos, libres. Y luego, escribe Tucídides, desaparecieron. Y nadie supo nunca cómo murió cada uno."
+    }
+   ],
+   "image": "orth",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.65,
+    0.4
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "It wasn't a prize. It was a list. Sparta wanted to know who was brave enough to want to be free.",
+     "es": "No era un premio. Era una lista. Esparta quería saber quién era lo bastante valiente como para querer ser libre."
+    }
+   ],
+   "image": "ilot",
+   "from": [
+    0.58,
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.6
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "From outside, you couldn't see any of that. From outside, you saw this. Thermopylae, 480 before Christ. Three hundred Spartans, a mountain pass, and the whole army of Persia.",
+     "es": "Desde fuera, nada de eso se veía. Desde fuera se veía esto. Las Termópilas, año 480 antes de Cristo. Trescientos espartanos, un paso de montaña, y todo el ejército de Persia."
+    }
+   ],
+   "image": "leon",
+   "from": [
+    0.5,
+    0.65,
+    0.9
+   ],
+   "to": [
+    0.52,
+    0.6,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Seen from outside",
+    "es": "Desde fuera"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "They died there, all of them, and Greece never forgot it. A Spartan doesn't surrender. Everybody knew that. It was worth more than a wall.",
+     "es": "Murieron allí, todos, y Grecia no lo olvidó nunca. Un espartano no se rinde. Eso lo sabía todo el mundo. Y valía más que una muralla."
+    }
+   ],
+   "image": "leon",
+   "from": [
+    0.3,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.36,
+    0.52,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And then, one day in 425, a hundred and twenty of them did surrender. On a little island, to the Athenians. This is one of their shields. Athens hung them up in the middle of the city, so that everybody could see the legend from close up.",
+     "es": "Y entonces, un día del 425, ciento veinte de ellos se rindieron. En una islita, ante los atenienses. Este es uno de sus escudos. Atenas los colgó en el centro de la ciudad, para que todos vieran la leyenda de cerca."
+    }
+   ],
+   "image": "shld",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Sparta still won that war. It beat Athens, and it ruled Greece. But it had a problem, and it was arithmetic. To be a Spartan you needed the right parents, and land, and the training. If you lost one thing, you were out. And almost nobody new ever came in.",
+     "es": "Aun así, Esparta ganó aquella guerra. Venció a Atenas, y mandó en Grecia. Pero tenía un problema, y era de aritmética. Para ser espartano hacían falta los padres adecuados, y tierras, y la instrucción. Si perdías una cosa, estabas fuera. Y casi nunca entraba nadie nuevo."
+    }
+   ],
+   "image": "ridr",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "08_parejo",
+   "chapter": {
+    "en": "Arithmetic",
+    "es": "Aritmética"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "There had been thousands of them. In the summer of 371, at Leuctra, seven hundred went to battle.",
+     "es": "Habían sido miles. En el verano del 371, en Leuctra, fueron a la batalla setecientos."
+    }
+   ],
+   "map": {
+    "year": -400,
+    "from": [
+     22.8,
+     37.8,
+     6.4
+    ],
+    "to": [
+     23,
+     38.1,
+     7.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "July, 371 BC",
+     "es": "Julio de 371 a. C."
+    },
+    "route": [
+     [
+      [
+       22.43,
+       37.08
+      ],
+      [
+       22.42,
+       37.46
+      ],
+      [
+       22.9,
+       37.9
+      ],
+      [
+       23.17,
+       38.26
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       22.43,
+       37.08
+      ],
+      "label": {
+       "en": "Sparta",
+       "es": "Esparta"
+      }
+     },
+     {
+      "at": [
+       23.17,
+       38.26
+      ],
+      "label": {
+       "en": "Leuctra",
+       "es": "Leuctra"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In front of them was a general from Thebes, called Epaminondas. He put his men fifty deep, on one side only, like a hammer. In one afternoon, four hundred of the seven hundred were dead.",
+     "es": "Enfrente había un general de Tebas que se llamaba Epaminondas. Puso a sus hombres en cincuenta filas, en un solo lado, como un martillo. En una tarde, cuatrocientos de los setecientos estaban muertos."
+    }
+   ],
+   "image": "pelo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.5
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "And there was no wall. They say that, for the first time, the women of Sparta saw the smoke of an enemy camp. But Epaminondas didn't burn the city. He had a better idea.",
+     "es": "Y no había muralla. Dicen que, por primera vez, las mujeres de Esparta vieron el humo de un campamento enemigo. Pero Epaminondas no quemó la ciudad. Tuvo una idea mejor."
+    }
+   ],
+   "image": "leuc",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He went over the mountains, to Messenia. And he told the helots that they were free. This time it was true.",
+     "es": "Cruzó las montañas, a Mesenia. Y les dijo a los ilotas que eran libres. Esta vez era verdad."
+    }
+   ],
+   "map": {
+    "year": -400,
+    "from": [
+     22.3,
+     37.15,
+     7.8
+    ],
+    "to": [
+     22.05,
+     37.15,
+     8.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "369 BC",
+     "es": "369 a. C."
+    },
+    "route": [
+     [
+      [
+       22.43,
+       37.08
+      ],
+      [
+       22.2,
+       37.12
+      ],
+      [
+       21.92,
+       37.18
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       22.43,
+       37.08
+      ],
+      "label": {
+       "en": "Sparta",
+       "es": "Esparta"
+      }
+     },
+     {
+      "at": [
+       21.92,
+       37.18
+      ],
+      "label": {
+       "en": "Messene",
+       "es": "Mesene"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The walls",
+    "es": "Las murallas"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And what is the first thing that you do, when your family has been afraid for three hundred years? You build this. They say that it took eighty days.",
+     "es": "¿Y qué es lo primero que haces, cuando tu familia lleva trescientos años con miedo? Construyes esto. Dicen que tardaron ochenta días."
+    }
+   ],
+   "image": "g3",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nine kilometres of wall, with its towers and its gates. Good stone, cut well, one block against another. Some of the best walls in Greece were made by the slaves of the city that didn't have any.",
+     "es": "Nueve kilómetros de muralla, con sus torres y sus puertas. De piedra bien cortada, un bloque contra otro. Unas de las mejores murallas de Grecia las hicieron los siervos de la ciudad que no las tenía."
+    }
+   ],
+   "image": "g4",
+   "from": [
+    0.4,
+    0.4,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Without its helots, Sparta was a village again, with a famous name. When Rome came, it was a place for tourists. They sat here to watch the boys being beaten, as in the old days.",
+     "es": "Sin sus ilotas, Esparta volvió a ser un pueblo, con un nombre famoso. Cuando llegó Roma, era un sitio para turistas. Se sentaban aquí a ver cómo pegaban a los chicos, como en los viejos tiempos."
+    }
+   ],
+   "image": "orth",
+   "from": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And in the end, yes, Sparta had walls. This is what is left of the last one. They put it up when nobody was afraid of them any more.",
+     "es": "Y al final, sí, Esparta tuvo murallas. Esto es lo que queda de la última. La levantaron cuando ya nadie les tenía miedo."
+    }
+   ],
+   "image": "wall",
+   "from": [
+    0.35,
+    0.55,
+    1
+   ],
+   "to": [
+    0.4,
+    0.55,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "If you go to Greece one day, don't expect much of Sparta. There is almost nothing left. Keep going, over the mountains. And go in through this gate. The people who built it were never on a list again.",
+     "es": "Si vais a Grecia algún día, en Esparta no busquéis gran cosa. Casi no queda nada. Seguid, al otro lado de las montañas. Y entrad por esta puerta. Los que la levantaron no volvieron a estar en ninguna lista."
+    }
+   ],
+   "image": "g2",
+   "from": [
+    0.48,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.48,
+    0.5,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

@@ -1,0 +1,849 @@
+{
+ "id": "a-land-of-punt",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "New Kingdom of Egypt": "#b45309",
+  "Egypt": "#b45309"
+ },
+ "images": {
+  "mum1": {
+   "file": "Mummy of a baboon - Museo Egizio Turin C 2345 2 p01.jpg",
+   "author": "Museo Egizio, Turin",
+   "license": "CC0",
+   "caption": {
+    "en": "The mummy of a baboon, Turin",
+    "es": "La momia de un babuino, Turín"
+   }
+  },
+  "mum2": {
+   "file": "Baboon mummy - Museo Egizio, Turin C 2345 01 p04.jpg",
+   "author": "Museo Egizio, Turin",
+   "license": "CC0",
+   "caption": {
+    "en": "The mummy of a baboon, Turin",
+    "es": "La momia de un babuino, Turín"
+   }
+  },
+  "mum3": {
+   "file": "Baboon mummy - Museo Egizio, Turin P 1485 p01.jpg",
+   "author": "Museo Egizio, Turin",
+   "license": "CC0",
+   "caption": {
+    "en": "The arm of a baboon, wrapped in linen",
+    "es": "El brazo de un babuino, envuelto en lino"
+   }
+  },
+  "hneu": {
+   "file": "Queen Hatshepsut, from from Western Thebes, Deir el-Bahari, Egypt, c. 1475 BCE. Neues Museum.jpg",
+   "author": "Osama Shukir Muhammed Amin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Hatshepsut, with the beard of a pharaoh",
+    "es": "Hatshepsut, con la barba de los faraones"
+   }
+  },
+  "rel": {
+   "file": "Relief of Hatshepsut's expedition to the Land of Punt by Σταύρος.jpg",
+   "author": "Σταύρος",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The soldiers of the expedition, Deir el-Bahari",
+    "es": "Los soldados de la expedición, Deir el-Bahari"
+   }
+  },
+  "pun2": {
+   "file": "Punt2.JPG",
+   "author": "Hans Bernhard (Schnobby)",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A house in Punt, with its ladder",
+    "es": "Una casa de Punt, con su escalera"
+   }
+  },
+  "jou": {
+   "file": "Journey to Punt.jpg",
+   "author": "Maksim Sokolov",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The king and queen of Punt come to meet them",
+    "es": "El rey y la reina de Punt salen a recibirlos"
+   }
+  },
+  "pare": {
+   "file": "Pa-rehu, the Prince of Punt, his wife and his two sons, and a daughter. (1902) - TIMEA.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "The chief of Punt and his family, drawn in 1902",
+    "es": "El jefe de Punt y su familia, dibujo de 1902"
+   }
+  },
+  "rekh": {
+   "file": "Men from Punt Carrying Gifts, Tomb of Rekhmire MET 30.4.152 EGDP013029.jpg",
+   "author": "Nina M. Davies",
+   "license": "CC0",
+   "caption": {
+    "en": "Men from Punt carrying a tree, tomb of Rekhmire",
+    "es": "Hombres de Punt con un árbol, tumba de Rejmire"
+   }
+  },
+  "tree": {
+   "file": "Hatshepsut-tree.jpg",
+   "author": "Edal Anton Lefterov",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "What is left of a tree, in front of the temple",
+    "es": "Lo que queda de un árbol, delante del templo"
+   }
+  },
+  "deir": {
+   "file": "Deir el-Bahari 1999 13.jpg",
+   "author": "LBM1948",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Incense trees, on the wall of the temple",
+    "es": "Árboles de incienso, en la pared del templo"
+   }
+  },
+  "inc": {
+   "file": "Boswellia sacra in Dhofar.JPG",
+   "author": "Mileli",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "An incense tree",
+    "es": "Un árbol del incienso"
+   }
+  },
+  "gum": {
+   "file": "Boswellia sacra kz04.jpg",
+   "author": "Krzysztof Ziarnek",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "An incense tree in the desert",
+    "es": "Un árbol del incienso en el desierto"
+   }
+  },
+  "ham1": {
+   "file": "Hamadryas Baboon (8352531742).jpg",
+   "author": "David Stanley",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A young baboon on a road in Eritrea, 2012",
+    "es": "Un babuino joven en una carretera de Eritrea, 2012"
+   }
+  },
+  "ham2": {
+   "file": "Papio hamadryas 260302025.jpg",
+   "author": "Jan Ebr & Ivana Ebrová",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "A hamadryas baboon",
+    "es": "Un babuino hamadríade"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This is a baboon. It has been dead for more than two thousand years. It was a god, more or less. And it is also a witness.",
+     "es": "Esto es un babuino. Lleva muerto más de dos mil años. Era un dios, más o menos. Y también es un testigo."
+    }
+   ],
+   "image": "mum1",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Because there have never been wild baboons in Egypt. Somebody brought them. From a country that is on no map, and that archaeologists have been looking for since 1850.",
+     "es": "Porque en Egipto nunca ha habido babuinos salvajes. Alguien los trajo. De un país que no está en ningún mapa, y que los arqueólogos buscan desde 1850."
+    }
+   ],
+   "image": "mum2",
+   "from": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.22,
+    0.45
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "",
+     "es": ""
+    }
+   ],
+   "title": [
+    "Punt",
+    "Punt"
+   ],
+   "subtitle": [
+    "The lost country",
+    "El país perdido"
+   ],
+   "image": "deir",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.6,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The Egyptians called it the Land of the God. Gold came from there, and ebony, and above all a kind of resin that smells of heaven when you burn it.",
+     "es": "Los egipcios lo llamaban la Tierra del Dios. De allí venía el oro, y el ébano, y sobre todo una resina que, cuando la quemas, huele a cielo."
+    }
+   ],
+   "image": "gum",
+   "from": [
+    0.35,
+    0.45,
+    1
+   ],
+   "to": [
+    0.4,
+    0.4,
+    0.65
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The Land of the God",
+    "es": "La Tierra del Dios"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Every temple in Egypt burned it, every day. Without incense, the gods didn't come. And it doesn't grow in Egypt.",
+     "es": "Todos los templos de Egipto lo quemaban, todos los días. Sin incienso, los dioses no venían. Y en Egipto no crece."
+    }
+   ],
+   "image": "inc",
+   "from": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They had been going to Punt for a thousand years. They wrote about the ships, and the cargo, and the king who paid for it all. But they never wrote down where it was. Everybody knew.",
+     "es": "Llevaban mil años yendo a Punt. Escribían sobre los barcos, y la carga, y el rey que lo pagaba todo. Pero nunca escribieron dónde estaba. Eso lo sabía todo el mundo."
+    }
+   ],
+   "image": "deir",
+   "from": [
+    0.25,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.7,
+    0.35,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Then came wars, and the road was lost. Until this pharaoh sat on the throne. Look at the beard. It is a false one. Her name is Hatshepsut, and she is a woman.",
+     "es": "Luego hubo guerras, y el camino se perdió. Hasta que este faraón se sentó en el trono. Fijaos en la barba. Es postiza. Se llama Hatshepsut, y es una mujer."
+    }
+   ],
+   "image": "hneu",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.38,
+    0.65
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The queen with a beard",
+    "es": "La reina con barba"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A woman, in a job for men. She needed something that nobody could argue with. So, around 1471 before Christ, she said that a god had spoken to her. And he wanted incense.",
+     "es": "Una mujer, en un puesto de hombres. Necesitaba algo que nadie pudiera discutir. Así que, hacia 1471 antes de Cristo, dijo que le había hablado un dios. Y que quería incienso."
+    }
+   ],
+   "image": "hneu",
+   "from": [
+    0.52,
+    0.36,
+    0.6
+   ],
+   "to": [
+    0.55,
+    0.33,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Now, how do you get a ship from the Nile to the sea? You take it to pieces. You carry it across the desert on donkeys, a hundred and fifty kilometres. And on the beach, you build it again.",
+     "es": "¿Y cómo se lleva un barco del Nilo al mar? Desmontándolo. Lo llevas por el desierto en burro, ciento cincuenta kilómetros. Y en la playa, lo vuelves a montar."
+    }
+   ],
+   "map": {
+    "year": -1500,
+    "from": [
+     33.2,
+     25.8,
+     6.4
+    ],
+    "to": [
+     33.5,
+     26.1,
+     7.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1471 BC",
+     "es": "Hacia 1471 a. C."
+    },
+    "route": [
+     [
+      [
+       32.61,
+       25.74
+      ],
+      [
+       32.75,
+       26.05
+      ],
+      [
+       33.4,
+       26.35
+      ],
+      [
+       33.95,
+       26.55
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       32.61,
+       25.74
+      ],
+      "label": {
+       "en": "Thebes",
+       "es": "Tebas"
+      }
+     },
+     {
+      "at": [
+       33.95,
+       26.55
+      ],
+      "label": {
+       "en": "Saww",
+       "es": "Saww"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Ropes, sails, water, bread. And then you turn right, and go south, with the coast on one side, until you smell it.",
+     "es": "Cuerdas, velas, agua, pan. Y luego giras a la derecha, y vas al sur, con la costa a un lado, hasta que lo hueles."
+    }
+   ],
+   "image": "rel",
+   "from": [
+    0.25,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And this is Punt. She had it carved on her temple, so that nobody would ever doubt her. The houses are round, and they stand on legs. You go in by a ladder.",
+     "es": "Y esto es Punt. Mandó tallarlo en su templo, para que nadie dudara jamás de ella. Las casas son redondas, y tienen patas. Se entra por una escalera."
+    }
+   ],
+   "image": "pun2",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.72,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "How did you get here?",
+    "es": "¿Cómo habéis llegado?"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The chief comes out, with his family. And he asks what anybody would ask. How did you get here? Did you come down from the sky?",
+     "es": "El jefe sale con su familia. Y pregunta lo que preguntaría cualquiera. ¿Cómo habéis llegado? ¿Habéis bajado del cielo?"
+    }
+   ],
+   "image": "jou",
+   "from": [
+    0.55,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.72,
+    0.5
+   ],
+   "after": 0.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Here they are again, in a drawing. His name is Parehu, hers is Ati. And this is the donkey. Above it somebody has written, very seriously: the donkey that carries his wife.",
+     "es": "Aquí están otra vez, en un dibujo. Él se llama Parehu, ella Ati. Y este es el burro. Encima, alguien ha escrito, muy en serio: el burro que lleva a su mujer."
+    }
+   ],
+   "image": "pare",
+   "from": [
+    0.86,
+    0.55,
+    1
+   ],
+   "to": [
+    0.36,
+    0.58,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There is no war. They put up a tent. They offer bread, beer, wine, meat and fruit. And the people of Punt open their stores.",
+     "es": "No hay guerra. Montan una tienda. Ofrecen pan, cerveza, vino, carne y fruta. Y la gente de Punt abre sus almacenes."
+    }
+   ],
+   "image": "jou",
+   "from": [
+    0.75,
+    0.25,
+    0.55
+   ],
+   "to": [
+    0.35,
+    0.25,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Ebony. Ivory. Gold. Skins of leopard. Dogs. And monkeys, the text says, and baboons. They were loaded until the ships were very heavy.",
+     "es": "Ébano. Marfil. Oro. Pieles de leopardo. Perros. Y monos, dice el texto, y babuinos. Cargaron los barcos hasta que casi no podían más."
+    }
+   ],
+   "image": "ham2",
+   "from": [
+    0.6,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.63,
+    0.3,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And something that nobody had ever tried. Thirty-one incense trees, alive, with their roots in baskets. They weren't buying the smell any more. They were buying the shop.",
+     "es": "Y algo que nadie había intentado nunca. Treinta y un árboles de incienso, vivos, con las raíces en cestas. Ya no compraban el olor. Compraban la tienda."
+    }
+   ],
+   "image": "rekh",
+   "from": [
+    0.33,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.5,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "She planted them in front of her temple. And if you go there today, there is a hole in the ground, with a little fence around it. This is one of them. Perhaps.",
+     "es": "Los plantó delante de su templo. Y si vas hoy, hay un agujero en el suelo, con una vallita alrededor. Este es uno de ellos. Quizá."
+    }
+   ],
+   "image": "tree",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.62,
+    0.55
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Twenty years after she died, somebody went round her temple with a hammer. They cut out her name, and her face. The trees dried up. And after 1170 before Christ, nobody wrote about a voyage to Punt again.",
+     "es": "Unos veinte años después de su muerte, alguien recorrió su templo con un martillo. Borraron su nombre, y su cara. Los árboles se secaron. Y después de 1170 antes de Cristo, nadie volvió a escribir sobre un viaje a Punt."
+    }
+   ],
+   "image": "deir",
+   "from": [
+    0.6,
+    0.2,
+    0.4
+   ],
+   "to": [
+    0.3,
+    0.75,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "07_parejo",
+   "ask": {
+    "q": {
+     "en": "So where was it? You are the archaeologist. What would you look at?",
+     "es": "Entonces, ¿dónde estaba? Tú eres el arqueólogo. ¿En qué te fijarías?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The houses and the trees on the wall",
+       "es": "En las casas y los árboles de la pared"
+      },
+      "echo": {
+       "en": "Good. They look African. But people have used the same wall to say Arabia, Sudan, Ethiopia and Somalia.",
+       "es": "Bien. Parecen africanos. Pero con esa misma pared se ha defendido Arabia, Sudán, Etiopía y Somalia."
+      }
+     },
+     {
+      "text": {
+       "en": "The fish under the ships",
+       "es": "En los peces de debajo de los barcos"
+      },
+      "echo": {
+       "en": "Very good. They are from the Red Sea, so we know the road. But not where it ends.",
+       "es": "Muy bien. Son del mar Rojo, así que conocemos el camino. Pero no dónde termina."
+      }
+     },
+     {
+      "text": {
+       "en": "The monkeys",
+       "es": "En los monos"
+      },
+      "echo": {
+       "en": "Yes. It took a hundred and seventy years for somebody to think of that.",
+       "es": "Sí. Tardaron ciento setenta años en pensar en eso."
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "The witness",
+    "es": "El testigo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "First, a piece of luck. On Christmas morning, 2004, the archaeologist Kathryn Bard was cleaning a wall of sand on the coast of Egypt. Her hand went through. There was a cave behind it.",
+     "es": "Primero, un golpe de suerte. La mañana de Navidad de 2004, la arqueóloga Kathryn Bard limpiaba una pared de arena en la costa de Egipto. La mano se le hundió. Detrás había una cueva."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     33.2,
+     26,
+     6.6
+    ],
+    "to": [
+     33.75,
+     26.5,
+     9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "25 December 2004",
+     "es": "25 de diciembre de 2004"
+    },
+    "marks": [
+     {
+      "at": [
+       33.95,
+       26.55
+      ],
+      "label": {
+       "en": "Wadi Gawasis",
+       "es": "Wadi Gawasis"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Inside, there were coils of rope, as if the sailors were coming back on Monday. Wood from the ships, eaten by worms of the sea. And a box with a label. Wonderful things of Punt.",
+     "es": "Dentro había rollos de cuerda, como si los marineros fueran a volver el lunes. Madera de los barcos, comida por gusanos de mar. Y una caja con una etiqueta. Cosas maravillosas de Punt."
+    }
+   ],
+   "image": "rel",
+   "from": [
+    0.6,
+    0.7,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.3,
+    0.4
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So they had really sailed. But the box was empty. It didn't say from where. And then somebody thought of the baboons, asleep in the museums of Europe.",
+     "es": "Así que era verdad que navegaron. Pero la caja estaba vacía. No decía de dónde. Y entonces alguien pensó en los babuinos, dormidos en los museos de Europa."
+    }
+   ],
+   "image": "mum2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.2,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "When you are small, you drink the water of the place where you are born. It stays in your teeth, for ever, like a stamp in a passport. Your bones change. Your teeth don't.",
+     "es": "De pequeño, bebes el agua del sitio donde naces. Se te queda en los dientes, para siempre, como un sello en un pasaporte. Los huesos cambian. Los dientes no."
+    }
+   ],
+   "image": "mum1",
+   "from": [
+    0.45,
+    0.32,
+    0.5
+   ],
+   "to": [
+    0.42,
+    0.36,
+    0.32
+   ],
+   "after": 0.6,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 2020 they read the teeth of one of them. It had lived in Egypt for years, but it was born far away. In 2023 they read the genes of another. And it had a family.",
+     "es": "En 2020 leyeron los dientes de uno de ellos. Había vivido años en Egipto, pero nació muy lejos. En 2023 leyeron los genes de otro. Y tenía familia."
+    }
+   ],
+   "image": "mum3",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.4,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Here. The coast of Eritrea, and the mountains behind it. There was a famous port here, much later, called Adulis. Perhaps it is Punt with another name. The scientists say: be careful. But for the first time, there is a place on the map.",
+     "es": "Aquí. La costa de Eritrea, y las montañas de detrás. Aquí hubo un puerto famoso, mucho después, que se llamaba Adulis. Quizá sea Punt con otro nombre. Los científicos dicen: con cuidado. Pero por primera vez hay un sitio en el mapa."
+    }
+   ],
+   "map": {
+    "year": 2020,
+    "from": [
+     36,
+     21,
+     4.2
+    ],
+    "to": [
+     39.4,
+     15.8,
+     6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "2023",
+     "es": "2023"
+    },
+    "route": [
+     [
+      [
+       33.95,
+       26.55
+      ],
+      [
+       36,
+       23
+      ],
+      [
+       38,
+       19
+      ],
+      [
+       39.66,
+       15.26
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       39.66,
+       15.26
+      ],
+      "label": {
+       "en": "Adulis",
+       "es": "Adulis"
+      }
+     }
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The Egyptians gave us the ships, the donkey, the name of the queen, and the number of trees. They forgot only one thing. The address.",
+     "es": "Los egipcios nos dejaron los barcos, el burro, el nombre de la reina y el número de árboles. Solo se les olvidó una cosa. La dirección."
+    }
+   ],
+   "image": "jou",
+   "from": [
+    0.3,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.3,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The address",
+    "es": "La dirección"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And this picture was taken in 2012, on a road in Eritrea. He has got onto the car, to see who is coming. His family has been here the whole time. Nobody had asked them.",
+     "es": "Y esta foto es de 2012, en una carretera de Eritrea. Se ha subido al coche, a ver quién viene. Su familia ha estado aquí todo el tiempo. Nadie les había preguntado."
+    }
+   ],
+   "image": "ham1",
+   "from": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "after": 2.5
+  }
+ ]
+}

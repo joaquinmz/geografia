@@ -1,0 +1,1076 @@
+{
+ "id": "a-valley-of-the-kings",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "New Kingdom of Egypt": "#b45309"
+ },
+ "images": {
+  "seal": {
+   "file": "The unbroken seal on Tutankhamun’s tomb, 1922.jpg",
+   "author": "Harry Burton",
+   "license": "Public domain",
+   "caption": {
+    "en": "A rope and a seal, closed for more than three thousand years",
+    "es": "Una cuerda y un sello, cerrados más de tres mil años"
+   }
+  },
+  "steps": {
+   "file": "Howard Carter, Lord Carnarvon and Lady Evelyn Herbert at Tutankhamen's tomb.jpg",
+   "author": "Harry Burton",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lord Carnarvon, Lady Evelyn Herbert and Howard Carter, 1922",
+    "es": "Lord Carnarvon, lady Evelyn Herbert y Howard Carter, 1922"
+   }
+  },
+  "ramw": {
+   "file": "Unwrapped Mummy of Ramses II Wellcome M0009392.jpg",
+   "author": "Wellcome Collection",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Ramesses the Second",
+    "es": "Ramsés II"
+   }
+  },
+  "seti": {
+   "file": "Pharaoh Seti I - His mummy - by Emil Brugsch (1842-1930).jpg",
+   "author": "Émile Brugsch",
+   "license": "Public domain",
+   "caption": {
+    "en": "Seti the First, photographed by Émile Brugsch",
+    "es": "Seti I, fotografiado por Émile Brugsch"
+   }
+  },
+  "tour": {
+   "file": "Tourists outside Tutankhamun's tomb, February 1923.jpg",
+   "author": "Maynard Owen Williams",
+   "license": "Public domain",
+   "caption": {
+    "en": "The door of the tomb, February 1923",
+    "es": "La puerta de la tumba, febrero de 1923"
+   }
+  },
+  "bmask": {
+   "file": "Tutankhamun's mask, Burton photograph P0744, 1922.jpg",
+   "author": "Harry Burton",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tutankhamun",
+    "es": "Tutankamón"
+   }
+  },
+  "open": {
+   "file": "The Moment Carter Opens the Shrine.jpg",
+   "author": "Harry Burton",
+   "license": "Public domain",
+   "caption": {
+    "en": "Carter opens the golden shrine",
+    "es": "Carter abre la capilla dorada"
+   }
+  },
+  "cach": {
+   "file": "Cachette London News.jpg",
+   "author": "The Illustrated London News",
+   "license": "Public domain",
+   "caption": {
+    "en": "The coffins leave the hiding place, 1881",
+    "es": "Los ataúdes salen del escondite, 1881"
+   }
+  },
+  "m81": {
+   "file": "DB320 Mummies 1881.jpg",
+   "author": "Émile Brugsch",
+   "license": "Public domain",
+   "caption": {
+    "en": "The kings in the museum of Cairo, 1881",
+    "es": "Los reyes en el museo de El Cairo, 1881"
+   }
+  },
+  "shaft": {
+   "file": "DB320 Tomb.jpg",
+   "author": "Keith Hazell",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The shaft",
+    "es": "El pozo"
+   }
+  },
+  "carto": {
+   "file": "Amenhotep I coffin mummy.png",
+   "author": "G. Elliot Smith",
+   "license": "Public domain",
+   "caption": {
+    "en": "Amenhotep the First, in a borrowed coffin",
+    "es": "Amenhotep I, en un ataúd prestado"
+   }
+  },
+  "village": {
+   "file": "Deir el-Medina, Luxor, Egipto, 2022-04-03, DD 18.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Deir el-Medina, the village of the tomb builders",
+    "es": "Deir el-Medina, el pueblo de los constructores de tumbas"
+   }
+  },
+  "valle": {
+   "file": "Tut-ench-Amun - ein agyptisches Konigsgrab Bd. 1 1924 (151709688) (cropped).jpg",
+   "author": "Howard Carter",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Valley of the Kings, around 1922",
+    "es": "El Valle de los Reyes, hacia 1922"
+   }
+  },
+  "belz": {
+   "file": "Belzoni's Valley of the Kings.jpg",
+   "author": "Giovanni Belzoni",
+   "license": "Public domain",
+   "caption": {
+    "en": "The valley, on a map by Belzoni",
+    "es": "El valle, en un mapa de Belzoni"
+   }
+  },
+  "burt": {
+   "file": "Tutankhamun tomb photographs 4 326.jpg",
+   "author": "Harry Burton (1879-1940)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tutankhamun, a wooden figure from his tomb",
+    "es": "Tutankamón, una figura de madera de su tumba"
+   }
+  },
+  "kv11": {
+   "file": "KV11 Tomb of Ramses III DSCF2941.jpg",
+   "author": "R Prazeres",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The tomb of Ramesses the Third",
+    "es": "La tumba de Ramsés III"
+   }
+  },
+  "kv14": {
+   "file": "KV14 Tomb of Tausert and Setnakht DSCF3116.jpg",
+   "author": "R Prazeres",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The tomb of Tausert and Setnakht",
+    "es": "La tumba de Tausert y Setnajt"
+   }
+  },
+  "kv6": {
+   "file": "Valley of the Kings KV6.jpg",
+   "author": "Fossiy",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The tomb of Ramesses the Ninth",
+    "es": "La tumba de Ramsés IX"
+   }
+  },
+  "room": {
+   "file": "Mask from inside King Tut's tomb. 18th dynasty of Egypt.jpg",
+   "author": "EditorfromMars",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The painted room of Tutankhamun",
+    "es": "La sala pintada de Tutankamón"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "A doorway, under the ground, in Egypt. A rope, and a seal made of clay. Nobody has touched it for more than three thousand years.",
+     "es": "Una puerta, bajo tierra, en Egipto. Una cuerda y un sello de barro. Nadie los ha tocado en más de tres mil años."
+    }
+   ],
+   "image": "seal",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.48,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But on the way in, somebody has found something else. An old scarf, tied in a knot. And inside it, eight gold rings.",
+     "es": "Pero a la entrada, alguien ha encontrado otra cosa. Un pañuelo viejo, atado con un nudo. Y dentro, ocho anillos de oro."
+    }
+   ],
+   "image": "open",
+   "from": [
+    0.6,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A king doesn't keep his rings like that. A thief does.",
+     "es": "Un rey no guarda así sus anillos. Un ladrón, sí."
+    }
+   ],
+   "image": "burt",
+   "from": [
+    0.5,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.22,
+    0.45
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "",
+     "es": ""
+    }
+   ],
+   "title": [
+    "The Valley of the Kings",
+    "El Valle de los Reyes"
+   ],
+   "subtitle": [
+    "A secret with too many people in it",
+    "Un secreto con demasiada gente dentro"
+   ],
+   "image": "valle",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "For a thousand years, the kings of Egypt were buried under mountains of stone that you could see from anywhere. And every one of them was robbed.",
+     "es": "Durante mil años, a los reyes de Egipto los enterraron bajo montañas de piedra que se veían desde cualquier sitio. Y a todos les robaron."
+    }
+   ],
+   "map": {
+    "year": -1500,
+    "from": [
+     31,
+     29,
+     5
+    ],
+    "to": [
+     32.3,
+     26.5,
+     6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1500 BC",
+     "es": "1500 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       31.24,
+       30.04
+      ],
+      "label": {
+       "en": "Giza",
+       "es": "Guiza"
+      }
+     },
+     {
+      "at": [
+       32.6,
+       25.74
+      ],
+      "label": {
+       "en": "Thebes",
+       "es": "Tebas"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "No one seeing",
+    "es": "Sin que nadie lo vea"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "So somebody had a new idea. Don't build a mountain. Use one. And don't tell anybody where the door is.",
+     "es": "Así que a alguien se le ocurrió algo nuevo. No construyas una montaña. Usa una. Y no le digas a nadie dónde está la puerta."
+    }
+   ],
+   "image": "valle",
+   "from": [
+    0.45,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "For almost five hundred years, the kings went into this valley with everything they owned. Painted stars over their heads. Gold on the coffins, gold on the chairs, gold on their feet.",
+     "es": "Durante casi quinientos años, los reyes entraron en este valle con todo lo que tenían. Estrellas pintadas sobre la cabeza. Oro en los ataúdes, oro en las sillas, oro en los pies."
+    }
+   ],
+   "image": "kv14",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But a secret like that has a problem. Somebody has to dig the hole.",
+     "es": "Pero un secreto así tiene un problema. Alguien tiene que cavar el agujero."
+    }
+   ],
+   "image": "kv11",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "This is where they lived. One village, on the other side of the hill. Fathers, sons and grandsons, all in the same trade. They knew every tomb, because they had cut every tomb.",
+     "es": "Aquí vivían. Un pueblo, al otro lado de la colina. Padres, hijos y nietos, todos del mismo oficio. Conocían cada tumba, porque habían excavado cada tumba."
+    }
+   ],
+   "image": "village",
+   "from": [
+    0.25,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.7,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The village",
+    "es": "El pueblo"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The king paid them in bread, beer and grain. And as long as the grain came, the secret was safe.",
+     "es": "El rey les pagaba con pan, cerveza y grano. Y mientras llegó el grano, el secreto estuvo a salvo."
+    }
+   ],
+   "image": "village",
+   "from": [
+    0.5,
+    0.72,
+    0.5
+   ],
+   "to": [
+    0.7,
+    0.55,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then, around 1157 BC, it stops coming. Eighteen days late. So the men put down their tools, walk to the temples, and sit on the ground.",
+     "es": "Entonces, hacia 1157 a. C., deja de llegar. Dieciocho días de retraso. Así que los hombres sueltan las herramientas, van a los templos y se sientan en el suelo."
+    }
+   ],
+   "map": {
+    "year": -1200,
+    "from": [
+     32.6,
+     26.6,
+     6
+    ],
+    "to": [
+     32.62,
+     25.74,
+     8.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1157 BC",
+     "es": "1157 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       32.6,
+       25.74
+      ],
+      "label": {
+       "en": "Thebes",
+       "es": "Tebas"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "We are hungry.",
+     "es": "Tenemos hambre."
+    }
+   ],
+   "image": "kv11",
+   "from": [
+    0.18,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.18,
+    0.32,
+    0.45
+   ],
+   "after": 0.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "It is the first strike in history that anybody wrote down. They get some of their grain. And the next month, it is late again.",
+     "es": "Es la primera huelga de la historia que alguien dejó por escrito. Les dan parte del grano. Y al mes siguiente, vuelve a retrasarse."
+    }
+   ],
+   "image": "kv11",
+   "from": [
+    0.8,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.82,
+    0.35,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Now look at it with their eyes. Your children have no bread. And under your feet there is more gold than in the whole city, and you know the way.",
+     "es": "Ahora miradlo con sus ojos. Tus hijos no tienen pan. Y bajo tus pies hay más oro que en toda la ciudad, y tú sabes el camino."
+    }
+   ],
+   "image": "kv6",
+   "from": [
+    0.5,
+    0.35,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.65,
+    0.6
+   ],
+   "after": 0.7,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "We know what happened next, because one of them told a judge. His name was Amenpanefer. He cut stone for a living.",
+     "es": "Sabemos lo que pasó después, porque uno de ellos se lo contó a un juez. Se llamaba Amenpanefer. Se ganaba la vida cortando piedra."
+    }
+   ],
+   "image": "kv6",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.75,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The stonecutter",
+    "es": "El cantero"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "At night, with seven other men and copper tools, he dug a tunnel into the tomb of an old king. They found him lying there with his queen, covered in gold.",
+     "es": "De noche, con otros siete hombres y herramientas de cobre, excavó un túnel hasta la tumba de un rey antiguo. Lo encontraron allí tendido, con su reina, cubierto de oro."
+    }
+   ],
+   "image": "carto",
+   "from": [
+    0.78,
+    0.36,
+    0.72
+   ],
+   "to": [
+    0.81,
+    0.58,
+    0.52
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They took it all. And then they set fire to the coffins, so that the gold on the wood would melt. Fourteen kilos of it.",
+     "es": "Se lo llevaron todo. Y luego prendieron fuego a los ataúdes, para que se derritiera el oro de la madera. Catorce kilos."
+    }
+   ],
+   "image": "carto",
+   "from": [
+    0.6,
+    0.6,
+    0.52
+   ],
+   "to": [
+    0.42,
+    0.6,
+    0.5
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And here is the best part. The police caught him. He gave his share of the gold to an official, and the official opened the door. So he went back to his friends. And they gave him a new share, and they went on robbing tombs.",
+     "es": "Y ahora viene lo mejor. La policía lo atrapó. Él le dio su parte del oro a un funcionario, y el funcionario le abrió la puerta. Así que volvió con sus amigos. Le dieron otra parte, y siguieron robando tumbas."
+    }
+   ],
+   "image": "kv14",
+   "from": [
+    0.8,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In the end, they caught him again. For this, the punishment was a wooden stake. But there were too many like him, and nobody was guarding the valley any more.",
+     "es": "Al final lo volvieron a atrapar. El castigo por esto era una estaca de madera. Pero había demasiados como él, y ya nadie vigilaba el valle."
+    }
+   ],
+   "image": "valle",
+   "from": [
+    0.5,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.4,
+    0.35,
+    0.8
+   ],
+   "after": 0.5,
+   "ask": {
+    "q": {
+     "en": "It is around 1000 BC. You are a priest, and the greatest kings of Egypt are lying on the floor among their broken furniture. What do you do?",
+     "es": "Estamos hacia el 1000 a. C. Eres un sacerdote, y los reyes más grandes de Egipto están tirados en el suelo entre sus muebles rotos. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Close the tombs again",
+       "es": "Volver a cerrar las tumbas"
+      },
+      "echo": {
+       "en": "They tried that, again and again. In the end they gave up, and moved the kings out.",
+       "es": "Lo intentaron, una y otra vez. Al final se rindieron, y se llevaron a los reyes."
+      }
+     },
+     {
+      "text": {
+       "en": "Hide the kings somewhere else",
+       "es": "Esconder a los reyes en otro sitio"
+      },
+      "echo": {
+       "en": "Yes. All of them together, in one hole.",
+       "es": "Sí. A todos juntos, en un solo agujero."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They took off what was left of the gold. They wrapped the kings in clean cloth, and wrote their names on it with ink. Then they carried them over the hill, and let them down into this shaft.",
+     "es": "Les quitaron el oro que quedaba. Envolvieron a los reyes en tela limpia, y escribieron en ella sus nombres con tinta. Luego los llevaron al otro lado de la colina y los bajaron por este pozo."
+    }
+   ],
+   "image": "shaft",
+   "from": [
+    0.45,
+    0.4,
+    1
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The hole",
+    "es": "El agujero"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "No gold. No statues. Just fifty people in the dark, and a secret that, this time, nobody had a reason to sell.",
+     "es": "Sin oro. Sin estatuas. Solo cincuenta personas a oscuras, y un secreto que, esta vez, nadie tenía motivos para vender."
+    }
+   ],
+   "image": "shaft",
+   "from": [
+    0.4,
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.42,
+    0.62,
+    0.3
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Two thousand eight hundred years later, they say, a goat falls into it.",
+     "es": "Dos mil ochocientos años después, dicen, una cabra se cae dentro."
+    }
+   ],
+   "map": {
+    "year": 1880,
+    "from": [
+     32.4,
+     26,
+     6.5
+    ],
+    "to": [
+     32.61,
+     25.735,
+     9.5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 1871",
+     "es": "Hacia 1871"
+    },
+    "marks": [
+     {
+      "at": [
+       32.607,
+       25.737
+      ],
+      "label": {
+       "en": "The shaft",
+       "es": "El pozo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "cut": "hit",
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Its owner, Ahmed Abd el-Rassul, climbs down to get it. And he puts his hand on a coffin. And behind it there is another one, and another one.",
+     "es": "Su dueño, Ahmed Abd el-Rassul, baja a buscarla. Y toca un ataúd. Y detrás hay otro, y otro más."
+    }
+   ],
+   "image": "m81",
+   "from": [
+    0.2,
+    0.45,
+    1
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.9
+   ],
+   "after": 0.4,
+   "ask": {
+    "q": {
+     "en": "Your family is poor. You have found fifty coffins. Who do you tell?",
+     "es": "Tu familia es pobre. Has encontrado cincuenta ataúdes. ¿A quién se lo dices?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Nobody",
+       "es": "A nadie"
+      },
+      "echo": {
+       "en": "That is what the brothers decided. For ten years, whenever they needed money, they went down and took something small.",
+       "es": "Eso decidieron los hermanos. Durante diez años, cada vez que necesitaban dinero, bajaban y cogían algo pequeño."
+      }
+     },
+     {
+      "text": {
+       "en": "The museum",
+       "es": "Al museo"
+      },
+      "echo": {
+       "en": "The brothers didn't. For ten years, whenever they needed money, they went down and took something small.",
+       "es": "Los hermanos no lo hicieron. Durante diez años, cada vez que necesitaban dinero, bajaban y cogían algo pequeño."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "But royal things begin to appear in the shops. The police question the brothers, and it is not a gentle conversation. In 1881, the eldest one talks. The museum gives him a job.",
+     "es": "Pero en las tiendas empiezan a aparecer cosas de reyes. La policía interroga a los hermanos, y no es una conversación amable. En 1881, el mayor habla. El museo le da un trabajo."
+    }
+   ],
+   "image": "cach",
+   "from": [
+    0.75,
+    0.6,
+    1
+   ],
+   "to": [
+    0.42,
+    0.75,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The man from Cairo goes down on a rope, with a candle. He reads the first name. Then the next one. Thutmose the Third. Seti the First. He is walking on the kings from his schoolbooks.",
+     "es": "El hombre de El Cairo baja con una cuerda y una vela. Lee el primer nombre. Luego, el siguiente. Tutmosis III. Seti I. Está caminando entre los reyes de sus libros del colegio."
+    }
+   ],
+   "image": "seti",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And this one is Ramesses the Second. The most powerful man of his world. He had been robbed, undressed, wrapped again, and hidden in a corner like an old carpet.",
+     "es": "Y este es Ramsés II. El hombre más poderoso de su mundo. Lo habían robado, desnudado, vuelto a envolver y escondido en un rincón, como una alfombra vieja."
+    }
+   ],
+   "image": "ramw",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.48,
+    0.1,
+    0.3
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In two days they empty it all. And when the boat goes down the Nile with the kings on board, people come to the river. The women pull their hair. The men fire into the air, as you do at a funeral.",
+     "es": "En dos días lo vacían todo. Y cuando el barco baja por el Nilo con los reyes a bordo, la gente sale a la orilla. Las mujeres se tiran del pelo. Los hombres disparan al aire, como se hace en un entierro."
+    }
+   ],
+   "map": {
+    "year": 1880,
+    "from": [
+     32.6,
+     26,
+     7
+    ],
+    "to": [
+     31.8,
+     28,
+     5.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "July 1881",
+     "es": "Julio de 1881"
+    },
+    "route": [
+     [
+      32.6,
+      25.74
+     ],
+     [
+      32.75,
+      26.15
+     ],
+     [
+      31.9,
+      26.6
+     ],
+     [
+      31.1,
+      27.4
+     ],
+     [
+      30.8,
+      28.4
+     ],
+     [
+      31.25,
+      29.3
+     ],
+     [
+      31.24,
+      30.04
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       31.24,
+       30.04
+      ],
+      "label": {
+       "en": "Cairo",
+       "es": "El Cairo"
+      }
+     }
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Now the experts said that the valley was finished. Every tomb had been found, and every tomb had been robbed. But there was one king missing from the list, and almost nobody had noticed.",
+     "es": "Entonces los expertos dijeron que el valle estaba agotado. Todas las tumbas estaban encontradas, y todas robadas. Pero en la lista faltaba un rey, y casi nadie se había dado cuenta."
+    }
+   ],
+   "image": "belz",
+   "from": [
+    0.45,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.4,
+    0.62,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The one they forgot",
+    "es": "El que olvidaron"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In November 1922, an Englishman called Howard Carter is digging, for the last time, under some old huts. The huts of the tomb builders. And under the huts there is a step.",
+     "es": "En noviembre de 1922, un inglés llamado Howard Carter excava, por última vez, debajo de unas casetas viejas. Las casetas de los constructores de tumbas. Y debajo de las casetas hay un escalón."
+    }
+   ],
+   "image": "steps",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He makes a small hole in the last door, and holds up a candle. Can you see anything, they ask behind him. Yes, he says. Wonderful things.",
+     "es": "Hace un agujero pequeño en la última puerta y levanta una vela. ¿Ves algo?, le preguntan detrás. Sí, dice. Cosas maravillosas."
+    }
+   ],
+   "image": "open",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.35,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Tutankhamun. A boy, a small tomb, and more than five thousand objects. It would take ten years to empty it.",
+     "es": "Tutankamón. Un muchacho, una tumba pequeña y más de cinco mil objetos. Harían falta diez años para vaciarla."
+    }
+   ],
+   "image": "bmask",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But the thieves had been here too. Twice, soon after the funeral. And one night, Carter thought, somebody caught them. That is why the rings were still in the scarf.",
+     "es": "Pero los ladrones también habían estado aquí. Dos veces, poco después del entierro. Y una noche, pensaba Carter, alguien los sorprendió. Por eso los anillos seguían en el pañuelo."
+    }
+   ],
+   "image": "room",
+   "from": [
+    0.35,
+    0.35,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The guards closed the door. A flood covered it with mud. And then the builders put their huts on top, and never knew what they were sleeping on.",
+     "es": "Los guardias cerraron la puerta. Una riada la cubrió de barro. Y luego los constructores pusieron encima sus casetas, y nunca supieron sobre qué dormían."
+    }
+   ],
+   "image": "tour",
+   "from": [
+    0.35,
+    0.7,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Three thousand years, and all that gold. And in the end, the only king in the valley who kept his treasure was the one that even the thieves forgot.",
+     "es": "Tres mil años, y todo ese oro. Y al final, el único rey del valle que conservó su tesoro fue aquel del que se olvidaron hasta los ladrones."
+    }
+   ],
+   "image": "burt",
+   "from": [
+    0.5,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.22,
+    0.4
+   ],
+   "after": 2.5
+  }
+ ]
+}

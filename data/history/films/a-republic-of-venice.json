@@ -1,0 +1,1004 @@
+{
+ "id": "a-republic-of-venice",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Venice": "#b91c1c",
+  "Republic of Venice": "#b91c1c",
+  "Venetian Republic": "#b91c1c"
+ },
+ "images": {
+  "rep1": {
+   "file": "Venice S Marco horses 01.jpg",
+   "author": "Mark Landon",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The four horses, inside Saint Mark's, Venice",
+    "es": "Los cuatro caballos, dentro de San Marcos, Venecia"
+   }
+  },
+  "rep2": {
+   "file": "Venice S Marco horses detail 01.jpg",
+   "author": "Mark Landon",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "One of the four, with his collar",
+    "es": "Uno de los cuatro, con su collar"
+   }
+  },
+  "hor2": {
+   "file": "Venezia Basilica di San Marco Innen Quadriga 2.jpg",
+   "author": "Zairon",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The four horses",
+    "es": "Los cuatro caballos"
+   }
+  },
+  "mos": {
+   "file": "Venezia bazylika sw Marka 22.jpg",
+   "author": "Andrzej Otrębski",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Saint Mark's today, with the copies over the door",
+    "es": "San Marcos hoy, con las copias sobre la puerta"
+   }
+  },
+  "bell": {
+   "file": "Gentile Bellini - Procession in St. Mark's Square (Galleria dell'Accademia, Venice).jpg",
+   "author": "Gentile Bellini",
+   "license": "Public domain",
+   "caption": {
+    "en": "Saint Mark's Square, by Gentile Bellini, 1496",
+    "es": "La plaza de San Marcos, de Gentile Bellini, 1496"
+   }
+  },
+  "torc": {
+   "file": "Torcello, santa fosca, esterno 01.jpg",
+   "author": "Sailko",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "Torcello, one of the first islands",
+    "es": "Torcello, una de las primeras islas"
+   }
+  },
+  "map17": {
+   "file": "1729 map of Venice by Homannsche Erben.jpg",
+   "author": "Homann Heirs",
+   "license": "Public domain",
+   "caption": {
+    "en": "Venice, on a map of 1729",
+    "es": "Venecia, en un mapa de 1729"
+   }
+  },
+  "ars2": {
+   "file": "View of the entrance to the Arsenal by Canaletto, 1732.jpg",
+   "author": "Canaletto",
+   "license": "Public domain",
+   "caption": {
+    "en": "The gate of the Arsenal, by Canaletto, 1732",
+    "es": "La puerta del Arsenal, de Canaletto, 1732"
+   }
+  },
+  "wharf": {
+   "file": "Luca Carlevarijs - The Wharf, Looking toward the Doge's Palace - WGA04227.jpg",
+   "author": "Luca Carlevarijs",
+   "license": "Public domain",
+   "caption": {
+    "en": "The harbour, by Luca Carlevarijs, 18th century",
+    "es": "El puerto, de Luca Carlevarijs, siglo XVIII"
+   }
+  },
+  "lored": {
+   "file": "Giovanni Bellini, portrait of Doge Leonardo Loredan.jpg",
+   "author": "Giovanni Bellini",
+   "license": "Public domain",
+   "caption": {
+    "en": "Leonardo Loredan, doge of Venice, by Giovanni Bellini",
+    "es": "Leonardo Loredan, dux de Venecia, de Giovanni Bellini"
+   }
+  },
+  "dand": {
+   "file": "Jean LeClerc (painter) - Doge Enrico Dandolo Recruiting for the Crusade - WGA12619.jpg",
+   "author": "Jean Le Clerc",
+   "license": "Public domain",
+   "caption": {
+    "en": "Enrico Dandolo calls the crusade, by Jean Le Clerc, 1621",
+    "es": "Enrico Dandolo predica la cruzada, de Jean Le Clerc, 1621"
+   }
+  },
+  "magg": {
+   "file": "Antonio Diziani - The Sala del Maggior Consiglio, Doge's Palace - WGA06352.jpg",
+   "author": "Antonio Diziani",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Great Council, 18th century",
+    "es": "El Gran Consejo, siglo XVIII"
+   }
+  },
+  "bacin": {
+   "file": "Bacino di San Marco nel giorno dell'Ascensione.jpg",
+   "author": "Giovanni Antonio Canal",
+   "license": "Public domain",
+   "caption": {
+    "en": "The day of the wedding with the sea, by Canaletto",
+    "es": "El día de la boda con el mar, de Canaletto"
+   }
+  },
+  "carn": {
+   "file": "Francesco Guardi - Carnival Thursday.jpg",
+   "author": "Francesco Guardi",
+   "license": "Public domain",
+   "caption": {
+    "en": "Carnival, by Francesco Guardi, around 1770",
+    "es": "Carnaval, de Francesco Guardi, hacia 1770"
+   }
+  },
+  "manl": {
+   "file": "Longhi - Ritratto di Ludovico Manin, 1764, 463137.jpg",
+   "author": "Pietro Longhi",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ludovico Manin, by Alessandro Longhi, 1764",
+    "es": "Ludovico Manin, de Alessandro Longhi, 1764"
+   }
+  },
+  "manab": {
+   "file": "Manin's abdication.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last day, painted in the 19th century",
+    "es": "El último día, pintado en el siglo XIX"
+   }
+  },
+  "cap": {
+   "file": "Schlossmuseum Gotha - Dogenkappe.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The cap of the last doge. Gotha, Germany",
+    "es": "El gorro del último dux. Gotha, Alemania"
+   }
+  },
+  "carr": {
+   "file": "Arc de Triomphe du Carrousel in July 2022.jpg",
+   "author": "DiscoA340",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The arch of Napoleon, Paris",
+    "es": "El arco de Napoleón, París"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Look at his neck. There is a collar. It isn't there to make him beautiful. It is there to hide the cut.",
+     "es": "Mirad el cuello. Lleva un collar. No lo lleva para estar guapo. Lo lleva para tapar el corte."
+    }
+   ],
+   "image": "rep2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.86,
+    0.45
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Four horses of copper and gold, almost two thousand years old. They have been stolen again and again, always by the most powerful people in the world. And this is the story of the thieves who kept them longest.",
+     "es": "Cuatro caballos de cobre y oro, de casi dos mil años. Los han robado una y otra vez, y siempre los más poderosos del momento. Y esta es la historia de los ladrones que más tiempo los tuvieron."
+    }
+   ],
+   "image": "rep1",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "",
+     "es": ""
+    }
+   ],
+   "title": [
+    "Venice",
+    "Venecia"
+   ],
+   "subtitle": [
+    "The four horses",
+    "Los cuatro caballos"
+   ],
+   "image": "bacin",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "It begins with people who are running away. The Roman empire has fallen, and armies come down through Italy, one after another. So some families go where no horse can follow them. Into the water.",
+     "es": "Empieza con gente que huye. El imperio romano ha caído, y por Italia bajan los ejércitos, uno detrás de otro. Así que algunas familias se van a donde ningún caballo puede seguirlas. Al agua."
+    }
+   ],
+   "map": {
+    "year": 600,
+    "from": [
+     12,
+     44.5,
+     5.6
+    ],
+    "to": [
+     12.45,
+     45.45,
+     8.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "6th – 7th century",
+     "es": "Siglos VI – VII"
+    },
+    "marks": [
+     {
+      "at": [
+       12.34,
+       45.44
+      ],
+      "label": {
+       "en": "The lagoon",
+       "es": "La laguna"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "A bad place for a city",
+    "es": "Un mal sitio para una ciudad"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It is mud, salt and mosquitoes. You can't plant anything. You can't even drink. But nobody will ever come here to fight you.",
+     "es": "Es barro, sal y mosquitos. No puedes plantar nada. Ni siquiera puedes beber. Pero nadie vendrá nunca a pelear contigo."
+    }
+   ],
+   "image": "torc",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So they pushed trees into the mud, thousands and thousands of them, and put stone on top. And there they stood, on an upside-down forest, with nothing to sell but salt and fish. And they had to buy everything else. That made them the best merchants in Europe.",
+     "es": "Así que clavaron árboles en el barro, miles y miles, y pusieron piedra encima. Y allí se quedaron, sobre un bosque del revés, sin nada que vender más que sal y pescado. Todo lo demás tenían que comprarlo. Eso los hizo los mejores mercaderes de Europa."
+    }
+   ],
+   "image": "map17",
+   "from": [
+    0.35,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But a great city needs a great saint. Two merchants found one in Egypt, in 828. It was the body of Saint Mark. They say that they put it in a basket, under a load of pork, so that the Muslim guards wouldn't want to look.",
+     "es": "Pero una gran ciudad necesita un gran santo. Dos mercaderes encontraron uno en Egipto, en el 828. Era el cuerpo de san Marcos. Cuentan que lo metieron en un cesto, debajo de carne de cerdo, para que los guardias musulmanes no quisieran mirar."
+    }
+   ],
+   "map": {
+    "year": 800,
+    "from": [
+     21,
+     37,
+     4
+    ],
+    "to": [
+     19,
+     38.5,
+     4.3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "828",
+     "es": "828"
+    },
+    "route": [
+     [
+      [
+       29.9,
+       31.2
+      ],
+      [
+       24.5,
+       34.2
+      ],
+      [
+       19,
+       37.5
+      ],
+      [
+       18.5,
+       40.8
+      ],
+      [
+       12.34,
+       45.44
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       29.9,
+       31.2
+      ],
+      "label": {
+       "en": "Alexandria",
+       "es": "Alejandría"
+      }
+     },
+     {
+      "at": [
+       12.34,
+       45.44
+      ],
+      "label": {
+       "en": "Venice",
+       "es": "Venecia"
+      }
+     }
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "So the first thing that Venice stole was a saint. And it was so proud that it painted the story on the front of his church.",
+     "es": "Así que lo primero que robó Venecia fue un santo. Y estaba tan orgullosa que puso la historia en la fachada de su iglesia."
+    }
+   ],
+   "image": "mos",
+   "from": [
+    0.4,
+    0.55,
+    1
+   ],
+   "to": [
+    0.42,
+    0.68,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Now meet the boss. He is called the doge. He looks like a king, but look again. He is an old man with a job, and they don't trust him.",
+     "es": "Ahora os presento al jefe. Se llama dux. Parece un rey, pero fijaos bien. Es un hombre mayor con un empleo, y no se fían de él."
+    }
+   ],
+   "image": "lored",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.32,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Nobody trusts anybody",
+    "es": "Nadie se fía de nadie"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "To choose him, they put names in a bag. Thirty men, by luck. They become nine. The nine choose forty. Those become twelve, who choose twenty-five, who become nine, who choose forty-five, who become eleven, who choose forty-one. And those choose the doge.",
+     "es": "Para elegirlo, metían nombres en una bolsa. Treinta hombres, a suertes. Se quedan en nueve. Los nueve eligen a cuarenta. Esos se quedan en doce, que eligen a veinticinco, que se quedan en nueve, que eligen a cuarenta y cinco, que se quedan en once, que eligen a cuarenta y uno. Y esos eligen al dux."
+    }
+   ],
+   "image": "magg",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.75,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It sounds mad. But try to cheat. And once he had the job, he couldn't own land abroad, and he couldn't open a letter alone. It worked for five hundred years.",
+     "es": "Parece una locura. Pero intenta hacer trampas. Y cuando tenía el puesto, no podía tener tierras fuera, ni abrir una carta él solo. Funcionó quinientos años."
+    }
+   ],
+   "image": "lored",
+   "from": [
+    0.48,
+    0.3,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And here is what they were protecting. The Arsenal. Sixteen thousand people worked behind this gate. A ship went down the canal, and at every window somebody put something in. Ropes. Sails. Weapons. Bread. At its best, it made almost one ship a day.",
+     "es": "Y esto es lo que protegían. El Arsenal. Detrás de esta puerta trabajaban dieciséis mil personas. El barco bajaba por el canal, y en cada parada le ponían algo. Cuerdas. Velas. Armas. Pan. En sus mejores tiempos, hacía casi un barco al día."
+    }
+   ],
+   "image": "ars2",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.5,
+    0.9
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Four hundred years before the first car factory.",
+     "es": "Cuatrocientos años antes de la primera fábrica de coches."
+    }
+   ],
+   "image": "ars2",
+   "from": [
+    0.42,
+    0.35,
+    0.55
+   ],
+   "to": [
+    0.42,
+    0.4,
+    0.45
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In 1202 an army of crusaders comes to Venice. They want to go to the Holy Land. They have ordered ships for thirty-three thousand men. And they can't pay. The doge is called Enrico Dandolo. He is very old, and almost blind. And he sees it perfectly.",
+     "es": "En 1202 llega a Venecia un ejército de cruzados. Quieren ir a Tierra Santa. Han encargado barcos para treinta y tres mil hombres. Y no pueden pagar. El dux se llama Enrico Dandolo. Es muy viejo, y casi ciego. Y lo ve perfectamente."
+    }
+   ],
+   "image": "dand",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.2,
+    0.42,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The bill",
+    "es": "La factura"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "No money? Then do something for me on the way. And one thing led to another. In 1204 the soldiers of Christ were climbing the walls of Constantinople, the greatest Christian city in the world.",
+     "es": "¿No hay dinero? Entonces hacedme un favor por el camino. Y una cosa llevó a la otra. En 1204, los soldados de Cristo escalaban las murallas de Constantinopla, la mayor ciudad cristiana del mundo."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     20,
+     42,
+     4
+    ],
+    "to": [
+     24,
+     40.5,
+     4.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1202 – 1204",
+     "es": "1202 – 1204"
+    },
+    "route": [
+     [
+      [
+       12.34,
+       45.44
+      ],
+      [
+       15.23,
+       44.12
+      ],
+      [
+       18.5,
+       41
+      ],
+      [
+       20.5,
+       37.2
+      ],
+      [
+       24,
+       37
+      ],
+      [
+       28.98,
+       41.01
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       12.34,
+       45.44
+      ],
+      "label": {
+       "en": "Venice",
+       "es": "Venecia"
+      }
+     },
+     {
+      "at": [
+       15.23,
+       44.12
+      ],
+      "label": {
+       "en": "Zadar",
+       "es": "Zadar"
+      }
+     },
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They robbed it for three days. The soldiers took gold, and melted it. The Venetians knew what they were looking at. And over the race track of the emperors, they saw four horses.",
+     "es": "La saquearon tres días. Los soldados se llevaban el oro, y lo fundían. Los venecianos sabían lo que tenían delante. Y en el hipódromo de los emperadores vieron cuatro caballos."
+    }
+   ],
+   "image": "hor2",
+   "from": [
+    0.52,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.35,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They were too big for the ships. So they cut off the heads. And afterwards they made four collars, very elegant. And they put them here, over the door of Saint Mark, looking down on everybody.",
+     "es": "Eran demasiado grandes para los barcos. Así que les cortaron la cabeza. Y después les hicieron cuatro collares, muy elegantes. Y los pusieron aquí, sobre la puerta de San Marcos, mirando a todos desde arriba."
+    }
+   ],
+   "image": "bell",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.4
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "For five centuries, that is Venice. Pepper, silk, glass, and ships in every harbour. Once a year the doge goes out in a golden boat, and throws a ring into the water. We marry you, sea. For ever.",
+     "es": "Durante siglos, eso es Venecia. Pimienta, seda, vidrio, y barcos en todos los puertos. Una vez al año, el dux sale en un barco de oro, y tira un anillo al agua. Nos casamos contigo, mar. Para siempre."
+    }
+   ],
+   "image": "bacin",
+   "from": [
+    0.3,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.86,
+    0.62,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Married to the sea",
+    "es": "Casada con el mar"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But the sea had other plans. In 1498 a Portuguese ship went round Africa, and came to India. The pepper didn't have to pass through Venice any more. It didn't fall. It just got quieter.",
+     "es": "Pero el mar tenía otros planes. En 1498, unos barcos portugueses dieron la vuelta a África, y llegaron a la India. La pimienta ya no tenía que pasar por Venecia. No se hundió. Solo se fue quedando callada."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     30,
+     10,
+     1.6
+    ],
+    "to": [
+     35,
+     5,
+     1.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1498",
+     "es": "1498"
+    },
+    "route": [
+     [
+      [
+       -9.1,
+       38.7
+      ],
+      [
+       -20,
+       12
+      ],
+      [
+       -15,
+       -15
+      ],
+      [
+       18,
+       -36
+      ],
+      [
+       40,
+       -12
+      ],
+      [
+       75.8,
+       11.3
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       12.34,
+       45.44
+      ],
+      "label": {
+       "en": "Venice",
+       "es": "Venecia"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And it danced. In the eighteenth century, carnival lasted for months. Rich young men from all over Europe came to lose their money here, behind a mask. It was still the most beautiful city in the world. It had only forgotten how to fight.",
+     "es": "Y bailaba. En el siglo dieciocho, el carnaval duraba meses. Jóvenes ricos de toda Europa venían aquí a perder el dinero, detrás de una máscara. Seguía siendo la ciudad más bonita del mundo. Solo se le había olvidado pelear."
+    }
+   ],
+   "image": "carn",
+   "from": [
+    0.3,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This man is Ludovico Manin. He is the doge number one hundred and twenty. And on the other side of the water, with an army and twenty-seven years, there is somebody called Bonaparte.",
+     "es": "Este hombre es Ludovico Manin. Es el dux número ciento veinte. Y al otro lado del agua, con un ejército y veintisiete años, hay alguien que se llama Bonaparte."
+    }
+   ],
+   "image": "manl",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The last vote",
+    "es": "El último voto"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The twelfth of May, 1797. Bonaparte wants the republic to end, and he wants it to end itself. There should be twelve hundred nobles in this room. Five hundred and thirty-seven have come. You are one of them. And suddenly, outside, there are shots.",
+     "es": "El doce de mayo de 1797. Bonaparte quiere que la república se acabe, y quiere que se acabe ella sola. En esta sala debería haber mil doscientos nobles. Han venido quinientos treinta y siete. Tú eres uno de ellos. Y de pronto, fuera, se oyen disparos."
+    }
+   ],
+   "image": "manab",
+   "from": [
+    0.3,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.8
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What do you do?",
+     "es": "¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "I vote yes, quickly, and go home",
+       "es": "Voto que sí, deprisa, y a casa"
+      },
+      "echo": {
+       "en": "So did five hundred and twelve of them.",
+       "es": "Eso hicieron quinientos doce."
+      }
+     },
+     {
+      "text": {
+       "en": "I vote no",
+       "es": "Voto que no"
+      },
+      "echo": {
+       "en": "There were twenty. Nobody remembers their names.",
+       "es": "Hubo veinte. Casi nadie recuerda cómo se llamaban."
+      }
+     },
+     {
+      "text": {
+       "en": "I go to the window and look",
+       "es": "Me asomo a la ventana"
+      },
+      "echo": {
+       "en": "If somebody had done that, he would have seen something surprising.",
+       "es": "Si alguien se hubiera asomado, habría visto algo sorprendente."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It wasn't an attack. It wasn't a revolution. They were the soldiers of Venice, who had to leave the city. They were firing into the air, to say goodbye to their flag.",
+     "es": "No era un ataque. No era una revolución. Eran los soldados de Venecia, que tenían que dejar la ciudad. Disparaban al aire, para despedirse de su bandera."
+    }
+   ],
+   "image": "wharf",
+   "from": [
+    0.35,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.4,
+    0.35,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Eleven hundred years, and it ended in a hurry, because of a salute. They say that the doge went to his room, took off the cap, and gave it to his servant. Take it, he said. I won't need it again.",
+     "es": "Mil cien años, y se acabó con prisas, por un saludo. Cuentan que el dux se fue a su cuarto, se quitó el gorro, y se lo dio al criado. Toma, le dijo. Ya no lo voy a necesitar."
+    }
+   ],
+   "image": "manab",
+   "from": [
+    0.85,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.5
+   ],
+   "after": 0.8,
+   "quote": 1,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And this is it. It is in a museum in Germany. It is a very small thing to be afraid of.",
+     "es": "Y es este. Está en un museo de Alemania. Qué poca cosa, para haber dado tanto miedo."
+    }
+   ],
+   "image": "cap",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Then Napoleon looked up, and saw four horses. Of course he did. They went to Paris, and he built an arch around them. They stood there until he lost, too.",
+     "es": "Luego Napoleón miró hacia arriba, y vio cuatro caballos. Cómo no. Se fueron a París, y les hizo un arco. Allí estuvieron hasta que él perdió también."
+    }
+   ],
+   "image": "carr",
+   "from": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.52,
+    0.27,
+    0.35
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Home",
+    "es": "En casa"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1815 they came back to Venice. In the end it was the air that beat them, the smoke of the factories. So the ones that you see outside are copies. The real ones live inside, in the dark.",
+     "es": "En 1815 volvieron a Venecia. Al final, quien pudo con ellos fue el aire, la contaminación. Así que los que se ven fuera son copias. Los de verdad viven dentro, a oscuras."
+    }
+   ],
+   "image": "mos",
+   "from": [
+    0.42,
+    0.55,
+    0.5
+   ],
+   "to": [
+    0.42,
+    0.56,
+    0.3
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Constantinople, Venice, Paris. Everybody who had them thought that it was for ever. They have seen them all go. And they still have one foot in the air, as if tomorrow they were moving again.",
+     "es": "Constantinopla, Venecia, París. Todos los que los tuvieron pensaron que era para siempre. Los han visto irse a todos. Y siguen con una pata en el aire, como si mañana les tocara otra mudanza."
+    }
+   ],
+   "image": "rep1",
+   "from": [
+    0.62,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

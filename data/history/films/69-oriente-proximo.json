@@ -1,0 +1,1313 @@
+{
+ "id": "69-oriente-proximo",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "State of Israel": "#2563eb",
+  "Arab Republic of Egypt": "#15803d",
+  "Ottoman Empire": "#b45309",
+  "State of Kuwait": "#ca8a04",
+  "Iraqi Republic": "#b91c1c",
+  "Islamic Republic of Iran": "#0f766e",
+  "Kingdom of Jordan": "#7c3aed"
+ },
+ "images": {
+  "nuns": {
+   "file": "Flickr - Government Press Office (GPO) - Nuns crossing the Mandelbaum gate.jpg",
+   "author": "Fritz Cohen, GPO",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Nuns crossing between the two halves of Jerusalem, 1964",
+    "es": "Monjas que cruzan entre las dos mitades de Jerusalén, 1964"
+   }
+  },
+  "nun": {
+   "file": "Flickr - Government Press Office (GPO) - A nun leaving the Mandelbaum gate.jpg",
+   "author": "Moshe Pridan, GPO",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A nun at the Mandelbaum Gate, 1965",
+    "es": "Una monja en la puerta de Mandelbaum, 1965"
+   }
+  },
+  "man": {
+   "file": "Mandelbaum Gate 1964.jpg",
+   "author": "Moshe Pridan, GPO",
+   "license": "Public domain",
+   "caption": {
+    "en": "The only door between the two Jerusalems, 1964",
+    "es": "La única puerta entre las dos Jerusalén, 1964"
+   }
+  },
+  "det": {
+   "file": "Dayan and el Tell PA-5737197.jpg",
+   "author": "Moshe Dayan",
+   "license": "Public domain",
+   "caption": {
+    "en": "Abdullah el-Tell and Moshe Dayan, Jerusalem, 30 November 1948",
+    "es": "Abdullah el-Tell y Moshé Dayán, Jerusalén, 30 de noviembre de 1948"
+   }
+  },
+  "sykes": {
+   "file": "MPK1-426 Sykes Picot Agreement Map signed 8 May 1916.jpg",
+   "author": "Royal Geographical Society (Map), Mark Sykes & François Georges-Picot (Annotations)",
+   "license": "Public domain",
+   "caption": {
+    "en": "The map signed by Sykes and Picot, 1916",
+    "es": "El mapa firmado por Sykes y Picot, 1916"
+   }
+  },
+  "picot": {
+   "file": "François Georges-Picot cropped.JPG",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "François Georges-Picot",
+    "es": "François Georges-Picot"
+   }
+  },
+  "balf": {
+   "file": "Balfour declaration unmarked.jpg",
+   "author": "United Kingdom Government signed by Arthur Balfour",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Balfour letter, 2 November 1917",
+    "es": "La carta de Balfour, 2 de noviembre de 1917"
+   }
+  },
+  "part": {
+   "file": "UN Palestine Partition Versions 1947.jpg",
+   "author": "Zero0000A/RES/181(II)",
+   "license": "Public domain",
+   "caption": {
+    "en": "The United Nations plan, 1947",
+    "es": "El plan de las Naciones Unidas, 1947"
+   }
+  },
+  "refu": {
+   "file": "Haifa 1948 expulsion.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Palestinians leaving Haifa, 1948",
+    "es": "Palestinos que dejan Haifa, 1948"
+   }
+  },
+  "cmdr": {
+   "file": "ISRAEL-JORDAN LOCAL COMMANDERS, ARMISTICE COMMUISSION, D770-016.jpg",
+   "author": "Teddy Brauner, GPO",
+   "license": "Public domain",
+   "caption": {
+    "en": "Israeli and Jordanian officers talk about the line, 1953",
+    "es": "Oficiales israelíes y jordanos hablan de la línea, 1953"
+   }
+  },
+  "less": {
+   "file": "Statue of de Lesseps.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The statue of Ferdinand de Lesseps, Port Said",
+    "es": "La estatua de Ferdinand de Lesseps, Port Said"
+   }
+  },
+  "smoke": {
+   "file": "Port Said from air.jpg",
+   "author": "Fleet Air Arm official photographer",
+   "license": "Public domain",
+   "caption": {
+    "en": "Port Said, November 1956",
+    "es": "Port Said, noviembre de 1956"
+   }
+  },
+  "gate": {
+   "file": "Flickr - Israel Defense Forces - Life of Lt. Gen. Yitzhak Rabin, 7th IDF Chief of Staff in photos (14).jpg",
+   "author": "Ilan Bruner (אילן ברונר)",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Narkiss, Dayan and Rabin, Jerusalem, June 1967",
+    "es": "Narkiss, Dayán y Rabin, Jerusalén, junio de 1967"
+   }
+  },
+  "bridge": {
+   "file": "Palestine refugees flee across the Allenby Bridge during the second Arab-Israeli hostilities in 1967.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0 igo",
+   "caption": {
+    "en": "Palestinians crossing the river Jordan, 1967",
+    "es": "Palestinos que cruzan el río Jordán, 1967"
+   }
+  },
+  "three": {
+   "file": "Camp David, Menachem Begin, Anwar Sadat, 1978.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Sadat, Carter and Begin at Camp David, September 1978",
+    "es": "Sadat, Carter y Begin en Camp David, septiembre de 1978"
+   }
+  },
+  "dayc": {
+   "file": "Vance and Dayan at Camp David, September 16, 1978 (10729481024).jpg",
+   "author": "Jimmy Carter Library, CIA",
+   "license": "Public domain",
+   "caption": {
+    "en": "Dayan, on the right, at Camp David",
+    "es": "Dayán, a la derecha, en Camp David"
+   }
+  },
+  "shah": {
+   "file": "Shah Mohammad Reza Pahlavi, 1973.jpg",
+   "author": "Ghazarians",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mohammad Reza Pahlavi, shah of Iran",
+    "es": "Mohamed Reza Pahlaví, sah de Irán"
+   }
+  },
+  "khom": {
+   "file": "Ruhollah Khomeini press conference of 17 January 1979, Neauphle-le-Château.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Khomeini in France, January 1979",
+    "es": "Jomeini en Francia, enero de 1979"
+   }
+  },
+  "fires": {
+   "file": "USAF F-16A F-15C F-15E Desert Storm edit2.jpg",
+   "author": "US Air Force",
+   "license": "Public domain",
+   "caption": {
+    "en": "Oil wells on fire in Kuwait, 1991",
+    "es": "Pozos de petróleo ardiendo en Kuwait, 1991"
+   }
+  },
+  "hands": {
+   "file": "Bill Clinton, Yitzhak Rabin, Yasser Arafat at the White House 1993-09-13.jpg",
+   "author": "Vince Musi / The White House",
+   "license": "Public domain",
+   "caption": {
+    "en": "Rabin, Clinton and Arafat, 13 September 1993",
+    "es": "Rabin, Clinton y Arafat, 13 de septiembre de 1993"
+   }
+  },
+  "areac": {
+   "file": "Restricted space in the West Bank, Area C.png",
+   "author": "UN - OCHA oPt",
+   "license": "Public domain",
+   "caption": {
+    "en": "The West Bank, 2011. In blue, Area C",
+    "es": "Cisjordania, 2011. En azul, el Área C"
+   }
+  }
+ },
+ "videos": {
+  "suez": {
+   "file": "1956-11-12 Near East Crisis.ogv",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/66/1956-11-12_Near_East_Crisis.ogv/1956-11-12_Near_East_Crisis.ogv.240p.vp9.webm#t=25",
+   "author": "Universal",
+   "license": "Public domain",
+   "caption": {
+    "en": "Port Said, November 1956",
+    "es": "Port Said, noviembre de 1956"
+   }
+  },
+  "khv": {
+   "file": "People on The path of welcoming Imam Khomeini .webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5e/People_on_The_path_of_welcoming_Imam_Khomeini_.webm/People_on_The_path_of_welcoming_Imam_Khomeini_.webm.480p.vp9.webm#t=18",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tehran, 1 February 1979",
+    "es": "Teherán, 1 de febrero de 1979"
+   }
+  },
+  "oslo": {
+   "file": "Signing of the Israeli-Palestinian Declaration of Principles.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b3/Signing_of_the_Israeli-Palestinian_Declaration_of_Principles.webm/Signing_of_the_Israeli-Palestinian_Declaration_of_Principles.webm.480p.vp9.webm",
+   "author": "White House Television",
+   "license": "Public domain",
+   "caption": {
+    "en": "The White House, 13 September 1993",
+    "es": "La Casa Blanca, 13 de septiembre de 1993"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Jerusalem, in the nineteen fifties. A patient is standing at the window of the French hospital. And his false teeth fall out.",
+     "es": "Jerusalén, en los años cincuenta. Un paciente está en la ventana del hospital francés. Y se le cae la dentadura."
+    }
+   ],
+   "image": "man",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.45,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It should take one minute to pick them up. But they have landed in no man's land, between two armies. A nun has to go out with a white flag to look for them.",
+     "es": "Recogerla debería ser cosa de un minuto. Pero ha caído en tierra de nadie, entre dos ejércitos. Una monja tiene que salir con una bandera blanca a buscarla."
+    }
+   ],
+   "image": "nuns",
+   "from": [
+    0.4,
+    0.65,
+    0.9
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.55
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The border under that window was drawn by two men, with two soft pencils.",
+     "es": "La frontera que pasa bajo esa ventana la dibujaron dos hombres, con dos lápices blandos."
+    }
+   ],
+   "image": "det",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.42,
+    0.65,
+    0.5
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Middle East in the 20th century",
+    "es": "Oriente Próximo en el siglo XX"
+   },
+   "subtitle": {
+    "en": "The width of a pencil",
+    "es": "El grosor de un lápiz"
+   },
+   "after": 2.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "For four hundred years this was one country, the Ottoman Empire. In 1915 it is losing a world war. And in London, people have started to look at the map.",
+     "es": "Durante cuatrocientos años, esto fue un solo país, el Imperio otomano. En 1915 está perdiendo una guerra mundial. Y en Londres han empezado a mirar el mapa."
+    }
+   ],
+   "map": {
+    "year": 1900,
+    "from": [
+     37,
+     34,
+     3.4
+    ],
+    "to": [
+     39,
+     34,
+     4.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1915",
+     "es": "1915"
+    }
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The first line",
+    "es": "La primera línea"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A young politician, Mark Sykes, says where he would like to draw a line. From the E in Acre, to the last K in Kirkuk.",
+     "es": "Un político joven, Mark Sykes, dice por dónde le gustaría trazar una línea. Desde la E de Acre hasta la última K de Kirkuk."
+    }
+   ],
+   "map": {
+    "year": 1900,
+    "from": [
+     39.7,
+     34.2,
+     4.4
+    ],
+    "to": [
+     39.7,
+     34.2,
+     4.7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "December 1915",
+     "es": "Diciembre de 1915"
+    },
+    "route": [
+     [
+      [
+       35.07,
+       32.93
+      ],
+      [
+       44.39,
+       35.47
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       35.07,
+       32.93
+      ],
+      "label": {
+       "en": "Acre",
+       "es": "Acre"
+      }
+     },
+     {
+      "at": [
+       44.39,
+       35.47
+      ],
+      "label": {
+       "en": "Kirkuk",
+       "es": "Kirkuk"
+      }
+     }
+    ]
+   },
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "He agrees it with a Frenchman, François Georges-Picot. The north for France. The south for Britain.",
+     "es": "Lo acuerda con un francés, François Georges-Picot. El norte, para Francia. El sur, para Gran Bretaña."
+    }
+   ],
+   "image": "picot",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.48,
+    0.32,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is the map. It is secret, because at the same time Britain is promising the Arabs their independence, if they rise against the Ottomans.",
+     "es": "Este es el mapa. Es secreto, porque a la vez Gran Bretaña está prometiendo a los árabes la independencia, si se levantan contra los otomanos."
+    }
+   ],
+   "image": "sykes",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.55,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And a year later, a third promise. Sixty-seven words, in a letter. Britain will support a national home for the Jewish people in Palestine.",
+     "es": "Y un año después, una tercera promesa. Sesenta y siete palabras, en una carta. Gran Bretaña apoyará un hogar nacional para el pueblo judío en Palestina."
+    }
+   ],
+   "image": "balf",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.36,
+    0.42,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nine out of ten people who live there are Arabs. The letter doesn't name them. It calls them “existing non-Jewish communities.”",
+     "es": "Nueve de cada diez personas que viven allí son árabes. La carta no los nombra. Los llama «comunidades no judías existentes»."
+    }
+   ],
+   "image": "balf",
+   "from": [
+    0.34,
+    0.55,
+    0.95
+   ],
+   "to": [
+    0.34,
+    0.59,
+    0.78
+   ],
+   "after": 1.1,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "One land. Two peoples. Jews come in their hundreds of thousands, and after the Holocaust, many have nowhere else to go. In 1947 the United Nations takes out its own pencil.",
+     "es": "Una tierra. Dos pueblos. Llegan cientos de miles de judíos y, después del Holocausto, muchos no tienen otro sitio adonde ir. En 1947, las Naciones Unidas sacan su propio lápiz."
+    }
+   ],
+   "image": "part",
+   "from": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.48,
+    0.35,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The pencils",
+    "es": "Los lápices"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "An Arab state, in orange. A Jewish state, in green. The Jewish leaders accept it. The Arab leaders reject it. In May 1948 Israel declares its independence, and five Arab armies go in.",
+     "es": "Un estado árabe, en naranja. Un estado judío, en verde. Los dirigentes judíos lo aceptan. Los árabes lo rechazan. En mayo de 1948, Israel declara su independencia, y cinco ejércitos árabes entran."
+    }
+   ],
+   "image": "part",
+   "from": [
+    0.5,
+    0.3,
+    0.45
+   ],
+   "to": [
+    0.45,
+    0.6,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Israel wins. And some seven hundred and fifty thousand Palestinians flee, or are driven out of their homes. They call it the Nakba. The catastrophe.",
+     "es": "Israel gana. Y unos setecientos cincuenta mil palestinos huyen, o son expulsados de sus casas. Lo llaman la Nakba. La catástrofe."
+    }
+   ],
+   "image": "refu",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "after": 1.2,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In those years, a similar number of Jews leave the Arab countries. Many of them are also forced to.",
+     "es": "En esos años, un número parecido de judíos deja los países árabes. A muchos también los obligan."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     38,
+     32,
+     3.4
+    ],
+    "to": [
+     36,
+     32,
+     4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1948 – 1951",
+     "es": "1948 – 1951"
+    },
+    "route": [
+     [
+      [
+       44.37,
+       33.31
+      ],
+      [
+       39,
+       33
+      ],
+      [
+       34.9,
+       32
+      ]
+     ],
+     [
+      [
+       31.24,
+       30.04
+      ],
+      [
+       33,
+       31.4
+      ],
+      [
+       34.8,
+       31.9
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       44.37,
+       33.31
+      ],
+      "label": {
+       "en": "Baghdad",
+       "es": "Bagdad"
+      }
+     },
+     {
+      "at": [
+       31.24,
+       30.04
+      ],
+      "label": {
+       "en": "Cairo",
+       "es": "El Cairo"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The thirtieth of November, 1948. An empty house in Jerusalem, on the front line. A Jordanian, Abdullah el-Tell, and an Israeli with a black patch on his eye. Moshe Dayan.",
+     "es": "Treinta de noviembre de 1948. Una casa vacía de Jerusalén, en primera línea. Un jordano, Abdullah el-Tell, y un israelí con un parche negro en el ojo. Moshé Dayán."
+    }
+   ],
+   "image": "det",
+   "from": [
+    0.22,
+    0.45,
+    0.75
+   ],
+   "to": [
+    0.72,
+    0.42,
+    0.6
+   ],
+   "after": 0.9,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They put a map down, and each one marks where his soldiers are. One in green, one in red. It isn't meant to last. So nobody worries about how thick the pencils are.",
+     "es": "Ponen un mapa, y cada uno marca dónde están sus soldados. Uno en verde y otro en rojo. No está pensado para durar. Así que a nadie le preocupa lo gruesos que son los lápices."
+    }
+   ],
+   "image": "det",
+   "from": [
+    0.42,
+    0.65,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "On the map, the line is four millimetres wide. And in the street?",
+     "es": "En el mapa, la línea mide cuatro milímetros de ancho. ¿Y en la calle?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "As wide as a wall",
+       "es": "Lo que un muro"
+      },
+      "echo": {
+       "en": "Much more. Up to eighty metres. A whole row of houses fits under the pencil.",
+       "es": "Mucho más. Hasta ochenta metros. Bajo el lápiz cabe una fila entera de casas."
+      }
+     },
+     {
+      "text": {
+       "en": "As wide as a row of houses",
+       "es": "Lo que una fila de casas"
+      },
+      "echo": {
+       "en": "Yes. Up to eighty metres. There are streets, and homes, under the pencil.",
+       "es": "Sí. Hasta ochenta metros. Bajo el lápiz hay calles, y casas."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It lasts for almost nineteen years. One family lives inside the line, and refuses to leave. And year after year, officers from both sides meet to argue about it.",
+     "es": "Dura casi diecinueve años. Una familia vive dentro de la línea, y se niega a irse. Y, año tras año, oficiales de los dos lados se reúnen para discutir por ella."
+    }
+   ],
+   "image": "cmdr",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Another line is made of water. In 1956 the president of Egypt, Nasser, takes the Suez Canal from the British and the French.",
+     "es": "Otra línea es de agua. En 1956, el presidente de Egipto, Nasser, les quita el canal de Suez a los británicos y a los franceses."
+    }
+   ],
+   "image": "less",
+   "from": [
+    0.5,
+    0.35,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Six days",
+    "es": "Seis días"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Israel, Britain and France attack. The United States makes them go home. And Nasser, who lost the battle, has won.",
+     "es": "Israel, Gran Bretaña y Francia atacan. Estados Unidos les obliga a volver a casa. Y Nasser, que perdió la batalla, ha ganado."
+    }
+   ],
+   "video": "suez",
+   "start": 44,
+   "image": "smoke",
+   "from": [
+    0.55,
+    0.45,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "June, 1967. Egypt has closed the sea to Israeli ships, and sent its army to the border. Israel strikes first. In six days it takes the Sinai, Gaza, the West Bank and the Golan.",
+     "es": "Junio de 1967. Egipto ha cerrado el mar a los barcos israelíes y ha enviado su ejército a la frontera. Israel golpea primero. En seis días toma el Sinaí, Gaza, Cisjordania y el Golán."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     34.6,
+     31,
+     5.2
+    ],
+    "to": [
+     34.6,
+     31,
+     5.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "5 – 10 June 1967",
+     "es": "5 – 10 de junio de 1967"
+    },
+    "marks": [
+     {
+      "at": [
+       33.6,
+       29.6
+      ],
+      "label": {
+       "en": "Sinai",
+       "es": "Sinaí"
+      }
+     },
+     {
+      "at": [
+       34.4,
+       31.4
+      ],
+      "label": {
+       "en": "Gaza",
+       "es": "Gaza"
+      }
+     },
+     {
+      "at": [
+       35.3,
+       32.2
+      ],
+      "label": {
+       "en": "West Bank",
+       "es": "Cisjordania"
+      }
+     },
+     {
+      "at": [
+       35.8,
+       33
+      ],
+      "label": {
+       "en": "Golan",
+       "es": "Golán"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And this man walks into the old city, over his own line. The one with the pencil. He is the minister of defence now.",
+     "es": "Y este hombre entra en la ciudad vieja, por encima de su propia línea. El del lápiz. Ahora es ministro de Defensa."
+    }
+   ],
+   "image": "gate",
+   "from": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.57,
+    0.52,
+    0.4
+   ],
+   "after": 0.9,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Look at the soldier on the right, too. His name is Yitzhak Rabin. We will see him again.",
+     "es": "Mira también al soldado de la derecha. Se llama Isaac Rabin. Lo volveremos a ver."
+    }
+   ],
+   "image": "gate",
+   "from": [
+    0.7,
+    0.52,
+    0.4
+   ],
+   "to": [
+    0.84,
+    0.45,
+    0.3
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "For the Palestinians it is the second time. Some three hundred thousand cross the river Jordan, over a broken bridge. The other seven hundred thousand stay, under an army that isn't theirs.",
+     "es": "Para los palestinos es la segunda vez. Unos trescientos mil cruzan el río Jordán por un puente roto. Los otros setecientos mil se quedan, bajo un ejército que no es el suyo."
+    }
+   ],
+   "image": "bridge",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.5,
+    0.8
+   ],
+   "after": 1.2,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Can a line be rubbed out without a war? Once, it was. In 1978 Egypt and Israel spend twelve days shut in a house in the woods, with the president of the United States.",
+     "es": "¿Se puede borrar una línea sin una guerra? Una vez se hizo. En 1978, Egipto e Israel pasan doce días encerrados en una casa en el bosque, con el presidente de Estados Unidos."
+    }
+   ],
+   "image": "three",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.6,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The rubber",
+    "es": "La goma"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Israel will give back the Sinai. Egypt will be the first Arab country to make peace with it. And look who is walking there, on the right.",
+     "es": "Israel devolverá el Sinaí. Egipto será el primer país árabe que hace las paces con él. Y mira quién pasea por ahí, a la derecha."
+    }
+   ],
+   "image": "dayc",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.7,
+    0.32,
+    0.4
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "But no Palestinian is in the room. And three years later, Egyptian extremists who hate that peace kill the president, Anwar Sadat.",
+     "es": "Pero en la sala no hay ningún palestino. Y tres años después, unos extremistas egipcios que odian esa paz matan al presidente, Anuar el Sadat."
+    }
+   ],
+   "image": "three",
+   "from": [
+    0.24,
+    0.45,
+    0.95
+   ],
+   "to": [
+    0.24,
+    0.35,
+    0.7
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Some things can't be drawn on a map. In Iran, the king has oil, an army, and the friendship of the United States.",
+     "es": "Hay cosas que no se pueden dibujar en un mapa. En Irán, el rey tiene petróleo, un ejército y la amistad de Estados Unidos."
+    }
+   ],
+   "image": "shah",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Outside the map",
+    "es": "Fuera del mapa"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "And an old man, in exile, has cassettes. His sermons go from hand to hand.",
+     "es": "Y un anciano, en el exilio, tiene cintas de casete. Sus sermones pasan de mano en mano."
+    }
+   ],
+   "image": "khom",
+   "from": [
+    0.35,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.35,
+    0.42,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1979 the king leaves, and Khomeini comes home. Millions of people are waiting for him. Iran becomes an Islamic republic.",
+     "es": "En 1979 el rey se va, y Jomeini vuelve a casa. Lo esperan millones de personas. Irán se convierte en una república islámica."
+    }
+   ],
+   "video": "khv",
+   "start": 44,
+   "map": {
+    "year": 1980,
+    "from": [
+     53,
+     33,
+     3.6
+    ],
+    "to": [
+     52,
+     34.5,
+     4.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1 February 1979",
+     "es": "1 de febrero de 1979"
+    },
+    "marks": [
+     {
+      "at": [
+       51.39,
+       35.69
+      ],
+      "label": {
+       "en": "Tehran",
+       "es": "Teherán"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Kuwait also came out of a pencil. In 1922 a British official drew its border on a map. Kuwait lost two thirds of its land, and nobody had asked it.",
+     "es": "Kuwait también salió de un lápiz. En 1922, un funcionario británico trazó su frontera en un mapa. Kuwait perdió dos tercios de su tierra, y nadie le había preguntado."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     48,
+     28.5,
+     4.8
+    ],
+    "to": [
+     47.9,
+     29.2,
+     6.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Kuwait",
+     "es": "Kuwait"
+    },
+    "marks": [
+     {
+      "at": [
+       47.98,
+       29.37
+      ],
+      "label": {
+       "en": "Kuwait",
+       "es": "Kuwait"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1990 Saddam Hussein, the ruler of Iraq, rubs it out. He sends in his army, and says that Kuwait is a province of his.",
+     "es": "En 1990 Sadam Huseín, el hombre que manda en Irak, lo borra. Mete a su ejército y dice que Kuwait es una provincia suya."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     46.5,
+     31,
+     4.8
+    ],
+    "to": [
+     47.2,
+     30.3,
+     5.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "2 August 1990",
+     "es": "2 de agosto de 1990"
+    },
+    "route": [
+     [
+      [
+       44.37,
+       33.31
+      ],
+      [
+       46.3,
+       31
+      ],
+      [
+       47.7,
+       30.2
+      ],
+      [
+       47.98,
+       29.37
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       44.37,
+       33.31
+      ],
+      "label": {
+       "en": "Baghdad",
+       "es": "Bagdad"
+      }
+     },
+     {
+      "at": [
+       47.98,
+       29.37
+      ],
+      "label": {
+       "en": "Kuwait",
+       "es": "Kuwait"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Forty-two countries put the line back. As they leave, the Iraqi soldiers set fire to the oil.",
+     "es": "Cuarenta y dos países vuelven a poner la línea. Al irse, los soldados iraquíes prenden fuego al petróleo."
+    }
+   ],
+   "image": "fires",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.2,
+    0.55,
+    0.85
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Washington, September 1993. After secret talks in Norway, Israel and the Palestinians recognise each other for the first time. There is a table, a pen, and a very uncomfortable man.",
+     "es": "Washington, septiembre de 1993. Después de conversaciones secretas en Noruega, Israel y los palestinos se reconocen por primera vez. Hay una mesa, una pluma y un hombre muy incómodo."
+    }
+   ],
+   "video": "oslo",
+   "start": 2126,
+   "image": "hands",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The handshake",
+    "es": "El apretón de manos"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It is the soldier from the gate. Rabin is prime minister, and in front of him is Yasser Arafat, his old enemy. Arafat puts out his hand. Rabin doesn't move. The president has to give him a little push.",
+     "es": "Es el soldado de la puerta. Rabin es primer ministro, y delante tiene a Yasir Arafat, su viejo enemigo. Arafat tiende la mano. Rabin no se mueve. El presidente tiene que darle un empujoncito."
+    }
+   ],
+   "video": "oslo",
+   "start": 2214,
+   "image": "hands",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.4
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "Two years later, Rabin is dead. He wasn't killed by a Palestinian. He was killed by an Israeli who didn't want that peace.",
+     "es": "Dos años después, Rabin está muerto. No lo mató un palestino. Lo mató un israelí que no quería esa paz."
+    }
+   ],
+   "image": "hands",
+   "from": [
+    0.36,
+    0.35,
+    0.65
+   ],
+   "to": [
+    0.345,
+    0.3,
+    0.45
+   ],
+   "after": 1.5,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the Palestinian side, others answered with bombs. The next line was going to be drawn in five years. This is what was left. In all the blue part, Israel is still in control.",
+     "es": "En el lado palestino, otros respondieron con bombas. La siguiente línea se iba a trazar en cinco años. Esto es lo que quedó. En toda la parte azul sigue mandando Israel."
+    }
+   ],
+   "image": "areac",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And the pencils? In 2001, a traffic court in Jerusalem had to study that old map, to know where the line was. The pencils, it says, were three or four millimetres thick.",
+     "es": "¿Y los lápices? En 2001, un juzgado de tráfico de Jerusalén tuvo que estudiar aquel mapa viejo para saber por dónde pasaba la línea. Los lápices, dice, tenían tres o cuatro milímetros de grosor."
+    }
+   ],
+   "image": "man",
+   "from": [
+    0.75,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Under the line",
+    "es": "Debajo de la línea"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Lines are nearly always drawn on a map. And there is always somebody living underneath.",
+     "es": "Las líneas casi siempre se dibujan sobre un mapa. Y debajo siempre vive alguien."
+    }
+   ],
+   "image": "nun",
+   "from": [
+    0.45,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.6
+  }
+ ]
+}

@@ -1,0 +1,1149 @@
+{
+ "id": "68-carrera-espacial",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Union of Soviet Socialist Republics": "#b91c1c",
+  "United States of America": "#2563eb",
+  "United States": "#2563eb"
+ },
+ "images": {
+  "buzz": {
+   "file": "Buzz Aldrin and Apollo 11 Lunar Lander, AS11-40-5927.jpg",
+   "author": "Neil Armstrong",
+   "license": "Public domain",
+   "caption": {
+    "en": "Buzz Aldrin beside the Eagle",
+    "es": "Buzz Aldrin junto al Eagle"
+   }
+  },
+  "man": {
+   "file": "A Man on the Moon, AS11-40-5903.jpg",
+   "author": "Neil Armstrong",
+   "license": "Public domain",
+   "caption": {
+    "en": "Buzz Aldrin on the Moon",
+    "es": "Buzz Aldrin en la Luna"
+   }
+  },
+  "spu": {
+   "file": "Первый в мире искусственный спутник Земли.jpg",
+   "author": "Andrey Butko",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A copy of Sputnik 1",
+    "es": "Una copia del Sputnik 1"
+   }
+  },
+  "laika": {
+   "file": "Laika in 1957.jpg",
+   "author": "Музей космонавтики / Главархив Москвы",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Laika, 1957",
+    "es": "Laika, 1957"
+   }
+  },
+  "gyoung": {
+   "file": "Yuri Gagarin como cadete del club de vuelo de Saratov.jpg",
+   "author": "Алексеев Ю.А.",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Yuri Gagarin learning to fly",
+    "es": "Yuri Gagarin aprendiendo a volar"
+   }
+  },
+  "gag": {
+   "file": "Гагарин перед полётом.jpg",
+   "author": "Минобороны РФ / РИА Новости",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Gagarin on the morning of the flight, 12 April 1961",
+    "es": "Gagarin la mañana del vuelo, 12 de abril de 1961"
+   }
+  },
+  "gag2": {
+   "file": "Космонавт Юрий Гагарин.jpg",
+   "author": "ТАСС",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Yuri Gagarin",
+    "es": "Yuri Gagarin"
+   }
+  },
+  "caps": {
+   "file": "Gagarin Capsule.jpg",
+   "author": "SiefkinDR",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The capsule of Vostok 1",
+    "es": "La cápsula de la Vostok 1"
+   }
+  },
+  "stad": {
+   "file": "JFKWHP-KN-C23687 Address at Rice University.jpg",
+   "author": "White House photographer",
+   "license": "Public domain",
+   "caption": {
+    "en": "Rice University stadium, Houston, 1962",
+    "es": "El estadio de la Universidad Rice, Houston, 1962"
+   }
+  },
+  "ap1": {
+   "file": "Apollo 1 Prime Crew - GPN-2000-001159.jpg",
+   "author": "NASA",
+   "license": "Public domain",
+   "caption": {
+    "en": "White, Grissom and Chaffee, the crew of Apollo 1",
+    "es": "White, Grissom y Chaffee, la tripulación del Apolo 1"
+   }
+  },
+  "fire": {
+   "file": "Apollo 1 fire.jpg",
+   "author": "NASA",
+   "license": "Public domain",
+   "caption": {
+    "en": "Inside Apollo 1, after the fire",
+    "es": "El interior del Apolo 1, después del incendio"
+   }
+  },
+  "kom": {
+   "file": "Komarov cropped.jpg",
+   "author": "Alexander Mokletsov, RIA Novosti",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Vladimir Komarov",
+    "es": "Vladímir Komarov"
+   }
+  },
+  "group": {
+   "file": "Soviet Cosmonauts 1960s.jpg",
+   "author": "mos.ru",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Soviet cosmonauts in the nineteen sixties",
+    "es": "Cosmonautas soviéticos en los años sesenta"
+   }
+  },
+  "borm": {
+   "file": "Astronaut Frank Borman brengt bezoek aan Europees Ruimtevaartcentrum te Noordwij, Bestanddeelnr 922-0901.jpg",
+   "author": "Anefo, Nationaal Archief",
+   "license": "CC0",
+   "caption": {
+    "en": "Frank Borman, 1969",
+    "es": "Frank Borman, 1969"
+   }
+  },
+  "crew": {
+   "file": "Apollo 11 Crew.jpg",
+   "author": "NASA",
+   "license": "Public domain",
+   "caption": {
+    "en": "Armstrong, Collins and Aldrin",
+    "es": "Armstrong, Collins y Aldrin"
+   }
+  },
+  "launch": {
+   "file": "Apollo 11 Launch - GPN-2000-000630.jpg",
+   "author": "NASA",
+   "license": "Public domain",
+   "caption": {
+    "en": "Florida, 16 July 1969",
+    "es": "Florida, 16 de julio de 1969"
+   }
+  },
+  "capcom": {
+   "file": "Duke, Lovell and Haise at the Apollo 11 Capcom, Johnson Space Center, Houston, Texas - 19690720.jpg",
+   "author": "Photographer from the National Aeronautics and Space Administration (NASA) (http://www.nasa.gov), not named at the NASA website.",
+   "license": "Public domain",
+   "caption": {
+    "en": "Houston, during the landing, 20 July 1969",
+    "es": "Houston, durante el aterrizaje, 20 de julio de 1969"
+   }
+  },
+  "step": {
+   "file": "Apollo 11 first step.jpg",
+   "author": "National Aeronautics and Space Administration",
+   "license": "Public domain",
+   "caption": {
+    "en": "The first step, on television",
+    "es": "El primer paso, en televisión"
+   }
+  },
+  "boot": {
+   "file": "Buzz Aldrin's bootprint on the Moon, AS11-40-5877.jpg",
+   "author": "Buzz Aldrin",
+   "license": "Public domain",
+   "caption": {
+    "en": "A footprint of Buzz Aldrin",
+    "es": "Una huella de Buzz Aldrin"
+   }
+  },
+  "earth": {
+   "file": "Earth, Moon and Lunar Module, AS11-44-6643 c.jpg",
+   "author": "NASA / Apollo 11",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Eagle leaves the Moon, 21 July 1969",
+    "es": "El Eagle deja la Luna, 21 de julio de 1969"
+   }
+  },
+  "leo": {
+   "file": "Alexei Leonov.jpg",
+   "author": "This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: S74-20824.",
+   "license": "Public domain",
+   "caption": {
+    "en": "Alexei Leonov, 1974",
+    "es": "Alexéi Leónov, 1974"
+   }
+  },
+  "hand": {
+   "file": "ASTP handshake - cropped.jpg",
+   "author": "NASA",
+   "license": "Public domain",
+   "caption": {
+    "en": "Stafford and Leonov, 17 July 1975",
+    "es": "Stafford y Leónov, 17 de julio de 1975"
+   }
+  },
+  "slay": {
+   "file": "Astronaut Donald K. Slayton and cosmonaut Aleksey A. Leonov in the Soyuz Orbital Module.jpg",
+   "author": "NASA",
+   "license": "Public domain",
+   "caption": {
+    "en": "Deke Slayton and Alexei Leonov in the Soyuz",
+    "es": "Deke Slayton y Alexéi Leónov en la Soyuz"
+   }
+  },
+  "lro": {
+   "file": "Apollo11-LRO-March2012.jpg",
+   "author": "NASA/GSFC/Arizona State University",
+   "license": "Public domain",
+   "caption": {
+    "en": "The landing place, seen from orbit in 2012",
+    "es": "El lugar del aterrizaje, visto desde la órbita en 2012"
+   }
+  }
+ },
+ "videos": {
+  "rice": {
+   "file": "President Kennedy's Speech at Rice University.ogv",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/16/President_Kennedy%27s_Speech_at_Rice_University.ogv/President_Kennedy%27s_Speech_at_Rice_University.ogv.480p.vp9.webm#t=110",
+   "author": "NASA Video",
+   "license": "Public domain",
+   "caption": {
+    "en": "Kennedy in Houston, 12 September 1962",
+    "es": "Kennedy en Houston, 12 de septiembre de 1962"
+   }
+  },
+  "gagv": {
+   "file": "1961-04-19 First Pictures-Yuri Gagarin-selection.ogv",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/73/1961-04-19_First_Pictures-Yuri_Gagarin-selection.ogv/1961-04-19_First_Pictures-Yuri_Gagarin-selection.ogv.480p.vp9.webm#t=8",
+   "author": "Universal Newsreel",
+   "license": "Public domain",
+   "caption": {
+    "en": "Moscow, April 1961",
+    "es": "Moscú, abril de 1961"
+   }
+  },
+  "down": {
+   "file": "AP11 FINAL APPROACH.ogv",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/19/AP11_FINAL_APPROACH.ogv/AP11_FINAL_APPROACH.ogv.240p.vp9.webm#t=27",
+   "author": "René and Jonathan Cantin / Apollo Lunar Surface Journal",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last minutes, from the window of the Eagle",
+    "es": "Los últimos minutos, desde la ventana del Eagle"
+   }
+  },
+  "stepv": {
+   "file": "Apollo 11 Landing - first steps on the moon.ogv",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/Apollo_11_Landing_-_first_steps_on_the_moon.ogv/Apollo_11_Landing_-_first_steps_on_the_moon.ogv.240p.vp9.webm",
+   "author": "National Aeronautics and Space Administration",
+   "license": "Public domain",
+   "caption": {
+    "en": "The television pictures, 20 July 1969",
+    "es": "Las imágenes de la televisión, 20 de julio de 1969"
+   }
+  },
+  "joint": {
+   "file": "US Soviet Joint Space Mission 1975.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/92/US_Soviet_Joint_Space_Mission_1975.webm/US_Soviet_Joint_Space_Mission_1975.webm.240p.vp9.webm#t=70",
+   "author": "NASA",
+   "license": "Public domain",
+   "caption": {
+    "en": "The meeting in orbit, in a NASA film of 1975",
+    "es": "El encuentro en órbita, en una película de la NASA de 1975"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "The Moon, the twentieth of July, 1969. Two men have been walking on it for two hours. Now it is time to go.",
+     "es": "La Luna, 20 de julio de 1969. Dos hombres llevan dos horas caminando por ella. Es hora de irse."
+    }
+   ],
+   "image": "buzz",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.47,
+    0.6,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Buzz Aldrin is already on the ladder when Neil Armstrong asks him something.",
+     "es": "Buzz Aldrin ya está en la escalera cuando Neil Armstrong le pregunta una cosa."
+    }
+   ],
+   "image": "man",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.53,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“How about that package out of your sleeve?”",
+     "es": "«¿Y el paquete que llevas en la manga?»"
+    }
+   ],
+   "image": "man",
+   "from": [
+    0.53,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.35
+   ],
+   "after": 1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They had forgotten it. And they don't want to talk about what is inside, because the whole world is listening.",
+     "es": "Se les había olvidado. Y no quieren hablar de lo que hay dentro, porque los está escuchando el mundo entero."
+    }
+   ],
+   "image": "boot",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Space Race",
+    "es": "La carrera espacial"
+   },
+   "subtitle": {
+    "en": "The package",
+    "es": "El paquete"
+   },
+   "after": 2.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Twelve years earlier. The Soviet Union puts a metal ball in the sky. It is fifty-eight centimetres wide, and it only knows how to say one thing. Beep. Beep. Beep.",
+     "es": "Doce años antes. La Unión Soviética pone una bola de metal en el cielo. Mide cincuenta y ocho centímetros, y solo sabe decir una cosa. Bip. Bip. Bip."
+    }
+   ],
+   "image": "spu",
+   "from": [
+    0.3,
+    0.45,
+    1
+   ],
+   "to": [
+    0.28,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The first name",
+    "es": "El primer nombre"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "America is terrified. A rocket that can carry that can also carry a bomb. And a month later, there is a dog up there.",
+     "es": "Estados Unidos está aterrado. Un cohete que puede llevar eso también puede llevar una bomba. Y un mes después, ahí arriba hay un perro."
+    }
+   ],
+   "image": "laika",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Laika was a stray from the streets of Moscow. Nobody had planned a way to bring her back. The truth, that she lived only a few hours, took forty-five years to come out.",
+     "es": "Laika era una perra callejera de Moscú. Nadie había pensado cómo traerla de vuelta. La verdad, que solo vivió unas horas, tardó cuarenta y cinco años en saberse."
+    }
+   ],
+   "image": "laika",
+   "from": [
+    0.4,
+    0.45,
+    0.75
+   ],
+   "to": [
+    0.38,
+    0.45,
+    0.45
+   ],
+   "after": 1.1,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Then they need a person. They choose the son of a carpenter and a milkmaid, who used to work in a steel factory. Yuri Gagarin.",
+     "es": "Después necesitan a una persona. Eligen al hijo de un carpintero y una ordeñadora, que había trabajado en una fábrica de acero. Yuri Gagarin."
+    }
+   ],
+   "image": "gyoung",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.63,
+    0.4,
+    0.65
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the twelfth of April, 1961, he goes once around the Earth. A hundred and eight minutes. Nobody had ever seen it from there.",
+     "es": "El 12 de abril de 1961 da una vuelta a la Tierra. Ciento ocho minutos. Nadie la había visto nunca desde ahí."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     60,
+     48,
+     1.6
+    ],
+    "to": [
+     50,
+     48,
+     2.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "12 April 1961",
+     "es": "12 de abril de 1961"
+    },
+    "marks": [
+     {
+      "at": [
+       63.34,
+       45.92
+      ],
+      "label": {
+       "en": "Baikonur",
+       "es": "Baikonur"
+      }
+     },
+     {
+      "at": [
+       46.12,
+       51.27
+      ],
+      "label": {
+       "en": "He lands here",
+       "es": "Aterriza aquí"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He comes down on his own parachute, away from the capsule. That is a secret too. With the rules of the time, it might not have counted.",
+     "es": "Baja con su propio paracaídas, lejos de la cápsula. Eso también es un secreto. Con las reglas de entonces, igual no habría contado."
+    }
+   ],
+   "image": "caps",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He is twenty-seven, and he is the most famous man in the world.",
+     "es": "Tiene veintisiete años, y es el hombre más famoso del mundo."
+    }
+   ],
+   "video": "gagv",
+   "start": 12,
+   "image": "gag2",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "The president of the United States needs a race that he can win. The Moon is so far that nobody has an advantage.",
+     "es": "El presidente de Estados Unidos necesita una carrera que pueda ganar. La Luna está tan lejos que nadie lleva ventaja."
+    }
+   ],
+   "image": "stad",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The race",
+    "es": "La carrera"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "“We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.”",
+     "es": "«Elegimos ir a la Luna en esta década y hacer las otras cosas, no porque sean fáciles, sino porque son difíciles»."
+    }
+   ],
+   "video": "rice",
+   "start": 110,
+   "image": "stad",
+   "from": [
+    0.4,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.5
+   ],
+   "after": 0.9,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "What almost nobody knows is that he had asked the Soviets to go together. Twice. The first time, they said no. After the second, he was murdered.",
+     "es": "Lo que casi nadie sabe es que les había propuesto a los soviéticos ir juntos. Dos veces. La primera, dijeron que no. Después de la segunda, lo asesinaron."
+    }
+   ],
+   "image": "stad",
+   "from": [
+    0.6,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So they run. Both of them, too fast.",
+     "es": "Así que corren. Los dos, demasiado."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     -20,
+     50,
+     1.3
+    ],
+    "to": [
+     -10,
+     52,
+     1.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1967",
+     "es": "1967"
+    },
+    "marks": [
+     {
+      "at": [
+       -80.6,
+       28.57
+      ],
+      "label": {
+       "en": "Florida",
+       "es": "Florida"
+      }
+     },
+     {
+      "at": [
+       63.34,
+       45.92
+      ],
+      "label": {
+       "en": "Baikonur",
+       "es": "Baikonur"
+      }
+     }
+    ]
+   },
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "January, 1967. Three Americans are practising on the ground, in a capsule full of pure oxygen. Something catches fire. The door opens inwards, and they can't open it.",
+     "es": "Enero de 1967. Tres estadounidenses ensayan en tierra, en una cápsula llena de oxígeno puro. Algo se prende. La puerta se abre hacia dentro, y no pueden abrirla."
+    }
+   ],
+   "image": "fire",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Three and two",
+    "es": "Tres y dos"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Gus Grissom. Ed White. Roger Chaffee.",
+     "es": "Gus Grissom. Ed White. Roger Chaffee."
+    }
+   ],
+   "image": "ap1",
+   "from": [
+    0.3,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.7,
+    0.4,
+    0.8
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Three months later it is the turn of a Soviet, Vladimir Komarov. The new ship has problems from the first hour. And when he comes home, the parachute doesn't open.",
+     "es": "Tres meses después le toca a un soviético, Vladímir Komarov. La nave nueva tiene problemas desde la primera hora. Y, al volver a casa, el paracaídas no se abre."
+    }
+   ],
+   "image": "kom",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "If Komarov had been ill that day, another man would have flown. His friend. Gagarin.",
+     "es": "Si Komarov se hubiera puesto enfermo ese día, habría volado otro. Su amigo. Gagarin."
+    }
+   ],
+   "image": "group",
+   "from": [
+    0.75,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.78,
+    0.3,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "After that, they don't let him go back to space. A hero is not something you can lose. But they do let him fly planes. In March 1968, his crashes, not far from Moscow.",
+     "es": "Después de eso, no le dejan volver al espacio. Un héroe no se puede perder. Pero sí le dejan pilotar aviones. En marzo de 1968, el suyo se estrella, no muy lejos de Moscú."
+    }
+   ],
+   "image": "gag",
+   "from": [
+    0.4,
+    0.45,
+    1
+   ],
+   "to": [
+    0.36,
+    0.38,
+    0.65
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "July, 1969. Frank Borman, who led the first crew around the Moon, is visiting Moscow. And two women give him something. They are the widows of Gagarin and Komarov.",
+     "es": "Julio de 1969. Frank Borman, que mandó la primera tripulación que rodeó la Luna, está de visita en Moscú. Y dos mujeres le dan algo. Son las viudas de Gagarin y de Komarov."
+    }
+   ],
+   "image": "borm",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Tranquility",
+    "es": "Tranquilidad"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the sixteenth of July, three men leave Florida. And in a pocket, on the sleeve of one of the suits, there is a small package.",
+     "es": "El 16 de julio, tres hombres salen de Florida. Y en un bolsillo, en la manga de uno de los trajes, va un paquete pequeño."
+    }
+   ],
+   "image": "launch",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Four days later, two of them are falling towards the Moon. And an alarm goes off that neither of them knows. Twelve oh two.",
+     "es": "Cuatro días después, dos de ellos caen hacia la Luna. Y salta una alarma que ninguno de los dos conoce. Mil doscientos dos."
+    }
+   ],
+   "video": "down",
+   "start": 30,
+   "image": "crew",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.4,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "You are in Houston. You have a few seconds.",
+     "es": "Estás en Houston. Tienes unos segundos."
+    }
+   ],
+   "image": "capcom",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.32,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Do they land, or do they come back?",
+     "es": "¿Aterrizan o vuelven?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Land",
+       "es": "Aterrizar"
+      },
+      "echo": {
+       "en": "“Go,” says Houston. The computer has too much to do, but it is dropping only the things that can wait.",
+       "es": "«Adelante», dice Houston. El ordenador tiene demasiado trabajo, pero solo está dejando lo que puede esperar."
+      }
+     },
+     {
+      "text": {
+       "en": "Come back",
+       "es": "Volver"
+      },
+      "echo": {
+       "en": "It was a real option. But the computer was only dropping the things that could wait. Houston said “go”.",
+       "es": "Era una opción real. Pero el ordenador solo estaba dejando lo que podía esperar. Houston dijo «adelante»."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Armstrong sees that the computer is taking them to a field of rocks. He takes the controls himself. When he lands, there is less than a minute of fuel left.",
+     "es": "Armstrong ve que el ordenador los lleva a un campo de rocas. Toma él los mandos. Cuando aterriza, queda menos de un minuto de combustible."
+    }
+   ],
+   "image": "buzz",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Six hundred million people see this on television. One in five.",
+     "es": "Seiscientos millones de personas ven esto por la televisión. Una de cada cinco."
+    }
+   ],
+   "video": "stepv",
+   "start": 4,
+   "image": "step",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "after": 1.6,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And two hours later, on the ladder, somebody remembers the package. Aldrin takes it out of his sleeve, and throws it on the ground.",
+     "es": "Y dos horas después, en la escalera, alguien se acuerda del paquete. Aldrin se lo saca de la manga y lo tira al suelo."
+    }
+   ],
+   "image": "boot",
+   "from": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "In the sleeve",
+    "es": "En la manga"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Inside there is a badge, for Grissom, White and Chaffee. A little olive branch, made of gold.",
+     "es": "Dentro hay un parche, por Grissom, White y Chaffee. Una ramita de olivo, de oro."
+    }
+   ],
+   "image": "ap1",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And two medals, from the other side. One is Gagarin's. The other is Komarov's. The ones their wives had given to Borman.",
+     "es": "Y dos medallas, del otro lado. Una es la de Gagarin. La otra, la de Komarov. Las que sus mujeres le habían dado a Borman."
+    }
+   ],
+   "image": "gag2",
+   "from": [
+    0.5,
+    0.42,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.5
+   ],
+   "after": 1.6,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "While they rest, a Soviet robot is also trying to land, to bring back some dust before they do. It crashes, two hours before they leave.",
+     "es": "Mientras descansan, un robot soviético también intenta aterrizar, para llevarse algo de polvo antes que ellos. Se estrella dos horas antes de que se vayan."
+    }
+   ],
+   "image": "earth",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In Moscow, this man has watched it all. Alexei Leonov. He was the first person to float in space. And if things had gone well, the first Soviet on the Moon would have been him.",
+     "es": "En Moscú, este hombre lo ha visto todo. Alexéi Leónov. Fue la primera persona que flotó en el espacio. Y si las cosas hubieran ido bien, el primer soviético en la Luna habría sido él."
+    }
+   ],
+   "image": "leo",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The other hand",
+    "es": "La otra mano"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He never went. But six years later, he is in orbit, and somebody knocks on the other side of the door.",
+     "es": "Nunca fue. Pero seis años después está en órbita, y alguien llama al otro lado de la puerta."
+    }
+   ],
+   "video": "joint",
+   "start": 322,
+   "map": {
+    "year": 1980,
+    "from": [
+     6,
+     49,
+     2.4
+    ],
+    "to": [
+     6,
+     49,
+     3.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "17 July 1975",
+     "es": "17 de julio de 1975"
+    },
+    "marks": [
+     {
+      "at": [
+       6.18,
+       49.12
+      ],
+      "label": {
+       "en": "Over Metz, France",
+       "es": "Sobre Metz, Francia"
+      }
+     }
+    ]
+   },
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "An American, Tom Stafford. They shake hands. They eat together. Leonov says that they speak three languages up there. Russian, English, and Stafford's Russian.",
+     "es": "Un estadounidense, Tom Stafford. Se dan la mano. Comen juntos. Leónov dice que allí arriba se hablan tres idiomas. Ruso, inglés y el ruso de Stafford."
+    }
+   ],
+   "image": "hand",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.7
+   ],
+   "after": 1,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The race was over. They were friends for the rest of their lives. When Leonov died, in 2019, there was an old American at his funeral, giving a speech in Russian.",
+     "es": "La carrera se había acabado. Fueron amigos el resto de su vida. Cuando murió Leónov, en 2019, en su entierro había un viejo estadounidense dando un discurso en ruso."
+    }
+   ],
+   "image": "slay",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.62,
+    0.4,
+    0.7
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "The package is still there, next to the ladder. Five names, from two countries that couldn't stand each other. From up there, you can't see the border.",
+     "es": "El paquete sigue ahí, junto a la escalera. Cinco nombres, de dos países que no se podían ni ver. Desde allí arriba no se ve la frontera."
+    }
+   ],
+   "image": "lro",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.45
+   ],
+   "after": 2.8,
+   "music": "03_parejo"
+  }
+ ]
+}
