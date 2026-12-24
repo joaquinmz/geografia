@@ -171,7 +171,10 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
       map.jumpTo({ center: [lon, lat], zoom: zoom + wide, bearing: 0, pitch: 0, padding: { top: view.h * 0.08, bottom: view.h * 0.26, left: 0, right: 0 } });
       const lines: GeoJSON.Feature[] = [];
       const heads: GeoJSON.Feature[] = [];
+      let since = m;
+      while (since > 0 && !shots[since].map?.clear) since--;
       for (const r of routes) {
+        if (r.shot < since) continue;
         const f = r.shot < m ? 1 : r.shot === m ? easeInOut(go) : 0;
         if (!f) continue;
         const p = partial(r.path, r.acc, f);
