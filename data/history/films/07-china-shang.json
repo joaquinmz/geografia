@@ -1,0 +1,893 @@
+{
+ "id": "07-china-shang",
+ "voice": "supertonic-3 M2",
+ "heroes": {
+  "Shang Dynasty": "#d08c3a",
+  "Zhou Dynasty": "#8a5a9e"
+ },
+ "images": {
+  "plastron": {
+   "file": "Shang_dynasty_inscribed_tortoise_plastron.jpg",
+   "author": "BabelStone",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Turtle shell with Shang writing",
+    "es": "Caparazón de tortuga con escritura Shang"
+   }
+  },
+  "omoplato": {
+   "file": "Shang_Inscribed_Ox_Scapula_(for_divination).jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "Ox shoulder blade used to question the ancestors",
+    "es": "Omóplato de buey usado para preguntar a los antepasados"
+   }
+  },
+  "costilla": {
+   "file": "Oracle_Bone_Script_Zaifeng_Rib_Inscription.jpg",
+   "author": "Quinlan718",
+   "license": "CC0",
+   "caption": {
+    "en": "Inscribed rib bone, late Shang",
+    "es": "Costilla con inscripción, finales de los Shang"
+   }
+  },
+  "foso": {
+   "file": "Oracle_bones_pit.JPG",
+   "author": "Chez Cåsver",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A pit of oracle bones at Yinxu, Anyang",
+    "es": "Un foso de huesos oraculares en Yinxu, Anyang"
+   }
+  },
+  "ding": {
+   "file": "HouMuWuDingFullView.jpg",
+   "author": "Mlogic",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Houmuwu ding",
+    "es": "El ding Houmuwu"
+   }
+  },
+  "hacha": {
+   "file": "CMOC_Treasures_of_Ancient_China_exhibit_-_bronze_battle_axe.jpg",
+   "author": "Editor at Large",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "Shang bronze battle axe",
+    "es": "Hacha de guerra de bronce, Shang"
+   }
+  },
+  "jade": {
+   "file": "Shang_Jade_Human_Figure.jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "Shang jade figure",
+    "es": "Figura de jade, Shang"
+   }
+  },
+  "carro": {
+   "file": "Shang_Chariot_Burial_04.jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "Chariot burial, Shang dynasty",
+    "es": "Carro enterrado, dinastía Shang"
+   }
+  },
+  "gui": {
+   "file": "CMOC_Treasures_of_Ancient_China_exhibit_-_bronze_gui.jpg",
+   "author": "Editor at Large",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "Zhou bronze vessel",
+    "es": "Vasija de bronce, Zhou"
+   }
+  },
+  "hu": {
+   "file": "陕西扶风法门镇庄白村-三年兴壶-西周-宝鸡周原博物院.jpg",
+   "author": "Kcx36",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Western Zhou bronze vessel",
+    "es": "Vasija de bronce, Zhou occidental"
+   }
+  },
+  "soldados": {
+   "file": "Warring_States_Bronze_Warriors_(9831196065).jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "Bronze warriors, Warring States",
+    "es": "Guerreros de bronce, Reinos Combatientes"
+   }
+  },
+  "espada": {
+   "file": "CMOC_Treasures_of_Ancient_China_exhibit_-_bronze_sword.jpg",
+   "author": "Editor at Large",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "Bronze sword, Eastern Zhou",
+    "es": "Espada de bronce, Zhou oriental"
+   }
+  },
+  "armadura": {
+   "file": "Horse_Armor,_Tomb_of_Marquis_Yi_of_Zeng_(10170676483).jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "Horse armour, tomb of Marquis Yi of Zeng",
+    "es": "Armadura de caballo, tumba del marqués Yi de Zeng"
+   }
+  },
+  "conf": {
+   "file": "LifeAndWorksOfConfucius1687.jpg",
+   "author": "Prospero Intorcetta et al.",
+   "license": "Public domain",
+   "caption": {
+    "en": "Confucius in a European book of 1687",
+    "es": "Confucio en un libro europeo de 1687"
+   }
+  },
+  "louvre": {
+   "file": "Louvre_Conseil_Etat_Confucius.jpg",
+   "author": "Boubloub",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Confucius, painted at the Louvre",
+    "es": "Confucio, pintado en el Louvre"
+   }
+  },
+  "tumba": {
+   "file": "Confuciustombqufu.jpg",
+   "author": "Rolf Müller",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The tomb of Confucius, Qufu",
+    "es": "La tumba de Confucio, Qufu"
+   }
+  },
+  "bambu": {
+   "file": "Qinghuajian,_Suan_Biao.jpg",
+   "author": "Tsinghua University",
+   "license": "Public domain",
+   "caption": {
+    "en": "Writing on bamboo strips, Warring States",
+    "es": "Escritura en tiras de bambú, Reinos Combatientes"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In 1899, chemists in China were selling “dragon bones”.",
+     "es": "En 1899, los boticarios chinos vendían «huesos de dragón»."
+    }
+   ],
+   "image": "omoplato",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Then somebody looked closely. There were scratches on them. And the scratches were words.",
+     "es": "Entonces alguien miró de cerca. Tenían arañazos. Y los arañazos eran palabras."
+    }
+   ],
+   "image": "costilla",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It was the oldest Chinese writing ever found. And almost every line of it was a question.",
+     "es": "Era la escritura china más antigua jamás encontrada. Y casi cada línea era una pregunta."
+    }
+   ],
+   "image": "plastron",
+   "from": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.35
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Shang and Zhou",
+    "es": "Shang y Zhou"
+   },
+   "subtitle": {
+    "en": "Who do you ask?",
+    "es": "¿A quién le preguntas?"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "The trail of the bones led here, to the last capital of the Shang kings.",
+     "es": "El rastro de los huesos llevaba hasta aquí, a la última capital de los reyes Shang."
+    }
+   ],
+   "map": {
+    "year": -1200,
+    "from": [
+     113,
+     35,
+     3.4
+    ],
+    "to": [
+     114.3,
+     36,
+     5.0
+    ],
+    "marks": [
+     {
+      "at": [
+       114.3186,
+       36.1225
+      ],
+      "label": {
+       "en": "Yinxu",
+       "es": "Yinxu"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 1250 BC",
+     "es": "h. 1250 a. C."
+    }
+   },
+   "chapter": {
+    "en": "Ask the dead",
+    "es": "Pregunta a los muertos"
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Pits full of them. Turtle shells, and the bones of oxen, with more than a hundred thousand inscriptions.",
+     "es": "Fosos llenos. Caparazones de tortuga y huesos de buey, con más de cien mil inscripciones."
+    }
+   ],
+   "image": "foso",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "It worked like this. The king had a question. His diviners held a bone to the fire until it cracked.",
+     "es": "Funcionaba así. El rey tenía una pregunta. Sus adivinos acercaban un hueso al fuego hasta que se agrietaba."
+    },
+    {
+     "en": "The cracks were the answer. It came from his ancestors.",
+     "es": "Las grietas eran la respuesta. Venía de sus antepasados."
+    }
+   ],
+   "image": "omoplato",
+   "from": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then they carved the question into the bone, beside the crack.",
+     "es": "Luego grababan la pregunta en el hueso, junto a la grieta."
+    }
+   ],
+   "image": "plastron",
+   "from": [
+    0.5,
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Above everyone was a high god, Di, who sent the rain, the wind, and the thunder. You did not make a plan without asking.",
+     "es": "Por encima de todos había un dios supremo, Di, que enviaba la lluvia, el viento y el trueno. No se hacía ningún plan sin preguntar."
+    }
+   ],
+   "image": "costilla",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "For the Shang, the dead had not gone away. They were watching, and they had opinions.",
+     "es": "Para los Shang, los muertos no se habían ido. Estaban mirando, y tenían opiniones."
+    }
+   ],
+   "image": "jade",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "One name appears on the bones again and again: Fu Hao. She was the king’s wife, and she was also a general.",
+     "es": "Un nombre aparece en los huesos una y otra vez: Fu Hao. Era la esposa del rey, y también era general."
+    }
+   ],
+   "image": "hacha",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "chapter": {
+    "en": "The general",
+    "es": "La general"
+   },
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "In 1976, an archaeologist called Zheng Zhenxiang found her tomb, untouched after more than three thousand years.",
+     "es": "En 1976, la arqueóloga Zheng Zhenxiang encontró su tumba, intacta después de más de tres mil años."
+    },
+    {
+     "en": "Her name was on the bronzes, a hundred and nine times.",
+     "es": "Su nombre estaba en los bronces, ciento nueve veces."
+    }
+   ],
+   "image": "ding",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.4
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Beside her lay her weapons, her jade, and her hairpins.",
+     "es": "Junto a ella estaban sus armas, su jade y sus horquillas para el pelo."
+    },
+    {
+     "en": "And sixteen people, who had been killed to go with her.",
+     "es": "Y dieciséis personas, a las que habían matado para acompañarla."
+    }
+   ],
+   "image": "jade",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "A king could take hundreds: soldiers, servants, horses, still harnessed to their chariots.",
+     "es": "Un rey podía llevarse a cientos: soldados, sirvientes, caballos aún enganchados a sus carros."
+    }
+   ],
+   "image": "carro",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It took a rich and organized state to cast bronze like this. But if you were a slave, you had to hope that nobody important died.",
+     "es": "Hacía falta un estado rico y organizado para fundir bronces así. Pero si eras esclavo, tenías que cruzar los dedos para que no muriera nadie importante."
+    }
+   ],
+   "image": "ding",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "To the west lived the Zhou. Around 1046 BC, they crossed the Yellow River with 45,000 men, and destroyed the Shang.",
+     "es": "Al oeste vivían los Zhou. Hacia el 1046 a. C. cruzaron el río Amarillo con 45 000 hombres y destruyeron a los Shang."
+    }
+   ],
+   "map": {
+    "year": -1050,
+    "from": [
+     112.5,
+     35.2,
+     4.2
+    ],
+    "to": [
+     111.5,
+     35,
+     4.8
+    ],
+    "route": [
+     [
+      108.0,
+      34.4
+     ],
+     [
+      110.3,
+      34.6
+     ],
+     [
+      112.6,
+      34.9
+     ],
+     [
+      114.1,
+      35.4
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       114.3186,
+       36.1225
+      ],
+      "label": {
+       "en": "Yinxu",
+       "es": "Yinxu"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 1046 BC",
+     "es": "h. 1046 a. C."
+    }
+   },
+   "chapter": {
+    "en": "Ask Heaven",
+    "es": "Pregunta al Cielo"
+   },
+   "music": "06_intenso",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Now they had a problem. If the ancestors had chosen the Shang, why should anyone obey the Zhou?",
+     "es": "Ahora tenían un problema. Si los antepasados habían elegido a los Shang, ¿por qué iba nadie a obedecer a los Zhou?"
+    }
+   ],
+   "image": "gui",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "ask": {
+    "q": {
+     "en": "What would you tell people?",
+     "es": "¿Qué le dirías a la gente?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "We won. Obey.",
+       "es": "Hemos ganado. Obedeced."
+      },
+      "echo": {
+       "en": "That works, until somebody stronger comes. The Zhou found something better.",
+       "es": "Funciona hasta que llega alguien más fuerte. Los Zhou encontraron algo mejor."
+      }
+     },
+     {
+      "text": {
+       "en": "Your king deserved it",
+       "es": "Vuestro rey se lo merecía"
+      },
+      "echo": {
+       "en": "That is almost exactly what the Zhou said.",
+       "es": "Eso es casi exactamente lo que dijeron los Zhou."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Heaven, they said, gives power to a good ruler. And it takes that power away from a cruel one.",
+     "es": "El Cielo, dijeron, da el poder a un buen gobernante. Y se lo quita a uno cruel."
+    },
+    {
+     "en": "They called it the Mandate of Heaven.",
+     "es": "Lo llamaron el Mandato del Cielo."
+    }
+   ],
+   "image": "hu",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It was a brilliant excuse. It was also a trap. From now on, anyone could use it against them.",
+     "es": "Era una excusa brillante. También era una trampa. Desde ese momento, cualquiera podía usarla contra ellos."
+    }
+   ],
+   "image": "gui",
+   "from": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.4
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "A flood, a famine, a lost battle: any of them could mean that Heaven had changed its mind.",
+     "es": "Una inundación, una hambruna, una batalla perdida: cualquiera podía significar que el Cielo había cambiado de opinión."
+    }
+   ],
+   "image": "hu",
+   "from": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Centuries later, the philosopher Mencius put it in the plainest words. First, the people. Last, the ruler.",
+     "es": "Siglos después, el filósofo Mencio lo dijo con toda claridad. Primero, el pueblo. Al final, el gobernante."
+    }
+   ],
+   "image": "bambu",
+   "from": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "And they did. The Zhou kings lasted almost eight centuries, but for most of that time nobody was listening.",
+     "es": "Y lo hicieron. Los reyes Zhou duraron casi ocho siglos, pero durante la mayor parte nadie les hacía caso."
+    }
+   ],
+   "image": "soldados",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.5,
+    0.95
+   ],
+   "chapter": {
+    "en": "Ask each other",
+    "es": "Preguntaos unos a otros"
+   },
+   "music": "09_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Their lords became kings, and went to war with each other.",
+     "es": "Sus señores se hicieron reyes y se hicieron la guerra unos a otros."
+    }
+   ],
+   "image": "espada",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.65
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "There were bigger armies, iron weapons, and battles that went on for months.",
+     "es": "Hubo ejércitos más grandes, armas de hierro y batallas que duraban meses."
+    }
+   ],
+   "image": "armadura",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the middle of all this, a teacher went from court to court, looking for one ruler who would listen. We call him Confucius.",
+     "es": "En medio de todo esto, un maestro iba de corte en corte buscando a un gobernante que le escuchara. Lo llamamos Confucio."
+    },
+    {
+     "en": "No one did.",
+     "es": "Ninguno lo hizo."
+    }
+   ],
+   "image": "conf",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.245,
+    0.4,
+    0.5
+   ],
+   "music": "02_parejo",
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "At 68, he went home and taught. “Do not do unto others what you do not want done to yourself.”",
+     "es": "A los 68 años volvió a casa y se puso a enseñar. «No hagas a otros lo que no quieras que te hagan a ti»."
+    }
+   ],
+   "image": "louvre",
+   "from": [
+    0.5,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.64,
+    0.7,
+    0.4
+   ],
+   "quote": 1,
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "After his death, his students wrote down what they remembered. One story is only a few words long.",
+     "es": "Tras su muerte, sus alumnos escribieron lo que recordaban. Una de las historias ocupa solo unas palabras."
+    }
+   ],
+   "image": "bambu",
+   "from": [
+    0.3,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "One day, his stables burned down. In that world, horses were worth a fortune.",
+     "es": "Un día se quemaron sus establos. En aquel mundo, los caballos valían una fortuna."
+    }
+   ],
+   "image": "carro",
+   "from": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.5
+   ],
+   "music": "10_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Confucius came home, and asked one question. “Was anyone hurt?”",
+     "es": "Confucio volvió a casa e hizo una sola pregunta. «¿Hay algún herido?»"
+    },
+    {
+     "en": "He did not ask about the horses.",
+     "es": "No preguntó por los caballos."
+    }
+   ],
+   "image": "tumba",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "quote": 1,
+   "after": 1.5
+  },
+  {
+   "say": [
+    {
+     "en": "Chinese writing began with kings, asking the dead what they wanted.",
+     "es": "La escritura china empezó con reyes que preguntaban a los muertos qué querían."
+    },
+    {
+     "en": "It took about eight hundred years for somebody to write down a better question.",
+     "es": "Hicieron falta unos ochocientos años para que alguien escribiera una pregunta mejor."
+    }
+   ],
+   "image": "plastron",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.5
+   ],
+   "after": 4.0
+  }
+ ]
+}

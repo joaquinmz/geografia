@@ -156,6 +156,7 @@ body.lesson-open .app-top-switch { display: none; }
 @keyframes marker-ring { from { opacity: 0.9; transform: scale(1); } to { opacity: 0; transform: scale(3.4); } }
 @keyframes marker-label { from { opacity: 0; clip-path: inset(0 100% 0 0 round 9999px); } to { opacity: 1; clip-path: inset(0 0 0 0 round 9999px); } }
 .lesson-marker-label { animation: marker-label 0.5s cubic-bezier(0.2, 0, 0, 1) calc(var(--d, 0s) + 0.35s) both; background: rgba(7, 17, 31, 0.9); color: #f8fafc; font: 600 12px/1.2 var(--font-sans); padding: 3px 8px; border-radius: 9999px; border: 1px solid rgba(255, 255, 255, 0.15); white-space: nowrap; }
+.lesson-marker-label:empty { display: none; }
 @media (prefers-reduced-motion: reduce) { .lesson-marker-dot, .lesson-marker-dot::after, .lesson-marker-label { animation: none; } .lesson-marker-dot::after { display: none; } }
 .lesson-vignette { background: radial-gradient(ellipse at center, transparent 55%, rgba(2, 6, 23, 0.55) 100%); }
 .lesson-rider { font-size: 26px; line-height: 1; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.7)); transition: opacity 0.3s; pointer-events: none; }
