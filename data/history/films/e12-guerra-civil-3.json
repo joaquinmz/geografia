@@ -1,0 +1,1064 @@
+{
+ "id": "e12-guerra-civil-3",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "ship": {
+   "file": "Stanbrook Oran 1.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Stanbrook, full of refugees, 1939",
+    "es": "El Stanbrook, lleno de refugiados, 1939"
+   }
+  },
+  "deck": {
+   "file": "Stanbrook Oran 2.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "On the deck of the Stanbrook, 1939",
+    "es": "En la cubierta del Stanbrook, 1939"
+   }
+  },
+  "side": {
+   "file": "Stanbrook Oran 3.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Stanbrook in Oran, 1939",
+    "es": "El Stanbrook en Orán, 1939"
+   }
+  },
+  "captain": {
+   "file": "Captain Archibald Dickson Uniform cropped.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Captain Archibald Dickson",
+    "es": "El capitán Archibald Dickson"
+   }
+  },
+  "machado": {
+   "file": "Antonio Machado académico La Esfera 1927.jpg",
+   "author": "La Esfera",
+   "license": "Public domain",
+   "caption": {
+    "en": "Antonio Machado, 1927",
+    "es": "Antonio Machado, 1927"
+   }
+  },
+  "corbera": {
+   "file": "Corbera d'Ebre.jpg",
+   "author": "Manel Zaera",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The ruins of Corbera d'Ebre, left as they were",
+    "es": "Las ruinas de Corbera d'Ebre, tal como quedaron"
+   }
+  },
+  "canyon": {
+   "file": "Cañón del Ebro.jpg",
+   "author": "David Martin",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The river Ebro",
+    "es": "El río Ebro"
+   }
+  },
+  "guns": {
+   "file": "Gottwaldova dělostřelecká baterie.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Czech volunteers with their gun",
+    "es": "Voluntarios checos con su cañón"
+   }
+  },
+  "soldier": {
+   "file": "Soldrepteruel1937.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Republican soldiers, 1937",
+    "es": "Soldados republicanos, 1937"
+   }
+  },
+  "bcnbomb": {
+   "file": "Barcelona bombing (1938).jpg",
+   "author": "Italian Airforce",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bombs over Barcelona, 1938",
+    "es": "Bombas sobre Barcelona, 1938"
+   }
+  },
+  "march": {
+   "file": "22NUM1PH2-28 Arrivée d'une colonne de réfugiés.jpg",
+   "author": "Albert Belloc",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Refugees reach France, 1939",
+    "es": "Los refugiados llegan a Francia, 1939"
+   }
+  },
+  "tomb": {
+   "file": "Tumba de Antonio Machado en Colliure.jpg",
+   "author": "Hovallef",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The grave of Antonio Machado and his mother, Collioure",
+    "es": "La tumba de Antonio Machado y su madre, Collioure"
+   }
+  },
+  "camp": {
+   "file": "22NUM27FI167 A Argelès-sur-Mer (« La Défense », 28 avril 1939 ) (vue générale du camp, avec la mer en arrière-plan.).jpg",
+   "author": "Auguste Chauvin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The camp of Argelès, on the beach, 1939",
+    "es": "El campo de Argelès, en la playa, 1939"
+   }
+  },
+  "shelter": {
+   "file": "22NUM27FI89 Un réfugié devant son abri (« L'Indépendant », 30 mars 1939).jpg",
+   "author": "Auguste Chauvin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A refugee outside his shelter, Argelès",
+    "es": "Un refugiado delante de su refugio, Argelès"
+   }
+  },
+  "board": {
+   "file": "22NUM27FI79 Le panneau des égarés au camp d'Argelès.jpg",
+   "author": "Auguste Chauvin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The board of the missing, Argelès",
+    "es": "El tablón de los perdidos, Argelès"
+   }
+  },
+  "chess": {
+   "file": "22NUM1PH2-43 Camp des internationaux, une partie d'échecs.jpg",
+   "author": "Albert Belloc",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A game of chess in the camp",
+    "es": "Una partida de ajedrez en el campo"
+   }
+  },
+  "final": {
+   "file": "Spain final-guerra-civil.jpg",
+   "author": "Francisco Franco",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last report of the war, signed by Franco",
+    "es": "El último parte de la guerra, firmado por Franco"
+   }
+  },
+  "maut": {
+   "file": "KZ Mauthausen.jpg",
+   "author": "Cpl Donald R. Ornitz, US Army",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mauthausen, May 1945. The banner is in Spanish",
+    "es": "Mauthausen, mayo de 1945. La pancarta está en español"
+   }
+  },
+  "paris": {
+   "file": "Crowds of French patriots line the Champs Elysees.jpg",
+   "author": "Jack Downey, U.S. Office of War Information",
+   "license": "Public domain",
+   "caption": {
+    "en": "Paris, August 1944",
+    "es": "París, agosto de 1944"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Alicante, the twenty-eighth of March, 1939. There is one ship left in the port. It is small, and old, and British. It has come for a cargo.",
+     "es": "Alicante, 28 de marzo de 1939. En el puerto queda un barco. Es pequeño, viejo y británico. Ha venido a por una carga."
+    }
+   ],
+   "image": "ship",
+   "from": [
+    0.6,
+    0.55,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the dock there are thousands of people. Franco's army is very close. The captain has an order: take no refugees, unless they are in real need.",
+     "es": "En el muelle hay miles de personas. El ejército de Franco está muy cerca. El capitán tiene una orden: no aceptar refugiados, salvo que estén en verdadera necesidad."
+    }
+   ],
+   "image": "captain",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.42,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He looks at them.",
+     "es": "Los mira."
+    }
+   ],
+   "image": "captain",
+   "from": [
+    0.45,
+    0.42,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.42,
+    0.38
+   ],
+   "after": 1.8,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Civil War III",
+    "es": "Guerra Civil III"
+   },
+   "subtitle": {
+    "en": "The last ship",
+    "es": "El último barco"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Eight months earlier. Franco has reached the sea, and cut the Republic in two. It needs time. If the great war with Hitler begins, France and Britain may have to help.",
+     "es": "Ocho meses antes. Franco ha llegado al mar y ha partido la República en dos. Necesita tiempo. Si empieza la gran guerra contra Hitler, quizá Francia y Gran Bretaña tengan que ayudar."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -2,
+     40.2,
+     4.8
+    ],
+    "to": [
+     0.4,
+     41,
+     6.6
+    ],
+    "date": {
+     "en": "July 1938",
+     "es": "Julio de 1938"
+    },
+    "marks": [
+     {
+      "at": [
+       2.1734,
+       41.3851
+      ],
+      "label": {
+       "en": "Barcelona",
+       "es": "Barcelona"
+      }
+     },
+     {
+      "at": [
+       0.5,
+       40.95
+      ],
+      "label": {
+       "en": "River Ebro",
+       "es": "Río Ebro"
+      }
+     },
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The river",
+    "es": "El río"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On a night without a moon, the last army of the Republic crosses the river Ebro in small boats.",
+     "es": "Una noche sin luna, el último ejército de la República cruza el Ebro en barcas."
+    }
+   ],
+   "image": "canyon",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.55,
+    0.7
+   ],
+   "after": 0.8,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "It works. For a week, they win. Then the sky fills up with planes.",
+     "es": "Funciona. Durante una semana, ganan. Entonces el cielo se llena de aviones."
+    }
+   ],
+   "image": "soldier",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "By day the bombs break the bridges. By night the engineers build them again. The hills are pure rock, and nobody can dig. It is thirty-seven degrees in the shade.",
+     "es": "De día las bombas rompen los puentes. De noche los ingenieros los vuelven a montar. Los montes son pura roca, y nadie puede cavar. Hay treinta y siete grados a la sombra."
+    }
+   ],
+   "image": "guns",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is Corbera. The ruins on the hill were the village. They have been left like that on purpose.",
+     "es": "Esto es Corbera. Las ruinas de lo alto eran el pueblo. Las han dejado así a propósito."
+    }
+   ],
+   "image": "corbera",
+   "from": [
+    0.47,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.38,
+    0.55
+   ],
+   "after": 1.4,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In the middle of the battle, London and Paris sit down with Hitler, and give him a piece of Czechoslovakia. There will be no war for Spain. In November, the Republic goes back across the river. It has nothing left.",
+     "es": "En plena batalla, Londres y París se sientan con Hitler y le entregan un trozo de Checoslovaquia. Nadie irá a la guerra por España. En noviembre, la República vuelve a cruzar el río. No le queda nada."
+    }
+   ],
+   "image": "canyon",
+   "from": [
+    0.4,
+    0.55,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Two days before Christmas, Franco attacks Catalonia. In January, Barcelona falls.",
+     "es": "Dos días antes de Navidad, Franco ataca Cataluña. En enero cae Barcelona."
+    }
+   ],
+   "image": "bcnbomb",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.64,
+    0.7,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The road",
+    "es": "La carretera"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And then the road to France fills up. Soldiers, teachers, grandmothers, with whatever they can carry. In a few weeks, more than four hundred thousand people cross the mountains, in winter.",
+     "es": "Y entonces se llena la carretera de Francia. Soldados, maestros, abuelas, con lo que pueden llevar. En unas semanas, más de cuatrocientas mil personas cruzan las montañas, en invierno."
+    }
+   ],
+   "image": "march",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.65,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Among them is a sick old man, with his mother. He is one of the greatest poets in Spain. Antonio Machado.",
+     "es": "Entre ellos va un hombre mayor y enfermo, con su madre. Es uno de los mayores poetas de España. Antonio Machado."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     2.6,
+     41.9,
+     6.6
+    ],
+    "to": [
+     3,
+     42.45,
+     8.6
+    ],
+    "date": {
+     "en": "January 1939",
+     "es": "Enero de 1939"
+    },
+    "route": [
+     [
+      [
+       2.1734,
+       41.3851
+      ],
+      [
+       2.82,
+       41.98
+      ],
+      [
+       2.96,
+       42.27
+      ],
+      [
+       3.083,
+       42.525
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       2.1734,
+       41.3851
+      ],
+      "label": {
+       "en": "Barcelona",
+       "es": "Barcelona"
+      }
+     },
+     {
+      "at": [
+       3.083,
+       42.525
+      ],
+      "label": {
+       "en": "Collioure",
+       "es": "Collioure"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He gets as far as the first village by the sea. He dies there in February. His mother dies three days later.",
+     "es": "Llega hasta uno de los primeros pueblos junto al mar. Allí muere, en febrero. Su madre muere tres días después."
+    }
+   ],
+   "image": "machado",
+   "from": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.58,
+    0.3,
+    0.42
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In the pocket of his coat, his brother found a piece of paper. “These blue days, and this sun of childhood.”",
+     "es": "En el bolsillo del abrigo, su hermano encontró un papel. «Estos días azules y este sol de la infancia»."
+    }
+   ],
+   "image": "tomb",
+   "from": [
+    0.47,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.35,
+    0.6
+   ],
+   "after": 1.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "France doesn't know what to do with them. So it puts a fence around a beach. No houses. No kitchens. Only sand, wind, and the sea.",
+     "es": "Francia no sabe qué hacer con ellos. Así que pone una alambrada alrededor de una playa. Sin casas. Sin cocinas. Solo arena, viento y el mar."
+    }
+   ],
+   "image": "camp",
+   "from": [
+    0.35,
+    0.55,
+    0.72
+   ],
+   "to": [
+    0.62,
+    0.55,
+    0.72
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The beach",
+    "es": "La playa"
+   },
+   "music": "07_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They dig holes, and make a roof from a blanket. This man has built his house.",
+     "es": "Cavan agujeros y hacen un techo con una manta. Este hombre se ha hecho su casa."
+    }
+   ],
+   "image": "shelter",
+   "from": [
+    0.36,
+    0.52,
+    0.75
+   ],
+   "to": [
+    0.36,
+    0.45,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is the board of the lost. Fathers looking for sons. Wives looking for husbands. Everybody reads it every day.",
+     "es": "Este es el tablón de los perdidos. Padres que buscan a sus hijos. Mujeres que buscan a sus maridos. Todos lo leen cada día."
+    }
+   ],
+   "image": "board",
+   "from": [
+    0.62,
+    0.5,
+    0.75
+   ],
+   "to": [
+    0.43,
+    0.42,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And people are people. Somebody makes a chess set.",
+     "es": "Y la gente es la gente. Alguien consigue un ajedrez."
+    }
+   ],
+   "image": "chess",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.65,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "March. Madrid gives up, after fighting against itself in its own streets. There is one way out. The ports of the east. They say that ships are coming.",
+     "es": "Marzo. Madrid se rinde, después de luchar contra sí misma en sus propias calles. Solo queda una salida. Los puertos del este. Dicen que van a venir barcos."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -3.2,
+     40.2,
+     5.6
+    ],
+    "to": [
+     -0.9,
+     38.6,
+     7.2
+    ],
+    "date": {
+     "en": "March 1939",
+     "es": "Marzo de 1939"
+    },
+    "route": [
+     [
+      [
+       -3.7038,
+       40.4168
+      ],
+      [
+       -1.86,
+       38.99
+      ],
+      [
+       -0.483,
+       38.338
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     },
+     {
+      "at": [
+       -0.483,
+       38.338
+      ],
+      "label": {
+       "en": "Alicante",
+       "es": "Alicante"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The captain",
+    "es": "El capitán"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Almost none of them come. But the Stanbrook is here. Its captain is a Welshman, Archibald Dickson. His company wants a cargo.",
+     "es": "Casi ninguno viene. Pero el Stanbrook está aquí. Su capitán es un galés, Archibald Dickson. Su empresa quiere una carga."
+    }
+   ],
+   "image": "ship",
+   "from": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are the captain. What do you load?",
+     "es": "Eres el capitán. ¿Qué cargas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "What they pay me for",
+       "es": "Lo que me pagan por llevar"
+      },
+      "echo": {
+       "en": "Nobody would have blamed him.",
+       "es": "Nadie se lo habría reprochado."
+      }
+     },
+     {
+      "text": {
+       "en": "As many as can stand",
+       "es": "A todos los que quepan de pie"
+      },
+      "echo": {
+       "en": "He couldn't leave them there either.",
+       "es": "Él tampoco pudo dejarlos allí."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He lets them on board. Two thousand six hundred and thirty-eight people, on a ship seventy metres long. In the hold, on the deck. Many of them have to stand.",
+     "es": "Los deja subir. Dos mil seiscientas treinta y ocho personas, en un barco de setenta metros. En la bodega, en la cubierta. Muchos tienen que ir de pie."
+    }
+   ],
+   "image": "side",
+   "from": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "He gives the weakest ones his coffee. They leave in the dark. And behind them, minutes later, they see the bombs fall on the port.",
+     "es": "A los más débiles les da café. Salen a oscuras. Y detrás de ellos, poco después, ven caer las bombas sobre el puerto."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -0.5,
+     38,
+     7.4
+    ],
+    "to": [
+     -0.6,
+     36.4,
+     6.6
+    ],
+    "date": {
+     "en": "28 March 1939",
+     "es": "28 de marzo de 1939"
+    },
+    "route": [
+     [
+      [
+       -0.483,
+       38.338
+      ],
+      [
+       -0.642,
+       35.7
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -0.483,
+       38.338
+      ],
+      "label": {
+       "en": "Alicante",
+       "es": "Alicante"
+      }
+     },
+     {
+      "at": [
+       -0.642,
+       35.7
+      ],
+      "label": {
+       "en": "Oran",
+       "es": "Orán"
+      }
+     }
+    ]
+   },
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "On the docks, some twenty thousand people are still waiting. They wait, looking at the sea. The next thing that comes is Franco's army.",
+     "es": "En el puerto, unas veinte mil personas siguen esperando. Esperan mirando al mar. Lo siguiente que llega es el ejército de Franco."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -0.8,
+     38.4,
+     6.2
+    ],
+    "to": [
+     -0.483,
+     38.33,
+     8.6
+    ],
+    "date": {
+     "en": "29 March 1939",
+     "es": "29 de marzo de 1939"
+    },
+    "marks": [
+     {
+      "at": [
+       -0.483,
+       38.338
+      ],
+      "label": {
+       "en": "Alicante",
+       "es": "Alicante"
+      }
+     }
+    ]
+   },
+   "after": 1.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the first of April, Franco signs a few lines. “The war is over.”",
+     "es": "El 1 de abril Franco firma unas líneas. «La guerra ha terminado»."
+    }
+   ],
+   "image": "final",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.7
+   ],
+   "after": 1.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "For those who had left, it wasn't. Mexico opened its doors, and more than twenty thousand people crossed the ocean. Doctors, teachers, poets.",
+     "es": "Para los que se habían ido, no. México abrió sus puertas y más de veinte mil personas cruzaron el océano. Médicos, maestros, poetas."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     -20,
+     38,
+     2.6
+    ],
+    "to": [
+     -88,
+     21.5,
+     4.2
+    ],
+    "date": {
+     "en": "1939",
+     "es": "1939"
+    },
+    "route": [
+     [
+      [
+       -1.15,
+       46.16
+      ],
+      [
+       -30,
+       38
+      ],
+      [
+       -70,
+       25
+      ],
+      [
+       -96.13,
+       19.2
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -96.13,
+       19.2
+      ],
+      "label": {
+       "en": "Veracruz",
+       "es": "Veracruz"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The long way",
+    "es": "El camino largo"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Others fell into Hitler's hands. More than seven thousand Spaniards went to Mauthausen, and most of them died there. When the Americans came in, the banner over the gate was in Spanish.",
+     "es": "Otros cayeron en manos de Hitler. Más de siete mil españoles pasaron por Mauthausen, y la mayoría murió allí. Cuando entraron los estadounidenses, la pancarta de la puerta estaba en español."
+    }
+   ],
+   "image": "maut",
+   "from": [
+    0.3,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.7,
+    0.35,
+    0.7
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And in August 1944, the first soldiers of the Free French to enter Paris were speaking Spanish. They had painted names on their vehicles. Madrid. Guadalajara. Guernica.",
+     "es": "Y en agosto de 1944, los primeros soldados de la Francia Libre que entraron en París hablaban español. Habían pintado nombres en sus vehículos. Madrid. Guadalajara. Guernica."
+    }
+   ],
+   "image": "paris",
+   "from": [
+    0.35,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And the captain? Eight months after that night, a German submarine sank the Stanbrook in the North Sea. He was on board. There were no survivors.",
+     "es": "¿Y el capitán? Ocho meses después de aquella noche, un submarino alemán hundió el Stanbrook en el mar del Norte. Él iba a bordo. No hubo supervivientes."
+    }
+   ],
+   "image": "captain",
+   "from": [
+    0.45,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He had been sent for a cargo. He came back with two thousand six hundred and thirty-eight.",
+     "es": "Lo habían mandado a por una carga. Volvió con dos mil seiscientas treinta y ocho."
+    }
+   ],
+   "image": "deck",
+   "from": [
+    0.4,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

@@ -1,0 +1,967 @@
+{
+ "id": "e14-franquismo",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "franco": {
+   "file": "Francisco Franco posed portrait photograph.jpg",
+   "author": "Autor desconocido",
+   "license": "CC0",
+   "caption": {
+    "en": "Francisco Franco",
+    "es": "Francisco Franco"
+   }
+  },
+  "parade": {
+   "file": "Desfile de la Victoria (Madrid, 19 de mayo de 1939).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Victory Parade, Madrid, 19 May 1939",
+    "es": "El Desfile de la Victoria, Madrid, 19 de mayo de 1939"
+   }
+  },
+  "grave": {
+   "file": "Spanish Civil War - Mass grave - Estépar, Burgos.jpg",
+   "author": "Mario Modesto Mata",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A mass grave from the Civil War, opened in Estépar, Burgos",
+    "es": "Una fosa común de la Guerra Civil, abierta en Estépar, Burgos"
+   }
+  },
+  "school": {
+   "file": "197 Museu d'Història de Catalunya, escola franquista.JPG",
+   "author": "Enfo",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A classroom of those years, rebuilt in a museum in Barcelona",
+    "es": "Un aula de aquellos años, reconstruida en un museo de Barcelona"
+   }
+  },
+  "plough": {
+   "file": "Arando -el saucejo-.jpg",
+   "author": "Malojavio El Saucejo from El Saucejo, España",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Ploughing in El Saucejo, Seville",
+    "es": "Arando en El Saucejo, Sevilla"
+   }
+  },
+  "himmler": {
+   "file": "Bundesarchiv Bild 183-L15327, Spanien, Heinrich Himmler bei Franco.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Franco with Heinrich Himmler, 1940",
+    "es": "Franco con Heinrich Himmler, 1940"
+   }
+  },
+  "ike": {
+   "file": "Franco eisenhower 1959 madrid.jpg",
+   "author": "Image Credit: US National Archives",
+   "license": "Public domain",
+   "caption": {
+    "en": "Eisenhower and Franco, Madrid, 1959",
+    "es": "Eisenhower y Franco, Madrid, 1959"
+   }
+  },
+  "church": {
+   "file": "Francisco Franco en la iglesia de Santa María durante la celebración de la Salve (5 de 9) - Fondo Car-Kutxa Fototeka.jpg",
+   "author": "Vicente Martín",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Franco is received at a church in San Sebastián",
+    "es": "Franco es recibido en una iglesia de San Sebastián"
+   }
+  },
+  "sand": {
+   "file": "Benidorm Playa de Levante.jpg",
+   "author": "Fernando",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Levante beach, Benidorm, today",
+    "es": "La playa de Levante, Benidorm, hoy"
+   }
+  },
+  "stairs": {
+   "file": "Balcón del Mediterráneo, Benidorm, España, 2014-07-02, DD 21.JPG",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The old town of Benidorm, today",
+    "es": "El casco antiguo de Benidorm, hoy"
+   }
+  },
+  "sky": {
+   "file": "Vista de Benidorm, España, 2014-07-02, DD 63.JPG",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Benidorm today",
+    "es": "Benidorm hoy"
+   }
+  },
+  "tossa": {
+   "file": "Platja Gran (Tossa de Mar) any 1974.jpg",
+   "author": "DagafeSQV",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The beach at Tossa de Mar, 1974",
+    "es": "La playa de Tossa de Mar, 1974"
+   }
+  },
+  "seat": {
+   "file": "Monumento al Seat 600 . Fuengirola - España.jpg",
+   "author": "LANOEL",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A monument to the SEAT 600, Fuengirola",
+    "es": "Monumento al SEAT 600, Fuengirola"
+   }
+  },
+  "ford": {
+   "file": "President Gerald R. Ford and Generalissimo Francisco Franco Riding in a Ceremonial Parade in Madrid, Spain - NARA - 23869171.jpg",
+   "author": "Karl Schumacher",
+   "license": "Public domain",
+   "caption": {
+    "en": "Franco with President Ford, Madrid, May 1975",
+    "es": "Franco con el presidente Ford, Madrid, mayo de 1975"
+   }
+  },
+  "valley": {
+   "file": "SPA-2014-San Lorenzo de El Escorial-Valley of the Fallen (Valle de los Caídos).jpg",
+   "author": "Godot13",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Valley of the Fallen, near Madrid",
+    "es": "El Valle de los Caídos, cerca de Madrid"
+   }
+  },
+  "old": {
+   "file": "In Madrid is herdacht dat Franco 30 jaar geleden de burgeroorlog ( 1936 1939 ) w, Bestanddeelnr 922-4913 (cropped).jpg",
+   "author": "Anefo",
+   "license": "CC0",
+   "caption": {
+    "en": "Franco in 1969",
+    "es": "Franco en 1969"
+   }
+  },
+  "tetuan": {
+   "file": "Madrid, Tetuán 1978 01.jpg",
+   "author": "LBM1948",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A new Madrid, 1978",
+    "es": "Un Madrid nuevo, 1978"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Half of Spain knows this story. In 1953, the mayor of a fishing village gets on his Vespa and rides to Madrid. Nine hours. He wants to talk to a dictator about a bikini.",
+     "es": "Media España conoce esta historia. En 1953, el alcalde de un pueblo de pescadores se sube a su Vespa y se va a Madrid. Nueve horas. Quiere hablar con un dictador sobre un bikini."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     -0.6,
+     38.7,
+     7.2
+    ],
+    "to": [
+     -2.6,
+     39.9,
+     6.4
+    ],
+    "date": {
+     "en": "1953",
+     "es": "1953"
+    },
+    "route": [
+     [
+      [
+       -0.131,
+       38.5411
+      ],
+      [
+       -0.48,
+       38.35
+      ],
+      [
+       -1.86,
+       38.99
+      ],
+      [
+       -3.7038,
+       40.4168
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -0.131,
+       38.5411
+      ],
+      "label": {
+       "en": "Benidorm",
+       "es": "Benidorm"
+      }
+     },
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The dictator is Francisco Franco. He has won a war, and he forbids almost everything. But they say that this time he laughed, and said yes.",
+     "es": "El dictador es Francisco Franco. Ha ganado una guerra y prohíbe casi todo. Pero dicen que esta vez se rio, y dijo que sí."
+    }
+   ],
+   "image": "franco",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.33,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "There is only one problem. The palace kept a book, with the name of every visitor.",
+     "es": "Solo hay un problema. En el palacio había un libro con el nombre de cada visita."
+    }
+   ],
+   "image": "franco",
+   "from": [
+    0.4,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.27,
+    0.38
+   ],
+   "after": 1.6,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Franco’s Spain",
+    "es": "La España de Franco"
+   },
+   "subtitle": {
+    "en": "The visitors’ book",
+    "es": "El libro de visitas"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Go back to 1939. The war is over, and Franco has everything. One leader. One party. One Church. No elections, no free unions, no right to strike.",
+     "es": "Volvamos a 1939. La guerra ha terminado y Franco lo tiene todo. Un jefe. Un partido. Una Iglesia. Sin elecciones, sin sindicatos libres, sin derecho a huelga."
+    }
+   ],
+   "image": "parade",
+   "from": [
+    0.3,
+    0.55,
+    1
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.9
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The silence",
+    "es": "El silencio"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In the war, and after it, his side shot people by the tens of thousands. Many of them are still in graves like this one. Their families learned not to ask.",
+     "es": "En la guerra, y después de ella, los suyos fusilaron a decenas de miles de personas. Muchas siguen en fosas como esta. Sus familias aprendieron a no preguntar."
+    }
+   ],
+   "image": "grave",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.75
+   ],
+   "after": 1.2,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "At school, he looks down at you from the wall, beside the cross. Lessons are in Spanish. If you speak Catalan or Basque at home, you leave it at the door.",
+     "es": "En la escuela te mira desde la pared, junto a la cruz. Las clases son en castellano. Si en casa hablas catalán o euskera, lo dejas en la puerta."
+    }
+   ],
+   "image": "school",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.22,
+    0.45
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He wants a Spain that needs nobody. Nothing from abroad, not even bread. And so there is no bread. Rationing goes on until 1952. At least two hundred thousand people die of hunger, and the newspapers don't say a word.",
+     "es": "Quiere una España que no necesite a nadie. Nada de fuera, ni siquiera el pan. Y así, no hay pan. El racionamiento dura hasta 1952. Al menos doscientas mil personas mueren por el hambre, y los periódicos no dicen ni una palabra."
+    }
+   ],
+   "image": "plough",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.45,
+    0.85
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "There is no petrol either. Then an Austrian turns up who can make it, he says, out of river water, plants, and a secret ingredient. Franco is delighted. They nearly build the factory.",
+     "es": "Tampoco hay gasolina. Entonces aparece un austriaco que sabe hacerla, dice, con agua de río, plantas y un ingrediente secreto. Franco está encantado. Casi construyen la fábrica."
+    }
+   ],
+   "image": "franco",
+   "from": [
+    0.42,
+    0.33,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.2,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "His friends were called Hitler and Mussolini. When they lose, almost nobody in the world wants to be seen with him.",
+     "es": "Sus amigos se llamaban Hitler y Mussolini. Cuando pierden, casi nadie en el mundo quiere que lo vean con él."
+    }
+   ],
+   "image": "himmler",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The friends",
+    "es": "Los amigos"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "What saves him is a new war, a cold one. The Americans need airfields. In 1953 they get them, and Franco gets their money. A few years later, their president comes to Madrid. Nobody mentions elections.",
+     "es": "Lo que lo salva es otra guerra, la fría. Los estadounidenses necesitan bases aéreas. En 1953 las consiguen, y Franco consigue su dinero. Unos años después, su presidente viene a Madrid. Nadie habla de elecciones."
+    }
+   ],
+   "image": "ike",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.45,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But it isn't enough. By 1959 the country is almost bankrupt. If Spain can't live without foreigners, somebody will have to invite them in.",
+     "es": "Pero no basta. En 1959 el país está casi en quiebra. Si España no puede vivir sin los extranjeros, alguien tendrá que invitarlos a pasar."
+    }
+   ],
+   "image": "stairs",
+   "from": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.4,
+    1
+   ],
+   "after": 0.6,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And this is where our mayor comes in. Pedro Zaragoza. He has a village by the sea, a long beach, and about a hundred hotel rooms. He goes to look for tourists as far as Stockholm.",
+     "es": "Y aquí entra nuestro alcalde. Pedro Zaragoza. Tiene un pueblo junto al mar, una playa larga y unas cien habitaciones de hotel. Se va a buscar turistas hasta Estocolmo."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     -0.13,
+     38.54,
+     8.4
+    ],
+    "to": [
+     6,
+     49,
+     3.6
+    ],
+    "date": {
+     "en": "The 1950s",
+     "es": "Años cincuenta"
+    },
+    "route": [
+     [
+      [
+       -0.131,
+       38.5411
+      ],
+      [
+       2.35,
+       48.85
+      ],
+      [
+       12.57,
+       55.68
+      ],
+      [
+       18.07,
+       59.33
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -0.131,
+       38.5411
+      ],
+      "label": {
+       "en": "Benidorm",
+       "es": "Benidorm"
+      }
+     },
+     {
+      "at": [
+       18.07,
+       59.33
+      ],
+      "label": {
+       "en": "Stockholm",
+       "es": "Estocolmo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The bikini",
+    "es": "El bikini"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They come. And they bring the bikini. On a Spanish beach, that is a sin. They say that the bishops threatened to throw the mayor out of the Church.",
+     "es": "Vienen. Y traen el bikini. En una playa española, eso es un pecado. Dicen que los obispos amenazaron al alcalde con echarlo de la Iglesia."
+    }
+   ],
+   "image": "church",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.85
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are the mayor. What do you do?",
+     "es": "Eres el alcalde. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Ban the bikini",
+       "es": "Prohibir el bikini"
+      },
+      "echo": {
+       "en": "Then the Swedes go to Italy.",
+       "es": "Entonces los suecos se van a Italia."
+      }
+     },
+     {
+      "text": {
+       "en": "Ask the man who decides",
+       "es": "Hablar con el que manda"
+      },
+      "echo": {
+       "en": "Then you will need a motorbike.",
+       "es": "Entonces te hará falta una moto."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "So he rides to Madrid, and the dictator laughs, and the bishops go quiet. He told it like that all his life. It is a wonderful story.",
+     "es": "Así que se va a Madrid, el dictador se ríe y los obispos se callan. Lo contó así toda su vida. Es una historia maravillosa."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     -2.6,
+     39.9,
+     6.6
+    ],
+    "to": [
+     -0.3,
+     38.6,
+     8
+    ],
+    "date": {
+     "en": "1953",
+     "es": "1953"
+    },
+    "route": [
+     [
+      [
+       -3.7038,
+       40.4168
+      ],
+      [
+       -1.86,
+       38.99
+      ],
+      [
+       -0.48,
+       38.35
+      ],
+      [
+       -0.131,
+       38.5411
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -0.131,
+       38.5411
+      ],
+      "label": {
+       "en": "Benidorm",
+       "es": "Benidorm"
+      }
+     },
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But researchers went to look. Nobody has found the order that allowed the bikini. And in the visitors' book for 1953, there is no Pedro Zaragoza.",
+     "es": "Pero unos investigadores fueron a comprobarlo. No ha aparecido el bando que permitía el bikini. Y en el libro de visitas de 1953 no está Pedro Zaragoza."
+    }
+   ],
+   "image": "franco",
+   "from": [
+    0.4,
+    0.3,
+    0.45
+   ],
+   "to": [
+    0.4,
+    0.27,
+    0.36
+   ],
+   "after": 1.6,
+   "cut": "hit",
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Perhaps he just told the police to look the other way. In a dictatorship, a lot of things worked like that.",
+     "es": "Quizá solo les dijo a los guardias que miraran para otro lado. En una dictadura, muchas cosas funcionaban así."
+    }
+   ],
+   "image": "sand",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "What came next is in the books. Six million tourists in 1960. Thirty-four million in 1973.",
+     "es": "Lo que vino después sí está en los libros. Seis millones de turistas en 1960. Treinta y cuatro millones en 1973."
+    }
+   ],
+   "image": "sky",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.55,
+    0.9
+   ],
+   "after": 1,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "On the same roads, going the other way, there are Spaniards with everything they own in a suitcase. There is no work in the villages. They go to factories in France, in Germany, in Switzerland, and send the money home.",
+     "es": "Por las mismas carreteras, en sentido contrario, van españoles con todo lo que tienen en una maleta. En los pueblos no hay trabajo. Se van a las fábricas de Francia, de Alemania, de Suiza, y mandan el dinero a casa."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     -3,
+     41,
+     4.4
+    ],
+    "to": [
+     5,
+     47,
+     4.2
+    ],
+    "date": {
+     "en": "The 1960s",
+     "es": "Años sesenta"
+    },
+    "route": [
+     [
+      [
+       -4.78,
+       37.88
+      ],
+      [
+       -3.7038,
+       40.4168
+      ],
+      [
+       2.35,
+       48.85
+      ]
+     ],
+     [
+      [
+       -3.7038,
+       40.4168
+      ],
+      [
+       2.17,
+       41.39
+      ],
+      [
+       8.54,
+       47.37
+      ]
+     ],
+     [
+      [
+       2.35,
+       48.85
+      ],
+      [
+       8.68,
+       50.11
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     },
+     {
+      "at": [
+       2.35,
+       48.85
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     },
+     {
+      "at": [
+       8.54,
+       47.37
+      ],
+      "label": {
+       "en": "Zurich",
+       "es": "Zúrich"
+      }
+     },
+     {
+      "at": [
+       8.68,
+       50.11
+      ],
+      "label": {
+       "en": "Frankfurt",
+       "es": "Fráncfort"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "What came in",
+    "es": "Lo que entró"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "With that money, Spain changes. A flat in the city. A television. And one day, this. For a lot of families, it is the first car they have ever had.",
+     "es": "Con ese dinero, España cambia. Un piso en la ciudad. Un televisor. Y un día, esto. Para muchas familias es el primer coche de su vida."
+    }
+   ],
+   "image": "seat",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The government wanted the foreigners' money, and nothing else. But the foreigners came too. And people on the beach looked at each other, and began to ask questions.",
+     "es": "El Gobierno quería el dinero de los extranjeros, y nada más. Pero también vinieron los extranjeros. Y en la playa la gente se miraba, y empezó a hacerse preguntas."
+    }
+   ],
+   "image": "tossa",
+   "from": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.65,
+    0.6,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Miners go on strike. Students run from the police. In 1973, ETA, the Basque terrorist group, murders the man who was going to carry on after him. The old man is running out of time.",
+     "es": "Los mineros van a la huelga. Los estudiantes corren delante de la policía. En 1973, la banda terrorista ETA asesina al hombre que iba a continuar su obra. Al viejo se le acaba el tiempo."
+    }
+   ],
+   "image": "old",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.76,
+    0.35,
+    0.6
+   ],
+   "after": 0.8,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "May 1975. The horses, the capes, another American president. It all looks the same. He has six months left.",
+     "es": "Mayo de 1975. Los caballos, las capas, otro presidente estadounidense. Todo parece igual. Le quedan seis meses."
+    }
+   ],
+   "image": "ford",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.6,
+    0.75
+   ],
+   "after": 1.2,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the twentieth of November he dies, in a hospital bed, after thirty-six years. They bury him under this cross. Political prisoners had been made to work on it.",
+     "es": "El 20 de noviembre muere, en la cama de un hospital, después de treinta y seis años. Lo entierran bajo esta cruz. En ella habían hecho trabajar a presos políticos."
+    }
+   ],
+   "image": "valley",
+   "from": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He had wanted a country that needed nobody, where nothing ever changed. He left one that no longer looked like him.",
+     "es": "Había querido un país que no necesitara a nadie y donde nada cambiara nunca. Dejó uno que ya no se le parecía."
+    }
+   ],
+   "image": "tetuan",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.75
+   ],
+   "after": 1.2,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And the mayor? When Pedro Zaragoza died, in 2008, his fishing village had more than three hundred towers. The visitors came. Only one of them never signed the book.",
+     "es": "¿Y el alcalde? Cuando murió Pedro Zaragoza, en 2008, su pueblo de pescadores tenía más de trescientas torres. Las visitas vinieron. Solo una no firmó en el libro."
+    }
+   ],
+   "image": "sky",
+   "from": [
+    0.65,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 3.5,
+   "music": "05_parejo"
+  }
+ ]
+}

@@ -1,0 +1,1045 @@
+{
+ "id": "r07-ruta-seda-eurasia",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Western Jin": "#c0504d",
+  "Han Dynasty": "#c0504d",
+  "Mongol Empire": "#c9a227"
+ },
+ "images": {
+  "tower": {
+   "file": "Summer Vacation 2007, 263, Watchtower In The Morning Light, Dunhuang, Gansu Province.jpg",
+   "author": "The Real Bear",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A Han watchtower near Dunhuang",
+    "es": "Una torre de vigilancia han cerca de Dunhuang"
+   }
+  },
+  "granary": {
+   "file": "Han Dynasty Granary west of Dunhuang.jpg",
+   "author": "John Hill",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Ruins on the old frontier, west of Dunhuang",
+    "es": "Ruinas de la vieja frontera, al oeste de Dunhuang"
+   }
+  },
+  "camel": {
+   "file": "Westerner on a camel.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A foreigner on a camel. Tang figure",
+    "es": "Un extranjero en camello. Figura de época Tang"
+   }
+  },
+  "cat": {
+   "file": "Caravane sur la Route de la soie - Atlas catalan.jpg",
+   "author": "Cresques Abraham",
+   "license": "Public domain",
+   "caption": {
+    "en": "A caravan in the Catalan Atlas, 1375",
+    "es": "Una caravana en el Atlas catalán, 1375"
+   }
+  },
+  "cup": {
+   "file": "Green glass Roman cup unearthed at Eastern Han tomb, Guixian, China.jpg",
+   "author": "John Hill",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Roman glass cup, found in a Chinese tomb",
+    "es": "Una copa romana de vidrio, hallada en una tumba china"
+   }
+  },
+  "silk": {
+   "file": "Woven silk, Western Han Dynasty.jpg",
+   "author": "Chinese artist",
+   "license": "Public domain",
+   "caption": {
+    "en": "Han silk, more than two thousand years old",
+    "es": "Seda han, de hace más de dos mil años"
+   }
+  },
+  "lions": {
+   "file": "Lions, soie polychrome sogdienne, Asie centrale.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Sogdian silk",
+    "es": "Seda sogdiana"
+   }
+  },
+  "miran": {
+   "file": "Buddha of Miran.png",
+   "author": "Nomu",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A Buddha painted in the desert, around the year 300",
+    "es": "Un Buda pintado en el desierto, hacia el año 300"
+   }
+  },
+  "polo": {
+   "file": "Marco Polo traveling.JPG",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marco Polo on his travels",
+    "es": "Marco Polo de viaje"
+   }
+  },
+  "regis": {
+   "file": "RegistanSquare Samarkand.jpg",
+   "author": "Registan_-_Gusjer.jpg: Gustavo Jeronimo from Aranjuez, Spain derivative work: MrPanyGoff",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Samarkand today",
+    "es": "Samarcanda hoy"
+   }
+  },
+  "stein": {
+   "file": "Aurel Stein 1909.jpg",
+   "author": "Thompson, Wellcome Collection",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Aurel Stein, 1909",
+    "es": "Aurel Stein, 1909"
+   }
+  },
+  "bez": {
+   "file": "BezeklikSogdianMerchants.jpg",
+   "author": "Autor desconocido",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Merchants in a cave painting near Turfan",
+    "es": "Mercaderes en una pintura rupestre cerca de Turfán"
+   }
+  },
+  "bez2": {
+   "file": "SogdianMerchants.jpg",
+   "author": "Autor desconocido",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Sogdian merchants at a banquet",
+    "es": "Mercaderes sogdianos en un banquete"
+   }
+  },
+  "harp": {
+   "file": "S10-5-Harpist-painting-1265x1600.jpg",
+   "author": "Autor desconocido",
+   "license": "Dominio público",
+   "caption": {
+    "en": "A Sogdian woman playing the harp",
+    "es": "Una sogdiana tocando el arpa"
+   }
+  },
+  "feast": {
+   "file": "Penjikent muralsdetailbanquet.jpg",
+   "author": "Autor desconocido",
+   "license": "Dominio público",
+   "caption": {
+    "en": "A Sogdian painting from Panjakent",
+    "es": "Una pintura sogdiana de Panjakent"
+   }
+  },
+  "monks": {
+   "file": "Central Asian Buddhist Monks.jpeg",
+   "author": "Albert von Le Coq",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Two monks, one from the west and one from the east",
+    "es": "Dos monjes, uno del oeste y otro del este"
+   }
+  },
+  "mus": {
+   "file": "Sogdian musicians from a funerary couch, Northern Qi.jpg",
+   "author": "PHGCOM",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Sogdian musicians in China, 6th century",
+    "es": "Músicos sogdianos en China, siglo VI"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In 1907, an archaeologist is digging in a ruined tower, in the desert, at the end of the Great Wall. He finds a bag of post.",
+     "es": "En 1907, un arqueólogo excava una torre en ruinas, en el desierto, donde acaba la Gran Muralla. Encuentra una saca de correos."
+    }
+   ],
+   "image": "tower",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.55,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Letters on paper, folded, with the address on the outside. They're one thousand six hundred years old. And they never arrived.",
+     "es": "Cartas de papel, dobladas, con la dirección por fuera. Tienen mil seiscientos años. Y no llegaron nunca."
+    }
+   ],
+   "image": "stein",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.55
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "One of them is from a woman to her husband. It ends like this. I would rather be a dog's or a pig's wife than yours.",
+     "es": "Una es de una mujer a su marido. Termina así. Antes sería la mujer de un perro o de un cerdo que la tuya."
+    }
+   ],
+   "image": "harp",
+   "from": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.26,
+    0.4
+   ],
+   "after": 2
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Silk Roads",
+    "es": "La Ruta de la Seda"
+   },
+   "subtitle": {
+    "en": "The lost post",
+    "es": "El correo perdido"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Her name is Miwnay, and she's a long way from home. Her people are from the land of Samarkand. She's in Dunhuang, the last city in China. In between there are more than two thousand kilometres of desert and mountains.",
+     "es": "Se llama Miwnay, y está muy lejos de casa. Su gente es de la tierra de Samarcanda. Ella está en Dunhuang, la última ciudad de China. En medio hay más de dos mil kilómetros de desierto y montañas."
+    }
+   ],
+   "map": {
+    "year": 300,
+    "from": [
+     72,
+     40,
+     4.2
+    ],
+    "to": [
+     82,
+     39,
+     3.4
+    ],
+    "date": {
+     "en": "313",
+     "es": "313"
+    },
+    "route": [
+     [
+      66.97,
+      39.65
+     ],
+     [
+      75.99,
+      39.47
+     ],
+     [
+      94.66,
+      40.14
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       66.97,
+       39.65
+      ],
+      "label": {
+       "en": "Samarkand",
+       "es": "Samarcanda"
+      }
+     },
+     {
+      "at": [
+       94.66,
+       40.14
+      ],
+      "label": {
+       "en": "Dunhuang",
+       "es": "Dunhuang"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Miwnay",
+    "es": "Miwnay"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Her people are called Sogdians. You've probably never heard of them. For five hundred years, much of what crossed Asia went through their hands.",
+     "es": "Los suyos se llaman sogdianos. Seguramente no te suenan. Durante quinientos años, buena parte de lo que cruzaba Asia pasó por sus manos."
+    }
+   ],
+   "image": "bez2",
+   "from": [
+    0.3,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They said that a Sogdian mother put honey on her baby's tongue, so that he would speak sweetly, and glue on his palms, so that money would stick.",
+     "es": "Se contaba que una madre sogdiana le ponía miel en la lengua a su bebé, para que hablara dulce, y cola en las manos, para que se le pegara el dinero."
+    }
+   ],
+   "image": "feast",
+   "from": [
+    0.75,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.5
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "What were they carrying? Look at this cup. It's Roman glass. It was found in a Chinese tomb.",
+     "es": "¿Qué llevaban? Mira esta copa. Es vidrio romano. Apareció en una tumba china."
+    }
+   ],
+   "image": "cup",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "The road",
+    "es": "El camino"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And in Rome, the rich were mad about this. Silk. Nobody there knew where it came from. Some of them thought it grew on trees.",
+     "es": "Y en Roma, los ricos estaban locos por esto. La seda. Allí nadie sabía de dónde salía. Algunos creían que crecía en los árboles."
+    }
+   ],
+   "image": "silk",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "It all started with a man who failed. Around 138 BC, the emperor of China sends Zhang Qian to look for allies against the nomads of the north. The nomads catch him, and keep him for ten years.",
+     "es": "Todo empezó con un hombre que fracasó. Hacia el 138 antes de Cristo, el emperador de China manda a Zhang Qian a buscar aliados contra los nómadas del norte. Los nómadas lo cogen, y se lo quedan diez años."
+    }
+   ],
+   "map": {
+    "year": -200,
+    "from": [
+     106,
+     37,
+     4
+    ],
+    "to": [
+     88,
+     40,
+     3.6
+    ],
+    "date": {
+     "en": "138 BC",
+     "es": "138 a. C."
+    },
+    "route": [
+     [
+      108.94,
+      34.34
+     ],
+     [
+      94.66,
+      40.14
+     ],
+     [
+      75.99,
+      39.47
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       108.94,
+       34.34
+      ],
+      "label": {
+       "en": "Chang'an",
+       "es": "Chang'an"
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "He comes back with no army. But he tells the emperor what there is on the other side. Cities. Markets. And horses so good that people said they sweated blood.",
+     "es": "Vuelve sin ejército. Pero le cuenta al emperador lo que hay al otro lado. Ciudades. Mercados. Y unos caballos tan buenos que decían que sudaban sangre."
+    }
+   ],
+   "image": "granary",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "So China builds towers, further and further west. And behind the soldiers come the merchants. It was never one road, and almost nobody travelled all of it. Things went from hand to hand, like in a relay race.",
+     "es": "Así que China va levantando torres, cada vez más al oeste. Y detrás de los soldados llegan los mercaderes. Nunca fue un solo camino, y casi nadie lo hacía entero. Las cosas iban de mano en mano, como en una carrera de relevos."
+    }
+   ],
+   "map": {
+    "year": 100,
+    "from": [
+     80,
+     38,
+     3
+    ],
+    "to": [
+     62,
+     38,
+     2.5
+    ],
+    "date": {
+     "en": "100 AD",
+     "es": "100 d. C."
+    },
+    "route": [
+     [
+      108.94,
+      34.34
+     ],
+     [
+      94.66,
+      40.14
+     ],
+     [
+      75.99,
+      39.47
+     ],
+     [
+      66.97,
+      39.65
+     ],
+     [
+      44.4,
+      33.3
+     ],
+     [
+      36.2,
+      36.2
+     ],
+     [
+      28.98,
+      41.01
+     ],
+     [
+      12.48,
+      41.89
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       108.94,
+       34.34
+      ],
+      "label": {
+       "en": "Chang'an",
+       "es": "Chang'an"
+      }
+     },
+     {
+      "at": [
+       94.66,
+       40.14
+      ],
+      "label": {
+       "en": "Dunhuang",
+       "es": "Dunhuang"
+      }
+     },
+     {
+      "at": [
+       66.97,
+       39.65
+      ],
+      "label": {
+       "en": "Samarkand",
+       "es": "Samarcanda"
+      }
+     },
+     {
+      "at": [
+       12.48,
+       41.89
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     }
+    ]
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Miwnay came with her husband. He's a merchant, and he goes away on business. The months go by. The years go by. He doesn't write, and he doesn't send money.",
+     "es": "Miwnay vino con su marido. Es mercader, y se va por negocios. Pasan los meses. Pasan los años. No escribe, y no manda dinero."
+    }
+   ],
+   "image": "camel",
+   "from": [
+    0.55,
+    0.45,
+    1
+   ],
+   "to": [
+    0.45,
+    0.3,
+    0.6
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "Abandoned",
+    "es": "Abandonada"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "She has a daughter with her, Shayn. She asks his partners for a loan, one by one. No, no, and no. And without a man of the family, she isn't allowed to leave.",
+     "es": "Tiene con ella a una hija, Shayn. Va pidiendo un préstamo a los socios de él, uno por uno. No, no, y no. Y sin un hombre de la familia no la dejan irse."
+    }
+   ],
+   "image": "bez",
+   "from": [
+    0.75,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.25,
+    0.45
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Then the priest of the temple tells her. If you go, I'll give you a camel, and a man to go with you.",
+     "es": "Entonces el sacerdote del templo le dice. Si te vas, te doy un camello, y un hombre que te acompañe."
+    }
+   ],
+   "image": "camel",
+   "from": [
+    0.6,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.4,
+   "ask": {
+    "q": {
+     "en": "Two thousand kilometres, with a child. What do you do?",
+     "es": "Dos mil kilómetros, con una niña. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Take the camel",
+       "es": "Coger el camello"
+      },
+      "echo": {
+       "en": "She wrote to her mother that she wanted to. We don't know if she left.",
+       "es": "Le escribió a su madre que quería. No sabemos si se fue."
+      }
+     },
+     {
+      "text": {
+       "en": "Write to him one more time",
+       "es": "Escribirle una vez más"
+      },
+      "echo": {
+       "en": "That is the letter in the bag.",
+       "es": "Es la carta que iba en la saca."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "I live wretchedly, she tells her mother. Without clothes, without money.",
+     "es": "Vivo en la miseria, le cuenta a su madre. Sin ropa, sin dinero."
+    }
+   ],
+   "image": "harp",
+   "from": [
+    0.55,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.27,
+    0.35
+   ],
+   "after": 1.4,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And to her husband. I obeyed you, and came to Dunhuang, against the wishes of my mother and my brothers. The gods must have been angry with me that day.",
+     "es": "Y a su marido. Te obedecí, y vine a Dunhuang, contra la voluntad de mi madre y de mis hermanos. Los dioses debían de estar enfadados conmigo aquel día."
+    }
+   ],
+   "image": "harp",
+   "from": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "At the bottom, in another hand, there are a few lines from the girl. We've become servants of the Chinese, my mother and I.",
+     "es": "Al final, con otra letra, hay unas líneas de la niña. Nos hemos hecho criadas de los chinos, mi madre y yo."
+    }
+   ],
+   "image": "tower",
+   "from": [
+    0.35,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.2
+  },
+  {
+   "say": [
+    {
+     "en": "In the same bag there's another letter, from a merchant to his boss in Samarkand. And it explains why nobody was answering. The capital of China has burnt. The emperor has run away. There's nothing to eat.",
+     "es": "En la misma saca hay otra carta, de un mercader a su jefe de Samarcanda. Y explica por qué no contestaba nadie. La capital de China ha ardido. El emperador ha huido. No hay qué comer."
+    }
+   ],
+   "map": {
+    "year": 300,
+    "from": [
+     104,
+     37,
+     4
+    ],
+    "to": [
+     112,
+     35,
+     4.6
+    ],
+    "date": {
+     "en": "313",
+     "es": "313"
+    },
+    "route": [
+     [
+      112.45,
+      34.62
+     ],
+     [
+      94.66,
+      40.14
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       112.45,
+       34.62
+      ],
+      "label": {
+       "en": "Luoyang",
+       "es": "Luoyang"
+      }
+     },
+     {
+      "at": [
+       94.66,
+       40.14
+      ],
+      "label": {
+       "en": "Dunhuang",
+       "es": "Dunhuang"
+      }
+     }
+    ]
+   },
+   "after": 0.7,
+   "chapter": {
+    "en": "The end of the world",
+    "es": "El fin del mundo"
+   },
+   "cut": "hit",
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The merchant expects to be robbed or murdered any day. So he writes down what to do with his money. There's a boy, an orphan. Look after him, and when he grows up, find him a wife.",
+     "es": "El mercader espera que cualquier día lo roben o lo maten. Así que deja escrito qué hacer con su dinero. Hay un niño, huérfano. Cuidad de él, y cuando crezca, buscadle mujer."
+    }
+   ],
+   "image": "bez",
+   "from": [
+    0.7,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.7,
+    0.4,
+    0.8
+   ],
+   "after": 1.2,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Somebody stopped that bag at the tower. We don't know why. And the desert, which never rains, kept it.",
+     "es": "Alguien paró esa saca en la torre. No sabemos por qué. Y el desierto, donde casi no llueve, la guardó."
+    }
+   ],
+   "image": "tower",
+   "from": [
+    0.42,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.44,
+    0.8,
+    0.35
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "But the road goes on, for another thousand years. And the most valuable things don't weigh anything. Buddha walks from India to China. A monk called Xuanzang goes the other way, for sixteen years, to look for the original books.",
+     "es": "Pero el camino sigue, otros mil años. Y lo más valioso no pesa. Buda va andando de la India a China. Un monje, Xuanzang, va al revés, durante dieciséis años, a buscar los libros originales."
+    }
+   ],
+   "image": "miran",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "What weighs nothing",
+    "es": "Lo que no pesa"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Look at these two. One comes from the west and the other from the east, and they're talking about the same thing.",
+     "es": "Mira estos dos. Uno viene del oeste y el otro del este, y hablan de lo mismo."
+    }
+   ],
+   "image": "monks",
+   "from": [
+    0.35,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.28,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Paper travels west. So does the secret of silk. They say that in the sixth century, two monks promise the emperor of Constantinople that they'll bring him the worms. In China it's a crime.",
+     "es": "El papel viaja al oeste. Y el secreto de la seda. Cuentan que en el siglo VI dos monjes le prometen al emperador de Constantinopla que le traerán los gusanos. En China es un delito."
+    }
+   ],
+   "image": "lions",
+   "from": [
+    0.3,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.4,
+   "ask": {
+    "q": {
+     "en": "How do you get them over the border?",
+     "es": "¿Cómo los pasas por la frontera?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Inside a walking stick",
+       "es": "Dentro de un bastón"
+      },
+      "echo": {
+       "en": "That is what the chronicles say. The eggs, inside a hollow cane.",
+       "es": "Eso dicen las crónicas. Los huevos, en una caña hueca."
+      }
+     },
+     {
+      "text": {
+       "en": "Hidden in the bales of silk",
+       "es": "Escondidos entre los fardos de seda"
+      },
+      "echo": {
+       "en": "A risk. That is the first thing anybody would open.",
+       "es": "Un riesgo. Es lo primero que abriría cualquiera."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "In China, the music, the wine, and the fashion come from Samarkand. In the capital, everybody wants to learn the Sogdian whirl.",
+     "es": "En China, la música, el vino y la moda vienen de Samarcanda. En la capital, todos quieren aprender el remolino sogdiano."
+    }
+   ],
+   "image": "mus",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.7
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In the thirteenth century the Mongols take almost all of it, and for the first time there's one owner. That's when a boy of seventeen leaves Venice. Marco Polo. He takes twenty-four years to come home.",
+     "es": "En el siglo XIII los mongoles se quedan con casi todo, y por primera vez hay un solo dueño. Entonces sale de Venecia un chico de diecisiete años. Marco Polo. Tarda veinticuatro en volver a casa."
+    }
+   ],
+   "image": "polo",
+   "from": [
+    0.7,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.25,
+    0.45,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The same road that brought the silk also brought the fleas. And with them, probably, the Black Death.",
+     "es": "El mismo camino que trajo la seda trajo las pulgas. Y con ellas, probablemente, la peste negra."
+    }
+   ],
+   "image": "cat",
+   "from": [
+    0.3,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.65,
+    0.52,
+    0.5
+   ],
+   "after": 1.2,
+   "cut": "hit",
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Then the ships found another way round, and the desert was left alone. In 1877 a German geographer drew some lines on a map, and gave them a name. The Silk Road. Nobody who travelled on it had ever called it that.",
+     "es": "Después, los barcos encontraron otra vuelta, y el desierto se quedó solo. En 1877, un geógrafo alemán dibujó unas líneas en un mapa, y les puso un nombre. La Ruta de la Seda. Nadie que la hizo la llamó nunca así."
+    }
+   ],
+   "image": "regis",
+   "from": [
+    0.25,
+    0.55,
+    1
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "The post",
+    "es": "El correo"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "We know the names of emperors and generals. And, thanks to a bag of post that never arrived, we also know the name of a woman who was alone, and furious, and wanted to go home.",
+     "es": "Sabemos los nombres de los emperadores y de los generales. Y, gracias a una saca que no llegó, también sabemos el nombre de una mujer que estaba sola, y furiosa, y quería volver a casa."
+    }
+   ],
+   "image": "harp",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.27,
+    0.45
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Her letter is in London now. It took sixteen centuries. But in the end, somebody read it.",
+     "es": "Su carta está hoy en Londres. Tardó dieciséis siglos. Pero al final la leyó alguien."
+    }
+   ],
+   "image": "tower",
+   "from": [
+    0.45,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "after": 4
+  }
+ ]
+}

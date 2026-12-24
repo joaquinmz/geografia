@@ -1,0 +1,1044 @@
+{
+ "id": "r06-balcanes-europa-este",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Socialist Federal Republic of Yugoslavia": "#c0504d",
+  "Ottoman Empire": "#5a9367"
+ },
+ "images": {
+  "ruin": {
+   "file": "Ruined Stari Most in Mostar in 1998.png",
+   "author": "HarunB",
+   "license": "CC BY-SA",
+   "caption": {
+    "en": "Mostar in 1998",
+    "es": "Mostar en 1998"
+   }
+  },
+  "stone": {
+   "file": "Stone from the Stari Most.jpg",
+   "author": "Banoviciminer",
+   "license": "Dominio público",
+   "caption": {
+    "en": "A stone in Mostar",
+    "es": "Una piedra en Mostar"
+   }
+  },
+  "t1898": {
+   "file": "Travels and politics in the Near East (1898) (14781906854).jpg",
+   "author": "William Miller",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Mostar in 1898, with the bridge at the bottom",
+    "es": "Mostar en 1898, con el puente abajo"
+   }
+  },
+  "eth": {
+   "file": "ETH-BIB-Mostar, Quartier westlich der Römerbrücke-Dia 247-09622.tif",
+   "author": "Leo Wehrli, ETH-Bibliothek Zürich",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Neighbours by the bridge, 1936",
+    "es": "Vecinos junto al puente, 1936"
+   }
+  },
+  "b1": {
+   "file": "Stari Most Mostar.jpg",
+   "author": "Djani Behram",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The bridge today",
+    "es": "El puente hoy"
+   }
+  },
+  "b2": {
+   "file": "Mostar Stari Most - Old Bridge.jpg",
+   "author": "miketnorton",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The Old Bridge, rebuilt",
+    "es": "El Puente Viejo, reconstruido"
+   }
+  },
+  "b21": {
+   "file": "B 21 A MostarBrücke.jpg",
+   "author": "Walther Matzdorff",
+   "license": "Dominio público",
+   "caption": {
+    "en": "The bridge, by Walther Matzdorff",
+    "es": "El puente, de Walther Matzdorff"
+   }
+  },
+  "b3": {
+   "file": "Stari Most from the air.JPG",
+   "author": "MoserB",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Mostar and the Neretva",
+    "es": "Mostar y el Neretva"
+   }
+  },
+  "night": {
+   "file": "Old Bridge in Mostar at night - Bosnia and Herzegovina-bs.jpg",
+   "author": "Minja Klarić",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The bridge at night",
+    "es": "El puente de noche"
+   }
+  },
+  "surf": {
+   "file": "Bridge surface Mostar (4060090097).jpg",
+   "author": "Tony Hisgett",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The stones of the bridge",
+    "es": "Las piedras del puente"
+   }
+  },
+  "redb": {
+   "file": "Red Bull Cliff-diving - Mostar 2017.jpg",
+   "author": "A. Omanović",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The jumps, 2017",
+    "es": "Los saltos, 2017"
+   }
+  },
+  "tito": {
+   "file": "Josip Broz Tito uniform portrait.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marshal Tito",
+    "es": "El mariscal Tito"
+   }
+  },
+  "titof": {
+   "file": "Stevan Kargujevic, TIto,povratak iz Havane, 79.jpg",
+   "author": "Stevan Kragujević",
+   "license": "CC BY-SA 3.0 rs",
+   "caption": {
+    "en": "Tito in 1979",
+    "es": "Tito en 1979"
+   }
+  },
+  "zag": {
+   "file": "Event in Zagreb in honour of Tito.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "An event for Tito in Zagreb",
+    "es": "Un acto por Tito en Zagreb"
+   }
+  },
+  "wall": {
+   "file": "West and East Germans at the Brandenburg Gate in 1989.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Berlin, November 1989",
+    "es": "Berlín, noviembre de 1989"
+   }
+  },
+  "prah": {
+   "file": "Praha 1989-11-25, Letná, dav (01).jpg",
+   "author": "ŠJů (cs:ŠJů)",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Prague, 25 November 1989",
+    "es": "Praga, 25 de noviembre de 1989"
+   }
+  },
+  "sar92": {
+   "file": "Evstafiev-bosnia-sarajevo-water-line.jpg",
+   "author": "Photo: Mikhail Evstafiev",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "People queue for water in Sarajevo, during the siege",
+    "es": "Cola para coger agua en Sarajevo, durante el sitio"
+   }
+  },
+  "fire": {
+   "file": "Sarajevo Siege Collecting Firewood 2.jpg",
+   "author": "Christian Maréchal",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "Firewood in Sarajevo, during the siege",
+    "es": "Leña en Sarajevo, durante el sitio"
+   }
+  },
+  "sar96": {
+   "file": "Sarajevo 19.3.1996 war.JPG",
+   "author": "LT. STACEY WYZKOWSKI",
+   "license": "Public domain",
+   "caption": {
+    "en": "Sarajevo, 19 March 1996",
+    "es": "Sarajevo, 19 de marzo de 1996"
+   }
+  },
+  "mart": {
+   "file": "Sarajevo martyrs memorial cemetery 2009 2.jpg",
+   "author": "Michael Büker",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A cemetery in Sarajevo",
+    "es": "Un cementerio de Sarajevo"
+   }
+  },
+  "srebr": {
+   "file": "SrebrenicaPotocari Memorial Stone.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The memorial of Srebrenica",
+    "es": "El memorial de Srebrenica"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "November 1993. In the city of Mostar, in Bosnia, a man comes home and finds his mother crying. He thinks his father has been killed.",
+     "es": "Noviembre de 1993. En la ciudad de Mostar, en Bosnia, un hombre llega a casa y se encuentra a su madre llorando. Piensa que han matado a su padre."
+    }
+   ],
+   "image": "ruin",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.8
+   ],
+   "after": 0.8,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "No, she says. Something worse. They've knocked down the Old One.",
+     "es": "No, dice ella. Algo peor. Han tirado al Viejo."
+    }
+   ],
+   "image": "ruin",
+   "from": [
+    0.55,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.68,
+    0.65,
+    0.5
+   ],
+   "after": 2
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Eastern Europe and the Balkans",
+    "es": "Europa del Este y los Balcanes"
+   },
+   "subtitle": {
+    "en": "The Old One",
+    "es": "El Viejo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The Old One was a bridge.",
+     "es": "El Viejo era un puente."
+    }
+   ],
+   "image": "t1898",
+   "from": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.48,
+    0.9,
+    0.3
+   ],
+   "after": 1,
+   "chapter": {
+    "en": "The arch",
+    "es": "El arco"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In the sixteenth century, this is the Ottoman Empire. Suleiman the Magnificent, in Istanbul, orders a stone arch over the river Neretva. In one leap, with no legs in the water.",
+     "es": "En el siglo XVI esto es el Imperio otomano. Solimán el Magnífico, en Estambul, manda hacer un arco de piedra sobre el río Neretva. De un salto, sin patas en el agua."
+    }
+   ],
+   "map": {
+    "year": 1560,
+    "from": [
+     27,
+     41,
+     5
+    ],
+    "to": [
+     19,
+     43,
+     6
+    ],
+    "date": {
+     "en": "1557",
+     "es": "1557"
+    },
+    "marks": [
+     {
+      "at": [
+       17.81,
+       43.34
+      ],
+      "label": {
+       "en": "Mostar",
+       "es": "Mostar"
+      }
+     },
+     {
+      "at": [
+       28.97,
+       41.01
+      ],
+      "label": {
+       "en": "Istanbul",
+       "es": "Estambul"
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "The architect is called Hayruddin. They say the sultan promised him one thing. If it falls, you die. Nine years later, the bridge is finished, and today they're taking away the scaffolding.",
+     "es": "El arquitecto se llama Hayruddin. Dicen que el sultán le prometió una cosa. Si se cae, mueres. Nueve años después el puente está acabado, y hoy quitan el andamio."
+    }
+   ],
+   "image": "b21",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.35,
+    0.4,
+    0.7
+   ],
+   "after": 0.4,
+   "ask": {
+    "q": {
+     "en": "You're Hayruddin. What do you do?",
+     "es": "Eres Hayruddin. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Get my funeral ready",
+       "es": "Preparar mi entierro"
+      },
+      "echo": {
+       "en": "That is one of the legends.",
+       "es": "Eso dice una de las leyendas."
+      }
+     },
+     {
+      "text": {
+       "en": "Leave town, quickly",
+       "es": "Irme del pueblo, rápido"
+      },
+      "echo": {
+       "en": "That is the other one.",
+       "es": "Eso dice la otra."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It didn't fall. Not that day, and not for four hundred and twenty-seven years.",
+     "es": "No se cayó. Ni ese día, ni en cuatrocientos veintisiete años."
+    }
+   ],
+   "image": "b2",
+   "from": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.4,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "On one side there were mosques, and on the other, churches. There was a synagogue. People crossed over it to buy bread, to get married, to be buried.",
+     "es": "A un lado había mezquitas, y al otro, iglesias. Había una sinagoga. La gente lo cruzaba para comprar el pan, para casarse, para que la enterraran."
+    }
+   ],
+   "image": "eth",
+   "from": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.62,
+    0.62,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And the boys jumped. Twenty-four metres, into a river that's freezing even in August. If you hadn't jumped off the Old One, you weren't really from Mostar.",
+     "es": "Y los chicos saltaban. Veinticuatro metros, a un río que está helado hasta en agosto. Si no habías saltado del Viejo, no eras del todo de Mostar."
+    }
+   ],
+   "image": "b2",
+   "from": [
+    0.55,
+    0.2,
+    0.35
+   ],
+   "to": [
+    0.55,
+    0.75,
+    0.5
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Empires came and went. After the Second World War, the country is called Yugoslavia, and one man holds it together.",
+     "es": "Los imperios pasaron. Después de la Segunda Guerra Mundial, el país se llama Yugoslavia, y lo sujeta un solo hombre."
+    }
+   ],
+   "image": "tito",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "One Tito",
+    "es": "Un Tito"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Marshal Tito beat the Nazis with his partisans, and then he said no to Stalin. There's no free voting, and there are political prisoners. But there's peace.",
+     "es": "El mariscal Tito venció a los nazis con sus partisanos, y luego le dijo que no a Stalin. No hay elecciones libres, y hay presos políticos. Pero hay paz."
+    }
+   ],
+   "image": "zag",
+   "from": [
+    0.35,
+    0.4,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.9
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "People used to say it like a riddle. Six republics, five nations, four languages, three religions, two alphabets, and one Tito.",
+     "es": "La gente lo decía como una adivinanza. Seis repúblicas, cinco naciones, cuatro lenguas, tres religiones, dos alfabetos, y un Tito."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     18.5,
+     44,
+     5.2
+    ],
+    "to": [
+     18.5,
+     44,
+     5.8
+    ],
+    "date": {
+     "en": "1960",
+     "es": "1960"
+    },
+    "marks": [
+     {
+      "at": [
+       20.46,
+       44.82
+      ],
+      "label": {
+       "en": "Belgrade",
+       "es": "Belgrado"
+      }
+     },
+     {
+      "at": [
+       15.98,
+       45.81
+      ],
+      "label": {
+       "en": "Zagreb",
+       "es": "Zagreb"
+      }
+     },
+     {
+      "at": [
+       18.41,
+       43.86
+      ],
+      "label": {
+       "en": "Sarajevo",
+       "es": "Sarajevo"
+      }
+     },
+     {
+      "at": [
+       17.81,
+       43.34
+      ],
+      "label": {
+       "en": "Mostar",
+       "es": "Mostar"
+      }
+     }
+    ]
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 1980, the one Tito dies.",
+     "es": "En 1980 se muere el único Tito."
+    }
+   ],
+   "image": "titof",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.42,
+    0.6
+   ],
+   "after": 1.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Nine years later, the whole of Eastern Europe wakes up. Warsaw, Budapest, Berlin, Prague. In a few months the dictatorships fall, one after another. Almost everywhere, without a shot.",
+     "es": "Nueve años después, media Europa se despierta. Varsovia, Budapest, Berlín, Praga. En unos meses caen las dictaduras, una detrás de otra. Casi en todas partes, sin un disparo."
+    }
+   ],
+   "image": "wall",
+   "from": [
+    0.3,
+    0.6,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.8
+   ],
+   "after": 0.5,
+   "chapter": {
+    "en": "1989",
+    "es": "1989"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "People have hope, and no fear. In Yugoslavia, the politicians discover that fear wins more votes. Your neighbour isn't your neighbour. He's a Serb. He's a Croat. He's a Muslim.",
+     "es": "La gente tiene esperanza, y no tiene miedo. En Yugoslavia, los políticos descubren que el miedo da más votos. Tu vecino no es tu vecino. Es serbio. Es croata. Es musulmán."
+    }
+   ],
+   "image": "prah",
+   "from": [
+    0.3,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.75,
+    0.5
+   ],
+   "after": 0.8,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1991 Slovenia and Croatia leave, and the war begins. In 1992, Bosnia. The most mixed of them all.",
+     "es": "En 1991 se van Eslovenia y Croacia, y empieza la guerra. En 1992, Bosnia. La más mezclada de todas."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     16,
+     45,
+     5.6
+    ],
+    "to": [
+     18,
+     44,
+     6.4
+    ],
+    "date": {
+     "en": "1992",
+     "es": "1992"
+    },
+    "marks": [
+     {
+      "at": [
+       18.41,
+       43.86
+      ],
+      "label": {
+       "en": "Sarajevo",
+       "es": "Sarajevo"
+      }
+     },
+     {
+      "at": [
+       17.81,
+       43.34
+      ],
+      "label": {
+       "en": "Mostar",
+       "es": "Mostar"
+      }
+     },
+     {
+      "at": [
+       19.0,
+       45.35
+      ],
+      "label": {
+       "en": "Vukovar",
+       "es": "Vukovar"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The neighbours",
+    "es": "Los vecinos"
+   },
+   "cut": "hit",
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Bosnian Serb guns surround Sarajevo. They'll stay for one thousand four hundred and twenty-five days. Going to get water can kill you. Going to get wood can kill you.",
+     "es": "Los cañones de los serbios de Bosnia rodean Sarajevo. Van a estar mil cuatrocientos veinticinco días. Ir a por agua te puede matar. Ir a por leña te puede matar."
+    }
+   ],
+   "image": "sar92",
+   "from": [
+    0.25,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.7
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "They cut down the trees in the parks, and then they burnt the books.",
+     "es": "Talaron los árboles de los parques, y después quemaron los libros."
+    }
+   ],
+   "image": "fire",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.7
+   ],
+   "after": 1.2,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In Mostar, Croats and Muslims defend the city together against the Serbs. They win. And the next year, they start shooting at each other.",
+     "es": "En Mostar, croatas y musulmanes defienden juntos la ciudad contra los serbios. Ganan. Y al año siguiente empiezan a dispararse entre ellos."
+    }
+   ],
+   "image": "b3",
+   "from": [
+    0.6,
+    0.4,
+    1
+   ],
+   "to": [
+    0.35,
+    0.6,
+    0.7
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "The Old One",
+    "es": "El Viejo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The Muslims are trapped in the old town, on the east side. Food, water, and the wounded all go across the bridge. On the eighth of November, 1993, a Croat tank up on the hill begins to fire at it.",
+     "es": "Los musulmanes están atrapados en la parte vieja, en la orilla este. La comida, el agua y los heridos pasan por el puente. El 8 de noviembre de 1993, un tanque croata, en la montaña, empieza a dispararle."
+    }
+   ],
+   "image": "night",
+   "from": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.55
+   ],
+   "after": 0.8,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "About fifty shells. All day. The bridge holds.",
+     "es": "Unos cincuenta proyectiles. Todo el día. El puente aguanta."
+    }
+   ],
+   "image": "surf",
+   "from": [
+    0.4,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "after": 1.2,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "On the ninth, at sixteen minutes past ten in the morning, the Old One falls into the water.",
+     "es": "El día 9, a las diez y dieciséis de la mañana, el Viejo cae al agua."
+    }
+   ],
+   "image": "ruin",
+   "from": [
+    0.6,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.68,
+    0.75,
+    0.4
+   ],
+   "after": 3.5,
+   "cut": "hit",
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the hill, some soldiers cheered. In the city, people came up from the cellars, under fire, and ran to the river to see if it was true.",
+     "es": "En la montaña, unos soldados lo celebraron. En la ciudad, la gente salió de los sótanos, en plena guerra, y corrió al río para ver si era verdad."
+    }
+   ],
+   "image": "ruin",
+   "from": [
+    0.2,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.8
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "That week, a Croatian writer, Slavenka Drakulić, asked herself why a bridge hurt her more than a photo of a dead woman. We expect people to die, she wrote. But the bridge was built to outlive us.",
+     "es": "Esa semana, una escritora croata, Slavenka Drakulić, se preguntó por qué le dolía más un puente que la foto de una mujer muerta. Contamos con que la gente muera, escribió. Pero el puente se hizo para vivir más que nosotros."
+    }
+   ],
+   "image": "mart",
+   "from": [
+    0.5,
+    0.7,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.55,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "A dead woman is one of us. But the bridge is all of us, forever.",
+     "es": "Una mujer muerta es una de nosotros. Pero el puente somos todos, para siempre."
+    }
+   ],
+   "image": "surf",
+   "from": [
+    0.6,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "after": 2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The worst was still to come. In July 1995, in Srebrenica, Bosnian Serb troops murder more than eight thousand men and boys in a few days. The courts will call it by its name. Genocide.",
+     "es": "Faltaba lo peor. En julio de 1995, en Srebrenica, tropas serbias de Bosnia asesinan en unos días a más de ocho mil hombres y niños. Los tribunales lo llamarán por su nombre. Genocidio."
+    }
+   ],
+   "image": "srebr",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.63,
+    0.45
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "That winter, at last, they sign the peace. The wars of Yugoslavia leave a hundred and forty thousand dead. And now, what do you do with the hole over the river?",
+     "es": "Ese invierno, por fin, firman la paz. Las guerras de Yugoslavia dejan ciento cuarenta mil muertos. Y ahora, ¿qué haces con el hueco encima del río?"
+    }
+   ],
+   "image": "sar96",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.4,
+   "chapter": {
+    "en": "The hole",
+    "es": "El hueco"
+   },
+   "music": "03_parejo",
+   "ask": {
+    "q": {
+     "en": "What do you build in Mostar?",
+     "es": "¿Qué construyes en Mostar?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "A modern bridge",
+       "es": "Un puente moderno"
+      },
+      "echo": {
+       "en": "It would have crossed the river just as well.",
+       "es": "Habría cruzado el río igual de bien."
+      }
+     },
+     {
+      "text": {
+       "en": "The same one",
+       "es": "El mismo"
+      },
+      "echo": {
+       "en": "The same quarry, the same shape, and stone cut the old way.",
+       "es": "La misma cantera, la misma forma, y la piedra cortada como antes."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Hungarian army divers pull the old stones out of the river. Most of them are too badly broken. So they go back to the quarry of 1566, and cut one thousand and eighty-eight new ones.",
+     "es": "Buzos del ejército húngaro sacan del río las piedras viejas. La mayoría están demasiado rotas. Así que vuelven a la cantera de 1566, y cortan mil ochenta y ocho nuevas."
+    }
+   ],
+   "image": "b1",
+   "from": [
+    0.6,
+    0.7,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "after": 1,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "While they waited, the divers had put up a platform next to the hole. And they went on jumping.",
+     "es": "Mientras esperaban, los saltadores habían puesto una plataforma al lado del hueco. Y seguían saltando."
+    }
+   ],
+   "image": "ruin",
+   "from": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "On the twenty-third of July, 2004, the bridge opens. And they jump again from the right place.",
+     "es": "El 23 de julio de 2004 se abre el puente. Y vuelven a saltar desde su sitio."
+    }
+   ],
+   "image": "redb",
+   "from": [
+    0.25,
+    0.55,
+    1
+   ],
+   "to": [
+    0.36,
+    0.5,
+    0.9
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "It would be nice to end here. But a bridge doesn't bring two sides together. It only gives them the chance. In Mostar there are still two bus companies, and children who study in the same city, and never meet.",
+     "es": "Sería bonito acabar aquí. Pero un puente no junta dos orillas. Solo les da la oportunidad. En Mostar todavía hay dos compañías de autobús, y niños que estudian en la misma ciudad, y no se conocen."
+    }
+   ],
+   "image": "b3",
+   "from": [
+    0.3,
+    0.65,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "By the bridge there's a stone, with a message painted by hand. In English, so that we can all read it.",
+     "es": "Junto al puente hay una piedra, con un mensaje pintado a mano. En inglés, para que lo leamos todos."
+    }
+   ],
+   "image": "stone",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.49,
+    0.56,
+    0.5
+   ],
+   "after": 4
+  }
+ ]
+}

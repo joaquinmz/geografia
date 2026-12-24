@@ -1,0 +1,1209 @@
+{
+ "id": "g04-cien-anos",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of England": "#b5443c",
+  "Duchy of Aquitaine": "#b5443c",
+  "Kingdom of France": "#3a66b0",
+  "Duchy of Burgundy": "#b98b2f"
+ },
+ "images": {
+  "doodle": {
+   "file": "Contemporaine afb jeanne d arc.png",
+   "author": "Clément de Fauquembergue",
+   "license": "Public domain",
+   "caption": {
+    "en": "Joan of Arc, drawn in the margin of a register in 1429",
+    "es": "Juana de Arco, dibujada al margen de un registro en 1429"
+   }
+  },
+  "homage": {
+   "file": "Hommage d Édouard Ier à Philippe le Bel.jpg",
+   "author": "Jean Fouquet",
+   "license": "Public domain",
+   "caption": {
+    "en": "An English king kneels to a French one, miniature by Jean Fouquet",
+    "es": "Un rey inglés se arrodilla ante uno francés, miniatura de Jean Fouquet"
+   }
+  },
+  "edward": {
+   "file": "King Edward III from NPG.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Edward III of England",
+    "es": "Eduardo III de Inglaterra"
+   }
+  },
+  "sluys": {
+   "file": "BattleofSluys.jpeg",
+   "author": "Loyset Liédet",
+   "license": "Public domain",
+   "caption": {
+    "en": "The battle of Sluys, 1340",
+    "es": "La batalla de Sluys, 1340"
+   }
+  },
+  "crecy": {
+   "file": "Battle of crecy froissart.jpg",
+   "author": "Loyset Liédet",
+   "license": "Public domain",
+   "caption": {
+    "en": "The battle of Crécy, 15th-century miniature",
+    "es": "La batalla de Crécy, miniatura del siglo XV"
+   }
+  },
+  "arrow": {
+   "file": "Bodkin1.jpg",
+   "author": "Boneshaker",
+   "license": "Public domain",
+   "caption": {
+    "en": "A bodkin point, made to pierce armour",
+    "es": "Una punta de flecha hecha para atravesar armaduras"
+   }
+  },
+  "blackprince": {
+   "file": "The Black Prince at Crécy.jpg",
+   "author": "Julian Russell Story",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Black Prince at Crécy, by Julian Russell Story",
+    "es": "El Príncipe Negro en Crécy, de Julian Russell Story"
+   }
+  },
+  "triumphdeath": {
+   "file": "The Triumph of Death by Pieter Bruegel the Elder.jpg",
+   "author": "Pieter Bruegel the Elder",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Triumph of Death, by Pieter Bruegel the Elder",
+    "es": "El triunfo de la Muerte, de Pieter Brueghel el Viejo"
+   }
+  },
+  "morning": {
+   "file": "Morning of the Battle of Agincourt, 25th October 1415.PNG",
+   "author": "Sir John Gilbert (1817–1897)",
+   "license": "Public domain",
+   "caption": {
+    "en": "The morning of Agincourt, by Sir John Gilbert",
+    "es": "La mañana de Azincourt, de sir John Gilbert"
+   }
+  },
+  "albans": {
+   "file": "Battle of Agincourt, St. Alban's Chronicle by Thomas Walsingham.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The battle of Agincourt, 15th-century miniature",
+    "es": "La batalla de Azincourt, miniatura del siglo XV"
+   }
+  },
+  "henry": {
+   "file": "King Henry V at the Battle of Agincourt.jpg",
+   "author": "Harry Payne",
+   "license": "Public domain",
+   "caption": {
+    "en": "Henry V at Agincourt, by Harry Payne",
+    "es": "Enrique V en Azincourt, de Harry Payne"
+   }
+  },
+  "charles": {
+   "file": "KarlVII.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Charles VII of France",
+    "es": "Carlos VII de Francia"
+   }
+  },
+  "joan": {
+   "file": "Joan of Arc miniature graded.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Joan of Arc, miniature",
+    "es": "Juana de Arco, miniatura"
+   }
+  },
+  "lenepveu": {
+   "file": "Lenepveu, Jeanne d'Arc au siège d'Orléans.jpg",
+   "author": "Eugène Lenepveu",
+   "license": "Public domain",
+   "caption": {
+    "en": "Joan at the siege of Orléans, by Eugène Lenepveu",
+    "es": "Juana en el sitio de Orleans, de Eugène Lenepveu"
+   }
+  },
+  "scherrer": {
+   "file": "Jean-Jacques Scherrer - Jeanne d'Arc, victorieuse des anglais, rentre à Orléans et est acclamée par la population.png",
+   "author": "Jean-Jacques Scherrer",
+   "license": "Public domain",
+   "caption": {
+    "en": "Joan enters Orléans, by Jean-Jacques Scherrer",
+    "es": "Juana entra en Orleans, de Jean-Jacques Scherrer"
+   }
+  },
+  "orleans": {
+   "file": "Siege orleans.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The siege of Orléans, 15th-century miniature",
+    "es": "El sitio de Orleans, miniatura del siglo XV"
+   }
+  },
+  "trial": {
+   "file": "Louis Maurice Boutet de Monvel, The Trial of Joan of Arc (Joan of Arc series - VI), c. late 1909-early 1910, NGA 195567.jpg",
+   "author": "Louis-Maurice Boutet de Monvel",
+   "license": "CC0",
+   "caption": {
+    "en": "The trial of Joan of Arc, by Louis-Maurice Boutet de Monvel",
+    "es": "El juicio de Juana de Arco, de Louis-Maurice Boutet de Monvel"
+   }
+  },
+  "cauchon": {
+   "file": "Pierre Cauchon-Jeanne Darc manuscript.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bishop Cauchon and Joan, manuscript",
+    "es": "El obispo Cauchon y Juana, manuscrito"
+   }
+  },
+  "cannon": {
+   "file": "EarlyCannonDeNobilitatibusSapientiiEtPrudentiisRegumManuscriptWalterdeMilemete1326.jpg",
+   "author": "Walter de Milemete",
+   "license": "Public domain",
+   "caption": {
+    "en": "An early cannon, manuscript of 1326",
+    "es": "Un cañón primitivo, manuscrito de 1326"
+   }
+  },
+  "crown": {
+   "file": "BNF NAF 4811, folio 55 verso - couronnement de Charles VII.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The coronation of Charles VII",
+    "es": "La coronación de Carlos VII"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Paris, 1429. A clerk writes down some shocking news from the war. And in the margin, he draws a girl.",
+     "es": "París, 1429. Un escribano anota una noticia asombrosa de la guerra. Y en el margen dibuja a una chica."
+    },
+    {
+     "en": "He gives her a sword, and a banner. He has never seen her.",
+     "es": "Le pone una espada y un estandarte. Nunca la ha visto."
+    }
+   ],
+   "image": "doodle",
+   "from": [
+    0.48,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.7
+   ],
+   "after": 1,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody in this war was expecting a woman. The whole war had started to keep one out.",
+     "es": "Nadie en esta guerra esperaba a una mujer. La guerra entera había empezado por dejar fuera a una."
+    }
+   ],
+   "image": "doodle",
+   "from": [
+    0.42,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.42,
+    0.4,
+    0.35
+   ],
+   "after": 1.3,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Hundred Years' War",
+    "es": "La guerra de los Cien Años"
+   },
+   "subtitle": {
+    "en": "The crown and the girl",
+    "es": "La corona y la chica"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "1328. The king of France dies, and leaves no son.",
+     "es": "1328. Muere el rey de Francia y no deja ningún hijo."
+    },
+    {
+     "en": "His closest male relative is his nephew. There are two problems. He is the king of England. And his claim comes through his mother.",
+     "es": "Su pariente varón más cercano es su sobrino. Hay dos problemas. Es el rey de Inglaterra. Y su derecho le viene por su madre."
+    }
+   ],
+   "image": "edward",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The rule",
+    "es": "La norma"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The French barons already have an answer to that.",
+     "es": "Los barones franceses ya tienen una respuesta para eso."
+    },
+    {
+     "en": "“Women do not succeed in the kingdom of France.”",
+     "es": "«Las mujeres no suceden en el reino de Francia.»"
+    }
+   ],
+   "image": "homage",
+   "from": [
+    0.5,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.55
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So Isabella's son gets nothing. The crown goes to a cousin, and young Edward has to kneel to him for his lands in the south.",
+     "es": "Así que el hijo de Isabel se queda sin nada. La corona pasa a un primo, y el joven Eduardo tiene que arrodillarse ante él por sus tierras del sur."
+    }
+   ],
+   "image": "homage",
+   "from": [
+    0.5,
+    0.7,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1337 the French king takes those lands away. Edward stops kneeling. He says that he is the king of France.",
+     "es": "En 1337 el rey francés le quita esas tierras. Eduardo deja de arrodillarse. Dice que el rey de Francia es él."
+    }
+   ],
+   "map": {
+    "year": 1330,
+    "from": [
+     1,
+     48,
+     4.2
+    ],
+    "to": [
+     1,
+     47,
+     5
+    ],
+    "date": {
+     "en": "1337",
+     "es": "1337"
+    },
+    "marks": [
+     {
+      "at": [
+       2.3522,
+       48.8567
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     },
+     {
+      "at": [
+       -0.1275,
+       51.5072
+      ],
+      "label": {
+       "en": "London",
+       "es": "Londres"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "August 1346. Near a village called Crécy, his small army turns to face a much bigger one.",
+     "es": "Agosto de 1346. Cerca de un pueblo llamado Crécy, su pequeño ejército se planta ante otro mucho mayor."
+    }
+   ],
+   "map": {
+    "year": 1340,
+    "from": [
+     0.8,
+     49.7,
+     5.6
+    ],
+    "to": [
+     1.6,
+     50.1,
+     7
+    ],
+    "date": {
+     "en": "1346",
+     "es": "1346"
+    },
+    "route": [
+     [
+      -1.3,
+      49.6
+     ],
+     [
+      0.2,
+      49.4
+     ],
+     [
+      1,
+      49.9
+     ],
+     [
+      1.8878,
+      50.2564
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       1.8878,
+       50.2564
+      ],
+      "label": {
+       "en": "Crécy",
+       "es": "Crécy"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The arrow",
+    "es": "La flecha"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The French bring the best knights in Europe. The English bring archers who have trained for years.",
+     "es": "Los franceses traen a los mejores caballeros de Europa. Los ingleses, arqueros que llevan años entrenando."
+    }
+   ],
+   "image": "crecy",
+   "from": [
+    0.3,
+    0.6,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A longbow takes up to ten years to master. Then a man can loose ten arrows a minute.",
+     "es": "Dominar el arco largo lleva hasta diez años. Después, un hombre puede disparar diez flechas por minuto."
+    }
+   ],
+   "image": "arrow",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.78,
+    0.48,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The knights charge uphill, through mud, again and again, into the night. Even a blind king rides with them.",
+     "es": "Los caballeros cargan cuesta arriba, por el barro, una y otra vez, hasta entrada la noche. Con ellos cabalga hasta un rey ciego."
+    },
+    {
+     "en": "They don't get through.",
+     "es": "No consiguen pasar."
+    }
+   ],
+   "image": "crecy",
+   "from": [
+    0.75,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.35,
+    0.6,
+    0.5
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Edward's son is sixteen. He is beaten to his knees, and gets up again. They will call him the Black Prince.",
+     "es": "El hijo de Eduardo tiene dieciséis años. Lo derriban y se vuelve a levantar. Lo llamarán el Príncipe Negro."
+    }
+   ],
+   "image": "blackprince",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then something arrives that doesn't care who is king.",
+     "es": "Entonces llega algo a lo que le da igual quién sea el rey."
+    },
+    {
+     "en": "The plague kills a third of Europe, perhaps more than half. The war stops, and then goes on.",
+     "es": "La peste mata a un tercio de Europa, quizá a más de la mitad. La guerra se detiene, y luego sigue."
+    }
+   ],
+   "image": "triumphdeath",
+   "from": [
+    0.25,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.6
+   ],
+   "after": 1,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It goes on for so long that kings die, and their grandsons inherit the war.",
+     "es": "Dura tanto que los reyes mueren y sus nietos heredan la guerra."
+    }
+   ],
+   "image": "sluys",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The twenty-fifth of October, 1415. Henry the Fifth is trying to get his army home. His men are starving and sick.",
+     "es": "25 de octubre de 1415. Enrique V intenta llevar a su ejército a casa. Sus hombres están hambrientos y enfermos."
+    },
+    {
+     "en": "The French are standing in the way.",
+     "es": "Los franceses les cierran el paso."
+    }
+   ],
+   "image": "morning",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Agincourt",
+    "es": "Azincourt"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The field has just been ploughed. It is all mud, with woods on both sides. The knights sink into the mud, and fall on top of one another.",
+     "es": "El campo está recién arado, embarrado y encajonado entre dos bosques. Los caballeros se hunden en el barro y caen unos encima de otros."
+    }
+   ],
+   "image": "albans",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Henry wins. But he thinks the enemy is about to attack again, and he is holding a great many prisoners.",
+     "es": "Enrique gana. Pero cree que el enemigo va a atacar otra vez, y tiene en su poder a muchísimos prisioneros."
+    }
+   ],
+   "image": "henry",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.42,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are Henry. The prisoners outnumber their guards. What do you do?",
+     "es": "Eres Enrique. Los prisioneros son más que sus guardias. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Kill them",
+       "es": "Matarlos"
+      },
+      "echo": {
+       "en": "That was his order.",
+       "es": "Esa fue su orden."
+      }
+     },
+     {
+      "text": {
+       "en": "Spare them",
+       "es": "Perdonarlos"
+      },
+      "echo": {
+       "en": "Henry ordered them killed.",
+       "es": "Enrique mandó matarlos."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The attack never came.",
+     "es": "El ataque no llegó nunca."
+    }
+   ],
+   "image": "albans",
+   "from": [
+    0.5,
+    0.7,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.75,
+    0.4
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Five years later, the French king signs his kingdom away. Henry marries his daughter Catherine, and their son will rule both countries.",
+     "es": "Cinco años después, el rey francés entrega su reino. Enrique se casa con su hija Catalina, y el hijo de los dos gobernará ambos países."
+    },
+    {
+     "en": "An English king, with a claim through his mother. This time, the men in charge don't mind.",
+     "es": "Un rey inglés, con un derecho que le viene por su madre. Esta vez, a los que mandan no les importa."
+    }
+   ],
+   "map": {
+    "year": 1420,
+    "from": [
+     1.5,
+     48.5,
+     4.4
+    ],
+    "to": [
+     1.5,
+     47.8,
+     5
+    ],
+    "date": {
+     "en": "1420",
+     "es": "1420"
+    },
+    "marks": [
+     {
+      "at": [
+       2.3522,
+       48.8567
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     },
+     {
+      "at": [
+       1.9089,
+       47.9025
+      ],
+      "label": {
+       "en": "Orléans",
+       "es": "Orleans"
+      }
+     }
+    ]
+   },
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "There is still a French prince, Charles. He has been cut out of his own inheritance, and he has nearly given up.",
+     "es": "Queda un príncipe francés, Carlos. Lo han desheredado, y casi se ha rendido."
+    }
+   ],
+   "image": "charles",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.28,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The girl",
+    "es": "La chica"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Then, in 1429, a farmer's daughter comes to see him. She is about seventeen. She has never been to war.",
+     "es": "Entonces, en 1429, llega a verlo la hija de un campesino. Tiene unos diecisiete años. Nunca ha estado en una guerra."
+    },
+    {
+     "en": "She says that saints have spoken to her, and that she has come to save France.",
+     "es": "Dice que le han hablado los santos y que ha venido a salvar Francia."
+    }
+   ],
+   "image": "joan",
+   "from": [
+    0.46,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.23,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Her name is Joan. He sends her to Orléans with an army. The city has been under siege for months.",
+     "es": "Se llama Juana. Él la manda a Orleans con un ejército. La ciudad lleva meses sitiada."
+    }
+   ],
+   "image": "orleans",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The captains want to wait. She doesn't. An arrow goes in between her neck and her shoulder.",
+     "es": "Los capitanes quieren esperar. Ella no. Una flecha se le clava entre el cuello y el hombro."
+    },
+    {
+     "en": "She comes back to the wall, with her banner.",
+     "es": "Ella vuelve a la muralla con su estandarte."
+    }
+   ],
+   "image": "lenepveu",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Nine days after she arrived, the siege is over.",
+     "es": "Nueve días después de su llegada, se acaba el sitio."
+    }
+   ],
+   "image": "scherrer",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "And that is when the clerk in Paris draws his little picture.",
+     "es": "Y es entonces cuando el escribano de París hace su dibujito."
+    }
+   ],
+   "image": "doodle",
+   "from": [
+    0.42,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.48,
+    0.5,
+    1
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "She takes Charles across enemy country to Reims, where the kings of France are made.",
+     "es": "Cruza territorio enemigo con Carlos hasta Reims, donde se corona a los reyes de Francia."
+    },
+    {
+     "en": "He is crowned, with Joan standing next to him.",
+     "es": "Lo coronan con Juana a su lado."
+    }
+   ],
+   "map": {
+    "year": 1420,
+    "from": [
+     1.8,
+     47.9,
+     5.8
+    ],
+    "to": [
+     3.2,
+     48.8,
+     6.4
+    ],
+    "date": {
+     "en": "July 1429",
+     "es": "Julio de 1429"
+    },
+    "route": [
+     [
+      1.9089,
+      47.9025
+     ],
+     [
+      2.7,
+      47.6
+     ],
+     [
+      3.57,
+      47.8
+     ],
+     [
+      4.07,
+      48.3
+     ],
+     [
+      4.36,
+      48.95
+     ],
+     [
+      4.0347,
+      49.2628
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       1.9089,
+       47.9025
+      ],
+      "label": {
+       "en": "Orléans",
+       "es": "Orleans"
+      }
+     },
+     {
+      "at": [
+       4.0347,
+       49.2628
+      ],
+      "label": {
+       "en": "Reims",
+       "es": "Reims"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A year later, her enemies capture her, and sell her to the English for ten thousand livres.",
+     "es": "Un año después, sus enemigos la capturan y la venden a los ingleses por diez mil libras."
+    },
+    {
+     "en": "There is no evidence that the king she had crowned tried to save her.",
+     "es": "No hay pruebas de que el rey al que ella coronó intentara salvarla."
+    }
+   ],
+   "image": "crown",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 1.3,
+   "chapter": {
+    "en": "The trial",
+    "es": "El juicio"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They put her on trial for her visions, and for wearing men's clothes. One question is a trap. Are you in God's grace?",
+     "es": "La juzgan por sus visiones y por vestir ropa de hombre. Una pregunta es una trampa. ¿Estás en gracia de Dios?"
+    },
+    {
+     "en": "If she says yes, it is heresy. If she says no, she is confessing.",
+     "es": "Si dice que sí, es herejía. Si dice que no, está confesando."
+    }
+   ],
+   "image": "trial",
+   "from": [
+    0.22,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.95
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“If I am not, may God put me there. If I am, may God keep me there.”",
+     "es": "«Si no lo estoy, que Dios me ponga en ella. Si lo estoy, que Dios me mantenga en ella.»"
+    },
+    {
+     "en": "The judges are stunned.",
+     "es": "Los jueces se quedan mudos."
+    }
+   ],
+   "image": "cauchon",
+   "from": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.63,
+    0.55,
+    0.5
+   ],
+   "after": 1.3,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "It doesn't matter. On the thirtieth of May, 1431, they burn her in Rouen. She is about nineteen.",
+     "es": "Da igual. El 30 de mayo de 1431 la queman en Ruan. Tiene unos diecinueve años."
+    }
+   ],
+   "image": "joan",
+   "from": [
+    0.42,
+    0.28,
+    0.5
+   ],
+   "to": [
+    0.42,
+    0.22,
+    0.33
+   ],
+   "after": 1.9,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "But something has changed. The French keep winning. And they learn a new trade.",
+     "es": "Pero algo ha cambiado. Los franceses siguen ganando. Y aprenden un oficio nuevo."
+    }
+   ],
+   "image": "cannon",
+   "from": [
+    0.8,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.5,
+    0.95
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The end",
+    "es": "El final"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "In 1453, at Castillon, an English army charges a French camp. The camp is full of cannon.",
+     "es": "En 1453, en Castillon, un ejército inglés carga contra un campamento francés. El campamento está lleno de cañones."
+    }
+   ],
+   "map": {
+    "year": 1440,
+    "from": [
+     1,
+     46.5,
+     5.2
+    ],
+    "to": [
+     0,
+     45,
+     7
+    ],
+    "date": {
+     "en": "1453",
+     "es": "1453"
+    },
+    "marks": [
+     {
+      "at": [
+       -0.0189,
+       44.8517
+      ],
+      "label": {
+       "en": "Castillon",
+       "es": "Castillon"
+      }
+     },
+     {
+      "at": [
+       -0.58,
+       44.84
+      ],
+      "label": {
+       "en": "Bordeaux",
+       "es": "Burdeos"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It is all over. A hundred and sixteen years. Of its lands in France, England keeps one town.",
+     "es": "Se acabó. Ciento dieciséis años. De sus tierras en Francia, a Inglaterra le queda una sola ciudad."
+    },
+    {
+     "en": "Calais.",
+     "es": "Calais."
+    }
+   ],
+   "image": "triumphdeath",
+   "from": [
+    0.6,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "There is one more battle, and it is fought by another woman. Isabelle, Joan's mother.",
+     "es": "Queda una batalla más, y la da otra mujer. Isabelle, la madre de Juana."
+    },
+    {
+     "en": "She asks the Pope to open the trial again.",
+     "es": "Le pide al papa que reabra el juicio."
+    }
+   ],
+   "image": "joan",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1456 the verdict is thrown out. It had been, they said, a trial full of deceit.",
+     "es": "En 1456 se anula la sentencia. Aquel juicio, dijeron, estuvo lleno de engaños."
+    }
+   ],
+   "image": "cauchon",
+   "from": [
+    0.35,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.48,
+    0.4,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "A crown that could not pass through a woman had been saved by a girl.",
+     "es": "Una corona que no podía pasar por una mujer la había salvado una chica."
+    },
+    {
+     "en": "And the only picture made in her lifetime is this one. By a man who never saw her.",
+     "es": "Y el único retrato hecho en vida de ella es este. De un hombre que nunca la vio."
+    }
+   ],
+   "image": "doodle",
+   "from": [
+    0.42,
+    0.4,
+    0.35
+   ],
+   "to": [
+    0.48,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

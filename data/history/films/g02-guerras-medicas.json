@@ -1,0 +1,1438 @@
+{
+ "id": "g02-guerras-medicas",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Achaemenid Empire": "#b5533c",
+  "Greek City-States": "#3d7ea6"
+ },
+ "images": {
+  "persepolis": {
+   "file": "Persepolis east side at spring.jpg",
+   "author": "Masoudkhalife",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The ruins of Persepolis, Iran",
+    "es": "Las ruinas de Persépolis, Irán"
+   }
+  },
+  "dariusvase": {
+   "file": "Darius detail on the Darius vase.jpg",
+   "author": "Carlo Raso",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "King Darius on a Greek vase",
+    "es": "El rey Darío en un vaso griego"
+   }
+  },
+  "sardis": {
+   "file": "The burning of Sardis during the Ionian Revolt.jpg",
+   "author": "George Derville Rowlandson",
+   "license": "Public domain",
+   "caption": {
+    "en": "The burning of Sardis, by George Derville Rowlandson",
+    "es": "El incendio de Sardes, de George Derville Rowlandson"
+   }
+  },
+  "plain": {
+   "file": "Plain of Marathon with Pine Forest and Wetlands, May 2015 - panoramio.jpg",
+   "author": "annysuomo",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The plain of Marathon today",
+    "es": "La llanura de Maratón, hoy"
+   }
+  },
+  "archers": {
+   "file": "Archers frieze Darius palace Louvre AOD487.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Archers from Darius' palace",
+    "es": "Arqueros del palacio de Darío"
+   }
+  },
+  "miltiades": {
+   "file": "Votive offerings of Miltiades.jpg",
+   "author": "Gladstone1878",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The helmet that Miltiades dedicated at Olympia",
+    "es": "El casco que Milcíades ofreció en Olimpia"
+   }
+  },
+  "heroes": {
+   "file": "Les Héros de Marathon Georges Rochegrosse 1859.jpg",
+   "author": "Georges Rochegrosse",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Heroes of Marathon, by Georges Rochegrosse",
+    "es": "Los héroes de Maratón, de Georges Rochegrosse"
+   }
+  },
+  "crane": {
+   "file": "They crashed into Persian army with tremendous force.jpg",
+   "author": "Walter Crane",
+   "license": "Public domain",
+   "caption": {
+    "en": "The charge at Marathon, by Walter Crane",
+    "es": "La carga de Maratón, de Walter Crane"
+   }
+  },
+  "schlacht": {
+   "file": "Schlacht bei Marathon.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The battle of Marathon, old engraving",
+    "es": "La batalla de Maratón, grabado antiguo"
+   }
+  },
+  "scene": {
+   "file": "Scene of the Battle of Marathon.jpg",
+   "author": "John Steeple Davis",
+   "license": "Public domain",
+   "caption": {
+    "en": "The battle at the ships, by John Steeple Davis",
+    "es": "La batalla junto a las naves, de John Steeple Davis"
+   }
+  },
+  "tomb": {
+   "file": "Marathon Tomb of the Athenians 2.jpg",
+   "author": "Tomisti",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The mound of the Athenians, Marathon",
+    "es": "El túmulo de los atenienses, Maratón"
+   }
+  },
+  "bust": {
+   "file": "Busto di temistocle, da originale greco del V secolo ac, dal decumano presso il casamento del temistocle.JPG",
+   "author": "Sailko",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "Themistocles, Roman copy of a Greek portrait",
+    "es": "Temístocles, copia romana de un retrato griego"
+   }
+  },
+  "bridge": {
+   "file": "Construction of Xerxes Bridge of boats by Phoenician sailors.jpg",
+   "author": "Alfred C. Weatherstone",
+   "license": "Public domain",
+   "caption": {
+    "en": "The bridge of boats, by A. C. Weatherstone",
+    "es": "El puente de barcas, de A. C. Weatherstone"
+   }
+  },
+  "xerxes": {
+   "file": "Xerxes all ethnicities.jpg",
+   "author": "A.Davey",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The peoples of the empire on Xerxes' tomb",
+    "es": "Los pueblos del imperio en la tumba de Jerjes"
+   }
+  },
+  "spartans": {
+   "file": "Spartans at Plataea.jpg",
+   "author": "Edmund Ollier Publication date 1882",
+   "license": "Public domain",
+   "caption": {
+    "en": "Spartans, 19th-century engraving",
+    "es": "Espartanos, grabado del siglo XIX"
+   }
+  },
+  "trireme": {
+   "file": "Greek triremes at Salamis.jpg",
+   "author": "Charles Oliver Murray",
+   "license": "Public domain",
+   "caption": {
+    "en": "Greek triremes, by Charles Oliver Murray",
+    "es": "Trirremes griegas, de Charles Oliver Murray"
+   }
+  },
+  "strait": {
+   "file": "Strait of Salamis.jpg",
+   "author": "Jona Lendering",
+   "license": "CC0",
+   "caption": {
+    "en": "The strait of Salamis today",
+    "es": "El estrecho de Salamina, hoy"
+   }
+  },
+  "kaulbach": {
+   "file": "Kaulbach, Wilhelm von - Die Seeschlacht bei Salamis - 1868.JPG",
+   "author": "Wilhelm von Kaulbach",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Battle of Salamis, by Wilhelm von Kaulbach",
+    "es": "La batalla de Salamina, de Wilhelm von Kaulbach"
+   }
+  },
+  "wrath": {
+   "file": "Wrath of Xerxes at Battle of Salamis by Wilhelm von Kaulbach.jpg",
+   "author": "Wilhelm von Kaulbach",
+   "license": "Public domain",
+   "caption": {
+    "en": "The anger of Xerxes, by Wilhelm von Kaulbach",
+    "es": "La ira de Jerjes, de Wilhelm von Kaulbach"
+   }
+  },
+  "triumph": {
+   "file": "The triumph of Themistocles after Salamis.jpg",
+   "author": "John Steeple Davis",
+   "license": "Public domain",
+   "caption": {
+    "en": "Themistocles after Salamis, by John Steeple Davis",
+    "es": "Temístocles tras Salamina, de John Steeple Davis"
+   }
+  },
+  "ostrakon": {
+   "file": "AGMA Ostrakon Thémistocle 1.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A vote against Themistocles, scratched on pottery",
+    "es": "Un voto contra Temístocles, rayado en cerámica"
+   }
+  },
+  "coin": {
+   "file": "Coinage of Themistocles Magnesia.jpg",
+   "author": "Bibliothèque nationale de France",
+   "license": "CC0",
+   "caption": {
+    "en": "Coin struck by Themistocles in Magnesia",
+    "es": "Moneda acuñada por Temístocles en Magnesia"
+   }
+  },
+  "artax": {
+   "file": "Relief of Artaxerxes I, from his tomb in Naqsh-e Rustam.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "King Artaxerxes, from his tomb",
+    "es": "El rey Artajerjes, en su tumba"
+   }
+  },
+  "duel": {
+   "file": "Greek-Persian duel 1.jpg",
+   "author": "Autor desconocido",
+   "license": "CC0",
+   "caption": {
+    "en": "A Greek fights a Persian, painted cup",
+    "es": "Un griego lucha con un persa, copa pintada"
+   }
+  },
+  "herodotus": {
+   "file": "Herodotos Met 91.8.jpg",
+   "author": "Marie-Lan Nguyen",
+   "license": "Public domain",
+   "caption": {
+    "en": "Herodotus, the first historian of this war",
+    "es": "Heródoto, el primer historiador de esta guerra"
+   }
+  },
+  "thermo": {
+   "file": "Thermopylae ancient coastline large.jpg",
+   "author": "Fkerasar",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The pass at Thermopylae today",
+    "es": "El paso de las Termópilas, hoy"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In Persia, the most powerful man in the world sits down to dinner.",
+     "es": "En Persia, el hombre más poderoso del mundo se sienta a cenar."
+    },
+    {
+     "en": "Before he eats, a servant must say the same words to him, three times.",
+     "es": "Antes de que coma, un sirviente tiene que decirle las mismas palabras tres veces."
+    }
+   ],
+   "image": "dariusvase",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "“Master, remember the Athenians.”",
+     "es": "«Señor, acuérdate de los atenienses.»"
+    }
+   ],
+   "image": "persepolis",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 1.4,
+   "quote": 1
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Persian Wars",
+    "es": "Las guerras médicas"
+   },
+   "subtitle": {
+    "en": "Remember the Athenians",
+    "es": "Acuérdate de los atenienses"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "His name is Darius, and his empire runs from India to Europe. Athens is a speck on its edge.",
+     "es": "Se llama Darío, y su imperio va de la India a Europa. Atenas es una mota en el borde."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     52,
+     33,
+     2.2
+    ],
+    "to": [
+     25,
+     38,
+     4.6
+    ],
+    "date": {
+     "en": "500 BC",
+     "es": "500 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       23.7275,
+       37.9838
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The insult",
+    "es": "La ofensa"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "But when the Greek cities of his coast rebel, Athens sends them ships. Together they march on Sardis, and burn it down.",
+     "es": "Pero cuando las ciudades griegas de su costa se rebelan, Atenas les manda barcos. Juntos marchan sobre Sardes y la queman."
+    }
+   ],
+   "image": "sardis",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They say Darius shot an arrow into the sky, and asked his god for one thing.",
+     "es": "Cuentan que Darío disparó una flecha al cielo y le pidió a su dios una sola cosa."
+    },
+    {
+     "en": "Vengeance.",
+     "es": "Venganza."
+    }
+   ],
+   "image": "archers",
+   "from": [
+    0.32,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.33,
+    0.6
+   ],
+   "after": 1.2,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "In 490 BC, his fleet lands on a beach near Athens. It is called Marathon.",
+     "es": "En el 490 a. C., su flota desembarca en una playa cerca de Atenas. Se llama Maratón."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     25.5,
+     38,
+     5
+    ],
+    "to": [
+     24,
+     38.05,
+     7.4
+    ],
+    "date": {
+     "en": "490 BC",
+     "es": "490 a. C."
+    },
+    "route": [
+     [
+      27,
+      37.7
+     ],
+     [
+      25.5,
+      37.1
+     ],
+     [
+      24.6,
+      37.9
+     ],
+     [
+      24.3,
+      38.25
+     ],
+     [
+      23.9783,
+      38.1181
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       23.9783,
+       38.1181
+      ],
+      "label": {
+       "en": "Marathon",
+       "es": "Maratón"
+      }
+     },
+     {
+      "at": [
+       23.7275,
+       37.9838
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Marathon",
+    "es": "Maratón"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Athens sends its best runner to Sparta for help. He covers more than two hundred kilometres, and arrives the next day.",
+     "es": "Atenas manda a su mejor corredor a pedir ayuda a Esparta. Recorre más de doscientos kilómetros y llega al día siguiente."
+    },
+    {
+     "en": "The Spartans are holding a festival. They will come when the moon is full.",
+     "es": "Los espartanos están de fiesta religiosa. Irán cuando haya luna llena."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     23.3,
+     37.7,
+     6.6
+    ],
+    "to": [
+     22.9,
+     37.4,
+     7.2
+    ],
+    "route": [
+     [
+      23.7275,
+      37.9838
+     ],
+     [
+      23.0,
+      37.93
+     ],
+     [
+      22.75,
+      37.6
+     ],
+     [
+      22.45,
+      37.3
+     ],
+     [
+      22.43,
+      37.08
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       23.7275,
+       37.9838
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     },
+     {
+      "at": [
+       22.43,
+       37.08
+      ],
+      "label": {
+       "en": "Sparta",
+       "es": "Esparta"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So ten thousand men stand alone, facing perhaps twenty-five thousand. For five days, nobody moves.",
+     "es": "Así que diez mil hombres se quedan solos frente a unos veinticinco mil. Durante cinco días no se mueve nadie."
+    }
+   ],
+   "image": "plain",
+   "from": [
+    0.25,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The general Miltiades knows the Persians. Their best troops will be in the centre, behind a rain of arrows.",
+     "es": "El general Milcíades conoce a los persas. Sus mejores tropas estarán en el centro, detrás de una lluvia de flechas."
+    },
+    {
+     "en": "So he makes his own centre thin, and his wings strong.",
+     "es": "Así que adelgaza su propio centro y refuerza las alas."
+    }
+   ],
+   "image": "miltiades",
+   "from": [
+    0.4,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.33,
+    0.5,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“At them!”",
+     "es": "«¡A por ellos!»"
+    }
+   ],
+   "image": "crane",
+   "from": [
+    0.5,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 0.8,
+   "quote": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "And the Greeks do something no one expects. They run. Straight at the archers, in heavy armour.",
+     "es": "Y los griegos hacen algo que nadie espera. Corren. Directos hacia los arqueros, con la armadura puesta."
+    }
+   ],
+   "image": "heroes",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.55,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The centre gives way. But the wings win, turn inwards, and close like a pair of jaws.",
+     "es": "El centro cede. Pero las alas vencen, giran hacia dentro y se cierran como unas mandíbulas."
+    }
+   ],
+   "image": "duel",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Persians run for their ships.",
+     "es": "Los persas corren hacia sus barcos."
+    }
+   ],
+   "image": "scene",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "The Greeks follow them into the sea.",
+     "es": "Los griegos los siguen hasta dentro del mar."
+    }
+   ],
+   "image": "schlacht",
+   "from": [
+    0.35,
+    0.55,
+    1
+   ],
+   "to": [
+    0.42,
+    0.6,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Six thousand four hundred Persians are dead, says Herodotus. And a hundred and ninety-two Athenians. They still lie under this mound.",
+     "es": "Mueren seis mil cuatrocientos persas, dice Heródoto. Y ciento noventa y dos atenienses. Los enterraron bajo este túmulo."
+    }
+   ],
+   "image": "tomb",
+   "from": [
+    0.35,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "You may know the ending. A messenger runs to Athens, cries “We have won!”, and drops dead.",
+     "es": "Quizá conozcas el final. Un mensajero corre hasta Atenas, grita «¡Hemos ganado!» y cae muerto."
+    },
+    {
+     "en": "It is a lovely story. It first appears about five hundred years later.",
+     "es": "Es una historia preciosa. Aparece por primera vez unos quinientos años después."
+    }
+   ],
+   "image": "herodotus",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "What really happened is better. The Persian fleet was sailing for Athens, and nobody was left to defend it.",
+     "es": "Lo que pasó de verdad es mejor. La flota persa navegaba hacia Atenas, y no quedaba nadie para defenderla."
+    },
+    {
+     "en": "So the whole army ran. Forty kilometres, after a battle. They got there first.",
+     "es": "Así que corrió el ejército entero. Cuarenta kilómetros, después de una batalla. Llegaron antes."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     24,
+     37.95,
+     7.2
+    ],
+    "to": [
+     23.9,
+     37.9,
+     7.8
+    ],
+    "route": [
+     [
+      23.9783,
+      38.1181
+     ],
+     [
+      23.88,
+      38.03
+     ],
+     [
+      23.7275,
+      37.9838
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       23.9783,
+       38.1181
+      ],
+      "label": {
+       "en": "Marathon",
+       "es": "Maratón"
+      }
+     },
+     {
+      "at": [
+       23.7275,
+       37.9838
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     }
+    ]
+   },
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Among them is a man called Themistocles. Everyone else celebrates. He thinks the Persians will be back.",
+     "es": "Entre ellos hay un hombre llamado Temístocles. Todos lo celebran. Él cree que los persas volverán."
+    }
+   ],
+   "image": "bust",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The silver",
+    "es": "La plata"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Then Athens gets lucky. In its mines, workers strike a huge vein of silver.",
+     "es": "Entonces Atenas tiene suerte. En sus minas aparece una veta enorme de plata."
+    }
+   ],
+   "image": "bust",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.33,
+    0.38
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "The silver belongs to the citizens. How do you vote?",
+     "es": "La plata es de los ciudadanos. ¿Qué votas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Share it out",
+       "es": "Repartirla"
+      },
+      "echo": {
+       "en": "Many wanted that. Themistocles talked them out of it.",
+       "es": "Muchos querían eso. Temístocles los convenció de lo contrario."
+      }
+     },
+     {
+      "text": {
+       "en": "Build warships",
+       "es": "Construir barcos de guerra"
+      },
+      "echo": {
+       "en": "That is what Themistocles got them to do.",
+       "es": "Eso consiguió Temístocles."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He doesn't mention Persia. He says the ships are for a war with the neighbours.",
+     "es": "No menciona a Persia. Dice que los barcos son para una guerra con los vecinos."
+    },
+    {
+     "en": "Athens builds a fleet.",
+     "es": "Atenas construye una flota."
+    }
+   ],
+   "image": "trireme",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Darius dies, still hungry for revenge. His son Xerxes inherits the empire, and the grudge.",
+     "es": "Darío muere sin haberse vengado. Su hijo Jerjes hereda el imperio, y el rencor."
+    }
+   ],
+   "image": "xerxes",
+   "from": [
+    0.25,
+    0.5,
+    0.84
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.84
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The son",
+    "es": "El hijo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He builds a bridge of boats from Asia to Europe. A storm smashes it. So he has the sea whipped, three hundred lashes.",
+     "es": "Tiende un puente de barcas de Asia a Europa. Una tormenta lo destroza. Así que manda azotar al mar: trescientos latigazos."
+    }
+   ],
+   "image": "bridge",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The second bridge holds. In 480 BC, one of the largest armies of the ancient world walks into Greece.",
+     "es": "El segundo puente aguanta. En el 480 a. C., uno de los mayores ejércitos del mundo antiguo entra a pie en Grecia."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     27,
+     40,
+     5
+    ],
+    "to": [
+     23.6,
+     39.2,
+     6.2
+    ],
+    "date": {
+     "en": "480 BC",
+     "es": "480 a. C."
+    },
+    "route": [
+     [
+      27.5,
+      40.1
+     ],
+     [
+      26.3,
+      40.35
+     ],
+     [
+      25.3,
+      41
+     ],
+     [
+      23.6,
+      40.7
+     ],
+     [
+      22.6,
+      40.2
+     ],
+     [
+      22.4,
+      39.6
+     ],
+     [
+      22.5369,
+      38.7958
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       22.5369,
+       38.7958
+      ],
+      "label": {
+       "en": "Thermopylae",
+       "es": "Termópilas"
+      }
+     },
+     {
+      "at": [
+       23.7275,
+       37.9838
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "At Thermopylae, three hundred Spartans and their allies hold a narrow pass. Give up your weapons, says Xerxes.",
+     "es": "En las Termópilas, trescientos espartanos y sus aliados defienden un paso estrecho. Entregad las armas, dice Jerjes."
+    },
+    {
+     "en": "“Come and take them.”",
+     "es": "«Ven a cogerlas.»"
+    }
+   ],
+   "image": "spartans",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.7
+   ],
+   "after": 1.1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They hold for days, until a local man shows the Persians a path behind them. The last ones fight to the death.",
+     "es": "Aguantan días, hasta que un hombre de la zona enseña a los persas un sendero por detrás. Los últimos luchan hasta la muerte."
+    }
+   ],
+   "image": "thermo",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.8
+   ],
+   "after": 1.3,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "The road to Athens is open. The city empties. And Xerxes finally does what his father dreamed of.",
+     "es": "El camino a Atenas queda libre. La ciudad se vacía. Y Jerjes hace por fin lo que soñaba su padre."
+    },
+    {
+     "en": "Athens burns.",
+     "es": "Atenas arde."
+    }
+   ],
+   "image": "sardis",
+   "from": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.4
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "All that is left is the fleet, hidden behind an island. And the allies want to sail home.",
+     "es": "Solo queda la flota, escondida detrás de una isla. Y los aliados quieren irse a casa."
+    }
+   ],
+   "image": "strait",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Salamis",
+    "es": "Salamina"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "So Themistocles sends a servant to the enemy king, with a secret message.",
+     "es": "Así que Temístocles manda a un sirviente al rey enemigo con un mensaje secreto."
+    },
+    {
+     "en": "I am on your side. The Greeks are about to run. Block the straits tonight, and you will have them all.",
+     "es": "Estoy de tu parte. Los griegos van a huir. Bloquea el estrecho esta noche y serán tuyos."
+    }
+   ],
+   "image": "bust",
+   "from": [
+    0.5,
+    0.32,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Xerxes believes him. He has his throne set up on a hill, to enjoy the view.",
+     "es": "Jerjes se lo cree. Manda poner su trono en una colina para disfrutar de las vistas."
+    }
+   ],
+   "image": "wrath",
+   "from": [
+    0.4,
+    0.55,
+    0.95
+   ],
+   "to": [
+    0.52,
+    0.42,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "His ships crowd into the narrow water. At dawn, they hear something. Singing.",
+     "es": "Sus barcos se amontonan en el estrecho. Al amanecer oyen algo. Cantos."
+    },
+    {
+     "en": "The Greeks are not running.",
+     "es": "Los griegos no están huyendo."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     23.6,
+     37.9,
+     7.6
+    ],
+    "to": [
+     23.57,
+     37.95,
+     8.8
+    ],
+    "date": {
+     "en": "480 BC",
+     "es": "480 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       23.5667,
+       37.9514
+      ],
+      "label": {
+       "en": "Salamis",
+       "es": "Salamina"
+      }
+     },
+     {
+      "at": [
+       23.7275,
+       37.9838
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     }
+    ]
+   },
+   "after": 1.2,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In a space that tight, numbers are a curse. The great fleet cannot turn. Its lines fall apart.",
+     "es": "En un sitio tan estrecho, ser muchos es una desgracia. La gran flota no puede maniobrar. Sus filas se deshacen."
+    }
+   ],
+   "image": "kaulbach",
+   "from": [
+    0.25,
+    0.6,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.75
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Most of the Persians can't swim. And the king watches, from his throne.",
+     "es": "La mayoría de los persas no sabe nadar. Y el rey lo mira todo desde su trono."
+    }
+   ],
+   "image": "kaulbach",
+   "from": [
+    0.7,
+    0.65,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.75,
+    0.5
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Xerxes goes home. The next year, the army he leaves behind is destroyed. Persia never invades Greece again.",
+     "es": "Jerjes se vuelve a casa. Al año siguiente, el ejército que deja atrás es destruido. Persia no volverá a invadir Grecia."
+    }
+   ],
+   "image": "triumph",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Themistocles is a hero. For a while.",
+     "es": "Temístocles es un héroe. Durante un tiempo."
+    }
+   ],
+   "image": "triumph",
+   "from": [
+    0.78,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.45,
+    0.7
+   ],
+   "after": 0.9,
+   "chapter": {
+    "en": "The guest",
+    "es": "El invitado"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Then the Athenians decide he has grown too proud. They have a vote for that. You scratch a name on a piece of broken pottery.",
+     "es": "Luego los atenienses deciden que se ha vuelto demasiado arrogante. Para eso tienen una votación. Se raya un nombre en un trozo de cerámica rota."
+    },
+    {
+     "en": "This is his.",
+     "es": "Este es el suyo."
+    }
+   ],
+   "image": "ostrakon",
+   "from": [
+    0.28,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.85
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "They banish him. Then they put a price on his head. He runs from city to city, until there is only one door left.",
+     "es": "Lo destierran. Luego ponen precio a su cabeza. Huye de ciudad en ciudad, hasta que solo le queda una puerta."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     23.5,
+     38.5,
+     5.2
+    ],
+    "to": [
+     30,
+     37.5,
+     4
+    ],
+    "route": [
+     [
+      23.7275,
+      37.9838
+     ],
+     [
+      22.72,
+      37.63
+     ],
+     [
+      20.6,
+      39.6
+     ],
+     [
+      22.6,
+      40.4
+     ],
+     [
+      25.2,
+      39.2
+     ],
+     [
+      27.4,
+      37.85
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       23.7275,
+       37.9838
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He writes to the king of Persia.",
+     "es": "Escribe al rey de Persia."
+    },
+    {
+     "en": "“I, Themistocles, have come to you. I, who did your house more harm than any other Greek.”",
+     "es": "«Yo, Temístocles, vengo a ti. Yo, que hice más daño a tu casa que ningún otro griego.»"
+    }
+   ],
+   "image": "artax",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.55
+   ],
+   "after": 1.4,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The king is delighted. He gives him a city to rule. This coin was struck there, by Themistocles.",
+     "es": "El rey está encantado. Le da una ciudad para que la gobierne. Esta moneda la acuñó allí Temístocles."
+    }
+   ],
+   "image": "coin",
+   "from": [
+    0.26,
+    0.5,
+    1
+   ],
+   "to": [
+    0.27,
+    0.38,
+    0.62
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Athens had forgotten the man who saved it.",
+     "es": "Atenas había olvidado al hombre que la salvó."
+    },
+    {
+     "en": "In Persia, somebody still remembered the Athenians.",
+     "es": "En Persia, alguien seguía acordándose de los atenienses."
+    }
+   ],
+   "image": "persepolis",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

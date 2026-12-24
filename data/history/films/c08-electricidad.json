@@ -1,0 +1,979 @@
+{
+ "id": "c08-electricidad",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "United States": "#4f7cac",
+  "United States of America": "#4f7cac"
+ },
+ "images": {
+  "frogs": {
+   "file": "Galvani-frogs-legs-electricity.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Two metals and the legs of a frog, from an old book",
+    "es": "Dos metales y las patas de una rana, en un libro antiguo"
+   }
+  },
+  "leg": {
+   "file": "Luigi Galvani Experiment.jpeg",
+   "author": "Luigi Galvani",
+   "license": "Public domain",
+   "caption": {
+    "en": "Galvani's experiments, from his book, 1791",
+    "es": "Los experimentos de Galvani, en su libro, 1791"
+   }
+  },
+  "well": {
+   "file": "Galvani, De viribus electricitatis in motu musculari... Wellcome L0029687.jpg",
+   "author": "Wellcome Collection",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Another page from the same book",
+    "es": "Otra página del mismo libro"
+   }
+  },
+  "storm": {
+   "file": "London MMB »1E6 Lightning.jpg",
+   "author": "mattbuck (category)",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Lightning over London",
+    "es": "Un rayo sobre Londres"
+   }
+  },
+  "franklin": {
+   "file": "Benjamin West, English (born America) - Benjamin Franklin Drawing Electricity from the Sky - Google Art Project.jpg",
+   "author": "Benjamin West",
+   "license": "Public domain",
+   "caption": {
+    "en": "Franklin and the lightning, by Benjamin West",
+    "es": "Franklin y el rayo, de Benjamin West"
+   }
+  },
+  "volta": {
+   "file": "Painting of Volta by Bertini (photo).jpeg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Volta shows his battery to Napoleon, by Giuseppe Bertini",
+    "es": "Volta enseña su pila a Napoleón, de Giuseppe Bertini"
+   }
+  },
+  "pile": {
+   "file": "VoltaBattery.JPG",
+   "author": "GuidoB",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "One of Volta's batteries",
+    "es": "Una de las pilas de Volta"
+   }
+  },
+  "faraday": {
+   "file": "M Faraday Th Phillips oil 1842.jpg",
+   "author": "Thomas Phillips",
+   "license": "Public domain",
+   "caption": {
+    "en": "Michael Faraday, by Thomas Phillips",
+    "es": "Michael Faraday, de Thomas Phillips"
+   }
+  },
+  "faradaylab": {
+   "file": "M Faraday Lab H Moore.jpg",
+   "author": "Harriet Jane Moore",
+   "license": "Public domain",
+   "caption": {
+    "en": "Faraday in his laboratory, by Harriet Moore",
+    "es": "Faraday en su laboratorio, de Harriet Moore"
+   }
+  },
+  "lecture": {
+   "file": "Professor Faraday lecturing at the Royal Institution, 27th December, 1855 RIIC 0006 20110213 BAL EP.jpg",
+   "author": "After Alexander Blaikley",
+   "license": "Public domain",
+   "caption": {
+    "en": "Faraday gives a Christmas lecture, 1855",
+    "es": "Faraday da una charla de Navidad, 1855"
+   }
+  },
+  "coil": {
+   "file": "Induction experiment.png",
+   "author": "J. Lambert",
+   "license": "Public domain",
+   "caption": {
+    "en": "Faraday's experiment, 1831",
+    "es": "El experimento de Faraday, 1831"
+   }
+  },
+  "edison": {
+   "file": "Thomas Edison c1882.jpg",
+   "author": "unattributed; verso reads Please Return to Charles Scribner's Sons.",
+   "license": "Public domain",
+   "caption": {
+    "en": "Thomas Edison, around 1882",
+    "es": "Thomas Edison, hacia 1882"
+   }
+  },
+  "bulb": {
+   "file": "Light bulb Edison 2.jpg",
+   "author": "Thomas Edison (reprinted by the Norris Peters Co.)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Edison's lamp",
+    "es": "La lámpara de Edison"
+   }
+  },
+  "pearl": {
+   "file": "PearlStreetStation.jpg",
+   "author": "Earl Morter",
+   "license": "Public domain",
+   "caption": {
+    "en": "The power station on Pearl Street, New York",
+    "es": "La central de Pearl Street, Nueva York"
+   }
+  },
+  "tubes": {
+   "file": "Laying the electrical Tubes electric lines under street Edison Pearl Street Utility June 21 1882 Harpers Weekly - detail.png",
+   "author": "W. P. Snyder",
+   "license": "Public domain",
+   "caption": {
+    "en": "Laying cables under New York, 1882",
+    "es": "Tendiendo cables bajo Nueva York, 1882"
+   }
+  },
+  "tesla": {
+   "file": "Tesla circa 1890.jpeg",
+   "author": "Napoleon Sarony",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nikola Tesla, around 1890",
+    "es": "Nikola Tesla, hacia 1890"
+   }
+  },
+  "wires": {
+   "file": "Blizzard 1888 01.jpg",
+   "author": "Photograph collection of The Museum of the City of New York",
+   "license": "Public domain",
+   "caption": {
+    "en": "Wires over New York, 1888",
+    "es": "Cables sobre Nueva York, 1888"
+   }
+  },
+  "horse": {
+   "file": "Harold Pitney Brown edison electrocute horse 1888 New York Medico-Legal Journal vol 6 issue 4.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "One of Brown's experiments, 1888",
+    "es": "Uno de los experimentos de Brown, 1888"
+   }
+  },
+  "feeks": {
+   "file": "John Feeks Western Union lineman killed by AC October 11 1889.png",
+   "author": "D. Dumon",
+   "license": "Public domain",
+   "caption": {
+    "en": "The death of John Feeks, 1889",
+    "es": "La muerte de John Feeks, 1889"
+   }
+  },
+  "chair": {
+   "file": "EXECUTION BY ELECTRICITY electric chair illustration Scientific American Volumes 58-59 June 30 1888.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A plan for an electric chair, 1888",
+    "es": "Proyecto de silla eléctrica, 1888"
+   }
+  },
+  "teslalab": {
+   "file": "Nikola Tesla, with his equipment Wellcome M0014782 - restoration2.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tesla in his laboratory",
+    "es": "Tesla en su laboratorio"
+   }
+  },
+  "hotel": {
+   "file": "Room3327HotelNewYorker.jpg",
+   "author": "Spaceboyjosh",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The door of room 3327, Hotel New Yorker",
+    "es": "La puerta de la habitación 3327, hotel New Yorker"
+   }
+  }
+ },
+ "videos": {
+  "battery": {
+   "file": "Die Erfindung der Batterie.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/06/Die_Erfindung_der_Batterie.webm/Die_Erfindung_der_Batterie.webm.480p.vp9.webm",
+   "author": "ZDF/scobel/Claus Ast/Tamara Skalski/Maximilian Mohr",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "How Volta's battery works",
+    "es": "Cómo funciona la pila de Volta"
+   }
+  },
+  "oldedison": {
+   "file": "A Day with Thomas Edison (1922).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/55/A_Day_with_Thomas_Edison_%281922%29.webm/A_Day_with_Thomas_Edison_%281922%29.webm.240p.vp9.webm#t=112",
+   "author": "Bray Studios",
+   "license": "Public domain",
+   "caption": {
+    "en": "Edison, filmed in 1922",
+    "es": "Edison, filmado en 1922"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Bologna, 1780. On a table there is half a frog. It is very dead.",
+     "es": "Bolonia, 1780. En una mesa hay media rana. Está muy muerta."
+    }
+   ],
+   "map": {
+    "year": 1780,
+    "from": [
+     11.5,
+     43,
+     4.4
+    ],
+    "to": [
+     11.34,
+     44.5,
+     6.6
+    ],
+    "date": {
+     "en": "1780",
+     "es": "1780"
+    },
+    "marks": [
+     {
+      "at": [
+       11.3428,
+       44.4939
+      ],
+      "label": {
+       "en": "Bologna",
+       "es": "Bolonia"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Luigi Galvani touches its leg with two pieces of metal. And the leg kicks.",
+     "es": "Luigi Galvani le toca la pata con dos trozos de metal. Y la pata da una patada."
+    }
+   ],
+   "image": "frogs",
+   "from": [
+    0.45,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.68,
+    0.5,
+    1
+   ],
+   "after": 1.5,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "He thinks that he has found the secret of life itself. He calls it animal electricity.",
+     "es": "Cree que ha encontrado el secreto de la propia vida. Lo llama electricidad animal."
+    }
+   ],
+   "image": "leg",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.15,
+    0.6,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Electricity",
+    "es": "Electricidad"
+   },
+   "subtitle": {
+    "en": "The frog that kicked",
+    "es": "La rana que dio una patada"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Everybody was already playing with it. In America, they say, Benjamin Franklin had sent up a kite in a storm, and taken a spark from a key.",
+     "es": "Todo el mundo jugaba ya con ella. Cuentan que en América Benjamin Franklin había echado a volar una cometa en una tormenta y sacó una chispa de una llave."
+    }
+   ],
+   "image": "franklin",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.26,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The spark",
+    "es": "La chispa"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He was lucky. The next year, a scientist in Saint Petersburg tried something similar. It killed him.",
+     "es": "Tuvo suerte. Al año siguiente, un científico de San Petersburgo intentó algo parecido. Le costó la vida."
+    }
+   ],
+   "image": "franklin",
+   "from": [
+    0.58,
+    0.36,
+    0.5
+   ],
+   "to": [
+    0.59,
+    0.33,
+    0.36
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "So, does electricity come from the living? Another Italian, Alessandro Volta, doesn't believe it. He thinks that the frog has nothing to do with it.",
+     "es": "Entonces, ¿la electricidad sale de los vivos? Otro italiano, Alessandro Volta, no se lo cree. Piensa que la rana no tiene nada que ver."
+    }
+   ],
+   "image": "volta",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.74,
+    0.4,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It is the metal. So he takes the frog away, and puts in a piece of wet card. Zinc, card, copper. Zinc, card, copper.",
+     "es": "Es el metal. Así que quita la rana y pone un trozo de cartón mojado. Zinc, cartón, cobre. Zinc, cartón, cobre."
+    }
+   ],
+   "image": "pile",
+   "from": [
+    0.45,
+    0.68,
+    0.4
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.4
+   ],
+   "video": "battery",
+   "start": 8,
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And it doesn't stop. Not a spark. A river. In 1800, the world has its first battery.",
+     "es": "Y no se para. No es una chispa. Es un río. En 1800, el mundo tiene su primera pila."
+    }
+   ],
+   "image": "pile",
+   "from": [
+    0.45,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.47,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "London, 1812. A blacksmith's son works as a bookbinder. Michael Faraday has hardly been to school. But he reads the books before he binds them.",
+     "es": "Londres, 1812. El hijo de un herrero trabaja encuadernando libros. Michael Faraday apenas ha ido a la escuela. Pero los libros, antes de encuadernarlos, se los lee."
+    }
+   ],
+   "image": "faraday",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.32,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The bookbinder",
+    "es": "El encuadernador"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Somebody gives him tickets to hear a famous chemist. He takes notes, turns them into a book of three hundred pages, and sends it to the great man. A year later he is working for him.",
+     "es": "Alguien le regala entradas para oír a un químico famoso. Toma apuntes, hace con ellos un libro de trescientas páginas y se lo manda al gran hombre. Al año siguiente trabaja para él."
+    }
+   ],
+   "image": "lecture",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.58,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1831 he pushes a magnet into a coil of wire. For a moment, there is a current. He pulls it out, and there it is again.",
+     "es": "En 1831 mete un imán en una bobina de alambre. Durante un instante hay corriente. Lo saca, y ahí está otra vez."
+    }
+   ],
+   "image": "coil",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.64,
+    0.42,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "No frog. No battery. Only movement. Every power station on Earth that turns a wheel is still doing this.",
+     "es": "Sin rana. Sin pila. Solo movimiento. Todas las centrales del mundo que hacen girar una rueda siguen haciendo esto."
+    }
+   ],
+   "image": "faradaylab",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.55,
+    0.7
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "They offered to make him Sir Michael. He said that he preferred to stay plain Mister Faraday.",
+     "es": "Le ofrecieron ser sir Michael. Dijo que prefería seguir siendo el señor Faraday, a secas."
+    }
+   ],
+   "image": "faraday",
+   "from": [
+    0.42,
+    0.3,
+    0.55
+   ],
+   "to": [
+    0.4,
+    0.27,
+    0.4
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Now, New York. Thomas Edison wants to put this thing in every house. He needs a wire that shines and doesn't burn.",
+     "es": "Y ahora, Nueva York. Thomas Edison quiere meter esto en todas las casas. Necesita un hilo que brille y no se queme."
+    }
+   ],
+   "image": "edison",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "video": "oldedison",
+   "start": 60,
+   "after": 0.6,
+   "chapter": {
+    "en": "The war",
+    "es": "La guerra"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Paper. Thread. Grass. In the end, bamboo. It lasts twelve hundred hours.",
+     "es": "Papel. Hilo. Hierba. Al final, bambú. Dura mil doscientas horas."
+    }
+   ],
+   "image": "bulb",
+   "from": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.54,
+    0.36,
+    0.35
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In September 1882 he switches on the first streets, from a building full of coal. The light is so steady that some customers come to ask when it is going to start.",
+     "es": "En septiembre de 1882 enciende las primeras calles, desde un edificio lleno de carbón. La luz es tan firme que algunos clientes van a preguntar cuándo empieza."
+    }
+   ],
+   "image": "pearl",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But his current gets tired. After a mile, it is no use. He would need a power station in every neighbourhood.",
+     "es": "Pero su corriente se cansa. A kilómetro y medio ya no sirve. Haría falta una central en cada barrio."
+    }
+   ],
+   "image": "tubes",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.55,
+    0.72
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A rival, George Westinghouse, has another kind. Alternating current. It can travel for miles. And he buys the motor to go with it, from a young Serb called Nikola Tesla.",
+     "es": "Un rival, George Westinghouse, tiene otra clase. Corriente alterna. Puede recorrer kilómetros. Y le compra el motor que le falta a un joven serbio llamado Nikola Tesla."
+    }
+   ],
+   "image": "tesla",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.43,
+    0.33,
+    0.55
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Edison is losing. So he tells everybody that his rival's current kills.",
+     "es": "Edison va perdiendo. Así que le dice a todo el mundo que la corriente de su rival mata."
+    }
+   ],
+   "image": "wires",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "06_intenso",
+   "ask": {
+    "q": {
+     "en": "You sell the safe one. How do you win?",
+     "es": "Tú vendes la segura. ¿Cómo ganas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Make mine better",
+       "es": "Mejorando la mía"
+      },
+      "echo": {
+       "en": "Too late. It could not go far enough.",
+       "es": "Tarde. No llegaba lo bastante lejos."
+      }
+     },
+     {
+      "text": {
+       "en": "Frighten people",
+       "es": "Metiendo miedo"
+      },
+      "echo": {
+       "en": "That is what happened next.",
+       "es": "Eso es lo que pasó después."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "A man called Harold Brown pays children to bring him dogs from the street. In Edison's laboratory, and then in front of an audience, he kills them with it.",
+     "es": "Un hombre llamado Harold Brown paga a unos niños para que le traigan perros de la calle. En el laboratorio de Edison, y luego delante del público, los mata con ella."
+    }
+   ],
+   "image": "horse",
+   "from": [
+    0.72,
+    0.55,
+    1
+   ],
+   "to": [
+    0.88,
+    0.55,
+    0.85
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "But then a workman called John Feeks touches the wrong wire, high above a street in Manhattan. It is lunchtime. Thousands of people look up.",
+     "es": "Entonces un obrero llamado John Feeks toca el cable que no era, en lo alto de una calle de Manhattan. Es la hora de comer. Miles de personas miran hacia arriba."
+    }
+   ],
+   "image": "feeks",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.48,
+    0.62
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And New York State wants a modern way to execute people. Edison says that he is against the death penalty. But if they must, he recommends the machines of Mister Westinghouse.",
+     "es": "Y el Estado de Nueva York busca una forma moderna de ejecutar a la gente. Edison dice que está en contra de la pena de muerte. Pero, si no hay más remedio, recomienda las máquinas del señor Westinghouse."
+    }
+   ],
+   "image": "chair",
+   "from": [
+    0.62,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.85
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The sixth of August, 1890. William Kemmler sits down in the chair. The first shock doesn't kill him. They have to do it again.",
+     "es": "6 de agosto de 1890. William Kemmler se sienta en la silla. La primera descarga no lo mata. Tienen que repetirlo."
+    }
+   ],
+   "image": "chair",
+   "from": [
+    0.42,
+    0.35,
+    0.55
+   ],
+   "to": [
+    0.42,
+    0.22,
+    0.35
+   ],
+   "after": 2.2
+  },
+  {
+   "say": [
+    {
+     "en": "A hundred and ten years after the frog, they had turned the secret of life into this.",
+     "es": "Ciento diez años después de la rana, habían convertido el secreto de la vida en esto."
+    }
+   ],
+   "image": "well",
+   "from": [
+    0.2,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.35,
+    0.5,
+    1
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Fear didn't win. In 1893, Westinghouse lights a whole world's fair in Chicago. Then he takes the power of Niagara Falls.",
+     "es": "El miedo no ganó. En 1893, Westinghouse ilumina una exposición universal entera en Chicago. Luego se queda con la fuerza de las cataratas del Niágara."
+    }
+   ],
+   "map": {
+    "year": 1900,
+    "from": [
+     -82,
+     41.5,
+     3.2
+    ],
+    "to": [
+     -82.6,
+     42,
+     4
+    ],
+    "date": {
+     "en": "1893",
+     "es": "1893"
+    },
+    "marks": [
+     {
+      "at": [
+       -87.6298,
+       41.8781
+      ],
+      "label": {
+       "en": "Chicago",
+       "es": "Chicago"
+      }
+     },
+     {
+      "at": [
+       -79.0747,
+       43.0799
+      ],
+      "label": {
+       "en": "Niagara Falls",
+       "es": "Cataratas del Niágara"
+      }
+     },
+     {
+      "at": [
+       -74.006,
+       40.7128
+      ],
+      "label": {
+       "en": "New York",
+       "es": "Nueva York"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The light",
+    "es": "La luz"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Edison's own company joined a rival. They took his name off the door. It is called General Electric.",
+     "es": "La empresa de Edison se unió a una rival. Quitaron su nombre de la puerta. Se llama General Electric."
+    }
+   ],
+   "image": "edison",
+   "from": [
+    0.5,
+    0.45,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.7
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "And Tesla? Every motor sold was supposed to make him richer. When Westinghouse was in trouble, he let him stop paying.",
+     "es": "¿Y Tesla? Cada motor vendido tenía que hacerlo más rico. Cuando Westinghouse estuvo en apuros, le permitió dejar de pagarle."
+    }
+   ],
+   "image": "teslalab",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.27,
+    0.65,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He died in 1943, in a hotel room in New York. By then he had moved from hotel to hotel, and left the bills behind.",
+     "es": "Murió en 1943, en una habitación de hotel de Nueva York. Llevaba años yendo de hotel en hotel, y dejando las facturas sin pagar."
+    }
+   ],
+   "image": "hotel",
+   "from": [
+    0.5,
+    0.35,
+    0.75
+   ],
+   "to": [
+    0.5,
+    0.2,
+    0.42
+   ],
+   "after": 1.5,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Volta was right. It isn't life. It is only metal, and water, and movement.",
+     "es": "Volta tenía razón. No es la vida. Solo es metal, agua y movimiento."
+    }
+   ],
+   "image": "pile",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But Galvani wasn't completely wrong, either. The order to move your thumb, right now, is going down your arm. And it is electric.",
+     "es": "Pero Galvani tampoco se equivocaba del todo. La orden de mover el pulgar, ahora mismo, te baja por el brazo. Y es eléctrica."
+    }
+   ],
+   "image": "storm",
+   "from": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "The frog kicked for the same reason that you do.",
+     "es": "La rana dio una patada por lo mismo que la das tú."
+    }
+   ],
+   "image": "frogs",
+   "from": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

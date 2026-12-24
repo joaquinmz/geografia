@@ -7,7 +7,7 @@ import { BORDERS_CREDITS, bordersOf } from './borders';
 import { clamp, clockText, frameTransform, glide, mapFrame, type Film, type FilmShot } from './film';
 import { setupLessonMap, type Borders } from './mapLayers';
 import { RELIEF_CREDITS } from './relief';
-import type { Lesson } from './types';
+import type { Lesson, LngLat } from './types';
 
 const FADE = 0.7;
 const SUBS_KEY = 'historia-subtitulos';
@@ -78,9 +78,13 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
   const routes = useMemo(
     () =>
       shots.flatMap((s, i) => {
-        if (!s.map?.route) return [];
-        const path = smoothPath(s.map.route);
-        return [{ shot: i, path, acc: cumulative(path) }];
+        const route = s.map?.route;
+        if (!route) return [];
+        const all = Array.isArray(route[0][0]) ? (route as LngLat[][]) : [route as LngLat[]];
+        return all.map((points) => {
+          const path = smoothPath(points);
+          return { shot: i, path, acc: cumulative(path) };
+        });
       }),
     [shots],
   );

@@ -1,0 +1,994 @@
+{
+ "id": "e10-guerra-civil-1",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Spain": "#b5563c"
+ },
+ "images": {
+  "kids": {
+   "file": "Children during the Madrid bombing.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Children in Madrid during the bombing",
+    "es": "Niños en Madrid durante los bombardeos"
+   }
+  },
+  "azana": {
+   "file": "Manuel Azaña, 1933.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Manuel Azaña, president of the Republic",
+    "es": "Manuel Azaña, presidente de la República"
+   }
+  },
+  "mola": {
+   "file": "Emilio Mola.jpg",
+   "author": "Jalón Ángel",
+   "license": "CC0",
+   "caption": {
+    "en": "General Emilio Mola",
+    "es": "El general Emilio Mola"
+   }
+  },
+  "franco": {
+   "file": "Francisco Franco 1930 Portrait.jpg",
+   "author": "Jalón Ángel",
+   "license": "CC0",
+   "caption": {
+    "en": "Francisco Franco in 1930",
+    "es": "Francisco Franco en 1930"
+   }
+  },
+  "bcn": {
+   "file": "Republican troops during the July 1936 uprising in Barcelona.jpg",
+   "author": "Concern Illustrated Daily Courier - Illustration Archive",
+   "license": "Public domain",
+   "caption": {
+    "en": "Barcelona, July 1936",
+    "es": "Barcelona, julio de 1936"
+   }
+  },
+  "women": {
+   "file": "Milicianas CNT-FAI.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Militia women, 1936",
+    "es": "Milicianas, 1936"
+   }
+  },
+  "taro": {
+   "file": "RepublicanWoman1936GTaro.jpg",
+   "author": "Gerda Taro",
+   "license": "Public domain",
+   "caption": {
+    "en": "A militia woman training near Barcelona, by Gerda Taro, 1936",
+    "es": "Una miliciana se entrena cerca de Barcelona, por Gerda Taro, 1936"
+   }
+  },
+  "plane": {
+   "file": "Savoia-Marchetti SM.81.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "An Italian SM.81",
+    "es": "Un SM.81 italiano"
+   }
+  },
+  "beg": {
+   "file": "Women pleading with Rebels for Lives of Prisioners, Constantina, Seville - Google Art Project.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Women beg for the lives of prisoners, near Seville, 1936",
+    "es": "Unas mujeres piden por la vida de los presos, cerca de Sevilla, 1936"
+   }
+  },
+  "christ": {
+   "file": "SpanishLeftistsShootStatueOfChrist.jpg",
+   "author": "This picture, taken by a Paramount News-reel representative and received by air from Madrid, published in August 1936 by the UK Daily Mail",
+   "license": "Public domain",
+   "caption": {
+    "en": "Militiamen shoot at a statue of Christ, near Madrid, 1936",
+    "es": "Unos milicianos disparan a una estatua de Cristo, cerca de Madrid, 1936"
+   }
+  },
+  "grave": {
+   "file": "Spanish Civil War - Mass grave - Estépar, Burgos.jpg",
+   "author": "Mario Modesto Mata",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A mass grave from 1936, opened in 2014, near Burgos",
+    "es": "Una fosa común de 1936, abierta en 2014, cerca de Burgos"
+   }
+  },
+  "par": {
+   "file": "Paracuellos Lapidas en Fosa II Ruiz Casaux.JPG",
+   "author": "SanchoPanzaXXI",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The cemetery of Paracuellos, near Madrid",
+    "es": "El cementerio de Paracuellos, cerca de Madrid"
+   }
+  },
+  "brig": {
+   "file": "Bulgarian interbrigadiers in 1937.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bulgarian volunteers in Spain, 1937",
+    "es": "Voluntarios búlgaros en España, 1937"
+   }
+  },
+  "brig2": {
+   "file": "Lincoln Battalion.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "American volunteers in Spain",
+    "es": "Voluntarios estadounidenses en España"
+   }
+  },
+  "raid": {
+   "file": "Bombardeo del 17 de noviembre de 1936 sobre Madrid.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Madrid after the bombs of 17 November 1936",
+    "es": "Madrid tras las bombas del 17 de noviembre de 1936"
+   }
+  },
+  "shelter": {
+   "file": "Running to the nearest shelter - Google Art Project.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Running to a shelter",
+    "es": "Corriendo al refugio"
+   }
+  },
+  "soldiers": {
+   "file": "Nationalist soldiers raiding Madrid, March 1937.jpg",
+   "author": "Concern Illustrated Daily Courier - Illustration Archive",
+   "license": "Public domain",
+   "caption": {
+    "en": "Franco's soldiers in the outskirts of Madrid",
+    "es": "Soldados de Franco en las afueras de Madrid"
+   }
+  },
+  "trench": {
+   "file": "Trincheras Guerra Civil Española del XXXVI en Rivas-Vaciamadrid 21.jpg",
+   "author": "19Tarrestnom65",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "What is left of the trenches of the Jarama",
+    "es": "Lo que queda de las trincheras del Jarama"
+   }
+  },
+  "guada": {
+   "file": "Bundesarchiv Bild 183-2006-1204-510, Spanien, Schlacht um Guadalajara.jpg",
+   "author": "Studnitz, von H.G.",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Guadalajara, March 1937",
+    "es": "Guadalajara, marzo de 1937"
+   }
+  },
+  "miaja": {
+   "file": "General José Miaja.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "General José Miaja",
+    "es": "El general José Miaja"
+   }
+  },
+  "march": {
+   "file": "Reemplazo republicano.jpg",
+   "author": "Senior 2009",
+   "license": "Public domain",
+   "caption": {
+    "en": "Republican soldiers",
+    "es": "Soldados republicanos"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Madrid, the sixth of November, 1936. Eight in the evening. A general is given a sealed envelope. On it, somebody has written: do not open before six in the morning.",
+     "es": "Madrid, 6 de noviembre de 1936. Las ocho de la tarde. A un general le dan un sobre cerrado. Encima pone: no abrir hasta las seis de la mañana."
+    }
+   ],
+   "image": "miaja",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The enemy is seven kilometres away. The government is packing its suitcases. He opens the envelope.",
+     "es": "El enemigo está a siete kilómetros. El Gobierno está haciendo las maletas. Abre el sobre."
+    }
+   ],
+   "image": "raid",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.6,
+    0.7
+   ],
+   "after": 1.5,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Civil War I",
+    "es": "Guerra Civil I"
+   },
+   "subtitle": {
+    "en": "A matter of days",
+    "es": "Cuestión de días"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Four months earlier. Spain is a republic, and it is coming apart. Strikes, churches on fire, gunmen on both sides. And in Pamplona, General Mola is writing secret instructions.",
+     "es": "Cuatro meses antes. España es una república, y se está rompiendo. Huelgas, iglesias en llamas, pistoleros de los dos lados. Y en Pamplona, el general Mola escribe instrucciones secretas."
+    }
+   ],
+   "image": "mola",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The plan",
+    "es": "El plan"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "His plan is simple. The army will rise everywhere at once, and take Madrid. It will be a matter of days.",
+     "es": "Su plan es sencillo. El ejército se levantará a la vez en todas partes y tomará Madrid. Será cuestión de días."
+    }
+   ],
+   "image": "mola",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.2,
+    0.32
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They need the army in Morocco, the hardest in Spain. And the general who can lead it is in the Canary Islands. So a journalist rents a small plane in England, and sends it to fetch him. Francisco Franco.",
+     "es": "Necesitan al ejército de Marruecos, el más duro de España. Y el general que puede mandarlo está en Canarias. Así que un periodista alquila una avioneta en Inglaterra y la manda a buscarlo. Francisco Franco."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -8,
+     40,
+     3.4
+    ],
+    "to": [
+     -9,
+     33,
+     4.2
+    ],
+    "date": {
+     "en": "July 1936",
+     "es": "Julio de 1936"
+    },
+    "route": [
+     [
+      [
+       -0.2,
+       51.4
+      ],
+      [
+       -7.6,
+       33.6
+      ],
+      [
+       -15.43,
+       28.12
+      ],
+      [
+       -7.6,
+       33.6
+      ],
+      [
+       -5.3626,
+       35.5785
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -15.43,
+       28.12
+      ],
+      "label": {
+       "en": "Canary Islands",
+       "es": "Canarias"
+      }
+     },
+     {
+      "at": [
+       -5.3626,
+       35.5785
+      ],
+      "label": {
+       "en": "Tetouan",
+       "es": "Tetuán"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "On the seventeenth of July it begins. By the twentieth, it has half worked. And that is the worst thing that could have happened.",
+     "es": "El 17 de julio empieza. El día 20 ha salido a medias. Y es lo peor que podía pasar."
+    }
+   ],
+   "image": "franco",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.2,
+    0.35
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "In Seville and in the north, the rebels win. In Madrid and Barcelona, workers and loyal police stop them in the street. Now there are two Spains, and each of them has half an army.",
+     "es": "En Sevilla y en el norte ganan los sublevados. En Madrid y en Barcelona, los obreros y la policía leal los paran en la calle. Ahora hay dos Españas, y cada una tiene medio ejército."
+    }
+   ],
+   "image": "bcn",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Two Spains",
+    "es": "Dos Españas"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The government gives rifles to the unions. Sixty thousand. Only five thousand of them work.",
+     "es": "El Gobierno reparte fusiles a los sindicatos. Sesenta mil. Solo funcionan cinco mil."
+    }
+   ],
+   "image": "women",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Women fight too. She is learning to shoot, on a beach.",
+     "es": "Las mujeres también combaten. Ella está aprendiendo a disparar, en una playa."
+    }
+   ],
+   "image": "taro",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.45,
+    0.75
+   ],
+   "after": 0.8,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And behind the lines, on both sides, they start to kill their neighbours. In the villages that Franco's columns take, women beg for their husbands.",
+     "es": "Y detrás del frente, en los dos lados, empiezan a matar a los vecinos. En los pueblos que toman las columnas de Franco, las mujeres suplican por sus maridos."
+    }
+   ],
+   "image": "beg",
+   "from": [
+    0.33,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.75
+   ],
+   "after": 0.6,
+   "music": "07_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "On the other side they burn churches and shoot priests. Here, they are shooting a statue.",
+     "es": "En el otro lado queman iglesias y fusilan a curas. Aquí están fusilando a una estatua."
+    }
+   ],
+   "image": "christ",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.35,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Every town has its graves. Many of them are still closed.",
+     "es": "Cada pueblo tiene sus fosas. Muchas siguen cerradas."
+    }
+   ],
+   "image": "grave",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.75
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Franco's army is stuck in Africa, because the navy is against him. Then Hitler and Mussolini send him planes. It is one of the first times in history that an army crosses the sea by air.",
+     "es": "El ejército de Franco está atrapado en África, porque la marina está en su contra. Entonces Hitler y Mussolini le mandan aviones. Es una de las primeras veces en la historia que un ejército cruza el mar por el aire."
+    }
+   ],
+   "image": "plane",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The road north",
+    "es": "El camino al norte"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "From Seville, his men cover five hundred kilometres in three months. Badajoz. Talavera. Toledo. Nobody stops them.",
+     "es": "Desde Sevilla, sus hombres hacen quinientos kilómetros en tres meses. Badajoz. Talavera. Toledo. Nadie los para."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -5.5,
+     37.6,
+     5.4
+    ],
+    "to": [
+     -4.6,
+     39.6,
+     6.2
+    ],
+    "date": {
+     "en": "August–October 1936",
+     "es": "Agosto-octubre de 1936"
+    },
+    "route": [
+     [
+      [
+       -5.3626,
+       35.5785
+      ],
+      [
+       -5.9845,
+       37.3891
+      ],
+      [
+       -6.97,
+       38.88
+      ],
+      [
+       -4.83,
+       39.96
+      ],
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       -3.75,
+       40.35
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -5.9845,
+       37.3891
+      ],
+      "label": {
+       "en": "Seville",
+       "es": "Sevilla"
+      }
+     },
+     {
+      "at": [
+       -6.97,
+       38.88
+      ],
+      "label": {
+       "en": "Badajoz",
+       "es": "Badajoz"
+      }
+     },
+     {
+      "at": [
+       -4.02,
+       39.86
+      ],
+      "label": {
+       "en": "Toledo",
+       "es": "Toledo"
+      }
+     },
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The countries that should help the Republic, France and Britain, sign a paper saying that nobody will help anybody. Germany and Italy sign it too, and carry on.",
+     "es": "Los países que deberían ayudar a la República, Francia y Gran Bretaña, firman un papel que dice que nadie ayudará a nadie. Alemania e Italia también lo firman, y siguen a lo suyo."
+    }
+   ],
+   "image": "azana",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Mola tells the journalists that four columns are marching on Madrid. And that inside the city there is a fifth. It has been in every language ever since. The fifth column.",
+     "es": "Mola les cuenta a los periodistas que cuatro columnas marchan hacia Madrid. Y que dentro de la ciudad hay una quinta. Desde entonces está en todos los idiomas. La quinta columna."
+    }
+   ],
+   "image": "mola",
+   "from": [
+    0.5,
+    0.25,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.18,
+    0.3
+   ],
+   "after": 1,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Which brings us back to the envelope. General Miaja opens it ten hours early. The government is leaving for Valencia. And he must hold Madrid at any cost, without them.",
+     "es": "Y eso nos lleva otra vez al sobre. El general Miaja lo abre diez horas antes. El Gobierno se va a Valencia. Y él tiene que defender Madrid a toda costa, sin ellos."
+    }
+   ],
+   "image": "miaja",
+   "from": [
+    0.5,
+    0.42,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.45
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The envelope",
+    "es": "El sobre"
+   },
+   "music": "07_parejo",
+   "ask": {
+    "q": {
+     "en": "Madrid is yours tonight. What do you do?",
+     "es": "Esta noche Madrid es tuya. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Retreat and save the army",
+       "es": "Retirarme y salvar al ejército"
+      },
+      "echo": {
+       "en": "In the morning, Franco would have been in the centre.",
+       "es": "Por la mañana Franco habría estado en el centro."
+      }
+     },
+     {
+      "text": {
+       "en": "Stay, and ask the people",
+       "es": "Quedarme y pedir ayuda a la gente"
+      },
+      "echo": {
+       "en": "That is what he did.",
+       "es": "Eso es lo que hizo."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The radio says it all night. The words that a woman said there in July. They shall not pass.",
+     "es": "La radio lo repite toda la noche. Las palabras que una mujer dijo en ella en julio. No pasarán."
+    }
+   ],
+   "image": "march",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "after": 1.2,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "And then, luck. In a burned enemy tank they find a dead officer, and on him, the plan of the attack. Miaja moves his men to the right place.",
+     "es": "Y entonces, la suerte. En un tanque enemigo destruido encuentran a un oficial muerto, y encima de él, el plan del ataque. Miaja mueve a sus hombres al sitio exacto."
+    }
+   ],
+   "image": "soldiers",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.7
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "On the eighth, strangers march through the city. Germans, Poles, French, Italians. They have come from all over the world to fight fascism, and many of them can't go home.",
+     "es": "El día 8 unos desconocidos desfilan por la ciudad. Alemanes, polacos, franceses, italianos. Han venido de todo el mundo a luchar contra el fascismo, y muchos no pueden volver a su casa."
+    }
+   ],
+   "image": "brig",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They fight in the park, and then in the university, floor by floor. In one battle a third of the first brigade falls.",
+     "es": "Luchan en el parque, y luego en la universidad, piso por piso. En un solo combate cae un tercio de la primera brigada."
+    }
+   ],
+   "image": "brig2",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.35,
+    0.7
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "There is a thing that the city didn't want to know. In those same nights, prisoners from its jails were taken out by the hundred, and shot in the fields. Fear of the fifth column did that.",
+     "es": "Hay algo que la ciudad no quiso saber. En esas mismas noches, sacaban a cientos de presos de las cárceles y los fusilaban en el campo. Eso lo hizo el miedo a la quinta columna."
+    }
+   ],
+   "image": "par",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.8
+   ],
+   "after": 1.4,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "“I will destroy Madrid,” said Franco, “rather than leave it to the Marxists.” And the planes come, over the houses, to frighten people into giving up.",
+     "es": "«Destruiré Madrid —dijo Franco— antes que dejárselo a los marxistas». Y llegan los aviones, sobre las casas, para que la gente se rinda de miedo."
+    }
+   ],
+   "image": "shelter",
+   "from": [
+    0.22,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.68,
+    0.5,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The bombs",
+    "es": "Las bombas"
+   },
+   "music": "06_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Madrid is one of the first great cities to be bombed from the air like this. The world looks at these children, and doesn't know yet that it is looking at its own.",
+     "es": "Madrid es una de las primeras grandes ciudades bombardeadas así desde el aire. El mundo mira a estos niños, y aún no sabe que está mirando a los suyos."
+    }
+   ],
+   "image": "kids",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.42,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "By December both armies are exhausted. Franco tries to go round the city. In February, by the river Jarama. Thousands die, and the road stays open.",
+     "es": "En diciembre los dos ejércitos están agotados. Franco intenta rodear la ciudad. En febrero, por el río Jarama. Mueren miles de hombres, y la carretera sigue abierta."
+    }
+   ],
+   "image": "trench",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In March, by Guadalajara, with Mussolini's soldiers. And they are beaten. There are Italians on both sides. They understand every word that the enemy says.",
+     "es": "En marzo, por Guadalajara, con los soldados de Mussolini. Y los derrotan. Hay italianos en los dos lados. Entienden todo lo que dice el enemigo."
+    }
+   ],
+   "image": "guada",
+   "from": [
+    0.35,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.62,
+    0.6,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So Franco looks somewhere else. To the north.",
+     "es": "Así que Franco mira a otro sitio. Al norte."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -3.7,
+     40.4,
+     5.6
+    ],
+    "to": [
+     -2.9,
+     43,
+     6
+    ],
+    "date": {
+     "en": "Spring 1937",
+     "es": "Primavera de 1937"
+    },
+    "marks": [
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     },
+     {
+      "at": [
+       -2.935,
+       43.263
+      ],
+      "label": {
+       "en": "Bilbao",
+       "es": "Bilbao"
+      }
+     }
+    ]
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "It was going to be a matter of days. Madrid held for almost two and a half years. And in that time, the whole country learned to live inside a war.",
+     "es": "Iba a ser cuestión de días. Madrid resistió casi dos años y medio. Y en ese tiempo, un país entero aprendió a vivir dentro de una guerra."
+    }
+   ],
+   "image": "kids",
+   "from": [
+    0.58,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 3.5,
+   "music": "05_parejo"
+  }
+ ]
+}

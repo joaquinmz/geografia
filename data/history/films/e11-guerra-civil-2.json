@@ -1,0 +1,931 @@
+{
+ "id": "e11-guerra-civil-2",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "ruins": {
+   "file": "Bundesarchiv Bild 183-H25224, Guernica, Ruinen.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Guernica after the bombing",
+    "es": "Guernica después del bombardeo"
+   }
+  },
+  "ruins2": {
+   "file": "El poblado de Guernica en ruinas tras el bombardeo.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The ruins of Guernica, 1937",
+    "es": "Las ruinas de Guernica, 1937"
+   }
+  },
+  "steer": {
+   "file": "The tragedy of Guernica (George Steer).jpg",
+   "author": "George Steer",
+   "license": "Public domain",
+   "caption": {
+    "en": "George Steer's report",
+    "es": "La crónica de George Steer"
+   }
+  },
+  "mural": {
+   "file": "Mural del Gernika.jpg",
+   "author": "Papamanila",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A copy of Picasso's picture in tiles, in Guernica itself",
+    "es": "Una copia en azulejos del cuadro de Picasso, en la propia Guernica"
+   }
+  },
+  "expo": {
+   "file": "Paris expo 1937.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Paris exhibition, 1937. The tall tower is Germany",
+    "es": "La exposición de París, 1937. La torre alta es Alemania"
+   }
+  },
+  "legion": {
+   "file": "Condor Legion marching during the Spanish Civil War.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Soldiers of the Condor Legion",
+    "es": "Soldados de la Legión Cóndor"
+   }
+  },
+  "plane": {
+   "file": "Bundesarchiv Bild 183-C0214-0007-013, Spanien, Flugzeug der Legion Condor.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "A plane of the Condor Legion in Spain",
+    "es": "Un avión de la Legión Cóndor en España"
+   }
+  },
+  "bomb": {
+   "file": "Luftwaffe 1kg Incendiary Bomb.jpg",
+   "author": "Ian Dunster",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "A German one-kilo fire bomb",
+    "es": "Una bomba incendiaria alemana de un kilo"
+   }
+  },
+  "oak": {
+   "file": "Arbol de Gernika día.jpg",
+   "author": "Papamanila",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The tree of Guernica",
+    "es": "El árbol de Guernica"
+   }
+  },
+  "oldoak": {
+   "file": "Gernikako arbola.jpg",
+   "author": "Telle",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The trunk of the old oak",
+    "es": "El tronco del viejo roble"
+   }
+  },
+  "market": {
+   "file": "Puestos del último lunes.jpg",
+   "author": "Papamanila",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Market stalls in Guernica, today",
+    "es": "Puestos del mercado en Guernica, hoy"
+   }
+  },
+  "franco": {
+   "file": "Francisco Franco 1930 Portrait.jpg",
+   "author": "Jalón Ángel",
+   "license": "CC0",
+   "caption": {
+    "en": "Francisco Franco in 1930",
+    "es": "Francisco Franco en 1930"
+   }
+  },
+  "madridkids": {
+   "file": "Children during the Madrid bombing.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Children in Madrid during the bombing",
+    "es": "Niños en Madrid durante los bombardeos"
+   }
+  },
+  "shelter": {
+   "file": "Running to the nearest shelter - Google Art Project.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Running to a shelter, Spain, 1937",
+    "es": "Corriendo al refugio, España, 1937"
+   }
+  },
+  "barcelona": {
+   "file": "Barcelona bombing (1938).jpg",
+   "author": "Italian Airforce",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bombs over Barcelona, 1938",
+    "es": "Bombas sobre Barcelona, 1938"
+   }
+  },
+  "sofia": {
+   "file": "Edificio Sabatini. Museo Nacional Centro de Arte Reina Sofía.jpg",
+   "author": "Museoreinasofia",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Reina Sofía museum, Madrid",
+    "es": "El museo Reina Sofía, Madrid"
+   }
+  },
+  "picasso": {
+   "file": "Portrait de Picasso, 1908.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Pablo Picasso in 1908",
+    "es": "Pablo Picasso en 1908"
+   }
+  },
+  "studio": {
+   "file": "Hôtel dit d'Hercule, 5-7, rue des Grands-Augustins -3.JPG",
+   "author": "MOSSOT",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "On the wall of the house in Paris where he painted it",
+    "es": "En la pared de la casa de París donde lo pintó"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Paris, during the Second World War. A German officer is in Picasso's flat, and he sees a photograph of a painting.",
+     "es": "París, en la Segunda Guerra Mundial. Un oficial alemán está en casa de Picasso, y ve la fotografía de un cuadro."
+    }
+   ],
+   "image": "mural",
+   "from": [
+    0.15,
+    0.43,
+    0.86
+   ],
+   "to": [
+    0.45,
+    0.43,
+    0.86
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "“Did you do that?” he asks.",
+     "es": "«¿Esto lo ha hecho usted?», pregunta."
+    }
+   ],
+   "image": "mural",
+   "from": [
+    0.62,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.5
+   ],
+   "after": 1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They say that Picasso looked at him, and answered: “No. You did.”",
+     "es": "Cuentan que Picasso lo miró y contestó: «No. Esto lo hicieron ustedes»."
+    }
+   ],
+   "image": "ruins",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.8
+   ],
+   "after": 1.6,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Guernica",
+    "es": "Guernica"
+   },
+   "subtitle": {
+    "en": "Who did this?",
+    "es": "¿Quién ha hecho esto?"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Spring, 1937. Spain has been at war with itself for nine months. General Franco can't take Madrid, so he turns north.",
+     "es": "Primavera de 1937. España lleva nueve meses en guerra consigo misma. El general Franco no consigue tomar Madrid, así que mira al norte."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -3.7,
+     40.8,
+     4.6
+    ],
+    "to": [
+     -2.9,
+     43,
+     6.4
+    ],
+    "date": {
+     "en": "April 1937",
+     "es": "Abril de 1937"
+    },
+    "marks": [
+     {
+      "at": [
+       -2.935,
+       43.263
+      ],
+      "label": {
+       "en": "Bilbao",
+       "es": "Bilbao"
+      }
+     },
+     {
+      "at": [
+       -2.6775,
+       43.3144
+      ],
+      "label": {
+       "en": "Guernica",
+       "es": "Guernica"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Monday",
+    "es": "Lunes"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He has help. Hitler has lent him planes and pilots, the Condor Legion. In public, nobody admits it.",
+     "es": "Tiene ayuda. Hitler le ha prestado aviones y pilotos, la Legión Cóndor. En público, nadie lo reconoce."
+    }
+   ],
+   "image": "legion",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.6,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Near the front there is a small town with an old oak tree. For centuries the lords of Biscay came here to promise, under the branches, that they would respect the freedom of its people.",
+     "es": "Cerca del frente hay un pueblo con un viejo roble. Durante siglos los señores de Vizcaya venían aquí a jurar, bajo sus ramas, que respetarían las libertades de su gente."
+    }
+   ],
+   "image": "oldoak",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.5,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The twenty-sixth of April is a Monday, and Monday is market day. There may be ten thousand people in the streets.",
+     "es": "El 26 de abril es lunes, y el lunes es día de mercado. Puede que haya diez mil personas en las calles."
+    }
+   ],
+   "image": "market",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.6,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "At about half past four, a church bell starts to ring. It isn't for mass.",
+     "es": "Hacia las cuatro y media empieza a tocar una campana. No llama a misa."
+    }
+   ],
+   "image": "plane",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.75
+   ],
+   "after": 1.2,
+   "cut": "hit",
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "One plane first, alone. Then the others, in waves. They drop heavy bombs that open the houses, and then thousands of these. One kilo each. They make the fire.",
+     "es": "Primero un avión, solo. Luego los demás, en oleadas. Tiran bombas pesadas que abren las casas, y después miles de estas. Un kilo cada una. Son las que hacen el fuego."
+    }
+   ],
+   "image": "bomb",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.55,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Fighters fly low, and shoot at the people who run into the fields.",
+     "es": "Los cazas vuelan bajo y disparan a los que huyen por el campo."
+    }
+   ],
+   "image": "shelter",
+   "from": [
+    0.22,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.68,
+    0.5,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It lasts about three hours. That night you can see the red sky from far away.",
+     "es": "Dura unas tres horas. Esa noche el cielo rojo se ve desde muy lejos."
+    }
+   ],
+   "image": "ruins2",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.9
+   ],
+   "after": 1.5
+  },
+  {
+   "say": [
+    {
+     "en": "Next morning, three out of four buildings are gone. There was a bridge on the edge of the town. Later the Germans will say that it was their target. No bomb touched it.",
+     "es": "A la mañana siguiente, tres de cada cuatro edificios han desaparecido. A la salida del pueblo había un puente. Más tarde los alemanes dirán que ese era su objetivo. No lo tocó ni una bomba."
+    }
+   ],
+   "image": "ruins",
+   "from": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And the oak tree is still standing.",
+     "es": "Y el roble sigue en pie."
+    }
+   ],
+   "image": "oak",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.4,
+    0.7
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "How many died? The Basque government said more than sixteen hundred. Many historians today say between a hundred and fifty and three hundred. Others say far more. Nobody was allowed to count.",
+     "es": "¿Cuántos murieron? El Gobierno vasco dijo que más de mil seiscientos. Hoy muchos historiadores dicen que entre ciento cincuenta y trescientos. Otros, que muchos más. A nadie le dejaron contarlos."
+    }
+   ],
+   "image": "ruins2",
+   "from": [
+    0.7,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The next day, Franco's side has to explain it. You are writing for their radio.",
+     "es": "Al día siguiente, el bando de Franco tiene que explicarlo. Tú escribes para su radio."
+    }
+   ],
+   "image": "franco",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The lie",
+    "es": "La mentira"
+   },
+   "music": "08_parejo",
+   "ask": {
+    "q": {
+     "en": "What do you say?",
+     "es": "¿Qué dices?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "It was a military target",
+       "es": "Era un objetivo militar"
+      },
+      "echo": {
+       "en": "That excuse came later.",
+       "es": "Esa excusa llegó después."
+      }
+     },
+     {
+      "text": {
+       "en": "They burned it themselves",
+       "es": "Lo quemaron ellos mismos"
+      },
+      "echo": {
+       "en": "Yes. That is what they said, for almost forty years.",
+       "es": "Sí. Eso dijeron, durante casi cuarenta años."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "There were no planes, they say. The reds burned their own town. And the pilots get an order: don't talk about it, and if somebody asks, deny it.",
+     "es": "No hubo aviones, dicen. Los rojos quemaron su propio pueblo. Y los pilotos reciben una orden: no hablar de ello y, si alguien pregunta, negarlo."
+    }
+   ],
+   "image": "franco",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.2,
+    0.3
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But that night a journalist called George Steer has walked through the fire. And in the ashes he has found three small bombs. Each one has a German eagle on it.",
+     "es": "Pero esa noche un periodista llamado George Steer ha caminado entre el fuego. Y en las cenizas ha encontrado tres bombas pequeñas. Cada una lleva un águila alemana."
+    }
+   ],
+   "image": "bomb",
+   "from": [
+    0.42,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.42,
+    0.25,
+    0.4
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "His report is on the front pages of London and New York. “Guernica was not a military objective,” he writes. The world has a name, and a place.",
+     "es": "Su crónica sale en Londres y en Nueva York. «Guernica no era un objetivo militar», escribe. El mundo ya tiene un nombre y un lugar."
+    }
+   ],
+   "image": "steer",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.15,
+    0.2,
+    0.4
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In Paris a painter reads the news. Spain has asked him for a huge picture for an exhibition, and he has been stuck for months. He doesn't much like politics.",
+     "es": "En París un pintor lee la noticia. España le ha pedido un cuadro enorme para una exposición, y lleva meses atascado. La política no le gusta demasiado."
+    }
+   ],
+   "image": "picasso",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The painting",
+    "es": "El cuadro"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Now he knows what to paint. He needs a ladder, and brushes with long handles. It is almost eight metres wide. He finishes in thirty-five days.",
+     "es": "Ahora ya sabe qué pintar. Necesita una escalera, y pinceles de mango largo. Mide casi ocho metros de ancho. Lo termina en unas cinco semanas."
+    }
+   ],
+   "image": "studio",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A mother screams with a dead child in her arms. A horse falls. A soldier lies in pieces, and from his broken sword a flower grows.",
+     "es": "Una madre grita con su hijo muerto en brazos. Un caballo cae. Un soldado yace hecho pedazos, y de su espada rota nace una flor."
+    }
+   ],
+   "image": "mural",
+   "from": [
+    0.1,
+    0.4,
+    0.72
+   ],
+   "to": [
+    0.42,
+    0.5,
+    0.72
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "No planes. No swastikas. No blood, because there is no red. Only black, white and grey, like a photograph in a newspaper.",
+     "es": "Ni aviones. Ni esvásticas. Ni sangre, porque no hay rojo. Solo negro, blanco y gris, como una foto de periódico."
+    }
+   ],
+   "image": "mural",
+   "from": [
+    0.6,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.88,
+    0.4,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In July they hang it in the little Spanish pavilion. A few steps away stands the enormous tower of Nazi Germany, with its eagle on top.",
+     "es": "En julio lo cuelgan en el pequeño pabellón español. A unos pasos se alza la torre enorme de la Alemania nazi, con su águila encima."
+    }
+   ],
+   "image": "expo",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.44,
+    0.4,
+    0.7
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Spain loses its war. The painting travels, and asks for money for the refugees. Then it stops in New York, and Picasso gives an order.",
+     "es": "España pierde la guerra. El cuadro viaja para recaudar dinero para los refugiados. Luego se queda en Nueva York, y Picasso da una orden."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     -20,
+     46,
+     2.6
+    ],
+    "to": [
+     -45,
+     45,
+     2.8
+    ],
+    "date": {
+     "en": "1939",
+     "es": "1939"
+    },
+    "route": [
+     [
+      [
+       2.3412,
+       48.8543
+      ],
+      [
+       -73.98,
+       40.76
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       2.3412,
+       48.8543
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     },
+     {
+      "at": [
+       -73.98,
+       40.76
+      ],
+      "label": {
+       "en": "New York",
+       "es": "Nueva York"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The journey home",
+    "es": "La vuelta a casa"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It will not go to Spain until the Spanish people are free.",
+     "es": "No irá a España hasta que los españoles sean libres."
+    }
+   ],
+   "image": "picasso",
+   "from": [
+    0.55,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.57,
+    0.33,
+    0.36
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "After Guernica came Barcelona. Then Warsaw, London, Dresden, Hiroshima. What had horrified the world in one small town became the way to make war.",
+     "es": "Después de Guernica vino Barcelona. Luego Varsovia, Londres, Dresde, Hiroshima. Lo que había horrorizado al mundo en un pueblo pequeño se convirtió en la manera de hacer la guerra."
+    }
+   ],
+   "image": "barcelona",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.63,
+    0.65,
+    0.75
+   ],
+   "after": 1.2,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Franco wants the painting. He asks for it in 1968. Picasso says no. Picasso dies in 1973, and Franco in 1975, and neither of them sees it come home.",
+     "es": "Franco quiere el cuadro. Lo pide en 1968. Picasso dice que no. Picasso muere en 1973 y Franco en 1975, y ninguno de los dos lo ve volver."
+    }
+   ],
+   "image": "franco",
+   "from": [
+    0.5,
+    0.2,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It lands in Madrid in September 1981. They hang it behind bulletproof glass. In a year almost a million people go to see it.",
+     "es": "Aterriza en Madrid en septiembre de 1981. Lo cuelgan detrás de un cristal antibalas. En un año van a verlo casi un millón de personas."
+    }
+   ],
+   "image": "sofia",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.6,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And the answer to the first question? In 1997, sixty years late, the president of Germany writes a letter to the people who survived. He says that it was German planes. And he holds out his hand.",
+     "es": "¿Y la respuesta a la primera pregunta? En 1997, con sesenta años de retraso, el presidente de Alemania escribe una carta a los supervivientes. Reconoce lo que hicieron los aviones alemanes. Y tiende la mano."
+    }
+   ],
+   "image": "oak",
+   "from": [
+    0.53,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In 2003, at the United Nations, there was a copy of the painting on the wall where they talk about war. Before a speech in favour of a new one, somebody covered it with a curtain.",
+     "es": "En 2003, en las Naciones Unidas, había una copia del cuadro en la pared donde se habla de la guerra. Antes de un discurso a favor de otra nueva, alguien la tapó con una cortina."
+    }
+   ],
+   "image": "mural",
+   "from": [
+    0.88,
+    0.43,
+    0.86
+   ],
+   "to": [
+    0.4,
+    0.43,
+    0.86
+   ],
+   "after": 1.2,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A picture can't stop a bomb. But it still asks who did this. And some people would rather not be asked.",
+     "es": "Un cuadro no para una bomba. Pero sigue preguntando quién ha hecho esto. Y hay quien prefiere que no se lo pregunten."
+    }
+   ],
+   "image": "madridkids",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.42,
+    0.6
+   ],
+   "after": 3.5
+  }
+ ]
+}

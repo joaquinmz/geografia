@@ -1,0 +1,1136 @@
+{
+ "id": "r04-europa-medieval-ciudades",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Holy Roman Empire": "#d9a441"
+ },
+ "images": {
+  "heyd": {
+   "file": "Jan van der Heyden, A Street Scene in Cologne, Wallace Collection.jpg",
+   "author": "Jan van der Heyden",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Cologne in the 17th century. Jan van der Heyden",
+    "es": "Colonia en el siglo XVII. Jan van der Heyden"
+   }
+  },
+  "doom": {
+   "file": "Doomer, Lambert, Cologne Cathedral, 17th c.,.jpg",
+   "author": "Lambert Doomer",
+   "license": "Dominio público",
+   "caption": {
+    "en": "The cathedral in the 17th century. Lambert Doomer",
+    "es": "La catedral en el siglo XVII. Lambert Doomer"
+   }
+  },
+  "meml": {
+   "file": "Hans Memling 073.jpg",
+   "author": "Hans Memling",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Cologne in 1489. Hans Memling",
+    "es": "Colonia en 1489. Hans Memling"
+   }
+  },
+  "k1490": {
+   "file": "Stadt Koeln um 1490.jpg",
+   "author": "Autor desconocido",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Cologne around 1490",
+    "es": "Colonia hacia 1490"
+   }
+  },
+  "barb": {
+   "file": "Saint Barbara of Nicodemia - Jan van Eyck - 1437.jpg",
+   "author": "Jan van Eyck",
+   "license": "Dominio público",
+   "caption": {
+    "en": "A Gothic tower going up. Jan van Eyck, 1437",
+    "es": "Una torre gótica en obras. Jan van Eyck, 1437"
+   }
+  },
+  "idea": {
+   "file": "Carl Hasenpflug, Idealansicht des Kölner Doms.jpg",
+   "author": "Carl Hasenpflug",
+   "license": "Dominio público",
+   "caption": {
+    "en": "The cathedral as they imagined it. Carl Hasenpflug, 19th century",
+    "es": "La catedral como la imaginaban. Carl Hasenpflug, siglo XIX"
+   }
+  },
+  "bois": {
+   "file": "Luise Duttenhofer, Sulpiz Boisserée auf den Spitzen des Kölner Doms (cropped, with description).jpg",
+   "author": "Luise Duttenhofer",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Boisserée on top of the towers. Paper cut by Luise Duttenhofer",
+    "es": "Boisserée encima de las torres. Recorte de Luise Duttenhofer"
+   }
+  },
+  "webb": {
+   "file": "James Webb Köln Rheinufer im frühen 19 Jh.jpg",
+   "author": "James Webb",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Cologne in the 19th century. James Webb",
+    "es": "Colonia en el siglo XIX. James Webb"
+   }
+  },
+  "k1945": {
+   "file": "Cologne Cathedral stands intact amidst the destruction caused by Allied air raids, 9 March 1945. CL2169.jpg",
+   "author": "Royal Air Force",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Cologne, 9 March 1945",
+    "es": "Colonia, 9 de marzo de 1945"
+   }
+  },
+  "hasak": {
+   "file": "Hasak - Der Dom zu Köln - Bild 20 Blick nach Westen Boisseree.jpg",
+   "author": "Sulpiz Boisserée",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Inside the cathedral, as Boisserée drew it",
+    "es": "El interior de la catedral, según Boisserée"
+   }
+  },
+  "shr": {
+   "file": "Shrine of the three magi cologne opened.jpg",
+   "author": "Autor desconocido",
+   "license": "Dominio público",
+   "caption": {
+    "en": "Pilgrims in front of the Three Kings. Old engraving",
+    "es": "Peregrinos ante los Tres Reyes. Grabado antiguo"
+   }
+  },
+  "lang": {
+   "file": "Josef Langl - Ansicht des Kölner Doms (1880).jpg",
+   "author": "Josef Langl",
+   "license": "Dominio público",
+   "caption": {
+    "en": "The finished cathedral, 1880. Josef Langl",
+    "es": "La catedral terminada, 1880. Josef Langl"
+   }
+  },
+  "bolo": {
+   "file": "Laurentius de Voltolina 001.jpg",
+   "author": "Laurentius de Voltolina",
+   "license": "Dominio público",
+   "caption": {
+    "en": "A lecture in Bologna, 14th century",
+    "es": "Una clase en Bolonia, siglo XIV"
+   }
+  },
+  "plan": {
+   "file": "Fassadenplan F vom Kölner Dom.jpg",
+   "author": "Autor desconocido",
+   "license": "Dominio público",
+   "caption": {
+    "en": "The plan of the façade, on parchment",
+    "es": "El plano de la fachada, en pergamino"
+   }
+  },
+  "gisz": {
+   "file": "Hans Holbein der Jüngere - Der Kaufmann Georg Gisze - Google Art Project.jpg",
+   "author": "Hans Holbein the Younger",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Hanseatic merchant in London. Hans Holbein, 1532",
+    "es": "Un mercader de la Hansa en Londres. Hans Holbein, 1532"
+   }
+  },
+  "ami": {
+   "file": "Amiens cathedral nave-west.jpg",
+   "author": "http://en.wikipedia.org/wiki/User:Anoneditor",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Amiens cathedral, France",
+    "es": "La catedral de Amiens, Francia"
+   }
+  },
+  "salz": {
+   "file": "Lübeck Sleeswijk-Holstein Salzspeicher Duitsland.jpg",
+   "author": "Roger Veringmeier",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The salt warehouses of Lübeck",
+    "es": "Los almacenes de sal de Lübeck"
+   }
+  },
+  "buon": {
+   "file": "Universität Bologna Deutsche Nation.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "German students in Bologna, 1497",
+    "es": "Estudiantes alemanes en Bolonia, 1497"
+   }
+  },
+  "gart": {
+   "file": "Die Gartenlaube (1880) b 636.jpg",
+   "author": "Die Gartenlaube",
+   "license": "Dominio público",
+   "caption": {
+    "en": "A magazine of 1880 celebrates the last stone",
+    "es": "Una revista de 1880 celebra la última piedra"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Look at the top of this tower. That thing isn't a roof. It's a crane.",
+     "es": "Mira lo alto de esta torre. Eso no es un tejado. Es una grúa."
+    }
+   ],
+   "image": "heyd",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.71,
+    0.26,
+    0.42
+   ],
+   "after": 0.8,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It was put there to build a cathedral. Then one day the men went home, and nobody took it down. When this was painted, it had been up there for three hundred years.",
+     "es": "La pusieron para construir una catedral. Un día, los hombres se fueron a casa, y nadie la bajó. Cuando pintaron este cuadro llevaba allí trescientos años."
+    }
+   ],
+   "image": "doom",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.25,
+    0.6
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Cathedrals, universities and trade leagues",
+    "es": "Catedrales, universidades y ligas comerciales"
+   },
+   "subtitle": {
+    "en": "The crane",
+    "es": "La grúa"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It all begins with a robbery. In 1164, the emperor has just crushed Milan. And the archbishop of Cologne takes home the best thing in the city. Some old bones.",
+     "es": "Todo empieza con un botín. En 1164, el emperador acaba de aplastar Milán. Y el arzobispo de Colonia se lleva a casa lo mejor de la ciudad. Unos huesos viejos."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     9.19,
+     45.46,
+     5
+    ],
+    "to": [
+     8,
+     48.5,
+     4.6
+    ],
+    "date": {
+     "en": "1164",
+     "es": "1164"
+    },
+    "route": [
+     [
+      9.19,
+      45.46
+     ],
+     [
+      6.96,
+      50.94
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       9.19,
+       45.46
+      ],
+      "label": {
+       "en": "Milan",
+       "es": "Milán"
+      }
+     },
+     {
+      "at": [
+       6.96,
+       50.94
+      ],
+      "label": {
+       "en": "Cologne",
+       "es": "Colonia"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The bones",
+    "es": "Los huesos"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They say they belong to the Three Kings. The ones who followed the star. And kings, dukes, and peasants from half of Europe come to kneel in front of them.",
+     "es": "Dicen que son de los Reyes Magos. Los que siguieron la estrella. Y reyes, duques y campesinos de media Europa vienen a arrodillarse delante."
+    }
+   ],
+   "image": "shr",
+   "from": [
+    0.5,
+    0.65,
+    0.8
+   ],
+   "to": [
+    0.57,
+    0.3,
+    0.4
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Pilgrims need beds, bread, wine, and candles. A good relic could make a city rich.",
+     "es": "Los peregrinos necesitan camas, pan, vino, y velas. Una buena reliquia podía hacer rica a una ciudad."
+    }
+   ],
+   "image": "k1490",
+   "from": [
+    0.2,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But the church is old, and dark. And in France they're building something never seen before. Walls that are almost all glass.",
+     "es": "Pero la iglesia es vieja, y oscura. Y en Francia están construyendo algo nunca visto. Paredes que son casi todo cristal."
+    }
+   ],
+   "image": "ami",
+   "from": [
+    0.5,
+    0.75,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.25,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "So Cologne decides to have one too. And bigger. The first stone is laid on the fifteenth of August, 1248.",
+     "es": "Así que Colonia decide tener una también. Y más grande. La primera piedra se pone el 15 de agosto de 1248."
+    }
+   ],
+   "image": "idea",
+   "from": [
+    0.5,
+    0.8,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The master builder is called Gerhard. He knows perfectly well he'll never see it finished. Nobody who starts a cathedral does. He works for people who haven't been born.",
+     "es": "El maestro de obras se llama Gerhard. Sabe muy bien que no la va a ver acabada. Nadie que empieza una catedral la ve. Trabaja para gente que no ha nacido."
+    }
+   ],
+   "image": "barb",
+   "from": [
+    0.5,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "The fall",
+    "es": "La caída"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "One day in April 1271, he falls from the scaffolding.",
+     "es": "Un día de abril de 1271, se cae del andamio."
+    }
+   ],
+   "image": "barb",
+   "from": [
+    0.52,
+    0.2,
+    0.3
+   ],
+   "to": [
+    0.52,
+    0.55,
+    0.4
+   ],
+   "after": 1.4,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "People said the devil had pushed him, out of envy. But the drawings stayed. The next master picks them up. And the next.",
+     "es": "La gente decía que lo había empujado el diablo, por envidia. Pero quedaban los dibujos. El siguiente maestro los coge. Y el siguiente."
+    }
+   ],
+   "image": "plan",
+   "from": [
+    0.3,
+    0.75,
+    0.4
+   ],
+   "to": [
+    0.32,
+    0.35,
+    0.4
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "After seventy-four years, there's a choir, with no church behind it. They close the hole with a wall, move the Three Kings in, and go on. Now, the tower. And for the tower, the crane.",
+     "es": "A los setenta y cuatro años hay un coro, sin iglesia detrás. Tapan el hueco con un muro, meten dentro a los Reyes Magos, y siguen. Ahora, la torre. Y para la torre, la grúa."
+    }
+   ],
+   "image": "meml",
+   "from": [
+    0.6,
+    0.3,
+    0.45
+   ],
+   "to": [
+    0.52,
+    0.27,
+    0.28
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "It's one of the biggest machines of the Middle Ages. Twenty-five metres of oak. It can turn right round, and lift a ton and a half. And every time the tower grows, the crane goes up with it.",
+     "es": "Es una de las mayores máquinas de la Edad Media. Veinticinco metros de roble. Gira entera, y levanta tonelada y media. Y cada vez que la torre crece, la grúa sube con ella."
+    }
+   ],
+   "image": "doom",
+   "from": [
+    0.68,
+    0.14,
+    0.32
+   ],
+   "to": [
+    0.69,
+    0.3,
+    0.6
+   ],
+   "after": 1,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But who pays for all this? Look down at the river. Cologne belongs to a club.",
+     "es": "Pero ¿quién paga todo esto? Mira abajo, al río. Colonia es de un club."
+    }
+   ],
+   "image": "meml",
+   "from": [
+    0.4,
+    0.7,
+    0.5
+   ],
+   "to": [
+    0.3,
+    0.62,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The club",
+    "es": "El club"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It's called the Hansa. Nearly two hundred towns, from Holland to Estonia. It has no king, and no army of its own. It has warehouses.",
+     "es": "Se llama la Hansa. Casi doscientas ciudades, de Holanda a Estonia. No tiene rey, ni ejército propio. Tiene almacenes."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     10,
+     54,
+     4.2
+    ],
+    "to": [
+     14,
+     55.5,
+     3.5
+    ],
+    "date": {
+     "en": "1400",
+     "es": "1400"
+    },
+    "marks": [
+     {
+      "at": [
+       6.96,
+       50.94
+      ],
+      "label": {
+       "en": "Cologne",
+       "es": "Colonia"
+      }
+     },
+     {
+      "at": [
+       10.69,
+       53.87
+      ],
+      "label": {
+       "en": "Lübeck",
+       "es": "Lübeck"
+      }
+     },
+     {
+      "at": [
+       -0.09,
+       51.51
+      ],
+      "label": {
+       "en": "London",
+       "es": "Londres"
+      }
+     },
+     {
+      "at": [
+       5.32,
+       60.39
+      ],
+      "label": {
+       "en": "Bergen",
+       "es": "Bergen"
+      }
+     },
+     {
+      "at": [
+       3.22,
+       51.21
+      ],
+      "label": {
+       "en": "Bruges",
+       "es": "Brujas"
+      }
+     },
+     {
+      "at": [
+       31.28,
+       58.52
+      ],
+      "label": {
+       "en": "Novgorod",
+       "es": "Nóvgorod"
+      }
+     }
+    ]
+   },
+   "after": 0.5,
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Salt from here goes north, and comes back as salted herring. Grain goes to Norway, and comes back as dried cod. And when a king annoys them, they stop his trade.",
+     "es": "La sal de aquí va al norte, y vuelve en forma de arenque salado. El grano va a Noruega, y vuelve en forma de bacalao seco. Y cuando un rey los molesta, le cortan el comercio."
+    }
+   ],
+   "image": "salz",
+   "from": [
+    0.3,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.8
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "In 1367 they meet in Cologne, and declare war on the king of Denmark. A few merchants, against a king. They sack his capital, and he signs.",
+     "es": "En 1367 se reúnen en Colonia, y le declaran la guerra al rey de Dinamarca. Unos mercaderes, contra un rey. Le saquean la capital, y firma."
+    }
+   ],
+   "image": "gisz",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.57,
+    0.28,
+    0.45
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "People like these don't need knights. They need clerks, lawyers, people who can read a contract. And for that there's another invention, from Italy.",
+     "es": "A gente así no le hacen falta caballeros. Le hacen falta escribanos, abogados, gente que sepa leer un contrato. Y para eso hay otro invento, que viene de Italia."
+    }
+   ],
+   "image": "gisz",
+   "from": [
+    0.72,
+    0.8,
+    0.4
+   ],
+   "to": [
+    0.55,
+    0.78,
+    0.35
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Bologna. The students are foreigners, and they're tired of being cheated. So they form a union. In Latin, a universitas. And they're the ones who hire the professors.",
+     "es": "Bolonia. Los estudiantes son extranjeros, y están hartos de que los engañen. Así que forman un gremio. En latín, una universitas. Y son ellos los que contratan a los profesores."
+    }
+   ],
+   "image": "bolo",
+   "from": [
+    0.25,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.9
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The students",
+    "es": "Los estudiantes"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The bell stops ringing. You've paid for this lesson. And your professor isn't here.",
+     "es": "La campana deja de sonar. Has pagado esta clase. Y tu profesor no está."
+    }
+   ],
+   "image": "bolo",
+   "from": [
+    0.8,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.85,
+    0.6,
+    0.4
+   ],
+   "after": 0.3,
+   "ask": {
+    "q": {
+     "en": "What do you do?",
+     "es": "¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Wait quietly",
+       "es": "Esperar en silencio"
+      },
+      "echo": {
+       "en": "In Bologna, nobody waited quietly.",
+       "es": "En Bolonia nadie esperaba en silencio."
+      }
+     },
+     {
+      "text": {
+       "en": "Report him",
+       "es": "Denunciarlo"
+      },
+      "echo": {
+       "en": "He pays a fine. Every professor left a deposit, just in case.",
+       "es": "Paga una multa. Todos los profesores dejaban una fianza, por si acaso."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They could be fined for starting late, for running over, and for skipping the difficult part. And to leave the city, they had to ask the students for permission.",
+     "es": "Podían multarlos por empezar tarde, por pasarse de la hora, y por saltarse lo difícil. Y para salir de la ciudad tenían que pedir permiso a los estudiantes."
+    }
+   ],
+   "image": "buon",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The idea spreads. Paris, Oxford, Prague. Most of them have a king or a bishop behind them. In 1388, Cologne gets its own. And here, the ones who ask the pope for it are the citizens.",
+     "es": "La idea se extiende. París, Oxford, Praga. Casi todas tienen detrás a un rey o a un obispo. En 1388, Colonia tiene la suya. Y aquí, los que se la piden al papa son los ciudadanos."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     11,
+     45,
+     5
+    ],
+    "to": [
+     7,
+     50,
+     4.4
+    ],
+    "date": {
+     "en": "1388",
+     "es": "1388"
+    },
+    "marks": [
+     {
+      "at": [
+       11.34,
+       44.49
+      ],
+      "label": {
+       "en": "Bologna",
+       "es": "Bolonia"
+      }
+     },
+     {
+      "at": [
+       2.35,
+       48.85
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     },
+     {
+      "at": [
+       -1.26,
+       51.75
+      ],
+      "label": {
+       "en": "Oxford",
+       "es": "Oxford"
+      }
+     },
+     {
+      "at": [
+       14.42,
+       50.09
+      ],
+      "label": {
+       "en": "Prague",
+       "es": "Praga"
+      }
+     },
+     {
+      "at": [
+       6.96,
+       50.94
+      ],
+      "label": {
+       "en": "Cologne",
+       "es": "Colonia"
+      }
+     }
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And meanwhile, on the hill, less and less noise.",
+     "es": "Y mientras, en lo alto, cada vez menos ruido."
+    }
+   ],
+   "image": "k1490",
+   "from": [
+    0.55,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.52,
+    0.32,
+    0.4
+   ],
+   "after": 1,
+   "chapter": {
+    "en": "The silence",
+    "es": "El silencio"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The money goes elsewhere. Then Luther comes, and pilgrims begin to doubt the bones. In the sixteenth century, work stops completely. The crane is left on the tower, at fifty-six metres, waiting for the next stone.",
+     "es": "El dinero se va a otra parte. Luego llega Lutero, y los peregrinos empiezan a dudar de los huesos. En el siglo XVI, la obra se para del todo. La grúa se queda en la torre, a cincuenta y seis metros, esperando la siguiente piedra."
+    }
+   ],
+   "image": "heyd",
+   "from": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.72,
+    0.27,
+    0.3
+   ],
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "A hundred years. Two hundred. Children are born, grow old, and die, under the crane. On windy nights, the neighbours could hear it turning by itself.",
+     "es": "Cien años. Doscientos. Hay niños que nacen, envejecen y mueren debajo de la grúa. Las noches de viento, los vecinos la oían girar sola."
+    }
+   ],
+   "image": "doom",
+   "from": [
+    0.15,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.7,
+    0.2,
+    0.5
+   ],
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "In 1794 the soldiers of the French Revolution arrive, and use the cathedral as a warehouse.",
+     "es": "En 1794 llegan los soldados de la Revolución francesa, y usan la catedral de almacén."
+    }
+   ],
+   "image": "hasak",
+   "from": [
+    0.5,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.85,
+    0.3
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And in 1816, somebody goes up to look at the crane. The arm is rotten. It could fall on someone.",
+     "es": "Y en 1816, alguien sube a mirar la grúa. El brazo está podrido. Puede caerle a alguien encima."
+    }
+   ],
+   "image": "heyd",
+   "from": [
+    0.71,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.71,
+    0.24,
+    0.25
+   ],
+   "after": 0.4,
+   "music": "03_parejo",
+   "ask": {
+    "q": {
+     "en": "Nobody has used it for centuries. What do you do with it?",
+     "es": "Hace siglos que no se usa. ¿Qué haces con ella?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Take it down",
+       "es": "Quitarla"
+      },
+      "echo": {
+       "en": "They did. And the whole city protested.",
+       "es": "La quitaron. Y protestó la ciudad entera."
+      }
+     },
+     {
+      "text": {
+       "en": "Repair it",
+       "es": "Arreglarla"
+      },
+      "echo": {
+       "en": "A former mayor left money for that in his will.",
+       "es": "Un antiguo alcalde dejó dinero para eso en su testamento."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Three years later it had a new arm. To lift nothing. A cathedral with a crane isn't a ruin. It's a building site.",
+     "es": "Tres años después tenía un brazo nuevo. Para no levantar nada. Una catedral con grúa no es una ruina. Es una obra."
+    }
+   ],
+   "image": "webb",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.54,
+    0.42,
+    0.5
+   ],
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "And then, in the attic of an inn in Darmstadt, a parchment turns up. It's four metres long, and it's only half of something. The other half appears in Paris.",
+     "es": "Y entonces, en el desván de una posada de Darmstadt, aparece un pergamino. Mide cuatro metros, y es solo la mitad de algo. La otra mitad aparece en París."
+    }
+   ],
+   "image": "plan",
+   "from": [
+    0.27,
+    0.2,
+    0.3
+   ],
+   "to": [
+    0.27,
+    0.6,
+    0.4
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "The drawing",
+    "es": "El dibujo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It's the front of the cathedral. Every window, every spire. Five hundred years old. Somebody had left the instructions.",
+     "es": "Es la fachada de la catedral. Cada ventana, cada aguja. De hace quinientos años. Alguien había dejado las instrucciones."
+    }
+   ],
+   "image": "plan",
+   "from": [
+    0.5,
+    0.7,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A man called Boisserée spends half his life convincing princes and poets. This paper cut shows him like that, with a foot on each tower. In 1842 the king comes, and the work begins again. And who lifts the first stone? The old crane.",
+     "es": "Un hombre, Boisserée, se pasa media vida convenciendo a príncipes y a poetas. Este recorte de papel lo retrata así, con un pie en cada torre. En 1842 viene el rey, y vuelve a empezar la obra. ¿Y quién levanta la primera piedra? La grúa vieja."
+    }
+   ],
+   "image": "bois",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1868 they take it down, because now it's in the way. Twelve years later, the last stone is in place. A hundred and fifty-seven metres. The tallest building in the world, from a medieval drawing.",
+     "es": "En 1868 la desmontan, porque ahora estorba. Doce años después está puesta la última piedra. Ciento cincuenta y siete metros. El edificio más alto del mundo, sacado de un dibujo medieval."
+    }
+   ],
+   "image": "lang",
+   "from": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.3,
+    0.35,
+    0.7
+   ],
+   "after": 1.2,
+   "chapter": {
+    "en": "The last stone",
+    "es": "La última piedra"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It had taken six hundred and thirty-two years.",
+     "es": "Habían tardado seiscientos treinta y dos años."
+    }
+   ],
+   "image": "gart",
+   "from": [
+    0.45,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "In the Second World War the city around it disappears. Fourteen bombs hit the cathedral. It stays standing.",
+     "es": "En la Segunda Guerra Mundial, la ciudad de alrededor desaparece. Catorce bombas dan en la catedral. Sigue en pie."
+    }
+   ],
+   "image": "k1945",
+   "from": [
+    0.35,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.63,
+    0.45,
+    0.9
+   ],
+   "after": 1.6,
+   "cut": "hit",
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In Cologne they say that the day the cathedral is finished, the world will end. So there is always some scaffolding on it. Just in case.",
+     "es": "En Colonia dicen que el día que la catedral esté terminada se acabará el mundo. Así que siempre tiene algún andamio. Por si acaso."
+    }
+   ],
+   "image": "heyd",
+   "from": [
+    0.72,
+    0.27,
+    0.35
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

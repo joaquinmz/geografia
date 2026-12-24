@@ -1,0 +1,1263 @@
+{
+ "id": "g05-armada",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of England": "#b5443c",
+  "Kingdom of Spain": "#c79a2e",
+  "Kingdom of Portugal": "#c79a2e",
+  "Portuguese Empire": "#c79a2e"
+ },
+ "images": {
+  "portrait": {
+   "file": "Elizabeth I (Armada Portrait).jpg",
+   "author": "Formerly attributed to George Gower",
+   "license": "Public domain",
+   "caption": {
+    "en": "Elizabeth I, the Armada Portrait",
+    "es": "Isabel I, el retrato de la Armada"
+   }
+  },
+  "medal": {
+   "file": "Armada Medal.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A medal made to celebrate the defeat of the Armada",
+    "es": "Medalla acuñada para celebrar la derrota de la Armada"
+   }
+  },
+  "philip": {
+   "file": "Portrait of Philip II of Spain by Sofonisba Anguissola - 002b.jpg",
+   "author": "Sofonisba Anguissola",
+   "license": "Public domain",
+   "caption": {
+    "en": "Philip II of Spain, by Sofonisba Anguissola",
+    "es": "Felipe II de España, de Sofonisba Anguissola"
+   }
+  },
+  "marymarried": {
+   "file": "Philip II of Spain and Mary I of England.jpg",
+   "author": "Hans Eworth",
+   "license": "Public domain",
+   "caption": {
+    "en": "Philip and Mary, king and queen of England",
+    "es": "Felipe y María, reyes de Inglaterra"
+   }
+  },
+  "scots": {
+   "file": "Mary Queen of Scots portrait.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mary, Queen of Scots",
+    "es": "María Estuardo, reina de Escocia"
+   }
+  },
+  "drake": {
+   "file": "Gheeraerts Francis Drake 1591.jpg",
+   "author": "Marcus Gheeraerts the Younger",
+   "license": "Public domain",
+   "caption": {
+    "en": "Sir Francis Drake, by Marcus Gheeraerts (1591)",
+    "es": "Sir Francis Drake, de Marcus Gheeraerts (1591)"
+   }
+  },
+  "fleet": {
+   "file": "Invincible Armada.jpg",
+   "author": "anonymous",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Spanish Armada",
+    "es": "La Armada española"
+   }
+  },
+  "crescent": {
+   "file": "The Spanish fleet off the coast of Cornwall on 29 July 1588 RMG D3291.tiff",
+   "author": "Augustine Ryther; Robert Adams",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Armada off Cornwall, chart by Robert Adams",
+    "es": "La Armada ante Cornualles, carta de Robert Adams"
+   }
+  },
+  "pursuit": {
+   "file": "The English pursue the Spanish fleet east of Plymouth on 31 July - 1 August 1588 RMG D3294.tiff",
+   "author": "Augustine Ryther; Robert Adams",
+   "license": "Public domain",
+   "caption": {
+    "en": "The chase up the Channel, chart by Robert Adams",
+    "es": "La persecución por el canal, carta de Robert Adams"
+   }
+  },
+  "fire": {
+   "file": "Spanish Armada fireships.jpg",
+   "author": "anonymous",
+   "license": "Public domain",
+   "caption": {
+    "en": "The fireships at Calais",
+    "es": "Los brulotes en Calais"
+   }
+  },
+  "louth": {
+   "file": "Loutherbourg-Spanish Armada.jpg",
+   "author": "Philip James de Loutherbourg",
+   "license": "Public domain",
+   "caption": {
+    "en": "Defeat of the Spanish Armada, by Philip James de Loutherbourg",
+    "es": "La derrota de la Armada, de Philip James de Loutherbourg"
+   }
+  },
+  "grav": {
+   "file": "Vroom Hendrick Cornelisz Battle between England and Spain 1601.jpg",
+   "author": "Hendrick Cornelisz Vroom",
+   "license": "Public domain",
+   "caption": {
+    "en": "English and Spanish ships in battle, by Hendrick Vroom (1601)",
+    "es": "Barcos ingleses y españoles en combate, de Hendrick Vroom (1601)"
+   }
+  },
+  "gartner": {
+   "file": "Destrucción de la Armada Invencible, de José Gartner de la Peña (1892).jpg",
+   "author": "José Gartner",
+   "license": "Public domain",
+   "caption": {
+    "en": "The destruction of the Armada, by José Gartner (1892)",
+    "es": "La destrucción de la Armada, de José Gartner (1892)"
+   }
+  },
+  "girona": {
+   "file": "GironaCannon.JPG",
+   "author": "Notafly",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A cannon from the wreck of the Girona",
+    "es": "Un cañón del naufragio de la Girona"
+   }
+  },
+  "pita": {
+   "file": "Maria Pita, A Coruña 2.jpg",
+   "author": "Jose Luis Cernadas Iglesias",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Statue of María Pita in A Coruña",
+    "es": "Estatua de María Pita en A Coruña"
+   }
+  },
+  "lisbon": {
+   "file": "Lisbona. Olisipo ... vulgo Lisbona Florentissimum Portugalliae Emporiu.jpg",
+   "author": "Georg Braun / Frans Hogenberg",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lisbon, old engraving",
+    "es": "Lisboa, grabado antiguo"
+   }
+  },
+  "essex": {
+   "file": "Devereaux essex4.jpg",
+   "author": "William Segar",
+   "license": "Public domain",
+   "caption": {
+    "en": "Robert Devereux, Earl of Essex",
+    "es": "Robert Devereux, conde de Essex"
+   }
+  },
+  "peace": {
+   "file": "The Somerset House Conference, 1604 from NPG.jpg",
+   "author": "anonymous",
+   "license": "Public domain",
+   "caption": {
+    "en": "The peace talks in London, 1604",
+    "es": "Las negociaciones de paz en Londres, 1604"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Everyone knows this picture. The queen of England, calm, with her hand on the world. Behind her, a Spanish fleet is being destroyed.",
+     "es": "Este cuadro es famosísimo. La reina de Inglaterra, tranquila, con la mano sobre el mundo. Detrás de ella, una flota española acaba destruida."
+    }
+   ],
+   "image": "portrait",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.32,
+    0.55,
+    0.85
+   ],
+   "after": 0.8,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "What the picture doesn't tell you is that a year later she sent a fleet of her own. And that one was a disaster too.",
+     "es": "Lo que el cuadro no cuenta es que un año después ella mandó su propia flota. Y también fue un desastre."
+    }
+   ],
+   "image": "portrait",
+   "from": [
+    0.78,
+    0.28,
+    0.5
+   ],
+   "to": [
+    0.86,
+    0.2,
+    0.36
+   ],
+   "after": 1.2,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Armada",
+    "es": "La Armada"
+   },
+   "subtitle": {
+    "en": "The fleet nobody talks about",
+    "es": "La flota de la que nadie habla"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Philip the Second of Spain had once been king of England. He was married to Queen Mary.",
+     "es": "Felipe II de España había sido rey de Inglaterra. Estaba casado con la reina María."
+    },
+    {
+     "en": "When she died, he asked her sister Elizabeth to marry him. She never said yes.",
+     "es": "Cuando ella murió, le pidió matrimonio a su hermana Isabel. Ella nunca le dijo que sí."
+    }
+   ],
+   "image": "marymarried",
+   "from": [
+    0.32,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.27,
+    0.3,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The letter",
+    "es": "La carta"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Thirty years later they are enemies. He is Catholic, and she is Protestant. She is helping his rebels in the Netherlands.",
+     "es": "Treinta años después son enemigos. Él es católico y ella, protestante. Ella ayuda a los rebeldes de él en los Países Bajos."
+    }
+   ],
+   "image": "philip",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.43,
+    0.3,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Her captains rob his treasure ships. And in 1587, she has a Catholic queen beheaded, Mary of Scotland.",
+     "es": "Los capitanes de ella asaltan los barcos del tesoro de él. Y en 1587 ella hace decapitar a una reina católica, María de Escocia."
+    }
+   ],
+   "image": "scots",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So Philip builds a fleet. It will sail to Flanders, collect an army there, and carry it across to England.",
+     "es": "Así que Felipe prepara una flota. Irá hasta Flandes, recogerá allí un ejército y lo pasará a Inglaterra."
+    }
+   ],
+   "map": {
+    "year": 1580,
+    "from": [
+     -4,
+     44.5,
+     3.6
+    ],
+    "to": [
+     -2,
+     47,
+     4
+    ],
+    "date": {
+     "en": "1588",
+     "es": "1588"
+    },
+    "route": [
+     [
+      -9.15,
+      38.7253
+     ],
+     [
+      -10,
+      40
+     ],
+     [
+      -9.9,
+      43.5
+     ],
+     [
+      -6.5,
+      48.2
+     ],
+     [
+      -3,
+      49.7
+     ],
+     [
+      0,
+      50.3
+     ],
+     [
+      1.8564,
+      50.9481
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -9.15,
+       38.7253
+      ],
+      "label": {
+       "en": "Lisbon",
+       "es": "Lisboa"
+      }
+     },
+     {
+      "at": [
+       1.8564,
+       50.9481
+      ],
+      "label": {
+       "en": "Calais",
+       "es": "Calais"
+      }
+     },
+     {
+      "at": [
+       -4.1422,
+       50.3714
+      ],
+      "label": {
+       "en": "Plymouth",
+       "es": "Plymouth"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then the admiral dies. The king gives the job to a duke, Medina Sidonia, who has never fought at sea.",
+     "es": "Entonces muere el almirante. El rey le da el puesto a un duque, Medina Sidonia, que nunca ha combatido en el mar."
+    },
+    {
+     "en": "And the duke writes back, begging to be let off.",
+     "es": "Y el duque le contesta rogándole que lo libre del encargo."
+    }
+   ],
+   "image": "fleet",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The king never reads that letter. His own advisers have hidden it from him.",
+     "es": "El rey nunca lee esa carta. Se la han escondido sus propios consejeros."
+    }
+   ],
+   "image": "philip",
+   "from": [
+    0.45,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.43,
+    0.28,
+    0.42
+   ],
+   "after": 1.5,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Late July, 1588. More than a hundred and twenty ships enter the Channel, in the shape of a half moon.",
+     "es": "Finales de julio de 1588. Más de ciento veinte barcos entran en el canal en forma de media luna."
+    }
+   ],
+   "image": "pursuit",
+   "from": [
+    0.82,
+    0.74,
+    0.55
+   ],
+   "to": [
+    0.9,
+    0.76,
+    0.4
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The Channel",
+    "es": "El canal"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And luck is on their side. The English fleet is in Plymouth harbour, and the tide is holding it there.",
+     "es": "Y tienen la suerte de cara. La flota inglesa está en el puerto de Plymouth, y la marea no la deja salir."
+    }
+   ],
+   "map": {
+    "year": 1580,
+    "from": [
+     -5,
+     49.6,
+     5.6
+    ],
+    "to": [
+     -4.3,
+     50.2,
+     7.2
+    ],
+    "date": {
+     "en": "29 July 1588",
+     "es": "29 de julio de 1588"
+    },
+    "marks": [
+     {
+      "at": [
+       -4.1422,
+       50.3714
+      ],
+      "label": {
+       "en": "Plymouth",
+       "es": "Plymouth"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Your captains want to attack them in the harbour. The king's orders say: don't stop. What do you do?",
+     "es": "Tus capitanes quieren atacarlos en el puerto. Las órdenes del rey dicen que no te detengas. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Attack now",
+       "es": "Atacar ya"
+      },
+      "echo": {
+       "en": "The duke said no.",
+       "es": "El duque dijo que no."
+      }
+     },
+     {
+      "text": {
+       "en": "Obey the king",
+       "es": "Obedecer al rey"
+      },
+      "echo": {
+       "en": "That is what the duke did.",
+       "es": "Eso hizo el duque."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He follows his orders. The tide turns, and the English come out behind him.",
+     "es": "Cumple sus órdenes. La marea cambia, y los ingleses salen detrás de él."
+    }
+   ],
+   "image": "crescent",
+   "from": [
+    0.6,
+    0.4,
+    0.75
+   ],
+   "to": [
+    0.38,
+    0.62,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "For a week they chase him along the coast. They hardly sink a thing.",
+     "es": "Durante una semana lo persiguen a lo largo de la costa. No hunden casi nada."
+    },
+    {
+     "en": "One night Francis Drake is leading the fleet with a lantern. He puts it out, and slips away to capture a ship full of gold.",
+     "es": "Una noche, Francis Drake guía a la flota con un farol. Lo apaga y se escabulle para capturar un barco lleno de oro."
+    }
+   ],
+   "image": "drake",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.27,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Armada reaches Calais nearly whole. The army is only a few miles away. And it can't come.",
+     "es": "La Armada llega a Calais casi entera. El ejército está a unas pocas millas. Y no puede venir."
+    },
+    {
+     "en": "Its barges have no guns, and Dutch rebels control the shallow water in between.",
+     "es": "Sus barcazas no llevan cañones, y los rebeldes holandeses controlan las aguas poco profundas que hay en medio."
+    }
+   ],
+   "map": {
+    "year": 1580,
+    "from": [
+     1,
+     50.8,
+     6.4
+    ],
+    "to": [
+     2.1,
+     51,
+     7.6
+    ],
+    "date": {
+     "en": "6 August 1588",
+     "es": "6 de agosto de 1588"
+    },
+    "marks": [
+     {
+      "at": [
+       1.8564,
+       50.9481
+      ],
+      "label": {
+       "en": "Calais",
+       "es": "Calais"
+      }
+     },
+     {
+      "at": [
+       2.1283,
+       50.9858
+      ],
+      "label": {
+       "en": "Gravelines",
+       "es": "Gravelinas"
+      }
+     }
+    ]
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Midnight. The English fill eight of their own ships with pitch and tar, set them on fire, and let the wind take them.",
+     "es": "Medianoche. Los ingleses llenan ocho de sus propios barcos de brea y alquitrán, les prenden fuego y dejan que se los lleve el viento."
+    }
+   ],
+   "image": "fire",
+   "from": [
+    0.18,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.55,
+    0.95
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Fire",
+    "es": "Fuego"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "They don't burn a single Spanish ship. They don't have to.",
+     "es": "No queman ni un solo barco español. No hace falta."
+    },
+    {
+     "en": "To get away, the captains cut their cables. Nearly every ship leaves its anchors on the bottom of the sea.",
+     "es": "Para escapar, los capitanes cortan los cables. Casi todos los barcos dejan las anclas en el fondo del mar."
+    }
+   ],
+   "image": "louth",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.8
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In the morning, off Gravelines, the English come closer than ever before. A hundred yards. At last their guns go through the oak.",
+     "es": "Por la mañana, ante Gravelinas, los ingleses se acercan más que nunca. Noventa metros. Por fin sus cañones atraviesan el roble."
+    }
+   ],
+   "image": "grav",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.58,
+    0.8
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Then the wind changes, and saves the Spanish from the sandbanks. It also pushes them north. There is only one way home now.",
+     "es": "Entonces cambia el viento y salva a los españoles de los bancos de arena. También los empuja al norte. Ya solo queda un camino a casa."
+    }
+   ],
+   "image": "gartner",
+   "from": [
+    0.12,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "All the way around Scotland and Ireland. In autumn storms, without anchors.",
+     "es": "Rodeando Escocia e Irlanda enteras. Entre temporales de otoño y sin anclas."
+    }
+   ],
+   "map": {
+    "year": 1580,
+    "from": [
+     0,
+     54,
+     4
+    ],
+    "to": [
+     -6,
+     54,
+     4.2
+    ],
+    "date": {
+     "en": "Autumn 1588",
+     "es": "Otoño de 1588"
+    },
+    "route": [
+     [
+      2.1283,
+      50.9858
+     ],
+     [
+      3,
+      53
+     ],
+     [
+      1.5,
+      56.5
+     ],
+     [
+      -0.8,
+      60.9
+     ],
+     [
+      -6,
+      60.8
+     ],
+     [
+      -11.5,
+      56
+     ],
+     [
+      -12,
+      52
+     ],
+     [
+      -10.5,
+      47
+     ],
+     [
+      -9.2,
+      44.2
+     ],
+     [
+      -8.4064,
+      43.3858
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       2.1283,
+       50.9858
+      ],
+      "label": {
+       "en": "Gravelines",
+       "es": "Gravelinas"
+      }
+     }
+    ]
+   },
+   "after": 1,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The rocks of western Ireland do what the English guns could not. More ships are lost to the weather than to the enemy.",
+     "es": "Las rocas del oeste de Irlanda hacen lo que no pudieron los cañones ingleses. El temporal hunde más barcos que el enemigo."
+    }
+   ],
+   "image": "gartner",
+   "from": [
+    0.48,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.48,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "About five thousand men die on those coasts. They drown, or starve, or are killed on the beach.",
+     "es": "Unos cinco mil hombres mueren en esas costas. Se ahogan, pasan hambre o los matan en la playa."
+    }
+   ],
+   "image": "girona",
+   "from": [
+    0.6,
+    0.55,
+    0.95
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.75
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "They say that Philip answered: “I sent my ships to fight against men, not against the elements.”",
+     "es": "Cuentan que Felipe respondió: «Yo envié a mis naves a pelear contra los hombres, no contra los elementos»."
+    },
+    {
+     "en": "He may never have said it. Still, about two thirds of his fleet came home.",
+     "es": "Puede que nunca lo dijera. Aun así, unos dos tercios de su flota volvieron a casa."
+    }
+   ],
+   "image": "philip",
+   "from": [
+    0.45,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.43,
+    0.27,
+    0.38
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In England they strike medals. “God blew, and they are scattered.”",
+     "es": "En Inglaterra acuñan medallas. «Dios sopló, y se dispersaron»."
+    }
+   ],
+   "image": "medal",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The other Armada",
+    "es": "La otra Armada"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And Elizabeth has already given her great speech to the troops.",
+     "es": "E Isabel ya ha dado su gran discurso ante las tropas."
+    },
+    {
+     "en": "“I have the body of a weak and feeble woman. But I have the heart and stomach of a king.”",
+     "es": "«Tengo el cuerpo de una mujer débil y frágil. Pero tengo el corazón y el estómago de un rey»."
+    }
+   ],
+   "image": "portrait",
+   "from": [
+    0.55,
+    0.4,
+    0.75
+   ],
+   "to": [
+    0.55,
+    0.28,
+    0.42
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "This is where most people stop the story. But the Spanish ships that came home are in port, broken, waiting for repairs.",
+     "es": "Aquí es donde casi todo el mundo deja la historia. Pero los barcos españoles que volvieron están en puerto, rotos, esperando reparación."
+    }
+   ],
+   "image": "fleet",
+   "from": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1589 she sends Drake to burn them. She has more ships than the Spanish had sent, and more than twenty thousand men.",
+     "es": "En 1589 ella manda a Drake a quemarlos. Tiene más barcos que los que mandaron los españoles, y más de veinte mil hombres."
+    },
+    {
+     "en": "She can't afford it. So it is a company, with shares, and the investors want their money back.",
+     "es": "No puede pagarla. Así que es una sociedad por acciones, y los inversores quieren recuperar su dinero."
+    }
+   ],
+   "map": {
+    "year": 1580,
+    "from": [
+     -5,
+     48,
+     4
+    ],
+    "to": [
+     -7.5,
+     44.5,
+     5.2
+    ],
+    "date": {
+     "en": "1589",
+     "es": "1589"
+    },
+    "route": [
+     [
+      -4.1422,
+      50.3714
+     ],
+     [
+      -5.5,
+      48.6
+     ],
+     [
+      -7.5,
+      45
+     ],
+     [
+      -8.4064,
+      43.3858
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -4.1422,
+       50.3714
+      ],
+      "label": {
+       "en": "Plymouth",
+       "es": "Plymouth"
+      }
+     },
+     {
+      "at": [
+       -8.4064,
+       43.3858
+      ],
+      "label": {
+       "en": "A Coruña",
+       "es": "A Coruña"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They attack A Coruña, and find the wine cellars. Then they try the walls of the upper town.",
+     "es": "Atacan A Coruña y encuentran las bodegas. Luego lo intentan con la muralla de la ciudad alta."
+    },
+    {
+     "en": "Soldiers hold them back, and so do the women of the city. One of them is María Pita.",
+     "es": "Los soldados los frenan, y las mujeres de la ciudad también. Una de ellas es María Pita."
+    }
+   ],
+   "image": "pita",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.3,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Two weeks later they give up, and sail for Lisbon. The army lands here, and walks the last seventy kilometres.",
+     "es": "Dos semanas después se rinden y zarpan hacia Lisboa. El ejército desembarca aquí y hace a pie los últimos setenta kilómetros."
+    }
+   ],
+   "map": {
+    "year": 1580,
+    "from": [
+     -9,
+     41,
+     5.2
+    ],
+    "to": [
+     -9.2,
+     39,
+     8
+    ],
+    "date": {
+     "en": "May 1589",
+     "es": "Mayo de 1589"
+    },
+    "route": [
+     [
+      -8.4064,
+      43.3858
+     ],
+     [
+      -9.8,
+      43.2
+     ],
+     [
+      -9.9,
+      40.5
+     ],
+     [
+      -9.367,
+      39.35
+     ],
+     [
+      -9.15,
+      38.7253
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -9.367,
+       39.35
+      ],
+      "label": {
+       "en": "Peniche",
+       "es": "Peniche"
+      }
+     },
+     {
+      "at": [
+       -9.15,
+       38.7253
+      ],
+      "label": {
+       "en": "Lisbon",
+       "es": "Lisboa"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They have brought no siege guns. The Portuguese don't rise up to join them. And the city keeps its gates shut.",
+     "es": "No han traído artillería de asedio. Los portugueses no se levantan para unirse a ellos. Y la ciudad no abre sus puertas."
+    }
+   ],
+   "image": "lisbon",
+   "from": [
+    0.3,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.62,
+    0.3,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So they go home too, hungry and sick. Between eleven thousand and eighteen thousand men are dead, by the accounts of the time.",
+     "es": "Así que ellos también vuelven a casa, hambrientos y enfermos. Según las crónicas de la época, han muerto entre once mil y dieciocho mil hombres."
+    }
+   ],
+   "image": "essex",
+   "from": [
+    0.52,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.25,
+    0.55
+   ],
+   "after": 1.5,
+   "cut": "hit",
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And now there is a second letter.",
+     "es": "Y ahora hay una segunda carta."
+    }
+   ],
+   "image": "drake",
+   "from": [
+    0.6,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.25,
+    0.4
+   ],
+   "after": 1,
+   "chapter": {
+    "en": "Two letters",
+    "es": "Dos cartas"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Her commanders write to the queen. They leave out the truth. She replies that she is delighted with their “happy success”.",
+     "es": "Sus comandantes escriben a la reina. Se callan la verdad. Ella responde que está encantada con su «feliz éxito»."
+    }
+   ],
+   "image": "portrait",
+   "from": [
+    0.55,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.26,
+    0.3
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Then come the pamphlets, telling the country how well it had gone. Of the men who came back and asked for their wages, fewer than a third were paid.",
+     "es": "Luego llegan los panfletos, que cuentan al país lo bien que había salido. De los hombres que volvieron y reclamaron su paga, cobró menos de un tercio."
+    }
+   ],
+   "image": "medal",
+   "from": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "The war goes on for another fifteen years. Neither side can win it.",
+     "es": "La guerra sigue quince años más. Ninguno de los dos bandos puede ganarla."
+    },
+    {
+     "en": "By the time they sign the peace, in 1604, Philip and Elizabeth are both dead.",
+     "es": "Cuando se firma la paz, en 1604, Felipe e Isabel ya han muerto."
+    }
+   ],
+   "image": "peace",
+   "from": [
+    0.22,
+    0.5,
+    1
+   ],
+   "to": [
+    0.78,
+    0.52,
+    0.95
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Two fleets, and two letters. In Spain, the king was never told what his admiral feared. In England, the queen was told that her own disaster was a success.",
+     "es": "Dos flotas y dos cartas. En España, nadie le dijo al rey lo que temía su almirante. En Inglaterra, a la reina le dijeron que su propio desastre era un éxito."
+    }
+   ],
+   "image": "louth",
+   "from": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 1.2,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "One of those disasters became a legend. The other one became a secret.",
+     "es": "Uno de aquellos desastres se convirtió en leyenda. El otro, en secreto."
+    },
+    {
+     "en": "Look at the picture again. Now you know what is missing.",
+     "es": "Mira otra vez el cuadro. Ahora ya sabes lo que falta."
+    }
+   ],
+   "image": "portrait",
+   "from": [
+    0.55,
+    0.3,
+    0.45
+   ],
+   "to": [
+    0.52,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

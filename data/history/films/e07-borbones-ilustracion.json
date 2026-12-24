@@ -1,0 +1,882 @@
+{
+ "id": "e07-borbones-ilustracion",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "riot": {
+   "file": "Esquilache riots.jpg",
+   "author": "Francisco de Goya (?)",
+   "license": "Public domain",
+   "caption": {
+    "en": "The riot of 1766, a painting attributed to Goya",
+    "es": "El motín de 1766, pintura atribuida a Goya"
+   }
+  },
+  "capes": {
+   "file": "El motín de Esquilache.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Men in capes and wide hats, Madrid, 1766",
+    "es": "Hombres con capa y sombrero ancho, Madrid, 1766"
+   }
+  },
+  "mutiny": {
+   "file": "Mutiny of Esquilaches in Madrid, March 1766.png",
+   "author": "José Serra y Porson",
+   "license": "Public domain",
+   "caption": {
+    "en": "The riot, Madrid, March 1766",
+    "es": "El motín, Madrid, marzo de 1766"
+   }
+  },
+  "leaves": {
+   "file": "The Monarch leaves Madrid on the night of March 24, 1766.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The king leaves Madrid by night",
+    "es": "El rey sale de Madrid de noche"
+   }
+  },
+  "back": {
+   "file": "Comeback of Charles III to Madrid, 1766.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The king comes back to Madrid",
+    "es": "El rey vuelve a Madrid"
+   }
+  },
+  "philip": {
+   "file": "Philip V of Spain.jpg",
+   "author": "Jean Ranc",
+   "license": "Public domain",
+   "caption": {
+    "en": "Philip V",
+    "es": "Felipe V"
+   }
+  },
+  "proclaim": {
+   "file": "Philippe de France proclamé roi d'Espagne.jpg",
+   "author": "François Gérard",
+   "license": "Public domain",
+   "caption": {
+    "en": "Versailles, 1700. Philip is presented as king of Spain",
+    "es": "Versalles, 1700. Felipe es presentado como rey de España"
+   }
+  },
+  "xativa": {
+   "file": "Xàtiva. Almodí. Felip V i cadira-2.jpg",
+   "author": "Enrique Íñiguez Rodríguez (Qoan)",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Philip V, upside down, in the museum of Xàtiva",
+    "es": "Felipe V, cabeza abajo, en el museo de Xàtiva"
+   }
+  },
+  "family": {
+   "file": "La familia de Felipe V (Van Loo).jpg",
+   "author": "Louis-Michel van Loo",
+   "license": "Public domain",
+   "caption": {
+    "en": "Philip V and his family, by Van Loo, 1743",
+    "es": "Felipe V y su familia, por Van Loo, 1743"
+   }
+  },
+  "charles": {
+   "file": "Portrait of King Charles III of Spain (by Anton Raphael Mengs).jpg",
+   "author": "Anton Raphael Mengs",
+   "license": "Public domain",
+   "caption": {
+    "en": "Charles III, by Mengs",
+    "es": "Carlos III, por Mengs"
+   }
+  },
+  "goya": {
+   "file": "Carlos III cazador.jpg",
+   "author": "Francisco Goya",
+   "license": "Public domain",
+   "caption": {
+    "en": "Charles III dressed for hunting, by Goya",
+    "es": "Carlos III, cazador, por Goya"
+   }
+  },
+  "alcala": {
+   "file": "Madrid - Calle de Alcalá in 18th-century by Antonio Joli.jpg",
+   "author": "Antonio Joli",
+   "license": "Public domain",
+   "caption": {
+    "en": "Madrid, Calle de Alcalá, by Antonio Joli",
+    "es": "Madrid, la calle de Alcalá, por Antonio Joli"
+   }
+  },
+  "gate": {
+   "file": "Puerta de Alcalá, Madrid, España, 2017-05-18, DD 14.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Puerta de Alcalá, Madrid, built for Charles III",
+    "es": "La Puerta de Alcalá, Madrid, construida para Carlos III"
+   }
+  },
+  "cibeles": {
+   "file": "Fountain of Cybele at Plaza de Cibeles, Madrid, Spain (Ank Kumar, Infosys Limited ) 04.jpg",
+   "author": "Ank Kumar",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Cibeles fountain, Madrid",
+    "es": "La fuente de Cibeles, Madrid"
+   }
+  },
+  "gib": {
+   "file": "RockofGibraltar.jpg",
+   "author": "Viridianwindow",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Gibraltar",
+    "es": "Gibraltar"
+   }
+  },
+  "may": {
+   "file": "El dos de mayo de 1808 en Madrid.jpg",
+   "author": "Francisco Goya",
+   "license": "Public domain",
+   "caption": {
+    "en": "The second of May 1808, by Goya",
+    "es": "El dos de mayo de 1808, por Goya"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Madrid, Palm Sunday, 1766. Thousands of people are marching on the royal palace. They have broken the street lights. There are dead men in the squares.",
+     "es": "Madrid, Domingo de Ramos de 1766. Miles de personas marchan hacia el Palacio Real. Han roto las farolas. Hay muertos en las plazas."
+    }
+   ],
+   "image": "mutiny",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.65
+   ],
+   "after": 0.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "And what they are shouting about is a hat.",
+     "es": "Y lo que los ha sacado a la calle es un sombrero."
+    }
+   ],
+   "image": "capes",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.61,
+    0.45,
+    0.75
+   ],
+   "after": 1.8,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Bourbons",
+    "es": "Los Borbones"
+   },
+   "subtitle": {
+    "en": "The hangman’s hat",
+    "es": "El sombrero del verdugo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It begins sixty-six years before. The king of Spain dies without children, and leaves his empire to a French boy of sixteen. His grandfather is Louis the Fourteenth, the most powerful man in Europe.",
+     "es": "Todo empieza sesenta y seis años antes. El rey de España muere sin hijos y deja su imperio a un muchacho francés de dieciséis años. Su abuelo es Luis XIV, el hombre más poderoso de Europa."
+    }
+   ],
+   "image": "proclaim",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.45,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The French boy",
+    "es": "El muchacho francés"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Half of Europe says no. The Austrians send another king. And for thirteen years, Spain has two.",
+     "es": "Media Europa dice que no. Los austriacos mandan otro rey. Y durante más de diez años, España tiene dos."
+    }
+   ],
+   "map": {
+    "year": 1700,
+    "from": [
+     2,
+     45,
+     3.4
+    ],
+    "to": [
+     0,
+     40.5,
+     4.8
+    ],
+    "date": {
+     "en": "1701 – 1714",
+     "es": "1701 – 1714"
+    },
+    "route": [
+     [
+      [
+       2.12,
+       48.8
+      ],
+      [
+       -1.5,
+       43.4
+      ],
+      [
+       -3.7038,
+       40.4168
+      ]
+     ],
+     [
+      [
+       16.37,
+       48.21
+      ],
+      [
+       8.9,
+       44.4
+      ],
+      [
+       2.1734,
+       41.3851
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     },
+     {
+      "at": [
+       2.1734,
+       41.3851
+      ],
+      "label": {
+       "en": "Barcelona",
+       "es": "Barcelona"
+      }
+     },
+     {
+      "at": [
+       16.37,
+       48.21
+      ],
+      "label": {
+       "en": "Vienna",
+       "es": "Viena"
+      }
+     },
+     {
+      "at": [
+       2.12,
+       48.8
+      ],
+      "label": {
+       "en": "Versailles",
+       "es": "Versalles"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The English help themselves to this rock, in 1704, and they are still there.",
+     "es": "Los ingleses se quedan con esta roca, en 1704, y ahí siguen."
+    }
+   ],
+   "image": "gib",
+   "from": [
+    0.3,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.28,
+    0.5,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Philip wins. And he has a way of changing a country. Xàtiva was against him, so he has it burned to the ground, and even takes its name away.",
+     "es": "Gana Felipe. Y tiene su manera de cambiar un país. Xàtiva estaba en su contra, así que manda quemarla, y le quita hasta el nombre."
+    }
+   ],
+   "image": "philip",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.27,
+    0.5
+   ],
+   "after": 0.8,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They still have his portrait there. This is how they hang it.",
+     "es": "Allí conservan su retrato. Así lo tienen colgado."
+    }
+   ],
+   "image": "xativa",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.36,
+    0.47,
+    0.55
+   ],
+   "after": 1.8,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "On the eleventh of September, 1714, Barcelona falls too, after a siege of more than a year. The old laws of Aragon, Valencia and Catalonia are gone. From now on there is one law, one language in the courts, one king.",
+     "es": "El 11 de septiembre de 1714 cae también Barcelona, tras más de un año de asedio. Se acabaron las viejas leyes de Aragón, Valencia y Cataluña. Desde ahora hay una ley, una lengua en los tribunales, un rey."
+    }
+   ],
+   "map": {
+    "year": 1700,
+    "from": [
+     -0.5,
+     40.6,
+     5.6
+    ],
+    "to": [
+     1.9,
+     41.3,
+     7
+    ],
+    "date": {
+     "en": "1714",
+     "es": "1714"
+    },
+    "marks": [
+     {
+      "at": [
+       2.1734,
+       41.3851
+      ],
+      "label": {
+       "en": "Barcelona",
+       "es": "Barcelona"
+      }
+     },
+     {
+      "at": [
+       -0.5181,
+       38.9904
+      ],
+      "label": {
+       "en": "Xàtiva",
+       "es": "Xàtiva"
+      }
+     },
+     {
+      "at": [
+       -0.88,
+       41.65
+      ],
+      "label": {
+       "en": "Zaragoza",
+       "es": "Zaragoza"
+      }
+     }
+    ]
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "But the man who beat them all can't beat the dark. Philip sinks into a sadness that nobody can cure. His wife rules for him. At last they send for a singer, Farinelli, the best in Europe. And he sings to the king, every night, for nine years.",
+     "es": "Pero el hombre que los venció a todos no puede con su propia oscuridad. Felipe se hunde en una tristeza que nadie sabe curar. Su mujer gobierna por él. Al final mandan llamar a un cantante, Farinelli, el mejor de Europa. Y le canta al rey, cada noche, durante nueve años."
+    }
+   ],
+   "image": "family",
+   "from": [
+    0.25,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.42,
+    0.65,
+    0.6
+   ],
+   "after": 1.2,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1759 his son arrives from Naples. Charles the Third. A plain man with a very big nose, who loves two things above all. Hunting, and order.",
+     "es": "En 1759 llega de Nápoles su hijo. Carlos III. Un hombre sencillo con una nariz enorme, al que le gustan sobre todo dos cosas. La caza y el orden."
+    }
+   ],
+   "image": "goya",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.2,
+    0.4
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The mayor king",
+    "es": "El rey alcalde"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Madrid is dirty, and dark. He has other plans. Sewers. Rubbish carts. Stone on the streets. And five thousand street lights.",
+     "es": "Madrid está sucia, y a oscuras. Él tiene otros planes. Alcantarillas. Recogida de basuras. Piedra en las calles. Y cinco mil farolas."
+    }
+   ],
+   "image": "alcala",
+   "from": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.68,
+    0.6,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Now for the people. The men of Madrid wear a cape down to the floor, and a hat so wide that you can't see the face. A thief's uniform, thinks his minister, an Italian called Esquilache.",
+     "es": "Ahora le toca a la gente. Los hombres de Madrid llevan una capa hasta los pies y un sombrero tan ancho que no se les ve la cara. Un uniforme de ladrón, piensa su ministro, un italiano llamado Esquilache."
+    }
+   ],
+   "image": "capes",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.61,
+    0.5,
+    0.85
+   ],
+   "after": 0.6,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the tenth of March, there are notices on the walls. Short cape, French hat. If not, a fine.",
+     "es": "El 10 de marzo aparecen bandos en las paredes. Capa corta y sombrero de tres picos. Y si no, multa."
+    }
+   ],
+   "image": "charles",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.5
+   ],
+   "after": 0.7,
+   "ask": {
+    "q": {
+     "en": "You are a man of Madrid, and bread has never been so expensive. What do you do?",
+     "es": "Eres un madrileño, y el pan nunca ha estado tan caro. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Cut the cape. It is only cloth",
+       "es": "Cortar la capa. Solo es tela"
+      },
+      "echo": {
+       "en": "Some did. For thirteen days.",
+       "es": "Algunos lo hicieron. Trece días."
+      }
+     },
+     {
+      "text": {
+       "en": "Go out with the hat on",
+       "es": "Salir con el sombrero puesto"
+      },
+      "echo": {
+       "en": "You won't be alone.",
+       "es": "No vas a ir solo."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Because it isn't about the hat. The harvest has been bad. Bread costs more every week. And a foreigner who eats very well wants to tell them how to dress.",
+     "es": "Porque no es por el sombrero. La cosecha ha sido mala. El pan cuesta más cada semana. Y un extranjero que come muy bien les quiere decir cómo vestirse."
+    }
+   ],
+   "image": "riot",
+   "from": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.65,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Palm Sunday",
+    "es": "Domingo de Ramos"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "On Palm Sunday, a man walks past a barracks in his long cape. The guard stops him. He whistles. And the whole square comes running.",
+     "es": "El Domingo de Ramos, un hombre pasa delante de un cuartel con su capa larga. La guardia lo para. Él silba. Y viene toda la plaza corriendo."
+    }
+   ],
+   "image": "capes",
+   "from": [
+    0.82,
+    0.55,
+    0.85
+   ],
+   "to": [
+    0.63,
+    0.5,
+    0.85
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "They break the new lights, one by one. “Long live Spain! Death to Esquilache!” The next day the king's guards fire on the crowd. And there are thirty thousand people in the street.",
+     "es": "Rompen las farolas nuevas, una a una. «¡Viva España! ¡Muera Esquilache!». Al día siguiente la guardia del rey dispara contra la gente. Y hay treinta mil personas en la calle."
+    }
+   ],
+   "image": "mutiny",
+   "from": [
+    0.5,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "after": 0.9,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "The king comes out on the balcony, and says yes to everything. The hats. The bread. The minister. And that same night, he runs away from his own capital.",
+     "es": "El rey sale al balcón y dice que sí a todo. Los sombreros. El pan. El ministro. Y esa misma noche se escapa de su propia capital."
+    }
+   ],
+   "image": "leaves",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.65,
+    0.65
+   ],
+   "after": 1.3,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He hides in Aranjuez, and doesn't dare to come back. The people have won. And Madrid is full of long capes again.",
+     "es": "Se esconde en Aranjuez y no se atreve a volver. La gente ha ganado. Y Madrid vuelve a estar llena de capas largas."
+    }
+   ],
+   "map": {
+    "year": 1760,
+    "from": [
+     -3.7,
+     40.3,
+     7.4
+    ],
+    "to": [
+     -3.62,
+     40.1,
+     8.8
+    ],
+    "date": {
+     "en": "Spring 1766",
+     "es": "Primavera de 1766"
+    },
+    "route": [
+     [
+      [
+       -3.7038,
+       40.4168
+      ],
+      [
+       -3.6,
+       40.03
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -3.7038,
+       40.4168
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     },
+     {
+      "at": [
+       -3.6,
+       40.03
+      ],
+      "label": {
+       "en": "Aranjuez",
+       "es": "Aranjuez"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then the king appoints a new man, the count of Aranda. He doesn't put up any notices. He doesn't fine anybody. He has a talk with the guilds.",
+     "es": "Entonces el rey nombra a un hombre nuevo, el conde de Aranda. No pone bandos. No multa a nadie. Habla con los gremios."
+    }
+   ],
+   "image": "charles",
+   "from": [
+    0.5,
+    0.28,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.85
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The idea",
+    "es": "La idea"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The long cape and the wide hat, he tells them, are what the hangman wears.",
+     "es": "La capa larga y el sombrero ancho, les dice, es lo que lleva el verdugo."
+    }
+   ],
+   "image": "capes",
+   "from": [
+    0.61,
+    0.5,
+    0.75
+   ],
+   "to": [
+    0.61,
+    0.42,
+    0.5
+   ],
+   "after": 1.8,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "And little by little, without a shot, they disappear.",
+     "es": "Y poco a poco, sin un disparo, desaparecen."
+    }
+   ],
+   "image": "alcala",
+   "from": [
+    0.7,
+    0.6,
+    0.75
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1.2,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The king comes back.",
+     "es": "El rey vuelve."
+    }
+   ],
+   "image": "back",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.62,
+    0.65
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And he goes on building. Hospitals, roads, a botanical garden. A museum of science that would become the Prado. If you have been to Madrid, you have been to his Madrid.",
+     "es": "Y sigue construyendo. Hospitales, caminos, un jardín botánico. Un museo de ciencias que acabaría siendo el Prado. Si has estado en Madrid, has estado en el suyo."
+    }
+   ],
+   "image": "gate",
+   "from": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.7,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They call this the Enlightenment. Everything for the people. But not one thing was ever asked of them.",
+     "es": "A esto lo llaman la Ilustración. Todo para el pueblo. Pero al pueblo nunca le preguntaron nada."
+    }
+   ],
+   "image": "cibeles",
+   "from": [
+    0.4,
+    0.6,
+    0.75
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Forty-two years after the hats, the same city would come out into the same streets. This time against the French, and with knives. And no one would find a clever idea to send them home.",
+     "es": "Cuarenta y dos años después de los sombreros, la misma ciudad volvería a salir a las mismas calles. Esta vez contra los franceses, y con cuchillos. Y a nadie se le ocurriría una idea ingeniosa para mandarla a casa."
+    }
+   ],
+   "image": "may",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 3.5,
+   "music": "07_parejo"
+  }
+ ]
+}

@@ -1,0 +1,1325 @@
+{
+ "id": "g08-corea",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Democratic People's Republic of Korea": "#b5443c",
+  "North Korea": "#b5443c",
+  "Republic of Korea": "#3a66b0",
+  "South Korea": "#3a66b0"
+ },
+ "images": {
+  "night": {
+   "file": "Korean Peninsula at night from space.jpg",
+   "author": "NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Román, NASA's Goddard Space Flight Center",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Korean Peninsula at night, from space",
+    "es": "La península de Corea de noche, desde el espacio"
+   }
+  },
+  "truman": {
+   "file": "Truman initiating Korean involvement GettyImages-615308236.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "President Truman signs the order to help South Korea",
+    "es": "El presidente Truman firma la orden de ayudar a Corea del Sur"
+   }
+  },
+  "mosaic": {
+   "file": "Mosaic depicting late Kim Il Sung and KPA comrades during Korean War (10170739753).jpg",
+   "author": "Uri Tours",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Kim Il Sung in a North Korean mosaic",
+    "es": "Kim Il-sung en un mosaico norcoreano"
+   }
+  },
+  "tank": {
+   "file": "T-34-85-korea.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Soviet-made T-34 in Korea",
+    "es": "Un T-34 de fabricación soviética en Corea"
+   }
+  },
+  "refugees": {
+   "file": "South Korean refugees mid-1950.jpg",
+   "author": "U.S. Defense Department",
+   "license": "Public domain",
+   "caption": {
+    "en": "South Korean refugees, 1950",
+    "es": "Refugiados surcoreanos, 1950"
+   }
+  },
+  "baby": {
+   "file": "KoreanWarRefugeeWithBaby (cropped).jpg",
+   "author": "Maj. R.V. Spencer, UAF (Navy). U.S. Army Korea - Installation Management Command.",
+   "license": "Public domain",
+   "caption": {
+    "en": "A girl carries her brother past a stalled tank, 1951",
+    "es": "Una niña lleva a su hermano junto a un tanque parado, 1951"
+   }
+  },
+  "grief": {
+   "file": "KoreanWarFallenSoldier1.jpg",
+   "author": "Sfc. Al Chang, U.S. Army",
+   "license": "Public domain",
+   "caption": {
+    "en": "An American soldier comforts another, 1950",
+    "es": "Un soldado estadounidense consuela a otro, 1950"
+   }
+  },
+  "macinchon": {
+   "file": "IncheonLandingMcArthur.jpg",
+   "author": "Nutter (Army)",
+   "license": "Public domain",
+   "caption": {
+    "en": "MacArthur watches the landing at Inchon",
+    "es": "MacArthur observa el desembarco de Inchon"
+   }
+  },
+  "landing": {
+   "file": "Landing craft approaching Inchon, Korea, on 15 September 1950 (NH 42351).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Landing craft approach Inchon, 15 September 1950",
+    "es": "Lanchas de desembarco ante Inchon, 15 de septiembre de 1950"
+   }
+  },
+  "lopez": {
+   "file": "Lopez scaling seawall.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lieutenant Lopez climbs the sea wall at Inchon",
+    "es": "El teniente López sube el muro del puerto de Inchon"
+   }
+  },
+  "seoul": {
+   "file": "M26 Pershing Seoul 1950.jpg",
+   "author": "Naval Historical Center photo 96974",
+   "license": "Public domain",
+   "caption": {
+    "en": "American tanks in Seoul, September 1950",
+    "es": "Tanques estadounidenses en Seúl, septiembre de 1950"
+   }
+  },
+  "chosin": {
+   "file": "Chosin.jpg",
+   "author": "Photo by Corporal Peter McDonald, USMC",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marines at the Chosin Reservoir, 1950",
+    "es": "Marines en el embalse de Chosin, 1950"
+   }
+  },
+  "marines": {
+   "file": "Marines engage during the Korean War.jpg",
+   "author": "Sergeant Frank C. Kerr, U.S. Marines (Official Marine Corps Photo # A5465) (http://www.tecom.usmc.mil/HD/images/KWC/Combat_photos/Chosin/A-5465.JPG)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marines at Chosin watch an air strike",
+    "es": "Marines en Chosin durante un ataque aéreo"
+   }
+  },
+  "smith": {
+   "file": "Oliver P. Smith.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "General Oliver P. Smith",
+    "es": "El general Oliver P. Smith"
+   }
+  },
+  "ridgway": {
+   "file": "Lieutenant General Matthew Ridgway, Major General Doyle Hickey, and General Douglas MacArthur, Commander in Chief of... - NARA - 531405.tif",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "MacArthur at the front with General Ridgway, 1951",
+    "es": "MacArthur en el frente con el general Ridgway, 1951"
+   }
+  },
+  "speech": {
+   "file": "Douglas MacArthur speaking at Soldier Field HD-SN-99-03036.JPEG",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "MacArthur speaks in Chicago after his dismissal",
+    "es": "MacArthur habla en Chicago tras su destitución"
+   }
+  },
+  "panmun": {
+   "file": "Panmunjom, site of armistice negotiations.jpg",
+   "author": "Department of Defense. Department of the Army. Office of the Chief Signal Officer.",
+   "license": "Public domain",
+   "caption": {
+    "en": "Panmunjom, where the talks were held",
+    "es": "Panmunjom, donde se negociaba"
+   }
+  },
+  "b29": {
+   "file": "B-29 307th BG bombing target in Korea c1951.jpg",
+   "author": "USAF",
+   "license": "Public domain",
+   "caption": {
+    "en": "An American B-29 bombs a target in Korea",
+    "es": "Un B-29 estadounidense bombardea un objetivo en Corea"
+   }
+  },
+  "pow": {
+   "file": "24-01-112-korea-pow.jpg",
+   "author": "Dsdugan",
+   "license": "CC0",
+   "caption": {
+    "en": "A memorial to the prisoners of the Korean War",
+    "es": "Monumento a los prisioneros de la guerra de Corea"
+   }
+  },
+  "colonels": {
+   "file": "Colonel James Murray, Jr., USMC, and Colonel Chang Chun San, of the North Korean Communist Army, initial maps showing... - NARA - 520806.tif",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Two colonels, an American and a North Korean, initial the maps of the new line",
+    "es": "Dos coroneles, un estadounidense y un norcoreano, firman los mapas de la nueva línea"
+   }
+  },
+  "signing": {
+   "file": "Korean War armistice agreement 1953.jpg",
+   "author": "U.S. Department of Defense (F. Kazukaitis. U.S. Navy)",
+   "license": "Public domain",
+   "caption": {
+    "en": "The armistice is signed, 27 July 1953",
+    "es": "La firma del armisticio, 27 de julio de 1953"
+   }
+  },
+  "jsa": {
+   "file": "070401 Panmunjeom3.jpg",
+   "author": "Driedprawns at en.wikipedia",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "The border at Panmunjom",
+    "es": "La frontera en Panmunjom"
+   }
+  },
+  "sentry": {
+   "file": "Korea DMZ sentry.jpg",
+   "author": "Johannes Barre, iGEL (talk)",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A guard post at the demilitarized zone",
+    "es": "Un puesto de guardia en la zona desmilitarizada"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Washington, August 1945. Two American colonels are in a hurry. They have a magazine map, and they have to divide a country with it.",
+     "es": "Washington, agosto de 1945. Dos coroneles estadounidenses tienen prisa. Tienen un mapa de una revista, y con él deben dividir un país."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     127.3,
+     38.2,
+     4.2
+    ],
+    "to": [
+     127.3,
+     38.2,
+     5.4
+    ],
+    "date": {
+     "en": "August 1945",
+     "es": "Agosto de 1945"
+    }
+   },
+   "after": 0.8,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They look for a line just north of the capital. They find the thirty-eighth parallel. It will do.",
+     "es": "Buscan una línea un poco al norte de la capital. Encuentran el paralelo 38. Servirá."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     127.3,
+     38.2,
+     5.4
+    ],
+    "to": [
+     127.2,
+     38,
+     6.2
+    ],
+    "date": {
+     "en": "August 1945",
+     "es": "Agosto de 1945"
+    },
+    "route": [
+     [
+      124.6,
+      38
+     ],
+     [
+      126.5,
+      38
+     ],
+     [
+      128.8,
+      38
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       126.99,
+       37.56
+      ],
+      "label": {
+       "en": "Seoul",
+       "es": "Seúl"
+      }
+     }
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "“Neither of us was a Korea expert,” one of them admitted later.",
+     "es": "«Ninguno de los dos era experto en Corea», admitió después uno de ellos."
+    }
+   ],
+   "image": "night",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.52,
+    0.6
+   ],
+   "after": 1.4,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Korea",
+    "es": "Corea"
+   },
+   "subtitle": {
+    "en": "The line on the map",
+    "es": "La línea en el mapa"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Korea has been a Japanese colony for thirty-five years. Now Japan is losing the war. The line is only meant to share out the job of taking its surrender.",
+     "es": "Corea lleva treinta y cinco años siendo colonia de Japón. Ahora Japón pierde la guerra. La línea solo debía repartir la tarea de aceptar su rendición."
+    },
+    {
+     "en": "The Soviets take the north. The Americans take the south.",
+     "es": "Los soviéticos se quedan con el norte. Los estadounidenses, con el sur."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     127.5,
+     38,
+     4.6
+    ],
+    "to": [
+     127.5,
+     38,
+     5.2
+    ],
+    "date": {
+     "en": "1945",
+     "es": "1945"
+    },
+    "route": [
+     [
+      124.6,
+      38
+     ],
+     [
+      126.5,
+      38
+     ],
+     [
+      128.8,
+      38
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       125.7475,
+       39.0167
+      ],
+      "label": {
+       "en": "Pyongyang",
+       "es": "Pionyang"
+      }
+     },
+     {
+      "at": [
+       126.99,
+       37.56
+      ],
+      "label": {
+       "en": "Seoul",
+       "es": "Seúl"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Two Koreas",
+    "es": "Dos Coreas"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Three years later there are two governments. Kim Il Sung rules in the north, and Syngman Rhee in the south.",
+     "es": "Tres años después hay dos gobiernos. Kim Il-sung manda en el norte y Syngman Rhee, en el sur."
+    },
+    {
+     "en": "And each one says that the whole country is his.",
+     "es": "Y cada uno dice que el país entero es suyo."
+    }
+   ],
+   "image": "mosaic",
+   "from": [
+    0.35,
+    0.45,
+    1
+   ],
+   "to": [
+    0.55,
+    0.42,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The twenty-fifth of June, 1950. A hundred and twenty tanks lead the northern army across the line.",
+     "es": "25 de junio de 1950. Ciento veinte tanques abren paso al ejército del norte a través de la línea."
+    },
+    {
+     "en": "The South has almost nothing that can stop a tank.",
+     "es": "El Sur no tiene casi nada que pueda parar un tanque."
+    }
+   ],
+   "image": "tank",
+   "from": [
+    0.72,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "June",
+    "es": "Junio"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Three days later, its own army blows up the bridge out of Seoul. There are four thousand refugees on it.",
+     "es": "Tres días después, su propio ejército vuela el puente de salida de Seúl. Hay cuatro mil refugiados encima."
+    }
+   ],
+   "image": "refugees",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Seoul falls that same day. And while the South retreats, it shoots its own people. Suspected communists. Tens of thousands of them.",
+     "es": "Seúl cae ese mismo día. Y mientras el Sur se retira, fusila a su propia gente. Sospechosos de comunismo. Decenas de miles."
+    }
+   ],
+   "image": "refugees",
+   "from": [
+    0.76,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.71,
+    0.5,
+    0.65
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "President Truman sends in American troops, under the flag of the United Nations.",
+     "es": "El presidente Truman envía tropas estadounidenses bajo la bandera de las Naciones Unidas."
+    }
+   ],
+   "image": "truman",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The first of them are flown in from Japan. They have nothing that can stop a tank, either.",
+     "es": "A los primeros los traen en avión desde Japón. Ellos tampoco tienen nada que pueda parar un tanque."
+    }
+   ],
+   "image": "grief",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.42,
+    0.72
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "By August they are holding one corner of the country, around the port of Pusan. Behind them there is only sea.",
+     "es": "En agosto les queda una esquina del país, alrededor del puerto de Pusan. Detrás solo está el mar."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     127.6,
+     37.2,
+     5.2
+    ],
+    "to": [
+     128.6,
+     35.7,
+     6.8
+    ],
+    "date": {
+     "en": "August 1950",
+     "es": "Agosto de 1950"
+    },
+    "marks": [
+     {
+      "at": [
+       129.075,
+       35.18
+      ],
+      "label": {
+       "en": "Pusan",
+       "es": "Pusan"
+      }
+     },
+     {
+      "at": [
+       126.99,
+       37.56
+      ],
+      "label": {
+       "en": "Seoul",
+       "es": "Seúl"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Their commander is General MacArthur, and he has a plan. Land far behind the enemy, at Inchon.",
+     "es": "Los manda el general MacArthur, y tiene un plan. Desembarcar muy por detrás del enemigo, en Inchon."
+    },
+    {
+     "en": "The tide there rises and falls nine metres. The harbour is surrounded by walls. The navy hates the idea.",
+     "es": "Allí la marea sube y baja nueve metros. El puerto está rodeado de muros. La marina odia la idea."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     127.8,
+     36.5,
+     5.8
+    ],
+    "to": [
+     126.7,
+     37.4,
+     7.6
+    ],
+    "date": {
+     "en": "September 1950",
+     "es": "Septiembre de 1950"
+    },
+    "marks": [
+     {
+      "at": [
+       126.6028,
+       37.4761
+      ],
+      "label": {
+       "en": "Inchon",
+       "es": "Inchon"
+      }
+     },
+     {
+      "at": [
+       129.075,
+       35.18
+      ],
+      "label": {
+       "en": "Pusan",
+       "es": "Pusan"
+      }
+     },
+     {
+      "at": [
+       126.99,
+       37.56
+      ],
+      "label": {
+       "en": "Seoul",
+       "es": "Seúl"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The wall",
+    "es": "El muro"
+   },
+   "music": "05_parejo",
+   "ask": {
+    "q": {
+     "en": "The navy offers you an easier beach, closer to your own lines. Where do you land?",
+     "es": "La marina te ofrece una playa más fácil, más cerca de tus líneas. ¿Dónde desembarcas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The easy beach",
+       "es": "En la playa fácil"
+      },
+      "echo": {
+       "en": "MacArthur chose Inchon.",
+       "es": "MacArthur eligió Inchon."
+      }
+     },
+     {
+      "text": {
+       "en": "Inchon",
+       "es": "En Inchon"
+      },
+      "echo": {
+       "en": "Because nobody would expect it.",
+       "es": "Porque nadie se lo esperaría."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The fifteenth of September. The enemy thinks it can't be done. That is why it works.",
+     "es": "15 de septiembre. El enemigo cree que es imposible. Por eso funciona."
+    }
+   ],
+   "image": "landing",
+   "from": [
+    0.62,
+    0.55,
+    1
+   ],
+   "to": [
+    0.62,
+    0.6,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They climb the sea wall with ladders. The man in front is Lieutenant Baldomero Lopez.",
+     "es": "Suben el muro del puerto con escaleras de mano. El hombre que va delante es el teniente Baldomero López."
+    },
+    {
+     "en": "Moments after this photo he is shot, and drops a live grenade. He pulls it under his own body, to save his men.",
+     "es": "Momentos después de esta foto le disparan y se le cae una granada activada. La cubre con su propio cuerpo para salvar a sus hombres."
+    }
+   ],
+   "image": "lopez",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.6
+   ],
+   "after": 1.8,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Two weeks later they are back in Seoul. Soon they are standing on the thirty-eighth parallel again.",
+     "es": "Dos semanas después han vuelto a Seúl. Pronto están otra vez en el paralelo 38."
+    },
+    {
+     "en": "They have done what they came to do. The line is safe.",
+     "es": "Han hecho lo que venían a hacer. La línea está a salvo."
+    }
+   ],
+   "image": "seoul",
+   "from": [
+    0.3,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They cross it.",
+     "es": "La cruzan."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     127.2,
+     38,
+     6
+    ],
+    "to": [
+     126.6,
+     39.3,
+     5.6
+    ],
+    "date": {
+     "en": "October 1950",
+     "es": "Octubre de 1950"
+    },
+    "route": [
+     [
+      126.99,
+      37.56
+     ],
+     [
+      126.6,
+      38.2
+     ],
+     [
+      125.7475,
+      39.0167
+     ],
+     [
+      125.4,
+      39.7
+     ],
+     [
+      124.9,
+      40.2
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       126.99,
+       37.56
+      ],
+      "label": {
+       "en": "Seoul",
+       "es": "Seúl"
+      }
+     },
+     {
+      "at": [
+       125.7475,
+       39.0167
+      ],
+      "label": {
+       "en": "Pyongyang",
+       "es": "Pionyang"
+      }
+     }
+    ]
+   },
+   "after": 1.8,
+   "cut": "hit",
+   "chapter": {
+    "en": "The other side",
+    "es": "El otro lado"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They take the northern capital, and drive on towards the border with China. MacArthur is sure that China won't fight.",
+     "es": "Toman la capital del norte y siguen hacia la frontera con China. MacArthur está seguro de que China no va a luchar."
+    }
+   ],
+   "image": "macinchon",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Two hundred thousand Chinese soldiers are already in the mountains. They march from dark to dark. By day they hide, and the planes see nothing.",
+     "es": "Doscientos mil soldados chinos ya están en las montañas. Marchan de noche. De día se esconden, y los aviones no ven nada."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     126,
+     41,
+     5
+    ],
+    "to": [
+     127,
+     40.4,
+     6.6
+    ],
+    "date": {
+     "en": "November 1950",
+     "es": "Noviembre de 1950"
+    },
+    "route": [
+     [
+      126.2,
+      41.2
+     ],
+     [
+      126.8,
+      40.7
+     ],
+     [
+      127.26,
+      40.37
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       127.26,
+       40.37
+      ],
+      "label": {
+       "en": "Chosin Reservoir",
+       "es": "Embalse de Chosin"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Chosin Reservoir. Thirty-eight below zero. Medics thaw the morphine in their own mouths.",
+     "es": "El embalse de Chosin. Treinta y ocho bajo cero. Los sanitarios descongelan la morfina en la boca."
+    }
+   ],
+   "image": "chosin",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.32,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The marines are surrounded, and they fight their way out to the sea.",
+     "es": "Los marines están rodeados, y se abren paso luchando hasta el mar."
+    }
+   ],
+   "image": "marines",
+   "from": [
+    0.3,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“Retreat, hell! We're just advancing in a different direction.”",
+     "es": "«¿Retirada? ¡Y un cuerno! Solo avanzamos en otra dirección.»"
+    }
+   ],
+   "image": "smith",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.3,
+    0.6
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In January, Seoul falls again. In March it is taken back. The city has changed hands four times in nine months.",
+     "es": "En enero, Seúl vuelve a caer. En marzo la recuperan. La ciudad ha cambiado de manos cuatro veces en nueve meses."
+    }
+   ],
+   "image": "baby",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.4,
+    0.7
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "MacArthur wants a bigger war. He threatens China in public. He thinks the atomic bomb should be his to use.",
+     "es": "MacArthur quiere una guerra más grande. Amenaza a China en público. Cree que la bomba atómica debería estar en sus manos."
+    }
+   ],
+   "image": "ridgway",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.55,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The talks",
+    "es": "Las conversaciones"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "So Truman fires him. A president can lose a war. He can't let a general start another one.",
+     "es": "Así que Truman lo destituye. Un presidente puede perder una guerra. No puede dejar que un general empiece otra."
+    }
+   ],
+   "image": "speech",
+   "from": [
+    0.58,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.25,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In July 1951 both sides sit down to talk. The front has almost stopped moving. It is roughly where it all began.",
+     "es": "En julio de 1951, los dos bandos se sientan a hablar. El frente casi ha dejado de moverse. Está más o menos donde empezó todo."
+    },
+    {
+     "en": "The talks go on for two more years.",
+     "es": "Las conversaciones duran dos años más."
+    }
+   ],
+   "image": "panmun",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.6,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "One question blocks everything. Thousands of prisoners don't want to go home.",
+     "es": "Una cuestión lo bloquea todo. Miles de prisioneros no quieren volver a casa."
+    }
+   ],
+   "image": "pow",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And while they talk, the bombs keep falling. More than on the whole Pacific in the Second World War.",
+     "es": "Y mientras hablan, siguen cayendo bombas. Más que en todo el Pacífico en la Segunda Guerra Mundial."
+    },
+    {
+     "en": "Three quarters of Pyongyang is gone.",
+     "es": "Desaparecen tres cuartas partes de Pionyang."
+    }
+   ],
+   "image": "b29",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "At last there is a new line. And here is how it is made official. Two colonels, with a map.",
+     "es": "Por fin hay una nueva línea. Y así se hace oficial. Dos coroneles, con un mapa."
+    }
+   ],
+   "image": "colonels",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.55,
+    0.75
+   ],
+   "after": 1.4,
+   "chapter": {
+    "en": "The new line",
+    "es": "La nueva línea"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The twenty-seventh of July, 1953. The delegates sign for ten minutes, and scarcely look at one another.",
+     "es": "27 de julio de 1953. Los delegados firman durante diez minutos y casi ni se miran."
+    },
+    {
+     "en": "South Korea refuses to sign. At ten that night, it stops.",
+     "es": "Corea del Sur se niega a firmar. A las diez de la noche, se acaba."
+    }
+   ],
+   "image": "signing",
+   "from": [
+    0.2,
+    0.55,
+    1
+   ],
+   "to": [
+    0.78,
+    0.55,
+    1
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "About a million soldiers are dead. And at least a million and a half civilians. Perhaps three million.",
+     "es": "Ha muerto alrededor de un millón de soldados. Y al menos un millón y medio de civiles. Quizá tres millones."
+    }
+   ],
+   "image": "baby",
+   "from": [
+    0.55,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.33,
+    0.42
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Three years of war. The old line was here.",
+     "es": "Tres años de guerra. La antigua línea estaba aquí."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     127.2,
+     38,
+     5.8
+    ],
+    "to": [
+     127.2,
+     38,
+     6.2
+    ],
+    "date": {
+     "en": "1945",
+     "es": "1945"
+    },
+    "route": [
+     [
+      124.6,
+      38
+     ],
+     [
+      126.5,
+      38
+     ],
+     [
+      128.8,
+      38
+     ]
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And this is the new one. A little further south in the west, and a little further north in the east.",
+     "es": "Y esta es la nueva. Un poco más al sur en el oeste, y un poco más al norte en el este."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     127.2,
+     38.1,
+     6.2
+    ],
+    "to": [
+     127.2,
+     38.1,
+     6.6
+    ],
+    "date": {
+     "en": "1953",
+     "es": "1953"
+    },
+    "route": [
+     [
+      126.1,
+      37.75
+     ],
+     [
+      126.665,
+      37.96
+     ],
+     [
+      127.2,
+      38.32
+     ],
+     [
+      128.35,
+      38.6
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       126.665,
+       37.96
+      ],
+      "label": {
+       "en": "Panmunjom",
+       "es": "Panmunjom"
+      }
+     }
+    ]
+   },
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "It is still there. Four kilometres wide, and two hundred and fifty long. Fences, mines, and soldiers watching each other.",
+     "es": "Ahí sigue. Cuatro kilómetros de ancho y doscientos cincuenta de largo. Vallas, minas y soldados que se vigilan."
+    },
+    {
+     "en": "Almost nobody can go in, so the animals have come back. More than a hundred endangered species.",
+     "es": "Casi nadie puede entrar, así que han vuelto los animales. Más de cien especies en peligro."
+    }
+   ],
+   "image": "sentry",
+   "from": [
+    0.75,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "No peace treaty was ever signed. On paper, this war has not ended.",
+     "es": "Nunca se firmó un tratado de paz. Sobre el papel, esta guerra no ha terminado."
+    }
+   ],
+   "image": "jsa",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "This is Korea at night, from space. The light is the South. The dark part is the North.",
+     "es": "Esta es Corea de noche, desde el espacio. La luz es el Sur. La parte oscura es el Norte."
+    },
+    {
+     "en": "Two men in a hurry drew a line on a map. You can see it from here.",
+     "es": "Dos hombres con prisa trazaron una línea en un mapa. Desde aquí se ve."
+    }
+   ],
+   "image": "night",
+   "from": [
+    0.48,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.46,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}
