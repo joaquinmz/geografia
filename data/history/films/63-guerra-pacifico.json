@@ -1,0 +1,795 @@
+{
+ "id": "63-guerra-pacifico",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Empire of Japan": "#a85a5a"
+ },
+ "images": {
+  "mayor": {
+   "file": "Major_Kenji_Hatanaka.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Major Kenji Hatanaka",
+    "es": "El comandante Kenji Hatanaka"
+   }
+  },
+  "disco": {
+   "file": "Gyokuon-ban.jpg",
+   "author": "Sphl",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The record, in a museum in Tokyo",
+    "es": "El disco, en un museo de Tokio"
+   }
+  },
+  "sabado": {
+   "file": "Bloody_Saturday,_Shanghai.jpg",
+   "author": "H. S. Wong",
+   "license": "Public domain",
+   "caption": {
+    "en": "Shanghai, August 1937",
+    "es": "Shanghái, agosto de 1937"
+   }
+  },
+  "comite": {
+   "file": "Some_members_of_the_International_Committee_for_Nanking_Safety_Zone_on_Dec_13,_1937.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Safety Zone committee, Nanjing, 13 December 1937",
+    "es": "El comité de la Zona de Seguridad, Nankín, 13 de diciembre de 1937"
+   }
+  },
+  "despegue": {
+   "file": "Shokaku_Pearl_Harbor_1st_Wave.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A plane leaves for Pearl Harbor",
+    "es": "Un avión sale hacia Pearl Harbor"
+   }
+  },
+  "arizona": {
+   "file": "The_USS_Arizona_(BB-39)_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_195617_-_Edit.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Arizona, 7 December 1941",
+    "es": "El Arizona, 7 de diciembre de 1941"
+   }
+  },
+  "singapur": {
+   "file": "Surrender_Singapore.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The British surrender Singapore, February 1942",
+    "es": "Los británicos rinden Singapur, febrero de 1942"
+   }
+  },
+  "atolon": {
+   "file": "Aerial_view_of_Midway_Atoll_on_24_November_1941_(80-G-451086).jpg",
+   "author": "U.S. Navy",
+   "license": "Public domain",
+   "caption": {
+    "en": "Midway, 1941",
+    "es": "Midway, 1941"
+   }
+  },
+  "hiryu": {
+   "file": "Japanese_aircraft_carrier_Hiryu_adrift_and_burning_on_5_June_1942_(NH_73065).jpg",
+   "author": "Kiyoshi Ōniwa",
+   "license": "Public domain",
+   "caption": {
+    "en": "The aircraft carrier Hiryu, 5 June 1942",
+    "es": "El portaaviones Hiryu, 5 de junio de 1942"
+   }
+  },
+  "ceniza": {
+   "file": "Marines_burrow_in_the_volcanic_sand_on_the_beach_of_Iwo_Jima.jpg",
+   "author": "U.S. Marine Corps",
+   "license": "Public domain",
+   "caption": {
+    "en": "Iwo Jima, February 1945",
+    "es": "Iwo Jima, febrero de 1945"
+   }
+  },
+  "bunker": {
+   "file": "USS_Bunker_Hill_hit_by_two_Kamikazes.jpg",
+   "author": "U.S. Navy",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Bunker Hill, hit by two planes, May 1945",
+    "es": "El Bunker Hill, alcanzado por dos aviones, mayo de 1945"
+   }
+  },
+  "tokio": {
+   "file": "Tokyo_1945-3-10-1.jpg",
+   "author": "Kōyō Ishikawa",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tokyo, 10 March 1945",
+    "es": "Tokio, 10 de marzo de 1945"
+   }
+  },
+  "hiro": {
+   "file": "Hiroshima_aftermath.jpg",
+   "author": "U.S. Navy",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hiroshima, 1945",
+    "es": "Hiroshima, 1945"
+   }
+  },
+  "naga": {
+   "file": "Nagasakibomb.jpg",
+   "author": "Charles Levy",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nagasaki, 9 August 1945",
+    "es": "Nagasaki, 9 de agosto de 1945"
+   }
+  },
+  "gobierno": {
+   "file": "Kantaro_Suzuki_cabinet_-_June_9,_1945.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The government of Japan, June 1945",
+    "es": "El gobierno de Japón, junio de 1945"
+   }
+  },
+  "radio": {
+   "file": "Japanese_civilians_listening_to_the_surrender_broadcast.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Japan, 15 August 1945, noon",
+    "es": "Japón, 15 de agosto de 1945, mediodía"
+   }
+  },
+  "guam": {
+   "file": "Japanese_Prisoners_of_War_at_Guam_-_15_August_1945.jpg",
+   "author": "U.S. Navy",
+   "license": "Public domain",
+   "caption": {
+    "en": "Japanese prisoners hear the news, Guam",
+    "es": "Prisioneros japoneses oyen la noticia, Guam"
+   }
+  },
+  "firma": {
+   "file": "Surrender_of_Japan_-_USS_Missouri_(restored).jpg",
+   "author": "U.S. Army Signal Corps",
+   "license": "Public domain",
+   "caption": {
+    "en": "On board the Missouri, 2 September 1945",
+    "es": "A bordo del Missouri, 2 de septiembre de 1945"
+   }
+  },
+  "dos": {
+   "file": "Emperor_Hirohito_and_General_MacArthur.jpg",
+   "author": "Gaetano Faillace",
+   "license": "Public domain",
+   "caption": {
+    "en": "The emperor and General MacArthur, September 1945",
+    "es": "El emperador y el general MacArthur, septiembre de 1945"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Tokyo, the night of the fourteenth of August 1945. All the lights are out. This man has taken the emperor’s palace, with his soldiers. They are not looking for the emperor. They are looking for a record.",
+     "es": "Tokio, noche del 14 de agosto de 1945. Todas las luces están apagadas. Este hombre ha tomado el palacio del emperador con sus soldados. No buscan al emperador. Buscan un disco."
+    }
+   ],
+   "image": "mayor",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.6
+   ],
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There is a voice on it. If the radio plays it tomorrow, the war is over. If he breaks it, the war goes on.",
+     "es": "En él hay una voz. Si mañana suena en la radio, se acaba la guerra. Si él lo rompe, la guerra sigue."
+    }
+   ],
+   "image": "disco",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.65
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The War in the Pacific",
+    "es": "La guerra del Pacífico"
+   },
+   "subtitle": {
+    "en": "The voice",
+    "es": "La voz"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "For Japan, the war had not begun with Pearl Harbor. In 1931, its army took the north of China. In 1937, it came back for the rest.",
+     "es": "Para Japón, la guerra no había empezado en Pearl Harbor. En 1931 su ejército se quedó con el norte de China. En 1937 volvió a por el resto."
+    }
+   ],
+   "map": {
+    "year": 1937,
+    "from": [
+     125,
+     38,
+     3.6
+    ],
+    "to": [
+     119,
+     34,
+     4.4
+    ],
+    "marks": [
+     {
+      "at": [
+       121.47,
+       31.23
+      ],
+      "label": {
+       "en": "Shanghai",
+       "es": "Shanghái"
+      }
+     },
+     {
+      "at": [
+       118.8,
+       32.06
+      ],
+      "label": {
+       "en": "Nanjing",
+       "es": "Nankín"
+      }
+     }
+    ],
+    "date": {
+     "en": "1937",
+     "es": "1937"
+    }
+   },
+   "chapter": {
+    "en": "China",
+    "es": "China"
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "This is a railway station in Shanghai, after the bombs.",
+     "es": "Esto es una estación de tren de Shanghái, después de las bombas."
+    }
+   ],
+   "image": "sabado",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.67,
+    0.66
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In December, the soldiers reached the capital, Nanjing. In six weeks, they murdered about two hundred thousand people. These foreigners had stayed, and they marked out a few streets as a safe zone. Their leader, John Rabe, was a German businessman, and a Nazi. About two hundred thousand people lived because of it.",
+     "es": "En diciembre, los soldados llegaron a la capital, Nankín. En seis semanas asesinaron a unas doscientas mil personas. Estos extranjeros se habían quedado, y marcaron unas calles como zona segura. Su líder, John Rabe, era un empresario alemán, y nazi. Gracias a aquello vivieron unas doscientas mil personas."
+    }
+   ],
+   "image": "comite",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.5,
+    0.75
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "America did not like it. In 1941, it stopped selling oil to Japan. And Japan had no oil. You are its government. What do you do?",
+     "es": "A Estados Unidos no le gustó. En 1941 dejó de venderle petróleo a Japón. Y Japón no tenía petróleo. Eres su gobierno. ¿Qué haces?"
+    }
+   ],
+   "image": "gobierno",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "chapter": {
+    "en": "Oil",
+    "es": "Petróleo"
+   },
+   "music": "02_parejo",
+   "ask": {
+    "q": {
+     "en": "What do you do?",
+     "es": "¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Leave China",
+       "es": "Salir de China"
+      },
+      "echo": {
+       "en": "They could not imagine it. They chose to take somebody else’s oil.",
+       "es": "No podían ni imaginarlo. Eligieron quedarse con el petróleo de otros."
+      }
+     },
+     {
+      "text": {
+       "en": "Take somebody else’s oil",
+       "es": "Quitárselo a otros"
+      },
+      "echo": {
+       "en": "That is what they did. Only the American fleet was in the way.",
+       "es": "Eso hicieron. Solo estorbaba la flota americana."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The seventh of December 1941. A radar in Hawaii saw them coming. The officer thought that they were American. Nobody told him how many there were.",
+     "es": "7 de diciembre de 1941. Un radar de Hawái los vio venir. El oficial pensó que eran americanos. Nadie le dijo cuántos había."
+    }
+   ],
+   "image": "despegue",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There were three hundred and fifty-three. More than two thousand four hundred people died that morning. But the American aircraft carriers were not at home.",
+     "es": "Eran trescientos cincuenta y tres. Aquella mañana murieron más de dos mil cuatrocientas personas. Pero los portaaviones americanos no estaban en casa."
+    }
+   ],
+   "image": "arizona",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Then Japan took everything: Hong Kong, Malaya, Singapore, the Philippines, and the oil of Indonesia.",
+     "es": "Después Japón se quedó con todo: Hong Kong, Malasia, Singapur, Filipinas y el petróleo de Indonesia."
+    }
+   ],
+   "map": {
+    "year": 1942,
+    "from": [
+     150,
+     15,
+     2.2
+    ],
+    "to": [
+     122,
+     8,
+     3.0
+    ],
+    "marks": [
+     {
+      "at": [
+       103.8,
+       1.35
+      ],
+      "label": {
+       "en": "Singapore",
+       "es": "Singapur"
+      }
+     },
+     {
+      "at": [
+       121,
+       14.6
+      ],
+      "label": {
+       "en": "Manila",
+       "es": "Manila"
+      }
+     },
+     {
+      "at": [
+       114.2,
+       22.3
+      ],
+      "label": {
+       "en": "Hong Kong",
+       "es": "Hong Kong"
+      }
+     }
+    ],
+    "date": {
+     "en": "1942",
+     "es": "1942"
+    }
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "But the admiral who had planned it all, Yamamoto, was not happy. The year before, he had said: “I can do what I like for six months. After that, I have no hope.”",
+     "es": "Pero el almirante que lo había planeado todo, Yamamoto, no estaba contento. El año anterior había dicho: «Puedo moverme a mis anchas durante seis meses. Después de eso no tengo esperanza»."
+    }
+   ],
+   "image": "singapur",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "The Americans could read parts of his messages. He was going to attack a place called “AF”. But where was it? So this little island sent a message that anyone could read: we have no water. And the next day, a Japanese radio said it: “AF” is short of water.",
+     "es": "Los americanos podían leer trozos de sus mensajes. Iba a atacar un sitio llamado «AF». Pero ¿dónde estaba? Así que esta islita mandó un mensaje que cualquiera podía leer: no tenemos agua. Y al día siguiente lo dijo una radio japonesa: a «AF» le falta agua."
+    }
+   ],
+   "image": "atolon",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.55,
+    0.75
+   ],
+   "chapter": {
+    "en": "The islands",
+    "es": "Las islas"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They were waiting for him. At Midway, in one battle, Japan lost four aircraft carriers. It was the fourth of June 1942. He had had his six months.",
+     "es": "Lo estaban esperando. En Midway, en una sola batalla, Japón perdió cuatro portaaviones. Era el 4 de junio de 1942. Había tenido sus seis meses."
+    }
+   ],
+   "image": "hiryu",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.5,
+    0.75
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "It still took three more years, one island at a time. On most of them, almost no Japanese soldier gave himself up.",
+     "es": "Aun así hicieron falta tres años más, isla por isla. En casi todas, apenas se rindió ningún soldado japonés."
+    }
+   ],
+   "image": "ceniza",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And at the end, young men were sent to fly their planes into the ships.",
+     "es": "Y al final mandaron a jóvenes a estrellar sus aviones contra los barcos."
+    }
+   ],
+   "image": "bunker",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.7
+   ],
+   "music": "06_intenso",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In one night of March 1945, American planes burned Tokyo. It was made of wood. About a hundred thousand people died.",
+     "es": "En una noche de marzo de 1945, los aviones americanos quemaron Tokio. Era de madera. Murieron unas cien mil personas."
+    }
+   ],
+   "image": "tokio",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And on the sixth of August, it took one plane, and one bomb. By the end of the year, at least ninety thousand people in Hiroshima were dead.",
+     "es": "Y el 6 de agosto bastaron un avión y una bomba. Al acabar el año habían muerto en Hiroshima al menos noventa mil personas."
+    }
+   ],
+   "image": "hiro",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "Three days later, there was another one. It was for the city of Kokura. But Kokura was under the clouds that morning. So they flew on, to Nagasaki.",
+     "es": "Tres días después hubo otra. Era para la ciudad de Kokura. Pero aquella mañana Kokura estaba cubierta de nubes. Así que siguieron hasta Nagasaki."
+    }
+   ],
+   "image": "naga",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.7
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "The same day, the Soviet Union attacked too. And the emperor decided. On the fourteenth, close to midnight, he read a speech into a microphone. An official took the record, and hid it.",
+     "es": "Ese mismo día atacó también la Unión Soviética. Y el emperador decidió. El día 14, cerca de la medianoche, leyó un discurso ante un micrófono. Un funcionario cogió el disco y lo escondió."
+    }
+   ],
+   "image": "disco",
+   "from": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "chapter": {
+    "en": "The record",
+    "es": "El disco"
+   },
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Hatanaka’s men found that official. They threatened him with a sword. He told them that he did not know anything. They searched all night, in the dark, room after room. An hour before noon, Hatanaka shot himself.",
+     "es": "Los hombres de Hatanaka encontraron a ese funcionario. Lo amenazaron con una espada. Él les dijo que no sabía nada. Buscaron toda la noche, a oscuras, habitación por habitación. Una hora antes del mediodía, Hatanaka se pegó un tiro."
+    }
+   ],
+   "image": "mayor",
+   "from": [
+    0.5,
+    0.38,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.33,
+    0.42
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And at noon, the voice came out. It spoke like an old book, and the sound was bad. The war, it said, had developed “not necessarily to Japan’s advantage”. It never said the word surrender. Many people did not understand.",
+     "es": "Y al mediodía sonó la voz. Hablaba como un libro antiguo y se oía mal. La guerra, dijo, había evolucionado «no necesariamente en beneficio de Japón». No pronunció la palabra rendición. Muchos no lo entendieron."
+    }
+   ],
+   "image": "radio",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.64,
+    0.5,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The papers were signed on an American ship.",
+     "es": "Los papeles se firmaron en un barco americano."
+    }
+   ],
+   "image": "firma",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.5,
+    0.8
+   ],
+   "music": "09_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The occupation began. And the man of the voice kept his throne.",
+     "es": "Empezó la ocupación. Y el hombre de la voz conservó el trono."
+    }
+   ],
+   "image": "dos",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.36,
+    0.7
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Some soldiers heard the news, and did not believe it. In the jungle of the Philippines, a lieutenant called Hiroo Onoda went on with his war. He came out in 1974.",
+     "es": "Hubo soldados que no se creyeron la noticia. En la selva de Filipinas, un teniente llamado Hiroo Onoda siguió con su guerra. Salió en 1974."
+    }
+   ],
+   "image": "guam",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.48,
+    0.85
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "It had taken one voice to stop the war. For him, it took almost twenty-nine years to arrive.",
+     "es": "Había hecho falta una voz para parar la guerra. A él tardó casi veintinueve años en llegarle."
+    }
+   ],
+   "image": "disco",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 4.2
+  }
+ ]
+}

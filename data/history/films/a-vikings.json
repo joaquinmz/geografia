@@ -1,0 +1,837 @@
+{
+ "id": "a-vikings",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Byzantine Empire": "#a8915a",
+  "Kingdom of England": "#5a7aa8",
+  "Scandinavian minor kingdoms": "#a85a5a"
+ },
+ "images": {
+  "galeria": {
+   "file": "Vues_dans_la_même_gallerie,_prises_dans_l'angle_sud-ouest_-_Fossati_Gaspard_-_1852.jpg",
+   "author": "Gaspard Fossati",
+   "license": "Public domain",
+   "caption": {
+    "en": "The upper gallery of Hagia Sophia, 1852",
+    "es": "La galería alta de Santa Sofía, 1852"
+   }
+  },
+  "halfdan2": {
+   "file": "Runen_Hagia_Sophia.JPG",
+   "author": "Hermann Junghans",
+   "license": "CC BY-SA 3.0 DE",
+   "caption": {
+    "en": "The runes of Halfdan",
+    "es": "Las runas de Halfdan"
+   }
+  },
+  "barcos": {
+   "file": "Nicholas_Roerich,_Guests_from_Overseas_(corrected_colour).jpg",
+   "author": "Nicholas Roerich",
+   "license": "Public domain",
+   "caption": {
+    "en": "Guests from overseas, painted in 1901",
+    "es": "Huéspedes de ultramar, pintado en 1901"
+   }
+  },
+  "lingsberg": {
+   "file": "U_240,_Lingsberg.JPG",
+   "author": "Berig",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "A runestone at Lingsberg, Sweden",
+    "es": "Una piedra rúnica en Lingsberg, Suecia"
+   }
+  },
+  "rok": {
+   "file": "Rökstenen_(Ög_136)_framsida_3964.jpg",
+   "author": "Achird",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Rök stone, about 800",
+    "es": "La piedra de Rök, hacia el 800"
+   }
+  },
+  "plata": {
+   "file": "Tesouro_de_Everlöv.jpg",
+   "author": "Moedagalega",
+   "license": "CC0",
+   "caption": {
+    "en": "Silver from a Viking hoard",
+    "es": "Plata de un tesoro vikingo"
+   }
+  },
+  "ulf": {
+   "file": "U344_Orkesta_-_KMB_-_16000300012915.jpg",
+   "author": "Bengt A. Lundberg / Riksantikvarieämbetet",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "The stone of Ulf",
+    "es": "La piedra de Ulf"
+   }
+  },
+  "guardia": {
+   "file": "Skylitzis_Chronicle_iLLUMINATION.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Varangians, in a Greek chronicle",
+    "es": "Los varegos, en una crónica griega"
+   }
+  },
+  "nave": {
+   "file": "VIKING_LONGSHIP_\"SEA_STALLION\"_ARRIVES_IN_DUBLIN.jpg",
+   "author": "William Murphy",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "A longship, built again",
+    "es": "Un barco vikingo, construido de nuevo"
+   }
+  },
+  "harald": {
+   "file": "Ingvarsstenen_-_KMB_-_16000300013590.jpg",
+   "author": "Bengt A. Lundberg / Riksantikvarieämbetet",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "The stone of Harald, at Gripsholm",
+    "es": "La piedra de Harald, en Gripsholm"
+   }
+  },
+  "castillo": {
+   "file": "Gripsholmsstenen_(Sö_179)_och_Gripsholms_slott.jpg",
+   "author": "Carl L. Thunberg",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Gripsholm today",
+    "es": "Gripsholm hoy"
+   }
+  },
+  "broby": {
+   "file": "U_135,_U_136_and_U_137,_Broby_bro.jpg",
+   "author": "Berig",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The stones of Estrid",
+    "es": "Las piedras de Estrid"
+   }
+  },
+  "inga": {
+   "file": "U29_Hillersjöhällen_-_KMB_-_16000300012857.jpg",
+   "author": "Bengt A. Lundberg / Riksantikvarieämbetet",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "The rock at Hillersjö",
+    "es": "La roca de Hillersjö"
+   }
+  },
+  "puente": {
+   "file": "Jarlabankes_bro_(från_norr).jpg",
+   "author": "PKron",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The road of Jarlabanke",
+    "es": "El camino de Jarlabanke"
+   }
+  },
+  "iglesia": {
+   "file": "Runestone_U212_A_in_Vallentuna_Church.jpg",
+   "author": "Riehantunut",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A runestone inside a church",
+    "es": "Una piedra rúnica dentro de una iglesia"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Constantinople. This is the upper gallery of Hagia Sophia. For almost a thousand years, there was no bigger church in the world. And on one of its marble rails, there are some scratches.",
+     "es": "Constantinopla. Esta es la galería alta de Santa Sofía. Durante casi mil años no hubo una iglesia más grande en el mundo. Y en una de sus barandillas de mármol hay unos arañazos."
+    }
+   ],
+   "image": "galeria",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.72
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody paid any attention to them until 1964. They are runes. Most of them are worn away. But you can still read a name: Halfdan.",
+     "es": "Nadie les hizo caso hasta 1964. Son runas. La mayoría están borradas. Pero todavía se lee un nombre: Halfdan."
+    }
+   ],
+   "image": "halfdan2",
+   "from": [
+    0.85,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.42,
+    0.6,
+    0.8
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Vikings",
+    "es": "Los vikingos"
+   },
+   "subtitle": {
+    "en": "Who will write your name?",
+    "es": "¿Quién escribirá tu nombre?"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Halfdan was a long way from home. The Vikings came from up here, from the north. And for three hundred years, their ships could turn up almost anywhere.",
+     "es": "Halfdan estaba muy lejos de casa. Los vikingos venían de aquí arriba, del norte. Y durante trescientos años, sus barcos podían aparecer casi en cualquier parte."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     22,
+     52,
+     3.0
+    ],
+    "to": [
+     17.5,
+     59.6,
+     5.0
+    ],
+    "marks": [
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     },
+     {
+      "at": [
+       17.9,
+       59.5
+      ],
+      "label": {
+       "en": "Uppland",
+       "es": "Uppland"
+      }
+     }
+    ],
+    "date": {
+     "en": "around 1000",
+     "es": "hacia el año 1000"
+    }
+   },
+   "chapter": {
+    "en": "The stones",
+    "es": "Las piedras"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Most of what we read about them was written by their victims. They did not write books themselves. But that does not mean that they left us nothing to read.",
+     "es": "Casi todo lo que leemos sobre ellos lo escribieron sus víctimas. Ellos no escribían libros. Pero eso no significa que no nos dejaran nada que leer."
+    }
+   ],
+   "image": "barcos",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.45,
+    0.85
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In Sweden alone, there are around two thousand stones like this one. When they were new, they were painted, in red and white. They stood where everybody would see them, next to roads and bridges.",
+     "es": "Solo en Suecia hay unas dos mil piedras como esta. Cuando eran nuevas estaban pintadas, de rojo y blanco. Se ponían donde las viera todo el mundo, junto a los caminos y los puentes."
+    }
+   ],
+   "image": "lingsberg",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This one has the longest text of them all. Around the year 800, a man called Varin covered it with runes on every side. Nobody is sure what it all means. But everybody can read how it starts. It is for Vamod, his dead son.",
+     "es": "Esta tiene el texto más largo de todas. Hacia el año 800, un hombre llamado Varin la cubrió de runas por todos los lados. Nadie sabe con seguridad qué significa todo. Pero todos saben leer cómo empieza. Es para Vamod, su hijo muerto."
+    }
+   ],
+   "image": "rok",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "About one stone in ten is for somebody who went away. Some went west, to England. And England had found a way to make them leave. It paid.",
+     "es": "Más o menos una de cada diez es para alguien que se marchó. Unos fueron al oeste, a Inglaterra. E Inglaterra había encontrado una forma de que se fueran. Pagar."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     8,
+     57,
+     3.8
+    ],
+    "to": [
+     1.5,
+     52.6,
+     5.0
+    ],
+    "route": [
+     [
+      17.9,
+      59.3
+     ],
+     [
+      17.6,
+      57.6
+     ],
+     [
+      14.6,
+      55.2
+     ],
+     [
+      11.2,
+      56.6
+     ],
+     [
+      9.8,
+      57.9
+     ],
+     [
+      5.5,
+      56.2
+     ],
+     [
+      1.5,
+      52.8
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -0.12,
+       51.5
+      ],
+      "label": {
+       "en": "London",
+       "es": "Londres"
+      }
+     }
+    ],
+    "date": {
+     "en": "991",
+     "es": "991"
+    }
+   },
+   "chapter": {
+    "en": "West",
+    "es": "Al oeste"
+   },
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 991, it cost ten thousand pounds of silver. It worked so well that they came back. In 1012, the price was forty-eight thousand.",
+     "es": "En 991 costó diez mil libras de plata. Funcionó tan bien que volvieron. En 1012, el precio era de cuarenta y ocho mil."
+    }
+   ],
+   "image": "plata",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.47,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And one of the men who took that silver was called Ulf. His stone says: “Ulf has taken three payments in England. The first was the one that Tosti paid. Then Thorkel paid. Then Knut paid.”",
+     "es": "Y uno de los hombres que cobraron aquella plata se llamaba Ulf. Su piedra dice: «Ulf ha cobrado tres pagos en Inglaterra. El primero lo pagó Tosti. Luego pagó Thorkel. Luego pagó Knut»."
+    }
+   ],
+   "image": "ulf",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "It does not sound like a saga. It sounds like a CV. He went, he was paid, and he came home.",
+     "es": "No parece una saga. Parece un currículum. Fue, le pagaron y volvió a casa."
+    }
+   ],
+   "image": "ulf",
+   "from": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.55
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Others went east. They rowed up the rivers of Russia, pulled their ships over the land in between, and rowed down to the Black Sea. And at the end of it was the richest city that they had ever seen.",
+     "es": "Otros fueron al este. Remontaron a remo los ríos de Rusia, arrastraron los barcos por la tierra que hay en medio y bajaron remando hasta el mar Negro. Y al final estaba la ciudad más rica que habían visto nunca."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     26,
+     56,
+     3.6
+    ],
+    "to": [
+     29.5,
+     45,
+     4.2
+    ],
+    "route": [
+     [
+      17.9,
+      59.4
+     ],
+     [
+      23,
+      59.6
+     ],
+     [
+      28,
+      59.9
+     ],
+     [
+      31.3,
+      59.9
+     ],
+     [
+      31.3,
+      58.5
+     ],
+     [
+      31,
+      56
+     ],
+     [
+      30.6,
+      53
+     ],
+     [
+      30.5,
+      50.45
+     ],
+     [
+      35,
+      48
+     ],
+     [
+      32.5,
+      46.5
+     ],
+     [
+      30.5,
+      44
+     ],
+     [
+      29.05,
+      41.2
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       31.28,
+       58.52
+      ],
+      "label": {
+       "en": "Novgorod",
+       "es": "Nóvgorod"
+      }
+     },
+     {
+      "at": [
+       30.52,
+       50.45
+      ],
+      "label": {
+       "en": "Kyiv",
+       "es": "Kiev"
+      }
+     },
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     }
+    ],
+    "date": {
+     "en": "988",
+     "es": "988"
+    }
+   },
+   "chapter": {
+    "en": "East",
+    "es": "Al este"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The emperor there did not trust his own guards. So he hired foreigners, with big axes and no friends in the city. They were called the Varangians. In this drawing, a woman has killed one of them, because he attacked her. And the others are giving her everything that he owned.",
+     "es": "El emperador de allí no se fiaba de su propia guardia. Así que contrató a extranjeros, con hachas grandes y sin amigos en la ciudad. Los llamaban varegos. En este dibujo, una mujer ha matado a uno de ellos porque la atacó. Y los demás le están dando todo lo que él tenía."
+    }
+   ],
+   "image": "guardia",
+   "from": [
+    0.25,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.63,
+    0.5,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "It is about 1036. You are eighteen, and you live on a small farm in Sweden. A chief called Ingvar is taking ships to the east, to look for gold. There is one place left.",
+     "es": "Es más o menos 1036. Tienes dieciocho años y vives en una granja pequeña de Suecia. Un jefe llamado Ingvar se lleva unos barcos al este, a buscar oro. Queda un sitio."
+    }
+   ],
+   "image": "nave",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.62,
+    0.75
+   ],
+   "ask": {
+    "q": {
+     "en": "Do you go?",
+     "es": "¿Vas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes. I want gold",
+       "es": "Sí. Quiero oro"
+      },
+      "echo": {
+       "en": "Then somebody at home will have to buy a stone. Almost none of them came back.",
+       "es": "Entonces alguien en tu casa tendrá que encargar una piedra. Casi ninguno volvió."
+      }
+     },
+     {
+      "text": {
+       "en": "No. I stay here",
+       "es": "No. Me quedo"
+      },
+      "echo": {
+       "en": "Then perhaps you will have to buy a stone for a brother. Almost none of them came back.",
+       "es": "Entonces quizá tengas que encargar una piedra para un hermano. Casi ninguno volvió."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "About twenty-six stones remember that one journey. This is the stone of Harald. “Like men, they travelled far for gold. And in the east, they fed the eagle. They died in the south, in Serkland.”",
+     "es": "Unas veintiséis piedras recuerdan aquel único viaje. Esta es la piedra de Harald. «Como hombres, fueron lejos a por oro. Y en el este dieron de comer al águila. Murieron en el sur, en Serkland»."
+    }
+   ],
+   "image": "harald",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "music": "06_intenso",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "To feed the eagle means to kill people, and leave them there. But most of Ingvar’s men died of disease. And this stone ended up as the doorstep of a cellar, in this castle.",
+     "es": "Dar de comer al águila quiere decir matar gente y dejarla allí. Pero la mayoría de los hombres de Ingvar murieron de enfermedad. Y esta piedra acabó de umbral en la bodega de este castillo."
+    }
+   ],
+   "image": "castillo",
+   "from": [
+    0.28,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Now read the first line again, the one that nobody remembers. “Tola had this stone raised for her son.” Every one of these stones was paid for by somebody who stayed at home.",
+     "es": "Ahora vuelve a leer la primera línea, la que nadie recuerda. «Tola mandó levantar esta piedra por su hijo». Cada una de estas piedras la pagó alguien que se quedó en casa."
+    }
+   ],
+   "image": "harald",
+   "from": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.5
+   ],
+   "chapter": {
+    "en": "Home",
+    "es": "En casa"
+   },
+   "music": "09_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "These are the stones of Estrid. One of them is for her son. Another one is for her husband, who went to Jerusalem, and died in Greece.",
+     "es": "Estas son las piedras de Estrid. Una es para su hijo. Otra es para su marido, que fue a Jerusalén y murió en Grecia."
+    }
+   ],
+   "image": "broby",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This one is a whole family on one rock. The husband drowned. The next one died. The daughter lost her husband, and her child, and married again, and then she died too. In the end, only the mother was left, and she inherited everything. She had it cut in stone, so that nobody could argue.",
+     "es": "Esta es una familia entera en una roca. El marido se ahogó. El siguiente murió. La hija perdió a su marido y a su hijo, se volvió a casar, y luego murió ella. Al final solo quedó la madre, y lo heredó todo. Lo mandó grabar en piedra, para que nadie se lo discutiera."
+    }
+   ],
+   "image": "inga",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Estrid had a grandson, Jarlabanke. He built this road, and he put up stones along it: “in memory of himself, while he was alive”. He did not want to leave it to other people.",
+     "es": "Estrid tuvo un nieto, Jarlabanke. Hizo este camino y le puso piedras: «en memoria de sí mismo, en vida». No quería dejarlo en manos de otros."
+    }
+   ],
+   "image": "puente",
+   "from": [
+    0.86,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.52,
+    0.75
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "By then, many of the stones had a cross on them. The north was becoming Christian. By about 1100, the raids were over, and so were the stones. Many of them ended up in the walls of churches.",
+     "es": "Para entonces, muchas de las piedras llevaban una cruz. El norte se estaba haciendo cristiano. Hacia 1100 se habían acabado los ataques, y también las piedras. Muchas terminaron en los muros de las iglesias."
+    }
+   ],
+   "image": "iglesia",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And Halfdan? We do not know what he was doing in that church. Probably he was one of the emperor’s guards. We do not know if he ever went home.",
+     "es": "¿Y Halfdan? No sabemos qué hacía en aquella iglesia. Probablemente era uno de los guardias del emperador. No sabemos si volvió a casa alguna vez."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     20,
+     54,
+     3.4
+    ],
+    "to": [
+     28.98,
+     41.01,
+     5.5
+    ],
+    "marks": [
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     }
+    ],
+    "date": {
+     "en": "around 1000",
+     "es": "hacia el año 1000"
+    }
+   },
+   "chapter": {
+    "en": "The rail",
+    "es": "La barandilla"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Perhaps there is a stone for him somewhere in Sweden. Perhaps nobody ever knew. So he did what Jarlabanke did. He wrote it himself. And today, you have read it.",
+     "es": "Quizá haya una piedra para él en algún lugar de Suecia. Quizá nadie se enteró nunca. Así que hizo lo mismo que Jarlabanke. Lo escribió él. Y hoy lo has leído tú."
+    }
+   ],
+   "image": "halfdan2",
+   "from": [
+    0.12,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.8
+   ],
+   "after": 4.2
+  }
+ ]
+}

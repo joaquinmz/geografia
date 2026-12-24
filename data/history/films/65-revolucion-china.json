@@ -1,0 +1,718 @@
+{
+ "id": "65-revolucion-china",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Communist Party of China": "#a83c3c",
+  "Republic of China": "#5a7a8a",
+  "Empire of Japan": "#8a7a5a"
+ },
+ "images": {
+  "horno": {
+   "file": "Soil_blast_furnaces.jpg",
+   "author": "Zhang Qingyun",
+   "license": "Public domain",
+   "caption": {
+    "en": "Village furnaces in Henan, 1958",
+    "es": "Hornos de pueblo en Henan, 1958"
+   }
+  },
+  "cixi": {
+   "file": "Empress-Dowager-Cixi1.jpg",
+   "author": "Hubert Vos",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Empress Dowager Cixi",
+    "es": "La emperatriz viuda Cixí"
+   }
+  },
+  "mao13": {
+   "file": "Mao_Zedong_1913.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mao Zedong in 1913",
+    "es": "Mao Zedong en 1913"
+   }
+  },
+  "sun": {
+   "file": "孙中山肖像.jpg",
+   "author": "上海波尔照相馆",
+   "license": "Public domain",
+   "caption": {
+    "en": "Sun Yat-sen",
+    "es": "Sun Yat-sen"
+   }
+  },
+  "marcha": {
+   "file": "1967-10_红军时期夹金山.jpg",
+   "author": "People’s Pictorial",
+   "license": "Public domain",
+   "caption": {
+    "en": "One of the mountains of the Long March",
+    "es": "Una de las montañas de la Larga Marcha"
+   }
+  },
+  "yanan": {
+   "file": "Mao_and_Pang_Dehuai_in_Yan'an.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mao and Peng Dehuai in Yan’an, 1930s",
+    "es": "Mao y Peng Dehuai en Yan’an, años 30"
+   }
+  },
+  "pekin": {
+   "file": "PLA_Enters_Peking.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mao’s army enters Beijing, January 1949",
+    "es": "El ejército de Mao entra en Pekín, enero de 1949"
+   }
+  },
+  "proclama": {
+   "file": "Mao_Proclaiming_New_China.JPG",
+   "author": "Orihara1",
+   "license": "Public domain",
+   "caption": {
+    "en": "Beijing, 1 October 1949",
+    "es": "Pekín, 1 de octubre de 1949"
+   }
+  },
+  "comedor": {
+   "file": "People's_commune_canteen.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A canteen, 1958. The sign says: eat without paying",
+    "es": "Un comedor, 1958. El cartel dice: comer sin pagar"
+   }
+  },
+  "mural": {
+   "file": "A_Great_Leap_Forward_Propaganda_Painting_on_the_Wall_of_a_Rural_House_in_Shanghai.jpg",
+   "author": "Fayhoo",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A painting on a farmhouse, near Shanghai",
+    "es": "Una pintura en una casa de campo, cerca de Shanghái"
+   }
+  },
+  "acero": {
+   "file": "To_outperform_the_steelmaking_plan.jpg",
+   "author": "Li Jiuling",
+   "license": "Public domain",
+   "caption": {
+    "en": "«To beat the steel plan»",
+    "es": "«Para superar el plan del acero»"
+   }
+  },
+  "gorrion": {
+   "file": "Tree-Sparrow-2009-16-02.jpg",
+   "author": "Andreas Trepte",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "A tree sparrow",
+    "es": "Un gorrión molinero"
+   }
+  },
+  "guardias": {
+   "file": "1967-02_1967年的红卫兵.jpg",
+   "author": "People’s Pictorial",
+   "license": "Public domain",
+   "caption": {
+    "en": "Red Guards, 1967",
+    "es": "Guardias Rojos, 1967"
+   }
+  },
+  "deng": {
+   "file": "Deng_Xiaoping.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Deng Xiaoping",
+    "es": "Deng Xiaoping"
+   }
+  },
+  "cola": {
+   "file": "Mao_mausoleum_queue.jpg",
+   "author": "Marcin Białek",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Waiting to see Mao, Beijing",
+    "es": "Cola para ver a Mao, Pekín"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "China, 1958. You run a village, and the harvest is good. But the village next door has just said that theirs was twice as big. Now the telephone rings. It is the city. They want your number.",
+     "es": "China, 1958. Diriges un pueblo y la cosecha es buena. Pero el pueblo de al lado acaba de decir que la suya fue el doble. Y ahora suena el teléfono. Es la ciudad. Quieren tu cifra."
+    }
+   ],
+   "image": "mural",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "music": "10_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [],
+   "image": "mural",
+   "from": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.55
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you say?",
+     "es": "¿Qué dices?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The true number",
+       "es": "La cifra verdadera"
+      },
+      "echo": {
+       "en": "Very brave. Then you are the one village that does not believe in the future.",
+       "es": "Muy valiente. Entonces eres el único pueblo que no cree en el futuro."
+      }
+     },
+     {
+      "text": {
+       "en": "A better number",
+       "es": "Una cifra mejor"
+      },
+      "echo": {
+       "en": "So did almost everybody. And then somebody came to take the grain.",
+       "es": "Eso hizo casi todo el mundo. Y luego vino alguien a llevarse el grano."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Chinese Revolution",
+    "es": "La Revolución china"
+   },
+   "subtitle": {
+    "en": "Good news",
+    "es": "Buenas noticias"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Fifty years before, China was the empire of an old woman. It had lost war after war, and it was poor, and it was angry.",
+     "es": "Cincuenta años antes, China era el imperio de una anciana. Había perdido una guerra tras otra, y era pobre, y estaba furiosa."
+    }
+   ],
+   "image": "cixi",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.65
+   ],
+   "chapter": {
+    "en": "The librarian",
+    "es": "El bibliotecario"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1911, the army rose, and the last emperor fell. This man, Sun Yat-sen, had been trying for years. But the generals took the country, and cut it into pieces.",
+     "es": "En 1911 se levantó el ejército y cayó el último emperador. Este hombre, Sun Yat-sen, llevaba años intentándolo. Pero los generales se quedaron el país y lo cortaron en trozos."
+    }
+   ],
+   "image": "sun",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And this student cut off his pigtail, because it was the sign of the emperor’s servants. He was a farmer’s son. Later he worked in a library in Beijing, and there he read Marx. His name was Mao Zedong.",
+     "es": "Y este estudiante se cortó la trenza, porque era la señal de los siervos del emperador. Era hijo de campesinos. Después trabajó en una biblioteca de Pekín, y allí leyó a Marx. Se llamaba Mao Zedong."
+    }
+   ],
+   "image": "mao13",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In 1927, the government turned on the Communists and started to kill them. They went to the mountains. In 1934, they had to run again. This was the Long March.",
+     "es": "En 1927, el gobierno se volvió contra los comunistas y empezó a matarlos. Se fueron a las montañas. En 1934 tuvieron que huir otra vez. Fue la Larga Marcha."
+    }
+   ],
+   "map": {
+    "year": 1934,
+    "from": [
+     112,
+     30,
+     3.4
+    ],
+    "to": [
+     110,
+     31,
+     4
+    ],
+    "route": [
+     [
+      116,
+      25.9
+     ],
+     [
+      111,
+      26
+     ],
+     [
+      106.9,
+      27.7
+     ],
+     [
+      102.6,
+      26.3
+     ],
+     [
+      102.2,
+      29.9
+     ],
+     [
+      102.6,
+      33.5
+     ],
+     [
+      108.2,
+      36.9
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       116,
+       25.9
+      ],
+      "label": {
+       "en": "They leave from here",
+       "es": "Salen de aquí"
+      }
+     },
+     {
+      "at": [
+       108.2,
+       36.9
+      ],
+      "label": {
+       "en": "Shaanxi",
+       "es": "Shaanxi"
+      }
+     }
+    ],
+    "date": {
+     "en": "1934 – 1935",
+     "es": "1934 – 1935"
+    }
+   },
+   "chapter": {
+    "en": "The march",
+    "es": "La marcha"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They walked for a year. They crossed rivers, and swamps, and mountains of snow. Ninety thousand people started. About eight thousand arrived. But one of those eight thousand was Mao, and now he was the boss.",
+     "es": "Caminaron un año. Cruzaron ríos, pantanos y montañas nevadas. Salieron noventa mil. Llegaron unos ocho mil. Pero uno de esos ocho mil era Mao, y ahora mandaba él."
+    }
+   ],
+   "image": "marcha",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.65,
+    0.6,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Next to him, here, is a general, Peng Dehuai. They were born in the same district. Remember him. He is going to do something very rare.",
+     "es": "A su lado, aquí, hay un general, Peng Dehuai. Nacieron en la misma comarca. Acuérdate de él. Va a hacer algo muy raro."
+    }
+   ],
+   "image": "yanan",
+   "from": [
+    0.25,
+    0.45,
+    0.85
+   ],
+   "to": [
+    0.72,
+    0.42,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They fought the Japanese. Then they fought the government. They promised land to people who had none, and millions followed them. In January 1949, they walked into Beijing.",
+     "es": "Lucharon contra los japoneses. Luego lucharon contra el gobierno. Prometieron tierra a quien no la tenía, y los siguieron millones. En enero de 1949 entraron en Pekín."
+    }
+   ],
+   "image": "pekin",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And on the first of October, the man from the library spoke to a fifth of the world.",
+     "es": "Y el primero de octubre, el hombre de la biblioteca le habló a la quinta parte del mundo."
+    }
+   ],
+   "image": "proclama",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.67,
+    0.5,
+    0.75
+   ],
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "He wanted China to pass Britain in fifteen years. For that, he needed steel. So millions of farmers left the fields, and built furnaces at home. They called it the Great Leap Forward.",
+     "es": "Quería que China adelantara a Gran Bretaña en quince años. Para eso necesitaba acero. Así que millones de campesinos dejaron los campos y construyeron hornos en casa. Lo llamaron el Gran Salto Adelante."
+    }
+   ],
+   "image": "horno",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.7
+   ],
+   "chapter": {
+    "en": "The leap",
+    "es": "El salto"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "There were no more private kitchens. Everybody ate together, and it was free. This sign says it: “Eat without paying.” It was like a party.",
+     "es": "Ya no había cocinas privadas. Todos comían juntos, y era gratis. Lo dice este cartel: «Comer sin pagar». Era como una fiesta."
+    }
+   ],
+   "image": "comedor",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They killed the sparrows too, because sparrows eat grain. But sparrows also eat insects. So the locusts came.",
+     "es": "También mataron a los gorriones, porque los gorriones comen grano. Pero los gorriones también comen insectos. Así que llegaron las langostas."
+    }
+   ],
+   "image": "gorrion",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.42,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And with so many hands at the furnaces, part of the harvest rotted in the fields. But nobody told Beijing. Every village sent good news, and every office made it a little better.",
+     "es": "Y con tantas manos en los hornos, parte de la cosecha se pudrió en el campo. Pero nadie se lo dijo a Pekín. Cada pueblo mandaba buenas noticias, y cada oficina las mejoraba un poco."
+    }
+   ],
+   "image": "acero",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.48,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Then the state took its part. Its part of the number, not of the grain. In some places it took nearly everything. In Xinyang, people starved to death at the doors of the grain stores.",
+     "es": "Entonces el Estado se llevó su parte. Su parte de la cifra, no del grano. En algunos sitios se llevó casi todo. En Xinyang, la gente murió de hambre a las puertas de los almacenes de grano."
+    }
+   ],
+   "image": "mural",
+   "from": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1959, Peng Dehuai was the minister of defence. He learned that people in his own province were starving. And he wrote Mao a letter.",
+     "es": "En 1959, Peng Dehuai era ministro de Defensa. Se enteró de que en su propia provincia la gente se moría de hambre. Y le escribió una carta a Mao."
+    }
+   ],
+   "image": "yanan",
+   "from": [
+    0.72,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.72,
+    0.4,
+    0.6
+   ],
+   "chapter": {
+    "en": "The letter",
+    "es": "La carta"
+   },
+   "music": "09_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Mao took away his job. And after that, who was going to write another letter?",
+     "es": "Mao le quitó el cargo. Y después de eso, ¿quién iba a escribir otra carta?"
+    }
+   ],
+   "image": "proclama",
+   "from": [
+    0.67,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.67,
+    0.43,
+    0.5
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "The famine went on for three years. Nobody knows how many people died. The lowest numbers say fifteen million. Many say thirty. It was one of the worst famines in history. There was some bad weather. But above all, there was fear.",
+     "es": "El hambre duró tres años. Nadie sabe cuánta gente murió. Las cifras más bajas dicen quince millones. Muchas dicen treinta. Fue una de las peores hambrunas de la historia. Hubo algo de mal tiempo. Pero, sobre todo, hubo miedo."
+    }
+   ],
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "The others in the party put things right, quietly. Mao did not forget it. In 1966, he called the young people against them, and against everything old. Students beat their teachers. Children denounced their parents.",
+     "es": "Los demás del partido lo arreglaron, sin hacer ruido. Mao no lo olvidó. En 1966 llamó a los jóvenes contra ellos, y contra todo lo viejo. Los alumnos pegaban a sus profesores. Los hijos denunciaban a sus padres."
+    }
+   ],
+   "image": "guardias",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.75
+   ],
+   "music": "06_intenso",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Everybody carried his words in a little red book. They brought Peng Dehuai to Beijing, and put him in front of a crowd, to be laughed at. He did not live to see the end.",
+     "es": "Todos llevaban sus palabras en un librito rojo. A Peng Dehuai lo llevaron a Pekín y lo pusieron delante de una multitud, para que se rieran de él. No vivió para ver el final."
+    }
+   ],
+   "image": "guardias",
+   "from": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.72,
+    0.45
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Mao died in 1976. Two years later, this man took over, Deng Xiaoping. He had been thrown out as well. He opened the country, and he cleared Peng’s name.",
+     "es": "Mao murió en 1976. Dos años después tomó el mando este hombre, Deng Xiaoping. A él también lo habían echado. Abrió el país y limpió el nombre de Peng."
+    }
+   ],
+   "image": "deng",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.47,
+    0.65
+   ],
+   "chapter": {
+    "en": "The queue",
+    "es": "La cola"
+   },
+   "music": "10_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Mao is still in Beijing, and there is a queue to see him. He gave land to the poorest people on earth. And he let them starve, because the news was always good.",
+     "es": "Mao sigue en Pekín, y hay cola para verlo. Dio tierra a la gente más pobre del mundo. Y la dejó morir de hambre, porque las noticias siempre eran buenas."
+    }
+   ],
+   "image": "cola",
+   "from": [
+    0.08,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In a country of six hundred and fifty million people, one minister wrote down the bad news. That is the number to remember.",
+     "es": "En un país de seiscientos cincuenta millones de personas, un ministro puso por escrito las malas noticias. Esa es la cifra que hay que recordar."
+    }
+   ],
+   "image": "yanan",
+   "from": [
+    0.72,
+    0.4,
+    0.75
+   ],
+   "to": [
+    0.72,
+    0.38,
+    0.5
+   ],
+   "after": 4.2
+  }
+ ]
+}

@@ -1,0 +1,792 @@
+{
+ "id": "a-peloponnesian-war",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Peloponnesian League": "#a85a5a",
+  "Greek City-States": "#5a7aa8"
+ },
+ "images": {
+  "cantera": {
+   "file": "Latomie_dei_Cappuccini_a_Siracusa_1.jpg",
+   "author": "Carmelovunque",
+   "license": "CC0",
+   "caption": {
+    "en": "An old quarry in Syracuse",
+    "es": "Una antigua cantera de Siracusa"
+   }
+  },
+  "corte": {
+   "file": "Taglio_come_l'Orecchio_di_Dionisio.jpg",
+   "author": "Tonio.86",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The walls of the quarry",
+    "es": "Las paredes de la cantera"
+   }
+  },
+  "euripides": {
+   "file": "Marble_bust_of_the_tragedian_Euripides,_Roman_copy_(1st_century_CE)_of_an_original_(330_BCE)._Altes_Museum,_Berlin.jpg",
+   "author": "Osama Shukir Muhammed Amin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Euripides",
+    "es": "Eurípides"
+   }
+  },
+  "atenas": {
+   "file": "Akropolis_by_Leo_von_Klenze.jpg",
+   "author": "Leo von Klenze",
+   "license": "Public domain",
+   "caption": {
+    "en": "Athens, painted in 1846",
+    "es": "Atenas, pintada en 1846"
+   }
+  },
+  "pericles": {
+   "file": "Discurso_funebre_pericles.PNG",
+   "author": "Philipp Foltz",
+   "license": "Public domain",
+   "caption": {
+    "en": "Pericles speaks to Athens",
+    "es": "Pericles habla a Atenas"
+   }
+  },
+  "peste": {
+   "file": "Plague_in_an_Ancient_City_LACMA_AC1997.10.1_(1_of_2).jpg",
+   "author": "Michiel Sweerts",
+   "license": "Public domain",
+   "caption": {
+    "en": "A plague in an ancient city, about 1652",
+    "es": "Una peste en una ciudad antigua, hacia 1652"
+   }
+  },
+  "barco": {
+   "file": "Olympias.1.JPG",
+   "author": "Templar52",
+   "license": "Free use with attribution",
+   "caption": {
+    "en": "A Greek warship, built again",
+    "es": "Un barco de guerra griego, construido de nuevo"
+   }
+  },
+  "tucidides": {
+   "file": "Thucydides_pushkin02.jpg",
+   "author": "shakko",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Thucydides",
+    "es": "Tucídides"
+   }
+  },
+  "troyanas": {
+   "file": "Michel_Martin_Drolling,_Farewell_of_Hecuba_and_Polyxena,_1824_(Musée_Crozatier_au_Puy-en-Velay).JPG",
+   "author": "Michel Martin Drolling",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hecuba loses her daughter, 1824",
+    "es": "Hécuba pierde a su hija, 1824"
+   }
+  },
+  "alcibiades": {
+   "file": "The_return_of_Alcibiades_to_Athens.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Alcibiades",
+    "es": "Alcibíades"
+   }
+  },
+  "desastre": {
+   "file": "Destruction_of_the_Athenian_army_at_Syracuse.jpg",
+   "author": "John Steeple Davis",
+   "license": "Public domain",
+   "caption": {
+    "en": "The end of the army, 413 BC",
+    "es": "El final del ejército, 413 a. C."
+   }
+  },
+  "lisandro": {
+   "file": "Lysander_outside_the_walls_of_Athens_19th_century_lithograph.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lysander outside the walls of Athens",
+    "es": "Lisandro ante los muros de Atenas"
+   }
+  },
+  "muros": {
+   "file": "Lysander_has_the_walls_of_Athens_demolished.jpg",
+   "author": "Ward",
+   "license": "Public domain",
+   "caption": {
+    "en": "The walls come down, 404 BC",
+    "es": "Los muros caen, 404 a. C."
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This garden in Sicily used to be a quarry. In the autumn of 413 BC, seven thousand prisoners were locked up down here. There was no roof, and almost no water. Their dead stayed there with them.",
+     "es": "Este jardín de Sicilia era antes una cantera. En el otoño del 413 antes de Cristo encerraron aquí abajo a siete mil prisioneros. No había techo, y casi no había agua. Sus muertos se quedaban allí con ellos."
+    }
+   ],
+   "image": "cantera",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The story goes that some of them got out. Not because they were rich, or brave. Because they knew some lines by this man, and he wrote for the theatre.",
+     "es": "Cuentan que algunos salieron. No porque fueran ricos, ni valientes. Porque se sabían unos versos de este hombre, y él escribía para el teatro."
+    }
+   ],
+   "image": "euripides",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.7
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Peloponnesian War",
+    "es": "La guerra del Peloponeso"
+   },
+   "subtitle": {
+    "en": "What a line is worth",
+    "es": "Lo que vale un verso"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "They were from Athens. Fifty years before, Athens and Sparta had beaten the Persians together. Then Athens became rich. It had the ships, and other cities paid it to protect them. If they stopped paying, the ships came.",
+     "es": "Eran de Atenas. Cincuenta años antes, Atenas y Esparta habían vencido juntas a los persas. Luego Atenas se hizo rica. Tenía los barcos, y otras ciudades le pagaban para que las protegiera. Si dejaban de pagar, venían los barcos."
+    }
+   ],
+   "image": "atenas",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.75
+   ],
+   "chapter": {
+    "en": "The walls",
+    "es": "Los muros"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Sparta had the best soldiers in Greece, and it was afraid. In 431 BC, it went to war. It was a strange war: one side ruled the land, and the other one ruled the sea.",
+     "es": "Esparta tenía los mejores soldados de Grecia, y tenía miedo. En el 431 antes de Cristo fue a la guerra. Era una guerra extraña: un bando mandaba en la tierra, y el otro, en el mar."
+    }
+   ],
+   "map": {
+    "year": -431,
+    "from": [
+     24,
+     38.5,
+     4.6
+    ],
+    "to": [
+     22.9,
+     37.6,
+     6.4
+    ],
+    "marks": [
+     {
+      "at": [
+       23.73,
+       37.98
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     },
+     {
+      "at": [
+       22.43,
+       37.07
+      ],
+      "label": {
+       "en": "Sparta",
+       "es": "Esparta"
+      }
+     }
+    ],
+    "date": {
+     "en": "431 BC",
+     "es": "431 a. C."
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is Pericles. He told the Athenians to leave their farms, and to come inside the walls. The food would arrive by ship. The Spartans could burn the fields, and shout. Nobody would come out.",
+     "es": "Este es Pericles. Les dijo a los atenienses que dejaran sus campos y se metieran dentro de los muros. La comida llegaría en barco. Los espartanos podían quemar los campos y gritar. Nadie saldría."
+    }
+   ],
+   "image": "pericles",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It was a good plan, and it had one hole in it. In the second year, another thing arrived by ship. It was a plague, in a city full of people. It killed at least one in three. It killed Pericles.",
+     "es": "Era un buen plan, y tenía un agujero. El segundo año llegó otra cosa en barco. Era una peste, en una ciudad llena de gente. Mató al menos a uno de cada tres. Mató a Pericles."
+    }
+   ],
+   "image": "peste",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.8
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Then a city called Mytilene changed sides, and lost. The Athenians were frightened, and angry. They voted: kill every man in it. And that evening, a ship left with the order.",
+     "es": "Entonces una ciudad llamada Mitilene cambió de bando, y perdió. Los atenienses estaban asustados y furiosos. Votaron: matar a todos los hombres. Y esa misma tarde salió un barco con la orden."
+    }
+   ],
+   "map": {
+    "year": -431,
+    "from": [
+     25,
+     38.4,
+     5.2
+    ],
+    "to": [
+     26.4,
+     39.1,
+     7.0
+    ],
+    "route": [
+     [
+      23.65,
+      37.93
+     ],
+     [
+      24.1,
+      37.6
+     ],
+     [
+      25,
+      38.0
+     ],
+     [
+      25.9,
+      38.7
+     ],
+     [
+      26.5,
+      39.05
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       23.73,
+       37.98
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     },
+     {
+      "at": [
+       26.55,
+       39.1
+      ],
+      "label": {
+       "en": "Mytilene",
+       "es": "Mitilene"
+      }
+     }
+    ],
+    "date": {
+     "en": "427 BC",
+     "es": "427 a. C."
+    }
+   },
+   "chapter": {
+    "en": "The second ship",
+    "es": "El segundo barco"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The next morning, many of them had not slept. Some people asked for a new vote. One man said: a city that changes its mind is weak. And you have a vote.",
+     "es": "A la mañana siguiente, muchos no habían dormido. Algunos pidieron votar otra vez. Un hombre dijo: una ciudad que cambia de opinión es débil. Y tú tienes un voto."
+    }
+   ],
+   "image": "pericles",
+   "from": [
+    0.6,
+    0.45,
+    0.75
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.95
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you do?",
+     "es": "¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "An order is an order",
+       "es": "Una orden es una orden"
+      },
+      "echo": {
+       "en": "You lose, by a few hands. They send a second ship, to catch the first one.",
+       "es": "Pierdes, por unas pocas manos. Mandan un segundo barco, a alcanzar al primero."
+      }
+     },
+     {
+      "text": {
+       "en": "Vote again",
+       "es": "Votar otra vez"
+      },
+      "echo": {
+       "en": "You win, by a few hands. They send a second ship, to catch the first one.",
+       "es": "Ganas, por unas pocas manos. Mandan un segundo barco, a alcanzar al primero."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The first one was a day ahead, but it was not in a hurry. Nobody on it liked the order. The second one did not stop. It arrived when the general had already read the letter, and had not done it yet.",
+     "es": "El primero le llevaba un día, pero no tenía prisa. A nadie a bordo le gustaba la orden. El segundo no paró. Llegó cuando el general ya había leído la carta y todavía no la había cumplido."
+    }
+   ],
+   "image": "barco",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.25,
+    0.5,
+    0.9
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "We know this because of this man, Thucydides. He was an Athenian general. He arrived late to one battle, and they threw him out for it. So he had time to talk to both sides, and to write.",
+     "es": "Lo sabemos por este hombre, Tucídides. Era un general ateniense. Llegó tarde a una batalla y por eso lo echaron. Así que tuvo tiempo para hablar con los dos bandos y para escribir."
+    }
+   ],
+   "image": "tucidides",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "chapter": {
+    "en": "The strong",
+    "es": "Los fuertes"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And he wrote down what happened eleven years later, on the island of Melos. It wanted to stay out of the war. And the Athenians answered: “The strong do what they can, and the weak suffer what they must.”",
+     "es": "Y escribió lo que pasó once años después en la isla de Melos. Quería quedarse fuera de la guerra. Y los atenienses contestaron: «Los fuertes hacen lo que pueden, y los débiles sufren lo que deben»."
+    }
+   ],
+   "map": {
+    "year": -431,
+    "from": [
+     24.4,
+     37.4,
+     5.6
+    ],
+    "to": [
+     24.4,
+     36.75,
+     7.4
+    ],
+    "marks": [
+     {
+      "at": [
+       23.73,
+       37.98
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     },
+     {
+      "at": [
+       24.42,
+       36.7
+      ],
+      "label": {
+       "en": "Melos",
+       "es": "Melos"
+      }
+     }
+    ],
+    "date": {
+     "en": "416 BC",
+     "es": "416 a. C."
+    }
+   },
+   "music": "06_intenso",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They killed the men, and sold the women and the children. There was no second ship. And that spring, in the theatre in Athens, Euripides showed them a city after a war. Only the women were left, waiting to be shared out.",
+     "es": "Mataron a los hombres y vendieron a las mujeres y a los niños. No hubo segundo barco. Y esa primavera, en el teatro de Atenas, Eurípides les enseñó una ciudad después de una guerra. Solo quedaban las mujeres, esperando el reparto."
+    }
+   ],
+   "image": "troyanas",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He got second prize. And the city was already thinking about the next island.",
+     "es": "Le dieron el segundo premio. Y la ciudad ya estaba pensando en la isla siguiente."
+    }
+   ],
+   "image": "euripides",
+   "from": [
+    0.5,
+    0.42,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.5
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The idea came from Alcibiades. He was handsome, rich, and very good at talking. He sold them Sicily, an island that most of them could not have found. The fighting had hardly started when they called him back for a trial. He went to Sparta, and helped the enemy.",
+     "es": "La idea fue de Alcibíades. Era guapo, rico y hablaba muy bien. Les vendió Sicilia, una isla que la mayoría no habría sabido encontrar. La lucha apenas había empezado cuando lo llamaron para juzgarlo. Se fue a Esparta y ayudó al enemigo."
+    }
+   ],
+   "image": "alcibiades",
+   "from": [
+    0.85,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.45,
+    0.8
+   ],
+   "chapter": {
+    "en": "The quarry",
+    "es": "La cantera"
+   },
+   "music": "01_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "More than two hundred ships went there in two years. The city was called Syracuse. When it was time to leave, there was an eclipse of the moon. The general was afraid of it, and the priests told him to wait for twenty-seven days.",
+     "es": "En dos años fueron allí más de doscientos barcos. La ciudad se llamaba Siracusa. Cuando llegó la hora de irse hubo un eclipse de luna. Al general le dio miedo, y los sacerdotes le dijeron que esperara veintisiete días."
+    }
+   ],
+   "map": {
+    "year": -431,
+    "from": [
+     19.5,
+     37.8,
+     4.4
+    ],
+    "to": [
+     15.6,
+     37.1,
+     7.0
+    ],
+    "route": [
+     [
+      23.65,
+      37.93
+     ],
+     [
+      23.2,
+      37.3
+     ],
+     [
+      23.3,
+      36.5
+     ],
+     [
+      22.4,
+      36.3
+     ],
+     [
+      21.3,
+      37.2
+     ],
+     [
+      19.9,
+      39.4
+     ],
+     [
+      18.4,
+      39.9
+     ],
+     [
+      17.1,
+      38.9
+     ],
+     [
+      16,
+      37.8
+     ],
+     [
+      15.35,
+      37.1
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       23.73,
+       37.98
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     },
+     {
+      "at": [
+       15.29,
+       37.06
+      ],
+      "label": {
+       "en": "Syracuse",
+       "es": "Siracusa"
+      }
+     }
+    ],
+    "date": {
+     "en": "413 BC",
+     "es": "413 a. C."
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There was no way out after that. They lost the ships in the harbour, and the army on the road. And that is how seven thousand of them came to the quarry.",
+     "es": "Después de eso no había salida. Perdieron los barcos en el puerto y el ejército en el camino. Y así fue como siete mil de ellos llegaron a la cantera."
+    }
+   ],
+   "image": "desastre",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "The people of Syracuse hated Athens. But they loved its theatre. If a prisoner could teach them some lines of Euripides, they let him go. They say that a few of them came home, and went to thank him.",
+     "es": "Los de Siracusa odiaban a Atenas. Pero adoraban su teatro. Si un prisionero les enseñaba unos versos de Eurípides, lo dejaban ir. Cuentan que unos pocos volvieron a casa y fueron a darle las gracias."
+    }
+   ],
+   "image": "corte",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.75
+   ],
+   "music": "09_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The war went on for nine more years. Persia paid for a Spartan fleet, and a man called Lysander used it to destroy the last ships of Athens. Without ships, there was no food. In 404 BC, the city gave up.",
+     "es": "La guerra duró nueve años más. Persia pagó una flota para Esparta, y un hombre llamado Lisandro destruyó con ella los últimos barcos de Atenas. Sin barcos no había comida. En el 404 antes de Cristo, la ciudad se rindió."
+    }
+   ],
+   "image": "lisandro",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.42,
+    0.8
+   ],
+   "chapter": {
+    "en": "The song",
+    "es": "La canción"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Some of the winners wanted to do to Athens what Athens had done to Melos. Burn it, and sell everybody. And then, the story says, there was a dinner, and somebody sang a song from a play. It was by Euripides.",
+     "es": "Algunos vencedores querían hacerle a Atenas lo que Atenas le había hecho a Melos. Quemarla y venderlos a todos. Y entonces, cuenta la historia, hubo una cena, y alguien cantó una canción de una obra. Era de Eurípides."
+    }
+   ],
+   "image": "muros",
+   "from": [
+    0.25,
+    0.47,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.45,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They pulled down the walls. But they could not destroy the city where that song came from. He never knew. He had died two years before.",
+     "es": "Tiraron los muros. Pero no fueron capaces de destruir la ciudad de donde venía aquella canción. Él no lo supo nunca. Había muerto dos años antes."
+    }
+   ],
+   "image": "atenas",
+   "from": [
+    0.6,
+    0.45,
+    0.75
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Athens had walls, ships, and gold, and it lost all of them. Twice, it was saved by the one thing that it gave away.",
+     "es": "Atenas tenía muros, barcos y oro, y lo perdió todo. Dos veces la salvó lo único que había regalado."
+    }
+   ],
+   "image": "cantera",
+   "from": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}

@@ -1,0 +1,682 @@
+{
+ "id": "66-descolonizacion-asia",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Republic of India": "#b8863c",
+  "Islamic Republic of Pakistan": "#4f7d5a",
+  "Empire of Japan": "#a85a4a"
+ },
+ "images": {
+  "hilando": {
+   "file": "Mahatma-Gandhi,_studio,_1931.jpg",
+   "author": "Elliott & Fry",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mohandas Gandhi in 1931",
+    "es": "Mohandas Gandhi en 1931"
+   }
+  },
+  "estudiante": {
+   "file": "Gandhi_student_full.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Gandhi as a law student",
+    "es": "Gandhi, estudiante de Derecho"
+   }
+  },
+  "sal": {
+   "file": "Gandhi_at_Dandi,_5_April_1930.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Gandhi at Dandi, April 1930",
+    "es": "Gandhi en Dandi, abril de 1930"
+   }
+  },
+  "marcha": {
+   "file": "Marche_sel.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Salt March, 1930",
+    "es": "La Marcha de la Sal, 1930"
+   }
+  },
+  "darasana": {
+   "file": "The_attack_of_the_tigress_of_India_on_Dharsana's_salt_factory.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "On the way to the salt works, May 1930",
+    "es": "Camino de las salinas, mayo de 1930"
+   }
+  },
+  "yacarta": {
+   "file": "Indonesia_declaration_of_independence_17_August_1945.jpg",
+   "author": "Frans Mendur",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jakarta, 17 August 1945",
+    "es": "Yakarta, 17 de agosto de 1945"
+   }
+  },
+  "pintada": {
+   "file": "Grafitti_Freedom._Is_for_us_Indenesians_Liberty_or_Death._De_Hollanders_zijn…,_Bestanddeelnr_495-4-6.jpg",
+   "author": "Dutch National Archives",
+   "license": "CC0",
+   "caption": {
+    "en": "Java, 1947",
+    "es": "Java, 1947"
+   }
+  },
+  "juliana": {
+   "file": "Soevereiniteitsoverdracht_Indonesië._Koningin_Juliana_tekent_de_akte,_Bestanddeelnr_934-5295.jpg",
+   "author": "Joop van Bilsen",
+   "license": "CC0",
+   "caption": {
+    "en": "Queen Juliana signs, December 1949",
+    "es": "La reina Juliana firma, diciembre de 1949"
+   }
+  },
+  "ho": {
+   "file": "Giap-Ho.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ho Chi Minh and General Giap, 1945",
+    "es": "Ho Chi Minh y el general Giap, 1945"
+   }
+  },
+  "jinnah": {
+   "file": "Gandhi_Jinnah_1944.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Gandhi and Jinnah, 1944",
+    "es": "Gandhi y Jinnah, 1944"
+   }
+  },
+  "calcuta46": {
+   "file": "Gandhi_Suhrawardy_and_Mujib.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Gandhi in Bengal, 1946",
+    "es": "Gandhi en Bengala, 1946"
+   }
+  },
+  "tren": {
+   "file": "A_refugee_special_train_at_Ambala_Station_during_partition_of_India.jpg",
+   "author": "Government of India",
+   "license": "Public domain",
+   "caption": {
+    "en": "A refugee train at Ambala, 1947",
+    "es": "Un tren de refugiados en Ambala, 1947"
+   }
+  },
+  "tumba": {
+   "file": "Muslim_refugees_in_the_Tomb_of_Humayun.png",
+   "author": "Mydust",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Refugees in Delhi, 1947",
+    "es": "Refugiados en Delhi, 1947"
+   }
+  },
+  "funeral": {
+   "file": "Gandhi_funeral_(cropped).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Delhi, 31 January 1948",
+    "es": "Delhi, 31 de enero de 1948"
+   }
+  },
+  "bandung": {
+   "file": "Plenary_session_during_the_Bandung_Conference.png",
+   "author": "Government of Indonesia",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bandung, April 1955",
+    "es": "Bandung, abril de 1955"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Tonight, the biggest empire in the world is letting go of India. It is the fifteenth of August, 1947. In Delhi, everybody is in the street, singing. But one man is missing.",
+     "es": "Esta noche, el imperio más grande del mundo suelta la India. Es el 15 de agosto de 1947. En Delhi, todo el mundo está en la calle, cantando. Pero falta un hombre."
+    }
+   ],
+   "image": "hilando",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.36,
+    0.65
+   ],
+   "music": "10_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "He has done more than anybody for this day. And he is more than a thousand kilometres away. He is not eating, and he is not celebrating.",
+     "es": "Ha hecho más que nadie por este día. Y está a más de mil kilómetros. No come y no celebra."
+    }
+   ],
+   "image": "hilando",
+   "from": [
+    0.53,
+    0.33,
+    0.6
+   ],
+   "to": [
+    0.53,
+    0.27,
+    0.42
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Asia breaks free",
+    "es": "Asia se libera"
+   },
+   "subtitle": {
+    "en": "The man who was missing",
+    "es": "El hombre que faltaba"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "As a young man, he wanted to be an English gentleman. He studied law in London. Then he went to work in South Africa, and there they threw him off a train, because of his skin.",
+     "es": "De joven quería ser un caballero inglés. Estudió Derecho en Londres. Luego se fue a trabajar a Sudáfrica, y allí lo echaron de un tren por el color de su piel."
+    }
+   ],
+   "image": "estudiante",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.65
+   ],
+   "chapter": {
+    "en": "A handful of salt",
+    "es": "Un puñado de sal"
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "By 1930, he was sixty, and he had found something that hurt every family in India: the tax on salt. It was against the law to pick it up from your own beach. So he walked to the sea. It took him more than three weeks, and thousands of people joined him.",
+     "es": "En 1930 tenía sesenta años, y había encontrado algo que dolía en todas las casas de la India: el impuesto de la sal. Era ilegal cogerla de tu propia playa. Así que fue andando hasta el mar. Tardó más de tres semanas, y se le unieron miles de personas."
+    }
+   ],
+   "image": "marcha",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "On the beach, he picked up a piece of mud, with salt in it. “With this,” he said, “I am shaking the foundations of the British Empire.”",
+     "es": "En la playa cogió un trozo de barro con sal. «Con esto», dijo, «hago temblar los cimientos del Imperio británico»."
+    }
+   ],
+   "image": "sal",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.62,
+    0.68
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "They put him in prison. So the others went to the salt works without him. They walked up to the police, in lines, and the police broke their heads. Nobody raised an arm. Then the next line walked up.",
+     "es": "A él lo metieron en la cárcel. Así que los demás fueron a las salinas sin él. Caminaron hacia la policía, en filas, y la policía les rompió la cabeza. Nadie levantó un brazo. Y entonces avanzó la fila siguiente."
+    }
+   ],
+   "image": "darasana",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.52,
+    0.7
+   ],
+   "music": "01_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [],
+   "image": "darasana",
+   "from": [
+    0.55,
+    0.5,
+    0.75
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.6
+   ],
+   "ask": {
+    "q": {
+     "en": "You are in the next line. What do you do?",
+     "es": "Estás en la fila siguiente. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "I walk",
+       "es": "Camino"
+      },
+      "echo": {
+       "en": "So did they. An American journalist saw it, and more than a thousand newspapers printed it.",
+       "es": "Eso hicieron. Lo vio un periodista americano, y lo publicaron más de mil periódicos."
+      }
+     },
+     {
+      "text": {
+       "en": "I hit back",
+       "es": "Devuelvo el golpe"
+      },
+      "echo": {
+       "en": "Then it is a fight, like all the others, and nobody writes about it. They walked.",
+       "es": "Entonces es una pelea como todas, y nadie escribe sobre ella. Ellos caminaron."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Then came the war. Japan took half of Asia from the Europeans, in a few months. And everybody saw that the white masters could lose.",
+     "es": "Luego llegó la guerra. Japón les quitó media Asia a los europeos en unos meses. Y todo el mundo vio que los amos blancos podían perder."
+    }
+   ],
+   "map": {
+    "year": 1943,
+    "from": [
+     118,
+     6,
+     3
+    ],
+    "to": [
+     112,
+     -2,
+     3.8
+    ],
+    "marks": [
+     {
+      "at": [
+       106.8,
+       -6.2
+      ],
+      "label": {
+       "en": "Jakarta",
+       "es": "Yakarta"
+      }
+     },
+     {
+      "at": [
+       105.8,
+       21
+      ],
+      "label": {
+       "en": "Hanoi",
+       "es": "Hanói"
+      }
+     },
+     {
+      "at": [
+       103.8,
+       1.35
+      ],
+      "label": {
+       "en": "Singapore",
+       "es": "Singapur"
+      }
+     }
+    ],
+    "date": {
+     "en": "1942",
+     "es": "1942"
+    }
+   },
+   "chapter": {
+    "en": "Two days",
+    "es": "Dos días"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In August 1945, Japan gave up. Two days later, in front of a house in Jakarta, this man read a few lines from a piece of paper. His name was Sukarno. And with that, Indonesia said that it was free.",
+     "es": "En agosto de 1945, Japón se rindió. Dos días después, delante de una casa de Yakarta, este hombre leyó unas líneas de un papel. Se llamaba Sukarno. Y con eso, Indonesia dijo que era libre."
+    }
+   ],
+   "image": "yacarta",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.63,
+    0.5,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Two weeks after that, in Hanoi, Ho Chi Minh began with these words: “All men are created equal.” He had taken them from the Americans.",
+     "es": "Dos semanas después, en Hanói, Ho Chi Minh empezó con estas palabras: «Todos los hombres son creados iguales». Las había tomado de los americanos."
+    }
+   ],
+   "image": "ho",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.35,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "But the old masters came back, with soldiers. The Dutch fought for four years, and the French for almost eight. They had just been freed from Hitler. And they went to take away somebody else’s freedom.",
+     "es": "Pero los antiguos amos volvieron, con soldados. Los holandeses lucharon cuatro años, y los franceses casi ocho. Los acababan de liberar de Hitler. Y fueron a quitarle la libertad a otro."
+    }
+   ],
+   "image": "pintada",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In the end, America told the Dutch: leave, or there will be no more money. The queen signed.",
+     "es": "Al final, Estados Unidos les dijo a los holandeses: marchaos, o se acabó el dinero. La reina firmó."
+    }
+   ],
+   "image": "juliana",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.5,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And India? The British were tired and they had no money. They wanted to go, and fast. But the leader of the Muslims, Jinnah, did not trust the Hindu majority. He wanted another country. Gandhi went to see him. They talked, and it came to nothing.",
+     "es": "¿Y la India? Los británicos estaban cansados y sin dinero. Querían irse, y rápido. Pero el líder de los musulmanes, Jinnah, no se fiaba de la mayoría hindú. Quería otro país. Gandhi fue a verlo. Hablaron, y no sirvió de nada."
+    }
+   ],
+   "image": "jinnah",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.5,
+    0.9
+   ],
+   "chapter": {
+    "en": "The line",
+    "es": "La raya"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "So they drew a line across the map. And they did not show it to anybody until two days after the party. Millions of people woke up free, and did not know in which country.",
+     "es": "Así que trazaron una raya en el mapa. Y no se la enseñaron a nadie hasta dos días después de la fiesta. Millones de personas despertaron libres y sin saber en qué país."
+    }
+   ],
+   "map": {
+    "year": 1948,
+    "from": [
+     80,
+     25,
+     3.2
+    ],
+    "to": [
+     76,
+     29,
+     4.2
+    ],
+    "marks": [
+     {
+      "at": [
+       77.2,
+       28.6
+      ],
+      "label": {
+       "en": "Delhi",
+       "es": "Delhi"
+      }
+     },
+     {
+      "at": [
+       74.35,
+       31.55
+      ],
+      "label": {
+       "en": "Lahore",
+       "es": "Lahore"
+      }
+     },
+     {
+      "at": [
+       88.36,
+       22.57
+      ],
+      "label": {
+       "en": "Calcutta",
+       "es": "Calcuta"
+      }
+     }
+    ],
+    "date": {
+     "en": "August 1947",
+     "es": "Agosto de 1947"
+    }
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Then they ran. Muslims went one way, Hindus and Sikhs went the other. More than fourteen million people. On foot, in carts, on the roofs of trains. Hundreds of thousands were killed, by people who had been their neighbours.",
+     "es": "Entonces huyeron. Los musulmanes hacia un lado, los hindúes y los sijs hacia el otro. Más de catorce millones de personas. A pie, en carros, en el techo de los trenes. A cientos de miles los mató gente que había sido vecina suya."
+    }
+   ],
+   "image": "tren",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "That is why he was not in Delhi. He was in Calcutta, where the streets had been full of bodies, and he had stopped eating. He was asking them to stop killing. And there, for a time, they stopped.",
+     "es": "Por eso no estaba en Delhi. Estaba en Calcuta, donde las calles habían estado llenas de cadáveres, y había dejado de comer. Les pedía que dejaran de matar. Y allí, por un tiempo, dejaron de matar."
+    }
+   ],
+   "image": "calcuta46",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "music": "09_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In January, he did it again, in Delhi. He was seventy-eight. Some Hindus thought that he loved the Muslims too much. On the thirtieth, one of them walked up to him in a garden, and shot him three times.",
+     "es": "En enero lo hizo otra vez, en Delhi. Tenía setenta y ocho años. Algunos hindúes pensaban que quería demasiado a los musulmanes. El día 30, uno de ellos se le acercó en un jardín y le disparó tres tiros."
+    }
+   ],
+   "image": "tumba",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "“The light has gone out of our lives,” said Nehru, the prime minister. This time, everybody was in the street, and so was he.",
+     "es": "«La luz se ha ido de nuestras vidas», dijo Nehru, el primer ministro. Esta vez estaba todo el mundo en la calle, y él también."
+    }
+   ],
+   "image": "funeral",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Seven years later, twenty-nine countries of Asia and Africa sat down together in Indonesia. Most of them were newer than their own flags. No European had invited them.",
+     "es": "Siete años después, veintinueve países de Asia y África se sentaron juntos en Indonesia. Casi todos acababan de nacer. No los había invitado ningún europeo."
+    }
+   ],
+   "image": "bandung",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "A piece of mud",
+    "es": "Un trozo de barro"
+   },
+   "music": "10_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The empires had ships, and prisons, and maps. He had a piece of mud. He won, and on the day of the party, he had work to do.",
+     "es": "Los imperios tenían barcos, cárceles y mapas. Él tenía un trozo de barro. Ganó, y el día de la fiesta tenía trabajo."
+    }
+   ],
+   "image": "sal",
+   "from": [
+    0.45,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.42,
+    0.62,
+    0.55
+   ],
+   "after": 4.2
+  }
+ ]
+}

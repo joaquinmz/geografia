@@ -1,0 +1,596 @@
+{
+ "id": "a-an-lushan-rebellion",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Tang Dynasty": "#c9a24a"
+ },
+ "images": {
+  "borrador": {
+   "file": "NPM-故書000060_唐顏真卿祭姪文稿_卷.pdf",
+   "author": "Yan Zhenqing",
+   "license": "Public domain",
+   "caption": {
+    "en": "The draft, by Yan Zhenqing, 758",
+    "es": "El borrador, de Yan Zhenqing, 758"
+   }
+  },
+  "final": {
+   "file": "NPM-故書000060_唐顏真卿祭姪文稿_卷.pdf",
+   "author": "Yan Zhenqing",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last lines of the draft",
+    "es": "Las últimas líneas del borrador"
+   }
+  },
+  "rey": {
+   "file": "Tang-xuanzong.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Emperor Xuanzong",
+    "es": "El emperador Xuanzong"
+   }
+  },
+  "an": {
+   "file": "安祿山.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "An Lushan, in an old novel",
+    "es": "An Lushan, en una novela antigua"
+   }
+  },
+  "guifei": {
+   "file": "Hosoda_Eishi_-_Yang_Gui_Fei.jpg",
+   "author": "Hosoda Eishi",
+   "license": "Public domain",
+   "caption": {
+    "en": "Yang Guifei, painted in Japan",
+    "es": "Yang Guifei, pintada en Japón"
+   }
+  },
+  "camello": {
+   "file": "Camel_with_rider,_earthenware,_Tang_Dynasty.JPG",
+   "author": "PericlesofAthens",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A rider from the west, Tang dynasty",
+    "es": "Un jinete del oeste, dinastía Tang"
+   }
+  },
+  "insulta": {
+   "file": "WUL-ro09_01076_三綱行実図_2_(顔袁罵賊).jpg",
+   "author": "Seol Sun",
+   "license": "Public domain",
+   "caption": {
+    "en": "The governor insults the rebels",
+    "es": "El gobernador insulta a los rebeldes"
+   }
+  },
+  "asedio": {
+   "file": "WUL-ro09_01076_三綱行実図_2_(張許死守).jpg",
+   "author": "Seol Sun",
+   "license": "Public domain",
+   "caption": {
+    "en": "The siege of Suiyang",
+    "es": "El asedio de Suiyang"
+   }
+  },
+  "arquero": {
+   "file": "Tang_Dynasty_-_Archer_on_the_act_of_shooting.jpg",
+   "author": "VK Cheong",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A Tang archer",
+    "es": "Un arquero Tang"
+   }
+  },
+  "huida": {
+   "file": "南宋_佚名_明皇幸蜀圖_軸-Emperor_Xuanzong's_Flight_to_Shu_MET_DP247676_(1to1).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The emperor runs away, 12th century",
+    "es": "El emperador huye, siglo XII"
+   }
+  },
+  "dufu": {
+   "file": "Du_Fu_statue,_Chengdu.jpg",
+   "author": "Somchai Sun",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The poet Du Fu, Chengdu",
+    "es": "El poeta Du Fu, Chengdu"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This paper is full of mistakes. There are blots, and words crossed out. It is a draft, and nobody was meant to see it. It is also one of the most admired pieces of writing in China.",
+     "es": "Este papel está lleno de errores. Hay borrones y palabras tachadas. Es un borrador, y nadie tenía que verlo. También es uno de los textos escritos a mano más admirados de China."
+    }
+   ],
+   "image": "borrador",
+   "from": [
+    0.85,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1
+   ],
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The man who wrote it was the best calligrapher of his time. But that day, he had been sent the head of his nephew.",
+     "es": "El hombre que lo escribió era el mejor calígrafo de su época. Pero aquel día le habían traído la cabeza de su sobrino."
+    }
+   ],
+   "image": "borrador",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.85
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The An Lushan Rebellion",
+    "es": "La rebelión de An Lushan"
+   },
+   "subtitle": {
+    "en": "The crossed-out words",
+    "es": "Las palabras tachadas"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "China, in the year 755. The emperor has been on the throne for more than forty years. The country has never been so rich, and he is bored of governing it. He is in love.",
+     "es": "China, año 755. El emperador lleva más de cuarenta años en el trono. El país nunca ha sido tan rico, y él se ha aburrido de gobernarlo. Está enamorado."
+    }
+   ],
+   "image": "rey",
+   "from": [
+    0.5,
+    0.52,
+    0.95
+   ],
+   "to": [
+    0.55,
+    0.6,
+    0.6
+   ],
+   "chapter": {
+    "en": "The belly",
+    "es": "La barriga"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Her name was Yang Guifei. She had been the wife of his son. She loved lychees, a fruit from the far south, so riders carried them to her day and night, changing horses, while they were still fresh.",
+     "es": "Se llamaba Yang Guifei. Había sido la mujer de su hijo. Le encantaban los lichis, una fruta del extremo sur, así que unos jinetes se los llevaban día y noche, cambiando de caballo, para que llegaran frescos."
+    }
+   ],
+   "image": "guifei",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.42,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The army was not in Chinese hands. It was on the borders, and its generals came from there. The best of them had a father from Central Asia and a Turkish mother. As a young man, he had been caught stealing sheep.",
+     "es": "El ejército no estaba en manos chinas. Estaba en las fronteras, y sus generales venían de allí. El mejor de ellos tenía un padre de Asia Central y una madre turca. De joven lo habían pillado robando ovejas."
+    }
+   ],
+   "image": "camello",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.42,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "An Lushan was enormously fat, and he made the court laugh. What do you keep in that belly, the emperor asked him. Nothing, he said. Only a loyal heart. The emperor gave him three armies.",
+     "es": "An Lushan era gordísimo, y hacía reír a la corte. ¿Qué guardas en esa barriga?, le preguntó el emperador. Nada, dijo él. Solo un corazón leal. El emperador le dio tres ejércitos."
+    }
+   ],
+   "image": "an",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In December 755, he turned them around. In a month, he took the second city of the empire. Town after town opened its gates. In the north, behind his back, a few said no. Two of the governors who said no were cousins.",
+     "es": "En diciembre de 755 les hizo dar la vuelta. En un mes tomó la segunda ciudad del imperio. Una ciudad tras otra le abría las puertas. En el norte, a su espalda, unos pocos dijeron que no. Dos de los gobernadores que dijeron que no eran primos."
+    }
+   ],
+   "map": {
+    "year": 755,
+    "from": [
+     114.5,
+     37.0,
+     4.6
+    ],
+    "to": [
+     112.5,
+     35.5,
+     5.2
+    ],
+    "route": [
+     [
+      116.4,
+      39.9
+     ],
+     [
+      114.9,
+      37.5
+     ],
+     [
+      114.3,
+      35.6
+     ],
+     [
+      112.45,
+      34.62
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       116.4,
+       39.9
+      ],
+      "label": {
+       "en": "Fanyang",
+       "es": "Fanyang"
+      }
+     },
+     {
+      "at": [
+       112.45,
+       34.62
+      ],
+      "label": {
+       "en": "Luoyang",
+       "es": "Luoyang"
+      }
+     },
+     {
+      "at": [
+       108.94,
+       34.27
+      ],
+      "label": {
+       "en": "Chang’an",
+       "es": "Chang’an"
+      }
+     }
+    ],
+    "date": {
+     "en": "December 755",
+     "es": "diciembre de 755"
+    }
+   },
+   "chapter": {
+    "en": "The lonely city",
+    "es": "La ciudad sola"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "One was the calligrapher. The other held a town called Changshan, with his son. They asked the nearest general for help. He did not send it. The town fell in a few days. The governor went on insulting the rebels until they cut out his tongue.",
+     "es": "Uno era el calígrafo. El otro defendía una ciudad llamada Changshan, con su hijo. Pidieron ayuda al general más cercano. No la mandó. La ciudad cayó en pocos días. El gobernador siguió insultando a los rebeldes hasta que le cortaron la lengua."
+    }
+   ],
+   "image": "insulta",
+   "from": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.55
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "There was still one door, a mountain pass in front of the capital. Now you are the old general who holds it. Nobody can get through. But the emperor is impatient. He orders you to come out and fight.",
+     "es": "Quedaba una puerta, un paso de montaña delante de la capital. Ahora tú eres el viejo general que lo defiende. Por ahí no pasa nadie. Pero el emperador está impaciente. Te ordena salir a luchar."
+    }
+   ],
+   "image": "arquero",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.75
+   ],
+   "ask": {
+    "q": {
+     "en": "Do you go out?",
+     "es": "¿Sales?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Stay behind the wall",
+       "es": "Quedarme tras el muro"
+      },
+      "echo": {
+       "en": "Two generals before him had stayed. The emperor had cut off their heads. So he went out, and he lost almost everything in one battle.",
+       "es": "Antes que él, dos generales se habían quedado. El emperador les había cortado la cabeza. Así que salió, y lo perdió casi todo en una batalla."
+      }
+     },
+     {
+      "text": {
+       "en": "Obey, and go out",
+       "es": "Obedecer y salir"
+      },
+      "echo": {
+       "en": "He knew that it was a mistake. But two generals before him had lost their heads for waiting. He went out, and he lost almost everything in one battle.",
+       "es": "Sabía que era un error. Pero a dos generales antes que a él les había costado la cabeza esperar. Salió, y lo perdió casi todo en una batalla."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The emperor ran away at dawn, and he did not tell the city. On the second day, his own soldiers stopped. They would not take another step until she was dead. He was the most powerful man in the world. He said yes.",
+     "es": "El emperador huyó al amanecer, y no avisó a la ciudad. Al segundo día, sus propios soldados se pararon. No darían un paso más hasta que ella muriera. Era el hombre más poderoso del mundo. Dijo que sí."
+    }
+   ],
+   "image": "huida",
+   "from": [
+    0.4,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.3,
+    0.66,
+    0.55
+   ],
+   "music": "09_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the capital, a clerk who wrote poems was a prisoner. He looked out, and he saw that it was spring. “The country is broken,” he wrote. “The mountains and the rivers are still here.”",
+     "es": "En la capital había un prisionero, un funcionario que escribía poemas. Miró fuera y vio que era primavera. «El país está roto», escribió. «Las montañas y los ríos siguen aquí»."
+    }
+   ],
+   "image": "dufu",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.3,
+    0.55
+   ],
+   "chapter": {
+    "en": "The sum",
+    "es": "La cuenta"
+   },
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "An Lushan went blind. He beat his servants, and he was killed in his bed, on the orders of his son. A friend killed the son. And the friend was killed by his own son.",
+     "es": "An Lushan se quedó ciego. Pegaba a sus criados, y lo mataron en la cama por orden de su hijo. Un amigo mató al hijo. Y al amigo lo mató su propio hijo."
+    }
+   ],
+   "image": "an",
+   "from": [
+    0.5,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.48,
+    0.38,
+    0.42
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "It went on for seven years. In this city, they ate the horses, and then the birds, and then the rats. And they held on for ten months, so that the war would not reach the south.",
+     "es": "Duró siete años. En esta ciudad se comieron los caballos, luego los pájaros y luego las ratas. Y aguantaron diez meses, para que la guerra no llegara al sur."
+    }
+   ],
+   "image": "asedio",
+   "from": [
+    0.5,
+    0.55,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Before the war, officials had counted fifty-three million people. After it, they counted seventeen. Do not believe that sum. Many of the missing had not died. There was nobody left to count them. But nobody knows how many had.",
+     "es": "Antes de la guerra, los funcionarios habían contado cincuenta y tres millones de personas. Después contaron diecisiete. No te creas esa resta. Muchos de los que faltaban no habían muerto. Ya no quedaba quien los contara. Pero nadie sabe cuántos sí."
+    }
+   ],
+   "map": {
+    "year": 755,
+    "from": [
+     110.0,
+     33.0,
+     3.6
+    ],
+    "to": [
+     108.5,
+     33.0,
+     4.0
+    ],
+    "date": {
+     "en": "764",
+     "es": "764"
+    }
+   },
+   "music": "01_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "So let us count one. In 758, the calligrapher sent a man to look for his cousin’s family. He came back with the boy’s head. And he sat down to write what you say at a grave.",
+     "es": "Así que contemos a uno. En 758, el calígrafo mandó a un hombre a buscar a la familia de su primo. Volvió con la cabeza del muchacho. Y él se sentó a escribir lo que se dice ante una tumba."
+    }
+   ],
+   "image": "borrador",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.34,
+    0.5,
+    0.95
+   ],
+   "chapter": {
+    "en": "The draft",
+    "es": "El borrador"
+   },
+   "music": "09_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "At the beginning, the writing is calm. Then he gets to the city. He writes, the father. He writes a word, and he covers it with ink. He tries again. The father fell. The son died. The nest was overturned, and the eggs were broken.",
+     "es": "Al principio, la letra es tranquila. Luego llega a la ciudad. Escribe: el padre. Escribe una palabra y la tapa con tinta. Lo intenta otra vez. El padre cayó. El hijo murió. Se volcó el nido y se rompieron los huevos."
+    }
+   ],
+   "image": "borrador",
+   "from": [
+    0.42,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.36,
+    0.52,
+    0.75
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "By the end, he is hardly making letters. If he ever made a clean copy, nobody kept it. For more than twelve hundred years, people have kept this one.",
+     "es": "Hacia el final, apenas hace letras. Si alguna vez lo pasó a limpio, nadie lo guardó. Durante más de mil doscientos años, la gente ha guardado este."
+    }
+   ],
+   "image": "final",
+   "from": [
+    0.8,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.48,
+    0.93
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Fifty-three million, less seventeen million. We will never know the answer. But this is what one of them looks like.",
+     "es": "Cincuenta y tres millones menos diecisiete millones. Nunca sabremos el resultado. Pero esto es lo que ocupa uno."
+    }
+   ],
+   "image": "borrador",
+   "from": [
+    0.36,
+    0.52,
+    0.75
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}
