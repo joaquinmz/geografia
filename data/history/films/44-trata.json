@@ -1,0 +1,677 @@
+{
+ "id": "44-trata",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "plano": {
+   "file": "Brookes_slave_ship,_British_Library_(cropped).jpg",
+   "author": "James Phillips",
+   "license": "Public domain",
+   "caption": {
+    "en": "Plan of the Brookes, a British slave ship, 1789",
+    "es": "Plano del Brookes, un barco negrero británico, 1789"
+   }
+  },
+  "hoja": {
+   "file": "Brookes_slave_ship,_British_Library.jpg",
+   "author": "James Phillips",
+   "license": "Public domain",
+   "caption": {
+    "en": "The poster of the Brookes",
+    "es": "El cartel del Brookes"
+   }
+  },
+  "cubierta": {
+   "file": "Slave_deck_of_the_Marie_Séraphique_rotated.jpg",
+   "author": "René Lhermitte",
+   "license": "Public domain",
+   "caption": {
+    "en": "The French ship Marie-Séraphique",
+    "es": "El barco francés Marie-Séraphique"
+   }
+  },
+  "castillo": {
+   "file": "Elmina_Castle_-_Ghana.jpg",
+   "author": "Damien Halleux Radermecker",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Elmina Castle, Ghana",
+    "es": "El castillo de Elmina, en Ghana"
+   }
+  },
+  "celda": {
+   "file": "Ghana_Elmina_Castle_Slave_Holding_Cell.JPG",
+   "author": "Kurt Dundy",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A cell in Elmina Castle",
+    "es": "Una celda del castillo de Elmina"
+   }
+  },
+  "puerta": {
+   "file": "Ghana_Elmina_Castle_Slave_Export_Gate.JPG",
+   "author": "Kurt Dundy",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The last door, Elmina Castle",
+    "es": "La última puerta, castillo de Elmina"
+   }
+  },
+  "cana": {
+   "file": "Cutting_Sugar_Cane_in_Trinidad,_1836,_lithograph.jpg",
+   "author": "Richard Bridgens",
+   "license": "Public domain",
+   "caption": {
+    "en": "Cutting sugar cane in Trinidad, 1836",
+    "es": "Corte de caña de azúcar en Trinidad, 1836"
+   }
+  },
+  "medalla": {
+   "file": "Official_medallion_of_the_British_Anti-Slavery_Society_(1795).jpg",
+   "author": "Josiah Wedgwood",
+   "license": "Public domain",
+   "caption": {
+    "en": "“Am I not a man and a brother?”",
+    "es": "«¿No soy un hombre y un hermano?»"
+   }
+  },
+  "clarkson": {
+   "file": "Thomas_Clarkson_by_Carl_Frederik_von_Breda.jpg",
+   "author": "Carl Frederik von Breda",
+   "license": "Public domain",
+   "caption": {
+    "en": "Thomas Clarkson",
+    "es": "Thomas Clarkson"
+   }
+  },
+  "incendio": {
+   "file": "Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_révoltés._France_militaire._Martinet_et_Masson.jpg",
+   "author": "Martinet, Masson",
+   "license": "Public domain",
+   "caption": {
+    "en": "The sugar fields burn, Saint-Domingue, 1791",
+    "es": "Arden los campos de azúcar, Saint-Domingue, 1791"
+   }
+  },
+  "belley": {
+   "file": "Anne-Louis_Girodet_De_Roucy-Trioson_-_Portrait_of_J._B._Belley,_Deputy_for_Saint-Domingue_-_WGA09508.jpg",
+   "author": "Anne-Louis Girodet",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jean-Baptiste Belley, born in Africa, elected in Saint-Domingue",
+    "es": "Jean-Baptiste Belley, nacido en África, diputado por Saint-Domingue"
+   }
+  },
+  "combate": {
+   "file": "Combats_entre_les_insurgés_de_Saint-Domingue_et_les_troupes_françaises_envoyées_par_Napoléon_Bonaparte_(1802-1803).jpg",
+   "author": "Auguste Raffet",
+   "license": "Public domain",
+   "caption": {
+    "en": "Haitians against the army of Napoleon",
+    "es": "Haitianos contra el ejército de Napoleón"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In 1781, a British ship called the Zong is running out of water. It is carrying people from Africa to be sold. The owners have insurance.",
+     "es": "En 1781, a un barco británico, el Zong, empieza a faltarle el agua. Lleva gente de África para venderla. Los dueños tienen un seguro."
+    }
+   ],
+   "image": "plano",
+   "from": [
+    0.2,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.8,
+    0.5
+   ],
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "If they die of thirst, nobody pays. If the crew throws them into the sea, it is lost cargo.",
+     "es": "Si los tiran al mar, cuenta como carga perdida. Y la carga perdida se cobra."
+    },
+    {
+     "en": "They threw in about a hundred and thirty.",
+     "es": "Tiraron a unos ciento treinta."
+    }
+   ],
+   "image": "plano",
+   "from": [
+    0.45,
+    0.85,
+    0.35
+   ],
+   "to": [
+    0.75,
+    0.85,
+    0.3
+   ],
+   "cut": "hit",
+   "after": 2.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The slave trade",
+    "es": "La trata de esclavos"
+   },
+   "subtitle": {
+    "en": "Lost cargo",
+    "es": "Carga perdida"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "The Portuguese built this castle in 1482, on the coast of what is now Ghana. They came for gold. It was called the Mine. Then somebody wanted sugar from America, and the castle found something else to sell.",
+     "es": "Los portugueses levantaron este castillo en 1482, en la actual Ghana. Lo llamaron La Mina. Con el tiempo, lo que más se vendía en esta costa eran personas."
+    }
+   ],
+   "image": "castillo",
+   "from": [
+    0.8,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.7
+   ],
+   "chapter": {
+    "en": "The castle",
+    "es": "El castillo"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It worked like a triangle. Cloth, guns and gunpowder went from Europe to Africa. African kings and merchants took them, and paid with prisoners. The prisoners went to America. And the sugar came back to Europe.",
+     "es": "Funcionaba como un triángulo. De Europa iban a África telas, armas y pólvora. Reyes y mercaderes africanos las pagaban con cautivos. Los cautivos iban a América. Y el azúcar volvía a Europa."
+    }
+   ],
+   "map": {
+    "year": 1780,
+    "from": [
+     5,
+     18,
+     2.4
+    ],
+    "to": [
+     -25,
+     8,
+     2.1
+    ],
+    "route": [
+     [
+      -5,
+      49
+     ],
+     [
+      -12,
+      40
+     ],
+     [
+      -18,
+      22
+     ],
+     [
+      -17,
+      12
+     ],
+     [
+      -8,
+      3.8
+     ],
+     [
+      -1.35,
+      4.9
+     ],
+     [
+      -15,
+      1
+     ],
+     [
+      -40,
+      8
+     ],
+     [
+      -62,
+      17
+     ],
+     [
+      -72.2,
+      19.9
+     ],
+     [
+      -66,
+      30
+     ],
+     [
+      -40,
+      42
+     ],
+     [
+      -12,
+      49
+     ],
+     [
+      -5,
+      49
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -2.98,
+       53.4
+      ],
+      "label": {
+       "en": "Europe",
+       "es": "Europa"
+      }
+     },
+     {
+      "at": [
+       -1.35,
+       5.08
+      ],
+      "label": {
+       "en": "Elmina",
+       "es": "Elmina"
+      }
+     },
+     {
+      "at": [
+       -72.2,
+       19.76
+      ],
+      "label": {
+       "en": "Caribbean",
+       "es": "Caribe"
+      }
+     },
+     {
+      "at": [
+       -38.5,
+       -12.97
+      ],
+      "label": {
+       "en": "Brazil",
+       "es": "Brasil"
+      }
+     }
+    ],
+    "date": {
+     "en": "18th century",
+     "es": "Siglo XVIII"
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Some had been taken in wars. Some had been stolen on the road. They waited here, in the dark. On the other side of the wall, there was the sea.",
+     "es": "A unos los habían capturado en guerras. A otros los habían secuestrado. Esperaban aquí, a oscuras. Al otro lado del muro estaba el mar."
+    }
+   ],
+   "image": "celda",
+   "from": [
+    0.85,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.8
+   ],
+   "music": "09_parejo",
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "And this was the last thing in Africa that they touched. It is narrow. You can only go through it one by one.",
+     "es": "Y esto fue lo último que tocaron de África. Es estrecha. Hay que pasar de uno en uno."
+    }
+   ],
+   "image": "puerta",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.5
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "Each man had a space of about one metre eighty by forty centimetres. They were chained in pairs. For weeks. Sometimes, you woke up chained to a dead man.",
+     "es": "Cada hombre tenía un hueco de un metro ochenta por cuarenta centímetros. Iban encadenados de dos en dos. A veces uno pasaba horas encadenado a un muerto."
+    }
+   ],
+   "image": "cubierta",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.9
+   ],
+   "chapter": {
+    "en": "The ship",
+    "es": "El barco"
+   },
+   "music": "06_intenso",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And they fought. On about one ship in every ten, they rose against the crew. So the owners bought more guns, and put nets around the ship, to catch the ones who jumped.",
+     "es": "Y se resistieron. Puede que en uno de cada diez barcos se rebelaran. Los dueños compraron más armas y pusieron redes alrededor del barco para atrapar a los que saltaban."
+    }
+   ],
+   "image": "plano",
+   "from": [
+    0.7,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.5
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Almost thirteen million people were put on those ships. Up to two million died on the way. Most of the others ended here. For sugar, for coffee, for tobacco.",
+     "es": "A casi trece millones de personas las metieron en esos barcos. Hasta dos millones murieron por el camino. A los demás los esperaba esto. Por azúcar, por café, por tabaco."
+    }
+   ],
+   "image": "cana",
+   "from": [
+    0.2,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.7,
+    0.6,
+    0.7
+   ],
+   "music": "02_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In Britain, a few people want to stop it. But nobody has seen inside one of those ships. You have one sheet of paper to change their minds.",
+     "es": "En Gran Bretaña, unos cuantos quieren pararlo. Pero casi nadie ha visto esos barcos por dentro. Tienes una hoja de papel para convencerlos."
+    }
+   ],
+   "image": "hoja",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.5
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you put on it?",
+     "es": "¿Qué pones en ella?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "A terrible story",
+       "es": "Una historia terrible"
+      },
+      "echo": {
+       "en": "They had many. What worked best was a plan.",
+       "es": "Tenían muchas. Lo que más se recordó fue un plano."
+      }
+     },
+     {
+      "text": {
+       "en": "A plan of the ship",
+       "es": "El plano del barco"
+      },
+      "echo": {
+       "en": "Yes. Just a plan, drawn to scale.",
+       "es": "Sí. Un simple plano."
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "The paper",
+    "es": "El papel"
+   },
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Every little figure is a person. There are more than four hundred and fifty. That was the legal number. The same ship had carried six hundred and nine.",
+     "es": "Cada figurita es una persona. La ley dejaba meter a 454. Ese mismo barco había llevado a 609."
+    }
+   ],
+   "image": "plano",
+   "from": [
+    0.6,
+    0.85,
+    0.25
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "“Am I not a man, and a brother?” A former slave called Olaudah Equiano wrote his life, and the whole country read it. He sat in Parliament and listened to them argue about whether people like him were cargo.",
+     "es": "«¿No soy un hombre y un hermano?» Un antiguo esclavo, Olaudah Equiano, escribió su vida. Y fue al Parlamento a escuchar cómo discutían si aquello debía seguir."
+    }
+   ],
+   "image": "medalla",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.4,
+    0.8
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "It took them twenty years. In 1807, Britain made the trade illegal. But not slavery.",
+     "es": "Tardaron unos veinte años. En 1807, Gran Bretaña prohibió la trata. Pero no la esclavitud."
+    }
+   ],
+   "image": "clarkson",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.45,
+    0.28,
+    0.5
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Other people had not waited for Parliament. This was the richest colony in the Caribbean. It made forty percent of the sugar that Britain and France bought. In August 1791, the people who cut the cane set it on fire.",
+     "es": "Otros no esperaron a ningún Parlamento. Esta era la colonia más rica del Caribe. De aquí salía el 40 % del azúcar que compraban Francia y Gran Bretaña. En agosto de 1791, los que cortaban la caña le prendieron fuego."
+    }
+   ],
+   "image": "incendio",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The fire",
+    "es": "El fuego"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They won their freedom. This man had been a slave, and he went to Paris as a member of parliament.",
+     "es": "Ganaron la libertad. Este hombre había sido esclavo, y llegó a París como diputado."
+    }
+   ],
+   "image": "belley",
+   "from": [
+    0.45,
+    0.25,
+    0.55
+   ],
+   "to": [
+    0.42,
+    0.15,
+    0.35
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Napoleon sent an army to take it back. They beat that, too. On the first of January 1804, they gave their country a new name: Haiti.",
+     "es": "Napoleón mandó un ejército para quitársela. También lo vencieron. El 1 de enero de 1804 nació su país: Haití."
+    }
+   ],
+   "image": "combate",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.75
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And then came the bill. In 1825, French warships came to Haiti, and asked for a hundred and fifty million francs. The former slaves had to pay their former owners for what they had lost.",
+     "es": "Y entonces llegó la factura. En 1825, unos barcos de guerra franceses fueron a exigir ciento cincuenta millones de francos. Los antiguos esclavos tenían que pagar a sus antiguos dueños por lo que habían perdido."
+    }
+   ],
+   "image": "cana",
+   "from": [
+    0.75,
+    0.55,
+    0.75
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.9
+   ],
+   "chapter": {
+    "en": "The bill",
+    "es": "La factura"
+   },
+   "music": "09_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "What they had lost was them. Haiti finished paying in 1947.",
+     "es": "Lo que habían perdido eran ellos. Haití terminó de pagar en 1947."
+    }
+   ],
+   "image": "puerta",
+   "from": [
+    0.5,
+    0.55,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.0
+  },
+  {
+   "say": [
+    {
+     "en": "Lost cargo.",
+     "es": "Carga perdida."
+    }
+   ],
+   "image": "plano",
+   "from": [
+    0.55,
+    0.85,
+    0.25
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "music": "10_parejo",
+   "after": 4.2
+  }
+ ]
+}

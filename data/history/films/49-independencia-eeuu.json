@@ -1,0 +1,655 @@
+{
+ "id": "49-independencia-eeuu",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "United States of America": "#3f6ea8",
+  "British Colonial Empire": "#c9493a",
+  "Kingdom of Great Britain": "#c9493a"
+ },
+ "images": {
+  "te": {
+   "file": "Boston_Tea_Party_w.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Boston Tea Party",
+    "es": "El motín del té de Boston"
+   }
+  },
+  "tecolor": {
+   "file": "Boston_Tea_Party_Currier_colored.jpg",
+   "author": "Nathaniel Currier",
+   "license": "Public domain",
+   "caption": {
+    "en": "The tea goes into the harbour, 16 December 1773",
+    "es": "El té va al puerto, 16 de diciembre de 1773"
+   }
+  },
+  "damas": {
+   "file": "Edenton-North-Carolina-women-Tea-boycott-1775.jpg",
+   "author": "Attributed to Philip Dawe",
+   "license": "Public domain",
+   "caption": {
+    "en": "American women promise to drink no tea, an English joke of 1775",
+    "es": "Unas americanas prometen no beber té, burla inglesa de 1775"
+   }
+  },
+  "rey": {
+   "file": "Portrait_of_George_III_by_Johann_Heinrich_von_Hurter.jpg",
+   "author": "Johann Heinrich von Hurter",
+   "license": "Public domain",
+   "caption": {
+    "en": "King George III",
+    "es": "El rey Jorge III"
+   }
+  },
+  "revere": {
+   "file": "J_S_Copley_-_Paul_Revere_(cropped).jpg",
+   "author": "John Singleton Copley",
+   "license": "Public domain",
+   "caption": {
+    "en": "Paul Revere, silversmith of Boston",
+    "es": "Paul Revere, platero de Boston"
+   }
+  },
+  "lex": {
+   "file": "Battle_of_Lexington,_April_19,_1775_(NYPL_b12610192-422627).jpg",
+   "author": "NYPL",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lexington, 19 April 1775",
+    "es": "Lexington, 19 de abril de 1775"
+   }
+  },
+  "estatua": {
+   "file": "Johannes_Adam_Simon_Oertel_Pulling_Down_the_Statue_of_King_George_III,_N.Y.C._ca._1859.jpg",
+   "author": "Johannes Adam Simon Oertel",
+   "license": "Public domain",
+   "caption": {
+    "en": "New York pulls down its king",
+    "es": "Nueva York derriba a su rey"
+   }
+  },
+  "escribe": {
+   "file": "Writing_the_Declaration_of_Independence_1776_cph.3g09904.jpg",
+   "author": "Jean Leon Gerome Ferris",
+   "license": "Public domain",
+   "caption": {
+    "en": "Franklin, Adams and Jefferson",
+    "es": "Franklin, Adams y Jefferson"
+   }
+  },
+  "papel": {
+   "file": "United_States_Declaration_of_Independence.jpg",
+   "author": "Continental Congress",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Declaration of Independence",
+    "es": "La Declaración de Independencia"
+   }
+  },
+  "rio": {
+   "file": "Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg",
+   "author": "Emanuel Leutze",
+   "license": "Public domain",
+   "caption": {
+    "en": "Washington crosses the Delaware",
+    "es": "Washington cruza el Delaware"
+   }
+  },
+  "soldados": {
+   "file": "Soldiers_at_the_siege_of_Yorktown_(1781),_by_Jean-Baptiste-Antoine_DeVerger_(cropped1).png",
+   "author": "Jean-Baptiste-Antoine DeVerger",
+   "license": "Public domain",
+   "caption": {
+    "en": "American soldiers, drawn at Yorktown",
+    "es": "Soldados americanos, dibujados en Yorktown"
+   }
+  },
+  "york": {
+   "file": "John_Trumbull_-_The_Surrender_of_Lord_Cornwallis_at_Yorktown,_October_19,_1781_-_1832.4_-_Yale_University_Art_Gallery.jpg",
+   "author": "John Trumbull",
+   "license": "Public domain",
+   "caption": {
+    "en": "The surrender at Yorktown, 1781",
+    "es": "La rendición de Yorktown, 1781"
+   }
+  },
+  "granja": {
+   "file": "Junius_Brutus_Stearns_-_George_Washington_as_Farmer_at_Mount_Vernon.jpg",
+   "author": "Junius Brutus Stearns",
+   "license": "Public domain",
+   "caption": {
+    "en": "Washington at Mount Vernon",
+    "es": "Washington en Mount Vernon"
+   }
+  },
+  "dimite": {
+   "file": "General_George_Washington_Resigning_his_Commission.jpg",
+   "author": "John Trumbull",
+   "license": "Public domain",
+   "caption": {
+    "en": "Washington gives back his command, 1783",
+    "es": "Washington devuelve el mando, 1783"
+   }
+  },
+  "wash": {
+   "file": "Gilbert_Stuart_Williamstown_Portrait_of_George_Washington_(3x4_cropped).jpg",
+   "author": "Gilbert Stuart",
+   "license": "Public domain",
+   "caption": {
+    "en": "George Washington",
+    "es": "George Washington"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Boston, a December night in 1773. Men in disguise are breaking open boxes on a ship. For three hours, they throw tea into the sea.",
+     "es": "Boston, una noche de diciembre de 1773. Unos hombres disfrazados rompen cajas en un barco. Durante tres horas tiran té al mar."
+    }
+   ],
+   "image": "te",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Everybody knows that story. They were angry about the price of tea. Except that this tea was cheap.",
+     "es": "Todo el mundo conoce esa historia. Estaban enfadados por el precio del té. Solo que ese té era barato."
+    }
+   ],
+   "image": "tecolor",
+   "from": [
+    0.35,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "American independence",
+    "es": "La independencia de Estados Unidos"
+   },
+   "subtitle": {
+    "en": "Cheap tea",
+    "es": "Té barato"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "There were thirteen British colonies on this coast. Each person paid the king about one shilling a year. In Britain, each person paid twenty-six.",
+     "es": "En esta costa había trece colonias británicas. Cada persona pagaba al rey más o menos un chelín al año. En Gran Bretaña pagaba veintiséis."
+    }
+   ],
+   "map": {
+    "year": 1760,
+    "from": [
+     -40,
+     45,
+     2.3
+    ],
+    "to": [
+     -72,
+     41,
+     3.9
+    ],
+    "marks": [
+     {
+      "at": [
+       -0.13,
+       51.5
+      ],
+      "label": {
+       "en": "London",
+       "es": "Londres"
+      }
+     },
+     {
+      "at": [
+       -71.06,
+       42.36
+      ],
+      "label": {
+       "en": "Boston",
+       "es": "Boston"
+      }
+     },
+     {
+      "at": [
+       -75.16,
+       39.95
+      ],
+      "label": {
+       "en": "Philadelphia",
+       "es": "Filadelfia"
+      }
+     }
+    ],
+    "date": {
+     "en": "1773",
+     "es": "1773"
+    }
+   },
+   "chapter": {
+    "en": "The tax",
+    "es": "El impuesto"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But Britain had fought a huge war, partly for them, and it was in debt. So London sent them a bill. One tax, then another, then another.",
+     "es": "Pero Gran Bretaña había librado una guerra enorme, en parte por ellos, y tenía deudas. Así que Londres les mandó la factura. Un impuesto, y luego otro, y luego otro."
+    }
+   ],
+   "image": "rey",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "They did not say that it was too much. They said that nobody had asked them. There was not one American in Parliament. So they stopped buying. They drank Dutch tea, from smugglers.",
+     "es": "No decían que fuera demasiado. Decían que nadie les había preguntado. No había ni un americano en el Parlamento. Así que dejaron de comprar. Bebían té holandés, de contrabando."
+    }
+   ],
+   "image": "damas",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "And then London had a clever idea. It made its own tea cheaper than the smugglers’ tea. With a very small tax inside. Threepence.",
+     "es": "Y entonces a Londres se le ocurrió algo muy listo. Puso su té más barato que el de los contrabandistas. Con un impuesto muy pequeño dentro. Tres peniques."
+    }
+   ],
+   "image": "tecolor",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.7
+   ],
+   "ask": {
+    "q": {
+     "en": "The ship is in the harbour. Do you buy it?",
+     "es": "El barco está en el puerto. ¿Lo compras?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes, it is cheap",
+       "es": "Sí, es barato"
+      },
+      "echo": {
+       "en": "That was the trap. If you drink it, you have accepted the tax.",
+       "es": "Esa era la trampa. Si lo bebes, has aceptado el impuesto."
+      }
+     },
+     {
+      "text": {
+       "en": "No, not even for free",
+       "es": "No, ni regalado"
+      },
+      "echo": {
+       "en": "That is what Boston said. If you drink it, you have accepted the tax.",
+       "es": "Eso dijo Boston. Si lo bebes, has aceptado el impuesto."
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "London closed the port of Boston, and sent soldiers. One night in April 1775, seven hundred of them went out to take the rebels’ weapons. This man, who made teapots, rode ahead to warn everybody.",
+     "es": "Londres cerró el puerto de Boston y mandó soldados. Una noche de abril de 1775, setecientos salieron a quitarles las armas a los rebeldes. Este hombre, que hacía teteras, cabalgó por delante para avisar a todos."
+    }
+   ],
+   "image": "revere",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "chapter": {
+    "en": "The shot",
+    "es": "El disparo"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "At sunrise, in Lexington, a few dozen neighbours were standing on the grass. Somebody fired. Nobody knows who. Eight of them died.",
+     "es": "Al amanecer, en Lexington, unas decenas de vecinos esperaban de pie en la hierba. Alguien disparó. Nadie sabe quién. Murieron ocho."
+    }
+   ],
+   "image": "lex",
+   "from": [
+    0.3,
+    0.47,
+    0.85
+   ],
+   "to": [
+    0.65,
+    0.47,
+    0.7
+   ],
+   "music": "06_intenso",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The next summer, a man of thirty-three wrote the reasons down. “All men are created equal.” Thomas Jefferson had slaves. In his first version, he attacked the slave trade. The others took that part out.",
+     "es": "El verano siguiente, un hombre de treinta y tres años escribió los motivos. «Todos los hombres son creados iguales». Thomas Jefferson tenía esclavos. En su primera versión atacaba la trata. Los demás quitaron esa parte."
+    }
+   ],
+   "image": "escribe",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.4,
+    0.6
+   ],
+   "music": "02_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "It was a dangerous thing to sign. In London, the word for it was treason.",
+     "es": "Firmar aquello era peligroso. En Londres se llamaba traición."
+    }
+   ],
+   "image": "papel",
+   "from": [
+    0.5,
+    0.3,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.2,
+    0.45
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In New York, they read it aloud. Then they went and pulled down the king.",
+     "es": "En Nueva York lo leyeron en voz alta. Y luego fueron y derribaron al rey."
+    }
+   ],
+   "image": "estatua",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.35,
+    0.7
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And then they began to lose. New York went. The army was melting away. So, one night in late December, Washington crossed a frozen river, and attacked by surprise.",
+     "es": "Y entonces empezaron a perder. Cayó Nueva York. El ejército se deshacía. Así que una noche, a finales de diciembre, Washington cruzó un río helado y atacó por sorpresa."
+    }
+   ],
+   "image": "rio",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.7
+   ],
+   "chapter": {
+    "en": "The war",
+    "es": "La guerra"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Look at the man on the left. By the end, about one soldier in ten was black. The British had promised freedom to the slaves who came over to them. So Washington changed his mind, and let them fight for him.",
+     "es": "Mira al hombre de la izquierda. Al final, más o menos un soldado de cada diez era negro. Los británicos habían prometido la libertad a los esclavos que se pasaran a su bando. Así que Washington cambió de idea y los dejó luchar en el suyo."
+    }
+   ],
+   "image": "soldados",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.17,
+    0.42,
+    0.75
+   ],
+   "music": "02_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "It ended here, at Yorktown, in 1781. The American army was in front. The French army was next to it. And behind the British, on the sea, there were French ships.",
+     "es": "Terminó aquí, en Yorktown, en 1781. Delante estaba el ejército americano. Al lado, el francés. Y detrás de los británicos, en el mar, había barcos franceses."
+    }
+   ],
+   "image": "york",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.75
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "The British general said that he was ill. He sent another man with his sword. That man offered it to the French.",
+     "es": "El general británico dijo que estaba enfermo. Mandó a otro con su espada. Y ese otro se la ofreció al francés."
+    },
+    {
+     "en": "The Frenchman pointed at Washington.",
+     "es": "El francés señaló a Washington."
+    }
+   ],
+   "image": "york",
+   "from": [
+    0.55,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.5
+   ],
+   "after": 2.0
+  },
+  {
+   "say": [
+    {
+     "en": "He could have been a king. Instead, he gave back his command, and went home.",
+     "es": "Podría haber sido rey. En vez de eso, devolvió el mando y se fue a casa."
+    }
+   ],
+   "image": "dimite",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.75
+   ],
+   "chapter": {
+    "en": "The bill",
+    "es": "La factura"
+   },
+   "music": "10_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Home was a farm, with more than a hundred slaves. He left them their freedom in his will. For after his death.",
+     "es": "Su casa era una finca con más de cien esclavos. Les dejó la libertad en su testamento. Para cuando él ya no estuviera."
+    }
+   ],
+   "image": "granja",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.82,
+    0.45,
+    0.75
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Then they made him president. The new country had debts from the war. And so it needed money. And so it put a tax on whiskey.",
+     "es": "Luego lo hicieron presidente. El país nuevo tenía deudas de la guerra. Así que necesitaba dinero. Así que puso un impuesto al whisky."
+    }
+   ],
+   "image": "wash",
+   "from": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "The farmers of Pennsylvania refused to pay. And Washington got on his horse, and led an army against them.",
+     "es": "Los campesinos de Pensilvania se negaron a pagar. Y Washington se subió al caballo y llevó un ejército contra ellos."
+    }
+   ],
+   "image": "wash",
+   "from": [
+    0.46,
+    0.42,
+    0.65
+   ],
+   "to": [
+    0.46,
+    0.45,
+    1
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "This time, somebody had asked them.",
+     "es": "Esta vez, alguien sí les había preguntado."
+    }
+   ],
+   "image": "tecolor",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}
