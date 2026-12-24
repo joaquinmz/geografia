@@ -1,0 +1,632 @@
+{
+ "id": "43-tokugawa",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Tokugawa Shogunate": "#3f6ea8"
+ },
+ "images": {
+  "ola": {
+   "file": "The_Great_Wave_off_Kanagawa_LACMA_M.81.91.2_(1_of_2).jpg",
+   "author": "Katsushika Hokusai",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Great Wave, by Hokusai, 1831",
+    "es": "La gran ola, de Hokusai, 1831"
+   }
+  },
+  "ieyasu": {
+   "file": "Tokugawa_Ieyasu2.JPG",
+   "author": "Kanō Tan’yū",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tokugawa Ieyasu",
+    "es": "Tokugawa Ieyasu"
+   }
+  },
+  "batalla": {
+   "file": "Sekigaharascreen.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The battle of Sekigahara, 1600",
+    "es": "La batalla de Sekigahara, 1600"
+   }
+  },
+  "himeji": {
+   "file": "Himeji_castle_in_may_2015.jpg",
+   "author": "Nikos Kitsakis",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Himeji Castle",
+    "es": "El castillo de Himeji"
+   }
+  },
+  "edo": {
+   "file": "Edo_P.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Edo in the seventeenth century",
+    "es": "Edo en el siglo XVII"
+   }
+  },
+  "puente": {
+   "file": "Hiroshige_le_pont_Nihonbashi_à_l'aube.jpg",
+   "author": "Utagawa Hiroshige",
+   "license": "Public domain",
+   "caption": {
+    "en": "A lord leaves Edo at dawn, by Hiroshige",
+    "es": "Un señor sale de Edo al amanecer, de Hiroshige"
+   }
+  },
+  "fuego": {
+   "file": "Meireki_fire.JPG",
+   "author": "Tashiro Yukiharu",
+   "license": "Public domain",
+   "caption": {
+    "en": "The great fire of Edo, 1657",
+    "es": "El gran incendio de Edo, 1657"
+   }
+  },
+  "bahia": {
+   "file": "DejimaInNagasakiBay.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Dejima, in the bay of Nagasaki",
+    "es": "Dejima, en la bahía de Nagasaki"
+   }
+  },
+  "maqueta": {
+   "file": "Dejima-scale-model.jpg",
+   "author": "Howcheng",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A model of Dejima",
+    "es": "Una maqueta de Dejima"
+   }
+  },
+  "fiesta": {
+   "file": "Grote_partij_bij_het_opperhoofd_van_Dejima.jpg",
+   "author": "Kawahara Keiga",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Dutch party on Dejima",
+    "es": "Una fiesta holandesa en Dejima"
+   }
+  },
+  "peine": {
+   "file": "Flickr_-_…trialsanderrors_-_Utamaro,_Kushi_(Comb),_ca._1785.jpg",
+   "author": "Kitagawa Utamaro",
+   "license": "Public domain",
+   "caption": {
+    "en": "A woman with a comb, by Utamaro",
+    "es": "Una mujer con un peine, de Utamaro"
+   }
+  },
+  "actor": {
+   "file": "Toshusai_Sharaku-_Otani_Oniji,_1794.jpg",
+   "author": "Sharaku",
+   "license": "Public domain",
+   "caption": {
+    "en": "An actor, by Sharaku, 1794",
+    "es": "Un actor, de Sharaku, 1794"
+   }
+  },
+  "viejo": {
+   "file": "Hokusai_as_an_old_man.jpg",
+   "author": "Hokusai",
+   "license": "CC0",
+   "caption": {
+    "en": "Hokusai as an old man",
+    "es": "Hokusai de anciano"
+   }
+  },
+  "perry": {
+   "file": "Naval_expedition_to_Japan_under_Commodore_M._C._Perry.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The American ships in Japan",
+    "es": "Los barcos americanos en Japón"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This is the most famous picture ever made in Japan. It was made when Japan was closed. Foreigners could not come in. The Japanese could not go out.",
+     "es": "Esta es la imagen más famosa de Japón. Se hizo cuando Japón estaba cerrado. Los extranjeros no podían entrar. Los japoneses no podían salir."
+    }
+   ],
+   "image": "ola",
+   "from": [
+    0.78,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.45,
+    0.9
+   ],
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So look at the blue. That blue is not Japanese.",
+     "es": "Pues mira el azul. Ese azul no es japonés."
+    }
+   ],
+   "image": "ola",
+   "from": [
+    0.28,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.28,
+    0.35,
+    0.3
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Tokugawa Japan",
+    "es": "El Japón de los Tokugawa"
+   },
+   "subtitle": {
+    "en": "A foreign blue",
+    "es": "Un azul extranjero"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "It begins with a boy of five. His father, a small lord, sends him away as a hostage. On the road, an enemy steals him. “Do what I say, or I kill your son.” And his father answers: “Then kill him.”",
+     "es": "Todo empieza con un niño de cinco años. Su padre, un señor pequeño, lo manda como rehén. Por el camino, un enemigo lo roba. «Obedece, o mato a tu hijo». Y el padre responde: «Pues mátalo»."
+    }
+   ],
+   "image": "ieyasu",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.52,
+    0.6
+   ],
+   "chapter": {
+    "en": "The hostage",
+    "es": "El rehén"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They did not kill him. His name was Ieyasu, and he learned to wait.",
+     "es": "No lo mataron. Se llamaba Ieyasu, y aprendió a esperar."
+    }
+   ],
+   "image": "ieyasu",
+   "from": [
+    0.45,
+    0.52,
+    0.55
+   ],
+   "to": [
+    0.44,
+    0.47,
+    0.3
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "He waited more than fifty years. In 1600, in the fog, two halves of Japan met in one valley. In the middle of it all, a young general changed sides, and attacked his friends from behind.",
+     "es": "Esperó más de cincuenta años. En 1600, entre la niebla, medio Japón se enfrentó al otro medio en un valle. Y un general se cambió de bando y atacó a los suyos por la espalda."
+    }
+   ],
+   "image": "batalla",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.5,
+    0.9
+   ],
+   "music": "06_intenso",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Ieyasu had won Japan. But the country was full of lords, with castles like this one, and they had been fighting for more than a century.",
+     "es": "Ieyasu había ganado Japón. Pero el país estaba lleno de señores con castillos como este, y todos tenían su ejército."
+    }
+   ],
+   "image": "himeji",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.35,
+    0.7
+   ],
+   "ask": {
+    "q": {
+     "en": "How do you stop them from rebelling?",
+     "es": "¿Cómo evitas que se rebelen?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Kill them all",
+       "es": "Matarlos a todos"
+      },
+      "echo": {
+       "en": "His family found something cheaper.",
+       "es": "Su familia encontró algo más barato."
+      }
+     },
+     {
+      "text": {
+       "en": "Invite their families to stay",
+       "es": "Invitar a sus familias a quedarse"
+      },
+      "echo": {
+       "en": "Exactly. And never let them go home.",
+       "es": "Exacto. Y no dejarlas volver a casa."
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Every lord had to live in the capital every other year. And when he went home, his wife and his children stayed. The boy who had been a hostage left behind a whole country of hostages.",
+     "es": "Cada señor tenía que vivir en la capital un año de cada dos. Y cuando volvía a su tierra, su mujer y sus hijos se quedaban. El niño rehén dejó un país entero de rehenes."
+    }
+   ],
+   "image": "puente",
+   "from": [
+    0.6,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.7
+   ],
+   "music": "02_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "It worked. There was peace for about two hundred and fifty years. And the capital, a fishing village called Edo, became the biggest city on Earth. Today, we call it Tokyo.",
+     "es": "Funcionó. Hubo unos doscientos cincuenta años de paz. Y la capital, un pueblo de pescadores llamado Edo, llegó a ser la ciudad más grande de la Tierra. Hoy se llama Tokio."
+    }
+   ],
+   "image": "edo",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.4,
+    0.8
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "But there was one more danger. Portuguese and Spanish priests had been here for years, and many Japanese were now Christians. In 1637, forty thousand people rose in the south, and most of them prayed to Christ.",
+     "es": "Pero quedaba un peligro. Los curas portugueses y españoles llevaban años aquí, y muchos japoneses eran cristianos. En 1637, en el sur, se levantaron cuarenta mil campesinos, casi todos cristianos."
+    }
+   ],
+   "map": {
+    "year": 1640,
+    "from": [
+     125,
+     25,
+     3.2
+    ],
+    "to": [
+     130.5,
+     32.5,
+     5.2
+    ],
+    "marks": [
+     {
+      "at": [
+       129.87,
+       32.75
+      ],
+      "label": {
+       "en": "Nagasaki",
+       "es": "Nagasaki"
+      }
+     },
+     {
+      "at": [
+       139.75,
+       35.68
+      ],
+      "label": {
+       "en": "Edo",
+       "es": "Edo"
+      }
+     }
+    ],
+    "date": {
+     "en": "1637",
+     "es": "1637"
+    }
+   },
+   "chapter": {
+    "en": "The door",
+    "es": "La puerta"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The shogun crushed them, and he locked the country. Being a Christian meant death. Only one little door stayed open for Europe. It is that island, the shape of a fan.",
+     "es": "El sogún los aplastó y cerró el país. Ser cristiano se pagaba con la muerte. Para Europa solo quedó una puertecita: esa isla con forma de abanico."
+    }
+   ],
+   "image": "bahia",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.65,
+    0.7
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "It was called Dejima, and it was not much bigger than a football field. About twenty Dutchmen lived on it. There was one bridge, with guards on both sides. One of the visitors called it a jail.",
+     "es": "Se llamaba Dejima y era poco más grande que un campo de fútbol. Vivían unos veinte holandeses. Había un puente con guardias a los dos lados. Uno de los que pasó por allí la llamó cárcel."
+    }
+   ],
+   "image": "maqueta",
+   "from": [
+    0.8,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.8
+   ],
+   "music": "01_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "When they went to see the shogun, one of them made the Dutchmen sing and dance for him. But they also brought books. First came the medicine and the stars. And then came everything else.",
+     "es": "Cuando iban a ver al sogún, uno de ellos les hacía cantar y bailar. Pero también traían libros. De medicina, de astronomía. Y Japón los leyó."
+    }
+   ],
+   "image": "fiesta",
+   "from": [
+    0.2,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.52,
+    0.65
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Edo burned down again and again. In 1657, a hundred thousand people died. When you live in a city like that, you learn to enjoy today.",
+     "es": "Edo se quemó una y otra vez. En 1657 murieron unas cien mil personas. En una ciudad así se aprende a disfrutar de hoy."
+    }
+   ],
+   "image": "fuego",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.35,
+    0.7
+   ],
+   "chapter": {
+    "en": "The floating world",
+    "es": "El mundo flotante"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They called it the floating world: theatre, music, fashion, pretty things. They were ordinary people, with a little money, and they wanted pictures.",
+     "es": "Lo llamaban el mundo flotante: teatro, música, diversión. Era gente corriente, con algo de dinero, y quería cuadros."
+    }
+   ],
+   "image": "actor",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.58,
+    0.28,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So the artists cut them in wood, and printed them on paper. This was not art for palaces. It was art for your wall.",
+     "es": "Así que los artistas los tallaban en madera y los imprimían en papel. No era arte para palacios. Era arte para la pared de casa."
+    }
+   ],
+   "image": "peine",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.45,
+    0.55
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "This is Hokusai. He is about seventy. He says that nothing that he drew before that age is worth anything. And now, he has a new colour.",
+     "es": "Este es Hokusai. Tiene unos setenta años. Dice que nada de lo que dibujó antes de esa edad vale la pena. Y ahora tiene un color nuevo."
+    }
+   ],
+   "image": "viejo",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.22,
+    0.42
+   ],
+   "chapter": {
+    "en": "The blue",
+    "es": "El azul"
+   },
+   "music": "10_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "It had come on a Dutch ship. In Japan, they called it Berlin blue.",
+     "es": "Había llegado de Holanda. En Japón lo llamaban azul de Berlín."
+    }
+   ],
+   "image": "bahia",
+   "from": [
+    0.85,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.74,
+    0.65,
+    0.5
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "The colour came through the little door. So did the trick that makes the mountain look so small, and so far away. It is Mount Fuji. The biggest thing in Japan, under a wave.",
+     "es": "El color vino de fuera. Y también el truco que hace que la montaña parezca tan pequeña y tan lejana. Es el monte Fuji. Lo más alto de Japón, debajo de una ola."
+    }
+   ],
+   "image": "ola",
+   "from": [
+    0.25,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.63,
+    0.68,
+    0.35
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Twenty-two years later, American warships came into the same bay. This time, the door was not little, and nobody could close it.",
+     "es": "Veintidós años después, unos barcos de guerra americanos entraron en esa misma bahía. Esta vez, nadie pudo cerrar la puerta."
+    }
+   ],
+   "image": "perry",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.45,
+    0.85
+   ],
+   "music": "06_intenso",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "There are three boats under that wave. There are thirty men in them, and nobody has looked up yet.",
+     "es": "Debajo de esa ola hay tres barcas. En ellas van treinta hombres."
+    }
+   ],
+   "image": "ola",
+   "from": [
+    0.62,
+    0.7,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "music": "10_parejo",
+   "after": 4.2
+  }
+ ]
+}

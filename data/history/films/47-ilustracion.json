@@ -1,0 +1,635 @@
+{
+ "id": "47-ilustracion",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of France": "#3f6ea8"
+ },
+ "images": {
+  "diderot": {
+   "file": "Denis_Diderot_by_Louis-Michel_van_Loo.jpg",
+   "author": "Louis-Michel van Loo",
+   "license": "Public domain",
+   "caption": {
+    "en": "Denis Diderot",
+    "es": "Denis Diderot"
+   }
+  },
+  "viejo": {
+   "file": "Dmitry_Levitzky,_Denis_Diderot,_1773,_Musée_d'Art_et_Histoire_de_Genève_1829-0009.jpeg",
+   "author": "Dmitry Levitzky",
+   "license": "Public domain",
+   "caption": {
+    "en": "Diderot in Russia, 1773",
+    "es": "Diderot en Rusia, 1773"
+   }
+  },
+  "pagina": {
+   "file": "Encyclopedie_de_D'Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg",
+   "author": "Diderot, d’Alembert",
+   "license": "Public domain",
+   "caption": {
+    "en": "The first page of the Encyclopédie, 1751",
+    "es": "La primera página de la Enciclopedia, 1751"
+   }
+  },
+  "arbol": {
+   "file": "ENC_SYSTEME_FIGURE.jpeg",
+   "author": "Diderot, d’Alembert",
+   "license": "Public domain",
+   "caption": {
+    "en": "All human knowledge, on one page",
+    "es": "Todo el saber humano, en una página"
+   }
+  },
+  "verdad": {
+   "file": "Encyclopedie_frontispice_full.jpg",
+   "author": "Benoît-Louis Prévost",
+   "license": "Public domain",
+   "caption": {
+    "en": "Reason takes the veil off Truth",
+    "es": "La Razón le quita el velo a la Verdad"
+   }
+  },
+  "salon": {
+   "file": "Les_salons_au_XVIIIe_siècle_-_Histoire_Image.jpg",
+   "author": "Anicet Lemonnier",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Paris salon, painted in 1812",
+    "es": "Un salón de París, pintado en 1812"
+   }
+  },
+  "bastilla": {
+   "file": "Bastille_1715.jpg",
+   "author": "Rigaud",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Bastille, Paris",
+    "es": "La Bastilla, París"
+   }
+  },
+  "voltaire": {
+   "file": "Jean-Antoine_Houdon,_Voltaire,_1778,_NGA_1266.jpg",
+   "author": "Jean-Antoine Houdon",
+   "license": "CC0",
+   "caption": {
+    "en": "Voltaire, 1778",
+    "es": "Voltaire, 1778"
+   }
+  },
+  "voljoven": {
+   "file": "Nicolas_de_Largillière_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_musée_Carnavalet_-_5_(cropped).jpg",
+   "author": "Nicolas de Largillière",
+   "license": "Public domain",
+   "caption": {
+    "en": "The young Voltaire",
+    "es": "El joven Voltaire"
+   }
+  },
+  "rousseau": {
+   "file": "Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg",
+   "author": "Maurice Quentin de La Tour",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jean-Jacques Rousseau",
+    "es": "Jean-Jacques Rousseau"
+   }
+  },
+  "locke": {
+   "file": "Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg",
+   "author": "Godfrey Kneller",
+   "license": "Public domain",
+   "caption": {
+    "en": "John Locke",
+    "es": "John Locke"
+   }
+  },
+  "kant": {
+   "file": "Kant_doerstling2.jpg",
+   "author": "Emil Doerstling",
+   "license": "Public domain",
+   "caption": {
+    "en": "Immanuel Kant and his guests",
+    "es": "Immanuel Kant con sus invitados"
+   }
+  },
+  "firma": {
+   "file": "Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+   "author": "John Trumbull",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Declaration of Independence, 1776",
+    "es": "La Declaración de Independencia, 1776"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Paris, 1752. The police are at the door of this man. They have come for his papers. They look everywhere, and they find nothing.",
+     "es": "París, 1752. La policía está en la puerta de este hombre. Vienen a por sus papeles. Miran por todas partes, y no encuentran nada."
+    }
+   ],
+   "image": "diderot",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The papers are safe. They are in the house of the man who sent the police.",
+     "es": "Los papeles están a salvo. Están en casa del hombre que ha mandado a la policía."
+    }
+   ],
+   "image": "diderot",
+   "from": [
+    0.5,
+    0.35,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.35
+   ],
+   "cut": "hit",
+   "after": 2.0
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Enlightenment",
+    "es": "La Ilustración"
+   },
+   "subtitle": {
+    "en": "Dangerous paper",
+    "es": "Papel peligroso"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "What was so dangerous? A dictionary. It had an article about everything: every trade, every machine, what a king is, and what a god is.",
+     "es": "¿Qué tenía tanto peligro? Un diccionario. Tenía un artículo sobre cada cosa: cada oficio, cada máquina, lo que es un rey y lo que es un dios."
+    }
+   ],
+   "image": "pagina",
+   "from": [
+    0.5,
+    0.35,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "chapter": {
+    "en": "The dictionary",
+    "es": "El diccionario"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is one of its first pages: all of human knowledge, drawn like a tree. Religion is not the trunk. It is one more branch, not very far from black magic.",
+     "es": "Esta es una de sus primeras páginas: todo el saber humano, dibujado como un árbol. La religión no es el tronco. Es una rama más, no muy lejos de la magia negra."
+    }
+   ],
+   "image": "arbol",
+   "from": [
+    0.5,
+    0.35,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Diderot said it himself. He wanted “to change the way people think”. He already knew what that cost. They had put him in prison once, for a book.",
+     "es": "El propio Diderot lo dijo. Quería «cambiar la forma de pensar de la gente». Ya sabía lo que costaba. Una vez lo habían metido en la cárcel por un libro."
+    }
+   ],
+   "image": "diderot",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "He was not alone. In Paris, people met in rooms like this one, and in cafés, to say what they could not print. Many of these rooms belonged to women, who decided who could come in.",
+     "es": "No estaba solo. En París la gente se reunía en salones como este, y en los cafés, para decir lo que no podía imprimir. Muchos de esos salones eran de mujeres, que decidían quién entraba."
+    }
+   ],
+   "image": "salon",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The friends",
+    "es": "Los amigos"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Some of the ideas came from England. If a ruler takes away your life, your liberty or your property, said John Locke, you may throw him out.",
+     "es": "Algunas ideas venían de Inglaterra. Si un gobernante te quita la vida, la libertad o los bienes, decía John Locke, puedes echarlo."
+    }
+   ],
+   "image": "locke",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And this one is Voltaire. He laughed at everybody.",
+     "es": "Y este es Voltaire. Se reía de todos."
+    }
+   ],
+   "image": "voljoven",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "So he had already been here, in the Bastille. Twice. The second time, he asked to go to England instead.",
+     "es": "Por eso ya había estado aquí, en la Bastilla. Dos veces. La segunda, pidió que lo mandaran a Inglaterra."
+    }
+   ],
+   "image": "bastilla",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "When he was old and rich, a father was tortured to death for killing his son. The man was a Protestant, and he was innocent. Voltaire wrote, and wrote, and wrote, until the judges had to say that they had been wrong.",
+     "es": "Cuando ya era viejo y rico, a un padre lo torturaron hasta la muerte por matar a su hijo. Era protestante, y era inocente. Voltaire escribió, y escribió, y escribió. Hasta que los jueces tuvieron que reconocer que se habían equivocado."
+    }
+   ],
+   "image": "voltaire",
+   "from": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.55
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "But they were not saints. Rousseau became famous for writing about how to bring up a child. He had left his own at an orphanage. By his own account, all five.",
+     "es": "Pero no eran santos. Rousseau se hizo famoso escribiendo sobre cómo educar a los niños. A los suyos los había dejado en un hospicio. Según él mismo, fueron cinco."
+    }
+   ],
+   "image": "rousseau",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Volume after volume, the thing grew. In 1759, the government banned it. So they went on in secret. The king’s own mistress was on their side.",
+     "es": "Tomo a tomo, aquello crecía. En 1759, el gobierno lo prohibió. Así que siguieron en secreto. La mismísima amante del rey estaba de su parte."
+    }
+   ],
+   "image": "pagina",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "chapter": {
+    "en": "The knife",
+    "es": "El cuchillo"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "After almost twenty years, Diderot is finishing. One day, he discovers that there are pieces missing from his own book.",
+     "es": "Después de casi veinte años, Diderot está acabando. Un día descubre que en su propio libro faltan trozos."
+    }
+   ],
+   "image": "diderot",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "ask": {
+    "q": {
+     "en": "Who has been cutting it?",
+     "es": "¿Quién lo ha estado cortando?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The king’s police",
+       "es": "La policía del rey"
+      },
+      "echo": {
+       "en": "No. The chief censor had hidden it for him. It was his own publisher.",
+       "es": "No. El jefe de los censores se lo había escondido. Fue su propio editor."
+      }
+     },
+     {
+      "text": {
+       "en": "His own publisher",
+       "es": "Su propio editor"
+      },
+      "echo": {
+       "en": "Yes. He was afraid. So he cut, and he said nothing.",
+       "es": "Sí. Tenía miedo. Así que cortó, y no dijo nada."
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He threatened to leave. But he finished it. Twenty-eight volumes, and more than seventy thousand articles.",
+     "es": "Amenazó con dejarlo. Pero lo terminó. Veintiocho tomos y más de setenta mil artículos."
+    }
+   ],
+   "image": "arbol",
+   "from": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "music": "02_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "He was famous, and poor. So he had to sell his books. The empress of Russia bought them all. Then she told him to keep them in his house, and paid him a salary for looking after them. Fifty years of it, in advance.",
+     "es": "Era famoso, y pobre. Así que tuvo que vender sus libros. La emperatriz de Rusia los compró todos. Luego le dijo que se los quedara en casa, y le pagó un sueldo por cuidarlos. Cincuenta años, por adelantado."
+    }
+   ],
+   "map": {
+    "year": 1760,
+    "from": [
+     8,
+     49,
+     3.4
+    ],
+    "to": [
+     25,
+     54,
+     3.1
+    ],
+    "marks": [
+     {
+      "at": [
+       2.35,
+       48.86
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     },
+     {
+      "at": [
+       30.32,
+       59.94
+      ],
+      "label": {
+       "en": "Saint Petersburg",
+       "es": "San Petersburgo"
+      }
+     },
+     {
+      "at": [
+       20.5,
+       54.7
+      ],
+      "label": {
+       "en": "Königsberg",
+       "es": "Königsberg"
+      }
+     }
+    ],
+    "date": {
+     "en": "1766",
+     "es": "1766"
+    }
+   },
+   "chapter": {
+    "en": "The empress",
+    "es": "La emperatriz"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He went to thank her, and stayed at her court for five months, talking and writing. She loved to listen to him. Doing what he said was another matter.",
+     "es": "Fue a darle las gracias y pasó cinco meses en su corte, hablando y escribiendo. A ella le encantaba oírlo. Otra cosa era hacerle caso."
+    }
+   ],
+   "image": "viejo",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In Prussia lived a man so regular that, they say, his neighbours set their clocks by his walk. When someone asked him what the Enlightenment was, Kant answered in two words of Latin: “Dare to know.”",
+     "es": "En Prusia vivía un hombre tan puntual que, según cuentan, los vecinos ponían en hora el reloj con su paseo. Cuando preguntaron qué era la Ilustración, Kant respondió con dos palabras en latín: «Atrévete a saber»."
+    }
+   ],
+   "image": "kant",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.45,
+    0.7
+   ],
+   "music": "10_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And some people dared. “All men are created equal,” they wrote in America, in 1776. Many of them owned slaves. That is the trouble with a good idea. Somebody always reads it to the end.",
+     "es": "Y hubo quien se atrevió. «Todos los hombres son creados iguales», escribieron en América en 1776. Muchos de ellos tenían esclavos. Es el problema de las buenas ideas: siempre hay alguien que las lee hasta el final."
+    }
+   ],
+   "image": "firma",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.75
+   ],
+   "chapter": {
+    "en": "The end of the page",
+    "es": "El final de la página"
+   },
+   "music": "02_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In the front of the book, there is a picture. That woman in the light is Truth. And next to her, somebody is pulling off her veil.",
+     "es": "Al principio del libro hay un dibujo. Esa mujer que está en la luz es la Verdad. Y a su lado, alguien le está quitando el velo."
+    }
+   ],
+   "image": "verdad",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And a censor kept it safe, in his own house.",
+     "es": "Y un censor lo guardó, en su propia casa."
+    }
+   ],
+   "image": "verdad",
+   "from": [
+    0.5,
+    0.25,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.9
+   ],
+   "after": 4.2
+  }
+ ]
+}
