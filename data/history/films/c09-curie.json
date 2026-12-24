@@ -1,0 +1,1075 @@
+{
+ "id": "c09-curie",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Russian Empire": "#5f7d5a",
+  "French Third Republic": "#3a66b0",
+  "France": "#3a66b0"
+ },
+ "images": {
+  "marie20": {
+   "file": "Marie Curie c. 1920s.jpg",
+   "author": "Henri Manuel",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marie Curie in the 1920s",
+    "es": "Marie Curie en los años veinte"
+   }
+  },
+  "radium": {
+   "file": "Radium 2.jpg",
+   "author": "Mauswiesel",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A radium source glowing in the dark",
+    "es": "Una muestra de radio que brilla en la oscuridad"
+   }
+  },
+  "warsaw": {
+   "file": "Warszawa, Filharmonia. ante 1906 (12981792) (cropped).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Warsaw before 1906",
+    "es": "Varsovia antes de 1906"
+   }
+  },
+  "family": {
+   "file": "Sklodowski Family Wladyslaw and his daughters Maria Bronislawa Helena.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Maria, on the left, with her father and sisters, 1890",
+    "es": "Maria, a la izquierda, con su padre y sus hermanas, 1890"
+   }
+  },
+  "couple": {
+   "file": "Pierre Curie et Marie Sklodowska Curie 1895.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Pierre and Marie, 1895",
+    "es": "Pierre y Marie, 1895"
+   }
+  },
+  "lab": {
+   "file": "Pierre and Marie Curie.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Curies in their laboratory",
+    "es": "Los Curie en su laboratorio"
+   }
+  },
+  "shed": {
+   "file": "Pierre Curie, by Marie Curie—Illustrations 5.jpg",
+   "author": "Marie Curie, «Pierre Curie» (1923)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Extracting radium in the old shed",
+    "es": "La extracción del radio en el viejo cobertizo"
+   }
+  },
+  "shed2": {
+   "file": "Pierre Curie, by Marie Curie—Illustrations 3.jpg",
+   "author": "Marie Curie, «Pierre Curie» (1923)",
+   "license": "Public domain",
+   "caption": {
+    "en": "The shed where the first radium was obtained",
+    "es": "El cobertizo donde se obtuvo el primer radio"
+   }
+  },
+  "soldiers": {
+   "file": "Pierre Curie, by Marie Curie—Illustrations 6.jpg",
+   "author": "Marie Curie, «Pierre Curie» (1923)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marie Curie teaching American soldiers in Paris",
+    "es": "Marie Curie da clase a soldados estadounidenses en París"
+   }
+  },
+  "mlab": {
+   "file": "Pierre Curie, by Marie Curie—Illustrations 7.jpg",
+   "author": "Henri Manuel",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marie Curie in her laboratory",
+    "es": "Marie Curie en su laboratorio"
+   }
+  },
+  "becquerel": {
+   "file": "Paul Nadar - Henri Becquerel.jpg",
+   "author": "Paul Nadar / Adam Cuerden",
+   "license": "Public domain",
+   "caption": {
+    "en": "Henri Becquerel",
+    "es": "Henri Becquerel"
+   }
+  },
+  "castaigne": {
+   "file": "Curie and radium by Castaigne.jpg",
+   "author": "André Castaigne",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Curies look at radium, by André Castaigne",
+    "es": "Los Curie contemplan el radio, de André Castaigne"
+   }
+  },
+  "marie03": {
+   "file": "Marie Curie 1903.jpg",
+   "author": "Nobel foundation",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marie Curie in 1903, the year of her first Nobel Prize",
+    "es": "Marie Curie en 1903, el año de su primer Nobel"
+   }
+  },
+  "diploma": {
+   "file": "Nobel Pierre et Marie Curie 1.jpg",
+   "author": "Sofia Gisberg, uploaded and retouched by Jebulon",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Nobel Prize diploma of Pierre and Marie Curie, 1903",
+    "es": "El diploma del Nobel de Pierre y Marie Curie, 1903"
+   }
+  },
+  "radior": {
+   "file": "Radior cosmetics containing radium 1918.jpg",
+   "author": "Radior cosmetics",
+   "license": "Public domain",
+   "caption": {
+    "en": "An advertisement for radium cosmetics, 1918",
+    "es": "Un anuncio de cosméticos con radio, 1918"
+   }
+  },
+  "pierre": {
+   "file": "Pierre Curie by Dujardin c1906.jpg",
+   "author": "Dujardin",
+   "license": "Public domain",
+   "caption": {
+    "en": "Pierre Curie, around 1906",
+    "es": "Pierre Curie, hacia 1906"
+   }
+  },
+  "solvay": {
+   "file": "1911 Solvay conference.jpg",
+   "author": "Benjamin Couprie",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Solvay conference, Brussels, 1911",
+    "es": "El congreso Solvay, Bruselas, 1911"
+   }
+  },
+  "diploma2": {
+   "file": "Marie Skłodowska-Curie's Nobel Prize in Chemistry 1911.jpg",
+   "author": "Nobel Foundation, diploma by Sofia Gisberg[1]",
+   "license": "Public domain",
+   "caption": {
+    "en": "Her second Nobel Prize diploma, 1911",
+    "es": "El diploma de su segundo Nobel, 1911"
+   }
+  },
+  "xray": {
+   "file": "Marie Curie - Mobile X-Ray-Unit.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marie Curie at the wheel of her X-ray car",
+    "es": "Marie Curie al volante de su coche de rayos X"
+   }
+  },
+  "irene": {
+   "file": "Irene and Marie Curie 1925.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Irène and Marie Curie, 1925",
+    "es": "Irène y Marie Curie, 1925"
+   }
+  },
+  "tube": {
+   "file": "Crookes tube xray experiment.jpg",
+   "author": "William J. Morton",
+   "license": "Public domain",
+   "caption": {
+    "en": "An early X-ray, taken with no protection",
+    "es": "Una de las primeras radiografías, sin protección alguna"
+   }
+  },
+  "pantheon": {
+   "file": "Pierre et Marie Curie tombes.jpg",
+   "author": "ManoSolo13241324",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The tombs of Pierre and Marie Curie in the Panthéon, Paris",
+    "es": "Las tumbas de Pierre y Marie Curie en el Panteón de París"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In Paris, there are some notebooks that you can't just read. They are kept in boxes lined with lead.",
+     "es": "En París hay unos cuadernos que no se pueden leer sin más. Están guardados en cajas forradas de plomo."
+    },
+    {
+     "en": "They are more than a hundred and twenty years old. And they are still radioactive.",
+     "es": "Tienen más de ciento veinte años. Y siguen siendo radiactivos."
+    }
+   ],
+   "image": "radium",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.6
+   ],
+   "after": 0.8,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The woman who wrote in them kept test tubes in the drawer of her desk. In the dark, they gave off a faint light. She loved it.",
+     "es": "La mujer que escribió en ellos guardaba tubos de ensayo en el cajón de su mesa. En la oscuridad daban una luz tenue. A ella le fascinaba."
+    }
+   ],
+   "image": "marie20",
+   "from": [
+    0.48,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.33,
+    0.55
+   ],
+   "after": 1.4,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Marie Curie",
+    "es": "Marie Curie"
+   },
+   "subtitle": {
+    "en": "The light in the drawer",
+    "es": "La luz del cajón"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Warsaw belongs to the Russian Empire. Maria Skłodowska is the youngest of five children.",
+     "es": "Varsovia pertenece al Imperio ruso. Maria Skłodowska es la menor de cinco hermanos."
+    },
+    {
+     "en": "The Russians have banned science experiments in Polish schools. So her father brings the equipment home.",
+     "es": "Los rusos han eliminado las prácticas de laboratorio en las escuelas polacas. Así que su padre se lleva el material a casa."
+    }
+   ],
+   "map": {
+    "year": 1880,
+    "from": [
+     18,
+     51.5,
+     4
+    ],
+    "to": [
+     21,
+     52.2,
+     5.6
+    ],
+    "date": {
+     "en": "Around 1880",
+     "es": "Hacia 1880"
+    },
+    "marks": [
+     {
+      "at": [
+       21.0111,
+       52.23
+      ],
+      "label": {
+       "en": "Warsaw",
+       "es": "Varsovia"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The deal",
+    "es": "El trato"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The university in Warsaw doesn't take women. So she studies at one that is secret.",
+     "es": "La universidad de Varsovia no admite mujeres. Así que estudia en una clandestina."
+    }
+   ],
+   "image": "warsaw",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "She makes a deal with her sister. You go to Paris first, and I'll work and pay for it. Then you help me.",
+     "es": "Hace un trato con su hermana. Tú vas primero a París, y yo trabajo y lo pago. Luego me ayudas tú."
+    },
+    {
+     "en": "She spends years teaching other people's children. She falls in love with a son of the house. His parents say she is too poor.",
+     "es": "Se pasa años dando clase a los hijos de otros. Se enamora de un hijo de la casa. Los padres dicen que es demasiado pobre."
+    }
+   ],
+   "image": "family",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.18,
+    0.3,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1891 it is her turn. She is twenty-four. She lives in an attic, and in winter she wears every piece of clothing that she owns.",
+     "es": "En 1891 le toca a ella. Tiene veinticuatro años. Vive en una buhardilla, y en invierno se pone toda la ropa que tiene."
+    }
+   ],
+   "map": {
+    "year": 1900,
+    "from": [
+     12,
+     50.5,
+     3.8
+    ],
+    "to": [
+     3,
+     49,
+     5.6
+    ],
+    "date": {
+     "en": "1891",
+     "es": "1891"
+    },
+    "route": [
+     [
+      21.0111,
+      52.23
+     ],
+     [
+      13.4,
+      52.5
+     ],
+     [
+      7,
+      51
+     ],
+     [
+      2.3442,
+      48.8433
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       21.0111,
+       52.23
+      ],
+      "label": {
+       "en": "Warsaw",
+       "es": "Varsovia"
+      }
+     },
+     {
+      "at": [
+       2.3442,
+       48.8433
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then she meets a physicist called Pierre Curie. They marry in 1895.",
+     "es": "Entonces conoce a un físico llamado Pierre Curie. Se casan en 1895."
+    }
+   ],
+   "image": "couple",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.3,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "A year later, Henri Becquerel notices something odd. Uranium gives off rays. All by itself. Nobody knows why, and hardly anyone cares.",
+     "es": "Un año después, Henri Becquerel se da cuenta de algo raro. El uranio emite rayos. Él solo. Nadie sabe por qué, y a casi nadie le importa."
+    }
+   ],
+   "image": "becquerel",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.33,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The shed",
+    "es": "El cobertizo"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Marie does. She measures one mineral after another. And one of them, pitchblende, is four times stronger than pure uranium.",
+     "es": "A Marie sí. Mide un mineral tras otro. Y uno de ellos, la pechblenda, es cuatro veces más activo que el uranio puro."
+    },
+    {
+     "en": "That should be impossible.",
+     "es": "Eso debería ser imposible."
+    }
+   ],
+   "image": "lab",
+   "from": [
+    0.68,
+    0.5,
+    1
+   ],
+   "to": [
+    0.82,
+    0.48,
+    0.7
+   ],
+   "after": 0.9,
+   "ask": {
+    "q": {
+     "en": "The rock is stronger than the uranium inside it. What does that mean?",
+     "es": "La roca es más activa que el uranio que contiene. ¿Qué significa eso?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The measurement is wrong",
+       "es": "La medida está mal"
+      },
+      "echo": {
+       "en": "She measured again. It wasn’t.",
+       "es": "Volvió a medir. No lo estaba."
+      }
+     },
+     {
+      "text": {
+       "en": "Something else is in there",
+       "es": "Dentro hay algo más"
+      },
+      "echo": {
+       "en": "Something nobody had ever seen.",
+       "es": "Algo que nadie había visto nunca."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Pierre drops his own research to help her. Their laboratory is this shed. Medical students used to cut up bodies in it. The roof lets in the rain.",
+     "es": "Pierre deja su investigación para ayudarla. Su laboratorio es este cobertizo. Antes, los estudiantes de medicina diseccionaban cadáveres en él. El tejado deja pasar la lluvia."
+    }
+   ],
+   "image": "shed",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In July 1898 they announce a new element. Poland does not exist on any map, so she puts it on another one.",
+     "es": "En julio de 1898 anuncian un elemento nuevo. Polonia no existe en ningún mapa, así que ella la pone en otro."
+    },
+    {
+     "en": "She calls it polonium.",
+     "es": "Lo llama polonio."
+    }
+   ],
+   "map": {
+    "year": 1900,
+    "from": [
+     20,
+     51,
+     4.4
+    ],
+    "to": [
+     20,
+     52,
+     5
+    ],
+    "date": {
+     "en": "1898",
+     "es": "1898"
+    },
+    "marks": [
+     {
+      "at": [
+       21.0111,
+       52.23
+      ],
+      "label": {
+       "en": "Warsaw",
+       "es": "Varsovia"
+      }
+     }
+    ]
+   },
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In December they announce another one. Radium. Now they have to show it to the world. So she starts with a tonne of rock.",
+     "es": "En diciembre anuncian otro. El radio. Ahora tienen que enseñárselo al mundo. Así que ella empieza con una tonelada de roca."
+    }
+   ],
+   "image": "shed2",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It takes until 1902. And from that whole tonne, she gets a tenth of a gram.",
+     "es": "Tarda hasta 1902. Y de toda esa tonelada saca una décima de gramo."
+    }
+   ],
+   "image": "castaigne",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "But it glows.",
+     "es": "Pero brilla."
+    }
+   ],
+   "image": "radium",
+   "from": [
+    0.4,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.57,
+    0.42
+   ],
+   "after": 2,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "She carries tubes of it in her pocket. They both have burns. They are always tired. They don't connect the two.",
+     "es": "Lleva tubos en el bolsillo. Los dos tienen quemaduras. Siempre están cansados. No relacionan una cosa con la otra."
+    }
+   ],
+   "image": "marie03",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1903, the Nobel committee wants to give the prize to Becquerel and to Pierre. Only to them.",
+     "es": "En 1903, el comité del Nobel quiere darles el premio a Becquerel y a Pierre. Solo a ellos."
+    },
+    {
+     "en": "A Swedish mathematician warns him, and Pierre complains. They add her name.",
+     "es": "Un matemático sueco lo avisa, y Pierre protesta. Añaden el nombre de ella."
+    }
+   ],
+   "image": "diploma",
+   "from": [
+    0.27,
+    0.5,
+    1
+   ],
+   "to": [
+    0.27,
+    0.64,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Two prizes",
+    "es": "Dos premios"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Radium becomes a fashion. People put it in face cream. The Curies could have patented their discovery, and they never did.",
+     "es": "El radio se pone de moda. La gente lo echa en cremas para la cara. Los Curie podrían haber patentado su descubrimiento, y no lo hicieron nunca."
+    }
+   ],
+   "image": "radior",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.28,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The nineteenth of April, 1906. It is raining in Paris. Pierre slips as he crosses the street, and falls under a cart.",
+     "es": "19 de abril de 1906. Llueve en París. Pierre resbala al cruzar la calle y cae debajo de un carro."
+    },
+    {
+     "en": "He dies at once.",
+     "es": "Muere en el acto."
+    }
+   ],
+   "image": "pierre",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1.9,
+   "cut": "hit",
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The university offers her his job. She takes it. No woman had ever been a professor there.",
+     "es": "La universidad le ofrece el puesto de él. Ella lo acepta. Allí nunca había habido una profesora."
+    }
+   ],
+   "image": "mlab",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.38,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "By 1911 she is one of the great scientists of the world. Look for her in this photo. She isn't hard to find.",
+     "es": "En 1911 es una de las grandes científicas del mundo. Búscala en esta foto. No es difícil encontrarla."
+    }
+   ],
+   "image": "solvay",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.61,
+    0.58,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then the newspapers find out that she is in love with a colleague, who is separated from his wife. She comes home to a mob outside her door.",
+     "es": "Entonces los periódicos descubren que está enamorada de un colega, separado de su mujer. Al volver a casa se encuentra una turba en la puerta."
+    }
+   ],
+   "image": "solvay",
+   "from": [
+    0.61,
+    0.58,
+    0.5
+   ],
+   "to": [
+    0.61,
+    0.62,
+    0.33
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "That same year, she wins the Nobel Prize again. On her own. And the head of the committee asks her not to come.",
+     "es": "Ese mismo año gana otra vez el Nobel. Ella sola. Y el presidente del comité le pide que no vaya."
+    }
+   ],
+   "image": "diploma2",
+   "from": [
+    0.74,
+    0.5,
+    1
+   ],
+   "to": [
+    0.73,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "They want you to stay away from your own prize. What do you do?",
+     "es": "Quieren que no vayas a recoger tu propio premio. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Stay at home",
+       "es": "Quedarme en casa"
+      },
+      "echo": {
+       "en": "Marie went.",
+       "es": "Marie fue."
+      }
+     },
+     {
+      "text": {
+       "en": "Go to Stockholm",
+       "es": "Ir a Estocolmo"
+      },
+      "echo": {
+       "en": "Marie went too.",
+       "es": "Marie también fue."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "“There is no relation between my scientific work and my private life,” she answers. And she goes.",
+     "es": "«No hay ninguna relación entre mi trabajo científico y mi vida privada», contesta. Y va."
+    }
+   ],
+   "image": "marie20",
+   "from": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.45
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "1914. France is at war. Surgeons are cutting into wounded men without knowing where the bullets are.",
+     "es": "1914. Francia está en guerra. Los cirujanos operan a los heridos sin saber dónde están las balas."
+    },
+    {
+     "en": "She knows a way to see them.",
+     "es": "Ella sabe cómo verlas."
+    }
+   ],
+   "image": "tube",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.5,
+    0.85
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The other rays",
+    "es": "Los otros rayos"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "She puts X-ray machines into cars, learns how to fix the engines, and drives to the front. The soldiers call them “little Curies”.",
+     "es": "Mete aparatos de rayos X en coches, aprende a arreglar los motores y conduce hasta el frente. A los coches los llaman «los pequeños Curie»."
+    }
+   ],
+   "image": "xray",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Her first helper is her daughter Irène. She is seventeen.",
+     "es": "Su primera ayudante es su hija Irène. Tiene diecisiete años."
+    }
+   ],
+   "image": "irene",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.3,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "More than a million wounded soldiers are treated with her machines. The French government never officially thanks her.",
+     "es": "Más de un millón de soldados heridos reciben tratamiento con sus aparatos. El gobierno francés nunca se lo agradece oficialmente."
+    }
+   ],
+   "image": "soldiers",
+   "from": [
+    0.68,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.79,
+    0.55,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "She dies in 1934, of a disease of the blood. The rays had destroyed her bone marrow.",
+     "es": "Muere en 1934 de una enfermedad de la sangre. La radiación le había destruido la médula ósea."
+    },
+    {
+     "en": "So it is easy to guess what killed her. The light in the drawer.",
+     "es": "Así que es fácil adivinar qué la mató. La luz del cajón."
+    }
+   ],
+   "image": "radium",
+   "from": [
+    0.55,
+    0.55,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4,
+   "chapter": {
+    "en": "The coffin",
+    "es": "El ataúd"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1995, France moves her to the Panthéon, beside its great men. No woman had ever been given that place for her own work.",
+     "es": "En 1995, Francia la traslada al Panteón, junto a sus grandes hombres. Ninguna mujer había recibido ese sitio por méritos propios."
+    }
+   ],
+   "image": "pantheon",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.38,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "First, they opened the coffin, and measured. And there was too little radium to have killed her.",
+     "es": "Antes abrieron el ataúd y midieron. Y había muy poco radio para que la hubiera matado."
+    },
+    {
+     "en": "The experts think that it was probably the X-rays. The ones from the war.",
+     "es": "Los expertos creen que probablemente fueron los rayos X. Los de la guerra."
+    }
+   ],
+   "image": "tube",
+   "from": [
+    0.62,
+    0.55,
+    0.75
+   ],
+   "to": [
+    0.58,
+    0.55,
+    0.5
+   ],
+   "after": 1.8,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Not the light that she had loved. The one that she had used to save other people.",
+     "es": "No la luz que había amado. La que había usado para salvar a otros."
+    }
+   ],
+   "image": "irene",
+   "from": [
+    0.62,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.75,
+    0.48,
+    0.45
+   ],
+   "after": 1.5
+  },
+  {
+   "say": [
+    {
+     "en": "Her notebooks are still in their boxes. You need protective clothing to read them.",
+     "es": "Sus cuadernos siguen en sus cajas. Para leerlos hace falta ropa de protección."
+    },
+    {
+     "en": "In sixteen hundred years, half of their radium will be gone.",
+     "es": "Dentro de mil seiscientos años, habrá desaparecido la mitad de su radio."
+    }
+   ],
+   "image": "marie20",
+   "from": [
+    0.47,
+    0.33,
+    0.45
+   ],
+   "to": [
+    0.48,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

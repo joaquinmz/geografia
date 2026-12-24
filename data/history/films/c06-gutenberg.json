@@ -1,0 +1,969 @@
+{
+ "id": "c06-gutenberg",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "portrait": {
+   "file": "Johannes Gutenberg.jpg",
+   "author": "Printmaker, Larmessin, Nicolas de, (1632-1694)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Gutenberg, imagined long after his death",
+    "es": "Gutenberg, imaginado mucho después de su muerte"
+   }
+  },
+  "type": {
+   "file": "Metal movable type.jpg",
+   "author": "Willi Heidelbach",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "Metal letters, ready to print",
+    "es": "Letras de metal, listas para imprimir"
+   }
+  },
+  "bible": {
+   "file": "Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg",
+   "author": "NYC Wanderer (Kevin Eng)",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "A Gutenberg Bible, New York",
+    "es": "Una Biblia de Gutenberg, Nueva York"
+   }
+  },
+  "page": {
+   "file": "Gutenberg bible Old Testament Epistle of St Jerome.jpg",
+   "author": "Johannes Gutenberg",
+   "license": "Public domain",
+   "caption": {
+    "en": "The first page of a Gutenberg Bible",
+    "es": "La primera página de una Biblia de Gutenberg"
+   }
+  },
+  "aachen": {
+   "file": "Aachener Dom 1520.jpg",
+   "author": "Albrecht Dürer",
+   "license": "Public domain",
+   "caption": {
+    "en": "Aachen Cathedral, drawn by Dürer in 1520",
+    "es": "La catedral de Aquisgrán, dibujada por Durero en 1520"
+   }
+  },
+  "mainz": {
+   "file": "Mainz BlickzumRhein 1890.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mainz and the Rhine, around 1890",
+    "es": "Maguncia y el Rin, hacia 1890"
+   }
+  },
+  "jikji": {
+   "file": "Korean book-Jikji-Selected Teachings of Buddhist Sages and Seon Masters-1377.jpg",
+   "author": "Authored by Baegun Hwaseng (1289-1374), a master of Seon Buddhism in Korea, and published by his students, Seokchan and Daljam in 1377.",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jikji, printed in Korea in 1377",
+    "es": "El Jikji, impreso en Corea en 1377"
+   }
+  },
+  "bisheng": {
+   "file": "Chinese movable type 1313-ce.png",
+   "author": "User:Parhamr",
+   "license": "Public domain",
+   "caption": {
+    "en": "A wheel of movable type, China, 1313",
+    "es": "Una rueda de tipos móviles, China, 1313"
+   }
+  },
+  "wine": {
+   "file": "Holzspindelkelter von 1702.jpg",
+   "author": "Gun Powder Ma",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A wooden press for making wine",
+    "es": "Una prensa de madera para hacer vino"
+   }
+  },
+  "press": {
+   "file": "Gutenberg press.png",
+   "author": "International Printing Museum",
+   "license": "CC0",
+   "caption": {
+    "en": "A copy of an early press",
+    "es": "Reproducción de una prensa antigua"
+   }
+  },
+  "amman": {
+   "file": "Printer in 1568-ce.png",
+   "author": "Jost Amman",
+   "license": "Public domain",
+   "caption": {
+    "en": "Printers at work, by Jost Amman, 1568",
+    "es": "Impresores trabajando, de Jost Amman, 1568"
+   }
+  },
+  "chodo": {
+   "file": "Die Buchdruckerei by Daniel Chodowiecki (150289207).jpg",
+   "author": "Daniel Nikolaus Chodowiecki",
+   "license": "Public domain",
+   "caption": {
+    "en": "A printing workshop, by Daniel Chodowiecki",
+    "es": "Un taller de imprenta, de Daniel Chodowiecki"
+   }
+  },
+  "indulgence": {
+   "file": "Indulgence selling from On Aplas von Rom.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Selling indulgences in a church",
+    "es": "Venta de indulgencias en una iglesia"
+   }
+  },
+  "box": {
+   "file": "Tetzel Kasten.JPG",
+   "author": "EnergyTurn",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A money box for indulgences",
+    "es": "Un arca para el dinero de las indulgencias"
+   }
+  },
+  "theses": {
+   "file": "Ninety-five Theses (Basel).jpg",
+   "author": "Martin Luther",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Ninety-five Theses, printed in Basel, 1517",
+    "es": "Las noventa y cinco tesis, impresas en Basilea, 1517"
+   }
+  },
+  "door": {
+   "file": "Der Anschlag von Luthers 95 Thesen.jpg",
+   "author": "Julius Hübner",
+   "license": "Public domain",
+   "caption": {
+    "en": "Luther and his theses, by Julius Hübner",
+    "es": "Lutero y sus tesis, de Julius Hübner"
+   }
+  },
+  "luther": {
+   "file": "Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
+   "author": "Lucas Cranach the Elder",
+   "license": "Public domain",
+   "caption": {
+    "en": "Martin Luther, by Lucas Cranach",
+    "es": "Martín Lutero, de Lucas Cranach"
+   }
+  },
+  "worms": {
+   "file": "Luther at the Diet of Worms.jpg",
+   "author": "Anton von Werner",
+   "license": "Public domain",
+   "caption": {
+    "en": "Luther before the emperor, by Anton von Werner",
+    "es": "Lutero ante el emperador, de Anton von Werner"
+   }
+  },
+  "aldus": {
+   "file": "Virgil 1501 Aldus Manutius.jpg",
+   "author": "Virgil",
+   "license": "Public domain",
+   "caption": {
+    "en": "A small book printed in Venice, 1501",
+    "es": "Un libro pequeño impreso en Venecia, 1501"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This is one of the most expensive books in the world. Look for the name of the man who printed it.",
+     "es": "Este es uno de los libros más caros del mundo. Busca el nombre del hombre que lo imprimió."
+    }
+   ],
+   "image": "page",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.33,
+    0.25,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It isn't there. He never put it on anything. Much of what we know about him, we know because people took him to court.",
+     "es": "No está. No lo puso en nada. Buena parte de lo que sabemos de él lo sabemos porque lo llevaron a juicio."
+    }
+   ],
+   "image": "portrait",
+   "from": [
+    0.52,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.52
+   ],
+   "after": 1.4,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Gutenberg",
+    "es": "Gutenberg"
+   },
+   "subtitle": {
+    "en": "The man behind the mirror",
+    "es": "El hombre detrás del espejo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Strasbourg, around 1439. Johannes Gutenberg comes from a family of Mainz, he works with metal, and he has a business idea.",
+     "es": "Estrasburgo, hacia 1439. Johannes Gutenberg es de una familia de Maguncia, trabaja el metal y tiene una idea para un negocio."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     6,
+     50,
+     4
+    ],
+    "to": [
+     7.9,
+     49.1,
+     6.2
+    ],
+    "date": {
+     "en": "Around 1439",
+     "es": "Hacia 1439"
+    },
+    "marks": [
+     {
+      "at": [
+       7.7458,
+       48.5833
+      ],
+      "label": {
+       "en": "Strasbourg",
+       "es": "Estrasburgo"
+      }
+     },
+     {
+      "at": [
+       8.2711,
+       49.9994
+      ],
+      "label": {
+       "en": "Mainz",
+       "es": "Maguncia"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The mirrors",
+    "es": "Los espejos"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Mirrors. Pilgrims are going to see the holy relics in Aachen. They believe that a small mirror can catch the light that comes off them, and take it home.",
+     "es": "Espejos. Los peregrinos van a ver las reliquias de Aquisgrán. Creen que un espejito puede atrapar la luz que desprenden y llevársela a casa."
+    }
+   ],
+   "image": "aachen",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He has the mirrors made. Then there is a flood, and the relics are not shown until the next year. The money is gone.",
+     "es": "Manda hacer los espejos. Entonces hay una inundación, y las reliquias no se enseñan hasta el año siguiente. El dinero ya no está."
+    }
+   ],
+   "image": "mainz",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.8
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "So he tells his partners that he has another secret. It is also about small pieces of metal, and it also works backwards.",
+     "es": "Así que habla de otro secreto. También va de trocitos de metal, y también funciona al revés."
+    }
+   ],
+   "image": "type",
+   "from": [
+    0.4,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.52,
+    0.72,
+    0.45
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "He wasn't the first. In China, Bi Sheng had printed with loose letters made of clay, four hundred years earlier.",
+     "es": "No era el primero. En China, Bi Sheng había imprimido con piezas sueltas de barro cuatrocientos años antes."
+    }
+   ],
+   "image": "bisheng",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The secret",
+    "es": "El secreto"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And this was printed in Korea with metal type, in 1377. Before Gutenberg was born. But those languages needed thousands of different signs.",
+     "es": "Y esto se imprimió en Corea con tipos de metal en 1377. Antes de que naciera Gutenberg. Pero aquellas lenguas necesitaban miles de signos distintos."
+    }
+   ],
+   "image": "jikji",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "His language needs a few dozen. He makes a mould that turns out letter after letter, all exactly the same height. Lead, tin and antimony.",
+     "es": "La suya necesita unas docenas. Fabrica un molde del que sale una letra tras otra, todas exactamente de la misma altura. Plomo, estaño y antimonio."
+    }
+   ],
+   "image": "type",
+   "from": [
+    0.65,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.7,
+    0.3,
+    0.35
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He mixes a new ink that sticks to metal. And he borrows a machine that farmers have used for more than a thousand years. The wine press.",
+     "es": "Mezcla una tinta nueva que se pega al metal. Y toma prestada una máquina que los campesinos llevan usando más de mil años. La prensa de vino."
+    }
+   ],
+   "image": "wine",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "All of it was old, except the way that he put it together.",
+     "es": "Todo era viejo, menos la forma de juntarlo."
+    }
+   ],
+   "image": "press",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "after": 1.1,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Back in Mainz, a rich man called Johann Fust lends him eight hundred guilders. And then another eight hundred. Gutenberg wants to print a Bible.",
+     "es": "De vuelta en Maguncia, un hombre rico llamado Johann Fust le presta ochocientos florines. Y luego otros ochocientos. Gutenberg quiere imprimir una Biblia."
+    }
+   ],
+   "image": "chodo",
+   "from": [
+    0.25,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The Bible",
+    "es": "La Biblia"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Two hundred and ninety different characters. Up to fifteen thousand pieces of metal in place at once. One mistake, and you start the page again.",
+     "es": "Doscientos noventa signos distintos. Hasta quince mil piezas de metal colocadas a la vez. Un error, y hay que rehacer la página."
+    }
+   ],
+   "image": "amman",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And it doesn't pay the bills yet. So the same workshop prints something quicker. Indulgences. Papers from the Church that forgive your sins, for money.",
+     "es": "Y todavía no da para pagar las facturas. Así que el mismo taller imprime algo más rápido. Indulgencias. Papeles de la Iglesia que te perdonan los pecados a cambio de dinero."
+    }
+   ],
+   "image": "indulgence",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Thousands of them. Remember that.",
+     "es": "Miles. Quédate con eso."
+    }
+   ],
+   "image": "box",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.7
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "In 1455 it is done. About a hundred and eighty copies. A future pope sees some pages in Frankfurt, and writes to a friend about them. They are sold out.",
+     "es": "En 1455 está hecha. Unos ciento ochenta ejemplares. Un futuro papa ve unas páginas en Fráncfort y escribe sobre ellas. Se han vendido todos."
+    }
+   ],
+   "image": "bible",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And in that same year, Fust wants his money back. With interest, it is more than two thousand guilders.",
+     "es": "Y ese mismo año, Fust quiere que le devuelva el dinero. Con los intereses, son más de dos mil florines."
+    }
+   ],
+   "image": "chodo",
+   "from": [
+    0.84,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.5
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "07_parejo",
+   "ask": {
+    "q": {
+     "en": "The books are sold, but you don't have the money. What do you offer him?",
+     "es": "Los libros están vendidos, pero no tienes el dinero. ¿Qué le ofreces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "A share of the business",
+       "es": "Una parte del negocio"
+      },
+      "echo": {
+       "en": "Fust wanted all of it.",
+       "es": "Fust lo quería todo."
+      }
+     },
+     {
+      "text": {
+       "en": "More time",
+       "es": "Más tiempo"
+      },
+      "echo": {
+       "en": "Fust went to court.",
+       "es": "Fust fue a los tribunales."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The judges give Fust the workshop. Fust keeps Gutenberg's best worker as well. The boy will marry his daughter.",
+     "es": "Los jueces le dan el taller a Fust. Fust se queda también con el mejor empleado de Gutenberg. Se casará con su hija."
+    }
+   ],
+   "image": "press",
+   "from": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Two years later they publish a beautiful book. It is the first in Europe with the names of its printers. Fust, and his son-in-law. Nobody else.",
+     "es": "Dos años después publican un libro precioso. Es el primero de Europa con el nombre de sus impresores. Fust y su yerno. Nadie más."
+    }
+   ],
+   "image": "chodo",
+   "from": [
+    0.22,
+    0.5,
+    0.55
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "But a secret like that can't be kept. Mainz is attacked, and its printers run away in every direction.",
+     "es": "Pero un secreto así no se puede guardar. Atacan Maguncia, y los impresores huyen en todas direcciones."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     9,
+     49.5,
+     4.6
+    ],
+    "to": [
+     8,
+     47.5,
+     3.6
+    ],
+    "date": {
+     "en": "After 1462",
+     "es": "Después de 1462"
+    },
+    "marks": [
+     {
+      "at": [
+       8.2711,
+       49.9994
+      ],
+      "label": {
+       "en": "Mainz",
+       "es": "Maguncia"
+      }
+     },
+     {
+      "at": [
+       12.3358,
+       45.4375
+      ],
+      "label": {
+       "en": "Venice",
+       "es": "Venecia"
+      }
+     },
+     {
+      "at": [
+       -0.1275,
+       51.5072
+      ],
+      "label": {
+       "en": "London",
+       "es": "Londres"
+      }
+     },
+     {
+      "at": [
+       12.4964,
+       41.9028
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The flood",
+    "es": "La inundación"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In fifty years there are presses in some two hundred and seventy cities. They print twenty million books.",
+     "es": "En cincuenta años hay imprentas en unas doscientas setenta ciudades. Imprimen veinte millones de libros."
+    }
+   ],
+   "image": "amman",
+   "from": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In Venice they make them small enough to carry in your hand. For the first time, a book is something that you can own.",
+     "es": "En Venecia los hacen tan pequeños que caben en la mano. Un libro empieza a ser algo que puedes tener."
+    }
+   ],
+   "image": "aldus",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Now, those indulgences. In 1517, a monk called Martin Luther is angry about them. He writes ninety-five arguments against them.",
+     "es": "Y ahora, aquellas indulgencias. En 1517, a un monje llamado Martín Lutero le indignan. Escribe noventa y cinco argumentos en contra."
+    }
+   ],
+   "image": "door",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.42,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Backwards",
+    "es": "Al revés"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A century earlier, that would have been one angry sheet of paper on one door. But there are printers now.",
+     "es": "Un siglo antes, aquello habría sido una hoja furiosa en una puerta. Pero ahora hay impresores."
+    }
+   ],
+   "image": "theses",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.3,
+    0.55
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In two weeks it is all over Germany. In two years, all over Europe. The Church tells him to take it back.",
+     "es": "En dos semanas está por toda Alemania. En dos años, por toda Europa. La Iglesia le ordena que se retracte."
+    }
+   ],
+   "image": "luther",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.5
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Your books are on a table in front of the emperor. Do you take them back?",
+     "es": "Tus libros están en una mesa delante del emperador. ¿Te retractas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes",
+       "es": "Sí"
+      },
+      "echo": {
+       "en": "Too late. They are everywhere.",
+       "es": "Tarde. Están en todas partes."
+      }
+     },
+     {
+      "text": {
+       "en": "No",
+       "es": "No"
+      },
+      "echo": {
+       "en": "Neither did Luther.",
+       "es": "Lutero tampoco."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He doesn't. And western Christianity breaks in two.",
+     "es": "No se retracta. Y la cristiandad occidental se parte en dos."
+    }
+   ],
+   "image": "worms",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 1.3,
+   "cut": "hit",
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The press that had printed the Church's indulgences had also printed the end of them.",
+     "es": "La imprenta que había impreso las indulgencias de la Iglesia también imprimió su final."
+    },
+    {
+     "en": "Like everything in that workshop, it came out backwards.",
+     "es": "Como todo en aquel taller, salió al revés."
+    }
+   ],
+   "image": "indulgence",
+   "from": [
+    0.45,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.5
+  },
+  {
+   "say": [
+    {
+     "en": "Gutenberg saw none of that. He died in 1468. The church where he was buried was pulled down, and the grave is lost.",
+     "es": "Gutenberg no vio nada de eso. Murió en 1468. La iglesia donde lo enterraron fue destruida, y la tumba se ha perdido."
+    }
+   ],
+   "image": "mainz",
+   "from": [
+    0.77,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 1.1,
+   "chapter": {
+    "en": "The name",
+    "es": "El nombre"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Even this isn't his face. Nobody drew him until a century later. They had to make him up.",
+     "es": "Ni siquiera esta es su cara. Nadie lo dibujó hasta un siglo después. Se lo tuvieron que inventar."
+    }
+   ],
+   "image": "portrait",
+   "from": [
+    0.55,
+    0.35,
+    0.55
+   ],
+   "to": [
+    0.57,
+    0.25,
+    0.34
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "He wanted to sell people a mirror that could hold the light. That one didn't work.",
+     "es": "Quiso vender a la gente un espejo que guardara la luz. Ese no funcionó."
+    },
+    {
+     "en": "The other one did.",
+     "es": "El otro sí."
+    }
+   ],
+   "image": "type",
+   "from": [
+    0.52,
+    0.72,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 3.5,
+   "music": "03_parejo"
+  }
+ ]
+}

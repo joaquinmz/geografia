@@ -1,0 +1,1003 @@
+{
+ "id": "c14-internet",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "United States": "#4f7cac",
+  "United States of America": "#4f7cac"
+ },
+ "images": {
+  "mansion": {
+   "file": "Bletchley Park Mansion.jpg",
+   "author": "DeFacto",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The house at Bletchley Park",
+    "es": "La casa de Bletchley Park"
+   }
+  },
+  "hut": {
+   "file": "Hut6.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "One of the huts at Bletchley Park",
+    "es": "Uno de los barracones de Bletchley Park"
+   }
+  },
+  "turing": {
+   "file": "Alan turing header.jpg",
+   "author": "Elliott & Fry",
+   "license": "Public domain",
+   "caption": {
+    "en": "Alan Turing",
+    "es": "Alan Turing"
+   }
+  },
+  "young": {
+   "file": "Alan Turing Aged 16.jpg",
+   "author": "Possibly Arthur Reginald Chaffin (1893-1954)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Alan Turing at sixteen",
+    "es": "Alan Turing con dieciséis años"
+   }
+  },
+  "bombe": {
+   "file": "RebuiltBombeFrontView.jpg",
+   "author": "TedColes",
+   "license": "CC0",
+   "caption": {
+    "en": "A rebuilt bombe, the machine that attacked Enigma",
+    "es": "Una bombe reconstruida, la máquina que atacaba a Enigma"
+   }
+  },
+  "colossus": {
+   "file": "Colossus.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Colossus and two of its operators, 1943",
+    "es": "Colossus y dos de sus operadoras, 1943"
+   }
+  },
+  "statue": {
+   "file": "Turing-statue-Bletchley 14.jpg",
+   "author": "Antoine Taveneaux",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Turing, a statue at Bletchley Park",
+    "es": "Turing, una estatua en Bletchley Park"
+   }
+  },
+  "house": {
+   "file": "Alan Turing's House from 1950 to 1954.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Turing's last house, in Wilmslow",
+    "es": "La última casa de Turing, en Wilmslow"
+   }
+  },
+  "eniac": {
+   "file": "Classic shot of the ENIAC.jpg",
+   "author": "Unidentified U.S. Army photographer",
+   "license": "Public domain",
+   "caption": {
+    "en": "ENIAC, Philadelphia",
+    "es": "ENIAC, Filadelfia"
+   }
+  },
+  "women": {
+   "file": "Two women operating ENIAC (full resolution).jpg",
+   "author": "Unidentified U.S. Army photographer",
+   "license": "Public domain",
+   "caption": {
+    "en": "Two of the programmers of ENIAC",
+    "es": "Dos de las programadoras de ENIAC"
+   }
+  },
+  "snyder": {
+   "file": "Glen Beck and Betty Snyder program the ENIAC in building 328 at the Ballistic Research Laboratory.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Betty Snyder, on the right, programs ENIAC",
+    "es": "Betty Snyder, a la derecha, programa ENIAC"
+   }
+  },
+  "bell": {
+   "file": "Bardeen Shockley Brattain 1948.JPG",
+   "author": "AT&T; photographer: Jack St. (last part of name not stamped well enough to read), New York, New York.",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bardeen, Shockley and Brattain, 1948",
+    "es": "Bardeen, Shockley y Brattain, 1948"
+   }
+  },
+  "transistor": {
+   "file": "Transistor on portuguese pavement.jpg",
+   "author": "Joao.pimentel.ferreira",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The symbol of the transistor, on a pavement in Portugal",
+    "es": "El símbolo del transistor, en una acera de Portugal"
+   }
+  },
+  "map73": {
+   "file": "Arpanet map 1973.jpg",
+   "author": "ARPANET",
+   "license": "Public domain",
+   "caption": {
+    "en": "The whole network in 1973",
+    "es": "La red entera en 1973"
+   }
+  },
+  "imp": {
+   "file": "1969 ARPANET BBN IMP.jpg",
+   "author": "ARPANET IMP",
+   "license": "Public domain",
+   "caption": {
+    "en": "One of the machines that joined the network, 1969",
+    "es": "Una de las máquinas que unían la red, 1969"
+   }
+  },
+  "cern": {
+   "file": "CERN-aerial 1.jpg",
+   "author": "Brücke-Osteuropa",
+   "license": "CC0",
+   "caption": {
+    "en": "CERN, near Geneva",
+    "es": "El CERN, cerca de Ginebra"
+   }
+  },
+  "next": {
+   "file": "The world’s first web server, exhibited at CERN in Geneva. DSC03299.jpg",
+   "author": "Peter Arnold",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The first web server in the world",
+    "es": "El primer servidor web del mundo"
+   }
+  },
+  "tim": {
+   "file": "Berners-Lee announcing W3F.jpg",
+   "author": "John S. and James L. Knight Foundation, photo by Scott Henrichsen",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Tim Berners-Lee",
+    "es": "Tim Berners-Lee"
+   }
+  },
+  "phones": {
+   "file": "Steve Jobs presents iPhone (cropped).jpg",
+   "author": "Blake Patterson",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Steve Jobs presents the first iPhone, 2007",
+    "es": "Steve Jobs presenta el primer iPhone, 2007"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "England, 1945. Thousands of people are told to go home, and never to say a word about what they have done here.",
+     "es": "Inglaterra, 1945. A miles de personas les dicen que se vayan a casa y que no digan jamás una palabra de lo que han hecho aquí."
+    }
+   ],
+   "image": "mansion",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Not to a friend. Not to their husbands and wives. And they keep the secret for thirty years.",
+     "es": "Ni a un amigo. Ni a su marido o a su mujer. Y guardan el secreto durante treinta años."
+    }
+   ],
+   "image": "hut",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Behind those doors was the machine that you are holding now. Or its grandmother.",
+     "es": "Detrás de esas puertas estaba la máquina que tienes ahora en la mano. O su abuela."
+    }
+   ],
+   "image": "colossus",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.14,
+    0.45,
+    0.75
+   ],
+   "after": 1.5,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Computers and the internet",
+    "es": "Ordenadores e internet"
+   },
+   "subtitle": {
+    "en": "The secret and the gift",
+    "es": "El secreto y el regalo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It begins with a shy boy who runs. Alan Turing. At sixteen, he understands Einstein on his own.",
+     "es": "Empieza con un chico tímido que corre. Alan Turing. Con dieciséis años entiende a Einstein él solo."
+    }
+   ],
+   "image": "young",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.33,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The secret",
+    "es": "El secreto"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "His best friend, Christopher, dies at eighteen. Alan can't stop asking himself what a mind is, and if it needs a body.",
+     "es": "Su mejor amigo, Christopher, muere con dieciocho. Alan no deja de preguntarse qué es una mente, y si necesita un cuerpo."
+    }
+   ],
+   "image": "young",
+   "from": [
+    0.46,
+    0.32,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.27,
+    0.36
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 1936 he imagines a machine. It doesn't do one job. It does any job that you can write down for it. That is what we call a computer.",
+     "es": "En 1936 imagina una máquina. No hace un solo trabajo. Hace cualquiera que le puedas escribir. A eso lo llamamos ordenador."
+    }
+   ],
+   "image": "turing",
+   "from": [
+    0.47,
+    0.5,
+    1
+   ],
+   "to": [
+    0.43,
+    0.42,
+    0.62
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Then the war comes. German submarines talk in a code called Enigma, and there are ten million million million ways to set it.",
+     "es": "Entonces llega la guerra. Los submarinos alemanes hablan en un código llamado Enigma, que se puede ajustar de diez trillones de maneras."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     -10,
+     53,
+     3.4
+    ],
+    "to": [
+     0.4,
+     52.2,
+     5.4
+    ],
+    "date": {
+     "en": "1940",
+     "es": "1940"
+    },
+    "marks": [
+     {
+      "at": [
+       -0.7411,
+       51.9969
+      ],
+      "label": {
+       "en": "Bletchley Park",
+       "es": "Bletchley Park"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "At Bletchley Park they build machines that try them, one after another, day and night. Three out of four of the people there are women.",
+     "es": "En Bletchley Park construyen máquinas que las van probando, una tras otra, día y noche. Tres de cada cuatro personas de allí son mujeres."
+    }
+   ],
+   "image": "bombe",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And in 1943, for another code, they build Colossus. The first electronic computer in the world that could be programmed. Nobody was allowed to know.",
+     "es": "Y en 1943, para otro código, construyen Colossus. El primer ordenador electrónico programable del mundo. Nadie podía saberlo."
+    }
+   ],
+   "image": "colossus",
+   "from": [
+    0.88,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Churchill called them the geese that laid the golden eggs, and never cackled.",
+     "es": "Churchill los llamaba las gansas de los huevos de oro que nunca cacareaban."
+    }
+   ],
+   "image": "mansion",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "But a secret has a price. In 1952 the police find out that Alan Turing loves men. That is a crime. To stay out of prison, he has to accept injections that change his body.",
+     "es": "Pero un secreto tiene un precio. En 1952 la policía descubre que Alan Turing ama a los hombres. Es delito. Para no ir a la cárcel tiene que aceptar unas inyecciones que le cambian el cuerpo."
+    }
+   ],
+   "image": "statue",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.27,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "07_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "He can't tell the court what he did in the war. Two years later he is found dead in this house. He was forty-one.",
+     "es": "No puede contarle al tribunal lo que hizo en la guerra. Dos años después lo encuentran muerto en esta casa. Tenía cuarenta y un años."
+    }
+   ],
+   "image": "house",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.75
+   ],
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "In America there was another machine, and this one wasn't a secret. ENIAC. Twenty-seven tonnes. Eighteen thousand glass tubes, and every day a few of them burned out.",
+     "es": "En Estados Unidos había otra máquina, y esta no era secreta. ENIAC. Veintisiete toneladas. Dieciocho mil válvulas de cristal, y todos los días se fundían unas cuantas."
+    }
+   ],
+   "image": "eniac",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.43,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The six",
+    "es": "Las seis"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1946 they show it to the newspapers. It calculates the flight of a shell, and they call it a giant brain.",
+     "es": "En 1946 se la enseñan a los periódicos. Calcula el vuelo de un proyectil, y la llaman cerebro gigante."
+    }
+   ],
+   "image": "eniac",
+   "from": [
+    0.88,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Who had told the machine what to do? These women. Six of them. They knew it so well that they could find the one tube that had failed.",
+     "es": "¿Quién le había dicho a la máquina lo que tenía que hacer? Estas mujeres. Eran seis. Sabían tan bien cómo era por dentro que encontraban la válvula que fallaba."
+    }
+   ],
+   "image": "women",
+   "from": [
+    0.12,
+    0.5,
+    1
+   ],
+   "to": [
+    0.74,
+    0.5,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "That night there was a dinner to celebrate. Nobody invited them.",
+     "es": "Hubo una cena para celebrarlo. A ellas no las invitó nadie."
+    }
+   ],
+   "image": "snyder",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.88,
+    0.6,
+    0.65
+   ],
+   "after": 1.7
+  },
+  {
+   "say": [
+    {
+     "en": "Those tubes were hot, and big, and they broke. Then, two days before Christmas, 1947, three men at Bell Labs finish a small thing made of gold and germanium.",
+     "es": "Aquellas válvulas eran grandes, se calentaban y se rompían. Y entonces, dos días antes de la Navidad de 1947, en los laboratorios Bell terminan una cosita de oro y germanio."
+    }
+   ],
+   "image": "bell",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.45,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The transistor. A switch with no moving parts. By now we have made more of them than anything else in history.",
+     "es": "El transistor. Un interruptor sin piezas que se muevan. Ya hemos fabricado más que de ninguna otra cosa en la historia."
+    }
+   ],
+   "image": "transistor",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.5,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So now there are computers. But each one is alone. In an office at the Pentagon, a man called Bob Taylor has three terminals for three computers, and he has to change chairs.",
+     "es": "Así que ya hay ordenadores. Pero cada uno está solo. En un despacho del Pentágono, un hombre llamado Bob Taylor tiene tres terminales para tres ordenadores, y tiene que ir de una silla a otra."
+    }
+   ],
+   "image": "imp",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Hello",
+    "es": "Hola"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Why not just one, he thinks, that can go anywhere? He asks for a million dollars, and gets it.",
+     "es": "¿Y por qué no uno solo, piensa, que pueda ir a cualquier parte? Pide un millón de dólares, y se lo dan."
+    }
+   ],
+   "image": "imp",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.72,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "October 1969. A student in Los Angeles sits down to write the first message to a computer five hundred kilometres away.",
+     "es": "Octubre de 1969. Un estudiante de Los Ángeles se sienta a escribir el primer mensaje a un ordenador que está a quinientos kilómetros."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     -119,
+     36.5,
+     4.6
+    ],
+    "to": [
+     -120.4,
+     35.9,
+     5.8
+    ],
+    "date": {
+     "en": "October 1969",
+     "es": "Octubre de 1969"
+    },
+    "route": [
+     [
+      [
+       -118.4453,
+       34.0689
+      ],
+      [
+       -122.1741,
+       37.4569
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -118.4453,
+       34.0689
+      ],
+      "label": {
+       "en": "Los Angeles",
+       "es": "Los Ángeles"
+      }
+     },
+     {
+      "at": [
+       -122.1741,
+       37.4569
+      ],
+      "label": {
+       "en": "Stanford",
+       "es": "Stanford"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "The first message between two computers. What does it say?",
+     "es": "El primer mensaje entre dos ordenadores. ¿Qué dice?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Something historic",
+       "es": "Algo histórico"
+      },
+      "echo": {
+       "en": "That was not the plan.",
+       "es": "No era la idea."
+      }
+     },
+     {
+      "text": {
+       "en": "Just a command",
+       "es": "Una simple orden"
+      },
+      "echo": {
+       "en": "Right. The word was “login”.",
+       "es": "Exacto. La palabra era «login»."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He wants to write login. He types an L. He types an O. And the other computer crashes.",
+     "es": "Quiere escribir login. Teclea una ele. Teclea una o. Y el otro ordenador se cuelga."
+    }
+   ],
+   "image": "map73",
+   "from": [
+    0.25,
+    0.65,
+    0.55
+   ],
+   "to": [
+    0.2,
+    0.73,
+    0.32
+   ],
+   "after": 1.3,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "So the first word on the internet was lo. An hour later, it worked.",
+     "es": "Así que la primera palabra de internet fue «lo». Una hora después, funcionó."
+    }
+   ],
+   "image": "map73",
+   "from": [
+    0.12,
+    0.2,
+    0.35
+   ],
+   "to": [
+    0.35,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Twenty years later there are thousands of computers on the network, and it is a mess. At CERN, near Geneva, nobody can find anything.",
+     "es": "Veinte años después hay miles de ordenadores en la red, y es un lío. En el CERN, cerca de Ginebra, nadie encuentra nada."
+    }
+   ],
+   "image": "cern",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The gift",
+    "es": "El regalo"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Tim Berners-Lee's mother and father had worked on one of the first computers. In March 1989 he writes a proposal. Pages, and in the pages, links.",
+     "es": "La madre y el padre de Tim Berners-Lee habían trabajado en uno de los primeros ordenadores. En marzo de 1989 escribe una propuesta. Páginas, y en las páginas, enlaces."
+    }
+   ],
+   "image": "tim",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.34,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "His boss calls it vague, but exciting. And lets him try.",
+     "es": "Su jefe dice que es vaga, pero emocionante. Y le deja probar."
+    }
+   ],
+   "image": "tim",
+   "from": [
+    0.48,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.47,
+    0.26,
+    0.38
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "He builds it on this computer. For a while, the whole World Wide Web is in this box.",
+     "es": "La construye en este ordenador. Durante un tiempo, toda la World Wide Web está en esta caja."
+    }
+   ],
+   "image": "next",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.57,
+    0.65,
+    0.7
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "It could have made him richer than a king. Every page, every click.",
+     "es": "Podía haberlo hecho más rico que un rey. Cada página, cada clic."
+    }
+   ],
+   "image": "next",
+   "from": [
+    0.58,
+    0.68,
+    0.6
+   ],
+   "to": [
+    0.56,
+    0.7,
+    0.42
+   ],
+   "after": 0.6,
+   "music": "07_parejo",
+   "ask": {
+    "q": {
+     "en": "The web is yours. What do you do with it?",
+     "es": "La web es tuya. ¿Qué haces con ella?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Charge a little for it",
+       "es": "Cobrar un poco"
+      },
+      "echo": {
+       "en": "You would be very rich, and it might be very small.",
+       "es": "Serías muy rico, y quizá ella sería muy pequeña."
+      }
+     },
+     {
+      "text": {
+       "en": "Give it away",
+       "es": "Regalarla"
+      },
+      "echo": {
+       "en": "So did he.",
+       "es": "Eso hizo él."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The thirtieth of April, 1993. CERN gives the web to everybody. No patent. No price.",
+     "es": "30 de abril de 1993. El CERN regala la web a todo el mundo. Sin patente. Sin precio."
+    }
+   ],
+   "image": "cern",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Within a year there are thousands of sites. Then a phone that is also a computer. Then you.",
+     "es": "En menos de un año hay miles de webs. Luego, un teléfono que además es un ordenador. Luego, tú."
+    }
+   ],
+   "image": "phones",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "In 2013 Alan Turing was pardoned. The people of Bletchley could talk at last. And three of the American army's supercomputers are called Jean, Kay and Betty.",
+     "es": "En 2013 indultaron a Alan Turing. La gente de Bletchley pudo hablar por fin. Y tres superordenadores del ejército de Estados Unidos se llaman Jean, Kay y Betty."
+    }
+   ],
+   "image": "women",
+   "from": [
+    0.74,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.72,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "For everyone",
+    "es": "Para todos"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "London, 2012. At the opening of the Olympic Games, a man sits at an old computer in the middle of the stadium. He types one line, and it lights up around him.",
+     "es": "Londres, 2012. En la inauguración de los Juegos Olímpicos, un hombre se sienta ante un ordenador antiguo en medio del estadio. Escribe una línea, y se ilumina a su alrededor."
+    }
+   ],
+   "image": "tim",
+   "from": [
+    0.47,
+    0.3,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is for everyone.",
+     "es": "Esto es para todos."
+    }
+   ],
+   "image": "next",
+   "from": [
+    0.57,
+    0.7,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "after": 3.5,
+   "quote": 1
+  }
+ ]
+}

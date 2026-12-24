@@ -1,0 +1,1060 @@
+{
+ "id": "c04-china-inventos",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Han Empire": "#c0563f",
+  "Han": "#c0563f",
+  "Tang Empire": "#c0563f",
+  "Song Empire": "#c0563f",
+  "Song": "#c0563f"
+ },
+ "images": {
+  "formula": {
+   "file": "Chinese Gunpowder Formula.JPG",
+   "author": "PericlesofAthens",
+   "license": "Public domain",
+   "caption": {
+    "en": "The first printed recipe for gunpowder, 1044",
+    "es": "La primera receta impresa de la pólvora, 1044"
+   }
+  },
+  "powder": {
+   "file": "Black Powder-1.JPG",
+   "author": "Lord Mountbatten",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Gunpowder",
+    "es": "Pólvora"
+   }
+  },
+  "hemp": {
+   "file": "Chinese hemp paper western han.jpg",
+   "author": "Ytrottier",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Hemp paper, older than Cai Lun",
+    "es": "Papel de cáñamo, anterior a Cai Lun"
+   }
+  },
+  "fang": {
+   "file": "Fangmatan paper map.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A map on paper, more than 2,000 years old",
+    "es": "Un mapa en papel, de hace más de 2000 años"
+   }
+  },
+  "making": {
+   "file": "Paper-industry-02.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Making paper by hand, a painting from the 19th century",
+    "es": "Fabricando papel a mano, pintura del siglo XIX"
+   }
+  },
+  "tomb": {
+   "file": "Cai Lun's Tomb.jpg",
+   "author": "K.Y.K.Z.K.",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The tomb of Cai Lun",
+    "es": "La tumba de Cai Lun"
+   }
+  },
+  "sutra": {
+   "file": "Jingangjing.jpg",
+   "author": "The colophon, at the inner end, reads: Reverently [caused to be] made for universal free distribution by Wang Jie on behalf of his two parents on the 13th of the 4th moon of the 9th year of Xiantong [i.e. 11th May, CE 868 ].",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Diamond Sutra, printed in 868",
+    "es": "El Sutra del diamante, impreso en 868"
+   }
+  },
+  "mogao": {
+   "file": "Mogao Cave 61, painting of Mount Wutai monasteries.jpg",
+   "author": "Chinese artist(s) from the 10th century",
+   "license": "Public domain",
+   "caption": {
+    "en": "A painting inside the caves of Mogao",
+    "es": "Una pintura dentro de las cuevas de Mogao"
+   }
+  },
+  "type": {
+   "file": "Chinese movable type 1313-ce.png",
+   "author": "User:Parhamr",
+   "license": "Public domain",
+   "caption": {
+    "en": "A table for movable type, China, 1313",
+    "es": "Una mesa de tipos móviles, China, 1313"
+   }
+  },
+  "clay": {
+   "file": "活字《佛说观无量寿佛经》残叶.jpg",
+   "author": "三猎",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Perhaps the oldest page printed with movable type that survives",
+    "es": "Quizá la página impresa con tipos móviles más antigua que se conserva"
+   }
+  },
+  "bi": {
+   "file": "Beijing.Musee imprimerie.caracteres mobiles.Bisheng.jpg",
+   "author": "Popolon",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A printer at work, in a museum in Beijing",
+    "es": "Un impresor trabajando, en un museo de Pekín"
+   }
+  },
+  "spoon": {
+   "file": "Model Si Nan of Han Dynasty.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A model of the south-pointing spoon",
+    "es": "Maqueta de la cuchara que señala al sur"
+   }
+  },
+  "river": {
+   "file": "Along the River During the Qingming Festival (detail of original).jpg",
+   "author": "Zhang Zeduan",
+   "license": "Public domain",
+   "caption": {
+    "en": "A busy bridge in Song China, 12th century",
+    "es": "Un puente lleno de gente en la China Song, siglo XII"
+   }
+  },
+  "ship": {
+   "file": "Chinese cargo ships, Song Dynasty.jpg",
+   "author": "Guo Zhongshu",
+   "license": "Public domain",
+   "caption": {
+    "en": "Song cargo ships",
+    "es": "Barcos de carga de la época Song"
+   }
+  },
+  "rocket": {
+   "file": "11th century long serpent fire arrow rocket launcher.jpg",
+   "author": "Zeng Gongliang, Ding Du, and Yang Weide",
+   "license": "Public domain",
+   "caption": {
+    "en": "A launcher for fire arrows",
+    "es": "Un lanzador de flechas de fuego"
+   }
+  },
+  "bomb": {
+   "file": "Mōko Shūrai Ekotoba Mongol Invasion Takezaki Suenaga 2 Page 5-7.jpg",
+   "author": "Tosa Nagataka",
+   "license": "Public domain",
+   "caption": {
+    "en": "A bomb explodes in front of a samurai, 1274",
+    "es": "Una bomba estalla delante de un samurái, 1274"
+   }
+  },
+  "erupt": {
+   "file": "Ming Dynasty eruptor proto-cannon.jpg",
+   "author": "Jiao Yu and Liu Ji",
+   "license": "Public domain",
+   "caption": {
+    "en": "An early cannon, from a Chinese book",
+    "es": "Un cañón primitivo, en un libro chino"
+   }
+  },
+  "europe": {
+   "file": "EarlyCannonDeNobilitatibusSapientiiEtPrudentiisRegumManuscriptWalterdeMilemete1326.jpg",
+   "author": "Walter de Milemete",
+   "license": "Public domain",
+   "caption": {
+    "en": "The oldest picture of a cannon in Europe, 1326",
+    "es": "El dibujo de un cañón más antiguo de Europa, 1326"
+   }
+  },
+  "bacon": {
+   "file": "Somer Francis Bacon.jpg",
+   "author": "Paul van Somer I / Formerly attributed to Frans Pourbus the Younger",
+   "license": "Public domain",
+   "caption": {
+    "en": "Francis Bacon",
+    "es": "Francis Bacon"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "China, more than eleven hundred years ago. Some men are mixing a medicine. If they get it right, the person who takes it will never die.",
+     "es": "China, hace más de mil cien años. Unos hombres preparan una medicina. Si les sale bien, quien la tome no morirá nunca."
+    }
+   ],
+   "image": "powder",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.65,
+    0.65
+   ],
+   "after": 0.7,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Sulfur. Saltpeter. Honey. Then they put it on the fire.",
+     "es": "Azufre. Salitre. Miel. Y entonces lo ponen al fuego."
+    }
+   ],
+   "image": "powder",
+   "from": [
+    0.5,
+    0.3,
+    0.45
+   ],
+   "to": [
+    0.53,
+    0.78,
+    0.3
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "An old book warns what happened next. Burnt hands. Burnt faces. The whole house, gone.",
+     "es": "Un libro antiguo avisa de lo que pasó después. Manos quemadas. Caras quemadas. La casa entera, ardiendo."
+    }
+   ],
+   "image": "formula",
+   "from": [
+    0.74,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.4,
+    0.5
+   ],
+   "after": 1.6,
+   "cut": "hit",
+   "music": "06_intenso"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Four inventions",
+    "es": "Cuatro inventos"
+   },
+   "subtitle": {
+    "en": "A recipe for living forever",
+    "es": "Una receta para vivir para siempre"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Go back seven centuries before that fire. In Luoyang, the capital, there is a man called Cai Lun. He was born poor, and he serves inside the palace.",
+     "es": "Retrocede siete siglos antes de aquel fuego. En Luoyang, la capital, hay un hombre llamado Cai Lun. Nació pobre y sirve dentro del palacio."
+    }
+   ],
+   "map": {
+    "year": 100,
+    "from": [
+     108,
+     34,
+     3.2
+    ],
+    "to": [
+     112.2,
+     34.4,
+     5
+    ],
+    "date": {
+     "en": "Year 105",
+     "es": "Año 105"
+    },
+    "marks": [
+     {
+      "at": [
+       112.4539,
+       34.6197
+      ],
+      "label": {
+       "en": "Luoyang",
+       "es": "Luoyang"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Paper",
+    "es": "El papel"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "An empire has to write everything down. But bamboo is heavy, and silk costs a fortune.",
+     "es": "Un imperio tiene que apuntarlo todo. Pero el bambú pesa y la seda cuesta una fortuna."
+    }
+   ],
+   "image": "fang",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There is some rough paper already, good for wrapping things. So Cai Lun looks for a better recipe. He tries tree bark. Old rags. Fishing nets.",
+     "es": "Ya hay un papel basto, que sirve para envolver. Así que Cai Lun busca una receta mejor. Prueba con corteza de árbol. Trapos viejos. Redes de pesca."
+    }
+   ],
+   "image": "hemp",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.26,
+    0.27,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Boil it, beat it, let it dry. In the year 105 he shows it to the emperor. Light, cheap, and made of rubbish.",
+     "es": "Hervir, machacar y dejar secar. En el año 105 se lo enseña al emperador. Ligero, barato y hecho de basura."
+    }
+   ],
+   "image": "making",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "He becomes rich and famous. But years before, on the orders of an empress, he had questioned two women of the palace. Both had killed themselves.",
+     "es": "Se hace rico y famoso. Pero años antes, por orden de una emperatriz, había interrogado a dos mujeres del palacio. Las dos se quitaron la vida."
+    }
+   ],
+   "image": "tomb",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "One of them had a grandson. Now he is the emperor, and he remembers.",
+     "es": "Una de ellas tenía un nieto. Ahora es el emperador, y se acuerda."
+    }
+   ],
+   "image": "tomb",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.45
+   ],
+   "after": 1.2,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Cai Lun has a bath, puts on his best clothes, and takes poison. So much for living forever.",
+     "es": "Cai Lun se baña, se pone sus mejores ropas y toma veneno. Se acabó lo de vivir para siempre."
+    }
+   ],
+   "image": "tomb",
+   "from": [
+    0.5,
+    0.45,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "But look at this. A man called Wang Jie wanted to do something for his mother and father.",
+     "es": "Pero mira esto. Un hombre llamado Wang Jie quería hacer algo por su madre y su padre."
+    }
+   ],
+   "image": "sutra",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.36,
+    0.42,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Print",
+    "es": "La imprenta"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "So he paid for a holy book. Not copied by hand. Cut into wood, covered in ink, and pressed onto paper.",
+     "es": "Así que pagó un libro sagrado. No copiado a mano. Tallado en madera, cubierto de tinta y apretado contra el papel."
+    }
+   ],
+   "image": "sutra",
+   "from": [
+    0.75,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "At the end it says when. The eleventh of May, 868. And it says who should have it. Everybody, for free.",
+     "es": "Al final pone cuándo. 11 de mayo de 868. Y pone para quién es. Para todo el mundo, gratis."
+    }
+   ],
+   "image": "sutra",
+   "from": [
+    0.13,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.09,
+    0.4,
+    0.5
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Somebody walled it up in a cave at the edge of the desert, and it was forgotten. In 1900 a monk opened the wall.",
+     "es": "Alguien lo encerró tras un muro, en una cueva al borde del desierto, y se olvidó. En 1900 un monje abrió el muro."
+    }
+   ],
+   "map": {
+    "year": 900,
+    "from": [
+     104,
+     37,
+     3.4
+    ],
+    "to": [
+     95.5,
+     40,
+     5
+    ],
+    "marks": [
+     {
+      "at": [
+       94.662,
+       40.142
+      ],
+      "label": {
+       "en": "Mogao Caves",
+       "es": "Cuevas de Mogao"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It is the oldest printed book in the world with a date on it. Wang Jie's parents have been remembered for more than eleven hundred years.",
+     "es": "Es el libro impreso con fecha más antiguo del mundo. A los padres de Wang Jie se les recuerda desde hace más de mil cien años."
+    }
+   ],
+   "image": "mogao",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Two centuries later, a man called Bi Sheng gets tired of cutting a new piece of wood for every page. He makes each character on its own, in clay, and bakes them.",
+     "es": "Dos siglos después, un hombre llamado Bi Sheng se cansa de tallar una madera nueva para cada página. Hace cada signo por separado, de barro, y los cuece."
+    }
+   ],
+   "image": "clay",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "You can take them apart, and use them again. Gutenberg will do it in metal. Four hundred years later.",
+     "es": "Se pueden separar y volver a usar. Gutenberg lo hará con metal. Cuatrocientos años más tarde."
+    }
+   ],
+   "image": "type",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Bi Sheng was a common man, so nobody wrote his life. We know his name because of one page, in the notebook of a curious official called Shen Kuo.",
+     "es": "Bi Sheng era un hombre del pueblo, así que nadie escribió su vida. Sabemos cómo se llamaba por una página del cuaderno de un funcionario curioso, Shen Kuo."
+    }
+   ],
+   "image": "bi",
+   "from": [
+    0.45,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.25,
+    0.33,
+    0.5
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "In that same notebook there is a needle. Rub it on a magic stone, hang it from a thread, and it points south.",
+     "es": "En ese mismo cuaderno hay una aguja. Si la frotas con una piedra mágica y la cuelgas de un hilo, señala al sur."
+    }
+   ],
+   "image": "spoon",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.45,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The needle",
+    "es": "La aguja"
+   },
+   "music": "05_parejo",
+   "ask": {
+    "q": {
+     "en": "You have something that always points the same way. What do you use it for?",
+     "es": "Tienes algo que siempre señala al mismo sitio. ¿Para qué lo usas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "To cross the sea",
+       "es": "Para cruzar el mar"
+      },
+      "echo": {
+       "en": "That took them a thousand years.",
+       "es": "Tardaron mil años en pensarlo."
+      }
+     },
+     {
+      "text": {
+       "en": "To see the future",
+       "es": "Para ver el futuro"
+      },
+      "echo": {
+       "en": "Exactly what they did.",
+       "es": "Justo lo que hicieron ellos."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "For a thousand years it was for telling fortunes. People used it to find the lucky place for a house, or for a grave.",
+     "es": "Durante mil años sirvió para adivinar. La gente buscaba con ella el sitio con suerte para una casa, o para una tumba."
+    }
+   ],
+   "image": "spoon",
+   "from": [
+    0.55,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.48,
+    0.5,
+    0.95
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then somebody took it on a ship.",
+     "es": "Hasta que alguien se la llevó en un barco."
+    }
+   ],
+   "image": "ship",
+   "from": [
+    0.4,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.65,
+    0.55
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Now, back to the men with the burnt faces. They never found their medicine. But others kept the recipe.",
+     "es": "Y ahora, volvamos a los de las caras quemadas. Nunca encontraron su medicina. Pero otros se quedaron con la receta."
+    }
+   ],
+   "image": "formula",
+   "from": [
+    0.85,
+    0.4,
+    0.55
+   ],
+   "to": [
+    0.68,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Fire medicine",
+    "es": "Medicina de fuego"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "This is Song China. It has paper money, the largest city on Earth, and enemies who want both.",
+     "es": "Esta es la China Song. Tiene papel moneda, la ciudad más grande de la Tierra y enemigos que quieren las dos cosas."
+    }
+   ],
+   "image": "river",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "First they tie the powder to arrows. Then they put it in bombs. By 1083 the government is making fire arrows by the hundred thousand.",
+     "es": "Primero atan la pólvora a las flechas. Luego la meten en bombas. En 1083 el gobierno fabrica flechas de fuego por cientos de miles."
+    }
+   ],
+   "image": "rocket",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1132, in a city under siege, soldiers put it in a tube and point the tube at the enemy. Later, they learn to make the tubes out of paper.",
+     "es": "En 1132, en una ciudad sitiada, los soldados la meten en un tubo y apuntan con él al enemigo. Después aprenden a hacer los tubos de papel."
+    }
+   ],
+   "image": "erupt",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Paper, and a medicine for living forever. Together, they had become a weapon.",
+     "es": "Papel, y una medicina para vivir para siempre. Juntos se habían convertido en un arma."
+    }
+   ],
+   "image": "bomb",
+   "from": [
+    0.64,
+    0.5,
+    1
+   ],
+   "to": [
+    0.86,
+    0.5,
+    1
+   ],
+   "after": 1.7,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "And everything goes west. Paper reaches Baghdad, and then Spain. Behind it come the needle, and the powder.",
+     "es": "Y todo va hacia el oeste. El papel llega a Bagdad, y luego a España. Detrás vienen la aguja y la pólvora."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     100,
+     36,
+     2.6
+    ],
+    "to": [
+     30,
+     38,
+     2.4
+    ],
+    "route": [
+     [
+      [
+       114.345,
+       34.795
+      ],
+      [
+       94.662,
+       40.142
+      ]
+     ],
+     [
+      [
+       94.662,
+       40.142
+      ],
+      [
+       66.97,
+       39.65
+      ]
+     ],
+     [
+      [
+       66.97,
+       39.65
+      ],
+      [
+       44.366,
+       33.315
+      ]
+     ],
+     [
+      [
+       44.366,
+       33.315
+      ],
+      [
+       -4.77,
+       37.88
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       94.662,
+       40.142
+      ],
+      "label": {
+       "en": "Mogao Caves",
+       "es": "Cuevas de Mogao"
+      }
+     },
+     {
+      "at": [
+       66.97,
+       39.65
+      ],
+      "label": {
+       "en": "Samarkand",
+       "es": "Samarcanda"
+      }
+     },
+     {
+      "at": [
+       44.366,
+       33.315
+      ],
+      "label": {
+       "en": "Baghdad",
+       "es": "Bagdad"
+      }
+     },
+     {
+      "at": [
+       -4.77,
+       37.88
+      ],
+      "label": {
+       "en": "Córdoba",
+       "es": "Córdoba"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "West",
+    "es": "Hacia el oeste"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1326, an Englishman paints a cannon in a book. The knights have no idea what is coming.",
+     "es": "En 1326, un inglés pinta un cañón en un libro. Los caballeros no saben lo que se les viene encima."
+    }
+   ],
+   "image": "europe",
+   "from": [
+    0.8,
+    0.5,
+    1
+   ],
+   "to": [
+    0.32,
+    0.5,
+    0.95
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Three hundred years later, the philosopher Francis Bacon writes that three things have changed the whole face of the world. Printing, gunpowder and the compass.",
+     "es": "Trescientos años después, el filósofo Francis Bacon escribe que tres cosas han cambiado la faz del mundo. La imprenta, la pólvora y la brújula."
+    }
+   ],
+   "image": "bacon",
+   "from": [
+    0.52,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And who had invented them? That, he says, is obscure.",
+     "es": "¿Y quién las había inventado? Eso, dice, es oscuro."
+    }
+   ],
+   "image": "bacon",
+   "from": [
+    0.55,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.57,
+    0.27,
+    0.38
+   ],
+   "after": 1.9
+  },
+  {
+   "say": [
+    {
+     "en": "In Chinese, gunpowder still has its old name. Fire medicine.",
+     "es": "En chino, la pólvora todavía conserva su viejo nombre. Medicina de fuego."
+    }
+   ],
+   "image": "powder",
+   "from": [
+    0.53,
+    0.78,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.85
+   ],
+   "after": 1.1,
+   "chapter": {
+    "en": "The recipe",
+    "es": "La receta"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They looked for a way to live forever, and they looked in the wrong pot.",
+     "es": "Buscaron la forma de vivir para siempre, y miraron en la olla equivocada."
+    }
+   ],
+   "image": "formula",
+   "from": [
+    0.28,
+    0.5,
+    1
+   ],
+   "to": [
+    0.24,
+    0.5,
+    0.7
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "It was in the other one. The one with the rags and the fishing nets.",
+     "es": "Estaba en la otra. La de los trapos y las redes de pesca."
+    }
+   ],
+   "image": "hemp",
+   "from": [
+    0.26,
+    0.73,
+    0.45
+   ],
+   "to": [
+    0.3,
+    0.5,
+    1
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "A son, who loved his parents. A man who baked letters. We know their names, because somebody wrote them down on paper.",
+     "es": "Un hijo que quería a sus padres. Un hombre que cocía letras. Sabemos cómo se llamaban porque alguien lo escribió en un papel."
+    }
+   ],
+   "image": "sutra",
+   "from": [
+    0.09,
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.32,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

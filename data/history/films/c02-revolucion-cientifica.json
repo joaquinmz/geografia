@@ -1,0 +1,969 @@
+{
+ "id": "c02-revolucion-cientifica",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Denmark-Norway": "#b5443c",
+  "Denmark": "#b5443c",
+  "Denmark–Norway": "#b5443c"
+ },
+ "images": {
+  "copernicus": {
+   "file": "Nikolaus Kopernikus.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nicolaus Copernicus",
+    "es": "Nicolás Copérnico"
+   }
+  },
+  "manuscript": {
+   "file": "De Revolutionibus ms p9v.jpg",
+   "author": "Nicolaus Copernicus",
+   "license": "Public domain",
+   "caption": {
+    "en": "Copernicus' own drawing, with the Sun in the middle",
+    "es": "Dibujo del propio Copérnico, con el Sol en el centro"
+   }
+  },
+  "frombork": {
+   "file": "Frauenburger Dom 2010.jpg",
+   "author": "Holger Weinandt",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "The cathedral of Frombork, where Copernicus worked",
+    "es": "La catedral de Frombork, donde trabajaba Copérnico"
+   }
+  },
+  "book": {
+   "file": "De revolutionibus 1543.png",
+   "author": "derivative work of Johannes Petreius 1543 edition of File:Nicolai_Copernici_torinensis_De_revolutionibus_orbium_coelestium.djvu",
+   "license": "Public domain",
+   "caption": {
+    "en": "The first edition, 1543",
+    "es": "La primera edición, 1543"
+   }
+  },
+  "tycho": {
+   "file": "Jacques de Gheyn Ii - Portrait of Tycho Brahe, astronomer (without a hat) - Google Art Project.jpg",
+   "author": "Jacques de Gheyn II",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tycho Brahe, by Jacques de Gheyn",
+    "es": "Tycho Brahe, de Jacques de Gheyn"
+   }
+  },
+  "nova": {
+   "file": "Tycho Cas SN1572.jpg",
+   "author": "Tycho Brahe",
+   "license": "Public domain",
+   "caption": {
+    "en": "The new star, drawn by Tycho",
+    "es": "La estrella nueva, dibujada por Tycho"
+   }
+  },
+  "uraniborg": {
+   "file": "Uraniborg main building.jpg",
+   "author": "Tycho Brahe",
+   "license": "Public domain",
+   "caption": {
+    "en": "Uraniborg, the castle of the stars",
+    "es": "Uraniborg, el castillo de las estrellas"
+   }
+  },
+  "quadrant": {
+   "file": "Tycho-Brahe-Mural-Quadrant.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tycho and his great quadrant",
+    "es": "Tycho y su gran cuadrante"
+   }
+  },
+  "kepler": {
+   "file": "JKepler.jpg",
+   "author": "August Köhler [1]",
+   "license": "Public domain",
+   "caption": {
+    "en": "Johannes Kepler",
+    "es": "Johannes Kepler"
+   }
+  },
+  "both": {
+   "file": "Brahe kepler.jpg",
+   "author": "Josef Vajce",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tycho and Kepler in Prague, monument by Josef Vajce",
+    "es": "Tycho y Kepler en Praga, monumento de Josef Vajce"
+   }
+  },
+  "mars": {
+   "file": "Kepler Mars retrograde.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The path of Mars as seen from a still Earth, drawn by Kepler",
+    "es": "El camino de Marte visto desde una Tierra quieta, dibujado por Kepler"
+   }
+  },
+  "tables": {
+   "file": "Rudolphine tables.jpg",
+   "author": "Johannes Kepler",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Rudolphine Tables, by Kepler",
+    "es": "Las Tablas rudolfinas, de Kepler"
+   }
+  },
+  "galileo": {
+   "file": "Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+   "author": "Justus Sustermans",
+   "license": "Public domain",
+   "caption": {
+    "en": "Galileo, by Justus Sustermans",
+    "es": "Galileo, de Justus Sustermans"
+   }
+  },
+  "moon": {
+   "file": "Galileo's sketches of the moon.png",
+   "author": "Galileo Galilei",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Moon, drawn by Galileo",
+    "es": "La Luna, dibujada por Galileo"
+   }
+  },
+  "medicean": {
+   "file": "Medicean Stars.png",
+   "author": "History of Science Collections, University of Oklahoma Libraries",
+   "license": "Public domain",
+   "caption": {
+    "en": "The moons of Jupiter, night after night",
+    "es": "Las lunas de Júpiter, noche tras noche"
+   }
+  },
+  "trial": {
+   "file": "Galileo before the Holy Office - Joseph-Nicolas Robert-Fleury, 1847.png",
+   "author": "Joseph-Nicolas Robert-Fleury",
+   "license": "Public domain",
+   "caption": {
+    "en": "Galileo before the Holy Office, by Robert-Fleury",
+    "es": "Galileo ante el Santo Oficio, de Robert-Fleury"
+   }
+  },
+  "banti": {
+   "file": "Galileo facing the Roman Inquisition.jpg",
+   "author": "Cristiano Banti",
+   "license": "Public domain",
+   "caption": {
+    "en": "Galileo before the Inquisition, by Cristiano Banti",
+    "es": "Galileo ante la Inquisición, de Cristiano Banti"
+   }
+  },
+  "newton": {
+   "file": "Portrait of Sir Isaac Newton, 1689 (brightened).jpg",
+   "author": "Godfrey Kneller",
+   "license": "Public domain",
+   "caption": {
+    "en": "Isaac Newton, by Godfrey Kneller",
+    "es": "Isaac Newton, de Godfrey Kneller"
+   }
+  },
+  "principia": {
+   "file": "Newton's Annotated copy of his Principia Mathematica.jpg",
+   "author": "Billthom",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Newton's own copy of the Principia, with his corrections",
+    "es": "El ejemplar de los Principia de Newton, con sus correcciones"
+   }
+  },
+  "orrery": {
+   "file": "Wright of Derby, The Orrery.jpg",
+   "author": "Joseph Wright of Derby",
+   "license": "Public domain",
+   "caption": {
+    "en": "A lesson about the planets, by Joseph Wright of Derby",
+    "es": "Una lección sobre los planetas, de Joseph Wright de Derby"
+   }
+  }
+ },
+ "videos": {
+  "telescope": {
+   "file": "Galileo Galileis Entdeckungen.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Galileo_Galileis_Entdeckungen.webm/Galileo_Galileis_Entdeckungen.webm.480p.vp9.webm#t=14",
+   "author": "ZDF/Terra X/S. Hillmann/B. v. Dadelsen/S. Utzt/C. v. Westphalen/M. Mohr",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "What Galileo saw, animation",
+    "es": "Lo que vio Galileo, animación"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "You are sitting still. That is what you feel. And for thousands of years, almost everyone agreed with you.",
+     "es": "Estás quieto. Eso es lo que sientes. Y durante miles de años, casi todo el mundo te dio la razón."
+    }
+   ],
+   "image": "orrery",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.52,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "This is the story of five men who found out that you are wrong. One of them was afraid. One was wrong himself. And one was made to say that it was a lie.",
+     "es": "Esta es la historia de cinco hombres que descubrieron que te equivocas. Uno tenía miedo. Otro también se equivocaba. Y a otro lo obligaron a decir que era mentira."
+    }
+   ],
+   "image": "banti",
+   "from": [
+    0.66,
+    0.5,
+    1
+   ],
+   "to": [
+    0.82,
+    0.42,
+    0.75
+   ],
+   "after": 1.3,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The Earth moves",
+    "es": "La Tierra se mueve"
+   },
+   "subtitle": {
+    "en": "And you can’t feel it",
+    "es": "Y tú no lo notas"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Frombork, on the Baltic coast. A churchman called Copernicus has a terrible idea.",
+     "es": "Frombork, en la costa del Báltico. Un hombre de Iglesia llamado Copérnico tiene una idea terrible."
+    }
+   ],
+   "map": {
+    "year": 1520,
+    "from": [
+     16,
+     52.5,
+     4
+    ],
+    "to": [
+     19.7,
+     54.2,
+     5.6
+    ],
+    "marks": [
+     {
+      "at": [
+       19.6825,
+       54.3569
+      ],
+      "label": {
+       "en": "Frombork",
+       "es": "Frombork"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The fear",
+    "es": "El miedo"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The Sun doesn't go around us. We go around the Sun. And we spin as we go.",
+     "es": "El Sol no gira a nuestro alrededor. Giramos nosotros alrededor del Sol. Y además damos vueltas sobre nosotros mismos."
+    }
+   ],
+   "image": "manuscript",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.48,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "By 1532 the book is nearly finished. His friends beg him to publish it. He doesn't want to. He is afraid of being laughed at.",
+     "es": "En 1532, el libro está casi acabado. Sus amigos le ruegan que lo publique. Él no quiere. Tiene miedo de que se rían de él."
+    }
+   ],
+   "image": "copernicus",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He waits for eleven years. They say that the first printed copy reached him on the day he died.",
+     "es": "Espera once años. Dicen que el primer ejemplar impreso le llegó el día de su muerte."
+    }
+   ],
+   "image": "frombork",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And there is something in it that he didn't write. A first page, with no name on it. It says that none of this has to be true.",
+     "es": "Y dentro hay algo que él no escribió. Una primera página, sin firma. Dice que nada de esto tiene por qué ser verdad."
+    },
+    {
+     "en": "The man in charge of the printing had been afraid as well.",
+     "es": "El encargado de la impresión también había tenido miedo."
+    }
+   ],
+   "image": "book",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.2,
+    0.6
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "November 1572. A young Danish nobleman looks up, and sees a star that shouldn't be there.",
+     "es": "Noviembre de 1572. Un joven noble danés mira al cielo y ve una estrella que no debería estar ahí."
+    }
+   ],
+   "image": "nova",
+   "from": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.22,
+    0.4
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The nose",
+    "es": "La nariz"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "His name is Tycho Brahe. He lost part of his nose in a duel, and he wears a false one. And he is going to measure the whole sky.",
+     "es": "Se llama Tycho Brahe. Perdió parte de la nariz en un duelo y lleva una postiza. Y va a medir el cielo entero."
+    }
+   ],
+   "image": "tycho",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The king gives him an island. Today it belongs to Sweden. It is called Ven.",
+     "es": "El rey le da una isla. Hoy es de Suecia. Se llama Ven."
+    }
+   ],
+   "map": {
+    "year": 1580,
+    "from": [
+     12,
+     56,
+     5
+    ],
+    "to": [
+     12.7,
+     55.9,
+     7.4
+    ],
+    "date": {
+     "en": "1576",
+     "es": "1576"
+    },
+    "marks": [
+     {
+      "at": [
+       12.6967,
+       55.9067
+      ],
+      "label": {
+       "en": "Ven",
+       "es": "Ven"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "On it he builds a castle for looking at the stars. He has a tame elk. At a dinner, the elk drinks too much beer, falls down the stairs, and dies.",
+     "es": "En ella construye un castillo para mirar las estrellas. Tiene un alce domesticado. En una cena, el alce bebe demasiada cerveza, se cae por las escaleras y se muere."
+    }
+   ],
+   "image": "uraniborg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There are no telescopes yet. He works with his eyes, and with instruments as big as a wall. Night after night, for twenty years.",
+     "es": "Todavía no hay telescopios. Trabaja con los ojos y con instrumentos tan grandes como una pared. Noche tras noche, durante veinte años."
+    }
+   ],
+   "image": "quadrant",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.42,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody has ever had better numbers. And he uses them to say that the Earth stands still.",
+     "es": "Nadie había tenido nunca números mejores. Y los usa para decir que la Tierra está quieta."
+    }
+   ],
+   "image": "tycho",
+   "from": [
+    0.5,
+    0.3,
+    0.42
+   ],
+   "to": [
+    0.52,
+    0.27,
+    0.25
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "He loses his island, and moves to Prague. There he hires an assistant, Johannes Kepler. They argue. Tycho won't show him all of his numbers.",
+     "es": "Pierde su isla y se va a Praga. Allí contrata a un ayudante, Johannes Kepler. Discuten. Tycho no quiere enseñarle todos sus números."
+    }
+   ],
+   "image": "both",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.25,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Eight minutes",
+    "es": "Ocho minutos"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1601, Tycho goes to a banquet. It would be rude to leave the table, so he doesn't, although he really needs to. Eleven days later he is dead.",
+     "es": "En 1601, Tycho va a un banquete. Sería de mala educación levantarse de la mesa, así que no se levanta, aunque lo necesita de verdad. Once días después está muerto."
+    }
+   ],
+   "image": "quadrant",
+   "from": [
+    0.35,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.38
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "On his last night he says the same thing, again and again. That he hopes he hasn't lived in vain.",
+     "es": "La última noche repite una y otra vez lo mismo. Que espera no haber vivido en vano."
+    }
+   ],
+   "image": "tycho",
+   "from": [
+    0.52,
+    0.28,
+    0.32
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "after": 1.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Now Kepler has the numbers. He tries to find the path of Mars. A circle, inside a circle, inside a circle. It takes years. And at last it works. Almost.",
+     "es": "Ahora Kepler tiene los números. Intenta encontrar el camino de Marte. Un círculo dentro de otro, dentro de otro. Tarda años. Y por fin funciona. Casi."
+    }
+   ],
+   "image": "mars",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.54,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In one place he is wrong by eight minutes of arc. That is a quarter of the width of the full Moon.",
+     "es": "En un punto se equivoca en ocho minutos de arco. Es la cuarta parte del ancho de la luna llena."
+    }
+   ],
+   "image": "kepler",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.2,
+    0.42
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Years of work, and a tiny error. What do you do?",
+     "es": "Años de trabajo y un error diminuto. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Call it good enough",
+       "es": "Darlo por bueno"
+      },
+      "echo": {
+       "en": "Anyone else would have.",
+       "es": "Cualquier otro lo habría hecho."
+      }
+     },
+     {
+      "text": {
+       "en": "Start again",
+       "es": "Empezar de nuevo"
+      },
+      "echo": {
+       "en": "He trusted Tycho’s numbers.",
+       "es": "Se fio de los números de Tycho."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Tycho didn't make mistakes that big. So it must be the circle that is wrong. Everyone since the Greeks had believed in circles.",
+     "es": "Tycho no cometía errores tan grandes. Así que lo que está mal tiene que ser el círculo. Desde los griegos, todos habían creído en los círculos."
+    },
+    {
+     "en": "He throws them away. After some forty attempts, he finds it. An ellipse.",
+     "es": "Él los tira. Tras unos cuarenta intentos, lo encuentra. Una elipse."
+    }
+   ],
+   "image": "mars",
+   "from": [
+    0.5,
+    0.54,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.53,
+    0.95
+   ],
+   "after": 1.3,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Padua, 1609. A teacher hears about a toy from the Netherlands that makes far things look near. He builds a better one.",
+     "es": "Padua, 1609. Un profesor oye hablar de un juguete holandés que acerca lo que está lejos. Él construye uno mejor."
+    },
+    {
+     "en": "And he points it at the sky.",
+     "es": "Y lo apunta al cielo."
+    }
+   ],
+   "image": "galileo",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.27,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The telescope",
+    "es": "El telescopio"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The Moon has mountains. And in January 1610 he finds four little stars that go around Jupiter. Not around us.",
+     "es": "La Luna tiene montañas. Y en enero de 1610 encuentra cuatro estrellitas que giran alrededor de Júpiter. No de nosotros."
+    }
+   ],
+   "video": "telescope",
+   "start": 5,
+   "image": "moon",
+   "from": [
+    0.5,
+    0.2,
+    0.4
+   ],
+   "to": [
+    0.3,
+    0.48,
+    0.4
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So we aren't the centre of everything. He says it in a book, in Italian, so that people can read it. The man who defends the old idea is called Simplicio.",
+     "es": "Así que no somos el centro de todo. Lo dice en un libro, en italiano, para que la gente pueda leerlo. El que defiende la idea antigua se llama Simplicio."
+    },
+    {
+     "en": "The Pope is not amused.",
+     "es": "Al papa no le hace gracia."
+    }
+   ],
+   "image": "medicean",
+   "from": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Rome, June 1633. He is sixty-nine. They threaten him with torture. He must swear that the Earth doesn't move.",
+     "es": "Roma, junio de 1633. Tiene sesenta y nueve años. Lo amenazan con la tortura. Tiene que jurar que la Tierra no se mueve."
+    }
+   ],
+   "image": "trial",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.62,
+    0.6
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "09_parejo",
+   "ask": {
+    "q": {
+     "en": "You know that it is true. Do you swear?",
+     "es": "Sabes que es verdad. ¿Lo juras?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "I swear it",
+       "es": "Lo juro"
+      },
+      "echo": {
+       "en": "Galileo did.",
+       "es": "Galileo lo hizo."
+      }
+     },
+     {
+      "text": {
+       "en": "I refuse",
+       "es": "Me niego"
+      },
+      "echo": {
+       "en": "Galileo swore.",
+       "es": "Galileo juró."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He swears. They say that he whispered, as he stood up: “And yet it moves.” It is probably a legend.",
+     "es": "Lo jura. Dicen que, al levantarse, susurró: «Y sin embargo se mueve». Probablemente es una leyenda."
+    },
+    {
+     "en": "He never leaves his house as a free man again.",
+     "es": "No vuelve a ser un hombre libre."
+    }
+   ],
+   "image": "banti",
+   "from": [
+    0.82,
+    0.42,
+    0.75
+   ],
+   "to": [
+    0.81,
+    0.3,
+    0.4
+   ],
+   "after": 1.7
+  },
+  {
+   "say": [
+    {
+     "en": "He dies in January 1642. And at the end of that same year, on Christmas Day, a very small baby is born in England. He would fit into a mug, says his mother.",
+     "es": "Muere en enero de 1642. Y a finales de ese mismo año, el día de Navidad, nace en Inglaterra un niño muy pequeño. Cabría en una jarra, dice su madre."
+    },
+    {
+     "en": "Isaac Newton.",
+     "es": "Isaac Newton."
+    }
+   ],
+   "image": "newton",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.28,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The giants",
+    "es": "Los gigantes"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Kepler had found the ellipse, and never knew why. Newton does. What pulls the Moon is the same thing that pulls an apple off a tree.",
+     "es": "Kepler había encontrado la elipse y nunca supo por qué. Newton sí. Lo que tira de la Luna es lo mismo que hace caer una manzana del árbol."
+    }
+   ],
+   "image": "principia",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.42,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "One law. For the sky, and for the ground. Nobody could call it a trick for astronomers any more.",
+     "es": "Una sola ley. Para el cielo y para el suelo. Ya nadie podía decir que era un truco de astrónomos."
+    }
+   ],
+   "image": "orrery",
+   "from": [
+    0.42,
+    0.55,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.2,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "“If I have seen further,” he wrote, “it is by standing on the shoulders of giants.”",
+     "es": "«Si he visto más lejos», escribió, «es porque estoy a hombros de gigantes»."
+    }
+   ],
+   "image": "newton",
+   "from": [
+    0.55,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.25,
+    0.33
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "One who was afraid to speak. One who measured everything, and got the answer wrong. He had not lived in vain.",
+     "es": "Uno que tuvo miedo de hablar. Uno que lo midió todo y dio la respuesta equivocada. No había vivido en vano."
+    }
+   ],
+   "image": "tables",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.27,
+    0.3,
+    0.6
+   ],
+   "after": 1.2,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And you are still sitting there. But since this film began, the Earth has carried you more than seven thousand kilometres.",
+     "es": "Y tú sigues ahí sentado. Pero desde que empezó esta película, la Tierra te ha llevado más de siete mil kilómetros."
+    },
+    {
+     "en": "You didn't feel a thing.",
+     "es": "No has notado nada."
+    }
+   ],
+   "image": "manuscript",
+   "from": [
+    0.5,
+    0.48,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

@@ -1,0 +1,997 @@
+{
+ "id": "c07-medicina",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of Spain": "#d9a441",
+  "Spain": "#d9a441",
+  "Spanish Empire": "#d9a441"
+ },
+ "images": {
+  "first": {
+   "file": "Jenner phipps 01 (cropped).jpg",
+   "author": "Ernest Board",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jenner vaccinates James Phipps, by Ernest Board",
+    "es": "Jenner vacuna a James Phipps, de Ernest Board"
+   }
+  },
+  "second": {
+   "file": "Vaccination; \"Dr Jenner performing his first vaccination, 17 Wellcome V0018142.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Jenner's first vaccination, painted later",
+    "es": "La primera vacunación de Jenner, pintada después"
+   }
+  },
+  "vesalius": {
+   "file": "Vesalius Fabrica portrait.jpg",
+   "author": "Attributed to Jan van Calcar",
+   "license": "Public domain",
+   "caption": {
+    "en": "Andreas Vesalius, from his own book",
+    "es": "Andrés Vesalio, en su propio libro"
+   }
+  },
+  "front": {
+   "file": "Vesalius Fabrica fronticepiece.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Vesalius opens a body in front of a crowd, 1543",
+    "es": "Vesalio abre un cuerpo ante una multitud, 1543"
+   }
+  },
+  "skeleton": {
+   "file": "Vesalius Fabrica p163.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A skeleton, from the book of Vesalius",
+    "es": "Un esqueleto, del libro de Vesalio"
+   }
+  },
+  "muscle": {
+   "file": "Vesalius Fabrica p190.jpg",
+   "author": "user:Rubén Grassi",
+   "license": "Public domain",
+   "caption": {
+    "en": "A man with no skin, from the book of Vesalius",
+    "es": "Un hombre sin piel, del libro de Vesalio"
+   }
+  },
+  "muscle2": {
+   "file": "Vesalius Fabrica p178.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Another figure from the same book",
+    "es": "Otra figura del mismo libro"
+   }
+  },
+  "harvey": {
+   "file": "William Harvey 2.jpg",
+   "author": "After Daniël Mijtens",
+   "license": "Public domain",
+   "caption": {
+    "en": "William Harvey",
+    "es": "William Harvey"
+   }
+  },
+  "veins": {
+   "file": "William Harvey (1578-1657) Venenbild.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Harvey's experiment with the veins of the arm",
+    "es": "El experimento de Harvey con las venas del brazo"
+   }
+  },
+  "delft": {
+   "file": "Vermeer-view-of-delft.jpg",
+   "author": "Johannes Vermeer",
+   "license": "Public domain",
+   "caption": {
+    "en": "Delft, by Vermeer",
+    "es": "Delft, de Vermeer"
+   }
+  },
+  "leeuwenhoek": {
+   "file": "Anthonie van Leeuwenhoek (1632-1723). Natuurkundige te Delft Rijksmuseum SK-A-957.jpeg",
+   "author": "Jan Verkolje",
+   "license": "Public domain",
+   "caption": {
+    "en": "Antonie van Leeuwenhoek, by Jan Verkolje",
+    "es": "Antonie van Leeuwenhoek, de Jan Verkolje"
+   }
+  },
+  "scopes": {
+   "file": "Van Leeuwenhoek's microscopes by Henry Baker.jpg",
+   "author": "Henry Baker (naturalist)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Leeuwenhoek's microscopes",
+    "es": "Los microscopios de Leeuwenhoek"
+   }
+  },
+  "udder": {
+   "file": "A cow's udder with vaccinia pustules and human arms exhibiti Wellcome V0016678.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Cowpox, on a cow and on human arms",
+    "es": "Viruela de las vacas, en una vaca y en brazos humanos"
+   }
+  },
+  "jenner": {
+   "file": "Edward Jenner by James Northcote.jpg",
+   "author": "James Northcote",
+   "license": "Public domain",
+   "caption": {
+    "en": "Edward Jenner, by James Northcote",
+    "es": "Edward Jenner, de James Northcote"
+   }
+  },
+  "gillray": {
+   "file": "The cow pock.jpg",
+   "author": "James Gillray",
+   "license": "Public domain",
+   "caption": {
+    "en": "A cartoon by James Gillray, 1802",
+    "es": "Caricatura de James Gillray, 1802"
+   }
+  },
+  "farmer": {
+   "file": "\"Edward Jenner advising a farmer to vaccinate his family\". O Wellcome V0018221.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Jenner advises a farmer to vaccinate his family",
+    "es": "Jenner aconseja a un granjero que vacune a su familia"
+   }
+  },
+  "koch": {
+   "file": "Professors Koch and Pfeiffer working in a laboratory, invest Wellcome L0030175.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Robert Koch at work",
+    "es": "Robert Koch trabajando"
+   }
+  },
+  "pasteur": {
+   "file": "Albert Edelfelt - Louis Pasteur - 1885.jpg",
+   "author": "Albert Edelfelt",
+   "license": "Public domain",
+   "caption": {
+    "en": "Louis Pasteur, by Albert Edelfelt, 1885",
+    "es": "Louis Pasteur, de Albert Edelfelt, 1885"
+   }
+  },
+  "nadar": {
+   "file": "Louis Pasteur, foto av Paul Nadar, Crisco edit.jpg",
+   "author": "Paul Nadar",
+   "license": "Public domain",
+   "caption": {
+    "en": "Louis Pasteur, photographed by Nadar",
+    "es": "Louis Pasteur, fotografiado por Nadar"
+   }
+  },
+  "needle": {
+   "file": "Smallpox vaccine.jpg",
+   "author": "Photo Credit: James Gathany Content Providers(s): CDC",
+   "license": "Public domain",
+   "caption": {
+    "en": "A dose of smallpox vaccine",
+    "es": "Una dosis de la vacuna de la viruela"
+   }
+  },
+  "poster": {
+   "file": "Poster for vaccination against smallpox.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A poster for vaccination against smallpox",
+    "es": "Un cartel para vacunarse contra la viruela"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "England, May 1796. An eight-year-old boy has two small cuts in his arm. A doctor is putting pus into them.",
+     "es": "Inglaterra, mayo de 1796. Un niño de ocho años tiene dos cortes pequeños en el brazo. Un médico le está metiendo pus."
+    }
+   ],
+   "image": "first",
+   "from": [
+    0.33,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.48,
+    0.62
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In seven weeks' time, he will give the boy one of the most terrible diseases in the world. On purpose.",
+     "es": "Dentro de siete semanas le contagiará una de las enfermedades más terribles del mundo. A propósito."
+    }
+   ],
+   "image": "second",
+   "from": [
+    0.54,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.58,
+    0.36,
+    0.45
+   ],
+   "after": 1.4,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "From Vesalius to vaccines",
+    "es": "De Vesalio a las vacunas"
+   },
+   "subtitle": {
+    "en": "The boys nobody asked",
+    "es": "Los niños a los que nadie preguntó"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "For almost fourteen hundred years, medicine had one great book. A Greek called Galen had written it. If a body didn't look like the book, the body was wrong.",
+     "es": "Durante casi mil cuatrocientos años, la medicina tuvo un gran libro. Lo había escrito un griego llamado Galeno. Si un cuerpo no era como el libro, el que se equivocaba era el cuerpo."
+    }
+   ],
+   "image": "front",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Look",
+    "es": "Mirar"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Then, in Padua, a young professor called Vesalius does something new. He looks. A judge gives him the bodies of executed criminals.",
+     "es": "Entonces, en Padua, un joven profesor llamado Vesalio hace algo nuevo. Mira. Un juez le da los cuerpos de los criminales ejecutados."
+    }
+   ],
+   "image": "vesalius",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Galen says that the lower jaw is two bones. It is one. Galen hadn't been describing people at all. He had been cutting up animals.",
+     "es": "Galeno dice que la mandíbula son dos huesos. Es uno. Galeno no estaba describiendo a personas. Había abierto animales."
+    }
+   ],
+   "image": "skeleton",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.16,
+    0.3
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1543 he puts it all in a book. And his dead men stand up, and walk about in the hills.",
+     "es": "En 1543 lo mete todo en un libro. Y sus muertos se levantan y pasean por las colinas."
+    }
+   ],
+   "image": "muscle",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In London, William Harvey does a sum. In one day, the heart pushes out more blood than the whole man weighs.",
+     "es": "En Londres, William Harvey hace una cuenta. En un día, el corazón bombea más sangre de lo que pesa la persona entera."
+    }
+   ],
+   "image": "harvey",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Where does all that blood come from?",
+     "es": "¿De dónde sale tanta sangre?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The body keeps making it",
+       "es": "El cuerpo la va fabricando"
+      },
+      "echo": {
+       "en": "That is what Galen said.",
+       "es": "Eso decía Galeno."
+      }
+     },
+     {
+      "text": {
+       "en": "It is always the same blood",
+       "es": "Siempre es la misma sangre"
+      },
+      "echo": {
+       "en": "It goes around in a circle.",
+       "es": "Da vueltas en círculo."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It is the same blood, going around and around. He proves it with a string tied around an arm.",
+     "es": "Es la misma sangre, dando vueltas y vueltas. Lo demuestra con una cinta atada a un brazo."
+    }
+   ],
+   "image": "veins",
+   "from": [
+    0.14,
+    0.27,
+    0.5
+   ],
+   "to": [
+    0.32,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And in Delft, a man who sells cloth wants to see his threads better. So he makes himself a lens.",
+     "es": "Y en Delft, un hombre que vende telas quiere ver mejor sus hilos. Así que se fabrica una lente."
+    }
+   ],
+   "image": "delft",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Antonie van Leeuwenhoek looks at a drop of water. It is full of little animals. He writes to London, and they don't believe him.",
+     "es": "Antonie van Leeuwenhoek mira una gota de agua. Está llena de animalitos. Escribe a Londres, y no lo creen."
+    },
+    {
+     "en": "Nobody imagines that some of them can kill.",
+     "es": "Nadie se imagina que algunos pueden matar."
+    }
+   ],
+   "image": "leeuwenhoek",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.32,
+    0.55
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Now, back to the boy. Smallpox kills one person in ten. In the cities, one in five.",
+     "es": "Ahora volvamos al niño. La viruela mata a una de cada diez personas. En las ciudades, a una de cada cinco."
+    }
+   ],
+   "image": "farmer",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.72
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "James",
+    "es": "James"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But there is a cow called Blossom, and she has something milder. Cowpox. A milkmaid, Sarah Nelmes, has caught it from her.",
+     "es": "Pero hay una vaca llamada Blossom que tiene algo más leve. Viruela de las vacas. Una lechera, Sarah Nelmes, se la ha contagiado."
+    },
+    {
+     "en": "People say that if you have had that, you don't get the other one.",
+     "es": "La gente dice que quien ha pasado esa no coge la otra."
+    }
+   ],
+   "image": "udder",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So Edward Jenner takes some pus from her hand, and sends for his gardener's son. James Phipps. We don't know what James thought about it.",
+     "es": "Así que Edward Jenner coge pus de la mano de ella y manda llamar al hijo de su jardinero. James Phipps. No sabemos qué opinaba James."
+    }
+   ],
+   "image": "first",
+   "from": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.41,
+    0.45,
+    0.45
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The boy has a little fever, and gets better. But that proves nothing. There is only one way to be sure.",
+     "es": "El niño tiene un poco de fiebre y se pone bien. Pero eso no demuestra nada. Solo hay una forma de estar seguro."
+    }
+   ],
+   "image": "jenner",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.33,
+    0.55
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You have to give him the real smallpox. Do you do it?",
+     "es": "Tienes que darle la viruela de verdad. ¿Lo haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes",
+       "es": "Sí"
+      },
+      "echo": {
+       "en": "Jenner did it.",
+       "es": "Jenner lo hizo."
+      }
+     },
+     {
+      "text": {
+       "en": "No",
+       "es": "No"
+      },
+      "echo": {
+       "en": "Then you will never know.",
+       "es": "Entonces nunca lo sabrás."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The first of July. He cuts the arm again, and puts smallpox into it. Then they wait.",
+     "es": "1 de julio. Le corta el brazo otra vez y le mete viruela. Luego esperan."
+    }
+   ],
+   "image": "second",
+   "from": [
+    0.44,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.47,
+    0.54,
+    0.38
+   ],
+   "after": 2.4,
+   "cut": "hit",
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Nothing happens.",
+     "es": "No pasa nada."
+    }
+   ],
+   "image": "first",
+   "from": [
+    0.41,
+    0.42,
+    0.4
+   ],
+   "to": [
+    0.42,
+    0.5,
+    1
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "The Latin for cow is vacca. So he calls it a vaccine. And some people are afraid that they will turn into cows.",
+     "es": "Vaca, en latín, es vacca. Así que lo llama vacuna. Y hay gente que tiene miedo de convertirse en vaca."
+    }
+   ],
+   "image": "gillray",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Napoleon is at war with Britain. He vaccinates his army all the same, and gives the Englishman a medal.",
+     "es": "Napoleón está en guerra con los británicos. Aun así, vacuna a su ejército y le da una medalla al inglés."
+    }
+   ],
+   "image": "jenner",
+   "from": [
+    0.42,
+    0.36,
+    0.6
+   ],
+   "to": [
+    0.42,
+    0.3,
+    0.42
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "But how do you take it across an ocean? There are no fridges. The safest place to keep it alive is a person.",
+     "es": "Pero ¿cómo se lleva al otro lado de un océano? No hay neveras. Donde mejor se mantiene viva es en una persona."
+    },
+    {
+     "en": "So a Spanish doctor called Balmis takes twenty-two boys. All of them are orphans.",
+     "es": "Así que un médico español llamado Balmis se lleva a veintidós niños. Todos son huérfanos."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     -20,
+     35,
+     3
+    ],
+    "to": [
+     -14,
+     37,
+     4
+    ],
+    "marks": [
+     {
+      "at": [
+       -8.3959,
+       43.3713
+      ],
+      "label": {
+       "en": "A Coruña",
+       "es": "La Coruña"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The orphans",
+    "es": "Los huérfanos"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They carry it in their arms, passing it from one boy to the next, all the way to America. Then others take it on, to the Philippines and to China.",
+     "es": "La llevan en el brazo, pasándosela de un niño a otro, hasta América. Después otros siguen con ella hasta Filipinas y China."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     -45,
+     25,
+     2
+    ],
+    "to": [
+     -20,
+     22,
+     1.4
+    ],
+    "route": [
+     [
+      -8.3959,
+      43.3713
+     ],
+     [
+      -16.3,
+      28.5
+     ],
+     [
+      -45,
+      20
+     ],
+     [
+      -66.1,
+      18.4
+     ],
+     [
+      -75,
+      20
+     ],
+     [
+      -90,
+      20
+     ],
+     [
+      -99.1,
+      19.4
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -8.3959,
+       43.3713
+      ],
+      "label": {
+       "en": "A Coruña",
+       "es": "La Coruña"
+      }
+     }
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Jenner said that he knew of nothing so noble in all of history. Perhaps he was right. Nobody asked the boys.",
+     "es": "Jenner dijo que no conocía nada tan noble en toda la historia. Quizá tuviera razón. A los niños no les preguntó nadie."
+    }
+   ],
+   "image": "poster",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 1.5
+  },
+  {
+   "say": [
+    {
+     "en": "And still nobody knew why it worked. Then a country doctor in Prussia gets a microscope from his wife, for his birthday.",
+     "es": "Y seguía sin saberse por qué funcionaba. Entonces, a un médico rural de Prusia su mujer le regala un microscopio por su cumpleaños."
+    }
+   ],
+   "image": "koch",
+   "from": [
+    0.5,
+    0.45,
+    0.85
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The dog",
+    "es": "El perro"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1876 Robert Koch finds the bacterium that causes anthrax. So the cloth seller's little animals were the killers.",
+     "es": "En 1876, Robert Koch encuentra la bacteria que causa el carbunco. Así que los asesinos eran los animalitos del vendedor de telas."
+    }
+   ],
+   "image": "scopes",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Paris, the sixth of July, 1885. Another boy. Joseph Meister is nine, and a mad dog has bitten him.",
+     "es": "París, 6 de julio de 1885. Otro niño. Joseph Meister tiene nueve años, y lo ha mordido un perro rabioso."
+    }
+   ],
+   "image": "nadar",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.3,
+    0.52
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Louis Pasteur has a vaccine for rabies. He has tried it on fifty dogs. He isn't a doctor, and if the boy dies, he could end up in court.",
+     "es": "Louis Pasteur tiene una vacuna contra la rabia. La ha probado en cincuenta perros. No es médico, y si el niño muere puede acabar ante un juez."
+    }
+   ],
+   "image": "pasteur",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.52
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Thirteen injections in eleven days. Each one is stronger than the last. The boy lives.",
+     "es": "Trece inyecciones en once días. Cada una es más fuerte que la anterior. El niño vive."
+    }
+   ],
+   "image": "pasteur",
+   "from": [
+    0.52,
+    0.38,
+    0.4
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.7
+   ],
+   "after": 1.2,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Pasteur is a hero. But his notebooks tell another story. Joseph wasn't the first. He had tried it on two people before, and one of them had died.",
+     "es": "Pasteur es un héroe. Pero sus cuadernos cuentan otra historia. Joseph no fue el primero. Lo había probado antes con dos personas, y una había muerto."
+    }
+   ],
+   "image": "nadar",
+   "from": [
+    0.47,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.47,
+    0.25,
+    0.34
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "From 1958, the whole world fights smallpox together. Doctors look for the last sick person on Earth. By 1977, there are none.",
+     "es": "Desde 1958, el mundo entero lucha junto contra la viruela. Los médicos buscan al último enfermo de la Tierra. En 1977 ya no queda ninguno."
+    }
+   ],
+   "image": "needle",
+   "from": [
+    0.58,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The scar",
+    "es": "La cicatriz"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It is the only human disease that we have ever destroyed.",
+     "es": "Es la única enfermedad humana que hemos destruido."
+    }
+   ],
+   "image": "poster",
+   "from": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "It took a man who looked inside the dead. A shopkeeper with a lens. A cow, whose skin still hangs on a wall in London.",
+     "es": "Hizo falta un hombre que miró dentro de los muertos. Un tendero con una lente. Una vaca, cuya piel sigue colgada en una pared de Londres."
+    }
+   ],
+   "image": "muscle2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And some boys. Your grandparents may have a small round scar on one arm. You probably don't.",
+     "es": "Y unos niños. Puede que tus abuelos tengan una pequeña cicatriz redonda en un brazo. Tú, probablemente, no."
+    },
+    {
+     "en": "That is James.",
+     "es": "Eso es James."
+    }
+   ],
+   "image": "first",
+   "from": [
+    0.41,
+    0.42,
+    0.36
+   ],
+   "to": [
+    0.42,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

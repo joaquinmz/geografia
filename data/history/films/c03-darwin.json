@@ -1,0 +1,1035 @@
+{
+ "id": "c03-darwin",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "d1855": {
+   "file": "Charles Darwin by Maull and Polyblank, 1855-crop.png",
+   "author": "Maull and Polyblank",
+   "license": "Public domain",
+   "caption": {
+    "en": "Charles Darwin, around 1855",
+    "es": "Charles Darwin, hacia 1855"
+   }
+  },
+  "young": {
+   "file": "Charles Darwin by G. Richmond.jpg",
+   "author": "George Richmond",
+   "license": "Public domain",
+   "caption": {
+    "en": "Darwin after the voyage, by George Richmond",
+    "es": "Darwin tras el viaje, de George Richmond"
+   }
+  },
+  "letter": {
+   "file": "Darwin letter.jpg",
+   "author": "Charles Darwin",
+   "license": "Public domain",
+   "caption": {
+    "en": "One of Darwin's letters",
+    "es": "Una carta de Darwin"
+   }
+  },
+  "fitzroy": {
+   "file": "FitzRoy.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Captain Robert FitzRoy",
+    "es": "El capitán Robert FitzRoy"
+   }
+  },
+  "beagle": {
+   "file": "HMS Beagle by Conrad Martens.jpg",
+   "author": "Conrad Martens (1801 - 21 August 1878)",
+   "license": "Public domain",
+   "caption": {
+    "en": "HMS Beagle, by Conrad Martens",
+    "es": "El HMS Beagle, de Conrad Martens"
+   }
+  },
+  "fossil": {
+   "file": "Scelidotherium leptocephalum side.jpg",
+   "author": "LadyofHats",
+   "license": "Public domain",
+   "caption": {
+    "en": "Skeleton of a giant ground sloth, like those Darwin dug up",
+    "es": "Esqueleto de un perezoso gigante, como los que desenterró Darwin"
+   }
+  },
+  "quake": {
+   "file": "Remains of the Cathedral of Conception - 1835.png",
+   "author": "Drawing: John Clements Wickham (1798–1864); Engraving: S. Bull fl. 1838 - 1846",
+   "license": "Public domain",
+   "caption": {
+    "en": "The cathedral of Concepción after the earthquake, 1835",
+    "es": "La catedral de Concepción tras el terremoto, 1835"
+   }
+  },
+  "tortoise": {
+   "file": "Gigantic Turtle on the Island of Santa Cruz in the Galapagos.JPG",
+   "author": "David Adam Kess",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A giant tortoise, Galápagos",
+    "es": "Una tortuga gigante, Galápagos"
+   }
+  },
+  "mocking": {
+   "file": "Galapagos mockingbird -Santa Cruz -Charles Darwin Research Centre.jpg",
+   "author": "putneymark",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "A Galápagos mockingbird",
+    "es": "Un sinsonte de las Galápagos"
+   }
+  },
+  "finches": {
+   "file": "Darwin's finches by Gould.jpg",
+   "author": "John Gould (14.Sep.1804 - 3.Feb.1881)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Four of the finches, drawn by John Gould",
+    "es": "Cuatro de los pinzones, dibujados por John Gould"
+   }
+  },
+  "tree": {
+   "file": "Darwin Tree 1837.png",
+   "author": "Charles Darwin",
+   "license": "Public domain",
+   "caption": {
+    "en": "The tree in Darwin's notebook, 1837",
+    "es": "El árbol del cuaderno de Darwin, 1837"
+   }
+  },
+  "emma": {
+   "file": "Emma Darwin.jpg",
+   "author": "George Richmond",
+   "license": "Public domain",
+   "caption": {
+    "en": "Emma Darwin, by George Richmond",
+    "es": "Emma Darwin, de George Richmond"
+   }
+  },
+  "pigeons": {
+   "file": "Charles Darwin - Pigeon skulls.png",
+   "author": "Charles Darwin and Francis Darwin",
+   "license": "Public domain",
+   "caption": {
+    "en": "Pigeon skulls, from one of Darwin's books",
+    "es": "Cráneos de paloma, de un libro de Darwin"
+   }
+  },
+  "path": {
+   "file": "Darwins Thinking Path.JPG",
+   "author": "Tedgrant at English Wikipedia",
+   "license": "Public domain",
+   "caption": {
+    "en": "Darwin's “thinking path” at Down House",
+    "es": "El «sendero para pensar» de Darwin en Down House"
+   }
+  },
+  "annie": {
+   "file": "Annie Darwin.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Annie Darwin, 1849",
+    "es": "Annie Darwin, 1849"
+   }
+  },
+  "baby": {
+   "file": "Emma Darwin with Charles Waring Darwin.jpg",
+   "author": "William Darwin",
+   "license": "Public domain",
+   "caption": {
+    "en": "Emma with the baby, Charles Waring",
+    "es": "Emma con el bebé, Charles Waring"
+   }
+  },
+  "title": {
+   "file": "Origin of Species title page.jpg",
+   "author": "John Murray, Publisher",
+   "license": "Public domain",
+   "caption": {
+    "en": "On the Origin of Species, 1859",
+    "es": "El origen de las especies, 1859"
+   }
+  },
+  "ape": {
+   "file": "Editorial cartoon depicting Charles Darwin as an ape (1871).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A cartoon from 1871",
+    "es": "Una caricatura de 1871"
+   }
+  },
+  "cameron": {
+   "file": "Charles Darwin by Julia Margaret Cameron, c. 1868.jpg",
+   "author": "Julia Margaret Cameron / Adam Cuerden",
+   "license": "Public domain",
+   "caption": {
+    "en": "Charles Darwin, by Julia Margaret Cameron",
+    "es": "Charles Darwin, de Julia Margaret Cameron"
+   }
+  }
+ },
+ "videos": {
+  "evo": {
+   "file": "Was besagt Darwins Evolutionstheorie?.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b5/Was_besagt_Darwins_Evolutionstheorie%3F.webm/Was_besagt_Darwins_Evolutionstheorie%3F.webm.480p.vp9.webm",
+   "author": "ZDF/TerraX/R.Schlosshan/F.Haedecke/C.Ruby/F.Wienke/Gruppe5/Jochen Schmidt",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "How the theory works, animation by Terra X",
+    "es": "Cómo funciona la teoría, animación de Terra X"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "January 1844. A quiet man in the English countryside writes a letter to a friend. He has been hiding something for years.",
+     "es": "Enero de 1844. Un hombre tranquilo escribe una carta a un amigo desde el campo inglés. Lleva años ocultando algo."
+    }
+   ],
+   "image": "letter",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He says that telling it is “like confessing a murder.”",
+     "es": "Dice que contarlo es «como confesar un asesinato»."
+    }
+   ],
+   "image": "d1855",
+   "from": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.48,
+    0.42,
+    0.55
+   ],
+   "after": 1.5,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "Darwin",
+    "es": "Darwin"
+   },
+   "subtitle": {
+    "en": "The confession",
+    "es": "La confesión"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Go back to 1831. Charles is twenty-two. He has dropped out of medicine. He collects beetles.",
+     "es": "Volvamos a 1831. Charles tiene veintidós años. Ha dejado medicina. Colecciona escarabajos."
+    },
+    {
+     "en": "A letter arrives. A navy ship is going around the world, and the captain wants a gentleman for company.",
+     "es": "Llega una carta. Un barco de la marina va a dar la vuelta al mundo, y el capitán quiere un caballero que le haga compañía."
+    }
+   ],
+   "image": "young",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.35,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The voyage",
+    "es": "El viaje"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The captain is Robert FitzRoy. He is only twenty-six, and he is afraid of the loneliness. The last captain of this ship killed himself.",
+     "es": "El capitán es Robert FitzRoy. Solo tiene veintiséis años, y le da miedo la soledad. El anterior capitán de este barco se suicidó."
+    }
+   ],
+   "image": "fitzroy",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.22,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Darwin's father says no. An uncle changes his mind. And two days after Christmas, the Beagle sails.",
+     "es": "El padre de Darwin dice que no. Un tío le hace cambiar de opinión. Y dos días después de Navidad zarpa el Beagle."
+    }
+   ],
+   "image": "beagle",
+   "from": [
+    0.64,
+    0.5,
+    1
+   ],
+   "to": [
+    0.78,
+    0.47,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It should have taken two years. It takes five. And he is terribly seasick.",
+     "es": "Tenía que durar dos años. Dura cinco. Y se marea muchísimo."
+    }
+   ],
+   "map": {
+    "year": 1840,
+    "from": [
+     -20,
+     20,
+     1.6
+    ],
+    "to": [
+     -60,
+     -25,
+     2.2
+    ],
+    "date": {
+     "en": "1831–1836",
+     "es": "1831-1836"
+    },
+    "route": [
+     [
+      -4.1422,
+      50.3714
+     ],
+     [
+      -17,
+      28
+     ],
+     [
+      -23.5,
+      15
+     ],
+     [
+      -38.5,
+      -13
+     ],
+     [
+      -43.2,
+      -23
+     ],
+     [
+      -56,
+      -35
+     ],
+     [
+      -62,
+      -39
+     ],
+     [
+      -66,
+      -55
+     ],
+     [
+      -74,
+      -50
+     ],
+     [
+      -73.2,
+      -39.8
+     ],
+     [
+      -72,
+      -33
+     ],
+     [
+      -78,
+      -12
+     ],
+     [
+      -90.5,
+      -0.5
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -4.1422,
+       50.3714
+      ],
+      "label": {
+       "en": "Plymouth",
+       "es": "Plymouth"
+      }
+     },
+     {
+      "at": [
+       -90.5,
+       -0.5
+      ],
+      "label": {
+       "en": "Galápagos",
+       "es": "Galápagos"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In Argentina he digs up the bones of giants. They look like the sloths that live there now. Only much, much bigger.",
+     "es": "En Argentina desentierra huesos de gigantes. Se parecen a los perezosos que viven hoy en Sudamérica. Solo que muchísimo más grandes."
+    }
+   ],
+   "image": "fossil",
+   "from": [
+    0.72,
+    0.5,
+    1
+   ],
+   "to": [
+    0.32,
+    0.4,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In Chile the ground shakes under his feet. Afterwards, beds of shellfish are nearly three metres higher than before.",
+     "es": "En Chile, el suelo tiembla bajo sus pies. Después, los bancos de mejillones están casi tres metros más altos que antes."
+    },
+    {
+     "en": "So the earth itself can change.",
+     "es": "Así que la propia Tierra puede cambiar."
+    }
+   ],
+   "image": "quake",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 1835 they reach the Galápagos. The governor tells him something strange. Show me a tortoise, and I can say which island it is from.",
+     "es": "En 1835 llegan a las Galápagos. El gobernador le cuenta algo raro. Enséñeme una tortuga y le digo de qué isla es."
+    }
+   ],
+   "image": "tortoise",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.48,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The islands",
+    "es": "Las islas"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Darwin doesn't pay much attention. The crew eats the tortoises, and throws the shells away.",
+     "es": "Darwin no le hace mucho caso. La tripulación se come las tortugas y tira los caparazones."
+    }
+   ],
+   "image": "tortoise",
+   "from": [
+    0.83,
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.76,
+    0.48,
+    0.8
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He shoots some small birds as well, and forgets to write down which island each one came from.",
+     "es": "También caza unos pajarillos, y se le olvida apuntar de qué isla era cada uno."
+    }
+   ],
+   "image": "mocking",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.38,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Back in London, he gives the birds to an expert, John Gould. He had taken them for blackbirds, grosbeaks and finches.",
+     "es": "De vuelta en Londres, le da los pájaros a un experto, John Gould. Los había tomado por mirlos, picogordos y pinzones."
+    },
+    {
+     "en": "They are all finches. Twelve kinds that nobody has ever seen.",
+     "es": "Son todos pinzones. Doce especies que nadie había visto nunca."
+    }
+   ],
+   "image": "finches",
+   "from": [
+    0.24,
+    0.35,
+    0.75
+   ],
+   "to": [
+    0.21,
+    0.28,
+    0.55
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The same bird, on different islands, with a different beak on each. What had happened there?",
+     "es": "El mismo pájaro, en islas distintas, con un pico distinto en cada una. ¿Qué había pasado allí?"
+    }
+   ],
+   "image": "finches",
+   "from": [
+    0.72,
+    0.25,
+    0.6
+   ],
+   "to": [
+    0.68,
+    0.62,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "It is 1837. Everyone believes that species were made as they are, and never change. What do you do with this?",
+     "es": "Es 1837. Todo el mundo cree que las especies se crearon tal como son y no cambian nunca. ¿Qué haces con esto?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Publish it",
+       "es": "Publicarlo"
+      },
+      "echo": {
+       "en": "Darwin didn’t dare.",
+       "es": "Darwin no se atrevió."
+      }
+     },
+     {
+      "text": {
+       "en": "Write it in a notebook",
+       "es": "Apuntarlo en un cuaderno"
+      },
+      "echo": {
+       "en": "A secret one.",
+       "es": "Uno secreto."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "In a private notebook he writes “I think”. And then he draws a tree.",
+     "es": "En un cuaderno privado escribe «Pienso». Y luego dibuja un árbol."
+    },
+    {
+     "en": "One trunk, and every living thing a branch. If this is true, we are all cousins.",
+     "es": "Un tronco, y cada ser vivo una rama. Si es verdad, todos somos primos."
+    }
+   ],
+   "image": "tree",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "after": 1.3,
+   "chapter": {
+    "en": "The secret",
+    "es": "El secreto"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A year later he finds out how it works. Far more animals are born than can survive. The ones with some small advantage live, and pass it on.",
+     "es": "Un año después descubre cómo funciona. Nacen muchos más animales de los que pueden sobrevivir. Los que tienen una pequeña ventaja viven y la transmiten."
+    }
+   ],
+   "video": "evo",
+   "start": 8,
+   "image": "pigeons",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He calls it natural selection. He is twenty-nine, and he has the biggest idea in the history of biology.",
+     "es": "Lo llama selección natural. Tiene veintinueve años y la idea más grande de la historia de la biología."
+    },
+    {
+     "en": "And he tells almost no one.",
+     "es": "Y no se la cuenta casi a nadie."
+    }
+   ],
+   "image": "young",
+   "from": [
+    0.52,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.52,
+    0.29,
+    0.38
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "His father warns him to hide it from the woman he wants to marry. He tells her anyway.",
+     "es": "Su padre le aconseja que se la oculte a la mujer con la que quiere casarse. Él se la cuenta igualmente."
+    },
+    {
+     "en": "First, he makes a list. In favour: a friend in old age. Better than a dog, anyhow. Against: less money for books.",
+     "es": "Antes hace una lista. A favor: una amiga en la vejez. Mejor que un perro, en todo caso. En contra: menos dinero para libros."
+    }
+   ],
+   "image": "emma",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.25,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He writes his theory down, and gives instructions. To be published if I die.",
+     "es": "Escribe su teoría y deja instrucciones. Publíquese si muero."
+    },
+    {
+     "en": "Then he spends eight years studying barnacles.",
+     "es": "Luego se pasa ocho años estudiando percebes."
+    }
+   ],
+   "image": "path",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.48,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In 1851 his daughter Annie dies. She is ten.",
+     "es": "En 1851 muere su hija Annie. Tiene diez años."
+    }
+   ],
+   "image": "annie",
+   "from": [
+    0.48,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.3,
+    0.55
+   ],
+   "after": 1.8,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The eighteenth of June, 1858. A parcel arrives from the other side of the world. The sender is a collector called Alfred Russel Wallace.",
+     "es": "18 de junio de 1858. Llega un paquete desde la otra punta del mundo. Lo manda un coleccionista llamado Alfred Russel Wallace."
+    }
+   ],
+   "map": {
+    "year": 1860,
+    "from": [
+     110,
+     5,
+     2.4
+    ],
+    "to": [
+     40,
+     30,
+     2
+    ],
+    "date": {
+     "en": "June 1858",
+     "es": "Junio de 1858"
+    },
+    "route": [
+     [
+      127.4,
+      0.8
+     ],
+     [
+      106.8,
+      -6.1
+     ],
+     [
+      80,
+      6
+     ],
+     [
+      45,
+      12
+     ],
+     [
+      32.5,
+      30
+     ],
+     [
+      14,
+      36
+     ],
+     [
+      -9,
+      37
+     ],
+     [
+      -4.1422,
+      50.3714
+     ]
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The parcel",
+    "es": "El paquete"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Lying in bed with a fever, Wallace has had an idea about how species change. He would like Mr Darwin's opinion.",
+     "es": "En la cama, con fiebre, a Wallace se le ha ocurrido cómo cambian las especies. Le gustaría saber la opinión del señor Darwin."
+    },
+    {
+     "en": "It is his idea. All of it. After twenty years of silence.",
+     "es": "Es su idea. Entera. Después de veinte años de silencio."
+    }
+   ],
+   "image": "d1855",
+   "from": [
+    0.48,
+    0.42,
+    0.55
+   ],
+   "to": [
+    0.48,
+    0.4,
+    0.38
+   ],
+   "after": 1.6,
+   "cut": "hit",
+   "ask": {
+    "q": {
+     "en": "Nobody else knows about this letter. What do you do?",
+     "es": "Nadie más sabe de esta carta. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Burn it, and publish",
+       "es": "Quemarla y publicar"
+      },
+      "echo": {
+       "en": "He sent it on that same day.",
+       "es": "La reenvió ese mismo día."
+      }
+     },
+     {
+      "text": {
+       "en": "Pass it on, as he asks",
+       "es": "Reenviarla, como pide"
+      },
+      "echo": {
+       "en": "He did, that very day.",
+       "es": "Lo hizo, ese mismo día."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "His friends find a way out. They will read both papers aloud, together, at the same meeting. Darwin isn't there.",
+     "es": "Sus amigos encuentran una salida. Leerán en voz alta los dos textos, juntos, en la misma reunión. Darwin no está."
+    }
+   ],
+   "image": "letter",
+   "from": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.5
+   ],
+   "after": 0.8,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Three days earlier, his baby son has died of scarlet fever.",
+     "es": "Tres días antes ha muerto su hijo pequeño, de escarlatina."
+    }
+   ],
+   "image": "baby",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.48,
+    0.82
+   ],
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "And the world doesn't notice. The president of the society says that it has been a year without any great discoveries.",
+     "es": "Y el mundo no se entera. El presidente de la sociedad dice que ha sido un año sin grandes descubrimientos."
+    }
+   ],
+   "image": "pigeons",
+   "from": [
+    0.55,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.75
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "So, at last, he writes the book. In November 1859 the shops ask for more copies than there are.",
+     "es": "Así que, por fin, escribe el libro. En noviembre de 1859, las librerías piden más ejemplares de los que hay."
+    }
+   ],
+   "image": "title",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The book",
+    "es": "El libro"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "About human beings, he puts in one careful sentence. “Light will be thrown on the origin of man.”",
+     "es": "Sobre el ser humano pone una sola frase, con cuidado. «Se arrojará luz sobre el origen del hombre»."
+    },
+    {
+     "en": "Everybody understands.",
+     "es": "Todo el mundo lo entiende."
+    }
+   ],
+   "image": "title",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.23,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They draw him as a monkey. In Oxford, a bishop argues against him in public. Darwin stays at home.",
+     "es": "Lo dibujan como un mono. En Oxford, un obispo discute contra él en público. Darwin se queda en casa."
+    }
+   ],
+   "image": "ape",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.3,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He died in 1882. The man who had been afraid to speak was buried in Westminster Abbey, with kings.",
+     "es": "Murió en 1882. Al hombre que tenía miedo de hablar lo enterraron en la abadía de Westminster, con los reyes."
+    }
+   ],
+   "image": "cameron",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1.2,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Twenty years. That is how long he kept this drawing to himself.",
+     "es": "Veinte años. Eso es lo que tardó en enseñar este dibujo."
+    },
+    {
+     "en": "Two words, and a tree. I think.",
+     "es": "Una palabra y un árbol. Pienso."
+    }
+   ],
+   "image": "tree",
+   "from": [
+    0.4,
+    0.2,
+    0.42
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "after": 3.5
+  }
+ ]
+}

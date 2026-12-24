@@ -1,0 +1,1007 @@
+{
+ "id": "c05-casa-sabiduria",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Abbasid Caliphate": "#3f9c78",
+  "Byzantine Empire": "#8a6bb8"
+ },
+ "images": {
+  "statue": {
+   "file": "Madrid - Ciudad Universitaria, Monumento a Muhammad al-Juarismi (cropped).jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "caption": {
+    "en": "Al-Khwarizmi, a statue in Madrid",
+    "es": "Al-Juarismi, una estatua en Madrid"
+   }
+  },
+  "stamp": {
+   "file": "1983 CPA 5426 (1).png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Al-Khwarizmi on a Soviet stamp, 1983",
+    "es": "Al-Juarismi en un sello soviético, 1983"
+   }
+  },
+  "dixit": {
+   "file": "Dixit algorizmi.png",
+   "author": "Muḥammad ibn Musa al-Khwarizmi",
+   "license": "Public domain",
+   "caption": {
+    "en": "“Thus spoke Al-Khwarizmi”, a Latin copy",
+    "es": "«Así habló Al-Juarismi», copia en latín"
+   }
+  },
+  "algebra": {
+   "file": "Bodleian MS. Huntington 214 roll332 frame36.jpg",
+   "author": "Muḥammad ibn Musa al-Khwarizmi",
+   "license": "Public domain",
+   "caption": {
+    "en": "A page of the book that gave us algebra",
+    "es": "Una página del libro que nos dio el álgebra"
+   }
+  },
+  "nile": {
+   "file": "Earliest extant map of the Nile, in al-Khwārazmī’s Kitāb ṣūrat al- arḍ.jpg",
+   "author": "Muḥammad ibn Mūsā al-Khwārizmī.",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Nile, from the geography of Al-Khwarizmi",
+    "es": "El Nilo, en la geografía de Al-Juarismi"
+   }
+  },
+  "contest": {
+   "file": "Houghton Typ 520.03.736 - Margarita philosophica.jpg",
+   "author": "Gregor Reisch (author) / illustrator unidentified",
+   "license": "Public domain",
+   "caption": {
+    "en": "Two ways of counting, from a German book, 1503",
+    "es": "Dos formas de contar, en un libro alemán de 1503"
+   }
+  },
+  "library": {
+   "file": "Maqamat hariri.jpg",
+   "author": "Zereshk",
+   "license": "Public domain",
+   "caption": {
+    "en": "A library in the Arab world, painted in 1237",
+    "es": "Una biblioteca del mundo árabe, pintada en 1237"
+   }
+  },
+  "manuscript": {
+   "file": "ManuscriptAbbasid.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "An Abbasid manuscript",
+    "es": "Un manuscrito de época abasí"
+   }
+  },
+  "envoy": {
+   "file": "Mamun sends an envoy to Theophilos.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Al-Mamun sends a messenger to the emperor in Constantinople",
+    "es": "Al-Mamún envía un mensajero al emperador de Constantinopla"
+   }
+  },
+  "caliph": {
+   "file": "Al-Mamun listens to a poet.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Al-Mamun listens to a poet",
+    "es": "Al-Mamún escucha a un poeta"
+   }
+  },
+  "coin": {
+   "file": "Coin of the Abbasid Caliph al-Ma'mun.jpg",
+   "author": "Classical Numismatic Group; [1]",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A coin of Al-Mamun",
+    "es": "Una moneda de Al-Mamún"
+   }
+  },
+  "materia": {
+   "file": "Materia Medica (Arabic translation, leaf).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Greek book of medicine, in Arabic",
+    "es": "Un libro griego de medicina, en árabe"
+   }
+  },
+  "surgery": {
+   "file": "ChirurgicalOperation15thCentury.JPG",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "An operation, from a 15th-century Turkish book",
+    "es": "Una operación, en un libro turco del siglo XV"
+   }
+  },
+  "fall": {
+   "file": "Fall Of Baghdad (Diez Albums).jpg",
+   "author": "14th century artist",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Mongols attack Baghdad, 1258",
+    "es": "Los mongoles atacan Bagdad, 1258"
+   }
+  },
+  "hulagu": {
+   "file": "HulaguInBagdad.JPG",
+   "author": "Maître de la Mazarine",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hulagu and the caliph, from a French book",
+    "es": "Hulagu y el califa, en un libro francés"
+   }
+  },
+  "siege": {
+   "file": "Bagdad1258.jpg",
+   "author": "Sayf al-vâhidî et al.",
+   "license": "Public domain",
+   "caption": {
+    "en": "The siege of Baghdad",
+    "es": "El asedio de Bagdad"
+   }
+  },
+  "mustansir": {
+   "file": "Mustansiriyah Madrasah (29804968741).jpg",
+   "author": "David Stanley from Nanaimo, Canada",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A school in Baghdad that saw the Mongols arrive",
+    "es": "Una escuela de Bagdad que vio llegar a los mongoles"
+   }
+  }
+ },
+ "videos": {
+  "city": {
+   "file": "Die Gründung Bagdads im 8. Jahrhundert (CC BY-SA 4.0).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6e/Die_Gr%C3%BCndung_Bagdads_im_8._Jahrhundert_%28CC_BY-SA_4.0%29.webm/Die_Gr%C3%BCndung_Bagdads_im_8._Jahrhundert_%28CC_BY-SA_4.0%29.webm.480p.vp9.webm",
+   "author": "ZDF/Terra X/Gruppe 5/Faber Courtial, Susanne Utzt, Sahar Eslah, Martin Carazo Mendez/ Martin Christ, Marc Riemer, Joachim C. Seck/ Igor Garbuzenko, Ramin Sabeti, Jörg Courtial/Gruppe 5 FX, xkopp creative",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The round city of Baghdad, reconstructed by computer",
+    "es": "La ciudad redonda de Bagdad, reconstruida por ordenador"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "You have used this man's name today. You probably didn't know that it was a name.",
+     "es": "Hoy has usado el nombre de este hombre. Seguramente no sabías que era un nombre."
+    }
+   ],
+   "image": "statue",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.27,
+    0.5
+   ],
+   "after": 0.8,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It decides what you see on your phone. Which song comes next. Who you might want to meet.",
+     "es": "Decide lo que ves en el móvil. Qué canción viene ahora. A quién te gustaría conocer."
+    }
+   ],
+   "image": "stamp",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.35,
+    0.55
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "It has been spelled wrong for nine hundred years.",
+     "es": "Lleva novecientos años mal escrito."
+    }
+   ],
+   "image": "dixit",
+   "from": [
+    0.4,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.25,
+    0.17,
+    0.35
+   ],
+   "after": 1.6,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "after": 4.6,
+   "title": {
+    "en": "The House of Wisdom",
+    "es": "La Casa de la Sabiduría"
+   },
+   "subtitle": {
+    "en": "A name that got lost",
+    "es": "Un nombre que se perdió"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Baghdad, in the year 762. The caliph wants a new capital, so they build one from nothing. They build it round.",
+     "es": "Bagdad, año 762. El califa quiere una capital nueva, así que la construyen de la nada. La construyen redonda."
+    }
+   ],
+   "video": "city",
+   "start": 2,
+   "map": {
+    "year": 800,
+    "from": [
+     40,
+     33,
+     3
+    ],
+    "to": [
+     44,
+     33.2,
+     4.6
+    ],
+    "date": {
+     "en": "Year 762",
+     "es": "Año 762"
+    },
+    "marks": [
+     {
+      "at": [
+       44.366,
+       33.315
+      ],
+      "label": {
+       "en": "Baghdad",
+       "es": "Bagdad"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Baghdad",
+    "es": "Bagdad"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In time, a million people will live here. And paper has just arrived from the East, so books are suddenly cheap.",
+     "es": "Con el tiempo vivirá aquí un millón de personas. Y el papel acaba de llegar de Oriente, así que de pronto los libros son baratos."
+    }
+   ],
+   "map": {
+    "year": 800,
+    "from": [
+     50,
+     34,
+     2.6
+    ],
+    "to": [
+     44.5,
+     33.4,
+     3.6
+    ],
+    "marks": [
+     {
+      "at": [
+       44.366,
+       33.315
+      ],
+      "label": {
+       "en": "Baghdad",
+       "es": "Bagdad"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They say that one night a caliph called Al-Mamun had a dream. Somebody was sitting on his bed. It was Aristotle.",
+     "es": "Cuentan que una noche un califa llamado Al-Mamún tuvo un sueño. Había alguien sentado en su cama. Era Aristóteles."
+    }
+   ],
+   "image": "caliph",
+   "from": [
+    0.4,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.6,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "A Greek, dead for eleven hundred years. And the caliph asked him what was good.",
+     "es": "Un griego que llevaba mil cien años muerto. Y el califa le preguntó qué era el bien."
+    }
+   ],
+   "image": "caliph",
+   "from": [
+    0.8,
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.82,
+    0.58,
+    0.36
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Whether he dreamt it or not, he acts like a man who did. When he makes peace with the Greek emperor, he doesn't only ask for land. He asks for a book.",
+     "es": "Lo soñara o no, se comporta como si lo hubiera soñado. Cuando hace las paces con el emperador griego, no pide solo tierras. Pide un libro."
+    }
+   ],
+   "image": "envoy",
+   "from": [
+    0.22,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.78,
+    0.5,
+    0.9
+   ],
+   "after": 0.6,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "There is a library at the palace. People will call it the House of Wisdom. We don't know what it looked like, and some historians think that the legend is bigger than the house.",
+     "es": "En el palacio hay una biblioteca. La llamarán la Casa de la Sabiduría. No sabemos cómo era, y algunos historiadores creen que la leyenda es más grande que la casa."
+    }
+   ],
+   "image": "library",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The translators",
+    "es": "Los traductores"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "But the books were real, and so were the people. This one began with a boy who asked too many questions.",
+     "es": "Pero los libros existieron, y la gente también. Uno de ellos fue un chico que hacía demasiadas preguntas."
+    }
+   ],
+   "image": "manuscript",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.25,
+    0.45,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "His name was Hunayn. His father sold medicines, and he wanted to be a doctor. He asked so much that his teacher threw him out.",
+     "es": "Se llamaba Hunayn. Su padre vendía medicinas y él quería ser médico. Preguntaba tanto que su maestro lo echó."
+    }
+   ],
+   "image": "materia",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So he went away and learned Greek. When he came back, he could recite Homer. The teacher said he was sorry.",
+     "es": "Así que se marchó y aprendió griego. Cuando volvió, recitaba a Homero. El maestro hizo las paces con él."
+    }
+   ],
+   "image": "materia",
+   "from": [
+    0.5,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "He was a Christian, working for a Muslim ruler, on the books of pagan Greeks. For every text he hunted down all the copies that he could find, and compared them.",
+     "es": "Era cristiano, trabajaba para un soberano musulmán, con libros de griegos paganos. De cada texto buscaba todas las copias que pudiera encontrar, y las comparaba."
+    }
+   ],
+   "image": "surgery",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.45,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He translated more than a hundred works by the doctor Galen. Some of them exist today only because he did.",
+     "es": "Tradujo más de cien obras del médico Galeno. Algunas existen hoy solo porque él lo hizo."
+    }
+   ],
+   "image": "surgery",
+   "from": [
+    0.36,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.42,
+    0.5,
+    1
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Later, another caliph makes him his own doctor. And one day he offers him a fortune for a poison, to kill an enemy.",
+     "es": "Más tarde, otro califa lo hace su médico personal. Y un día le ofrece una fortuna por un veneno, para matar a un enemigo."
+    }
+   ],
+   "image": "coin",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.25,
+    0.5,
+    0.75
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "07_parejo",
+   "ask": {
+    "q": {
+     "en": "The most powerful man you know wants a poison. What do you do?",
+     "es": "El hombre más poderoso que conoces quiere un veneno. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Make it",
+       "es": "Prepararlo"
+      },
+      "echo": {
+       "en": "You would be very rich.",
+       "es": "Serías muy rico."
+      }
+     },
+     {
+      "text": {
+       "en": "Say no",
+       "es": "Negarse"
+      },
+      "echo": {
+       "en": "It costs you a year in prison.",
+       "es": "Te cuesta un año de cárcel."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He says no. He spends a year in prison. Asked why, he answers that a doctor swears to help people, never to harm them.",
+     "es": "Dice que no. Pasa un año en la cárcel. Le preguntan por qué, y contesta que un médico jura ayudar a la gente, nunca hacerle daño."
+    }
+   ],
+   "image": "coin",
+   "from": [
+    0.76,
+    0.5,
+    0.75
+   ],
+   "to": [
+    0.76,
+    0.5,
+    1
+   ],
+   "after": 1.5
+  },
+  {
+   "say": [
+    {
+     "en": "Now, the man from the beginning. He came from Khwarazm, or his family did. So people called him Al-Khwarizmi.",
+     "es": "Y ahora, el hombre del principio. Era de Corasmia, o lo era su familia. Así que lo llamaban Al-Juarismi."
+    }
+   ],
+   "map": {
+    "year": 800,
+    "from": [
+     45,
+     34,
+     4
+    ],
+    "to": [
+     58,
+     40,
+     3.6
+    ],
+    "marks": [
+     {
+      "at": [
+       44.366,
+       33.315
+      ],
+      "label": {
+       "en": "Baghdad",
+       "es": "Bagdad"
+      }
+     },
+     {
+      "at": [
+       60.6,
+       41.6
+      ],
+      "label": {
+       "en": "Khwarazm",
+       "es": "Corasmia"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The name",
+    "es": "El nombre"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Around the year 820, he writes a book to help people with everyday problems. Trade. Land. How to divide what a dead man leaves among his family.",
+     "es": "Hacia el año 820 escribe un libro para ayudar a la gente con problemas de cada día. Comercio. Tierras. Cómo repartir entre la familia lo que deja un muerto."
+    }
+   ],
+   "image": "algebra",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.27,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There is a number you don't know. You move things from one side to the other, until it is alone. He calls that move al-jabr. Algebra.",
+     "es": "Hay un número que no conoces. Vas pasando cosas de un lado al otro hasta que se queda solo. A ese movimiento lo llama al-yabr. Álgebra."
+    }
+   ],
+   "image": "algebra",
+   "from": [
+    0.72,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.66,
+    0.76,
+    0.38
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Then he writes another one, about something that he has learned from India. With nine figures and a little circle for nothing, you can write any number there is.",
+     "es": "Luego escribe otro, sobre algo que ha aprendido de la India. Con nueve cifras y un circulito que vale nada, se puede escribir cualquier número."
+    }
+   ],
+   "image": "stamp",
+   "from": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.46,
+    0.33,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And the caliph wants more. How big is the Earth? He sends men into the desert to measure one small piece of it. They come very close to the truth.",
+     "es": "Y el califa quiere más. ¿Cómo de grande es la Tierra? Manda hombres al desierto a medir un trocito. Se acercan muchísimo a la verdad."
+    }
+   ],
+   "image": "nile",
+   "from": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.65,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Four centuries go by. Then, in January 1258, a grandson of Genghis Khan stands outside the walls.",
+     "es": "Pasan cuatro siglos. Y entonces, en enero de 1258, un nieto de Gengis Kan está delante de las murallas."
+    }
+   ],
+   "image": "siege",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The river",
+    "es": "El río"
+   },
+   "cut": "hit",
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Baghdad falls in less than two weeks. The caliph is killed, and hundreds of thousands die with him.",
+     "es": "Bagdad cae en menos de dos semanas. Matan al califa, y con él mueren cientos de miles de personas."
+    }
+   ],
+   "image": "fall",
+   "from": [
+    0.18,
+    0.5,
+    1
+   ],
+   "to": [
+    0.32,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They say that so many books were thrown into the Tigris that the water ran black with ink.",
+     "es": "Dicen que tiraron tantos libros al Tigris que el agua bajaba negra de tinta."
+    }
+   ],
+   "image": "fall",
+   "from": [
+    0.82,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.65,
+    0.35,
+    0.6
+   ],
+   "after": 1.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Perhaps it is only a story. The city was destroyed. But by then, something had already got out.",
+     "es": "Quizá sea solo una historia. La ciudad quedó destruida. Pero para entonces, algo ya había escapado."
+    }
+   ],
+   "image": "mustansir",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.4,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Copies. In Spain, a hundred years earlier, an Englishman called Robert of Chester had put the book of algebra into Latin.",
+     "es": "Copias. En España, cien años antes, un inglés llamado Roberto de Chester había puesto en latín el libro del álgebra."
+    }
+   ],
+   "map": {
+    "year": 1100,
+    "from": [
+     10,
+     38,
+     3.4
+    ],
+    "to": [
+     -2.5,
+     41,
+     4.8
+    ],
+    "date": {
+     "en": "1145",
+     "es": "1145"
+    },
+    "route": [
+     [
+      [
+       44.366,
+       33.315
+      ],
+      [
+       31.25,
+       30.05
+      ]
+     ],
+     [
+      [
+       31.25,
+       30.05
+      ],
+      [
+       -4.77,
+       37.88
+      ]
+     ],
+     [
+      [
+       -4.77,
+       37.88
+      ],
+      [
+       -4.118,
+       40.948
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -4.118,
+       40.948
+      ],
+      "label": {
+       "en": "Segovia",
+       "es": "Segovia"
+      }
+     },
+     {
+      "at": [
+       44.366,
+       33.315
+      ],
+      "label": {
+       "en": "Baghdad",
+       "es": "Bagdad"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Thus spoke",
+    "es": "Así habló"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And somebody else had translated the book about the numbers. But how do you write Al-Khwarizmi in Latin?",
+     "es": "Y otra persona había traducido el libro de los números. Pero ¿cómo se escribe Al-Juarismi en latín?"
+    }
+   ],
+   "image": "dixit",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He did his best. The book begins like this. Dixit Algorizmi. Thus spoke Algorizmi.",
+     "es": "Hizo lo que pudo. El libro empieza así. Dixit Algorizmi. Así habló Algorizmi."
+    }
+   ],
+   "image": "dixit",
+   "from": [
+    0.3,
+    0.2,
+    0.4
+   ],
+   "to": [
+    0.24,
+    0.14,
+    0.24
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Europe learned to count with those numbers, and forgot that there was a man. Algorizmi became the method. And the method became a word. Algorithm.",
+     "es": "Europa aprendió a contar con esos números y se olvidó de que había una persona. Algorizmi pasó a ser el método. Y el método pasó a ser una palabra. Algoritmo."
+    }
+   ],
+   "image": "contest",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.28,
+    0.62,
+    0.6
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody remembers who gave the order to burn Baghdad. Well, almost nobody.",
+     "es": "Nadie se acuerda de quién mandó arrasar Bagdad. Bueno, casi nadie."
+    }
+   ],
+   "image": "hulagu",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.45,
+    0.75
+   ],
+   "after": 1.1,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But every second, billions of machines do what an Arabic book told people to do. One step, and then the next one, until the answer is there.",
+     "es": "Pero cada segundo, miles de millones de máquinas hacen lo que un libro en árabe enseñó a hacer a la gente. Un paso, y luego el siguiente, hasta que sale la respuesta."
+    }
+   ],
+   "image": "algebra",
+   "from": [
+    0.24,
+    0.78,
+    0.4
+   ],
+   "to": [
+    0.28,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And they say his name.",
+     "es": "Y dicen su nombre."
+    }
+   ],
+   "image": "statue",
+   "from": [
+    0.53,
+    0.23,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 3.5
+  }
+ ]
+}

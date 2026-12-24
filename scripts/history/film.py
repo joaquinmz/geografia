@@ -6,8 +6,8 @@ Se narra en inglés; cada texto del guion lleva también su traducción ({"en", 
 Lee data/history/films/<id>.json (el guion) y escribe en public/history/films/ el <id>.mp3 y el <id>.json con
 los tiempos de cada frase: el reproductor mueve la cámara y los subtítulos con el reloj del audio. Las imágenes
 se bajan de Wikimedia Commons una sola vez, despacio, y se guardan reducidas en public/history/films/img/.
-Todo se hace en el ordenador, sin servicios de pago. Voz: Supertonic 3 (pesos OpenRAIL-M, código MIT), modelo
-sherpa-onnx-supertonic-3-tts-int8 de las descargas de k2-fsa/sherpa-onnx; el reconocedor que elige la mejor
+Todo se hace en el ordenador, sin servicios de pago. Voz: Kokoro (Apache 2.0), narrador británico bm_george,
+modelo kokoro-multi-lang-v1_0 de las descargas de k2-fsa/sherpa-onnx; el reconocedor que elige la mejor
 toma es sherpa-onnx-whisper-small, del mismo sitio. La música sale de data/history/music (un plano con
 `music` cambia de pieza); si el guion no pide ninguna, se sintetiza aquí mismo.
 Necesita: pip install "sherpa-onnx==1.13.8" numpy scipy num2words pillow, y ffmpeg.
@@ -20,13 +20,13 @@ import numpy as np
 import sherpa_onnx
 from num2words import num2words
 from PIL import Image, ImageOps
-from scipy.signal import butter, fftconvolve, sosfilt
+from scipy.signal import butter, fftconvolve, resample_poly, sosfilt
 
 ROOT = Path(__file__).resolve().parents[2]
 MUSIC = ROOT / 'data/history/music'  # grabaciones CC0 o de dominio público, con sus créditos
 SR = 44100
-SPEAKER = 6  # M2: voz de hombre grave
-TAKES = 3
+VOICE, SPEAKER = 'bm_george', 26  # la voz que eligió Joaquín
+SPEEDS = 1.0, 0.97, 1.03  # la voz es determinista: para tener otra toma hay que cambiar un poco el ritmo
 
 
 def year(n):
@@ -36,9 +36,14 @@ def year(n):
     return f'{num2words(head)} ' + ('hundred' if not tail else f'oh {num2words(tail)}' if tail < 10 else num2words(tail))
 
 
+# Nombres que la voz lee mal, escritos como suenan. El subtítulo no cambia.
+SOUNDS = {'Lascaux': 'Lasko', 'Zhang Qian': 'Jahng Chee-en', 'Qin': 'Chin'}
+
+
 def spoken(text):
     """El texto como se lee en voz alta, en inglés."""
     text = re.sub(r'[“”"]', '', text).replace('’', "'")
+    for name, sound in SOUNDS.items(): text = text.replace(name, sound)
     text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text)
     text = re.sub(r'\b(\d+)(?=(?: to \d+)? (?:BC|AD)\b)', lambda m: year(int(m[1])), text)
     text = re.sub(r'\b(1\d{3}|20\d\d)(?!\.?\d)(?! \w+s\b)', lambda m: year(int(m[1])), text)
@@ -46,13 +51,14 @@ def spoken(text):
     text = re.sub(r'\d+', lambda m: num2words(int(m[0])), text)
     return re.sub(r'\b(B)(C)\b\.?|\b(A)(D)\b\.?', lambda m: '.'.join(filter(None, m.groups())) + '.', text)
 
+
 def narrator(model):
     f = lambda n: str(Path(model) / n)
-    return sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(
-        supertonic=sherpa_onnx.OfflineTtsSupertonicModelConfig(
-            duration_predictor=f('duration_predictor.int8.onnx'), text_encoder=f('text_encoder.int8.onnx'),
-            vector_estimator=f('vector_estimator.int8.onnx'), vocoder=f('vocoder.int8.onnx'),
-            tts_json=f('tts.json'), unicode_indexer=f('unicode_indexer.bin'), voice_style=f('voice.bin')),
+    # lang vacío para que use el diccionario británico; con las pausas a 0.4 dura lo mismo que la muestra original.
+    return sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(silence_scale=0.4, model=sherpa_onnx.OfflineTtsModelConfig(
+        kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(
+            model=f('model.onnx'), voices=f('voices.bin'), tokens=f('tokens.txt'),
+            data_dir=f('espeak-ng-data'), lexicon=f('lexicon-gb-en.txt')),
         num_threads=4)))
 
 
@@ -68,11 +74,9 @@ def letters(text):
     return re.sub(r'[^a-z]', '', text)
 
 
-def take(tts, text):
-    g = sherpa_onnx.GenerationConfig()
-    g.sid, g.num_steps, g.speed = SPEAKER, 12, 1.0
-    g.extra['lang'] = 'en'
-    x = np.array(tts.generate(spoken(text), g).samples, dtype='float32')
+def take(tts, text, speed):
+    x = np.array(tts.generate(spoken(text), sid=SPEAKER, speed=speed).samples, dtype='float32')
+    x = resample_poly(x, SR // 300, tts.sample_rate // 300).astype('float32')
     loud = np.flatnonzero(np.abs(x) > 0.004)
     x = np.concatenate([x[max(0, loud[0] - 900):loud[-1] + 4400], np.zeros(2000, 'float32')])
     x[-4000:] *= np.linspace(1, 0, 4000)
@@ -104,14 +108,15 @@ def cuts(x, lines):
 
 
 def say(tts, asr, lines):
-    """Graba el plano entero de una vez (la entonación sale mejor que frase a frase), en hasta TAKES tomas,
+    """Graba el plano entero de una vez (la entonación sale mejor que frase a frase), en hasta tres tomas,
     y se queda con la que mejor entiende el reconocedor. Se guarda: al retocar el guion solo se graba lo que cambia."""
     text = ' '.join(lines)
-    cache = Path(tempfile.gettempdir()) / 'film-voice' / f'{hashlib.md5(f"{SPEAKER}|{TAKES}|{spoken(text)}".encode()).hexdigest()}.npy'
+    cache = Path(tempfile.gettempdir()) / 'film-voice' / f'{hashlib.md5(f"{VOICE}|{SPEEDS}|{spoken(text)}".encode()).hexdigest()}.npy'
     if not cache.exists():
         takes, said, score = [], [], []
-        while len(takes) < TAKES and max(score, default=0) < 0.985:
-            takes.append(take(tts, text)); said.append(heard(asr, takes[-1]))
+        for speed in SPEEDS:
+            if max(score, default=0) >= 0.985: break
+            takes.append(take(tts, text, speed)); said.append(heard(asr, takes[-1]))
             score.append(difflib.SequenceMatcher(None, letters(text), letters(said[-1])).ratio())
         best = int(np.argmax(score))
         print(f'{score[best]:.2f} {text}' + (f'  =>  {said[best]}' if score[best] < 0.97 else ''), flush=True)
@@ -246,7 +251,7 @@ def main(film_id, voice_model, asr_model):
                         'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-b:a', '64k', str(out / f'{film_id}.mp3')], check=True)
     for key, im in film['images'].items():
         im['url'] = picture(film_id, key, im['file'], im.pop('width', 1600))
-    film['duration'] = round(t, 3)
+    film['duration'], film['voice'] = round(t, 3), f'kokoro {VOICE}'
     (out / f'{film_id}.json').write_text(json.dumps(film, ensure_ascii=False, separators=(',', ':')))
     (out / 'index.json').write_text(json.dumps(sorted(f.stem for f in out.glob('*.json') if f.stem != 'index')))
     print(f'{film_id}: {t:.0f} s, {len(film["shots"])} planos, {(out / f"{film_id}.mp3").stat().st_size / 1e6:.1f} MB')
