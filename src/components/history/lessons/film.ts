@@ -36,6 +36,8 @@ export interface FilmShot {
     to: MapFrame;
     /** Un camino, o varios que se dibujan a la vez. */
     route?: LngLat[] | LngLat[][];
+    /** Borra los caminos de los planos anteriores, que si no se quedan dibujados más tenues. */
+    clear?: 1;
     marks?: { at: LngLat; label?: Text }[];
     date?: Text;
   };
