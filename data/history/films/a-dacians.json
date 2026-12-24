@@ -1,0 +1,1282 @@
+{
+ "id": "a-dacians",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Dacia": "#d9a441",
+  "Roman Empire": "#c9655a",
+  "Roman Republic": "#c9655a"
+ },
+ "images": {
+  "hd": {
+   "file": "Helmet of Coțofenești at the Drents Museum, Assen, Netherlands.jpg",
+   "author": "TheFurther21",
+   "license": "CC0",
+   "caption": {
+    "en": "The helmet in the Dutch museum, before the robbery",
+    "es": "El casco en el museo holandés, antes del robo"
+   }
+  },
+  "hf": {
+   "file": "Helmet of Cotofenesti - Front Large by Radu Oltean.jpg",
+   "author": "Radu Oltean",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The helmet of Coțofenești, gold, about 400 BC",
+    "es": "El casco de Coțofenești, oro, hacia el 400 a. C."
+   }
+  },
+  "hs": {
+   "file": "Helmet of Cotofenesti - Mythological Scene on the Side by Radu Oltean.jpg",
+   "author": "Radu Oltean",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The helmet of Coțofenești, gold, about 400 BC",
+    "es": "El casco de Coțofenești, oro, hacia el 400 a. C."
+   }
+  },
+  "hb": {
+   "file": "Helmet of Cotofenesti at the National Museum of Romanian History 2011 - Mythological Scene on the Back.jpg",
+   "author": "CristianChirita",
+   "license": "GFDL",
+   "caption": {
+    "en": "The helmet of Coțofenești, gold, about 400 BC",
+    "es": "El casco de Coțofenești, oro, hacia el 400 a. C."
+   }
+  },
+  "cd1p": {
+   "file": "Casco de Coțofenești - detalle (1).jpg",
+   "author": "Laci3",
+   "license": "CC0",
+   "caption": {
+    "en": "The helmet of Coțofenești, gold, about 400 BC",
+    "es": "El casco de Coțofenești, oro, hacia el 400 a. C."
+   }
+  },
+  "cd3": {
+   "file": "Casco de Coțofenești - detalle (3).jpg",
+   "author": "Laci3",
+   "license": "CC0",
+   "caption": {
+    "en": "The helmet of Coțofenești, gold, about 400 BC",
+    "es": "El casco de Coțofenești, oro, hacia el 400 a. C."
+   }
+  },
+  "c1": {
+   "file": "Casco de Coțofenești (1).jpg",
+   "author": "Laci3",
+   "license": "CC0",
+   "caption": {
+    "en": "The helmet of Coțofenești, gold, about 400 BC",
+    "es": "El casco de Coțofenești, oro, hacia el 400 a. C."
+   }
+  },
+  "dm": {
+   "file": "Drents Museum.jpg",
+   "author": "CrazyPhunk",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The museum in Assen, the Netherlands",
+    "es": "El museo de Assen, Países Bajos"
+   }
+  },
+  "b5": {
+   "file": "Dacian Gold Bracelet at the National Museum of Romanian History 2011 - 5.jpg",
+   "author": "CristianChirita",
+   "license": "GFDL",
+   "caption": {
+    "en": "A Dacian bracelet, solid gold",
+    "es": "Un brazalete dacio, oro macizo"
+   }
+  },
+  "b5p": {
+   "file": "Dacian Gold Bracelet at the National Museum of Romanian History 2011 - 5.jpg",
+   "author": "CristianChirita",
+   "license": "GFDL",
+   "caption": {
+    "en": "A Dacian bracelet, solid gold",
+    "es": "Un brazalete dacio, oro macizo"
+   }
+  },
+  "cols": {
+   "file": "Trajan column (Rome) September 2015-2.jpg",
+   "author": "Alvesgaspar",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Trajan’s Column, Rome",
+    "es": "La Columna de Trajano, Roma"
+   }
+  },
+  "colb": {
+   "file": "From the Base 01.jpg",
+   "author": "MumblerJamie",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Trajan’s Column, Rome",
+    "es": "La Columna de Trajano, Roma"
+   }
+  },
+  "drap": {
+   "file": "Dacian Draco when in wind.JPG",
+   "author": "Michel-François Dandré-Bardon / Boldwin",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Dacian wolf, engraving of 1774",
+    "es": "El lobo dacio, grabado de 1774"
+   }
+  },
+  "prs": {
+   "file": "Dacian POW Vatican IMG 6036.jpg",
+   "author": "CristianChirita",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A Dacian prisoner, from Trajan’s forum",
+    "es": "Un prisionero dacio, del foro de Trajano"
+   }
+  },
+  "arc": {
+   "file": "Dacian Constantine Arch IMG 6698.jpg",
+   "author": "CristianChirita",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A Dacian on the Arch of Constantine, Rome",
+    "es": "Un dacio en el Arco de Constantino, Roma"
+   }
+  },
+  "her": {
+   "file": "Roman bust of a Dacian tarabostes, Hermitage, St Petersburg, Russia - 20070614.jpg",
+   "author": "George Shuklin",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "A Dacian nobleman, Roman bust",
+    "es": "Un noble dacio, busto romano"
+   }
+  },
+  "ber": {
+   "file": "Portrait of a Dacian, 2nd century AD, Neues Museum, Berlin (8168938312).jpg",
+   "author": "Carole Raddato",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "A Dacian, Roman portrait, 2nd century",
+    "es": "Un dacio, retrato romano, siglo II"
+   }
+  },
+  "rck": {
+   "file": "Frontal view of the Decebalus rock sculpture.jpg",
+   "author": "Yanko Malinov",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Decebalus, carved in the rock, 1994–2004",
+    "es": "Decébalo, tallado en la roca, 1994–2004"
+   }
+  },
+  "sar2": {
+   "file": "Sarmizegetusa Regia - sanctuarul mare circular, panoramă spre NE.jpg",
+   "author": "Andrei Lucian Vaida",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Sarmizegetusa Regia, Romania",
+    "es": "Sarmizegetusa Regia, Rumanía"
+   }
+  },
+  "sar3": {
+   "file": "Sarmizegetusa Regia - panoramă generală spre S.jpg",
+   "author": "Andrei Lucian Vaida",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Sarmizegetusa Regia, Romania",
+    "es": "Sarmizegetusa Regia, Rumanía"
+   }
+  },
+  "gate": {
+   "file": "Cetatea Sarmizegetusa intrarea in cetate 1.jpg",
+   "author": "Korinna",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The way into the fortress, Sarmizegetusa",
+    "es": "La entrada a la fortaleza, Sarmizegetusa"
+   }
+  },
+  "coi": {
+   "file": "Trajan Denarius, Roman Dacia, 107 AD - Reverse.jpg",
+   "author": "James Grout / Encyclopaedia Romana",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Dacia mourns, Roman coin of 107",
+    "es": "Dacia de luto, moneda romana de 107"
+   }
+  },
+  "fal": {
+   "file": "AdamclisiMetope34.jpg",
+   "author": "CristianChirita",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A Dacian with his curved sword, Adamclisi",
+    "es": "Un dacio con su espada curva, Adamclisi"
+   }
+  },
+  "t6": {
+   "file": "006 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel VI.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Danube looks at the Romans. Trajan’s Column",
+    "es": "El Danubio mira a los romanos. Columna de Trajano"
+   }
+  },
+  "t10": {
+   "file": "010 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel X.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "A man falls off his mule. Trajan’s Column",
+    "es": "Un hombre se cae de la mula. Columna de Trajano"
+   }
+  },
+  "t24": {
+   "file": "024 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel XXIV.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "Dacians defend a fortress. Trajan’s Column",
+    "es": "Los dacios defienden una fortaleza. Columna de Trajano"
+   }
+  },
+  "t31": {
+   "file": "031 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel XXXI.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "Trajan’s Column",
+    "es": "Columna de Trajano"
+   }
+  },
+  "t72": {
+   "file": "072 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel LXXII.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "The bridge over the Danube. Trajan’s Column",
+    "es": "El puente sobre el Danubio. Columna de Trajano"
+   }
+  },
+  "t89": {
+   "file": "089 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel LXXXIX.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Dacian kneels before Trajan. Trajan’s Column",
+    "es": "Un dacio se arrodilla ante Trajano. Columna de Trajano"
+   }
+  },
+  "t101": {
+   "file": "101 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel CI.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mules loaded with treasure. Trajan’s Column",
+    "es": "Mulas cargadas con el tesoro. Columna de Trajano"
+   }
+  },
+  "t106": {
+   "file": "106 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel CVI.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "The death of Decebalus. Trajan’s Column",
+    "es": "La muerte de Decébalo. Columna de Trajano"
+   }
+  },
+  "t108": {
+   "file": "108 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel CVIII.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "The head of Decebalus. Trajan’s Column",
+    "es": "La cabeza de Decébalo. Columna de Trajano"
+   }
+  },
+  "t112": {
+   "file": "112 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel CXII.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "The people leave. Trajan’s Column",
+    "es": "La gente se va. Columna de Trajano"
+   }
+  },
+  "t90": {
+   "file": "090 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel XC.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Dacians burn their own city. Trajan’s Column",
+    "es": "Los dacios queman su propia ciudad. Columna de Trajano"
+   }
+  },
+  "t91": {
+   "file": "091 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel XCI.jpg",
+   "author": "Conrad Cichorius, 1896–1900",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last cup. Trajan’s Column",
+    "es": "La última copa. Columna de Trajano"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "25 January, 2025. A quarter to four in the morning. A small museum in the north of the Netherlands. Three people with their faces covered. And one explosion.",
+     "es": "25 de enero de 2025. Las cuatro menos cuarto de la mañana. Un museo pequeño en el norte de los Países Bajos. Tres personas con la cara tapada. Y una explosión."
+    }
+   ],
+   "image": "dm",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "They're gone in minutes. And the glass case, where there had been a face of gold, is empty.",
+     "es": "En unos minutos ya no están. Y la vitrina, donde había una cara de oro, está vacía."
+    }
+   ],
+   "image": "hd",
+   "from": [
+    0.5,
+    0.3,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Dacians",
+    "es": "Los dacios"
+   },
+   "subtitle": {
+    "en": "The helmet with eyes",
+    "es": "El casco con ojos"
+   },
+   "image": "c1",
+   "from": [
+    0.45,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It's two thousand four hundred years old. It weighs almost a kilo. And it has two pairs of eyes. Yours, if you put it on. And these.",
+     "es": "Tiene dos mil cuatrocientos años. Pesa casi un kilo. Y tiene dos pares de ojos. Los tuyos, si te lo pones. Y estos."
+    }
+   ],
+   "image": "cd1p",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They're there to frighten away bad luck. For a long time, they worked.",
+     "es": "Están para espantar la mala suerte. Durante mucho tiempo, funcionaron."
+    }
+   ],
+   "image": "hf",
+   "from": [
+    0.5,
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It comes from here, between the mountains and the Danube. The Greeks called these people Getae. The Romans called them Dacians.",
+     "es": "Viene de aquí, de entre las montañas y el Danubio. Los griegos llamaban a esta gente getas. Los romanos, dacios."
+    }
+   ],
+   "map": {
+    "year": -400,
+    "from": [
+     23,
+     43,
+     4
+    ],
+    "to": [
+     25.2,
+     45.2,
+     5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 400 BC",
+     "es": "Hacia el 400 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       25.93,
+       45.06
+      ],
+      "label": {
+       "en": "The helmet",
+       "es": "El casco"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the nineteen twenties, a boy who was looking after sheep found it in the ground. They say that he wore it for two weeks, to play. And then his family used it to give water to the hens.",
+     "es": "En los años veinte, un niño que cuidaba ovejas lo encontró en el suelo. Dicen que lo llevó puesto dos semanas, para jugar. Y luego su familia lo usó para dar de beber a las gallinas."
+    }
+   ],
+   "image": "hb",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Look at the side. A man kneels on a ram, and lifts the knife. Who was he? Whose head was this? The Dacians hardly wrote anything. They left us gold. And everybody who came after them came for the gold.",
+     "es": "Mira el lateral. Un hombre se arrodilla sobre un carnero y levanta el cuchillo. ¿Quién era? ¿De quién era esta cabeza? Los dacios casi no escribieron nada. Nos dejaron oro. Y todos los que vinieron después, vinieron por el oro."
+    }
+   ],
+   "image": "cd3",
+   "from": [
+    0.72,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the time of Julius Caesar, a king called Burebista united all the tribes. They say that he told his people to cut down their vines, because they drank too much. And they did it.",
+     "es": "En tiempos de Julio César, un rey llamado Burebista unió a todas las tribus. Dicen que mandó a su gente cortar las viñas, porque bebían demasiado. Y lo hicieron."
+    }
+   ],
+   "image": "ber",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The kings",
+    "es": "Los reyes"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Their capital was up here. Sarmizegetusa. In a forest, more than a thousand metres high, where the clouds pass between the temples.",
+     "es": "Su capital estaba aquí arriba. Sarmizegetusa. En un bosque, a más de mil metros, donde las nubes pasan entre los templos."
+    }
+   ],
+   "image": "sar2",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A century later another king sits here. His name is Decebalus. He beats the Romans, and the emperor ends up paying him, every year, to keep him quiet.",
+     "es": "Más de un siglo después se sienta aquí otro rey. Se llama Decébalo. Derrota a los romanos, y el emperador acaba pagándole, cada año, para que se esté quieto."
+    }
+   ],
+   "image": "rck",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This face is modern. It's carved in a cliff over the Danube, and it's still looking at the other bank.",
+     "es": "Esta cara es moderna. Está tallada en un acantilado sobre el Danubio, y sigue mirando a la otra orilla."
+    }
+   ],
+   "image": "rck",
+   "from": [
+    0.5,
+    0.42,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.35
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Until there's a new emperor, and he looks at the bill. Trajan. In the year 101 he crosses the Danube with one of the greatest armies that Rome has ever had.",
+     "es": "Hasta que hay un emperador nuevo, y mira la factura. Trajano. En el año 101 cruza el Danubio con uno de los mayores ejércitos que ha tenido Roma."
+    }
+   ],
+   "map": {
+    "year": 100,
+    "from": [
+     17,
+     44,
+     3.8
+    ],
+    "to": [
+     22.3,
+     45,
+     5.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "101",
+     "es": "101"
+    },
+    "route": [
+     [
+      20.9,
+      44.72
+     ],
+     [
+      21.4,
+      45
+     ],
+     [
+      21.9,
+      45.25
+     ],
+     [
+      22.6,
+      45.5
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       23.31,
+       45.62
+      ],
+      "label": {
+       "en": "Sarmizegetusa",
+       "es": "Sarmizegetusa"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Look at this old man. He's the river. Even he puts his head out of the water, to see them go by.",
+     "es": "Mira a este viejo. Es el río. Hasta él saca la cabeza del agua para verlos pasar."
+    }
+   ],
+   "image": "t6",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.84,
+    0.42,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "On the way a messenger brings the emperor a giant mushroom. On it somebody has written, in Latin: turn back, and leave us in peace.",
+     "es": "Por el camino, un mensajero le lleva al emperador una seta gigante. En ella alguien ha escrito, en latín: da la vuelta, y déjanos en paz."
+    }
+   ],
+   "image": "t10",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Trajan reads the mushroom. And he goes on.",
+     "es": "Trajano lee la seta. Y sigue adelante."
+    }
+   ],
+   "image": "t10",
+   "from": [
+    0.6,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.88,
+    0.35,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The Dacians carry a wolf with the body of a snake. When the horse runs, the wind goes in through the mouth, and it howls.",
+     "es": "Los dacios llevan un lobo con cuerpo de serpiente. Cuando el caballo corre, el viento entra por la boca, y aúlla."
+    }
+   ],
+   "image": "drap",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And this. A curved blade that comes down from above. The Romans had to put iron bars across their helmets.",
+     "es": "Y esto. Una hoja curva que cae desde arriba. Los romanos tuvieron que ponerles barras de hierro a los cascos."
+    }
+   ],
+   "image": "fal",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There are so many wounded that the bandages run out. They say that Trajan tore up his own clothes.",
+     "es": "Hay tantos heridos que se acaban las vendas. Dicen que Trajano rompió su propia ropa."
+    }
+   ],
+   "image": "t31",
+   "from": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.72,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There's a peace, and nobody believes in it. Trajan has a bridge built. Twenty pillars of stone, more than a kilometre long. For a thousand years nobody will build a longer one like it.",
+     "es": "Hay una paz, y nadie se la cree. Trajano manda hacer un puente. Veinte pilares de piedra, más de un kilómetro. En mil años nadie hará otro así tan largo."
+    }
+   ],
+   "image": "t72",
+   "from": [
+    0.3,
+    0.4,
+    1
+   ],
+   "to": [
+    0.62,
+    0.35,
+    0.85
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The bridge",
+    "es": "El puente"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Then Decebalus invites a Roman general to talk. Longinus, a friend of Trajan's. And he locks him up. If you want him back, give me back my country.",
+     "es": "Entonces Decébalo invita a hablar a un general romano. Longino, amigo de Trajano. Y lo encierra. Si lo quieres vivo, devuélveme mi país."
+    }
+   ],
+   "image": "her",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You're Trajan. What do you answer?",
+     "es": "Eres Trajano. ¿Qué contestas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "I'll pay. He's my friend.",
+       "es": "Pago. Es mi amigo."
+      },
+      "echo": {
+       "en": "Trajan didn't dare to say yes or no. He wrote a letter that could mean anything. And Longinus understood. He got hold of some poison, and he drank it, so that nobody would have to choose.",
+       "es": "Trajano no se atrevió a decir ni sí ni no. Escribió una carta que podía significar cualquier cosa. Y Longino lo entendió. Consiguió veneno, y se lo bebió, para que nadie tuviera que elegir."
+      }
+     },
+     {
+      "text": {
+       "en": "I don't negotiate",
+       "es": "Yo no negocio"
+      },
+      "echo": {
+       "en": "He didn't dare to say that either. He wrote a letter that could mean anything. And Longinus understood. He got hold of some poison, and he drank it, so that nobody would have to choose.",
+       "es": "Tampoco se atrevió a decir eso. Escribió una carta que podía significar cualquier cosa. Y Longino lo entendió. Consiguió veneno, y se lo bebió, para que nadie tuviera que elegir."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The year 106. The Romans climb up to the capital. The Dacians fight on the walls until there's no water left.",
+     "es": "Año 106. Los romanos suben hasta la capital. Los dacios pelean en las murallas hasta que no queda agua."
+    }
+   ],
+   "image": "t24",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "06_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "And then they set fire to their own houses, so that the Romans will find nothing. Look at the torches.",
+     "es": "Y entonces prenden fuego a sus propias casas, para que los romanos no encuentren nada. Mira las antorchas."
+    }
+   ],
+   "image": "t90",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In one corner they're sharing out a last cup. Some people say it's the last of the water. Others say it's poison.",
+     "es": "En un rincón se reparten una última copa. Hay quien dice que es la última agua. Otros dicen que es veneno."
+    }
+   ],
+   "image": "t91",
+   "from": [
+    0.3,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.63,
+    0.42,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Some kneel. The king doesn't. He runs, through the forest, with the Roman cavalry behind him.",
+     "es": "Algunos se arrodillan. El rey no. Huye por el bosque, con la caballería romana detrás."
+    }
+   ],
+   "image": "t89",
+   "from": [
+    0.38,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And here he is. Under an oak, surrounded. A horseman stretches out his hand to catch him alive. And Decebalus is faster. Look at the knife.",
+     "es": "Y aquí está. Debajo de un roble, rodeado. Un jinete alarga la mano para cogerlo vivo. Y Decébalo es más rápido. Mira el cuchillo."
+    }
+   ],
+   "image": "t106",
+   "from": [
+    0.4,
+    0.55,
+    1
+   ],
+   "to": [
+    0.58,
+    0.56,
+    0.5
+   ],
+   "after": 1.5
+  },
+  {
+   "say": [
+    {
+     "en": "In 1965, in a field in Greece, the gravestone of a Roman soldier turned up. Tiberius Claudius Maximus. He says that he was that horseman. And he had it carved, his horse and the king, over his own grave.",
+     "es": "En 1965, en un campo de Grecia, apareció la lápida de un soldado romano. Tiberio Claudio Máximo. Dice que él era aquel jinete. Y lo mandó tallar, su caballo y el rey, sobre su propia tumba."
+    }
+   ],
+   "image": "t106",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.36,
+    0.45,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They showed the head to the army, on a tray. And then they sent it to Rome.",
+     "es": "Enseñaron la cabeza al ejército, en una bandeja. Y luego la mandaron a Roma."
+    }
+   ],
+   "image": "t108",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.36,
+    0.4,
+    0.55
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But where was the gold? Decebalus had made his prisoners move a river. He buried the treasure under it, put the river back in its place, and killed the prisoners.",
+     "es": "¿Pero dónde estaba el oro? Decébalo había hecho que sus prisioneros movieran un río. Enterró el tesoro debajo, devolvió el río a su sitio, y mató a los prisioneros."
+    }
+   ],
+   "image": "sar3",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The river",
+    "es": "El río"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The secret was safe. Only one friend of the king knew it. And the Romans caught the friend. Here they are, the mules, with the baskets full.",
+     "es": "El secreto estaba a salvo. Solo lo sabía un amigo del rey. Y los romanos cogieron al amigo. Aquí están las mulas, con los cestos llenos."
+    }
+   ],
+   "image": "t101",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "With that gold, Rome had a hundred and twenty-three days of games. It had a new forum. And it had this. A film two hundred metres long, wrapped round a column.",
+     "es": "Con ese oro, Roma tuvo ciento veintitrés días de juegos. Tuvo un foro nuevo. Y tuvo esto. Una película de doscientos metros, enrollada en una columna."
+    }
+   ],
+   "image": "colb",
+   "from": [
+    0.5,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Everything that you've just seen is there. More than two thousand six hundred figures. The only film of the Dacians that we have was made by the people who destroyed them.",
+     "es": "Todo lo que acabas de ver está ahí. Más de dos mil seiscientas figuras. La única película que tenemos de los dacios la hicieron los que los destruyeron."
+    }
+   ],
+   "image": "cols",
+   "from": [
+    0.45,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They even put it on their coins. Dacia, sitting on the ground, crying.",
+     "es": "Hasta lo pusieron en las monedas. Dacia, sentada en el suelo, llorando."
+    }
+   ],
+   "image": "coi",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But the sculptors looked at them carefully. In Trajan's forum there were dozens of Dacians in stone. Prisoners.",
+     "es": "Pero los escultores los miraron bien. En el foro de Trajano había decenas de dacios de piedra. Prisioneros."
+    }
+   ],
+   "image": "prs",
+   "from": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They're standing up, with their hands crossed. Two hundred years later another emperor still wanted them for his arch. They're there today, above the traffic.",
+     "es": "Están de pie, con las manos cruzadas. Doscientos años después, otro emperador aún los quiso para su arco. Ahí siguen hoy, por encima del tráfico."
+    }
+   ],
+   "image": "arc",
+   "from": [
+    0.5,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The last scene has no soldiers fighting. People walk away, with their animals. Others stayed, and learned Latin. Today that country is called Romania.",
+     "es": "La última escena no tiene batallas. La gente se marcha, con sus animales. Otros se quedaron, y aprendieron latín. Hoy ese país se llama Rumanía."
+    }
+   ],
+   "image": "t112",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "But the Romans hadn't found everything. May 2000. On the hill of the old capital, thieves with a metal detector lift up a stone.",
+     "es": "Pero los romanos no lo habían encontrado todo. Mayo de 2000. En la colina de la vieja capital, unos ladrones con un detector de metales levantan una losa."
+    }
+   ],
+   "image": "gate",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Again",
+    "es": "Otra vez"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Ten bracelets of solid gold, coiled like snakes. In two years they take out at least twenty-four, and sell them in New York, in Paris, in Zurich.",
+     "es": "Diez brazaletes de oro macizo, enroscados como serpientes. En dos años sacan por lo menos veinticuatro, y los venden en Nueva York, en París, en Zúrich."
+    }
+   ],
+   "image": "b5",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Romania spent years looking for them, one by one. It got thirteen back. And in 2025 it lent three of them to a small museum in the Netherlands. Next to a helmet.",
+     "es": "Rumanía pasó años buscándolos, uno por uno. Recuperó trece. Y en 2025 prestó tres a un museo pequeño de los Países Bajos. Junto a un casco."
+    }
+   ],
+   "image": "b5p",
+   "from": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Everyone thought that they had been melted down. Fourteen months later, the lawyers of the thieves bring back a package.",
+     "es": "Todo el mundo pensaba que los habían fundido. Catorce meses después, los abogados de los ladrones devuelven un paquete."
+    }
+   ],
+   "image": "dm",
+   "from": [
+    0.65,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Two bracelets. One is still missing. And the helmet, with one small dent.",
+     "es": "Dos brazaletes. Uno sigue sin aparecer. Y el casco, con una pequeña abolladura."
+    }
+   ],
+   "image": "hs",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It had already seen a king, a shepherd boy, some hens, and three thieves. In April 2026 it went home. With its eyes wide open.",
+     "es": "Ya había visto a un rey, a un niño pastor, a unas gallinas y a tres ladrones. En abril de 2026 volvió a casa. Con los ojos bien abiertos."
+    }
+   ],
+   "image": "hf",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.52,
+    0.4
+   ],
+   "after": 3
+  }
+ ]
+}
