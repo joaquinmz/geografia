@@ -1,0 +1,490 @@
+{
+ "id": "a-anglo-saxons",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "casco": {
+   "file": "Sutton_Hoo_helmet_2016.png",
+   "author": "Geni",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Sutton Hoo helmet",
+    "es": "El casco de Sutton Hoo"
+   }
+  },
+  "original": {
+   "file": "Original_Sutton_Hoo_Helmet.jpg",
+   "author": "Michel wal",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The helmet as it was put together again",
+    "es": "El casco, vuelto a montar"
+   }
+  },
+  "franks": {
+   "file": "Franks_Casket_-_Front_side.jpg",
+   "author": "Wilhelm Viëtor",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Franks Casket, 8th century",
+    "es": "El cofre de Franks, siglo VIII"
+   }
+  },
+  "beowulf": {
+   "file": "Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The only copy of Beowulf",
+    "es": "La única copia de Beowulf"
+   }
+  },
+  "hombrera": {
+   "file": "Sutton.Hoo.ShoulderClasp2.RobRoy.jpg",
+   "author": "Rob Roy",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "A shoulder clasp, gold and garnets",
+    "es": "Un broche de hombro, oro y granates"
+   }
+  },
+  "tumulo": {
+   "file": "Rædwaldes_byrgen_æt_Suþtunho.jpg",
+   "author": "Hogweard",
+   "license": "Public domain",
+   "caption": {
+    "en": "The mound where they dug",
+    "es": "El túmulo donde cavaron"
+   }
+  },
+  "casa": {
+   "file": "Mrs_Pretty's_house_at_Sutton_Hoo_-_geograph.org.uk_-_1177556.jpg",
+   "author": "Peter Beaven",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Edith Pretty’s house",
+    "es": "La casa de Edith Pretty"
+   }
+  },
+  "cerdos": {
+   "file": "Pig-farming_at_Sutton_Hoo_-_geograph.org.uk_-_5727313.jpg",
+   "author": "Bill Boaden",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Pigs at Sutton Hoo today",
+    "es": "Cerdos en Sutton Hoo hoy"
+   }
+  },
+  "barco": {
+   "file": "Ship_sculpture,_Sutton_Hoo,_Suffolk_-_geograph.org.uk_-_7364959.jpg",
+   "author": "Robin Drayton",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The shape of the ship, Sutton Hoo today",
+    "es": "La forma del barco, Sutton Hoo hoy"
+   }
+  },
+  "monte": {
+   "file": "Burial_Mound_at_Sutton_Hoo_-_geograph.org.uk_-_4194981.jpg",
+   "author": "Nigel Mykura",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "A burial mound at Sutton Hoo",
+    "es": "Un túmulo en Sutton Hoo"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "England, May 1939. A man called Basil Brown is digging a hole in a hill. He left school at twelve, and he taught himself to be an archaeologist. A rich widow has asked him to look under her land. He finds a small piece of iron. It is a nail, from a ship.",
+     "es": "Inglaterra, mayo de 1939. Un hombre llamado Basil Brown está haciendo un hoyo en una loma. Dejó la escuela a los doce años y aprendió arqueología solo. Una viuda rica le ha pedido que mire debajo de sus tierras. Encuentra un trocito de hierro. Es un clavo de barco."
+    }
+   ],
+   "image": "tumulo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He keeps digging, with his hands. There is another nail, and another, in rows. The wood rotted away more than a thousand years ago. But the sand has kept its shape. He is standing in a ship that is not there.",
+     "es": "Sigue cavando, con las manos. Hay otro clavo, y otro, en fila. La madera se pudrió hace más de mil años. Pero la arena ha guardado su forma. Está de pie dentro de un barco que no existe."
+    }
+   ],
+   "image": "barco",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Anglo-Saxons",
+    "es": "Los anglosajones"
+   },
+   "subtitle": {
+    "en": "The shape in the sand",
+    "es": "La forma en la arena"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "It was twenty-seven metres long, and somebody had pulled it up a hill from the river. In the middle there was a room, with gold in it, and silver from Constantinople, and coins from France. And there was no body. For years, people thought that it had been empty.",
+     "es": "Medía veintisiete metros, y alguien la había subido por una cuesta desde el río. En el centro había una cámara, con oro, con plata de Constantinopla y con monedas de Francia. Y no había cuerpo. Durante años se pensó que había estado vacía."
+    }
+   ],
+   "image": "hombrera",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The ship",
+    "es": "El barco"
+   },
+   "music": "02_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "It had not. The sand is acid, and it had eaten him, bones and all. A king, almost certainly, from around 625. We think that his name was Raedwald. He had left the same thing as his ship.",
+     "es": "No lo estaba. La arena es ácida, y se lo había comido, con huesos y todo. Un rey, casi seguro, de hacia el año 625. Creemos que se llamaba Raedwald. Había dejado lo mismo que su barco."
+    }
+   ],
+   "image": "monte",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.46,
+    0.8
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "His people had come across this sea two hundred years before. When the Romans left, there was nobody to defend Britain. There came Angles, Saxons and Jutes, from Germany and Denmark, in boats like that one. Some came to fight, and most of them came to farm.",
+     "es": "Su gente había cruzado este mar doscientos años antes. Cuando se fueron los romanos, no quedó nadie para defender Britania. Llegaron anglos, sajones y jutos, desde Alemania y Dinamarca, en barcos como ese. Unos venían a luchar, y la mayoría, a cultivar."
+    }
+   ],
+   "map": {
+    "year": 700,
+    "from": [
+     4,
+     52.5,
+     6
+    ],
+    "to": [
+     -0.5,
+     52.8,
+     4
+    ],
+    "marks": [
+     {
+      "at": [
+       1.34,
+       52.09
+      ],
+      "label": {
+       "en": "Sutton Hoo",
+       "es": "Sutton Hoo"
+      }
+     },
+     {
+      "at": [
+       9.6,
+       54.6
+      ],
+      "label": {
+       "en": "Angles",
+       "es": "Anglos"
+      }
+     },
+     {
+      "at": [
+       9,
+       53.3
+      ],
+      "label": {
+       "en": "Saxons",
+       "es": "Sajones"
+      }
+     },
+     {
+      "at": [
+       9.2,
+       56.2
+      ],
+      "label": {
+       "en": "Jutes",
+       "es": "Jutos"
+      }
+     }
+    ],
+    "date": {
+     "en": "around 450",
+     "es": "hacia 450"
+    }
+   },
+   "chapter": {
+    "en": "The people",
+    "es": "La gente"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "This box is made of whale bone. They were Christians by now, more or less. On the right, the three kings are visiting the baby Jesus. On the left, there is Wayland, a smith from the old stories, who makes a cup out of the head of a prince. They kept both, to be safe.",
+     "es": "Esta caja está hecha de hueso de ballena. Para entonces ya eran cristianos, más o menos. A la derecha, los Reyes Magos visitan al niño Jesús. A la izquierda está Wayland, un herrero de las viejas historias, que hace una copa con la cabeza de un príncipe. Se quedaron con los dos, por si acaso."
+    }
+   ],
+   "image": "franks",
+   "from": [
+    0.68,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.27,
+    0.5,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In the evening, somebody told a story. This is the longest one we have, Beowulf. It begins with a king who is put in a ship, with all his treasure, and sent out to sea. And nobody knows, it says, who received that cargo. There is only one copy. It has been in a fire.",
+     "es": "Por la noche, alguien contaba una historia. Esta es la más larga que tenemos, Beowulf. Empieza con un rey al que ponen en un barco, con todo su tesoro, y envían al mar. Y nadie sabe, dice, quién recibió esa carga. Solo hay una copia. Ha estado en un incendio."
+    }
+   ],
+   "image": "beowulf",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "music": "09_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then other boats came, with Vikings in them, and one king, Alfred, stopped them. His family made one country out of many, and called it after the Angles. England. And in 1066 it was over. The Normans came, and the new lords spoke French.",
+     "es": "Luego llegaron otros barcos, con vikingos dentro, y un rey, Alfredo, los paró. Su familia hizo de muchos países uno solo, y le puso el nombre de los anglos. Inglaterra. Y en 1066 se acabó. Llegaron los normandos, y los nuevos señores hablaban francés."
+    }
+   ],
+   "image": "casco",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "chapter": {
+    "en": "The language",
+    "es": "La lengua"
+   },
+   "music": "06_intenso",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "For three hundred years, the kings of England did not speak English. So the old language should have rotted, like the wood. Think of the first ten words that you learned in English. Where did they come from?",
+     "es": "Durante trescientos años, los reyes de Inglaterra no hablaron inglés. Así que la vieja lengua debería haberse podrido, como la madera. Piensa en las diez primeras palabras que aprendiste en inglés. ¿De dónde venían?"
+    }
+   ],
+   "image": "beowulf",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.6
+   ],
+   "ask": {
+    "q": {
+     "en": "Where did they come from?",
+     "es": "¿De dónde venían?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "From French",
+       "es": "Del francés"
+      },
+      "echo": {
+       "en": "Later, yes. Most of the words in the dictionary came from French and Latin. But the first ones did not. House. Water. Bread. Mother. Hand. Those had come in the boats.",
+       "es": "Después, sí. Casi todas las palabras del diccionario vinieron del francés y del latín. Pero las primeras no. House. Water. Bread. Mother. Hand. Esas habían venido en los barcos."
+      }
+     },
+     {
+      "text": {
+       "en": "From the boats",
+       "es": "De los barcos"
+      },
+      "echo": {
+       "en": "Yes. Most of the words in the dictionary came later, from French and Latin. But not the first ones. House. Water. Bread. Mother. Hand. Those had come in the boats.",
+       "es": "Sí. Casi todas las palabras del diccionario vinieron después, del francés y del latín. Pero las primeras no. House. Water. Bread. Mother. Hand. Esas habían venido en los barcos."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The lords ate pork, which is a French word. The people who looked after the animal called it a swine. You can still see who was sitting at the table, and who was outside in the rain.",
+     "es": "Los señores comían pork, que es palabra francesa. Los que cuidaban al animal lo llamaban swine. Todavía se ve quién estaba sentado a la mesa y quién estaba fuera, bajo la lluvia."
+    }
+   ],
+   "image": "cerdos",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.78,
+    0.46,
+    0.75
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "A court decided that the treasure belonged to the widow, Edith Pretty. It was the richest grave ever found in Britain. She gave it away, to everybody. It was August 1939. There was no time to put it in a museum.",
+     "es": "Un tribunal decidió que el tesoro era de la viuda, Edith Pretty. Era la tumba más rica encontrada nunca en Britania. Ella lo regaló, a todo el mundo. Era agosto de 1939. No hubo tiempo de ponerlo en un museo."
+    }
+   ],
+   "image": "casa",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.5,
+    0.75
+   ],
+   "chapter": {
+    "en": "The sand",
+    "es": "La arena"
+   },
+   "music": "02_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The war came. The gold went down into a tunnel of the London Underground. The helmet was in more than five hundred pieces, and it took years to work out that it had a face.",
+     "es": "Llegó la guerra. El oro bajó a un túnel del metro de Londres. El casco estaba en más de quinientos trozos, y costó años descubrir que tenía cara."
+    }
+   ],
+   "image": "original",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.75
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody had time to protect the ship. The army trained on that hill, and tanks drove over it. The shape was gone.",
+     "es": "Al barco nadie tuvo tiempo de protegerlo. El ejército hacía maniobras en aquella colina, y los tanques le pasaron por encima. La forma desapareció."
+    }
+   ],
+   "image": "barco",
+   "from": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Now say it slowly. House. Water. Bread. You are standing in it.",
+     "es": "Ahora dilo despacio. House. Water. Bread. Estás de pie dentro."
+    }
+   ],
+   "image": "casco",
+   "from": [
+    0.5,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "music": "09_parejo",
+   "after": 4.2
+  }
+ ]
+}

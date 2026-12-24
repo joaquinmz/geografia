@@ -1,0 +1,630 @@
+{
+ "id": "a-imjin-war",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Joseon": "#4f8f7a"
+ },
+ "images": {
+  "diario": {
+   "file": "이순신_난중일기_및_서간첩_임진장초.jpg",
+   "author": "Korean Cultural Heritage Administration",
+   "license": "Public domain",
+   "caption": {
+    "en": "The war diary of Yi Sun-sin",
+    "es": "El diario de guerra de Yi Sun-sin"
+   }
+  },
+  "busan": {
+   "file": "Siege-of-Busanjin-1592.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Busan, May 1592",
+    "es": "Busan, mayo de 1592"
+   }
+  },
+  "dongnae": {
+   "file": "동래부순절도_(東萊府殉節圖)_(cropped).jpg",
+   "author": "Byeon Bak",
+   "license": "Public domain",
+   "caption": {
+    "en": "Dongnae, May 1592",
+    "es": "Dongnae, mayo de 1592"
+   }
+  },
+  "konishi": {
+   "file": "Daimyo_Konishi_Yukinaga_Ukiyo-e.jpg",
+   "author": "Utagawa Yoshiiku",
+   "license": "Public domain",
+   "caption": {
+    "en": "Konishi Yukinaga, one of the generals",
+    "es": "Konishi Yukinaga, uno de los generales"
+   }
+  },
+  "flota": {
+   "file": "Su_Jo_Byung_Pung_Do.JPG",
+   "author": "Jeong Hyohyeon",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Korean fleet, on a screen",
+    "es": "La flota coreana, en un biombo"
+   }
+  },
+  "tortuga": {
+   "file": "1795WoodblockPrintedBookOnYiSunSin.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The turtle ship, printed in 1795",
+    "es": "El barco tortuga, impreso en 1795"
+   }
+  },
+  "yi": {
+   "file": "Yi_Sun-sin,_The_Dong-A_Ilbo_1931.jpg",
+   "author": "The Dong-A Ilbo",
+   "license": "Public domain",
+   "caption": {
+    "en": "Yi Sun-sin, 1931",
+    "es": "Yi Sun-sin, 1931"
+   }
+  },
+  "ulsan": {
+   "file": "Ulsan_waesung_attack.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The siege of Ulsan, 1598",
+    "es": "El asedio de Ulsan, 1598"
+   }
+  },
+  "mimizuka": {
+   "file": "Mimizuka2.jpg",
+   "author": "KENPEI",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The mound of the ears, Kyoto",
+    "es": "El montículo de las orejas, Kioto"
+   }
+  },
+  "hansan": {
+   "file": "Korea-Tongyeong-Hansan_Island-Jeseungdang-01.jpg",
+   "author": "Asfreeas",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "His headquarters on the island of Hansan",
+    "es": "Su cuartel en la isla de Hansan"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This is a diary. The man who wrote it was in charge of a navy, in the middle of a terrible war. And almost every day, he begins with the same thing. Clear. Rain. Clear. A strong wind from the east.",
+     "es": "Esto es un diario. El hombre que lo escribió mandaba una armada, en medio de una guerra terrible. Y casi todos los días empieza por lo mismo. Despejado. Lluvia. Despejado. Viento fuerte del este."
+    }
+   ],
+   "image": "diario",
+   "from": [
+    0.28,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.5,
+    0.8
+   ],
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He fought more than twenty battles, and he never lost one. His own king put him in prison, and had him tortured. And one autumn, he had to stop three hundred ships, with thirteen.",
+     "es": "Luchó en más de veinte batallas y no perdió ninguna. Su propio rey lo metió en la cárcel y mandó torturarlo. Y un otoño tuvo que parar trescientos barcos con trece."
+    }
+   ],
+   "image": "flota",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Imjin War",
+    "es": "La guerra Imjin"
+   },
+   "subtitle": {
+    "en": "Clear. Rain. Clear.",
+    "es": "Despejado. Lluvia. Despejado."
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Japan had just been united, after a hundred years of war. It was full of samurai with nothing to do. Their ruler, Hideyoshi, decided that he would conquer China. And Korea was in the way.",
+     "es": "Japón acababa de unirse, después de cien años de guerra. Estaba lleno de samuráis sin nada que hacer. Su señor, Hideyoshi, decidió que iba a conquistar China. Y Corea estaba en medio."
+    }
+   ],
+   "map": {
+    "year": 1597,
+    "from": [
+     131,
+     35.5,
+     4.4
+    ],
+    "to": [
+     128.5,
+     36,
+     5.2
+    ],
+    "route": [
+     [
+      130,
+      33.5
+     ],
+     [
+      129.4,
+      34.3
+     ],
+     [
+      129.05,
+      35.1
+     ],
+     [
+      128.6,
+      35.87
+     ],
+     [
+      127.9,
+      36.97
+     ],
+     [
+      127,
+      37.57
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       130,
+       33.5
+      ],
+      "label": {
+       "en": "Japan",
+       "es": "Japón"
+      }
+     },
+     {
+      "at": [
+       129.05,
+       35.1
+      ],
+      "label": {
+       "en": "Busan",
+       "es": "Busan"
+      }
+     },
+     {
+      "at": [
+       127,
+       37.57
+      ],
+      "label": {
+       "en": "Seoul",
+       "es": "Seúl"
+      }
+     }
+    ],
+    "date": {
+     "en": "May 1592",
+     "es": "mayo de 1592"
+    }
+   },
+   "chapter": {
+    "en": "The road",
+    "es": "El camino"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "A hundred and fifty thousand men. In Busan, somebody saw the boats and thought that they had come to trade. Look at the water. All of that is ships.",
+     "es": "Ciento cincuenta mil hombres. En Busan, alguien vio los barcos y creyó que venían a comerciar. Mira el agua. Todo eso son barcos."
+    }
+   ],
+   "image": "busan",
+   "from": [
+    0.7,
+    0.35,
+    0.65
+   ],
+   "to": [
+    0.3,
+    0.62,
+    0.6
+   ],
+   "music": "06_intenso",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In the next town they put up a sign. Fight, or let us pass. The governor sent his answer. It is easy for me to die, it said. It is hard to let you pass. Then he sat down in his chair, and waited for them.",
+     "es": "En la ciudad siguiente pusieron un cartel. Luchad, o dejadnos pasar. El gobernador mandó su respuesta. Para mí morir es fácil, decía. Dejaros pasar es difícil. Luego se sentó en su silla y los esperó."
+    }
+   ],
+   "image": "dongnae",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.52,
+    0.5
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Less than three weeks later, this man was in Seoul. The king had left the night before, in the rain. When the people saw that he had gone, they went to the building where the lists of slaves were kept, and it burned.",
+     "es": "Menos de tres semanas después, este hombre estaba en Seúl. El rey se había ido la noche anterior, bajo la lluvia. Cuando la gente vio que no estaba, fue al edificio donde se guardaban las listas de esclavos, y ardió."
+    }
+   ],
+   "image": "konishi",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.5
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "An army like that eats a lot of rice. And the rice had to come by sea. On the south coast there was an admiral called Yi Sun-sin. He had failed his first army exam, because he broke his leg in the riding test. He was forty-seven.",
+     "es": "Un ejército así come mucho arroz. Y el arroz tenía que llegar por mar. En la costa sur había un almirante llamado Yi Sun-sin. Había suspendido su primer examen militar, porque se rompió la pierna en la prueba de equitación. Tenía cuarenta y siete años."
+    }
+   ],
+   "image": "yi",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.32,
+    0.6
+   ],
+   "chapter": {
+    "en": "The sea",
+    "es": "El mar"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He had an idea for a ship. It had a roof with iron spikes, so that nobody could jump on it. It had cannons on every side, and the head of a dragon. People called it the turtle.",
+     "es": "Tuvo una idea para un barco. Tenía un techo con púas de hierro, para que nadie pudiera saltar encima. Tenía cañones por todos los lados y una cabeza de dragón. La gente lo llamaba la tortuga."
+    }
+   ],
+   "image": "tortuga",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.28,
+    0.52,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "He won, and he won again, and the rice did not arrive. In this place, in the evenings, he wrote it down. Cloudy, but no rain. I shot some arrows. I slept badly, with strange dreams. Today is my mother’s birthday.",
+     "es": "Ganó, y volvió a ganar, y el arroz no llegó. En este sitio, por las noches, lo apuntaba. Nublado, pero sin lluvia. He tirado con arco. He dormido mal, con sueños raros. Hoy es el cumpleaños de mi madre."
+    }
+   ],
+   "image": "hansan",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.85
+   ],
+   "music": "09_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1597 there was a second invasion. This is in Kyoto. The soldiers were paid for every enemy that they killed, and heads are heavy. So they sent noses. There are tens of thousands of people under that grass.",
+     "es": "En 1597 hubo una segunda invasión. Esto está en Kioto. A los soldados les pagaban por cada enemigo muerto, y las cabezas pesan. Así que mandaban narices. Hay decenas de miles de personas debajo de esa hierba."
+    }
+   ],
+   "image": "mimizuka",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.75
+   ],
+   "cut": "hit",
+   "music": "01_parejo",
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "And Yi was not at sea. He had refused an order, because he knew those rocks. The king took away his command, and they tortured him almost to death. While he was away, the other admiral lost the whole fleet, in one night.",
+     "es": "Y Yi no estaba en el mar. Había desobedecido una orden, porque conocía aquellas rocas. El rey le quitó el mando, y lo torturaron casi hasta la muerte. Mientras no estaba, el otro almirante perdió la flota entera, en una noche."
+    }
+   ],
+   "image": "yi",
+   "from": [
+    0.6,
+    0.32,
+    0.6
+   ],
+   "to": [
+    0.58,
+    0.24,
+    0.45
+   ],
+   "chapter": {
+    "en": "Thirteen",
+    "es": "Trece"
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So the king gave him back his job. But there was no navy left. Why not send the sailors to the army, he wrote, and forget the sea? You are Yi. You have twelve ships.",
+     "es": "Así que el rey le devolvió el puesto. Pero ya no quedaba armada. ¿Por qué no mandas a los marineros al ejército, le escribió, y te olvidas del mar? Tú eres Yi. Tienes doce barcos."
+    }
+   ],
+   "image": "diario",
+   "from": [
+    0.78,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.6
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you answer?",
+     "es": "¿Qué respondes?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The army needs them",
+       "es": "El ejército los necesita"
+      },
+      "echo": {
+       "en": "It would have been reasonable. Yi wrote this. “I still have twelve ships, and I am still alive.”",
+       "es": "Habría sido razonable. Yi escribió esto. «Todavía tengo doce barcos, y sigo vivo»."
+      }
+     },
+     {
+      "text": {
+       "en": "I still have twelve",
+       "es": "Todavía tengo doce"
+      },
+      "echo": {
+       "en": "That is almost exactly what he wrote. “I still have twelve ships, and I am still alive.”",
+       "es": "Es casi exactamente lo que escribió. «Todavía tengo doce barcos, y sigo vivo»."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "He found one more, and he waited here. The sea is very narrow at this point, and the water runs like a river, and every few hours it turns round. A hundred and thirty warships came in. His own captains stayed behind, afraid. For a while, he fought alone. Then the water turned.",
+     "es": "Encontró uno más y esperó aquí. En este punto el mar es muy estrecho, el agua corre como un río, y cada pocas horas cambia de sentido. Entraron ciento treinta barcos de guerra. Sus propios capitanes se quedaron atrás, con miedo. Durante un rato luchó solo. Entonces el agua cambió."
+    }
+   ],
+   "map": {
+    "year": 1597,
+    "from": [
+     126.4,
+     34.8,
+     6.4
+    ],
+    "to": [
+     126.31,
+     34.57,
+     8.6
+    ],
+    "marks": [
+     {
+      "at": [
+       126.31,
+       34.57
+      ],
+      "label": {
+       "en": "Myeongnyang",
+       "es": "Myeongnyang"
+      }
+     }
+    ],
+    "date": {
+     "en": "October 1597",
+     "es": "octubre de 1597"
+    }
+   },
+   "music": "06_intenso",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "About thirty Japanese ships were destroyed or damaged. He did not lose one. A few weeks later, a letter came to the camp. They had killed his youngest son.",
+     "es": "Unos treinta barcos japoneses quedaron destruidos o dañados. Él no perdió ninguno. Unas semanas después llegó una carta al campamento. Habían matado a su hijo pequeño."
+    }
+   ],
+   "image": "flota",
+   "from": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.25,
+    0.5,
+    1
+   ],
+   "music": "01_parejo",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "“I should die, and you should live,” he wrote. “One night is like a year.”",
+     "es": "«Yo debería morir, y tú vivir», escribió. «Una noche es como un año»."
+    }
+   ],
+   "image": "diario",
+   "from": [
+    0.6,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.8,
+    0.5,
+    0.5
+   ],
+   "after": 2.4
+  },
+  {
+   "say": [
+    {
+     "en": "In 1598 Hideyoshi died, and the Japanese were called home. But Yi would not let them leave in peace.",
+     "es": "En 1598 murió Hideyoshi, y a los japoneses los mandaron volver a casa. Pero Yi no quiso dejarlos marchar en paz."
+    }
+   ],
+   "image": "ulsan",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "chapter": {
+    "en": "The last page",
+    "es": "La última página"
+   },
+   "music": "02_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In the last battle of the war, at dawn, a bullet hit him. The fight is at its height, he said. Do not tell anyone that I am dead. And they went on beating his drum.",
+     "es": "En la última batalla de la guerra, al amanecer, le dio una bala. La lucha está en lo más duro, dijo. No digáis a nadie que he muerto. Y siguieron tocando su tambor."
+    }
+   ],
+   "image": "flota",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Korea had lost perhaps a million people, and the border was exactly where it had been before.",
+     "es": "Corea había perdido quizá un millón de personas, y la frontera estaba exactamente donde antes."
+    }
+   ],
+   "image": "hansan",
+   "from": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "The diary stops two days before the end. The rest of the pages are clear.",
+     "es": "El diario se para dos días antes del final. El resto de las páginas está despejado."
+    }
+   ],
+   "image": "diario",
+   "from": [
+    0.8,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.72,
+    0.5,
+    1
+   ],
+   "music": "09_parejo",
+   "after": 4.2
+  }
+ ]
+}
