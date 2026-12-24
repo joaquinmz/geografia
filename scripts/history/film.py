@@ -251,7 +251,7 @@ def main(film_id, voice_model, asr_model):
                         'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-b:a', '64k', str(out / f'{film_id}.mp3')], check=True)
     for key, im in film['images'].items():
         im['url'] = picture(film_id, key, im['file'], im.pop('width', 1600))
-    film['duration'] = round(t, 3)
+    film['duration'], film['voice'] = round(t, 3), f'kokoro {VOICE}'
     (out / f'{film_id}.json').write_text(json.dumps(film, ensure_ascii=False, separators=(',', ':')))
     (out / 'index.json').write_text(json.dumps(sorted(f.stem for f in out.glob('*.json') if f.stem != 'index')))
     print(f'{film_id}: {t:.0f} s, {len(film["shots"])} planos, {(out / f"{film_id}.mp3").stat().st_size / 1e6:.1f} MB')

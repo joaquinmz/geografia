@@ -1,0 +1,790 @@
+{
+ "id": "14-maurya",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Maurya Empire": "#d08c3a",
+  "Kalinga": "#a8483f",
+  "Seleucid Empire": "#5b7f95"
+ },
+ "images": {
+  "kalsi": {
+   "file": "Khalsi_rock_edict_of_Ashoka.jpg",
+   "author": "Alexander Cunningham",
+   "license": "Public domain",
+   "caption": {
+    "en": "The rock of Kalsi, copied in the 19th century",
+    "es": "La roca de Kalsi, copiada en el siglo XIX"
+   }
+  },
+  "cerca": {
+   "file": "Rock_edict-_closer_look.JPG",
+   "author": "Sudeep m",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "An edict of Ashoka, carved in Brahmi letters",
+    "es": "Un edicto de Ashoka, grabado en letras brahmi"
+   }
+  },
+  "elefantes": {
+   "file": "051_Men_and_Women_on_Elephants_(33364997340).jpg",
+   "author": "Photo Dharma from Sadao, Thailand",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Riders on elephants, Sanchi",
+    "es": "Jinetes sobre elefantes, Sanchi"
+   }
+  },
+  "jain": {
+   "file": "Shravanabelagola2007_-_44.jpg",
+   "author": "Ilya Mauter",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "Shravanabelagola, where legend says Chandragupta died",
+    "es": "Shravanabelagola, donde la leyenda sitúa la muerte de Chandragupta"
+   }
+  },
+  "ashoka": {
+   "file": "Kanaganahalli_Asoka_with_inscription.jpg",
+   "author": "Wikimapia",
+   "license": "Public domain",
+   "caption": {
+    "en": "“King Ashoka”, relief from Kanaganahalli",
+    "es": "«El rey Ashoka», relieve de Kanaganahalli"
+   }
+  },
+  "dhauli": {
+   "file": "Dhauli_Shanti_Stupa,_Bhubaneswar.jpg",
+   "author": "Sailesh Patnaik",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The hills of Dhauli, with a modern peace pagoda",
+    "es": "Las colinas de Dhauli, con una pagoda moderna por la paz"
+   }
+  },
+  "pilar": {
+   "file": "Ashoka_pillar_at_Vaishali,_Bihar,_India.jpg",
+   "author": "Bpilgrim",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "Ashokan pillar at Vaishali",
+    "es": "Pilar de Ashoka en Vaishali"
+   }
+  },
+  "sarnath": {
+   "file": "Brahmi_script_on_Ashoka_Pillar,_Sarnath.jpg",
+   "author": "ampersandyslexia",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Writing on the pillar of Sarnath",
+    "es": "Escritura en el pilar de Sarnath"
+   }
+  },
+  "junagadh": {
+   "file": "Ashoka_Rock_Edict_at_Junagadh.jpg",
+   "author": "Jadia gaurang",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Rock edicts at Junagadh",
+    "es": "Edictos en la roca de Junagadh"
+   }
+  },
+  "buda": {
+   "file": "North_Gateway_-_Rear_Side_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4480-4481.JPG",
+   "author": "Biswarup Ganguly",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The Great Stupa of Sanchi, begun by Ashoka",
+    "es": "La gran estupa de Sanchi, que empezó Ashoka"
+   }
+  },
+  "lauria": {
+   "file": "Lauria_Nandangarh_lion.jpg",
+   "author": "British Library",
+   "license": "Public domain",
+   "caption": {
+    "en": "The pillar of Lauria Nandangarh, 1865",
+    "es": "El pilar de Lauria Nandangarh, 1865"
+   }
+  },
+  "prinsep": {
+   "file": "Brahmi_script_consonants_according_to_James_Prinsep_March_1838.jpg",
+   "author": "James Prinsep",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Brahmi alphabet, published by Prinsep in 1838",
+    "es": "El alfabeto brahmi, publicado por Prinsep en 1838"
+   }
+  },
+  "leones": {
+   "file": "Lion_Capital_of_Ashoka_2.jpg",
+   "author": "Yann",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The lions of Sarnath",
+    "es": "Los leones de Sarnath"
+   }
+  },
+  "reinas": {
+   "file": "Sanchi_King_Ashoka_with_his_Queens,_South_Gate,_Stupa_no._1.jpg",
+   "author": "Photo Dharma from Sadao, Thailand",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Ashoka with his queens, Sanchi",
+    "es": "Ashoka con sus reinas, Sanchi"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "On a rock in northern India, a king carved a confession.",
+     "es": "En una roca del norte de la India, un rey grabó una confesión."
+    }
+   ],
+   "image": "kalsi",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "music": "06_intenso",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "A hundred and fifty thousand people were deported, it says. A hundred thousand were killed. And I did it.",
+     "es": "Ciento cincuenta mil personas fueron deportadas, dice. Cien mil murieron. Y lo hice yo."
+    }
+   ],
+   "image": "kalsi",
+   "from": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.45
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Then come words that kings almost never use. He feels deep remorse.",
+     "es": "Luego vienen palabras que los reyes casi nunca usan. Siente un profundo remordimiento."
+    }
+   ],
+   "image": "cerca",
+   "from": [
+    0.3,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.65
+   ],
+   "cut": "hit",
+   "after": 1.3
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Maurya India",
+    "es": "La India de los Maurya"
+   },
+   "subtitle": {
+    "en": "The king who said sorry",
+    "es": "El rey que pidió perdón"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "The story begins with his grandfather. When Alexander the Great reached India, one writer says, a young man was watching. His name was Chandragupta.",
+     "es": "La historia empieza con su abuelo. Cuando Alejandro Magno llegó a la India, cuenta un autor, un joven lo observaba. Se llamaba Chandragupta."
+    }
+   ],
+   "map": {
+    "year": -326,
+    "from": [
+     66,
+     33,
+     3.2
+    ],
+    "to": [
+     73,
+     30,
+     4
+    ],
+    "route": [
+     [
+      44.4,
+      32.5
+     ],
+     [
+      51.4,
+      35.7
+     ],
+     [
+      62.2,
+      34.3
+     ],
+     [
+      66.9,
+      36.7
+     ],
+     [
+      69.2,
+      34.5
+     ],
+     [
+      73.5,
+      32.8
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       73.5,
+       32.8
+      ],
+      "label": {
+       "en": "Punjab",
+       "es": "Panyab"
+      }
+     }
+    ],
+    "date": {
+     "en": "326 BC",
+     "es": "326 a. C."
+    }
+   },
+   "chapter": {
+    "en": "The grandfather",
+    "es": "El abuelo"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Alexander turned back. Chandragupta did not. He took the richest throne in India, and kept going.",
+     "es": "Alejandro dio media vuelta. Chandragupta, no. Tomó el trono más rico de la India y siguió adelante."
+    }
+   ],
+   "map": {
+    "year": -305,
+    "from": [
+     76,
+     28,
+     4
+    ],
+    "to": [
+     82,
+     25.5,
+     4.8
+    ],
+    "marks": [
+     {
+      "at": [
+       85.14,
+       25.61
+      ],
+      "label": {
+       "en": "Pataliputra",
+       "es": "Pataliputra"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 320 BC",
+     "es": "hacia 320 a. C."
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "When one of Alexander's generals came east to win India back, he went home with a peace treaty, and five hundred elephants.",
+     "es": "Cuando uno de los generales de Alejandro vino a recuperar la India, volvió a casa con un tratado de paz y quinientos elefantes."
+    }
+   ],
+   "image": "elefantes",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And at the end, an old legend says, Chandragupta gave everything away, climbed a hill in the south, and stopped eating.",
+     "es": "Y al final, según una vieja leyenda, Chandragupta lo dejó todo, subió a una colina del sur y dejó de comer."
+    }
+   ],
+   "image": "jain",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.75
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "His grandson, Ashoka, was not that kind of man. The old stories say that he took the throne by killing ninety-nine of his brothers. They probably exaggerate. Probably, it was only some of them.",
+     "es": "Su nieto, Ashoka, no era de esa clase de hombres. Las viejas historias dicen que llegó al trono matando a noventa y nueve de sus hermanos. Seguramente exageran. Seguramente fueron solo unos cuantos."
+    }
+   ],
+   "image": "ashoka",
+   "from": [
+    0.27,
+    0.22,
+    0.36
+   ],
+   "to": [
+    0.27,
+    0.2,
+    0.28
+   ],
+   "chapter": {
+    "en": "The war",
+    "es": "La guerra"
+   },
+   "music": "09_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "On the east coast there was one country that his family had never managed to take. Kalinga. It had ports, ships, and trade across the sea.",
+     "es": "En la costa este había un país que su familia nunca había logrado tomar: Kalinga. Tenía puertos, barcos y comercio al otro lado del mar."
+    }
+   ],
+   "map": {
+    "year": -265,
+    "from": [
+     82,
+     23,
+     4
+    ],
+    "to": [
+     85,
+     20.6,
+     5.4
+    ],
+    "marks": [
+     {
+      "at": [
+       85.84,
+       20.19
+      ],
+      "label": {
+       "en": "Kalinga",
+       "es": "Kalinga"
+      }
+     },
+     {
+      "at": [
+       85.14,
+       25.61
+      ],
+      "label": {
+       "en": "Pataliputra",
+       "es": "Pataliputra"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 260 BC",
+     "es": "hacia 260 a. C."
+    }
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "It was probably here, below these hills, that they fought. Ashoka won. Then he saw what winning looked like.",
+     "es": "Seguramente fue aquí, al pie de estas colinas, donde lucharon. Ashoka ganó. Y entonces vio qué aspecto tenía ganar."
+    }
+   ],
+   "image": "dhauli",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "He never fought another great war. Instead, he began to write. On rocks. On pillars that weighed up to fifty tons, dragged for hundreds of miles.",
+     "es": "No volvió a hacer otra gran guerra. En lugar de eso, empezó a escribir. En rocas. En pilares de hasta cincuenta toneladas, arrastrados cientos de kilómetros."
+    }
+   ],
+   "image": "pilar",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "chapter": {
+    "en": "The stones",
+    "es": "Las piedras"
+   },
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He told his people about the trees that he had planted, to give shade on the roads. About the wells. About medicine, for humans, and for animals.",
+     "es": "Le hablaba a su pueblo de los árboles que había plantado para dar sombra en los caminos. De los pozos. De las medicinas, para personas y para animales."
+    }
+   ],
+   "image": "sarnath",
+   "from": [
+    0.3,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He even wrote about his kitchen. We used to kill thousands of animals a day, he says. Now it is only two peacocks, and a deer. And not always the deer.",
+     "es": "Hasta escribió sobre su cocina. Antes matábamos miles de animales al día, dice. Ahora solo dos pavos reales y un ciervo. Y el ciervo, no siempre."
+    }
+   ],
+   "image": "junagadh",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.7
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "He had become a Buddhist. He sent teachers over the mountains, and across the sea to Sri Lanka. A local religion started to become a world religion.",
+     "es": "Se había hecho budista. Envió maestros más allá de las montañas y por mar hasta Sri Lanka. Una religión local empezó a ser una religión mundial."
+    }
+   ],
+   "image": "buda",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In Afghanistan, he had his words carved in Greek, so that nobody could say that they had not understood.",
+     "es": "En Afganistán mandó grabar sus palabras en griego, para que nadie pudiera decir que no las había entendido."
+    }
+   ],
+   "map": {
+    "year": -250,
+    "from": [
+     76,
+     26,
+     3.4
+    ],
+    "to": [
+     72,
+     28,
+     4
+    ],
+    "marks": [
+     {
+      "at": [
+       65.7,
+       31.6
+      ],
+      "label": {
+       "en": "Kandahar",
+       "es": "Kandahar"
+      }
+     },
+     {
+      "at": [
+       77.84,
+       30.52
+      ],
+      "label": {
+       "en": "Kalsi",
+       "es": "Kalsi"
+      }
+     },
+     {
+      "at": [
+       70.48,
+       21.52
+      ],
+      "label": {
+       "en": "Girnar",
+       "es": "Girnar"
+      }
+     },
+     {
+      "at": [
+       80.77,
+       7.87
+      ],
+      "label": {
+       "en": "Sri Lanka",
+       "es": "Sri Lanka"
+      }
+     }
+    ],
+    "date": {
+     "en": "250 BC",
+     "es": "250 a. C."
+    }
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And then, nobody understood. His empire broke in 185 BC. The alphabet itself was forgotten. For two thousand years, people walked past the pillars, and could not read a word.",
+     "es": "Y luego nadie las entendió. Su imperio cayó en el 185 a. C. Se olvidó hasta el alfabeto. Durante dos mil años, la gente pasó junto a los pilares sin poder leer una palabra."
+    }
+   ],
+   "image": "lauria",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "chapter": {
+    "en": "Silence",
+    "es": "Silencio"
+   },
+   "music": "01_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In 1838, a British official called James Prinsep worked out the last letters. And a voice came out of the rock.",
+     "es": "En 1838, un funcionario británico llamado James Prinsep descifró las últimas letras. Y de la roca salió una voz."
+    }
+   ],
+   "image": "prinsep",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.9
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Today, Ashoka's lions are the emblem of India. His wheel is in the middle of the flag.",
+     "es": "Hoy, los leones de Ashoka son el emblema de la India. Su rueda está en el centro de la bandera."
+    }
+   ],
+   "image": "leones",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But when people compared the rocks, they noticed something. He had carved his confession in many places.",
+     "es": "Pero al comparar las rocas, alguien notó algo. Había grabado su confesión en muchos lugares."
+    }
+   ],
+   "image": "cerca",
+   "from": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.65
+   ],
+   "chapter": {
+    "en": "The missing words",
+    "es": "Las palabras que faltan"
+   },
+   "music": "06_intenso",
+   "ask": {
+    "q": {
+     "en": "You are Ashoka. Do you carve it in Kalinga too?",
+     "es": "Eres Ashoka. ¿La grabas también en Kalinga?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes. They deserve it most",
+       "es": "Sí. Son quienes más la merecen"
+      },
+      "echo": {
+       "en": "That is what you would expect. He did not do it.",
+       "es": "Es lo que uno esperaría. Él no lo hizo."
+      }
+     },
+     {
+      "text": {
+       "en": "No. It is too dangerous",
+       "es": "No. Es demasiado peligroso"
+      },
+      "echo": {
+       "en": "He made the same choice.",
+       "es": "Él eligió lo mismo."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "In Kalinga, that text is missing. There are other words in its place, and they do not mention any remorse.",
+     "es": "En Kalinga, ese texto falta. En su lugar hay otras palabras, y no hablan de ningún remordimiento."
+    }
+   ],
+   "image": "dhauli",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.35,
+    0.5,
+    1
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Perhaps it was not safe to say it there. Perhaps the whole confession was meant for people who had seen nothing.",
+     "es": "Quizá allí no era seguro decirlo. Quizá toda la confesión era para gente que no había visto nada."
+    }
+   ],
+   "image": "reinas",
+   "from": [
+    0.53,
+    0.3,
+    0.55
+   ],
+   "to": [
+    0.53,
+    0.25,
+    0.4
+   ],
+   "music": "10_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "He said sorry to half of Asia.",
+     "es": "Le pidió perdón a media Asia."
+    },
+    {
+     "en": "But not to the people that he had hurt.",
+     "es": "Pero no a la gente a la que había hecho daño."
+    }
+   ],
+   "image": "kalsi",
+   "from": [
+    0.5,
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}

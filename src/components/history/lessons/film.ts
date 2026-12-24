@@ -35,7 +35,7 @@ export interface FilmShot {
     from: MapFrame;
     to: MapFrame;
     route?: LngLat[];
-    marks?: { at: LngLat; label: Text }[];
+    marks?: { at: LngLat; label?: Text }[];
     date?: Text;
   };
   title?: Text;
