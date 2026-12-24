@@ -1,0 +1,1210 @@
+{
+ "id": "r13-egipto-moderno-nasser",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Arab Republic of Egypt": "#15803d",
+  "United Arab Republic": "#15803d",
+  "Republic of Syria": "#15803d",
+  "Syrian Arab Republic": "#15803d"
+ },
+ "images": {
+  "cheer": {
+   "file": "Nasser cheered by supporters in 1956.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nasser in Cairo, August 1956",
+    "es": "Nasser en El Cairo, agosto de 1956"
+   }
+  },
+  "nas62": {
+   "file": "Stevan Kragujevic, Gamal Abdel Naser u Beogradu, 1962 (cropped).jpg",
+   "author": "Stevan Kragujević",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Gamal Abdel Nasser, 1962",
+    "es": "Gamal Abdel Nasser, 1962"
+   }
+  },
+  "open": {
+   "file": "Открытие Суэцкого канала, 1869.jpg",
+   "author": "Сканирование: Владимир Васильев",
+   "license": "Public domain",
+   "caption": {
+    "en": "The opening of the canal, 1869",
+    "es": "La inauguración del canal, 1869"
+   }
+  },
+  "kant": {
+   "file": "SuezCanalKantara.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "One of the first ships in the canal",
+    "es": "Uno de los primeros barcos del canal"
+   }
+  },
+  "farouk": {
+   "file": "ModernEgypt, Farouk I in Parliament, DHP13655-13-11 01.jpg",
+   "author": "Riad Shehata",
+   "license": "Public domain",
+   "caption": {
+    "en": "King Farouk in parliament",
+    "es": "El rey Faruk en el parlamento"
+   }
+  },
+  "falu": {
+   "file": "Nasser at Faluja Palestine.png",
+   "author": "Dar al Hilal, photographer not provided.",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nasser (left) with his unit, 1948",
+    "es": "Nasser (izquierda) con su unidad, 1948"
+   }
+  },
+  "fo53": {
+   "file": "Free Officers, 1953.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Free Officers, 1953",
+    "es": "Los Oficiales Libres, 1953"
+   }
+  },
+  "rev53": {
+   "file": "1953 Egypt revolution celebrations.jpg",
+   "author": "Not credited",
+   "license": "Public domain",
+   "caption": {
+    "en": "Cairo celebrates the revolution, 1953",
+    "es": "El Cairo celebra la revolución, 1953"
+   }
+  },
+  "alex54": {
+   "file": "Nasser and RCC members welcomed by Alexandria, 1954.jpg",
+   "author": "Not credited",
+   "license": "Public domain",
+   "caption": {
+    "en": "Alexandria, the day after the shots, 1954",
+    "es": "Alejandría, el día después de los disparos, 1954"
+   }
+  },
+  "damn": {
+   "file": "Nasser observing Aswan Dam construction.jpg",
+   "author": "Not credited",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nasser watches the dam being built, 1963",
+    "es": "Nasser mira la construcción de la presa, 1963"
+   }
+  },
+  "damw": {
+   "file": "Aswan High Dam-2.jpg",
+   "author": "شرف الدين",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Aswan High Dam",
+    "es": "La gran presa de Asuán"
+   }
+  },
+  "port": {
+   "file": "Port Said from air.jpg",
+   "author": "Fleet Air Arm official photographer",
+   "license": "Public domain",
+   "caption": {
+    "en": "Port Said, 5 November 1956",
+    "es": "Port Said, 5 de noviembre de 1956"
+   }
+  },
+  "tank": {
+   "file": "British tanks in Port Said.jpg",
+   "author": "UK Government",
+   "license": "Public domain",
+   "caption": {
+    "en": "British soldiers in Port Said, November 1956",
+    "es": "Soldados británicos en Port Said, noviembre de 1956"
+   }
+  },
+  "dest": {
+   "file": "Destruction in Port Said.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Port Said after the attack, 1956",
+    "es": "Port Said después del ataque, 1956"
+   }
+  },
+  "dama": {
+   "file": "Nasser addressing Damascus, 1960.jpg",
+   "author": "Not provided",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nasser in Damascus, 1960",
+    "es": "Nasser en Damasco, 1960"
+   }
+  },
+  "mans": {
+   "file": "Nasser in Mansoura, 1960.jpg",
+   "author": "Not credited",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nasser in Mansoura, 1960",
+    "es": "Nasser en Mansura, 1960"
+   }
+  },
+  "abu": {
+   "file": "Abusimbel.jpg",
+   "author": "\"Per-Olow\" - Per-Olow Anderson (1921-1989)",
+   "license": "Public domain",
+   "caption": {
+    "en": "The temple of Abu Simbel is put together again, 1967",
+    "es": "Vuelven a montar el templo de Abu Simbel, 1967"
+   }
+  },
+  "nas69": {
+   "file": "Gamal Abdel Nasser (1969).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nasser at home, 1969",
+    "es": "Nasser en casa, 1969"
+   }
+  },
+  "iss": {
+   "file": "Iss016e019375.jpg",
+   "author": "NASA",
+   "license": "Public domain",
+   "caption": {
+    "en": "The end of the canal, from space",
+    "es": "El final del canal, desde el espacio"
+   }
+  },
+  "fun": {
+   "file": "Nasser's Funeral Procession.png",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The funeral of Nasser, Cairo, 1 October 1970",
+    "es": "El funeral de Nasser, El Cairo, 1 de octubre de 1970"
+   }
+  },
+  "resign": {
+   "file": "خطاب تنحي الرئيس جمال عبد الناصر بعد النكسة.webm",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nasser on television, 9 June 1967",
+    "es": "Nasser en televisión, 9 de junio de 1967"
+   }
+  }
+ },
+ "videos": {
+  "talk": {
+   "file": "1956-07-30 Suez Canal Seized.ogv",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/44/1956-07-30_Suez_Canal_Seized.ogv/1956-07-30_Suez_Canal_Seized.ogv.240p.vp9.webm#t=8",
+   "author": "Universal Studios",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nasser on the night of the speech, July 1956",
+    "es": "Nasser la noche del discurso, julio de 1956"
+   }
+  },
+  "c28": {
+   "file": "Canal de Suez Egypte, 1928.webm",
+   "url": null,
+   "author": "Frédéric Gadmer",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The Suez Canal, filmed in 1928",
+    "es": "El canal de Suez, filmado en 1928"
+   }
+  },
+  "quit": {
+   "file": "خطاب تنحي الرئيس جمال عبد الناصر بعد النكسة.webm",
+   "url": null,
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nasser on television, 9 June 1967",
+    "es": "Nasser en televisión, 9 de junio de 1967"
+   }
+  },
+  "uar": {
+   "file": "1958-02-03 Egypt, Syria Merge In New Arab Republic.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f2/1958-02-03_Egypt%2C_Syria_Merge_In_New_Arab_Republic.webm/1958-02-03_Egypt%2C_Syria_Merge_In_New_Arab_Republic.webm.480p.vp9.webm",
+   "author": "Universal Newsreels",
+   "license": "Public domain",
+   "caption": {
+    "en": "Egypt and Syria join, 1958",
+    "es": "Egipto y Siria se unen, 1958"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Alexandria, the twenty-sixth of July, 1956. The president of Egypt is giving a speech, and it is on the radio.",
+     "es": "Alejandría, 26 de julio de 1956. El presidente de Egipto está dando un discurso, y lo pone la radio."
+    }
+   ],
+   "video": "talk",
+   "start": 8,
+   "image": "cheer",
+   "from": [
+    0.6,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.58,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Next to the Suez Canal, some men are listening very carefully. They are waiting for a name. When he says it, they will move.",
+     "es": "Junto al canal de Suez, unos hombres escuchan con mucha atención. Esperan un nombre. Cuando lo diga, se pondrán en marcha."
+    }
+   ],
+   "video": "c28",
+   "start": 3,
+   "image": "kant",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“De Lesseps.”",
+     "es": "«De Lesseps»."
+    }
+   ],
+   "image": "nas62",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.33,
+    0.5
+   ],
+   "after": 1.2,
+   "quote": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Modern Egypt",
+    "es": "El Egipto moderno"
+   },
+   "subtitle": {
+    "en": "The password",
+    "es": "La contraseña"
+   },
+   "after": 2.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Ferdinand de Lesseps was the Frenchman who built the canal. It opened in 1869, and it made the way from London to the Arabian Sea almost nine thousand kilometres shorter.",
+     "es": "Ferdinand de Lesseps fue el francés que construyó el canal. Se abrió en 1869, y acortó casi nueve mil kilómetros el camino de Londres al mar Arábigo."
+    }
+   ],
+   "map": {
+    "year": 1880,
+    "from": [
+     33,
+     28,
+     3.6
+    ],
+    "to": [
+     32.5,
+     30.5,
+     6.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1869",
+     "es": "1869"
+    },
+    "route": [
+     [
+      32.3,
+      31.26
+     ],
+     [
+      32.3,
+      30.85
+     ],
+     [
+      32.27,
+      30.6
+     ],
+     [
+      32.4,
+      30.3
+     ],
+     [
+      32.55,
+      29.97
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       32.3,
+       31.26
+      ],
+      "label": {
+       "en": "Port Said",
+       "es": "Port Said"
+      }
+     },
+     {
+      "at": [
+       32.55,
+       29.97
+      ],
+      "label": {
+       "en": "Suez",
+       "es": "Suez"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The canal",
+    "es": "El canal"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Egyptians dug it, and many thousands of them died. But the company that ran it belonged to Europeans, most of them French and British. So did the money.",
+     "es": "Lo cavaron egipcios, y murieron muchos miles. Pero la compañía que lo manejaba era de europeos, sobre todo franceses y británicos. El dinero también."
+    }
+   ],
+   "image": "open",
+   "from": [
+    0.25,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Egypt has a king, and British soldiers next to the canal. In 1948 he sends his army to war against Israel. It isn't ready.",
+     "es": "Egipto tiene un rey, y soldados británicos junto al canal. En 1948 manda a su ejército a la guerra contra Israel. No está preparado."
+    }
+   ],
+   "image": "farouk",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The officer",
+    "es": "El oficial"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "This man, on the left, is a postman's son. His brigade is surrounded for months, and nobody comes to help. He doesn't surrender. His name is Gamal Abdel Nasser.",
+     "es": "Este hombre, el de la izquierda, es hijo de un empleado de correos. Su brigada pasa meses rodeada, y nadie viene a ayudar. No se rinde. Se llama Gamal Abdel Nasser."
+    }
+   ],
+   "image": "falu",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.36,
+    0.42,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He goes home and finds friends who are as angry as he is. In July 1952 they take power in one night. The king has to go.",
+     "es": "Vuelve a casa y encuentra amigos tan enfadados como él. En julio de 1952 toman el poder en una noche. El rey tiene que irse."
+    }
+   ],
+   "image": "fo53",
+   "from": [
+    0.4,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Two years later, Alexandria. The British have agreed to leave, and Nasser is telling the crowd. A man in the audience takes out a gun. He is less than eight metres away. He fires eight times.",
+     "es": "Dos años después, Alejandría. Los británicos han aceptado irse, y Nasser se lo cuenta a la gente. Un hombre del público saca una pistola. Está a menos de ocho metros. Dispara ocho veces."
+    }
+   ],
+   "image": "rev53",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.45,
+    0.85
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Eight shots",
+    "es": "Ocho disparos"
+   },
+   "music": "05_intenso",
+   "ask": {
+    "q": {
+     "en": "He misses. The radio is still on. What do you do?",
+     "es": "Falla. La radio sigue en directo. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Get off the stage",
+       "es": "Me voy del escenario"
+      },
+      "echo": {
+       "en": "Anyone would. He stayed at the microphone.",
+       "es": "Cualquiera lo haría. Él se quedó en el micrófono."
+      }
+     },
+     {
+      "text": {
+       "en": "Keep talking",
+       "es": "Sigo hablando"
+      },
+      "echo": {
+       "en": "So did he. Louder.",
+       "es": "Él también. Más alto."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "“If Gamal Abdel Nasser should die, each of you shall be Gamal Abdel Nasser.”",
+     "es": "«Si Gamal Abdel Nasser muere, cada uno de vosotros será Gamal Abdel Nasser»."
+    }
+   ],
+   "image": "alex54",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.38,
+    0.55
+   ],
+   "after": 1.1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Remember that sentence. The whole Arab world heard it. And then he arrested thousands of people, and nobody was left to argue with him.",
+     "es": "Recuerda esa frase. La oyó todo el mundo árabe. Y después detuvo a miles de personas, y no quedó nadie que le llevara la contraria."
+    }
+   ],
+   "image": "nas62",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.33,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Now he wants to stop the Nile. A dam at Aswan, one of the biggest in the world. No more floods, and electricity for the villages. The Americans and the British will pay for it.",
+     "es": "Ahora quiere parar el Nilo. Una presa en Asuán, una de las más grandes del mundo. Sin inundaciones, y con electricidad para los pueblos. La pagarán los estadounidenses y los británicos."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     32,
+     27,
+     4
+    ],
+    "to": [
+     32.6,
+     24.8,
+     5.6
+    ],
+    "clear": 1,
+    "marks": [
+     {
+      "at": [
+       32.88,
+       23.97
+      ],
+      "label": {
+       "en": "Aswan",
+       "es": "Asuán"
+      }
+     },
+     {
+      "at": [
+       31.24,
+       30.04
+      ],
+      "label": {
+       "en": "Cairo",
+       "es": "El Cairo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The dam",
+    "es": "La presa"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the nineteenth of July, 1956, they change their minds. He finds out on a plane.",
+     "es": "El 19 de julio de 1956 cambian de idea. Él se entera en un avión."
+    }
+   ],
+   "image": "damn",
+   "from": [
+    0.2,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.15,
+    0.3,
+    0.55
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "The money is gone. Where do you find it?",
+     "es": "Ya no hay dinero. ¿De dónde lo sacas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Ask someone else",
+       "es": "Pedírselo a otro"
+      },
+      "echo": {
+       "en": "He did that too, later. But first he looked at the canal.",
+       "es": "También lo hizo, después. Pero primero miró el canal."
+      }
+     },
+     {
+      "text": {
+       "en": "Take the canal",
+       "es": "Quedarme el canal"
+      },
+      "echo": {
+       "en": "One week later, he is in front of the microphone.",
+       "es": "Una semana después, está delante del micrófono."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "So, Alexandria again. An engineer called Mahmoud Younis is waiting with his men. Nasser says the name thirteen times. The first one is enough.",
+     "es": "Así que otra vez Alejandría. Un ingeniero llamado Mahmud Yunis espera con sus hombres. Nasser dice el nombre trece veces. Con la primera basta."
+    }
+   ],
+   "video": "talk",
+   "start": 14,
+   "image": "cheer",
+   "from": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.58,
+    0.33,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The password",
+    "es": "La contraseña"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Cairo. Ismailia. Port Said. Suez. They walk into the company's offices, and the canal is Egyptian.",
+     "es": "El Cairo. Ismailía. Port Said. Suez. Entran en las oficinas de la compañía, y el canal es egipcio."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     31.6,
+     30.6,
+     6.4
+    ],
+    "to": [
+     31.9,
+     30.6,
+     6.7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "26 July 1956",
+     "es": "26 de julio de 1956"
+    },
+    "route": [
+     [
+      32.3,
+      31.26
+     ],
+     [
+      32.3,
+      30.85
+     ],
+     [
+      32.27,
+      30.6
+     ],
+     [
+      32.4,
+      30.3
+     ],
+     [
+      32.55,
+      29.97
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       31.24,
+       30.04
+      ],
+      "label": {
+       "en": "Cairo",
+       "es": "El Cairo"
+      }
+     },
+     {
+      "at": [
+       32.27,
+       30.6
+      ],
+      "label": {
+       "en": "Ismailia",
+       "es": "Ismailía"
+      }
+     },
+     {
+      "at": [
+       32.3,
+       31.26
+      ],
+      "label": {
+       "en": "Port Said",
+       "es": "Port Said"
+      }
+     },
+     {
+      "at": [
+       32.55,
+       29.97
+      ],
+      "label": {
+       "en": "Suez",
+       "es": "Suez"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Even his enemies cheer. The owners will be paid, he says. London and Paris don't want money. They want him gone.",
+     "es": "Hasta sus enemigos lo celebran. A los dueños se les pagará, dice. Londres y París no quieren dinero. Quieren que desaparezca él."
+    }
+   ],
+   "image": "cheer",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.38,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "At the end of October, Israel attacks. Two days later, British and French planes. This is Port Said, burning.",
+     "es": "A finales de octubre ataca Israel. Dos días después, aviones británicos y franceses. Esto es Port Said, ardiendo."
+    }
+   ],
+   "image": "port",
+   "from": [
+    0.7,
+    0.45,
+    1
+   ],
+   "to": [
+    0.35,
+    0.6,
+    0.7
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "chapter": {
+    "en": "Three armies",
+    "es": "Tres ejércitos"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "His army is losing. So he blocks the canal himself, with forty-nine ships. Now nobody can use it.",
+     "es": "Su ejército va perdiendo. Así que él mismo bloquea el canal, con cuarenta y nueve barcos. Ahora no puede usarlo nadie."
+    }
+   ],
+   "image": "tank",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And then the Americans say stop. Not to him. To their own friends. By the end of the year, the British and the French are gone.",
+     "es": "Y entonces los estadounidenses dicen basta. No a él. A sus propios amigos. Al acabar el año, británicos y franceses se han ido."
+    }
+   ],
+   "image": "dest",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He had lost the battles, and he had won. All over the Arab world, people know his name.",
+     "es": "Había perdido las batallas, y había ganado. En todo el mundo árabe, la gente conoce su nombre."
+    }
+   ],
+   "image": "mans",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.85,
+    0.45,
+    0.85
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "In 1958, Syria asks to join Egypt. One country, one president. It lasts three years.",
+     "es": "En 1958, Siria pide unirse a Egipto. Un solo país, un solo presidente. Dura tres años."
+    }
+   ],
+   "video": "uar",
+   "start": 8,
+   "map": {
+    "year": 1960,
+    "from": [
+     34,
+     29.5,
+     3.6
+    ],
+    "to": [
+     34.2,
+     31,
+     4.3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1958",
+     "es": "1958"
+    },
+    "marks": [
+     {
+      "at": [
+       31.24,
+       30.04
+      ],
+      "label": {
+       "en": "Cairo",
+       "es": "El Cairo"
+      }
+     },
+     {
+      "at": [
+       36.3,
+       33.51
+      ],
+      "label": {
+       "en": "Damascus",
+       "es": "Damasco"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The voice",
+    "es": "La voz"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The Soviets help him to build the dam. Villages turn on a light for the first time.",
+     "es": "Los soviéticos lo ayudan a construir la presa. Hay pueblos que encienden una luz por primera vez."
+    }
+   ],
+   "image": "damw",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But behind it, the water rises over the homes of a hundred thousand people. Even the pharaohs have to move. This temple is cut into blocks, and built again, higher up.",
+     "es": "Pero detrás, el agua sube sobre las casas de cien mil personas. Hasta los faraones tienen que mudarse. Este templo se corta en bloques y se vuelve a montar, más arriba."
+    }
+   ],
+   "image": "abu",
+   "from": [
+    0.45,
+    0.55,
+    1
+   ],
+   "to": [
+    0.4,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And there is something else you don't hear on the radio. Letters are opened. Phones are tapped. In every election there is one candidate.",
+     "es": "Y hay otra cosa que no se oye en la radio. Se abren las cartas. Se pinchan los teléfonos. En cada elección hay un solo candidato."
+    }
+   ],
+   "image": "dama",
+   "from": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.45,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "June 1967. War with Israel again. For four days, the radio says that the Arabs are winning.",
+     "es": "Junio de 1967. Otra vez guerra con Israel. Durante cuatro días, la radio dice que los árabes van ganando."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     33.5,
+     29.5,
+     4.6
+    ],
+    "to": [
+     33.9,
+     30.2,
+     5.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "June 1967",
+     "es": "Junio de 1967"
+    },
+    "marks": [
+     {
+      "at": [
+       31.24,
+       30.04
+      ],
+      "label": {
+       "en": "Cairo",
+       "es": "El Cairo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The setback",
+    "es": "El revés"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the fifth, he has to tell them the truth.",
+     "es": "Al quinto, les tiene que decir la verdad."
+    }
+   ],
+   "video": "quit",
+   "start": 6,
+   "image": "resign",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.85
+   ],
+   "after": 0.9,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "“We cannot hide from ourselves the fact that we have met with a grave setback.”",
+     "es": "«No podemos ocultarnos que hemos sufrido un grave revés»."
+    }
+   ],
+   "video": "quit",
+   "start": 20,
+   "image": "resign",
+   "from": [
+    0.55,
+    0.45,
+    0.85
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.65
+   ],
+   "after": 0.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He resigns, on television. And hundreds of thousands of people go out into the street to say no. The next day, he stays.",
+     "es": "Dimite, en televisión. Y cientos de miles de personas salen a la calle a decir que no. Al día siguiente, se queda."
+    }
+   ],
+   "image": "alex54",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He has three years left. In September 1970 his heart stops. He is fifty-two.",
+     "es": "Le quedan tres años. En septiembre de 1970 se le para el corazón. Tiene cincuenta y dos años."
+    }
+   ],
+   "image": "nas69",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.3,
+    0.6
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "Five million people walk behind his coffin. Sixteen years after those eight shots, they answer him.",
+     "es": "Cinco millones de personas acompañan su ataúd. Dieciséis años después de aquellos ocho disparos, le contestan."
+    }
+   ],
+   "image": "fun",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "“Each of us is Nasser.”",
+     "es": "«Cada uno de nosotros es Nasser»."
+    }
+   ],
+   "image": "mans",
+   "from": [
+    0.35,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The canal is still Egyptian. More than fifty ships go through it every day. It took one word to get it back. The password was a Frenchman's name. The one they remember is his.",
+     "es": "El canal sigue siendo egipcio. Más de cincuenta barcos pasan por él cada día. Bastó una palabra para recuperarlo. La contraseña era el nombre de un francés. El que se recuerda es el suyo."
+    }
+   ],
+   "image": "iss",
+   "from": [
+    0.4,
+    0.2,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.6
+  }
+ ]
+}

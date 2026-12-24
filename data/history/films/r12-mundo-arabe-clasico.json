@@ -1,0 +1,1340 @@
+{
+ "id": "r12-mundo-arabe-clasico",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Umayyad Caliphate": "#b45309",
+  "Fatimid Caliphate": "#15803d",
+  "Emirate of Córdoba": "#b45309",
+  "Timurid Empire": "#b91c1c",
+  "Mamluk Sultanate": "#a16207"
+ },
+ "images": {
+  "dam": {
+   "file": "Eduard Hildebrandt - Ansicht von Damaskus (1852).jpg",
+   "author": "Eduard Hildebrandt",
+   "license": "Public domain",
+   "caption": {
+    "en": "Damascus, by Eduard Hildebrandt, 1852",
+    "es": "Damasco, por Eduard Hildebrandt, 1852"
+   }
+  },
+  "wall": {
+   "file": "Damascus-Bab Kisan.jpg",
+   "author": "Heretiq",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A gate in the old wall of Damascus",
+    "es": "Una puerta de la vieja muralla de Damasco"
+   }
+  },
+  "umay": {
+   "file": "Damascus, Syria, The Umayyad Mosque, The Great Mosque of Damascus 2.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The Umayyad mosque, Damascus",
+    "es": "La mezquita omeya de Damasco"
+   }
+  },
+  "umayb": {
+   "file": "Umayyad Mosque, Damascus.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Damascus and its great mosque",
+    "es": "Damasco y su gran mezquita"
+   }
+  },
+  "street": {
+   "file": "Gustav Bauernfeind - A Street Scene, Damascus (Sotheby's, ShafikGabrCollection) 001l2010.jpg",
+   "author": "Gustav Bauernfeind",
+   "license": "Public domain",
+   "caption": {
+    "en": "A street in Damascus, by Gustav Bauernfeind",
+    "es": "Una calle de Damasco, por Gustav Bauernfeind"
+   }
+  },
+  "bust": {
+   "file": "Bust of Ibn Khaldun (Casbah of Bejaia, Algeria).jpg",
+   "author": "Reda Kerbush",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Ibn Khaldun, in Béjaïa, Algeria",
+    "es": "Ibn Jaldún, en Bugía, Argelia"
+   }
+  },
+  "hand": {
+   "file": "Handwriting of Ibn Khaldūn, al-Muqaddima, MS Atıf Efendi 1936, f. 7a.png",
+   "author": "Ibn Khaldūn",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ibn Khaldun's own handwriting",
+    "es": "La letra del propio Ibn Jaldún"
+   }
+  },
+  "timb": {
+   "file": "Timur at the Siege of Baghdad (July 1401), in the Zafarnama of 1436.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tamerlane in 1401, painted in 1436",
+    "es": "Tamerlán en 1401, pintado en 1436"
+   }
+  },
+  "timp": {
+   "file": "Timur seated (earliest known portrait), Timurid genealogy, 1405-1409, Samarkand (TSMK, H2152).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The oldest portrait of Tamerlane, 1405–1409",
+    "es": "El retrato más antiguo de Tamerlán, 1405-1409"
+   }
+  },
+  "timc": {
+   "file": "Timur Celebrates his Conquest of Delhi in 21-25 December 1398. 1436 Zafernama, folio 293v.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tamerlane receives his guests, painted in 1436",
+    "es": "Tamerlán recibe a sus invitados, pintado en 1436"
+   }
+  },
+  "nile": {
+   "file": "Bilma-Salzkarawane1.jpg",
+   "author": "Holger Reineccius",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A caravan in the Sahara",
+    "es": "Una caravana en el Sáhara"
+   }
+  },
+  "wasiti": {
+   "file": "Yahyâ ibn Mahmûd al-Wâsitî 005.jpg",
+   "author": "Yahya ibn Mahmud al-Wasiti",
+   "license": "Public domain",
+   "caption": {
+    "en": "Riders with flags and drums, Baghdad, 1237",
+    "es": "Jinetes con banderas y tambores, Bagdad, 1237"
+   }
+  },
+  "dinar": {
+   "file": "First Umayyad gold dinar, Caliph Abd al-Malik, 695 CE.jpg",
+   "author": "PHGCOM",
+   "license": "Public domain",
+   "caption": {
+    "en": "The caliph with his sword, on a gold coin of 695",
+    "es": "El califa con su espada, en una moneda de oro de 695"
+   }
+  },
+  "saff": {
+   "file": "Balami - Tarikhnama - Abu'l-'Abbas al-Saffah is proclaimed the first 'Abbasid Caliph (cropped).jpg",
+   "author": "Abu Ali Bal'ami",
+   "license": "Public domain",
+   "caption": {
+    "en": "The first Abbasid caliph",
+    "es": "El primer califa abasí"
+   }
+  },
+  "mezb": {
+   "file": "Capilla de Villaviciosa, Mosque of Cordoba, Spain - DSC07112.JPG",
+   "author": "Daderot",
+   "license": "CC0",
+   "caption": {
+    "en": "The great mosque of Córdoba",
+    "es": "La gran mezquita de Córdoba"
+   }
+  },
+  "mez": {
+   "file": "2002-10-26 11-15 Andalusien, Lissabon 157 Córdoba, Mezquita.jpg",
+   "author": "Allie_Caulfield",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A door of the great mosque of Córdoba",
+    "es": "Una puerta de la gran mezquita de Córdoba"
+   }
+  },
+  "ewer": {
+   "file": "Rock Crystal Ewer.jpg",
+   "author": "Jean-Valentin Morel",
+   "license": "CC0",
+   "caption": {
+    "en": "A Fatimid jug, cut from rock crystal",
+    "es": "Una jarra fatimí, tallada en cristal de roca"
+   }
+  },
+  "azhar": {
+   "file": "Courtyard of Al-Azhar Mosque Cairo Egypt 2019 (6).jpg",
+   "author": "Radosław Botev",
+   "license": "CC BY 3.0 pl",
+   "caption": {
+    "en": "Al-Azhar, Cairo",
+    "es": "Al-Azhar, El Cairo"
+   }
+  },
+  "cairo": {
+   "file": "Georg Macco Kairo.jpg",
+   "author": "Georg Macco",
+   "license": "Public domain",
+   "caption": {
+    "en": "Cairo, by Georg Macco",
+    "es": "El Cairo, por Georg Macco"
+   }
+  },
+  "barq": {
+   "file": "Complex of Al Sultan Al Zahir Barquq 009.jpg",
+   "author": "Heba otefy",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The mosque of sultan Barquq, Cairo",
+    "es": "La mezquita del sultán Barquq, El Cairo"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Damascus, January 1401. The gates are locked. An old man of almost seventy is let down from the city wall, on ropes.",
+     "es": "Damasco, enero de 1401. Las puertas están cerradas. A un anciano de casi setenta años lo bajan por la muralla de la ciudad, con cuerdas."
+    }
+   ],
+   "image": "wall",
+   "from": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.55,
+    1
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Outside, the most feared man in the world is waiting for him. Tamerlane.",
+     "es": "Fuera lo espera el hombre más temido del mundo. Tamerlán."
+    }
+   ],
+   "image": "timb",
+   "from": [
+    0.45,
+    0.45,
+    1
+   ],
+   "to": [
+    0.42,
+    0.4,
+    0.5
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "The old man has no army and no gold. He is a historian. And he thinks he knows how all of this works.",
+     "es": "El anciano no tiene ejército ni oro. Es historiador. Y cree que sabe cómo funciona todo esto."
+    }
+   ],
+   "image": "bust",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.5
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The classical Arab world",
+    "es": "El mundo árabe clásico"
+   },
+   "subtitle": {
+    "en": "The man on the ropes",
+    "es": "El hombre de las cuerdas"
+   },
+   "after": 2.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "His name is Ibn Khaldun, and he was born in Tunis. When he was a teenager, the Black Death came to the city. It took his mother, his father, and many of his teachers.",
+     "es": "Se llama Ibn Jaldún y nació en Túnez. Cuando era adolescente, la peste negra llegó a la ciudad. Se llevó a su madre, a su padre y a muchos de sus maestros."
+    }
+   ],
+   "map": {
+    "year": 1300,
+    "from": [
+     14,
+     36,
+     3.4
+    ],
+    "to": [
+     10.6,
+     36.4,
+     5.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1348",
+     "es": "1348"
+    },
+    "marks": [
+     {
+      "at": [
+       10.18,
+       36.8
+      ],
+      "label": {
+       "en": "Tunis",
+       "es": "Túnez"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The question",
+    "es": "La pregunta"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "“Civilization both in the East and the West was visited by a destructive plague.”",
+     "es": "«Una peste destructora visitó la civilización, en Oriente y en Occidente»."
+    }
+   ],
+   "image": "hand",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.75
+   ],
+   "after": 0.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He grew up and worked for sultans. He changed sides more than once. In Fez they put him in prison for twenty-two months.",
+     "es": "Creció y trabajó para sultanes. Cambió de bando más de una vez. En Fez lo metieron veintidós meses en la cárcel."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     3,
+     35.5,
+     4
+    ],
+    "to": [
+     -2,
+     34.8,
+     4.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1357",
+     "es": "1357"
+    },
+    "route": [
+     [
+      10.18,
+      36.8
+     ],
+     [
+      5,
+      36
+     ],
+     [
+      0,
+      34.8
+     ],
+     [
+      -5.0,
+      34.06
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       10.18,
+       36.8
+      ],
+      "label": {
+       "en": "Tunis",
+       "es": "Túnez"
+      }
+     },
+     {
+      "at": [
+       -5.0,
+       34.06
+      ],
+      "label": {
+       "en": "Fez",
+       "es": "Fez"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And everywhere he went, he saw the same thing. Kings who had everything, and lost it.",
+     "es": "Y allá donde iba veía lo mismo. Reyes que lo tenían todo, y lo perdían."
+    }
+   ],
+   "image": "mez",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So he left. He hid for more than three years in a castle in the hills, with a Berber tribe, and he asked a question. Not who won each battle. Why do kingdoms die?",
+     "es": "Así que se fue. Se escondió más de tres años en un castillo entre colinas, con una tribu bereber, y se hizo una pregunta. No quién ganó cada batalla. ¿Por qué mueren los reinos?"
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     2,
+     35.6,
+     4.6
+    ],
+    "to": [
+     1.6,
+     35.3,
+     5.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1375",
+     "es": "1375"
+    },
+    "marks": [
+     {
+      "at": [
+       1.2,
+       35.2
+      ],
+      "label": {
+       "en": "Qalat Ibn Salama",
+       "es": "Qalat Ibn Salama"
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "He had an answer. What would yours be?",
+     "es": "Él tenía una respuesta. ¿Cuál sería la tuya?"
+    }
+   ],
+   "image": "bust",
+   "from": [
+    0.5,
+    0.28,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.36
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Why does a strong kingdom fall?",
+     "es": "¿Por qué cae un reino fuerte?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "A stronger enemy comes",
+       "es": "Llega un enemigo más fuerte"
+      },
+      "echo": {
+       "en": "That is how it ends. But he said the kingdom was already dying, inside.",
+       "es": "Así es como acaba. Pero él decía que el reino ya se estaba muriendo, por dentro."
+      }
+     },
+     {
+      "text": {
+       "en": "It gets too comfortable",
+       "es": "Se acomoda demasiado"
+      },
+      "echo": {
+       "en": "Yes. That is where his answer starts.",
+       "es": "Sí. Por ahí empieza su respuesta."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Look at the people of the desert, he says. Nobody survives there alone. They need each other. In Arabic he calls that feeling asabiyya.",
+     "es": "Mira a la gente del desierto, dice. Allí nadie sobrevive solo. Se necesitan unos a otros. A ese sentimiento lo llama, en árabe, asabiyya."
+    }
+   ],
+   "image": "nile",
+   "from": [
+    0.35,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Three generations",
+    "es": "Tres generaciones"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "One day, people like that take a rich city. The first generation remembers the desert. The second has only heard about it.",
+     "es": "Un día, gente así toma una ciudad rica. La primera generación recuerda el desierto. La segunda solo ha oído hablar de él."
+    }
+   ],
+   "image": "wasiti",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The third has silk, cooks and guards, and has forgotten. Then somebody else comes out of the desert.",
+     "es": "La tercera tiene seda, cocineros y guardias, y se ha olvidado. Entonces otros salen del desierto."
+    }
+   ],
+   "image": "street",
+   "from": [
+    0.6,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.25,
+    0.6,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Three generations. About a hundred and twenty years. He says that is how long a dynasty lives. Let's test him, with three cities.",
+     "es": "Tres generaciones. Unos ciento veinte años. Eso dice que vive una dinastía. Vamos a ponerlo a prueba, con tres ciudades."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     14,
+     34,
+     2.2
+    ],
+    "to": [
+     16,
+     34,
+     2.7
+    ],
+    "clear": 1,
+    "marks": [
+     {
+      "at": [
+       36.3,
+       33.51
+      ],
+      "label": {
+       "en": "Damascus",
+       "es": "Damasco"
+      }
+     },
+     {
+      "at": [
+       -4.78,
+       37.88
+      ],
+      "label": {
+       "en": "Córdoba",
+       "es": "Córdoba"
+      }
+     },
+     {
+      "at": [
+       31.25,
+       30.05
+      ],
+      "label": {
+       "en": "Cairo",
+       "es": "El Cairo"
+      }
+     }
+    ]
+   },
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Damascus. In 661 a family from Arabia, the Umayyads, makes it the capital of the Muslim world. In a few decades it goes from Spain to the Indus.",
+     "es": "Damasco. En 661 una familia de Arabia, los omeyas, la convierte en capital del mundo musulmán. En unas décadas va de España al Indo."
+    }
+   ],
+   "map": {
+    "year": 700,
+    "from": [
+     36,
+     32,
+     3.2
+    ],
+    "to": [
+     34,
+     32,
+     1.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "661–750",
+     "es": "661-750"
+    },
+    "marks": [
+     {
+      "at": [
+       36.3,
+       33.51
+      ],
+      "label": {
+       "en": "Damascus",
+       "es": "Damasco"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Damascus",
+    "es": "Damasco"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "This is one of their caliphs, on a gold coin. Look: he is still holding a sword.",
+     "es": "Este es uno de sus califas, en una moneda de oro. Fíjate: todavía lleva la espada en la mano."
+    }
+   ],
+   "image": "dinar",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They build one of the most beautiful mosques in the world. And in 750 an army comes from the east, with another family in front.",
+     "es": "Construyen una de las mezquitas más bonitas del mundo. Y en 750 llega un ejército del este, con otra familia al frente."
+    }
+   ],
+   "image": "umay",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The new caliphs offer a pardon to the old family. Eighty of them come to receive it. All eighty are killed.",
+     "es": "Los nuevos califas ofrecen el perdón a la vieja familia. Ochenta acuden a recibirlo. A los ochenta los matan."
+    }
+   ],
+   "image": "saff",
+   "from": [
+    0.3,
+    0.45,
+    1
+   ],
+   "to": [
+    0.4,
+    0.4,
+    0.7
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "The Umayyads of Damascus: eighty-nine years.",
+     "es": "Los omeyas de Damasco: ochenta y nueve años."
+    }
+   ],
+   "image": "umayb",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.48,
+    0.5
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "But one of them gets away. He swims across the Euphrates with his brother. The brother turns back, and is killed. He keeps running, for five years, to the other end of the world.",
+     "es": "Pero uno se escapa. Cruza el Éufrates a nado con su hermano. El hermano se vuelve, y lo matan. Él sigue huyendo, cinco años, hasta la otra punta del mundo."
+    }
+   ],
+   "map": {
+    "year": 800,
+    "from": [
+     34,
+     34,
+     3.4
+    ],
+    "to": [
+     8,
+     35.5,
+     2.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "750–755",
+     "es": "750-755"
+    },
+    "route": [
+     [
+      38.5,
+      35.8
+     ],
+     [
+      36.3,
+      33.51
+     ],
+     [
+      34.5,
+      31.4
+     ],
+     [
+      31.25,
+      30.05
+     ],
+     [
+      20,
+      31.5
+     ],
+     [
+      10.18,
+      36.8
+     ],
+     [
+      -5.0,
+      34.06
+     ],
+     [
+      -4.78,
+      37.88
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       38.5,
+       35.8
+      ],
+      "label": {
+       "en": "Euphrates",
+       "es": "Éufrates"
+      }
+     },
+     {
+      "at": [
+       -4.78,
+       37.88
+      ],
+      "label": {
+       "en": "Córdoba",
+       "es": "Córdoba"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Córdoba",
+    "es": "Córdoba"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "His name is Abd al-Rahman. In Córdoba he starts again, and in 785 he starts this.",
+     "es": "Se llama Abderramán. En Córdoba empieza de nuevo, y en 785 empieza esto."
+    }
+   ],
+   "image": "mezb",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "His family rules there for two hundred and seventy-five years. So the theory fails here. But when the end comes, in 1031, it is not a foreign army. It breaks from inside.",
+     "es": "Su familia gobierna allí doscientos setenta y cinco años. Así que aquí la teoría falla. Pero cuando llega el final, en 1031, no es un ejército extranjero. Se rompe por dentro."
+    }
+   ],
+   "image": "mezb",
+   "from": [
+    0.25,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.7,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And Cairo. The Fatimids come out of the mountains of Algeria, with a Berber tribe behind them. In 969 they take Egypt, and build a new city.",
+     "es": "Y El Cairo. Los fatimíes salen de las montañas de Argelia, con una tribu bereber detrás. En 969 toman Egipto y construyen una ciudad nueva."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     10,
+     34,
+     3
+    ],
+    "to": [
+     24,
+     31.5,
+     3.3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "969",
+     "es": "969"
+    },
+    "route": [
+     [
+      5.8,
+      36.5
+     ],
+     [
+      10.18,
+      36.8
+     ],
+     [
+      14,
+      32.6
+     ],
+     [
+      20,
+      31.8
+     ],
+     [
+      26,
+      31.2
+     ],
+     [
+      31.25,
+      30.05
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       5.8,
+       36.5
+      ],
+      "label": {
+       "en": "The Kutama",
+       "es": "Los kutama"
+      }
+     },
+     {
+      "at": [
+       31.25,
+       30.05
+      ],
+      "label": {
+       "en": "Cairo",
+       "es": "El Cairo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Cairo",
+    "es": "El Cairo"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They open Al-Azhar, where people still study today. And their craftsmen cut a jug out of a single piece of crystal.",
+     "es": "Abren Al-Azhar, donde todavía hoy se estudia. Y sus artesanos tallan una jarra en un solo trozo de cristal."
+    }
+   ],
+   "image": "ewer",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.6,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They came down from the mountains. Now they drink from crystal. In Egypt they last two hundred and two years.",
+     "es": "Bajaron de las montañas. Ahora beben en cristal. En Egipto duran doscientos dos años."
+    }
+   ],
+   "image": "azhar",
+   "from": [
+    0.25,
+    0.35,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the 1380s he comes to Cairo himself, to teach at Al-Azhar.",
+     "es": "En la década de 1380 llega él mismo a El Cairo, a enseñar en Al-Azhar."
+    }
+   ],
+   "image": "cairo",
+   "from": [
+    0.3,
+    0.55,
+    1
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.8
+   ],
+   "after": 0.4,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "“He who has not seen it does not know the power of Islam.”",
+     "es": "«Quien no la ha visto no conoce el poder del islam»."
+    }
+   ],
+   "image": "cairo",
+   "from": [
+    0.62,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He sends for his wife and his children. Their ship goes down near Alexandria.",
+     "es": "Manda llamar a su mujer y a sus hijos. Su barco se hunde cerca de Alejandría."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     20,
+     34.5,
+     3.6
+    ],
+    "to": [
+     29.5,
+     32,
+     5.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1384",
+     "es": "1384"
+    },
+    "route": [
+     [
+      10.18,
+      36.8
+     ],
+     [
+      12,
+      36.2
+     ],
+     [
+      18,
+      34.4
+     ],
+     [
+      25,
+      32.8
+     ],
+     [
+      29.7,
+      31.6
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       29.92,
+       31.2
+      ],
+      "label": {
+       "en": "Alexandria",
+       "es": "Alejandría"
+      }
+     }
+    ]
+   },
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "He is alone now. And that is the man on the ropes.",
+     "es": "Ahora está solo. Y ese es el hombre de las cuerdas."
+    }
+   ],
+   "image": "barq",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Tamerlane is lying on one elbow when he comes in. An interpreter sits between them. They bring soup, and the historian finishes his plate.",
+     "es": "Tamerlán está recostado sobre un codo cuando entra. Entre los dos se sienta un intérprete. Traen sopa, y el historiador se termina el plato."
+    }
+   ],
+   "image": "timc",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Tamerlane",
+    "es": "Tamerlán"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "For twenty-five years he has written about men like this. Hard men from the open country, who eat the comfortable cities. Now one is looking at him.",
+     "es": "Lleva veinticinco años escribiendo sobre hombres así. Hombres duros de campo abierto, que se comen las ciudades cómodas. Ahora uno lo está mirando."
+    }
+   ],
+   "image": "timp",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.48,
+    0.4,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Tamerlane is interested in him too. He asks him for a book: everything about North Africa. Its mountains, its rivers, its cities.",
+     "es": "A Tamerlán también le interesa él. Le pide un libro: todo sobre el norte de África. Sus montañas, sus ríos, sus ciudades."
+    }
+   ],
+   "image": "timb",
+   "from": [
+    0.42,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.42,
+    0.36,
+    0.42
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "It is your home. He may be planning to invade it. Do you write it?",
+     "es": "Es tu tierra. Quizá planea invadirla. ¿Se lo escribes?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes. I want to live",
+       "es": "Sí. Quiero vivir"
+      },
+      "echo": {
+       "en": "He did too. He wrote it in a few days.",
+       "es": "Él también. Lo escribió en pocos días."
+      }
+     },
+     {
+      "text": {
+       "en": "No",
+       "es": "No"
+      },
+      "echo": {
+       "en": "Brave. He wrote it, in a few days.",
+       "es": "Valiente. Él lo escribió, en pocos días."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He stayed in the camp for thirty-five days. At the end, Tamerlane asked if he could buy his mule. It was a good grey mule.",
+     "es": "Se quedó en el campamento treinta y cinco días. Al final, Tamerlán le preguntó si le vendía su mula. Era una buena mula gris."
+    }
+   ],
+   "image": "timc",
+   "from": [
+    0.5,
+    0.75,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“One like me does not sell to one like you. But I would offer it to you in homage.”",
+     "es": "«Uno como yo no vende a uno como tú. Pero te la ofrecería como homenaje»."
+    }
+   ],
+   "image": "bust",
+   "from": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.26,
+    0.4
+   ],
+   "after": 0.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He went home, without the mule. Damascus wasn't so lucky. Tamerlane took everything it had, and burned it.",
+     "es": "Volvió a casa, sin la mula. Damasco no tuvo tanta suerte. Tamerlán se llevó todo lo que tenía, y la quemó."
+    }
+   ],
+   "image": "dam",
+   "from": [
+    0.3,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.2,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Four years later Tamerlane was dead. His family kept the empire. They built, they painted, they wrote poems.",
+     "es": "Cuatro años después, Tamerlán estaba muerto. Su familia conservó el imperio. Construyeron, pintaron, escribieron poemas."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     50,
+     36,
+     3
+    ],
+    "to": [
+     62,
+     37,
+     3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1405",
+     "es": "1405"
+    },
+    "marks": [
+     {
+      "at": [
+       66.97,
+       39.65
+      ],
+      "label": {
+       "en": "Samarkand",
+       "es": "Samarcanda"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It lasted a hundred and thirty-seven years. The man on the ropes had said a hundred and twenty.",
+     "es": "Duró ciento treinta y siete años. El hombre de las cuerdas había dicho ciento veinte."
+    }
+   ],
+   "image": "hand",
+   "from": [
+    0.4,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.5
+   ],
+   "after": 2.6
+  }
+ ]
+}
