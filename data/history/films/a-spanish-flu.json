@@ -1,0 +1,625 @@
+{
+ "id": "a-spanish-flu",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "talune": {
+   "file": "Talune.jpg",
+   "author": "David De Maus",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Talune, New Zealand, 1890s",
+    "es": "El Talune, Nueva Zelanda, década de 1890"
+   }
+  },
+  "talune2": {
+   "file": "Tahiti._Papeete._S.S._Taluna_at_wharf,_1910,_PH-NEG-2815_001.jpg",
+   "author": "Henry Winkelmann",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Talune in Tahiti, 1910",
+    "es": "El Talune en Tahití, 1910"
+   }
+  },
+  "funston": {
+   "file": "Emergency_hospital_during_Influenza_epidemic,_Camp_Funston,_Kansas_-_NCP_1603.jpg",
+   "author": "Otis Historical Archives",
+   "license": "Public domain",
+   "caption": {
+    "en": "Camp Funston, Kansas, 1918",
+    "es": "Camp Funston, Kansas, 1918"
+   }
+  },
+  "sol": {
+   "file": "El_Sol_28_de_mayo_de_1918.jpg",
+   "author": "El Sol",
+   "license": "Public domain",
+   "caption": {
+    "en": "El Sol, Madrid, 28 May 1918",
+    "es": "El Sol, Madrid, 28 de mayo de 1918"
+   }
+  },
+  "policia": {
+   "file": "Spanish_flu_in_1918,_Police_officers_in_masks,_Seattle_Police_Department_detail,_from-_165-WW-269B-25-police-l_(cropped).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Seattle, December 1918",
+    "es": "Seattle, diciembre de 1918"
+   }
+  },
+  "munch": {
+   "file": "Edvard_Munch_-_Self-Portrait_with_the_Spanish_Flu_-_NG.M.01867_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+   "author": "Edvard Munch",
+   "license": "Public domain",
+   "caption": {
+    "en": "Edvard Munch, with the flu, 1919",
+    "es": "Edvard Munch, con la gripe, 1919"
+   }
+  },
+  "fale": {
+   "file": "Apolima.village,Apolima.Island.circa_1890-1910.jpg",
+   "author": "Thomas Andrew",
+   "license": "Public domain",
+   "caption": {
+    "en": "A village in Samoa, around 1900",
+    "es": "Una aldea de Samoa, hacia 1900"
+   }
+  },
+  "jefe": {
+   "file": "A_Manaia,_son_of_a_Samoan_matai_photo_Andrew.Thomas.jpg",
+   "author": "Thomas Andrew",
+   "license": "Public domain",
+   "caption": {
+    "en": "The son of a Samoan chief, around 1900",
+    "es": "El hijo de un jefe samoano, hacia 1900"
+   }
+  },
+  "pago": {
+   "file": "American_Naval_Base,_Samoan_Islands.png",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Pago Pago",
+    "es": "Pago Pago"
+   }
+  },
+  "mau": {
+   "file": "Mau_leaders_and_Tupua_Tamasese_Lealofi_III_in_front_of_Mau_office_1929.jpg",
+   "author": "Alfred Tattersall",
+   "license": "Public domain",
+   "caption": {
+    "en": "The leaders of the Mau, 1929",
+    "es": "Los líderes del Mau, 1929"
+   }
+  },
+  "mau2": {
+   "file": "Mau_Parade_-_June_1929.jpg",
+   "author": "Vaafusuaga Samalaulu Fonoti",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A Mau parade, 1929",
+    "es": "Un desfile del Mau, 1929"
+   }
+  },
+  "virus": {
+   "file": "Reconstructed_Spanish_Flu_Virus.jpg",
+   "author": "Cynthia Goldsmith, CDC",
+   "license": "Public domain",
+   "caption": {
+    "en": "The 1918 virus, brought back in 2005",
+    "es": "El virus de 1918, recuperado en 2005"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "The seventh of November, 1918. A small ship arrives at an island in the Pacific. A doctor comes on board. Is anybody ill? No, says the captain. Nothing serious.",
+     "es": "Siete de noviembre de 1918. Un barco pequeño llega a una isla del Pacífico. Sube un médico a bordo. ¿Hay alguien enfermo? No, dice el capitán. Nada grave."
+    }
+   ],
+   "image": "talune",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.85
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Two hours later, they let the passengers out. In two months, one person in five on that island is dead.",
+     "es": "Dos horas después dejan salir a los pasajeros. En dos meses, una de cada cinco personas de esa isla ha muerto."
+    }
+   ],
+   "image": "fale",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Spanish Flu",
+    "es": "La gripe española"
+   },
+   "subtitle": {
+    "en": "Two islands",
+    "es": "Dos islas"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "It was not Spanish. The first case that we have on paper was a cook, in an army camp in Kansas, in March. There was a war on, and the soldiers took it to Europe with them.",
+     "es": "No era española. El primer caso que tenemos por escrito fue un cocinero, en un campamento del ejército en Kansas, en marzo. Había una guerra, y los soldados se la llevaron a Europa."
+    }
+   ],
+   "image": "funston",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.65,
+    0.75
+   ],
+   "chapter": {
+    "en": "The name",
+    "es": "El nombre"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The countries that were fighting did not let their newspapers talk about it. Spain was not fighting, so the papers in Madrid wrote what they saw. Even the king had it. And everybody thought, those poor Spaniards. That is how you get a flu named after you. You tell the truth.",
+     "es": "Los países en guerra no dejaban que sus periódicos hablaran de ella. España no estaba en guerra, así que los periódicos de Madrid contaron lo que veían. Hasta el rey la tenía. Y todo el mundo pensó: pobres españoles. Así es como le ponen tu nombre a una gripe. Dices la verdad."
+    }
+   ],
+   "image": "sol",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.35,
+    0.6
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In autumn it came back, and it was a different thing. Nobody had seen a virus. There was no vaccine, and there were no antibiotics. There were windows, and masks.",
+     "es": "En otoño volvió, y era otra cosa. Nadie había visto un virus. No había vacuna ni antibióticos. Había ventanas y mascarillas."
+    }
+   ],
+   "image": "policia",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.4,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And it killed strong people, of twenty or thirty, sometimes in a day or two.",
+     "es": "Y mataba a gente fuerte, de veinte o treinta años, a veces en uno o dos días."
+    }
+   ],
+   "image": "munch",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.35,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And there was the sea. These islands are Samoa. In 1918 a line ran between them. The west belonged to New Zealand, and the east to the United States. The people were cousins. It is about a hundred kilometres from one side to the other.",
+     "es": "Y había mar. Estas islas son Samoa. En 1918 las separaba una línea. El oeste era de Nueva Zelanda, y el este, de Estados Unidos. La gente era prima. De un lado al otro hay unos cien kilómetros."
+    }
+   ],
+   "map": {
+    "year": 1918,
+    "from": [
+     -171.3,
+     -14,
+     4.6
+    ],
+    "to": [
+     -171.3,
+     -14,
+     6.4
+    ],
+    "marks": [
+     {
+      "at": [
+       -171.76,
+       -13.83
+      ],
+      "label": {
+       "en": "Apia",
+       "es": "Apia"
+      }
+     },
+     {
+      "at": [
+       -170.7,
+       -14.28
+      ],
+      "label": {
+       "en": "Pago Pago",
+       "es": "Pago Pago"
+      }
+     }
+    ],
+    "date": {
+     "en": "November 1918",
+     "es": "noviembre de 1918"
+    }
+   },
+   "chapter": {
+    "en": "The line",
+    "es": "La línea"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The ship was called the Talune. It came from New Zealand, where people were already dying. In Fiji they had tied it to the dock and kept it apart. By the time it reached the west, most of the men who were loading it were ill.",
+     "es": "El barco se llamaba Talune. Venía de Nueva Zelanda, donde ya moría gente. En Fiyi lo habían atado al muelle y lo habían apartado. Cuando llegó al oeste, casi todos los hombres que lo cargaban estaban enfermos."
+    }
+   ],
+   "image": "talune2",
+   "from": [
+    0.3,
+    0.55,
+    1
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "The west was ruled by Robert Logan, a soldier and a farmer. Nobody told him about Fiji, and he did not ask. The ship was given a clean bill of health.",
+     "es": "El oeste lo gobernaba Robert Logan, militar y granjero. Nadie le contó lo de Fiyi, y él no preguntó. Al barco le dieron el visto bueno."
+    }
+   ],
+   "image": "fale",
+   "from": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "The east is ruled by John Poyer, an officer in the navy. He has no orders from Washington. But every night he listens to the radio, and it is reading out numbers of dead people. You are Poyer.",
+     "es": "El este lo gobierna John Poyer, un oficial de la marina. No tiene órdenes de Washington. Pero cada noche escucha la radio, y la radio lee cifras de muertos. Tú eres Poyer."
+    }
+   ],
+   "image": "pago",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you do?",
+     "es": "¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Wait for orders",
+       "es": "Esperar órdenes"
+      },
+      "echo": {
+       "en": "They would have come too late. Poyer did not wait. He closed the harbour. The mail stayed on the water, and no boat from the west could land, not even with family on it.",
+       "es": "Habrían llegado tarde. Poyer no esperó. Cerró el puerto. El correo se quedó en el agua, y ningún barco del oeste podía llegar a tierra, ni siquiera con familia a bordo."
+      }
+     },
+     {
+      "text": {
+       "en": "Close the harbour",
+       "es": "Cerrar el puerto"
+      },
+      "echo": {
+       "en": "Yes. He did it without asking. The mail stayed on the water, and no boat from the west could land, not even with family on it.",
+       "es": "Sí. Lo hizo sin preguntar. El correo se quedó en el agua, y ningún barco del oeste podía llegar a tierra, ni siquiera con familia a bordo."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "He could not have done it alone. The Samoans of the east kept watch on their own beaches.",
+     "es": "Solo no habría podido. Los samoanos del este vigilaron sus propias playas."
+    }
+   ],
+   "image": "jefe",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.75
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In the west, within a week, there was nobody to cook. Whole families were lying on the floor of their houses. Trucks went round to pick up the dead, and there was no time to say their names.",
+     "es": "En el oeste, en una semana, no quedaba nadie que cocinara. Familias enteras estaban tendidas en el suelo de sus casas. Unos camiones pasaban a recoger a los muertos, y no había tiempo de decir sus nombres."
+    }
+   ],
+   "image": "fale",
+   "from": [
+    0.2,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.7
+   ],
+   "chapter": {
+    "en": "The offer",
+    "es": "La oferta"
+   },
+   "music": "01_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Poyer sent a message across the water. I am very sorry. I can send you my three doctors.",
+     "es": "Poyer mandó un mensaje al otro lado del agua. Lo siento mucho. Puedo mandaros a mis tres médicos."
+    }
+   ],
+   "map": {
+    "year": 1918,
+    "from": [
+     -171.2,
+     -14.05,
+     6
+    ],
+    "to": [
+     -171.1,
+     -14,
+     6.6
+    ],
+    "route": [
+     [
+      -170.7,
+      -14.28
+     ],
+     [
+      -171.3,
+      -14.15
+     ],
+     [
+      -171.76,
+      -13.83
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -171.76,
+       -13.83
+      ],
+      "label": {
+       "en": "Apia",
+       "es": "Apia"
+      }
+     },
+     {
+      "at": [
+       -170.7,
+       -14.28
+      ],
+      "label": {
+       "en": "Pago Pago",
+       "es": "Pago Pago"
+      }
+     }
+    ]
+   },
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Logan read it, and said nothing. He was angry, because they had closed the harbour to his mail. The doctors never came.",
+     "es": "Logan lo leyó y no dijo nada. Estaba enfadado, porque le habían cerrado el puerto a su correo. Los médicos nunca llegaron."
+    }
+   ],
+   "image": "talune2",
+   "from": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.65,
+    0.6,
+    0.5
+   ],
+   "cut": "hit",
+   "after": 2.2
+  },
+  {
+   "say": [
+    {
+     "en": "About eight and a half thousand people died in the west. In the east, nobody. The same sea, the same people, the same month. It is hard to find a clearer experiment, and nobody had wanted to do it.",
+     "es": "En el oeste murieron unas ocho mil quinientas personas. En el este, nadie. El mismo mar, la misma gente, el mismo mes. Es difícil encontrar un experimento más claro, y nadie había querido hacerlo."
+    }
+   ],
+   "image": "jefe",
+   "from": [
+    0.5,
+    0.42,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "Logan wrote that the Samoans were like children, and that they would get over it. They did not get over it. They had lost their chiefs, and they knew why. A movement began, without weapons, and in 1962 Samoa was the first island country in the Pacific to be free.",
+     "es": "Logan escribió que los samoanos eran como niños y que se les pasaría. No se les pasó. Habían perdido a sus jefes, y sabían por qué. Empezó un movimiento, sin armas, y en 1962 Samoa fue el primer país insular del Pacífico en ser libre."
+    }
+   ],
+   "image": "mau",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.6,
+    0.75
+   ],
+   "chapter": {
+    "en": "The answer",
+    "es": "La respuesta"
+   },
+   "music": "09_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In the whole world, perhaps fifty million people died, more than in the war. This is what killed them. Scientists saw it for the first time in 2005. For years, people hardly talked about it.",
+     "es": "En todo el mundo murieron quizá cincuenta millones de personas, más que en la guerra. Esto es lo que las mató. Los científicos lo vieron por primera vez en 2005. Durante años, casi no se habló de ello."
+    }
+   ],
+   "image": "virus",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In Samoa they did. In 2002, New Zealand said sorry. And the man who closed the harbour got a medal, for something that is very hard to give a medal for.",
+     "es": "En Samoa, sí. En 2002, Nueva Zelanda pidió perdón. Y al hombre que cerró el puerto le dieron una medalla, por algo por lo que es muy difícil dar una medalla."
+    }
+   ],
+   "image": "mau2",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nothing happened.",
+     "es": "No pasó nada."
+    }
+   ],
+   "image": "pago",
+   "from": [
+    0.55,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.47,
+    0.92
+   ],
+   "after": 4.2
+  }
+ ]
+}

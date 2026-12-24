@@ -1,0 +1,501 @@
+{
+ "id": "a-haitian-revolution",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Saint-Domingue": "#c25b4a"
+ },
+ "images": {
+  "belley": {
+   "file": "Anne-Louis_Girodet_De_Roucy-Trioson_-_Portrait_of_J._B._Belley,_Deputy_for_Saint-Domingue_-_WGA09508.jpg",
+   "author": "Anne-Louis Girodet",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jean-Baptiste Belley, 1797",
+    "es": "Jean-Baptiste Belley, 1797"
+   }
+  },
+  "azucar": {
+   "file": "Slaves_cutting_the_sugar_cane_-_Ten_Views_in_the_Island_of_Antigua_(1823),_plate_IV_-_BL.jpg",
+   "author": "William Clark",
+   "license": "Public domain",
+   "caption": {
+    "en": "Cutting sugar cane, Antigua, 1823",
+    "es": "Corte de caña, Antigua, 1823"
+   }
+  },
+  "gracia": {
+   "file": "A_French_propaganda_engraving_from_1825_depicts_King_Charles_X_bestowing_freedom_on_a_Black_man_kneeling_before_him_in_chains.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The king of France gives Haiti its freedom, Paris, 1825",
+    "es": "El rey de Francia concede la libertad a Haití, París, 1825"
+   }
+  },
+  "incendio": {
+   "file": "Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_révoltés._France_militaire._Martinet_et_Masson.jpg",
+   "author": "Aaron Martinet, Masson",
+   "license": "Public domain",
+   "caption": {
+    "en": "August 1791, seen from France",
+    "es": "Agosto de 1791, visto desde Francia"
+   }
+  },
+  "revuelta": {
+   "file": "Fire_in_Saint-Domingo_1791,_German_copper_engraving.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The fires of 1791",
+    "es": "Los incendios de 1791"
+   }
+  },
+  "toussaint": {
+   "file": "Général_Toussaint_Louverture.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Toussaint Louverture",
+    "es": "Toussaint Louverture"
+   }
+  },
+  "cresta": {
+   "file": "Combat_et_prise_de_la_Crête-à-Pierrot_-_Auguste_Raffet.jpg",
+   "author": "Auguste Raffet",
+   "license": "Public domain",
+   "caption": {
+    "en": "The French attack, 1802",
+    "es": "El ataque francés, 1802"
+   }
+  },
+  "vertieres": {
+   "file": "Combats_entre_les_insurgés_de_Saint-Domingue_et_les_troupes_françaises_envoyées_par_Napoléon_Bonaparte_(1802-1803).jpg",
+   "author": "Auguste Raffet",
+   "license": "Public domain",
+   "caption": {
+    "en": "The war of 1802 and 1803",
+    "es": "La guerra de 1802 y 1803"
+   }
+  },
+  "muerte": {
+   "file": "Acte_de_décès_de_Toussaint_Louverture.jpg",
+   "author": "Archives",
+   "license": "Public domain",
+   "caption": {
+    "en": "The death certificate of Toussaint",
+    "es": "El acta de defunción de Toussaint"
+   }
+  },
+  "ciudadela": {
+   "file": "Citadelle_Laferrière_Aerial_View.jpg",
+   "author": "Gibran Torres, U.S. Army",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Citadelle, built after independence",
+    "es": "La Citadelle, construida tras la independencia"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Paris, 1797. This man is a member of the French parliament. Look at how he stands. He was born in Africa, and when he was a small boy, somebody sold him. Later, he paid for himself. He saved for years, and he bought his own freedom.",
+     "es": "París, 1797. Este hombre es diputado del Parlamento francés. Mira cómo está de pie. Nació en África, y cuando era un niño pequeño alguien lo vendió. Más tarde se pagó a sí mismo. Ahorró durante años y compró su propia libertad."
+    }
+   ],
+   "image": "belley",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.72
+   ],
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "His name is Jean-Baptiste Belley. And one day, his whole country is going to have to do the same.",
+     "es": "Se llama Jean-Baptiste Belley. Y un día, su país entero tendrá que hacer lo mismo."
+    }
+   ],
+   "image": "belley",
+   "from": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.18,
+    0.36
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Haitian Revolution",
+    "es": "La Revolución haitiana"
+   },
+   "subtitle": {
+    "en": "The price",
+    "es": "El precio"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "It was called Saint-Domingue, and it was the richest colony in the world. If you had sugar in your coffee, in Paris or in London, there was a good chance that both of them came from here.",
+     "es": "Se llamaba Saint-Domingue, y era la colonia más rica del mundo. Si te tomabas un café con azúcar, en París o en Londres, era muy probable que las dos cosas vinieran de aquí."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     -72.8,
+     19,
+     5.2
+    ],
+    "to": [
+     -72.4,
+     19.3,
+     6.6
+    ],
+    "marks": [
+     {
+      "at": [
+       -72.2,
+       19.76
+      ],
+      "label": {
+       "en": "Cap-Français",
+       "es": "Cap-Français"
+      }
+     }
+    ],
+    "date": {
+     "en": "1789",
+     "es": "1789"
+    }
+   },
+   "chapter": {
+    "en": "The sugar",
+    "es": "El azúcar"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "There were forty thousand white people, and almost half a million slaves. They worked until they died, and then the owners bought more. It was cheaper than feeding them.",
+     "es": "Había cuarenta mil blancos y casi medio millón de esclavos. Trabajaban hasta morir, y entonces los dueños compraban más. Salía más barato que darles de comer."
+    }
+   ],
+   "image": "azucar",
+   "from": [
+    0.66,
+    0.64,
+    0.7
+   ],
+   "to": [
+    0.38,
+    0.69,
+    0.6
+   ],
+   "music": "01_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In 1789, news came from France. Men are born free, and they are equal. The owners asked everybody not to talk about it at dinner, because the people who served the dinner had ears. Two years later, in August, they burned the sugar.",
+     "es": "En 1789 llegaron noticias de Francia. Los hombres nacen libres e iguales. Los dueños pedían que no se hablara de eso en la cena, porque los que servían la cena tenían oídos. Dos años después, en agosto, quemaron el azúcar."
+    }
+   ],
+   "image": "incendio",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.85
+   ],
+   "music": "06_intenso",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In two months, a hundred and eighty plantations were gone. The killing was terrible, on both sides. And among the people who had been slaves, there was a coachman of almost fifty, who could read.",
+     "es": "En dos meses habían desaparecido ciento ochenta plantaciones. La matanza fue terrible, por los dos lados. Y entre los que habían sido esclavos había un cochero de casi cincuenta años que sabía leer."
+    }
+   ],
+   "image": "revuelta",
+   "from": [
+    0.35,
+    0.42,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.7
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Toussaint Louverture had read about Julius Caesar, and he had learned to wait. Spain wanted the island, and so did Britain. He fought for one, and then against it. In the end he had an army, and nobody could take it from him.",
+     "es": "Toussaint Louverture había leído sobre Julio César, y había aprendido a esperar. España quería la isla, y Gran Bretaña también. Luchó a favor de una y luego en contra. Al final tenía un ejército, y nadie se lo podía quitar."
+    }
+   ],
+   "image": "toussaint",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.3,
+    0.55
+   ],
+   "chapter": {
+    "en": "The coachman",
+    "es": "El cochero"
+   },
+   "music": "02_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "France needed them on its side. In 1793, the men it had sent there freed the slaves. And three deputies went to Paris to tell the parliament, one white, one of mixed blood, and one black. That was Belley. The next day, France ended slavery in all its colonies.",
+     "es": "Francia los necesitaba de su lado. En 1793, los hombres que había enviado allí liberaron a los esclavos. Y tres diputados fueron a París a contárselo al Parlamento, uno blanco, uno mestizo y uno negro. Ese era Belley. Al día siguiente, Francia acabó con la esclavitud en todas sus colonias."
+    }
+   ],
+   "image": "belley",
+   "from": [
+    0.35,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then a new man takes power in France. Napoleon wants the sugar back. In 1802 his army arrives, and one of his generals sends you a kind letter. Come and talk. You are Toussaint.",
+     "es": "Luego un hombre nuevo toma el poder en Francia. Napoleón quiere recuperar el azúcar. En 1802 llega su ejército, y uno de sus generales te manda una carta amable. Ven a hablar. Tú eres Toussaint."
+    }
+   ],
+   "image": "toussaint",
+   "from": [
+    0.58,
+    0.32,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.27,
+    0.42
+   ],
+   "ask": {
+    "q": {
+     "en": "Do you go?",
+     "es": "¿Vas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes, I go and talk",
+       "es": "Sí, voy a hablar"
+      },
+      "echo": {
+       "en": "He went. They arrested him in the room, and they put him on a ship. “You have only cut down the trunk of the tree of liberty,” he said. It would grow again, because the roots were deep.",
+       "es": "Fue. Lo detuvieron en la misma sala y lo metieron en un barco. «Solo habéis cortado el tronco del árbol de la libertad», dijo. Volvería a crecer, porque las raíces eran profundas."
+      }
+     },
+     {
+      "text": {
+       "en": "No, it is a trap",
+       "es": "No, es una trampa"
+      },
+      "echo": {
+       "en": "It was. But he went. They arrested him in the room, and they put him on a ship. “You have only cut down the trunk of the tree of liberty,” he said. It would grow again, because the roots were deep.",
+       "es": "Lo era. Pero fue. Lo detuvieron en la misma sala y lo metieron en un barco. «Solo habéis cortado el tronco del árbol de la libertad», dijo. Volvería a crecer, porque las raíces eran profundas."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "They put him in a castle in the mountains, in the snow, near Switzerland. This is the paper that says he is dead. The seventh of April, 1803.",
+     "es": "Lo encerraron en un castillo en las montañas, entre la nieve, cerca de Suiza. Este es el papel que dice que ha muerto. Siete de abril de 1803."
+    }
+   ],
+   "image": "muerte",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "music": "01_parejo",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "Then the news came that Napoleon was bringing slavery back. After that, nobody would surrender. The French had the best army in Europe. The fever killed them in thousands. And the others had already been slaves, so they were not afraid of anything else.",
+     "es": "Entonces llegó la noticia de que Napoleón volvía a implantar la esclavitud. Después de eso, ya no se rendía nadie. Los franceses tenían el mejor ejército de Europa. La fiebre los mató a miles. Y los otros ya habían sido esclavos, así que no temían ninguna otra cosa."
+    }
+   ],
+   "image": "cresta",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.48,
+    0.85
+   ],
+   "chapter": {
+    "en": "The bill",
+    "es": "La factura"
+   },
+   "music": "06_intenso",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "On the first of January 1804, they gave the country back its old name. Haiti. It is the only time that slaves have made a revolution, and won, and founded a state. In the months that followed, they killed most of the French who were left.",
+     "es": "El uno de enero de 1804 le devolvieron al país su viejo nombre. Haití. Es la única vez que unos esclavos han hecho una revolución, la han ganado y han fundado un Estado. En los meses siguientes mataron a casi todos los franceses que quedaban."
+    }
+   ],
+   "image": "vertieres",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.85
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "They built this, on top of a mountain, and filled it with cannons, for the day the French came back. They came back in 1825, with fourteen warships. But they had not come to fight. They had brought a bill.",
+     "es": "Construyeron esto, en lo alto de una montaña, y lo llenaron de cañones, para el día en que volvieran los franceses. Volvieron en 1825, con catorce barcos de guerra. Pero no venían a luchar. Traían una factura."
+    }
+   ],
+   "image": "ciudadela",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.42,
+    0.75
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "A hundred and fifty million francs, for the owners. For the land, and for the people they had lost. That is to say, for themselves. If Haiti paid, it could be a country. It had no money, so the French banks lent it some.",
+     "es": "Ciento cincuenta millones de francos, para los dueños. Por las tierras, y por la gente que habían perdido. Es decir, por ellos mismos. Si Haití pagaba, podría ser un país. No tenía dinero, así que los bancos franceses se lo prestaron."
+    }
+   ],
+   "image": "gracia",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.34,
+    0.62
+   ],
+   "cut": "hit",
+   "music": "01_parejo",
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "The last payment connected with that bill was made in 1947. Today, Haiti is the poorest country in America. People often ask why.",
+     "es": "El último pago relacionado con aquella factura se hizo en 1947. Hoy, Haití es el país más pobre de América. La gente suele preguntar por qué."
+    }
+   ],
+   "image": "ciudadela",
+   "from": [
+    0.56,
+    0.42,
+    0.75
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "As for Belley, Napoleon had him arrested too. He died on an island, alone, in 1805. He had only had to pay once.",
+     "es": "En cuanto a Belley, Napoleón también lo mandó detener. Murió en una isla, solo, en 1805. Él solo había tenido que pagar una vez."
+    }
+   ],
+   "image": "belley",
+   "from": [
+    0.45,
+    0.18,
+    0.36
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "music": "09_parejo",
+   "after": 4.2
+  }
+ ]
+}
