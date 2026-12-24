@@ -108,7 +108,7 @@ Una película es una clase narrada en inglés donde la imagen sigue a la voz, co
 - **Guion:** `data/history/films/<id>.json`. Cada plano tiene lo que se dice (`say`, frase a frase), lo que se ve (un cuadro con encuadre inicial y final, un vídeo de Wikimedia Commons o el mapa con su ruta) y la pausa final (`after`). Todo texto visible va como `{"en", "es"}`. Cada dato sale de los artículos de la clase. El formato completo está en `src/components/history/lessons/film.ts`.
 - **Montaje:** `python scripts/history/film.py <id> <carpeta de la voz> <carpeta del reconocedor>` graba la voz, pone la música, mide los tiempos, reduce las imágenes a `public/history/films/` y pone la película al día en `index.json`, la lista que lee la app. Se ejecuta en el ordenador, gratis; la cabecera del script dice qué hay que bajar.
 - **Reproductor:** `src/components/history/lessons/FilmPlayer.tsx`. Todo se calcula con el reloj del audio.
-- **Voz:** sintética, [Supertonic 3](https://github.com/supertone-inc/supertonic) (pesos con licencia OpenRAIL-M).
+- **Voz:** sintética, [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) con el narrador británico `bm_george` (licencia Apache 2.0).
 - **Música:** grabaciones de orquesta en dominio público o CC0 (Musopen, en Wikimedia Commons), guardadas con sus créditos en `data/history/music/`. Un plano con `"music": "<archivo>"` cambia de pieza; si ningún plano la pide, el script sintetiza un fondo.
 
 Las fichas de lugares en inglés citan la Wikipedia inglesa (CC BY-SA 4.0) y se descargan con el paso `details-en` de la Action.

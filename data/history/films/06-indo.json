@@ -1,0 +1,928 @@
+{
+ "id": "06-indo",
+ "voice": "supertonic-3 M2",
+ "heroes": {
+  "Indus Valley Civilization": "#d08c3a"
+ },
+ "images": {
+  "mounds": {
+   "file": "Harappa_Ruins_-_VI_-_Mounds.jpg",
+   "author": "Hassan Nasir",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The mounds of Harappa, Pakistan",
+    "es": "Los montículos de Harappa, Pakistán"
+   }
+  },
+  "granero": {
+   "file": "View_of_Granary_and_Great_Hall_on_Mound_F_-_Archaeological_site_of_Harappa.jpg",
+   "author": "Muhammad Bin Naveed",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Brick foundations at Harappa",
+    "es": "Cimientos de ladrillo en Harappa"
+   }
+  },
+  "sketch": {
+   "file": "Harappa_Sketch_Alexander_Cunningham_1872.jpg",
+   "author": "Alexander Cunningham",
+   "license": "Public domain",
+   "caption": {
+    "en": "Harappa, drawn by Alexander Cunningham",
+    "es": "Harappa, dibujada por Alexander Cunningham"
+   }
+  },
+  "cunning": {
+   "file": "Alexander_Cunningham_of_the_ASI_02.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Alexander Cunningham",
+    "es": "Alexander Cunningham"
+   }
+  },
+  "sello": {
+   "file": "Clevelandart_1973.160.jpg",
+   "author": "Cleveland Museum of Art",
+   "license": "CC0",
+   "caption": {
+    "en": "Indus seal with a bull",
+    "es": "Sello del Indo con un toro"
+   }
+  },
+  "excav": {
+   "file": "Mohenja-daro_excavations_1924.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Excavations at Mohenjo-daro, 1924",
+    "es": "Excavaciones en Mohenjo-Daro, 1924"
+   }
+  },
+  "stupa": {
+   "file": "Mohenjodaro_-_view_of_the_stupa_mound.JPG",
+   "author": "Saqib Qayyum",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Mohenjo-daro, Pakistan",
+    "es": "Mohenjo-Daro, Pakistán"
+   }
+  },
+  "calle": {
+   "file": "Archaeological_Ruins_at_Moenjodaro-108221.jpg",
+   "author": "Junhi Han",
+   "license": "CC BY-SA 3.0 igo",
+   "caption": {
+    "en": "A street in Mohenjo-daro",
+    "es": "Una calle de Mohenjo-Daro"
+   }
+  },
+  "banio": {
+   "file": "The_Great_Bath_of_Moenjodaro.jpg",
+   "author": "سیانف",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Great Bath, Mohenjo-daro",
+    "es": "El Gran Baño de Mohenjo-Daro"
+   }
+  },
+  "desague": {
+   "file": "The_drainage_system_at_Lothal_2.JPG",
+   "author": "Abhilashdvbk",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Drain at Lothal, India",
+    "es": "Desagüe en Lothal, India"
+   }
+  },
+  "dhola": {
+   "file": "DHOLAVIRA_SITE_(24).jpg",
+   "author": "Lalit Gajjer",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Reservoir at Dholavira, India",
+    "es": "Depósito de agua en Dholavira, India"
+   }
+  },
+  "pesas": {
+   "file": "Poids_cubiques_harappéens_-_BM.jpg",
+   "author": "Zunkir",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Cubic stone weights (British Museum)",
+    "es": "Pesas cúbicas de piedra (Museo Británico)"
+   }
+  },
+  "rey": {
+   "file": "Mohenjo-daro_Priesterkönig.jpeg",
+   "author": "Mamoon Mengal",
+   "license": "CC BY-SA 1.0",
+   "caption": {
+    "en": "Statue from Mohenjo-daro, 17.5 cm tall",
+    "es": "Estatua de Mohenjo-Daro, de 17,5 cm"
+   }
+  },
+  "chica": {
+   "file": "Dancing_girl_of_Mohenjo-daro.jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "The “Dancing Girl”, bronze, 10.5 cm tall",
+    "es": "La «Bailarina», bronce, 10,5 cm"
+   }
+  },
+  "dados": {
+   "file": "Dice_Mohenjodaro_EAMd25.jpg",
+   "author": "Zunkir",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Dice from Mohenjo-daro",
+    "es": "Dado de Mohenjo-Daro"
+   }
+  },
+  "pajaro": {
+   "file": "Oiseau_a_tete_de_belier_monte_sur_roues_Indus_Guimet.jpg",
+   "author": "Zunkir",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A ram-headed bird on wheels (Guimet Museum)",
+    "es": "Un pájaro con cabeza de carnero y ruedas (Museo Guimet)"
+   }
+  },
+  "carro": {
+   "file": "Coach_driver_Indus_01.jpg",
+   "author": "Miya.m",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Model cart and driver",
+    "es": "Carro en miniatura con su conductor"
+   }
+  },
+  "cuentas": {
+   "file": "Harappan_carnelian_and_terracotta_beads_-_Mohenjo-daro.jpg",
+   "author": "Zunkir",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Beads from Mohenjo-daro",
+    "es": "Cuentas de Mohenjo-Daro"
+   }
+  },
+  "susa": {
+   "file": "Susa_seal_with_Indus_signs.jpg",
+   "author": "ALFGRN",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Seal with Indus signs, found at Susa, Iran",
+    "es": "Sello con signos del Indo, hallado en Susa, Irán"
+   }
+  },
+  "sellos": {
+   "file": "IndusValleySeals.JPG",
+   "author": "World Imaging",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Indus seals (British Museum)",
+    "es": "Sellos del Indo (Museo Británico)"
+   }
+  },
+  "ciudad": {
+   "file": "Other_side_of_Moenjodaro_by_Usman_Ghani.jpg",
+   "author": "Usman.pg",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Mohenjo-daro",
+    "es": "Mohenjo-Daro"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In the 1850s, British engineers were building a railway across the Punjab, and they needed something hard to lay under the tracks.",
+     "es": "En la década de 1850, unos ingenieros británicos construían un ferrocarril por el Punyab, y necesitaban algo duro que poner bajo las vías."
+    }
+   ],
+   "image": "mounds",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "music": "01_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Nearby, there was a hill full of old bricks. Perfect, they thought.",
+     "es": "Cerca había una colina llena de ladrillos viejos. Perfecto, pensaron."
+    },
+    {
+     "en": "So they laid a hundred miles of track on them.",
+     "es": "Así que pusieron ciento sesenta kilómetros de vía encima."
+    }
+   ],
+   "image": "granero",
+   "from": [
+    0.3,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.62,
+    0.42,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The bricks were more than four thousand years old. They had just destroyed part of a lost civilization, and nobody noticed.",
+     "es": "Los ladrillos tenían más de cuatro mil años. Acababan de destruir parte de una civilización perdida, y nadie se dio cuenta."
+    }
+   ],
+   "image": "sketch",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.3
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Indus Valley",
+    "es": "El valle del Indo"
+   },
+   "subtitle": {
+    "en": "Who was in charge here?",
+    "es": "¿Quién mandaba aquí?"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "One man had seen something strange. Alexander Cunningham published a drawing of a small stone seal from the site.",
+     "es": "Un hombre había visto algo raro. Alexander Cunningham publicó el dibujo de un pequeño sello de piedra hallado allí."
+    }
+   ],
+   "image": "cunning",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "chapter": {
+    "en": "The hill",
+    "es": "La colina"
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "It showed a bull, and signs that no one could read. He decided it must be foreign.",
+     "es": "Mostraba un toro y unos signos que nadie sabía leer. Decidió que tenía que ser extranjero."
+    }
+   ],
+   "image": "sello",
+   "from": [
+    0.5,
+    0.57,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.62
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Fifty years later, archaeologists found the same signs far to the south, at a place called Mohenjo-daro.",
+     "es": "Cincuenta años después, unos arqueólogos encontraron los mismos signos muy al sur, en un lugar llamado Mohenjo-Daro."
+    },
+    {
+     "en": "It was not foreign. It was not one city, either.",
+     "es": "No era extranjero. Y tampoco era una sola ciudad."
+    }
+   ],
+   "image": "excav",
+   "from": [
+    0.35,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "There were more than a thousand settlements. At its height, around 2500 BC, it covered more land than Egypt or Mesopotamia.",
+     "es": "Había más de mil asentamientos. En su apogeo, hacia el 2500 a. C., ocupaba más territorio que Egipto o Mesopotamia."
+    }
+   ],
+   "map": {
+    "year": -2500,
+    "from": [
+     72,
+     27,
+     3.6
+    ],
+    "to": [
+     71,
+     27.4,
+     4.5
+    ],
+    "marks": [
+     {
+      "at": [
+       72.8639,
+       30.6289
+      ],
+      "label": {
+       "en": "Harappa",
+       "es": "Harappa"
+      }
+     },
+     {
+      "at": [
+       68.1389,
+       27.3292
+      ],
+      "label": {
+       "en": "Mohenjo-daro",
+       "es": "Mohenjo-Daro"
+      }
+     },
+     {
+      "at": [
+       70.2136,
+       23.8886
+      ],
+      "label": {
+       "en": "Dholavira",
+       "es": "Dholavira"
+      }
+     },
+     {
+      "at": [
+       72.2494,
+       22.5214
+      ],
+      "label": {
+       "en": "Lothal",
+       "es": "Lothal"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 2500 BC",
+     "es": "h. 2500 a. C."
+    }
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Walk into Mohenjo-daro. Forty thousand people may have lived here.",
+     "es": "Entra en Mohenjo-Daro. Aquí pudieron vivir cuarenta mil personas."
+    }
+   ],
+   "image": "stupa",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The city",
+    "es": "La ciudad"
+   },
+   "music": "10_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The streets are planned. The bricks are the same size from city to city.",
+     "es": "Las calles están planificadas. Los ladrillos tienen el mismo tamaño de una ciudad a otra."
+    }
+   ],
+   "image": "calle",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.75
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "And beside the houses run the drains. Every house had access to water, and a way to get rid of it.",
+     "es": "Y junto a las casas corren los desagües. Todas las casas tenían acceso al agua, y una forma de deshacerse de ella."
+    },
+    {
+     "en": "Not just the rich ones. Every house.",
+     "es": "No solo las ricas. Todas."
+    }
+   ],
+   "image": "desague",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.7
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "In the middle stood a great pool, twelve metres long, made watertight with tightly fitted bricks.",
+     "es": "En el centro había una gran piscina de doce metros de largo, impermeable gracias a unos ladrillos perfectamente ajustados."
+    }
+   ],
+   "image": "banio",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "At Dholavira, where years can go by without rain, they built huge stone reservoirs to save every drop.",
+     "es": "En Dholavira, donde pueden pasar años sin llover, construyeron enormes depósitos de piedra para guardar cada gota."
+    }
+   ],
+   "image": "dhola",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Even the weights matched. A merchant could travel for weeks, and a measure was still a measure.",
+     "es": "Hasta las pesas coincidían. Un mercader podía viajar durante semanas y una medida seguía siendo una medida."
+    }
+   ],
+   "image": "pesas",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "All of that takes power. So, where is the palace?",
+     "es": "Todo eso exige poder. Entonces, ¿dónde está el palacio?"
+    }
+   ],
+   "image": "stupa",
+   "from": [
+    0.7,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.45,
+    1
+   ],
+   "chapter": {
+    "en": "The empty throne",
+    "es": "El trono vacío"
+   },
+   "music": "09_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Archaeologists have looked for a hundred years. They have found no certain palace, no certain temple, and no king boasting about his victories.",
+     "es": "Los arqueólogos llevan cien años buscando. No han encontrado ningún palacio seguro, ningún templo seguro, ni un solo rey presumiendo de sus victorias."
+    }
+   ],
+   "image": "ciudad",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Then, in 1927, they found him.",
+     "es": "Entonces, en 1927, lo encontraron a él."
+    }
+   ],
+   "image": "rey",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "ask": {
+    "q": {
+     "en": "Who do you think he was?",
+     "es": "¿Quién crees que era?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "A king",
+       "es": "Un rey"
+      },
+      "echo": {
+       "en": "That is what they thought. They called him the Priest-King.",
+       "es": "Eso pensaron ellos. Lo llamaron el Rey Sacerdote."
+      }
+     },
+     {
+      "text": {
+       "en": "A priest",
+       "es": "Un sacerdote"
+      },
+      "echo": {
+       "en": "That is what they thought. They called him the Priest-King.",
+       "es": "Eso pensaron ellos. Lo llamaron el Rey Sacerdote."
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But there is no evidence that he was either.",
+     "es": "Pero no hay ninguna prueba de que fuera ni lo uno ni lo otro."
+    },
+    {
+     "en": "He is seventeen centimetres tall. A king in Egypt got a pyramid.",
+     "es": "Mide diecisiete centímetros. En Egipto, a un rey le hacían una pirámide."
+    }
+   ],
+   "image": "rey",
+   "from": [
+    0.5,
+    0.33,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.4
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "What they did leave us is ordinary life. A girl with bangles up her arm, and one hand on her hip.",
+     "es": "Lo que sí nos dejaron es la vida corriente. Una chica con pulseras por todo el brazo y una mano en la cadera."
+    },
+    {
+     "en": "“Perfectly confident of herself,” one archaeologist wrote.",
+     "es": "«Perfectamente segura de sí misma», escribió un arqueólogo."
+    }
+   ],
+   "image": "chica",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "chapter": {
+    "en": "The others",
+    "es": "Los demás"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Dice, with one to six dots, like yours.",
+     "es": "Dados con uno a seis puntos, como los tuyos."
+    }
+   ],
+   "image": "dados",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "A tiny cart, with its driver still waiting to leave.",
+     "es": "Un carro diminuto, con su conductor todavía esperando para salir."
+    }
+   ],
+   "image": "carro",
+   "from": [
+    0.3,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.32,
+    0.62
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "A bird with the head of a ram, on wheels, because some child would love it.",
+     "es": "Un pájaro con cabeza de carnero, y con ruedas, porque a algún niño le encantaría."
+    }
+   ],
+   "image": "pajaro",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And red beads, so fine that they have turned up as far away as Iran.",
+     "es": "Y cuentas rojas, tan finas que han aparecido hasta en Irán."
+    }
+   ],
+   "image": "cuentas",
+   "from": [
+    0.2,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.18,
+    0.75,
+    0.5
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Their seals travelled too. This one was found at Susa, two thousand kilometres from home.",
+     "es": "Sus sellos también viajaron. Este se encontró en Susa, a dos mil kilómetros de casa."
+    }
+   ],
+   "image": "susa",
+   "from": [
+    0.3,
+    0.62,
+    0.72
+   ],
+   "to": [
+    0.65,
+    0.62,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Thousands of objects carry their writing. But the messages are tiny: about five signs each.",
+     "es": "Miles de objetos llevan su escritura. Pero los mensajes son diminutos: unos cinco signos cada uno."
+    }
+   ],
+   "image": "sellos",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The last word",
+    "es": "La última palabra"
+   },
+   "music": "01_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "They have no Rosetta Stone. In 2025, one Indian state offered a million dollars to whoever can read them.",
+     "es": "No tienen piedra de Rosetta. En 2025, un estado de la India ofreció un millón de dólares a quien logre leerlos."
+    }
+   ],
+   "image": "sello",
+   "from": [
+    0.42,
+    0.42,
+    0.36
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.3
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Around 1900 BC, the climate was drying, and the cities began to empty.",
+     "es": "Hacia el 1900 a. C. el clima se iba secando y las ciudades empezaron a vaciarse."
+    }
+   ],
+   "image": "dhola",
+   "from": [
+    0.75,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "There were hard years, with violence and disease. But the bones tell us that the people did not vanish.",
+     "es": "Hubo años duros, con violencia y enfermedades. Pero los huesos nos dicen que la gente no desapareció."
+    },
+    {
+     "en": "They stayed in the region for another thousand years. What they gave up was the writing, the weights, and the cities.",
+     "es": "Siguieron en la región otros mil años. Lo que abandonaron fue la escritura, las pesas y las ciudades."
+    }
+   ],
+   "image": "calle",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "So who was in charge? Perhaps a king we have not found.",
+     "es": "Entonces, ¿quién mandaba? Quizá un rey que aún no hemos encontrado."
+    },
+    {
+     "en": "Or perhaps a city that thought clean water for everyone was worth more than a statue of one man.",
+     "es": "O quizá una ciudad que pensaba que el agua limpia para todos valía más que la estatua de un solo hombre."
+    }
+   ],
+   "image": "ciudad",
+   "from": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "music": "10_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Egypt gave its best stone to its kings.",
+     "es": "Egipto dio su mejor piedra a sus reyes."
+    },
+    {
+     "en": "The Indus saved its genius for the drains.",
+     "es": "El Indo se guardó el ingenio para los desagües."
+    }
+   ],
+   "image": "mounds",
+   "from": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.3,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}
