@@ -1,0 +1,884 @@
+{
+ "id": "a-ebla",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Ebla": "#b45309",
+  "Akkadian Empire": "#7f1d1d",
+  "Akkad": "#7f1d1d",
+  "Mari": "#0f766e"
+ },
+ "images": {
+  "w1": {
+   "file": "Ebla (997008872884005171.jpg",
+   "author": "Moshe Marlin Levin / Meitar Collection",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The archive of Ebla, as they found it",
+    "es": "El archivo de Ebla, tal como lo encontraron"
+   }
+  },
+  "w3": {
+   "file": "Ebla (997008872889205171.jpg",
+   "author": "Moshe Marlin Levin / Meitar Collection",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The archive of Ebla, as they found it",
+    "es": "El archivo de Ebla, tal como lo encontraron"
+   }
+  },
+  "w5": {
+   "file": "Ebla (997008872724705171.jpg",
+   "author": "Moshe Marlin Levin / Meitar Collection",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The archive of Ebla, as they found it",
+    "es": "El archivo de Ebla, tal como lo encontraron"
+   }
+  },
+  "w6": {
+   "file": "Ebla (997008872889705171.jpg",
+   "author": "Moshe Marlin Levin / Meitar Collection",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The archive of Ebla, as they found it",
+    "es": "El archivo de Ebla, tal como lo encontraron"
+   }
+  },
+  "w7": {
+   "file": "Ebla (997008872886805171.jpg",
+   "author": "Moshe Marlin Levin / Meitar Collection",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "A tablet from the archive",
+    "es": "Una tablilla del archivo"
+   }
+  },
+  "b1": {
+   "file": "HPIM3078 1.JPG",
+   "author": "Mappo",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The ruins of Ebla, in Syria",
+    "es": "Las ruinas de Ebla, en Siria"
+   }
+  },
+  "b2": {
+   "file": "Ebla - DecArch - 2-126.jpg",
+   "author": "Marina Milella",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The stairs of the palace",
+    "es": "La escalera del palacio"
+   }
+  },
+  "b3": {
+   "file": "HPIM3077.JPG",
+   "author": "Mappo",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Sheep on the hill, behind the ruins",
+    "es": "Ovejas en la colina, detrás de las ruinas"
+   }
+  },
+  "b4": {
+   "file": "Ebla.jpg",
+   "author": "Inge at en.wikipedia",
+   "license": "Public domain",
+   "caption": {
+    "en": "Walls of Ebla",
+    "es": "Muros de Ebla"
+   }
+  },
+  "b5": {
+   "file": "Ebla6.JPG",
+   "author": "Effi Schweizer",
+   "license": "Public domain",
+   "caption": {
+    "en": "The courtyard of the palace",
+    "es": "El patio del palacio"
+   }
+  },
+  "b6": {
+   "file": "Ebla9.JPG",
+   "author": "Effi Schweizer",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ebla from above, and the village",
+    "es": "Ebla desde arriba, y el pueblo"
+   }
+  },
+  "b7": {
+   "file": "Akkadian soldier of Naram-Sin.jpg",
+   "author": "Osama Shukir Muhammed Amin FRCP(Glasg) Extraction by पाटलिपुत्र (talk)",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A soldier of the king of Akkad",
+    "es": "Un soldado del rey de Acad"
+   }
+  },
+  "c4": {
+   "file": "Aleppo. Museo - DecArch - 2-242.jpg",
+   "author": "Marina Milella",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A tablet from Ebla in the Aleppo museum",
+    "es": "Una tablilla de Ebla en el museo de Alepo"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Syria, September 1975. Some Italians are digging out a palace that burned down. And in one of the rooms, on the floor, they find this. In rows, just as they fell.",
+     "es": "Siria, septiembre de 1975. Unos italianos están excavando un palacio que se quemó. Y en una de las habitaciones, en el suelo, encuentran esto. En filas, tal como cayeron."
+    }
+   ],
+   "image": "w3",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They are letters, accounts, treaties. Fifteen thousand pieces of clay. The shelves were made of wood, and they burned. But the fire that ended the city baked the clay. It kept them for us for more than four thousand years.",
+     "es": "Son cartas, cuentas, tratados. Quince mil trozos de barro. Las estanterías eran de madera, y ardieron. Pero el fuego que acabó con la ciudad coció el barro. Nos los guardó durante más de cuatro mil años."
+    }
+   ],
+   "image": "w6",
+   "from": [
+    0.2,
+    0.55,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Ebla",
+    "es": "Ebla"
+   },
+   "subtitle": {
+    "en": "What do you want it to say?",
+    "es": "¿Qué quieres que diga?"
+   },
+   "image": "w5",
+   "from": [
+    0.2,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "It all began with a stone. Paolo Matthiae was twenty-two, and in the storeroom of the Aleppo museum he saw a stone basin that didn't look like anything he knew. Two farmers showed him where it had come from. From a hill.",
+     "es": "Todo empezó con una piedra. Paolo Matthiae tenía veintidós años, y en el almacén del museo de Alepo vio una pila de piedra que no se parecía a nada que él conociera. Dos campesinos le enseñaron de dónde había salido. De una colina."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     37.2,
+     35.6,
+     5.4
+    ],
+    "to": [
+     36.95,
+     35.9,
+     7.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1963",
+     "es": "Hacia 1963"
+    },
+    "marks": [
+     {
+      "at": [
+       37.16,
+       36.2
+      ],
+      "label": {
+       "en": "Aleppo",
+       "es": "Alepo"
+      }
+     },
+     {
+      "at": [
+       36.8,
+       35.8
+      ],
+      "label": {
+       "en": "The hill",
+       "es": "La colina"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The hill",
+    "es": "La colina"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They began to dig in 1964. For four years they didn't even know what the city was called. Until a statue came out, with no head, and with a name written on its chest. Ebla.",
+     "es": "Empezaron a cavar en 1964. Durante cuatro años no supieron ni cómo se llamaba la ciudad. Hasta que salió una estatua, sin cabeza, y con un nombre escrito en el pecho. Ebla."
+    }
+   ],
+   "image": "b6",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Ebla was known only from its enemies. A king of Akkad boasted that he had taken it, and that nobody had ever done it before, since men had existed.",
+     "es": "A Ebla solo la conocían por sus enemigos. Un rey de Acad presumía de haberla tomado, y de que nadie lo había hecho antes, desde que existían los hombres."
+    }
+   ],
+   "image": "b7",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And now Ebla was going to speak. But in what language? Nobody knew it. And then, among the tablets, some lists came out. A word in Sumerian, and next to it the same word in the language of Ebla. They were dictionaries. The oldest in the world.",
+     "es": "Y ahora iba a hablar Ebla. Pero ¿en qué idioma? Nadie lo conocía. Y entonces, entre las tablillas, salieron unas listas. Una palabra en sumerio, y al lado la misma en el idioma de Ebla. Eran diccionarios. Los más antiguos del mundo."
+    }
+   ],
+   "image": "w7",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The one who reads them is Giovanni Pettinato. In October 1976 he gets up in front of an audience of Bible scholars, in the United States. And he tells them the names that he has found. Sodom. And Gomorrah.",
+     "es": "El que las lee es Giovanni Pettinato. En octubre de 1976 se pone delante de un público de expertos en la Biblia, en Estados Unidos. Y les dice los nombres que ha encontrado. Sodoma. Y Gomorra."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     -20,
+     42,
+     2.4
+    ],
+    "to": [
+     -85,
+     39,
+     3.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "29 October 1976",
+     "es": "29 de octubre de 1976"
+    },
+    "route": [
+     [
+      [
+       12.5,
+       41.9
+      ],
+      [
+       -20,
+       50
+      ],
+      [
+       -55,
+       48
+      ],
+      [
+       -90.2,
+       38.63
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -90.2,
+       38.63
+      ],
+      "label": {
+       "en": "St. Louis",
+       "es": "San Luis"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The name",
+    "es": "El nombre"
+   },
+   "music": "05_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "It goes round the world. The newspapers say that Ebla proves the Bible. And nobody else can check it, because the tablets haven't been published yet.",
+     "es": "Da la vuelta al mundo. Los periódicos dicen que Ebla demuestra la Biblia. Y nadie más lo puede comprobar, porque las tablillas todavía no se han publicado."
+    }
+   ],
+   "image": "w1",
+   "from": [
+    0.2,
+    0.45,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.8
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Now it is your turn to read them. There is a word that could be Sodom. Everybody is waiting. What do you say?",
+     "es": "Ahora te toca a ti leerlas. Hay una palabra que podría ser Sodoma. Todo el mundo está esperando. ¿Qué dices?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "It's Sodom",
+       "es": "Es Sodoma"
+      },
+      "echo": {
+       "en": "Tomorrow you will be on every front page. And the day after, someone will read it again.",
+       "es": "Mañana sales en todas las portadas. Y pasado, alguien la volverá a leer."
+      }
+     },
+     {
+      "text": {
+       "en": "I don't know yet",
+       "es": "Todavía no lo sé"
+      },
+      "echo": {
+       "en": "Nobody will print that. But it is the only answer you can defend.",
+       "es": "Eso no lo imprime nadie. Pero es la única respuesta que puedes defender."
+      }
+     },
+     {
+      "text": {
+       "en": "I publish the photograph, so that others can read it",
+       "es": "Publico la foto, y que la lean otros"
+      },
+      "echo": {
+       "en": "Now you are a scientist.",
+       "es": "Eso ya es ciencia."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Another man read them again, Alfonso Archi. One by one. And he didn't find Sodom, or the creation of the world. Today almost nobody believes that they are there.",
+     "es": "Otro las volvió a leer, Alfonso Archi. Una por una. Y no encontró Sodoma, ni la creación del mundo. Hoy casi nadie cree que estén."
+    }
+   ],
+   "image": "w5",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.25,
+    0.5,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They had asked Ebla about the Bible. But Ebla was talking about something else. Do you want to know what?",
+     "es": "A Ebla le habían preguntado por la Biblia. Pero Ebla hablaba de otra cosa. ¿Quieres saber de qué?"
+    }
+   ],
+   "image": "w7",
+   "from": [
+    0.5,
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.4
+   ],
+   "after": 0.8,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Of sheep, above all. Of wool. Thousands and thousands of pieces of cloth, and who got each one. Of beer. Of the silver that came in, and the silver that went out.",
+     "es": "De ovejas, sobre todo. De lana. De miles y miles de telas, y de a quién le tocaba cada una. De cerveza. De la plata que entraba, y de la plata que salía."
+    }
+   ],
+   "image": "b3",
+   "from": [
+    0.75,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.85,
+    0.2,
+    0.4
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "What it says",
+    "es": "Lo que dice"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It gave orders to a good part of Syria. It had enemies, like Mari, down on the Euphrates. And messengers, who walked for weeks. We know the names of two who went more than a thousand kilometres, to a country that might be Egypt.",
+     "es": "Mandaba en buena parte de Siria. Tenía enemigos, como Mari, abajo en el Éufrates. Y mensajeros, que caminaban semanas. Sabemos el nombre de dos que hicieron más de mil kilómetros, hasta un país que quizá sea Egipto."
+    }
+   ],
+   "map": {
+    "year": -2300,
+    "from": [
+     38.5,
+     35.3,
+     5.6
+    ],
+    "to": [
+     38,
+     33.5,
+     4.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 2300 BC",
+     "es": "Hacia 2300 a. C."
+    },
+    "route": [
+     [
+      [
+       36.8,
+       35.8
+      ],
+      [
+       36.3,
+       34
+      ],
+      [
+       35.6,
+       32.5
+      ],
+      [
+       34.3,
+       31.3
+      ],
+      [
+       31.2,
+       30
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       36.8,
+       35.8
+      ],
+      "label": {
+       "en": "Ebla",
+       "es": "Ebla"
+      }
+     },
+     {
+      "at": [
+       40.89,
+       34.55
+      ],
+      "label": {
+       "en": "Mari",
+       "es": "Mari"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There's a treaty that even says how long a messenger can stay in your house. Ten days. And he has to bring his own food.",
+     "es": "Hay un tratado que dice hasta cuánto se puede quedar un mensajero en tu casa. Diez días. Y la comida se la trae él."
+    }
+   ],
+   "image": "c4",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.48,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And there's a wedding. King Ishar-damu marries Tabur-damu. First they pour oil on her head. Then he puts a veil on her. And they go to spend three weeks in the house of the dead, where the old kings are.",
+     "es": "Y hay una boda. El rey Ishar-damu se casa con Tabur-damu. Primero le echan aceite en la cabeza. Luego él le pone un velo. Y se van a pasar tres semanas a la casa de los muertos, donde están los reyes antiguos."
+    }
+   ],
+   "image": "b2",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.44,
+    0.55,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The wedding",
+    "es": "La boda"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They cry there for the dead. And when they've cried, a goddess gives the news.",
+     "es": "Allí lloran por los muertos. Y cuando ya han llorado, una diosa da la noticia."
+    }
+   ],
+   "image": "b5",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "A new king, a new queen.",
+     "es": "Un rey nuevo, una reina nueva."
+    }
+   ],
+   "image": "b5",
+   "from": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.6
+   ],
+   "after": 1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "At the parties there were singers, and acrobats. In the palace kitchen there were at least thirteen cooks, and all of them were women. In the lists there are women with the same salary as the men.",
+     "es": "En las fiestas había cantantes, y acróbatas. En la cocina del palacio había al menos trece cocineras, todas mujeres. En las listas hay mujeres con el mismo sueldo que los hombres."
+    }
+   ],
+   "image": "b2",
+   "from": [
+    0.8,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The last tablets are lists of food. They were written in the last months. Whoever wrote them went on counting rations. Then someone set fire to the palace. We're not sure who. Perhaps Akkad. Perhaps Mari.",
+     "es": "Las últimas tablillas son listas de comida. Se escribieron en los últimos meses. El que las escribía siguió contando raciones. Luego alguien le prendió fuego al palacio. No estamos seguros de quién. Quizá Acad. Quizá Mari."
+    }
+   ],
+   "map": {
+    "year": -2300,
+    "from": [
+     41,
+     34.5,
+     5
+    ],
+    "to": [
+     38,
+     35.4,
+     6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 2300 BC",
+     "es": "Hacia 2300 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       36.8,
+       35.8
+      ],
+      "label": {
+       "en": "Ebla",
+       "es": "Ebla"
+      }
+     },
+     {
+      "at": [
+       40.89,
+       34.55
+      ],
+      "label": {
+       "en": "Mari",
+       "es": "Mari"
+      }
+     },
+     {
+      "at": [
+       44.6,
+       32.55
+      ],
+      "label": {
+       "en": "Akkad",
+       "es": "Acad"
+      }
+     }
+    ]
+   },
+   "after": 1,
+   "chapter": {
+    "en": "The fire",
+    "es": "El fuego"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 2011 war came to Syria. The Italians had already gone. There were holes in the hill, tunnels, trenches. They dug with machines to sell what came out. Of the tablets in the museum in Idlib, some have been stolen or destroyed.",
+     "es": "En 2011 llegó la guerra a Siria. Los italianos ya no estaban. En la colina hubo hoyos, túneles, trincheras. Cavaban con máquinas para vender lo que saliera. De las tablillas del museo de Idlib, algunas las han robado o destruido."
+    }
+   ],
+   "image": "b4",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 2022 the archaeologists came back. They say that only a tenth of the city has been dug. So there may be more shelves down there, waiting.",
+     "es": "En 2022 volvieron los arqueólogos. Dicen que solo se ha excavado una décima parte de la ciudad. Así que ahí abajo puede haber más estanterías, esperando."
+    }
+   ],
+   "image": "b1",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.9
+   ],
+   "after": 0.6,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And when they appear, everybody will ask them to say something. That's why I like this one. A man from Ebla writes to a distant country. He sends some ropes, and two wagons made of good wood. And he starts like this.",
+     "es": "Y cuando aparezcan, todo el mundo les pedirá que digan algo. Por eso me gusta esta. Un hombre de Ebla escribe a un país lejano. Manda unas cuerdas, y dos carros de madera buena. Y dice esto."
+    }
+   ],
+   "map": {
+    "year": -2300,
+    "from": [
+     40,
+     35.6,
+     5.4
+    ],
+    "to": [
+     43,
+     35.9,
+     5.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 2300 BC",
+     "es": "Hacia 2300 a. C."
+    },
+    "route": [
+     [
+      [
+       36.8,
+       35.8
+      ],
+      [
+       38.5,
+       36.4
+      ],
+      [
+       41.06,
+       36.67
+      ],
+      [
+       43.2,
+       36.3
+      ],
+      [
+       45.5,
+       36.0
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       36.8,
+       35.8
+      ],
+      "label": {
+       "en": "Ebla",
+       "es": "Ebla"
+      }
+     },
+     {
+      "at": [
+       45.5,
+       36.0
+      ],
+      "label": {
+       "en": "Hamazi",
+       "es": "Hamazi"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The letter",
+    "es": "La carta"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "I am your brother, and you are my brother.",
+     "es": "Yo soy tu hermano, y tú eres mi hermano."
+    }
+   ],
+   "image": "w1",
+   "from": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.38,
+    0.6,
+    1
+   ],
+   "after": 3,
+   "quote": 1,
+   "music": "02_parejo"
+  }
+ ]
+}
