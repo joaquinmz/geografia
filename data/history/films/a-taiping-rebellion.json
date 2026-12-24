@@ -1,0 +1,554 @@
+{
+ "id": "a-taiping-rebellion",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Taiping Heavenly Kingdom": "#c9a24a"
+ },
+ "images": {
+  "sala": {
+   "file": "Writing_on_side_of_examination_hall_buildings,_by_Harold_Stephen_Bucklin,_c._1923-1924,_from_the_Digital_Commonwealth_-_commonwealth_nc583f05m.jpg",
+   "author": "Harold Stephen Bucklin",
+   "license": "Public domain",
+   "caption": {
+    "en": "An old examination hall, about 1923",
+    "es": "Un antiguo recinto de exámenes, hacia 1923"
+   }
+  },
+  "examen": {
+   "file": "劉綸試卷.jpg",
+   "author": "Liu Lun",
+   "license": "Public domain",
+   "caption": {
+    "en": "A real exam paper, 18th century",
+    "es": "Un examen de verdad, siglo XVIII"
+   }
+  },
+  "hong": {
+   "file": "Alleged_engraving_of_Hong_Xiuquan_(full).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hong Xiuquan, as Europe imagined him",
+    "es": "Hong Xiuquan, como lo imaginaba Europa"
+   }
+  },
+  "tunica": {
+   "file": "Hong_Xiuquan's_Silk_Dragon_Robe_(10151794584).jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "His silk robe",
+    "es": "Su túnica de seda"
+   }
+  },
+  "trono": {
+   "file": "Heavenly_king's_throne.jpg",
+   "author": "Gisling",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The throne in Nanjing, rebuilt",
+    "es": "El trono de Nankín, reconstruido"
+   }
+  },
+  "jinling": {
+   "file": "Regaining_Jinling.jpg",
+   "author": "Wu Youru",
+   "license": "Public domain",
+   "caption": {
+    "en": "The fall of Nanjing, painted in 1886",
+    "es": "La caída de Nankín, pintada en 1886"
+   }
+  },
+  "jinling2": {
+   "file": "Regaining_of_Jinling,_the_first_scene.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The attack on Nanjing, by the winners",
+    "es": "El ataque a Nankín, por los vencedores"
+   }
+  },
+  "suzhou": {
+   "file": "Occupation_of_Suzhou_city.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The war reaches Suzhou",
+    "es": "La guerra llega a Suzhou"
+   }
+  },
+  "anqing": {
+   "file": "Regaining_the_Provincial_City_Anqing2.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The siege of Anqing",
+    "es": "El asedio de Anqing"
+   }
+  },
+  "rio": {
+   "file": "Naval_battle_between_Taiping-Qing_on_Yangtze.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A battle on the Yangtze",
+    "es": "Una batalla en el Yangtsé"
+   }
+  },
+  "hijo": {
+   "file": "Capturing_of_Hong_Fuzhen.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The capture of the young king",
+    "es": "La captura del joven rey"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Canton, southern China, 1837. In a place like this one there are thousands of small rooms, in rows. Every row has its own sign, so that you can find yours. In each room there is a man with a brush. It is an exam. If you pass, you will be rich, and so will your whole family. Fewer than one in a hundred pass.",
+     "es": "Cantón, sur de China, 1837. En un sitio como este hay miles de cuartitos en fila. Cada fila tiene su signo, para que encuentres la tuya. En cada cuarto hay un hombre con un pincel. Es un examen. Si apruebas, serás rico, y toda tu familia también. Aprueba menos de uno de cada cien."
+    }
+   ],
+   "image": "sala",
+   "from": [
+    0.3,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Hong Xiuquan is a village teacher, and he has just failed for the third time. He is so ill that they have to carry him home. Because of this man, more than twenty million people are going to die.",
+     "es": "Hong Xiuquan es maestro de pueblo, y acaba de suspender por tercera vez. Está tan enfermo que tienen que llevarlo a casa. Por culpa de este hombre van a morir más de veinte millones de personas."
+    }
+   ],
+   "image": "hong",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Taiping Rebellion",
+    "es": "La rebelión Taiping"
+   },
+   "subtitle": {
+    "en": "The student who failed",
+    "es": "El alumno que suspendió"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "In bed, he had a dream. He was in heaven, and there was an old man with a golden beard, in a black robe, who was crying. People have forgotten me, the old man said. He gave him a sword. And a man that he called his elder brother stood beside him.",
+     "es": "En la cama tuvo un sueño. Estaba en el cielo, y había un anciano de barba dorada, con una túnica negra, que lloraba. La gente me ha olvidado, decía el anciano. Le dio una espada. Y a su lado estaba un hombre al que llamaba hermano mayor."
+    }
+   ],
+   "image": "tunica",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "chapter": {
+    "en": "The dream",
+    "es": "El sueño"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He got better, and he went back to his school. Six years later, he took the exam again. He failed again.",
+     "es": "Se puso bien y volvió a su escuela. Seis años después se presentó otra vez al examen. Volvió a suspender."
+    }
+   ],
+   "image": "examen",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And then he found a small book at home. A Christian had given it to him in the street, years before, outside the exam, and he had hardly looked at it. Now he read it. And he understood the dream. The old man was God. The elder brother was Jesus. So he was the younger one.",
+     "es": "Y entonces encontró en casa un librito. Se lo había dado un cristiano en la calle, años antes, a la salida del examen, y él apenas lo había mirado. Ahora lo leyó. Y entendió el sueño. El anciano era Dios. El hermano mayor era Jesús. Así que él era el pequeño."
+    }
+   ],
+   "image": "hong",
+   "from": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "It sounds like madness. But it was a good time for it. China had lost a war to the British. There was hunger, there was opium, and there were too many people for the land. The poor came to listen to him. He told them that everybody would share the land, and that nobody would be hungry.",
+     "es": "Suena a locura. Pero era buen momento para ella. China había perdido una guerra con los británicos. Había hambre, había opio, y demasiada gente para tan poca tierra. Los pobres fueron a escucharlo. Les dijo que la tierra sería de todos y que nadie pasaría hambre."
+    }
+   ],
+   "image": "rio",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The kingdom",
+    "es": "El reino"
+   },
+   "music": "06_intenso",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 1851 he took a name, the Heavenly King. They started in the south with a few thousand people. They cut off the long hair that the emperor made every man wear. Two years later, they were half a million, and they took Nanjing.",
+     "es": "En 1851 tomó un nombre, el Rey Celestial. Empezaron en el sur con unos miles. Se quitaron la coleta que el emperador obligaba a llevar a todos los hombres. Dos años después eran medio millón, y tomaron Nankín."
+    }
+   ],
+   "map": {
+    "year": 1855,
+    "from": [
+     110.5,
+     24,
+     5
+    ],
+    "to": [
+     114,
+     29.5,
+     4
+    ],
+    "route": [
+     [
+      110.1,
+      23.4
+     ],
+     [
+      110.5,
+      24.2
+     ],
+     [
+      111,
+      26.2
+     ],
+     [
+      112.9,
+      28.2
+     ],
+     [
+      114.3,
+      30.6
+     ],
+     [
+      116,
+      29.7
+     ],
+     [
+      117,
+      30.5
+     ],
+     [
+      118.8,
+      32.05
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       110.1,
+       23.4
+      ],
+      "label": {
+       "en": "Jintian",
+       "es": "Jintian"
+      }
+     },
+     {
+      "at": [
+       118.8,
+       32.05
+      ],
+      "label": {
+       "en": "Nanjing",
+       "es": "Nankín"
+      }
+     }
+    ],
+    "date": {
+     "en": "1851–1853",
+     "es": "1851–1853"
+    }
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Nanjing became the Heavenly Capital. Women could be soldiers, and work for the government. Nobody was allowed to bind their feet. There was no opium, and no alcohol. And men and women had to live apart, even if they were married. The king had dozens of wives.",
+     "es": "Nankín se convirtió en la Capital Celestial. Las mujeres podían ser soldados y trabajar para el gobierno. A nadie se le permitía vendarles los pies. No había opio ni alcohol. Y hombres y mujeres tenían que vivir separados, aunque estuvieran casados. El rey tenía decenas de esposas."
+    }
+   ],
+   "image": "trono",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "music": "02_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And now that he is king, what is the first thing that a new kingdom needs? He has soldiers, and he has a palace. He needs people who can run it. You are Hong. How do you choose them?",
+     "es": "Y ahora que es rey, ¿qué es lo primero que necesita un reino nuevo? Tiene soldados y tiene palacio. Le falta gente que lo dirija. Tú eres Hong. ¿Cómo la eliges?"
+    }
+   ],
+   "image": "trono",
+   "from": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.55
+   ],
+   "ask": {
+    "q": {
+     "en": "How do you choose?",
+     "es": "¿Cómo eliges?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "With an exam",
+       "es": "Con un examen"
+      },
+      "echo": {
+       "en": "Of course. He set his own exam. The questions were about his Bible, and women could take it too. This time, he was the one who marked it.",
+       "es": "Claro. Puso su propio examen. Las preguntas eran sobre su Biblia, y también podían presentarse mujeres. Esta vez, el que corregía era él."
+      }
+     },
+     {
+      "text": {
+       "en": "Anything but an exam",
+       "es": "Todo menos un examen"
+      },
+      "echo": {
+       "en": "You would think so. He set an exam. The questions were about his Bible, and women could take it too. This time, he was the one who marked it.",
+       "es": "Eso pensaría cualquiera. Puso un examen. Las preguntas eran sobre su Biblia, y también podían presentarse mujeres. Esta vez, el que corregía era él."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Then he shut himself in his palace, and he wrote poems. His generals fought each other. In 1856, one of them said that God spoke through him, and that God was angry with Hong. Within a few weeks, he was dead, and so were thousands of his people.",
+     "es": "Luego se encerró en su palacio a escribir poemas. Sus generales lucharon entre ellos. En 1856, uno dijo que Dios hablaba por su boca y que estaba enfadado con Hong. En unas semanas estaba muerto, y con él miles de los suyos."
+    }
+   ],
+   "image": "suzhou",
+   "from": [
+    0.25,
+    0.42,
+    0.82
+   ],
+   "to": [
+    0.65,
+    0.42,
+    0.78
+   ],
+   "chapter": {
+    "en": "The mark",
+    "es": "La nota"
+   },
+   "music": "01_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The emperor’s best general was called Zeng Guofan. He was a scholar, and he had passed all his exams. He did not hurry. He closed the river, one town at a time, and he let hunger do the work.",
+     "es": "El mejor general del emperador se llamaba Zeng Guofan. Era un erudito, y había aprobado todos sus exámenes. No tuvo prisa. Fue cerrando el río, ciudad a ciudad, y dejó trabajar al hambre."
+    }
+   ],
+   "image": "anqing",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "By 1864, there was no food in Nanjing. Eat what God sends, said the king. He pulled weeds out of the palace garden, and he ate them. He died in June. A month later, the wall came down.",
+     "es": "En 1864 ya no había comida en Nankín. Comed lo que Dios envíe, dijo el rey. Arrancó malas hierbas del jardín del palacio y se las comió. Murió en junio. Un mes después cayó la muralla."
+    }
+   ],
+   "image": "jinling2",
+   "from": [
+    0.3,
+    0.42,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.48,
+    0.8
+   ],
+   "music": "06_intenso",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "It had lasted fourteen years. At least twenty million people were dead, most of them from hunger and disease. It may be the worst civil war that there has ever been. In Europe, almost nobody noticed.",
+     "es": "Había durado catorce años. Habían muerto al menos veinte millones de personas, casi todas de hambre y de enfermedad. Quizá sea la peor guerra civil que ha habido nunca. En Europa, casi nadie se enteró."
+    }
+   ],
+   "image": "jinling",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "cut": "hit",
+   "music": "01_parejo",
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "His son was fourteen. They caught him in the mountains. He said that he had never wanted to be king. He said that he would like to study, and take the exams. They killed him too.",
+     "es": "Su hijo tenía catorce años. Lo atraparon en las montañas. Dijo que él nunca había querido ser rey. Dijo que le gustaría estudiar y presentarse a los exámenes. A él también lo mataron."
+    }
+   ],
+   "image": "hijo",
+   "from": [
+    0.3,
+    0.42,
+    0.82
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.75
+   ],
+   "music": "09_parejo",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "They dug up his father, and they burned him, and they fired the ashes out of a cannon, so that he would not have a grave.",
+     "es": "A su padre lo desenterraron, lo quemaron y dispararon las cenizas con un cañón, para que no tuviera tumba."
+    }
+   ],
+   "image": "tunica",
+   "from": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The exams went on until 1905. Nobody has ever found out what he wrote.",
+     "es": "Los exámenes siguieron hasta 1905. Nadie ha averiguado nunca qué escribió."
+    }
+   ],
+   "image": "sala",
+   "from": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.86
+   ],
+   "after": 4.2
+  }
+ ]
+}

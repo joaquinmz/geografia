@@ -1,0 +1,516 @@
+{
+ "id": "a-cuban-missile-crisis",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Communist Cuba": "#c25b4a"
+ },
+ "images": {
+  "sub": {
+   "file": "Soviet_b-59_submarine.jpg",
+   "author": "U.S. Navy",
+   "license": "Public domain",
+   "caption": {
+    "en": "The submarine B-59, 28 or 29 October 1962",
+    "es": "El submarino B-59, 28 o 29 de octubre de 1962"
+   }
+  },
+  "arkhipov": {
+   "file": "Vasili_Arkhipov.jpg",
+   "author": "Olga Arkhipova",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Vasily Arkhipov",
+    "es": "Vasili Arjípov"
+   }
+  },
+  "fotou2": {
+   "file": "Cubacrisis_17_Oct_1962.jpg",
+   "author": "U.S. Air Force",
+   "license": "Public domain",
+   "caption": {
+    "en": "The missiles, seen from a spy plane",
+    "es": "Los misiles, vistos desde un avión espía"
+   }
+  },
+  "excomm": {
+   "file": "EXCOMM_meeting,_Cuban_Missile_Crisis,_29_October_1962.jpg",
+   "author": "Cecil Stoughton",
+   "license": "Public domain",
+   "caption": {
+    "en": "The president and his advisers, October 1962",
+    "es": "El presidente y sus asesores, octubre de 1962"
+   }
+  },
+  "kennedy": {
+   "file": "Signing_Cuba_Quarantine_Proclamation._President_Kennedy._White_House,_Oval_Office._-_NARA_-_194218.jpg",
+   "author": "Robert L. Knudsen",
+   "license": "Public domain",
+   "caption": {
+    "en": "Kennedy signs the blockade",
+    "es": "Kennedy firma el bloqueo"
+   }
+  },
+  "neptune": {
+   "file": "P-2H_Neptune_over_Soviet_ship_Oct_1962.jpg",
+   "author": "U.S. Navy",
+   "license": "Public domain",
+   "caption": {
+    "en": "An American plane over a Soviet ship",
+    "es": "Un avión estadounidense sobre un barco soviético"
+   }
+  },
+  "barry": {
+   "file": "P-3A_VP-44_over_USS_Barry_(DD-933)_and_Metallurg_Anosov_during_Cuban_Missile_Crisis_1962.jpg",
+   "author": "U.S. Navy",
+   "license": "Public domain",
+   "caption": {
+    "en": "A destroyer beside a Soviet ship",
+    "es": "Un destructor junto a un barco soviético"
+   }
+  },
+  "jupiter": {
+   "file": "Jupiter_emplacement.jpg",
+   "author": "U.S. Air Force",
+   "license": "Public domain",
+   "caption": {
+    "en": "An American missile, ready to fire",
+    "es": "Un misil estadounidense, listo para disparar"
+   }
+  },
+  "protesta": {
+   "file": "Hyde_Park_Protesters_October_1962_during_the_Cuban_Missile_Crisis.jpg",
+   "author": "Don O'Brien",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "London, October 1962",
+    "es": "Londres, octubre de 1962"
+   }
+  },
+  "tumba": {
+   "file": "Vasily_Arkhipov's_tombstone.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "His grave, near Moscow",
+    "es": "Su tumba, cerca de Moscú"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "October 1962, the Atlantic. These men have just come up for air. Two days ago, they thought that the Third World War had begun, above their heads. They had a nuclear torpedo. And their captain gave the order to get it ready.",
+     "es": "Octubre de 1962, el Atlántico. Estos hombres acaban de salir a respirar. Hace dos días creían que había empezado la Tercera Guerra Mundial, encima de sus cabezas. Tenían un torpedo nuclear. Y su capitán dio la orden de prepararlo."
+    }
+   ],
+   "image": "sub",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.58,
+    0.55
+   ],
+   "music": "01_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He needed the others to agree. This one did not. Nobody in Washington knew about it, and for forty years, almost nobody else did.",
+     "es": "Necesitaba que los demás estuvieran de acuerdo. Este no lo estuvo. En Washington no lo supo nadie, y durante cuarenta años, casi nadie más."
+    }
+   ],
+   "image": "arkhipov",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Cuban Missile Crisis",
+    "es": "La crisis de los misiles"
+   },
+   "subtitle": {
+    "en": "The third man",
+    "es": "El tercer hombre"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "It begins with a photograph. On the fourteenth of October, a spy plane flies over Cuba. The next day, somebody in an office looks through a glass, and sees some long shapes under the trees. They are Soviet missiles. They can reach Washington.",
+     "es": "Empieza con una foto. El catorce de octubre, un avión espía sobrevuela Cuba. Al día siguiente, alguien en una oficina mira con una lupa y ve unas formas alargadas debajo de los árboles. Son misiles soviéticos. Pueden llegar a Washington."
+    }
+   ],
+   "image": "fotou2",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "chapter": {
+    "en": "The room",
+    "es": "La sala"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The president calls a few men to a room. Most of them want to bomb Cuba at once. Nobody tells them that there are already nuclear weapons on the island, because nobody knows.",
+     "es": "El presidente reúne a unos cuantos hombres en una sala. Casi todos quieren bombardear Cuba enseguida. Nadie les dice que en la isla ya hay armas nucleares, porque nadie lo sabe."
+    }
+   ],
+   "image": "excomm",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Kennedy does something slower. He puts a ring of ships around the island. No more weapons may pass. On television he calls it a quarantine, because a blockade is an act of war. A hundred million people are watching.",
+     "es": "Kennedy hace algo más lento. Pone un anillo de barcos alrededor de la isla. No pueden pasar más armas. En la televisión lo llama cuarentena, porque un bloqueo es un acto de guerra. Lo ven cien millones de personas."
+    }
+   ],
+   "image": "kennedy",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "That week, people all over the world bought food, and said goodbye to each other in a strange way. In Moscow, almost nobody was told how serious it was.",
+     "es": "Aquella semana, gente de todo el mundo compró comida y se despidió de una forma extraña. En Moscú, a casi nadie le contaron lo grave que era."
+    }
+   ],
+   "image": "protesta",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "music": "09_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And under the water, there were four Soviet submarines, on the way to Cuba. They had been built for the cold north. Here, inside, it was over fifty degrees. The batteries were dying. There was a little water a day for each man, and they fainted, one after another.",
+     "es": "Y bajo el agua había cuatro submarinos soviéticos de camino a Cuba. Estaban hechos para el frío del norte. Aquí, dentro, hacía más de cincuenta grados. Las baterías se agotaban. Había un poco de agua al día para cada uno, y se desmayaban, uno detrás de otro."
+    }
+   ],
+   "map": {
+    "year": 1962,
+    "from": [
+     -30,
+     48,
+     2
+    ],
+    "to": [
+     -74,
+     26,
+     3.7
+    ],
+    "route": [
+     [
+      20,
+      71
+     ],
+     [
+      -5,
+      64
+     ],
+     [
+      -20,
+      55
+     ],
+     [
+      -40,
+      42
+     ],
+     [
+      -60,
+      30
+     ],
+     [
+      -66,
+      26.5
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -66,
+       26.5
+      ],
+      "label": {
+       "en": "B-59",
+       "es": "B-59"
+      }
+     },
+     {
+      "at": [
+       -82.4,
+       23.1
+      ],
+      "label": {
+       "en": "Havana",
+       "es": "La Habana"
+      }
+     }
+    ],
+    "date": {
+     "en": "27 October 1962",
+     "es": "27 de octubre de 1962"
+    }
+   },
+   "chapter": {
+    "en": "The submarine",
+    "es": "El submarino"
+   },
+   "music": "01_parejo",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Then the ships found one of them. They dropped small charges, as a signal. Come up. They had told Moscow what the signal meant. Moscow had not told the submarine. One of the men said that it was like sitting in a barrel, while somebody hits it with a hammer. For hours.",
+     "es": "Entonces los barcos encontraron uno. Soltaron cargas pequeñas, como señal. Subid. Le habían explicado a Moscú lo que significaba la señal. Moscú no se lo había explicado al submarino. Uno de los hombres dijo que era como estar sentado en un barril mientras alguien lo golpea con un martillo. Durante horas."
+    }
+   ],
+   "image": "barry",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "music": "06_intenso",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "They have had no news for days. Perhaps the war has already started. The captain says, we will die, but we will sink them all. We will not disgrace our navy. You are Arkhipov. You are tired, and you cannot breathe.",
+     "es": "Llevan días sin noticias. Quizá la guerra ya ha empezado. El capitán dice, moriremos, pero los hundiremos a todos. No vamos a avergonzar a nuestra Marina. Tú eres Arjípov. Estás cansado y no puedes respirar."
+    }
+   ],
+   "image": "arkhipov",
+   "from": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you say?",
+     "es": "¿Qué dices?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Fire",
+       "es": "Fuego"
+      },
+      "echo": {
+       "en": "He said no. We do not know the exact words. The men who were there tell it differently. But somebody calmed the captain down, and nearly all of them say that it was Arkhipov. They went up.",
+       "es": "Dijo que no. No sabemos las palabras exactas. Los que estaban allí lo cuentan de forma distinta. Pero alguien calmó al capitán, y casi todos dicen que fue Arjípov. Subieron."
+      }
+     },
+     {
+      "text": {
+       "en": "No. We go up",
+       "es": "No. Subimos"
+      },
+      "echo": {
+       "en": "That is what he said, more or less. The men who were there tell it differently. But somebody calmed the captain down, and nearly all of them say that it was Arkhipov. They went up.",
+       "es": "Eso es lo que dijo, más o menos. Los que estaban allí lo cuentan de forma distinta. Pero alguien calmó al capitán, y casi todos dicen que fue Arjípov. Subieron."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "There were American ships all round them, and lights in their eyes. There was no war. So they filled the submarine with air, and in the night, they left.",
+     "es": "Había barcos estadounidenses por todas partes, y focos en los ojos. No había guerra. Así que llenaron el submarino de aire y, de noche, se marcharon."
+    }
+   ],
+   "image": "sub",
+   "from": [
+    0.52,
+    0.56,
+    0.55
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "music": "02_parejo",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "That same day, a pilot had been shot down over Cuba, and the generals wanted to answer. It was called Black Saturday. That night, the president’s brother went to see the Soviet ambassador, and they made a deal.",
+     "es": "Ese mismo día habían derribado a un piloto sobre Cuba, y los generales querían responder. Lo llamaron el sábado negro. Aquella noche, el hermano del presidente fue a ver al embajador soviético, y llegaron a un acuerdo."
+    }
+   ],
+   "image": "neptune",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The deal",
+    "es": "El trato"
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The missiles leave Cuba. America promises not to invade. And later, very quietly, America takes its own missiles out of Turkey. That last part was a secret. So for years, the world learned that Kennedy had won because he did not move.",
+     "es": "Los misiles se van de Cuba. Estados Unidos promete no invadirla. Y más tarde, sin hacer ruido, Estados Unidos retira los suyos de Turquía. Esa última parte era secreta. Así que durante años el mundo aprendió que Kennedy había ganado porque no se movió."
+    }
+   ],
+   "image": "jupiter",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.31,
+    0.42,
+    0.65
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "When the submarine got home, nobody thanked them. The Americans had seen them, and that was a disgrace. It would have been better, an admiral said, if you had gone down with your ship.",
+     "es": "Cuando el submarino volvió a casa, nadie les dio las gracias. Los estadounidenses los habían visto, y eso era una vergüenza. Habría sido mejor, dijo un almirante, que os hubierais hundido con el barco."
+    }
+   ],
+   "image": "arkhipov",
+   "from": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "music": "01_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "He never talked about it much. He died in 1998. Four years later, some old enemies met in Havana, and the story came out. That is how they found out.",
+     "es": "Nunca habló mucho de ello. Murió en 1998. Cuatro años después, unos viejos enemigos se reunieron en La Habana, y contaron la historia. Así se enteraron."
+    }
+   ],
+   "image": "tumba",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "music": "09_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "We remember that crisis as a conversation between two powerful men. Look at the ones standing here. You cannot see which one he is.",
+     "es": "Recordamos aquella crisis como una conversación entre dos hombres poderosos. Mira a los que están aquí de pie. No se sabe cuál es él."
+    }
+   ],
+   "image": "sub",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.6,
+    0.38
+   ],
+   "after": 4.2
+  }
+ ]
+}
