@@ -1,0 +1,637 @@
+{
+ "id": "39-reforma",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "puerta": {
+   "file": "Wittenberg_Thesentuer_Schlosskirche.JPG",
+   "author": "AlterVista",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The church door of Wittenberg today",
+    "es": "La puerta de la iglesia de Wittenberg, hoy"
+   }
+  },
+  "clavo": {
+   "file": "Der_Anschlag_von_Luthers_95_Thesen.jpg",
+   "author": "Julius Hübner",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Ninety-five Theses, by Julius Hübner",
+    "es": "Las 95 tesis, de Julius Hübner"
+   }
+  },
+  "monje": {
+   "file": "Portrait_of_Martin_Luther_as_an_Augustinian_Monk.jpg",
+   "author": "Lucas Cranach the Elder",
+   "license": "Public domain",
+   "caption": {
+    "en": "Luther as a monk, by Lucas Cranach",
+    "es": "Lutero de monje, de Lucas Cranach"
+   }
+  },
+  "caja": {
+   "file": "Tetzel_Kasten.JPG",
+   "author": "EnergyTurn",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A chest for the money of indulgences",
+    "es": "Un arca para el dinero de las indulgencias"
+   }
+  },
+  "tesis": {
+   "file": "Luther_95_Thesen.png",
+   "author": "Martin Luther",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Theses, printed in 1517",
+    "es": "Las tesis, impresas en 1517"
+   }
+  },
+  "mofa": {
+   "file": "Christ_mocked_-_pope_venerated.jpg",
+   "author": "Lucas Cranach the Elder",
+   "license": "Public domain",
+   "caption": {
+    "en": "Christ is mocked, the pope is adored: a pamphlet by Cranach",
+    "es": "Se burlan de Cristo, adoran al papa: panfleto de Cranach"
+   }
+  },
+  "worms": {
+   "file": "Luther_at_the_Diet_of_Worms.jpg",
+   "author": "Anton von Werner",
+   "license": "Public domain",
+   "caption": {
+    "en": "Luther at Worms, by Anton von Werner",
+    "es": "Lutero en Worms, de Anton von Werner"
+   }
+  },
+  "castillo": {
+   "file": "Wartburg_Eisenach_DSCN3512.jpg",
+   "author": "Robert Scarth",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Wartburg Castle, Germany",
+    "es": "Castillo de Wartburg, Alemania"
+   }
+  },
+  "jorge": {
+   "file": "Lucas_Cranach_d.Ä._-_Bildnis_Luthers_als_Junker_Jörg_(Leipzig).jpg",
+   "author": "Lucas Cranach the Elder",
+   "license": "Public domain",
+   "caption": {
+    "en": "Luther in hiding, with a beard, by Cranach",
+    "es": "Lutero escondido, con barba, de Cranach"
+   }
+  },
+  "cuarto": {
+   "file": "WartburgLutherstube1900.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The room of Luther in the castle",
+    "es": "El cuarto de Lutero en el castillo"
+   }
+  },
+  "biblia": {
+   "file": "Lutherbibel.jpg",
+   "author": "Torsten Schleese",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Bible of Luther",
+    "es": "La Biblia de Lutero"
+   }
+  },
+  "katharina": {
+   "file": "Lucas_Cranach_d.Ä._-_Bildnis_der_Katharina_von_Bora_(Christie’s_2001).jpg",
+   "author": "Lucas Cranach the Elder",
+   "license": "Public domain",
+   "caption": {
+    "en": "Katharina von Bora, by Cranach",
+    "es": "Catalina de Bora, de Cranach"
+   }
+  },
+  "viejo": {
+   "file": "Lucas_Cranach_d.Ä._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+   "author": "Lucas Cranach the Elder",
+   "license": "Public domain",
+   "caption": {
+    "en": "Luther in 1528, by Cranach",
+    "es": "Lutero en 1528, de Cranach"
+   }
+  },
+  "enrique": {
+   "file": "1491_Henry_VIII.jpg",
+   "author": "Joos van Cleve",
+   "license": "Public domain",
+   "caption": {
+    "en": "Henry VIII of England",
+    "es": "Enrique VIII de Inglaterra"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "You know this story. In October 1517, an angry monk walks up to this door, with a hammer, and Europe breaks in two.",
+     "es": "Conoces esta historia. En octubre de 1517, un monje furioso llega a esta puerta con un martillo, y Europa se parte en dos."
+    }
+   ],
+   "image": "puerta",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.65
+   ],
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But nobody who was there ever wrote about a hammer. What we know is quieter. He sent a letter. He wanted to talk.",
+     "es": "Pero nadie que estuviera allí habló nunca de un martillo. Lo que sabemos es más tranquilo. Mandó una carta. Quería hablar."
+    }
+   ],
+   "image": "clavo",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.35,
+    0.65
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Reformation",
+    "es": "La Reforma"
+   },
+   "subtitle": {
+    "en": "Words that got away",
+    "es": "Palabras que se escaparon"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Martin Luther became a monk because of a storm. The lightning fell so close that he shouted a promise to a saint. He kept it, and then he spent years afraid of God.",
+     "es": "Martín Lutero se hizo monje por una tormenta. El rayo cayó tan cerca que le gritó una promesa a una santa. La cumplió, y luego pasó años con miedo a Dios."
+    }
+   ],
+   "image": "monje",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "chapter": {
+    "en": "The letter",
+    "es": "La carta"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Meanwhile, the pope needed money for a new church in Rome. So a preacher came to Germany, selling forgiveness. When the coin rings in the box, people said, a soul flies out of the fire.",
+     "es": "Mientras tanto, el papa necesitaba dinero para una iglesia nueva en Roma. Así que un predicador recorría Alemania vendiendo perdón. Cuando suena la moneda en el arca, decían, un alma sale del fuego."
+    }
+   ],
+   "image": "caja",
+   "from": [
+    0.55,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Luther wrote ninety-five short arguments against it, in Latin, for professors. Number eighty-six asks why the pope, who is so rich, does not pay for his church himself.",
+     "es": "Lutero escribió noventa y cinco argumentos en contra, en latín, para profesores. El 86 pregunta por qué el papa, que es tan rico, no paga él mismo su iglesia."
+    }
+   ],
+   "image": "tesis",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then somebody gave it to a printer. Somebody else put it into German. Within weeks, it was everywhere.",
+     "es": "Entonces alguien se lo dio a un impresor. Otro lo pasó al alemán. En unas semanas estaba en todas partes."
+    }
+   ],
+   "image": "tesis",
+   "from": [
+    0.5,
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "cut": "hit",
+   "music": "06_intenso",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "The printers loved him. He wrote fast, and he was funny, and he was rude. And for people who could not read, there were pictures.",
+     "es": "A los impresores les encantaba. Escribía rápido, tenía gracia y era maleducado. Y para quien no sabía leer, había dibujos."
+    }
+   ],
+   "image": "mofa",
+   "from": [
+    0.27,
+    0.45,
+    0.85
+   ],
+   "to": [
+    0.74,
+    0.45,
+    0.75
+   ],
+   "chapter": {
+    "en": "The answer",
+    "es": "La respuesta"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1521, he was called to the city of Worms, in front of the emperor. His books were on a table. Are these yours, they asked him. And do you take them back?",
+     "es": "En 1521 lo llamaron a la ciudad de Worms, ante el emperador. Sus libros estaban sobre una mesa. ¿Son tuyos?, le preguntaron. ¿Y te retractas?"
+    }
+   ],
+   "image": "worms",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "ask": {
+    "q": {
+     "en": "A hundred years before, a man who said no had been burned alive. What does Luther say?",
+     "es": "Cien años antes, a un hombre que dijo que no lo quemaron vivo. ¿Qué dice Lutero?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "“I need a day”",
+       "es": "«Necesito un día»"
+      },
+      "echo": {
+       "en": "Yes. That was his first answer. He was afraid.",
+       "es": "Sí. Esa fue su primera respuesta. Tenía miedo."
+      }
+     },
+     {
+      "text": {
+       "en": "“No”",
+       "es": "«No»"
+      },
+      "echo": {
+       "en": "Not yet. First, he asked for one more day.",
+       "es": "Todavía no. Primero pidió un día más."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The next day, he said it. I cannot, and I will not. It is not safe to act against your conscience. God help me.",
+     "es": "Al día siguiente lo dijo. No puedo ni quiero. No es seguro ir contra la propia conciencia. Que Dios me ayude."
+    }
+   ],
+   "image": "worms",
+   "from": [
+    0.62,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.63,
+    0.33,
+    0.4
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Now anybody could kill him, by law. On the road home, masked men on horses pulled him out of his carriage, and he disappeared.",
+     "es": "Ahora cualquiera podía matarlo legalmente. De vuelta a casa, unos jinetes enmascarados se lo llevaron, y desapareció."
+    }
+   ],
+   "image": "castillo",
+   "from": [
+    0.7,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.4,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They were friends. He grew a beard, and he hid in a castle, under another name.",
+     "es": "Eran amigos. Se dejó barba y se escondió en un castillo."
+    }
+   ],
+   "image": "jorge",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "And in this room, he did the most dangerous thing of all. He put the New Testament into German. Now a farmer could open it, and check.",
+     "es": "Y en este cuarto hizo lo más peligroso de todo. Tradujo el Nuevo Testamento al alemán. Ahora un campesino podía abrirlo y comprobarlo."
+    }
+   ],
+   "image": "cuarto",
+   "from": [
+    0.15,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.55,
+    0.8
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "And the farmers did. It did not say anything about lords. So in 1525, they rose up, in the name of the Gospel.",
+     "es": "Y los campesinos lo hicieron. En 1525 se levantaron contra sus señores, en nombre del Evangelio."
+    }
+   ],
+   "image": "biblia",
+   "from": [
+    0.72,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.62,
+    0.4,
+    0.6
+   ],
+   "chapter": {
+    "en": "The readers",
+    "es": "Los lectores"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Luther was horrified. That was not what he had meant. He told the princes to kill them like mad dogs. And they did, by the thousands.",
+     "es": "Lutero se horrorizó. No era eso lo que quería decir. Pidió a los príncipes que los mataran como a perros rabiosos. Y lo hicieron, a miles."
+    }
+   ],
+   "image": "viejo",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.52,
+    0.3,
+    0.5
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "Some readers were luckier. Twelve nuns read him, and ran away from their convent, hidden among barrels of fish. He married one of them.",
+     "es": "Otros lectores tuvieron más suerte. Doce monjas huyeron de su convento con su ayuda, escondidas entre barriles de arenques. Él se casó con una."
+    }
+   ],
+   "image": "katharina",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.48,
+    0.3,
+    0.6
+   ],
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In England, a king wanted a new wife, and found the new ideas very useful. In Geneva, a Frenchman called Calvin went much further. Nobody asked Luther any more.",
+     "es": "En Inglaterra, un rey que quería otra esposa rompió con Roma. En Ginebra, un francés llamado Calvino fue por su propio camino. Ya nadie le preguntaba a Lutero."
+    }
+   ],
+   "image": "enrique",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.52,
+    0.25,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "By the time he died, in 1546, Europe had two kinds of Christians. For a hundred years, they would kill each other over it.",
+     "es": "Cuando murió, en 1546, Europa tenía dos clases de cristianos. Se matarían por ello durante un siglo."
+    }
+   ],
+   "map": {
+    "year": 1540,
+    "from": [
+     10,
+     50,
+     3.6
+    ],
+    "to": [
+     8,
+     51,
+     3
+    ],
+    "marks": [
+     {
+      "at": [
+       12.65,
+       51.87
+      ],
+      "label": {
+       "en": "Wittenberg",
+       "es": "Wittenberg"
+      }
+     },
+     {
+      "at": [
+       8.36,
+       49.63
+      ],
+      "label": {
+       "en": "Worms",
+       "es": "Worms"
+      }
+     },
+     {
+      "at": [
+       6.14,
+       46.2
+      ],
+      "label": {
+       "en": "Geneva",
+       "es": "Ginebra"
+      }
+     },
+     {
+      "at": [
+       12.49,
+       41.89
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     },
+     {
+      "at": [
+       -0.12,
+       51.5
+      ],
+      "label": {
+       "en": "London",
+       "es": "Londres"
+      }
+     }
+    ],
+    "date": {
+     "en": "1546",
+     "es": "1546"
+    }
+   },
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Near the end, he wrote one more book. It was against the Jews. Burn their synagogues, it said. Four hundred years later, the Nazis were very glad to find it.",
+     "es": "Casi al final escribió otro libro. Era contra los judíos. Quemad sus sinagogas, decía. Cuatrocientos años después, a los nazis les vino muy bien."
+    }
+   ],
+   "image": "viejo",
+   "from": [
+    0.52,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.95
+   ],
+   "music": "10_parejo",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "The door is made of bronze today, with all ninety-five of them on it. They are not going anywhere now.",
+     "es": "Hoy la puerta es de bronce y lleva escritas las noventa y cinco. Ahora ya no se mueven."
+    },
+    {
+     "en": "It is five hundred years too late.",
+     "es": "Llegan quinientos años tarde."
+    }
+   ],
+   "image": "puerta",
+   "from": [
+    0.5,
+    0.62,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.42,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}

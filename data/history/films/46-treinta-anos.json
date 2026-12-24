@@ -1,0 +1,617 @@
+{
+ "id": "46-treinta-anos",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Holy Roman Empire": "#c9973a",
+  "Swedish Empire": "#3f6ea8"
+ },
+ "images": {
+  "ventana": {
+   "file": "VáclavBROŽÍK-Defenestrace.jpg",
+   "author": "Václav Brožík",
+   "license": "Public domain",
+   "caption": {
+    "en": "The window, Prague, 1618",
+    "es": "La ventana, Praga, 1618"
+   }
+  },
+  "noticia": {
+   "file": "Prager_Fenstersturz_Wahrhafftige_Zeitung_aus_Prag.JPG",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The news from Prague",
+    "es": "Las noticias de Praga"
+   }
+  },
+  "blanca": {
+   "file": "The_Battle_of_White_Mountain_(by_Peter_Snayers).jpg",
+   "author": "Peter Snayers",
+   "license": "Public domain",
+   "caption": {
+    "en": "The battle of White Mountain, 1620",
+    "es": "La batalla de la Montaña Blanca, 1620"
+   }
+  },
+  "saqueo": {
+   "file": "Vrancx_Soldiers_Plundering.jpg",
+   "author": "Sebastiaen Vrancx",
+   "license": "Public domain",
+   "caption": {
+    "en": "Soldiers in a village",
+    "es": "Soldados en un pueblo"
+   }
+  },
+  "wall": {
+   "file": "Albrecht_von_Wallenstein.jpeg",
+   "author": "Julius Schnorr von Carolsfeld",
+   "license": "Public domain",
+   "caption": {
+    "en": "Wallenstein",
+    "es": "Wallenstein"
+   }
+  },
+  "gustavo": {
+   "file": "Attributed_to_Jacob_Hoefnagel_-_Gustavus_Adolphus,_King_of_Sweden_1611-1632_-_Google_Art_Project.jpg",
+   "author": "Attributed to Jacob Hoefnagel",
+   "license": "Public domain",
+   "caption": {
+    "en": "Gustavus Adolphus of Sweden",
+    "es": "Gustavo Adolfo de Suecia"
+   }
+  },
+  "magde": {
+   "file": "Sack_of_Magdeburg_1631.jpg",
+   "author": "Workshop of Matthäus Merian",
+   "license": "Public domain",
+   "caption": {
+    "en": "Magdeburg, 1631",
+    "es": "Magdeburgo, 1631"
+   }
+  },
+  "breit": {
+   "file": "Gustave_Adolphe_at_Breitenfeld-Johann_Walter-f3706497.jpg",
+   "author": "Johann Jakob Walter",
+   "license": "Public domain",
+   "caption": {
+    "en": "The king at Breitenfeld, 1631",
+    "es": "El rey en Breitenfeld, 1631"
+   }
+  },
+  "lutzen": {
+   "file": "Death_of_King_Gustav_II_Adolf_of_Sweden_at_the_Battle_of_Lützen_(Carl_Wahlbom)_-_Nationalmuseum_-_18031.tif",
+   "author": "Carl Wahlbom",
+   "license": "Public domain",
+   "caption": {
+    "en": "The death of the king at Lützen, 1632",
+    "es": "La muerte del rey en Lützen, 1632"
+   }
+  },
+  "caballo": {
+   "file": "Gustav_II_Adolfs_häst_Streiff_-_Livrustkammaren_-_46977.tif",
+   "author": "Livrustkammaren",
+   "license": "Public domain",
+   "caption": {
+    "en": "Streiff, the king’s horse, Stockholm",
+    "es": "Streiff, el caballo del rey, en Estocolmo"
+   }
+  },
+  "rocroi": {
+   "file": "Rocroi,_el_último_tercio,_por_Augusto_Ferrer-Dalmau.jpg",
+   "author": "Augusto Ferrer-Dalmau",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The last tercio, Rocroi, 1643",
+    "es": "El último tercio, Rocroi, 1643"
+   }
+  },
+  "llegada": {
+   "file": "EinzugdesGesandten_AdriaenPauw.jpg",
+   "author": "Gerard ter Borch",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Dutch envoy arrives in Münster, 1646",
+    "es": "Un enviado holandés llega a Münster, 1646"
+   }
+  },
+  "ayunta": {
+   "file": "Münster,_Historisches_Rathaus_--_2014_--_6855.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The town hall of Münster",
+    "es": "El ayuntamiento de Münster"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Prague, the twenty-third of May 1618. There is a meeting on the third floor of the castle. It is not going well.",
+     "es": "Praga, 23 de mayo de 1618. Hay una reunión en el tercer piso del castillo. No va bien."
+    }
+   ],
+   "image": "ventana",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.8
+   ],
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They throw two of the emperor’s men out of the window. And then the secretary, too.",
+     "es": "Tiran por la ventana a dos hombres del emperador. Y luego, también al secretario."
+    }
+   ],
+   "image": "ventana",
+   "from": [
+    0.35,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.14,
+    0.42,
+    0.55
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Thirty Years’ War",
+    "es": "La guerra de los Treinta Años"
+   },
+   "subtitle": {
+    "en": "The window",
+    "es": "La ventana"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "They fell twenty-one metres, and all three of them lived. The Catholics said that the Virgin Mary had caught them. The Protestants said that they had landed in a pile of dung.",
+     "es": "Cayeron veintiún metros, y los tres sobrevivieron. Los católicos dijeron que los había cogido la Virgen María. Los protestantes, que habían caído en un montón de estiércol."
+    }
+   ],
+   "image": "noticia",
+   "from": [
+    0.8,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.25,
+    0.35,
+    0.65
+   ],
+   "chapter": {
+    "en": "The fall",
+    "es": "La caída"
+   },
+   "music": "01_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "This was the Holy Roman Empire: hundreds of little states, some Catholic, some Protestant, and one emperor. He wanted Bohemia to be Catholic. Bohemia had answered with the window.",
+     "es": "Esto era el Sacro Imperio: cientos de pequeños estados, unos católicos y otros protestantes, y un emperador. Él quería una Bohemia católica. Bohemia respondió con la ventana."
+    }
+   ],
+   "map": {
+    "year": 1620,
+    "from": [
+     14,
+     50,
+     4.2
+    ],
+    "to": [
+     13.5,
+     50,
+     4.9
+    ],
+    "marks": [
+     {
+      "at": [
+       14.4,
+       50.09
+      ],
+      "label": {
+       "en": "Prague",
+       "es": "Praga"
+      }
+     },
+     {
+      "at": [
+       16.37,
+       48.2
+      ],
+      "label": {
+       "en": "Vienna",
+       "es": "Viena"
+      }
+     },
+     {
+      "at": [
+       11.63,
+       52.13
+      ],
+      "label": {
+       "en": "Magdeburg",
+       "es": "Magdeburgo"
+      }
+     }
+    ],
+    "date": {
+     "en": "1618",
+     "es": "1618"
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Two years later, the emperor’s army beat them outside Prague, in one hour. It should have been the end. It was the end of the first two years.",
+     "es": "Dos años después, el ejército del emperador los venció a las afueras de Praga, en una hora. Aquello tenía que haber sido el final. Fue el final de los dos primeros años."
+    }
+   ],
+   "image": "blanca",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Because now everyone had an army, and nobody could pay for it. This man, Wallenstein, raised one for the emperor. It lived on what it took.",
+     "es": "Porque ahora todos tenían ejército, y nadie podía pagarlo. Este hombre, Wallenstein, le montó uno al emperador. Vivía de lo que cogía."
+    }
+   ],
+   "image": "wall",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.47,
+    0.25,
+    0.5
+   ],
+   "chapter": {
+    "en": "The armies",
+    "es": "Los ejércitos"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "That means a village like this one. First they took the cows. The next army took the seed. After that, people ate grass.",
+     "es": "Es decir, de un pueblo como este. Primero se llevaron las vacas. El siguiente ejército se llevó la semilla. Después, la gente comió hierba."
+    }
+   ],
+   "image": "saqueo",
+   "from": [
+    0.2,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Then, from the north, came Gustavus Adolphus of Sweden. He had been king since he was sixteen. He was a Protestant, and he made his cold country a great power.",
+     "es": "Y entonces llegó del norte Gustavo Adolfo de Suecia. Era rey desde los dieciséis años. Era protestante, y convirtió su frío país en una gran potencia."
+    }
+   ],
+   "image": "gustavo",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.5
+   ],
+   "chapter": {
+    "en": "The lion of the north",
+    "es": "El león del norte"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "War is expensive. Somebody rich is paying for his Protestant army.",
+     "es": "La guerra es cara. Alguien con dinero paga su ejército protestante."
+    }
+   ],
+   "image": "gustavo",
+   "from": [
+    0.5,
+    0.28,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "ask": {
+    "q": {
+     "en": "Who is it?",
+     "es": "¿Quién es?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Protestant England",
+       "es": "La Inglaterra protestante"
+      },
+      "echo": {
+       "en": "You would think so. But it was a cardinal of the Catholic Church.",
+       "es": "Sería lo lógico. Pero era un cardenal de la Iglesia católica."
+      }
+     },
+     {
+      "text": {
+       "en": "Catholic France",
+       "es": "La Francia católica"
+      },
+      "echo": {
+       "en": "Yes. And the man in charge was a cardinal.",
+       "es": "Sí. Y el que mandaba allí era un cardenal."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Cardinal Richelieu did not like Protestants. But he liked the emperor even less. So was this a war about God? It had been, at the window.",
+     "es": "Al cardenal Richelieu no le gustaban los protestantes. Pero el emperador le gustaba aún menos. ¿Era una guerra por Dios? En la ventana lo había sido."
+    }
+   ],
+   "image": "breit",
+   "from": [
+    0.8,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.7
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "In May 1631, the emperor’s soldiers got into Magdeburg. About twenty-four thousand people died there. In one city, in a few days.",
+     "es": "En mayo de 1631, los soldados del emperador entraron en Magdeburgo. Allí murieron unas veinticuatro mil personas. En una sola ciudad, en unos días."
+    }
+   ],
+   "image": "magde",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.45,
+    0.75
+   ],
+   "music": "06_intenso",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "The king of Sweden did not wear armour. An old bullet near his neck made it impossible. He wore a coat of moose skin. On a November day, in the fog, he lost his men, and rode straight into the enemy.",
+     "es": "El rey de Suecia no llevaba armadura. Una vieja herida de bala no se lo permitía. Llevaba una casaca de piel de alce. Un día de noviembre, entre la niebla, perdió a los suyos y se metió de lleno entre el enemigo."
+    }
+   ],
+   "image": "lutzen",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.65
+   ],
+   "chapter": {
+    "en": "The fog",
+    "es": "La niebla"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They found him an hour or two later. He was thirty-seven. This is his horse. It is still in Stockholm.",
+     "es": "Lo encontraron una o dos horas después. Tenía treinta y siete años. Este es su caballo. Sigue en Estocolmo."
+    }
+   ],
+   "image": "caballo",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.74,
+    0.3,
+    0.55
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "And the war went on without him. France stopped paying, and came to fight. Now Catholics were killing Catholics. At Rocroi, the French broke the best soldiers of Spain.",
+     "es": "Y la guerra siguió sin él. Francia dejó de pagar y entró a luchar. Ahora había católicos matando a católicos. En Rocroi, los franceses rompieron a los mejores soldados de España."
+    }
+   ],
+   "image": "rocroi",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "music": "06_intenso",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "By the end, nobody could win. A hundred and nine delegations came to make peace, in two different towns, because they did not want to sit together. They never once all met in the same room.",
+     "es": "Al final, nadie podía ganar. Llegaron ciento nueve delegaciones a hacer la paz, en dos ciudades distintas, porque no querían sentarse juntas. Ni una sola vez se reunieron todas."
+    }
+   ],
+   "image": "llegada",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.78,
+    0.7,
+    0.55
+   ],
+   "chapter": {
+    "en": "The table",
+    "es": "La mesa"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It took them five years. And while they talked, the armies were still eating.",
+     "es": "Tardaron cinco años. Y mientras hablaban, los ejércitos seguían comiendo."
+    }
+   ],
+   "image": "ayunta",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Between four and a half and eight million people were dead. Most of them had never held a weapon. It was hunger, and the plague. In parts of Germany, one person in every two was gone.",
+     "es": "Habían muerto entre cuatro millones y medio y ocho millones de personas. La mayoría no había cogido nunca un arma. Fue el hambre, y la peste. En algunas zonas de Alemania faltaba una persona de cada dos."
+    }
+   ],
+   "image": "saqueo",
+   "from": [
+    0.55,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.9
+   ],
+   "music": "10_parejo",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "And what did they agree? That a prince could no longer tell you how to pray at home.",
+     "es": "¿Y qué acordaron? Que un príncipe ya no podía decirte cómo rezar en tu casa."
+    }
+   ],
+   "image": "ayunta",
+   "from": [
+    0.5,
+    0.35,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "It was more or less what they had been asking for, next to the window.",
+     "es": "Era, más o menos, lo que pedían aquellos hombres, al lado de la ventana."
+    }
+   ],
+   "image": "ventana",
+   "from": [
+    0.14,
+    0.42,
+    0.5
+   ],
+   "to": [
+    0.3,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}

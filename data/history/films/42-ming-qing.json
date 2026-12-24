@@ -1,0 +1,691 @@
+{
+ "id": "42-ming-qing",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Ming Dynasty": "#c9493a",
+  "Qing Dynasty": "#c9973a"
+ },
+ "images": {
+  "visita": {
+   "file": "LordMacartneyEmbassyToChina1793.jpg",
+   "author": "William Alexander",
+   "license": "Public domain",
+   "caption": {
+    "en": "The emperor arrives to meet the British, 1793",
+    "es": "El emperador llega a recibir a los británicos, 1793"
+   }
+  },
+  "jirafa": {
+   "file": "Tribute_Giraffe_with_Attendant.jpg",
+   "author": "Shen Du",
+   "license": "Public domain",
+   "caption": {
+    "en": "The giraffe that came from Africa",
+    "es": "La jirafa que llegó de África"
+   }
+  },
+  "zheng": {
+   "file": "Admiral_Zhenghe.jpg",
+   "author": "jonjanego",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Statue of Zheng He, Malacca",
+    "es": "Estatua de Zheng He, en Malaca"
+   }
+  },
+  "puerta": {
+   "file": "Meridian_Gate_(Forbidden_City)_2015_December.jpg",
+   "author": "Morio",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The great gate of the Forbidden City, Beijing",
+    "es": "La gran puerta de la Ciudad Prohibida, Pekín"
+   }
+  },
+  "trono": {
+   "file": "Dragon_Throne_Palace_of_Heavenly_Purity_Forbidden_City_Beijing.jpg",
+   "author": "Vaiz Ha",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A throne in the Forbidden City",
+    "es": "Un trono de la Ciudad Prohibida"
+   }
+  },
+  "colina": {
+   "file": "The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+   "author": "Pixelflake",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Forbidden City, seen from the imperial garden",
+    "es": "La Ciudad Prohibida, vista desde el jardín imperial"
+   }
+  },
+  "tazas": {
+   "file": "Porcelain_tea_cups_from_the_reign_of_the_Tianqi_Emperor.jpg",
+   "author": "Iwanafish",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ming cups",
+    "es": "Tazas Ming"
+   }
+  },
+  "muralla": {
+   "file": "The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+   "author": "Severin Stalder",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Great Wall at Jinshanling",
+    "es": "La Gran Muralla en Jinshanling"
+   }
+  },
+  "mar": {
+   "file": "Great_wall_stops_in_see.jpg",
+   "author": "Bertrouf",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Where the Great Wall meets the sea, Shanhai Pass",
+    "es": "Donde la Gran Muralla llega al mar, paso de Shanhai"
+   }
+  },
+  "kangxi": {
+   "file": "Kangxi_Emperor.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Kangxi emperor",
+    "es": "El emperador Kangxi"
+   }
+  },
+  "gira": {
+   "file": "Kangxi_Emperor's_Southern_Tour_(detail).jpg",
+   "author": "Court painters of Kangxi",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Kangxi emperor on tour",
+    "es": "El emperador Kangxi de viaje"
+   }
+  },
+  "qian": {
+   "file": "The_Qianlong_Emperor_in_Ceremonial_Armour_on_Horseback.jpg",
+   "author": "Giuseppe Castiglione",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Qianlong emperor",
+    "es": "El emperador Qianlong"
+   }
+  },
+  "regalos": {
+   "file": "万国来朝图_Qianlong_in_the_Forbidden_City,_Peking_in_1761.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Visitors from every country bring gifts to the emperor, 1761",
+    "es": "Visitantes de todos los países traen regalos al emperador, 1761"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "September 1793. An English lord has travelled for almost a year to meet the emperor of China. And everything depends on his knees.",
+     "es": "Septiembre de 1793. Un lord inglés ha viajado casi un año para ver al emperador de China. Y todo depende de sus rodillas."
+    }
+   ],
+   "image": "visita",
+   "from": [
+    0.8,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.35,
+    0.45,
+    0.75
+   ],
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In front of the emperor, you go down on both of them, and you touch the floor with your head. The lord says no. He will only bend one.",
+     "es": "Ante el emperador se ponen las dos en el suelo, y se toca el suelo con la frente. El lord dice que no. Solo doblará una."
+    }
+   ],
+   "image": "trono",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Ming and Qing China",
+    "es": "La China de los Ming y los Qing"
+   },
+   "subtitle": {
+    "en": "Nothing we lack",
+    "es": "No nos falta nada"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "Let us go back almost four hundred years. This is Africa, at the emperor’s court. They took it for a magic animal, and a sign that Heaven was pleased.",
+     "es": "Retrocedamos casi cuatro siglos. Esto es África en la corte del emperador. La tomaron por un animal mágico, y por una señal de que el Cielo estaba contento."
+    }
+   ],
+   "image": "jirafa",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.55,
+    0.62,
+    0.5
+   ],
+   "chapter": {
+    "en": "The giraffe",
+    "es": "La jirafa"
+   },
+   "music": "10_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "It came with this man. As a boy, he was captured by soldiers, and castrated. As a man, he was an admiral.",
+     "es": "Llegó con este hombre. De niño lo capturaron los soldados y lo castraron. De mayor fue almirante."
+    }
+   ],
+   "image": "zheng",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.3,
+    0.5
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Zheng He’s first fleet had three hundred and seventeen ships, and almost twenty-eight thousand men. They went to India, to Arabia, to Africa. This was ninety years before Columbus, who had three ships.",
+     "es": "La primera flota de Zheng He tenía 317 barcos y casi 28 000 hombres. Llegaron a la India, a Arabia, a África. Casi noventa años antes de Colón, que llevaba tres barcos."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     118,
+     30,
+     3.6
+    ],
+    "to": [
+     75,
+     12,
+     2.7
+    ],
+    "route": [
+     [
+      118.8,
+      32.06
+     ],
+     [
+      121.8,
+      31.2
+     ],
+     [
+      119.5,
+      25
+     ],
+     [
+      110.5,
+      11
+     ],
+     [
+      104.6,
+      1.4
+     ],
+     [
+      98,
+      5.5
+     ],
+     [
+      80.5,
+      5.4
+     ],
+     [
+      75.78,
+      11.25
+     ],
+     [
+      56,
+      13
+     ],
+     [
+      45,
+      2.5
+     ],
+     [
+      40.12,
+      -3.22
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       118.8,
+       32.06
+      ],
+      "label": {
+       "en": "Nanjing",
+       "es": "Nankín"
+      }
+     },
+     {
+      "at": [
+       75.78,
+       11.25
+      ],
+      "label": {
+       "en": "Calicut",
+       "es": "Calicut"
+      }
+     },
+     {
+      "at": [
+       40.12,
+       -3.22
+      ],
+      "label": {
+       "en": "Malindi",
+       "es": "Malindi"
+      }
+     }
+    ],
+    "date": {
+     "en": "1405 to 1433",
+     "es": "1405 a 1433"
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And then, they stopped. A new emperor said that it was enough. The sea was still open. But the great fleets never sailed again.",
+     "es": "Y entonces pararon. Un nuevo emperador dijo que ya bastaba. El mar seguía abierto. Pero las grandes flotas no volvieron a salir."
+    }
+   ],
+   "image": "puerta",
+   "from": [
+    0.12,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.48,
+    0.7
+   ],
+   "music": "02_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "The danger did not come by sea. It came from the north, on horses. So the Ming built this. Most of the wall that you see in photographs is theirs.",
+     "es": "El peligro no venía del mar. Venía del norte, a caballo. Así que los Ming construyeron esto. Casi toda la muralla que sale en las fotos es suya."
+    }
+   ],
+   "image": "muralla",
+   "from": [
+    0.2,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The wall",
+    "es": "La muralla"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Inside, life was good. The world wanted their silk and their cups, and it paid in silver from America. Until the silver was late, and the harvest failed, and people were hungry.",
+     "es": "Dentro se vivía bien. El mundo quería su seda y sus tazas, y pagaba con plata de América. Hasta que la plata no llegó, fallaron las cosechas y hubo hambre."
+    }
+   ],
+   "image": "tazas",
+   "from": [
+    0.25,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.73,
+    0.5,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In 1644, a soldier who had rebelled walked into Beijing. Somebody opened the gates for him. The last Ming emperor went to his garden, with one servant, and he hanged himself from a tree.",
+     "es": "En 1644, un soldado rebelde entró en Pekín. Alguien le abrió las puertas. El último emperador Ming fue a su jardín con un solo criado y se ahorcó de un árbol."
+    }
+   ],
+   "image": "colina",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "music": "09_parejo",
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "And here, where the wall meets the sea, a Ming general was still guarding the last gate. The rebels are behind him. In front of him, there is the enemy from the north: the Manchus.",
+     "es": "Y aquí, donde la muralla llega al mar, un general Ming seguía guardando la última puerta. Los rebeldes están detrás. Delante está el enemigo del norte: los manchúes."
+    }
+   ],
+   "image": "mar",
+   "from": [
+    0.85,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.8
+   ],
+   "ask": {
+    "q": {
+     "en": "Which enemy do you choose?",
+     "es": "¿Qué enemigo eliges?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Keep the gate closed",
+       "es": "Dejar la puerta cerrada"
+      },
+      "echo": {
+       "en": "He opened it. He thought that they would help him, and go home.",
+       "es": "Él la abrió. Creía que lo ayudarían contra los rebeldes."
+      }
+     },
+     {
+      "text": {
+       "en": "Open the gate",
+       "es": "Abrir la puerta"
+      },
+      "echo": {
+       "en": "So did he. He thought that they would help him, and go home.",
+       "es": "Él también. Creía que lo ayudarían contra los rebeldes."
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They stayed for two hundred and sixty-eight years. Nobody had broken the wall. Somebody had opened the door.",
+     "es": "Se quedaron doscientos sesenta y ocho años. Nadie había roto la muralla. Alguien había abierto la puerta."
+    }
+   ],
+   "image": "muralla",
+   "from": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.75,
+    0.4,
+    0.5
+   ],
+   "cut": "hit",
+   "after": 1.5
+  },
+  {
+   "say": [
+    {
+     "en": "The new dynasty was called Qing. Their first order to Chinese men was about hair: shave your forehead, and wear a long braid. “Keep your hair, and you lose your head.”",
+     "es": "La nueva dinastía se llamó Qing. Pronto dio a los hombres chinos una orden sobre el pelo: la frente afeitada y una trenza larga. «Si conservas el pelo, pierdes la cabeza»."
+    }
+   ],
+   "image": "gira",
+   "from": [
+    0.2,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "chapter": {
+    "en": "The braid",
+    "es": "La trenza"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But this one studied hard to be a good Chinese emperor, and he ruled for sixty-one years. His grandson stopped after sixty, so as not to beat him.",
+     "es": "Pero este se esforzó en ser un buen emperador chino, y reinó sesenta y un años. Su nieto lo dejó a los sesenta, para no superarlo."
+    }
+   ],
+   "image": "kangxi",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "music": "02_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "And that grandson, Qianlong, made China enormous. In the west, one whole people, the Dzungars, was wiped out.",
+     "es": "Y ese nieto, Qianlong, hizo China enorme. En el oeste, un pueblo entero, los zúngaros, fue exterminado."
+    }
+   ],
+   "map": {
+    "year": 1760,
+    "from": [
+     105,
+     36,
+     3.1
+    ],
+    "to": [
+     100,
+     37,
+     2.9
+    ],
+    "marks": [
+     {
+      "at": [
+       116.4,
+       39.9
+      ],
+      "label": {
+       "en": "Beijing",
+       "es": "Pekín"
+      }
+     },
+     {
+      "at": [
+       85,
+       45.5
+      ],
+      "label": {
+       "en": "Dzungars",
+       "es": "Zúngaros"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 1760",
+     "es": "hacia 1760"
+    }
+   },
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "This is the man that the English lord has come to see. The lord wants to open China to British trade. He has brought clocks, telescopes, and a machine that shows the planets. It took eighteen days to build it.",
+     "es": "Este es el hombre al que viene a ver el lord inglés. Quiere abrir China al comercio británico. Trae relojes, telescopios y una máquina que muestra los planetas. Tardaron dieciocho días en montarla."
+    }
+   ],
+   "image": "qian",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.3,
+    0.45
+   ],
+   "chapter": {
+    "en": "The knee",
+    "es": "La rodilla"
+   },
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the end, the emperor lets him bend one knee. The person he really likes is the page, an English boy who has learned Chinese on the ship. He asks him to say a few words.",
+     "es": "Al final, el emperador le deja doblar una sola rodilla. Pero a quien llama es al paje, un niño inglés que ha aprendido chino en el barco. Le pide que diga unas palabras."
+    }
+   ],
+   "image": "visita",
+   "from": [
+    0.55,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.32,
+    0.42,
+    0.5
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "And then he says no, to everything. “Kings come from every country, with precious things,” he said. “There is nothing that we lack.”",
+     "es": "Y luego dice que no a todo. «Vienen reyes de todas las naciones con cosas preciosas», dijo. «No hay nada que nos falte»."
+    }
+   ],
+   "image": "regalos",
+   "from": [
+    0.2,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.75
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The British wanted Chinese tea, and they had nothing that China would buy. So they looked for something. And in India, they had already begun to grow it.",
+     "es": "Los británicos querían té chino y no tenían nada que China quisiera comprar. Así que buscaron algo. Y en la India ya habían empezado a cultivarlo."
+    }
+   ],
+   "image": "puerta",
+   "from": [
+    0.88,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "chapter": {
+    "en": "What they lacked",
+    "es": "Lo que faltaba"
+   },
+   "music": "09_parejo",
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "It was opium. The next time, they would not send a boy who said thank you.",
+     "es": "Era opio. La próxima vez no mandarían a un niño que diera las gracias."
+    }
+   ],
+   "image": "trono",
+   "from": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}
