@@ -1,0 +1,589 @@
+{
+ "id": "34-aztecas-incas",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Aztec Empire": "#4f9a7a",
+  "Inca Empire": "#c9973a"
+ },
+ "images": {
+  "ciudad": {
+   "file": "Vista_completa_de_Tenochtitlán.jpg",
+   "author": "Thomas Kole",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Tenochtitlan in 1518, a reconstruction",
+    "es": "Tenochtitlan en 1518, reconstrucción"
+   }
+  },
+  "pintura": {
+   "file": "Painting_of_Tenochtitlan-Tlatelolco_on_Lake_Texcoco_(9755215791).jpg",
+   "author": "Gary Todd",
+   "license": "Public domain",
+   "caption": {
+    "en": "The city on the lake (museum painting)",
+    "es": "La ciudad sobre el lago (pintura de museo)"
+   }
+  },
+  "fundacion": {
+   "file": "Fundacion_Tenochtitlan.jpg",
+   "author": "Jujomx",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The eagle and the cactus: a modern painting",
+    "es": "El águila y el nopal: pintura moderna"
+   }
+  },
+  "templo": {
+   "file": "Model_of_Tenochtitlan_Ceremonial_Center_Great_Temple_(9755406755).jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "The Great Temple, a model",
+    "es": "El Templo Mayor, maqueta"
+   }
+  },
+  "mercado": {
+   "file": "Rekonstruktion_Aztekenmarkt_1.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The market, a museum model",
+    "es": "El mercado, maqueta de museo"
+   }
+  },
+  "sol": {
+   "file": "1479_Stein_der_fünften_Sonne,_sog._Aztekenkalender,_Ollin_Tonatiuh_anagoria.JPG",
+   "author": "Anagoria",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The Sun Stone",
+    "es": "La Piedra del Sol"
+   }
+  },
+  "machu": {
+   "file": "Machu_Picchu,_2023_(012).jpg",
+   "author": "Draceane",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Machu Picchu, Peru",
+    "es": "Machu Picchu, Perú"
+   }
+  },
+  "sacsay": {
+   "file": "Sacsayhuaman_-_51188929520.jpg",
+   "author": "Apollo",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Sacsayhuamán, Cusco",
+    "es": "Sacsayhuamán, Cuzco"
+   }
+  },
+  "camino": {
+   "file": "Part_of_the_Inca_Trail.jpg",
+   "author": "Mx. Granger",
+   "license": "CC0",
+   "caption": {
+    "en": "A piece of the Inca road",
+    "es": "Un tramo del camino inca"
+   }
+  },
+  "puente": {
+   "file": "Inka_suspension_bridge_Qeswachaka_DSC_2730.jpg",
+   "author": "Aga Khan (IT)",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The rope bridge of Q’eswachaka, Peru",
+    "es": "El puente de cuerda de Q’eswachaka, Perú"
+   }
+  },
+  "quipu": {
+   "file": "Quipu_MKL_Bd._13_1890_(128905524).jpg",
+   "author": "Meyers Konversations-Lexikon",
+   "license": "Public domain",
+   "caption": {
+    "en": "A quipu, drawn for an encyclopedia, 1890",
+    "es": "Un quipu, dibujado para una enciclopedia, 1890"
+   }
+  },
+  "atahualpa": {
+   "file": "Luis_Montero_-_The_Funerals_of_Inca_Atahualpa_-_Google_Art_Project.jpg",
+   "author": "Luis Montero",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Funerals of Atahualpa, by Luis Montero",
+    "es": "Los funerales de Atahualpa, de Luis Montero"
+   }
+  }
+ },
+ "videos": {
+  "sacsa": {
+   "file": "Sacsayhuamán_Cuzco_(2011).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d4/Sacsayhuam%C3%A1n_Cuzco_%282011%29.webm/Sacsayhuam%C3%A1n_Cuzco_%282011%29.webm.480p.vp9.webm",
+   "author": "Pierre André Leclercq",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Sacsayhuamán, Cusco",
+    "es": "Sacsayhuamán, Cuzco"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In 1519, some Spanish soldiers came over the mountains, and saw this. White towers, rising out of a lake.",
+     "es": "En 1519, unos soldados españoles cruzaron las montañas y vieron esto. Torres que salían del agua."
+    }
+   ],
+   "image": "ciudad",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "They asked each other if they were dreaming.",
+     "es": "Se preguntaron unos a otros si estaban soñando."
+    }
+   ],
+   "image": "pintura",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.75
+   ],
+   "cut": "hit",
+   "after": 1.4
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Aztecs and the Incas",
+    "es": "Aztecas e incas"
+   },
+   "subtitle": {
+    "en": "Without the wheel",
+    "es": "Sin la rueda"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "Two hundred years before, this was a swamp. The Mexica were newcomers, with almost nothing. Their god told them to look for an eagle, on a cactus.",
+     "es": "Dos siglos antes, esto era un pantano. Los mexicas eran unos recién llegados sin recursos. Su dios les dijo que buscaran un águila sobre un nopal."
+    }
+   ],
+   "image": "fundacion",
+   "from": [
+    0.5,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.6
+   ],
+   "chapter": {
+    "en": "The lake",
+    "es": "El lago"
+   },
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "They found it on an island. So they built the island bigger. They made fields out of mud, and streets out of water.",
+     "es": "La encontraron en una isla. Así que agrandaron la isla. Hicieron campos con barro y calles con agua."
+    }
+   ],
+   "image": "pintura",
+   "from": [
+    0.75,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Tens of thousands of people came to this market every day. They paid in chocolate. A turkey egg cost three cacao beans. A rabbit cost thirty.",
+     "es": "A este mercado venían cada día decenas de miles de personas. Pagaban con cacao. Un huevo de pava costaba tres granos. Un conejo, treinta."
+    }
+   ],
+   "image": "mercado",
+   "from": [
+    0.3,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.7,
+    0.55,
+    0.65
+   ],
+   "ask": {
+    "q": {
+     "en": "Most people in this city do something twice a day. What?",
+     "es": "Casi todos en esta ciudad hacen algo dos veces al día. ¿Qué?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "They wash",
+       "es": "Lavarse"
+      },
+      "echo": {
+       "en": "Yes. The emperor washed four times. The Spanish were surprised.",
+       "es": "Sí. El emperador, cuatro."
+      }
+     },
+     {
+      "text": {
+       "en": "They pray",
+       "es": "Rezar"
+      },
+      "echo": {
+       "en": "Perhaps. But they were also very clean. They washed twice a day.",
+       "es": "Quizá. Pero además eran muy limpios. Se lavaban dos veces al día."
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And in the middle was this. On those steps, they killed prisoners, to feed their gods. A single festival could cost thousands of lives.",
+     "es": "Y en el centro estaba esto. En esos escalones mataban prisioneros para sus dioses. Una fiesta podía costar miles de vidas."
+    }
+   ],
+   "image": "templo",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.7
+   ],
+   "music": "09_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Far to the south, there was another empire, even bigger. It ran along the mountains for thousands of kilometres.",
+     "es": "Muy al sur había otro imperio, todavía más grande. Se extendía por las montañas a lo largo de miles de kilómetros."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     -90,
+     5,
+     2.4
+    ],
+    "to": [
+     -74,
+     -14,
+     3.4
+    ],
+    "marks": [
+     {
+      "at": [
+       -99.13,
+       19.43
+      ],
+      "label": {
+       "en": "Tenochtitlan",
+       "es": "Tenochtitlan"
+      }
+     },
+     {
+      "at": [
+       -71.98,
+       -13.52
+      ],
+      "label": {
+       "en": "Cusco",
+       "es": "Cuzco"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 1500",
+     "es": "hacia 1500"
+    }
+   },
+   "chapter": {
+    "en": "The mountains",
+    "es": "Las montañas"
+   },
+   "music": "06_intenso",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "The Incas had no wheels. They had no horses, no iron, no money, and no writing. Now look at what they did.",
+     "es": "Los incas no tenían la rueda. No tenían caballos, ni hierro, ni dinero, ni escritura. Y ahora mira lo que hicieron."
+    }
+   ],
+   "image": "machu",
+   "from": [
+    0.45,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.75
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "No iron. But a Spanish writer said that you could not push a coin between these stones. There is no cement.",
+     "es": "Sin hierro. Pero un cronista español contó que entre estas piedras no cabía ni una moneda. Y no hay cemento."
+    }
+   ],
+   "video": "sacsa",
+   "start": 0,
+   "image": "sacsay",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "No wheels. So they built a road for feet, forty thousand kilometres of it. You could walk once around the Earth.",
+     "es": "Sin ruedas, construyeron un camino para los pies. Cuarenta mil kilómetros: la vuelta a la Tierra."
+    }
+   ],
+   "image": "camino",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    0.65
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Where the road met a river, they made a bridge out of grass. It lasted for two years. Then the villages came, and made it again.",
+     "es": "Cuando el camino llegaba a un río, hacían un puente de hierba. Duraba unos dos años. Entonces venían los pueblos y lo hacían otra vez."
+    }
+   ],
+   "image": "puente",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "No money. So people paid in work. In return, when the harvest failed, the state fed them.",
+     "es": "Sin dinero, la gente pagaba con trabajo. A cambio, cuando la cosecha fallaba, el Estado les daba de comer."
+    }
+   ],
+   "image": "machu",
+   "from": [
+    0.75,
+    0.65,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.45
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And no writing. But they had this. It is called a quipu. Every knot is a number. With these strings, they counted an empire of ten million people.",
+     "es": "Y sin escritura. Pero tenían esto. Se llama quipu. Cada nudo es un número. Con estas cuerdas contaban a millones de personas."
+    }
+   ],
+   "image": "quipu",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "chapter": {
+    "en": "The knots",
+    "es": "Los nudos"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Some of them seem to say more than numbers. Perhaps there are names in there, and stories. We still cannot read them.",
+     "es": "Algunos parecen decir algo más que números. Quizá haya nombres ahí, e historias. Todavía no sabemos leerlos."
+    }
+   ],
+   "image": "quipu",
+   "from": [
+    0.4,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.35
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "So who needed the wheel? They had solved everything. There was only one thing missing, and nobody could have known.",
+     "es": "Entonces, ¿quién necesitaba la rueda? Lo habían resuelto todo. Solo les faltaba una cosa, y nadie podía saberlo."
+    }
+   ],
+   "image": "sol",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.5
+   ],
+   "chapter": {
+    "en": "What was missing",
+    "es": "Lo que faltaba"
+   },
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They had never had smallpox. In 1520, a sickness from across the ocean came into the city on the lake. It killed about half of the people there.",
+     "es": "Nunca habían tenido viruela. En 1520, una enfermedad del otro lado del océano entró en la ciudad del lago. Mató a la mitad de la población."
+    }
+   ],
+   "image": "ciudad",
+   "from": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Then it went south, perhaps faster than the Spanish did. When Pizarro arrived with a hundred and sixty-eight men, the Incas had already lost an emperor, and fought a war over his chair.",
+     "es": "Luego bajó al sur, quizá más rápido que los españoles. Cuando llegó Pizarro con ciento sesenta y ocho hombres, los incas acababan de salir de una guerra por el trono."
+    }
+   ],
+   "image": "atahualpa",
+   "from": [
+    0.35,
+    0.55,
+    1
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.75
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "The city on the lake is under the streets of Mexico. The empire is gone. But people in the mountains still make this bridge, out of grass, by hand.",
+     "es": "La ciudad del lago está bajo las calles de México. El imperio ya no existe. Pero en las montañas, la gente sigue haciendo este puente, a mano, con hierba."
+    },
+    {
+     "en": "It goes over the river. It works.",
+     "es": "Cruza el río. Funciona."
+    }
+   ],
+   "image": "puente",
+   "from": [
+    0.7,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}

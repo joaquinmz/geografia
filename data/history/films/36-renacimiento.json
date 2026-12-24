@@ -1,0 +1,656 @@
+{
+ "id": "36-renacimiento",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Republic of Florence": "#b8433a"
+ },
+ "images": {
+  "noche": {
+   "file": "Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg",
+   "author": "Dllu",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The cathedral of Florence",
+    "es": "La catedral de Florencia"
+   }
+  },
+  "codice": {
+   "file": "Codice_rustici,_santa_maria_del_fiore.jpg",
+   "author": "Marco di Bartolomeo Rustici",
+   "license": "Public domain",
+   "caption": {
+    "en": "The cathedral in a book of the 1440s",
+    "es": "La catedral en un libro de la década de 1440"
+   }
+  },
+  "isaac": {
+   "file": "Filippo_Brunelleschi,_The_Sacrifice_of_Isaac,_1401-2,_Bargello,_Florence.jpg",
+   "author": "MenkinAlRire",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The panel that did not win, by Brunelleschi, 1401",
+    "es": "El panel que no ganó, de Brunelleschi, 1401"
+   }
+  },
+  "filippo": {
+   "file": "Masaccio,_cappella_brancacci,_san_pietro_in_cattedra._ritratto_di_filippo_brunelleschi-184.jpg",
+   "author": "Masaccio",
+   "license": "Public domain",
+   "caption": {
+    "en": "Filippo Brunelleschi, by Masaccio",
+    "es": "Filippo Brunelleschi, de Masaccio"
+   }
+  },
+  "cosimo": {
+   "file": "Cosimo_di_Medici_(Bronzino).jpg",
+   "author": "Workshop of Bronzino",
+   "license": "Public domain",
+   "caption": {
+    "en": "Cosimo de’ Medici, banker",
+    "es": "Cosme de Médici, banquero"
+   }
+  },
+  "esquema": {
+   "file": "System_of_the_dome,_Florence_Cathedral_(Character_of_Renaissance_Architecture).png",
+   "author": "Charles Herbert Moore",
+   "license": "Public domain",
+   "caption": {
+    "en": "The inside of the dome",
+    "es": "El interior de la cúpula"
+   }
+  },
+  "cupula": {
+   "file": "Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg",
+   "author": "Livioandronico2013",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The dome of Brunelleschi",
+    "es": "La cúpula de Brunelleschi"
+   }
+  },
+  "fresco": {
+   "file": "Firenze.Duomo.dome04.JPG",
+   "author": "Federico Zuccari",
+   "license": "Public domain",
+   "caption": {
+    "en": "Under the dome",
+    "es": "Debajo de la cúpula"
+   }
+  },
+  "leonardo": {
+   "file": "Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png",
+   "author": "Francesco Melzi (attributed)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Leonardo da Vinci",
+    "es": "Leonardo da Vinci"
+   }
+  },
+  "vuelo": {
+   "file": "Leonardo_da_vinci,_Drawing_of_a_flying_machine.jpg",
+   "author": "Leonardo da Vinci",
+   "license": "Public domain",
+   "caption": {
+    "en": "A flying machine, by Leonardo",
+    "es": "Una máquina voladora, de Leonardo"
+   }
+  },
+  "ermine": {
+   "file": "Lady_with_an_Ermine_-_Leonardo_da_Vinci_(adjusted_levels).jpg",
+   "author": "Leonardo da Vinci",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lady with an Ermine, by Leonardo",
+    "es": "La dama del armiño, de Leonardo"
+   }
+  },
+  "david": {
+   "file": "'David'_by_Michelangelo_Fir_JBU013.jpg",
+   "author": "Jörg Bittner Unna",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "David, by Michelangelo",
+    "es": "El David, de Miguel Ángel"
+   }
+  },
+  "rostro": {
+   "file": "'David'_by_Michelangelo_FI_Acca_JBS_086.jpg",
+   "author": "Jörg Bittner Unna",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "David, by Michelangelo",
+    "es": "El David, de Miguel Ángel"
+   }
+  },
+  "replica": {
+   "file": "David_sullo_sperone_del_duomo_di_firenze_04.JPG",
+   "author": "sailko",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A copy of David on the cathedral, 2010",
+    "es": "Una copia del David en la catedral, 2010"
+   }
+  },
+  "ciudad": {
+   "file": "Dome_of_Santa_Maria_del_Fiore,_Florence,_Italy.jpg",
+   "author": "Julian Lupyan",
+   "license": "CC0",
+   "caption": {
+    "en": "Florence today",
+    "es": "Florencia, hoy"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In the year 1400, the people of Florence had the most ambitious church in the world. It also had a hole in the roof.",
+     "es": "En el año 1400, los florentinos tenían la iglesia más ambiciosa del mundo. También tenía un agujero en el techo."
+    }
+   ],
+   "image": "codice",
+   "from": [
+    0.45,
+    0.45,
+    1
+   ],
+   "to": [
+    0.35,
+    0.25,
+    0.55
+   ],
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "The hole was more than forty metres wide. Their grandparents had planned a dome for it. And nobody knew how to build one.",
+     "es": "El agujero medía más de cuarenta metros de ancho. Sus abuelos habían planeado una cúpula. Y nadie sabía cómo construirla."
+    }
+   ],
+   "image": "noche",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.63,
+    0.45,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.3
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Renaissance",
+    "es": "El Renacimiento"
+   },
+   "subtitle": {
+    "en": "The hole in the roof",
+    "es": "El agujero en el techo"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "Our story starts with a man who lost. In 1401, a young goldsmith called Brunelleschi made this for a competition: the new doors of the baptistery.",
+     "es": "Nuestra historia empieza con un perdedor. En 1401, un joven orfebre llamado Brunelleschi hizo esto para un concurso: las nuevas puertas del baptisterio."
+    }
+   ],
+   "image": "isaac",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.65
+   ],
+   "chapter": {
+    "en": "The loser",
+    "es": "El perdedor"
+   },
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "The judges could not choose between two artists. Work together, they said. He refused. The other man, Ghiberti, got the doors.",
+     "es": "El jurado no supo elegir entre dos artistas. Trabajad juntos, les dijeron. Él se negó. El otro, Ghiberti, se quedó las puertas."
+    }
+   ],
+   "image": "filippo",
+   "from": [
+    0.45,
+    0.4,
+    1
+   ],
+   "to": [
+    0.35,
+    0.38,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "So he left for Rome. The city was full of ruins, and people walked past them. Brunelleschi measured them.",
+     "es": "Así que se fue a Roma. La ciudad estaba llena de ruinas, y casi nadie las estudiaba. Brunelleschi las midió."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     11.2,
+     45,
+     5
+    ],
+    "to": [
+     12.4,
+     41.95,
+     7
+    ],
+    "route": [
+     [
+      11.26,
+      43.77
+     ],
+     [
+      11.9,
+      42.8
+     ],
+     [
+      12.49,
+      41.89
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       11.26,
+       43.77
+      ],
+      "label": {
+       "en": "Florence",
+       "es": "Florencia"
+      }
+     },
+     {
+      "at": [
+       12.49,
+       41.89
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     }
+    ],
+    "date": {
+     "en": "1402",
+     "es": "1402"
+    }
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In 1418, the city announced a new competition. This time, it was for the hole.",
+     "es": "En 1418, la ciudad convocó otro concurso. Esta vez, para el agujero."
+    }
+   ],
+   "image": "codice",
+   "from": [
+    0.4,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.3,
+    0.22,
+    0.4
+   ],
+   "chapter": {
+    "en": "The dome",
+    "es": "La cúpula"
+   },
+   "music": "06_intenso",
+   "ask": {
+    "q": {
+     "en": "To build a dome, you first need a huge wooden frame. What is the problem?",
+     "es": "Para hacer una cúpula, primero hace falta un enorme armazón de madera. ¿Cuál es el problema?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "It could burn",
+       "es": "Podría arder"
+      },
+      "echo": {
+       "en": "It never got that far. There was not enough wood.",
+       "es": "No se llegó a eso. No había madera suficiente."
+      }
+     },
+     {
+      "text": {
+       "en": "There is not enough wood",
+       "es": "No hay madera suficiente"
+      },
+      "echo": {
+       "en": "Exactly. Not in all of Tuscany.",
+       "es": "Exacto. Ni en toda la Toscana."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Brunelleschi said that he would build it without a frame, with nothing underneath. A very rich banker, called Medici, believed him.",
+     "es": "Brunelleschi dijo que la construiría sin armazón, sin nada debajo. Un banquero muy rico, un Médici, lo apoyó."
+    }
+   ],
+   "image": "cosimo",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.42,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He got the job. And who did he have to share it with? Ghiberti, on the same salary.",
+     "es": "Le dieron el trabajo. ¿Y con quién tuvo que compartirlo? Con Ghiberti, y con el mismo sueldo."
+    }
+   ],
+   "image": "filippo",
+   "from": [
+    0.35,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.32,
+    0.38,
+    0.4
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "So one day, Brunelleschi stayed in bed. He was ill, he said. Ask Ghiberti. And Ghiberti had to admit that he had no idea.",
+     "es": "Así que un día, Brunelleschi se quedó en la cama. Estaba enfermo, dijo. Que preguntaran a Ghiberti. Y Ghiberti tuvo que admitir que aquello lo superaba."
+    }
+   ],
+   "image": "codice",
+   "from": [
+    0.35,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.9
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Here is the secret. There are two domes, one inside the other. And the bricks are laid in a pattern, like the bones of a fish, so that each one holds the next, while the cement is still wet.",
+     "es": "Este es el secreto. Hay dos cúpulas, una dentro de otra. Y los ladrillos se colocan en espiga, de modo que se sujetan unos a otros mientras el mortero sigue húmedo."
+    }
+   ],
+   "image": "esquema",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "music": "09_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Four million bricks. He invented the machines to lift them. He even sent lunch up, so that nobody had to climb down.",
+     "es": "Cuatro millones de ladrillos. Inventó las máquinas para subirlos. Hasta hacía subir la comida, para que nadie tuviera que bajar."
+    }
+   ],
+   "image": "cupula",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.48,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "It took sixteen years. In 1436, the hole was closed. No brick dome in the world has ever been bigger.",
+     "es": "Tardaron dieciséis años. En 1436, el agujero quedó cerrado. Todavía hoy no hay en el mundo una cúpula de ladrillo mayor."
+    }
+   ],
+   "image": "fresco",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "Thirty years later, a workshop was asked to put a ball of copper on the top. They used his machines. And a boy from the workshop could not stop drawing them.",
+     "es": "Treinta años después, un taller recibió el encargo de poner arriba una bola de cobre. Usaron sus máquinas. Y un aprendiz no podía dejar de dibujarlas."
+    }
+   ],
+   "image": "leonardo",
+   "from": [
+    0.4,
+    0.35,
+    0.9
+   ],
+   "to": [
+    0.3,
+    0.3,
+    0.6
+   ],
+   "chapter": {
+    "en": "The boys",
+    "es": "Los chicos"
+   },
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "His name was Leonardo da Vinci. He went on drawing machines for the rest of his life.",
+     "es": "Se llamaba Leonardo da Vinci. Siguió dibujando máquinas toda su vida."
+    }
+   ],
+   "image": "vuelo",
+   "from": [
+    0.35,
+    0.45,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And between the machines, he painted. A century before, faces were signs. This one is about to say something.",
+     "es": "Y entre máquina y máquina, pintaba. Esta cara está a punto de decir algo."
+    }
+   ],
+   "image": "ermine",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.5
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Behind the church, there was also a block of marble. Somebody had started a giant, and ruined it. It lay in the rain for twenty-five years.",
+     "es": "Detrás de la iglesia había también un bloque de mármol. Alguien había empezado un gigante y lo había estropeado. Pasó veinticinco años bajo la lluvia."
+    }
+   ],
+   "image": "codice",
+   "from": [
+    0.4,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.45
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In 1501, they gave it to a man of twenty-six. Three years later, Michelangelo opened the door, and showed them this.",
+     "es": "En 1501 se lo dieron a un joven de veintiséis años. Tres años después, Miguel Ángel les enseñó esto."
+    }
+   ],
+   "image": "david",
+   "from": [
+    0.55,
+    0.35,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.55
+   ],
+   "cut": "hit",
+   "music": "10_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "It was made for the roof of the cathedral. It weighed eight and a half tonnes. Leonardo sat on the committee. And nobody could lift it.",
+     "es": "Lo habían encargado para el tejado de la catedral. Pesaba ocho toneladas y media. Leonardo estaba en la comisión. Y nadie podía subirlo."
+    }
+   ],
+   "image": "rostro",
+   "from": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "In 2010, somebody finally put a copy up there, for one day. It was made of fibreglass.",
+     "es": "En 2010, por fin, alguien subió una copia, durante un día. Era de fibra de vidrio."
+    }
+   ],
+   "image": "replica",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.6
+   ],
+   "chapter": {
+    "en": "The roof",
+    "es": "El tejado"
+   },
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Brunelleschi is buried under his dome. He won, in the end.",
+     "es": "Brunelleschi está enterrado bajo su cúpula. Al final, ganó."
+    },
+    {
+     "en": "All of this, because of a hole.",
+     "es": "Todo esto, por un agujero."
+    }
+   ],
+   "image": "ciudad",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "after": 4.0
+  }
+ ]
+}

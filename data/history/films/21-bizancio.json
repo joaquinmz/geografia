@@ -1,0 +1,723 @@
+{
+ "id": "21-bizancio",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Eastern Roman Empire": "#8a4f9a",
+  "Byzantine Empire": "#8a4f9a",
+  "Ottoman Empire": "#5f9a6a"
+ },
+ "images": {
+  "teodora": {
+   "file": "Theodora_mosaic_-_Basilica_San_Vitale_(Ravenna)_v2.jpg",
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The empress Theodora, mosaic in Ravenna",
+    "es": "La emperatriz Teodora, mosaico de Rávena"
+   }
+  },
+  "corte": {
+   "file": "Mosaic_of_Theodora_-_Basilica_San_Vitale_(Ravenna,_Italy).jpg",
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Theodora and her court, Ravenna",
+    "es": "Teodora y su corte, Rávena"
+   }
+  },
+  "justiniano": {
+   "file": "Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg",
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The emperor Justinian, mosaic in Ravenna",
+    "es": "El emperador Justiniano, mosaico de Rávena"
+   }
+  },
+  "belisario": {
+   "file": "Belisarius_mosaic.jpg",
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Probably General Belisarius, Ravenna",
+    "es": "Probablemente el general Belisario, Rávena"
+   }
+  },
+  "hipodromo": {
+   "file": "Hippodrome_Constantinople_2007_007.jpg",
+   "author": "Gryffindor",
+   "license": "Public domain",
+   "caption": {
+    "en": "The place of the Hippodrome today, Istanbul",
+    "es": "El lugar del Hipódromo hoy, Estambul"
+   }
+  },
+  "caballos": {
+   "file": "Horses_of_Basilica_San_Marco.jpg",
+   "author": "Tteske",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The horses of the Hippodrome, now in Venice",
+    "es": "Los caballos del Hipódromo, hoy en Venecia"
+   }
+  },
+  "fuera": {
+   "file": "Hagia_Sophia_Mars_2013.jpg",
+   "author": "Arild Vågen",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Hagia Sophia, Istanbul",
+    "es": "Santa Sofía, Estambul"
+   }
+  },
+  "dentro": {
+   "file": "Aya_Sophia_(7144824757).jpg",
+   "author": "Benh Lieu Song",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Hagia Sophia, Istanbul",
+    "es": "Santa Sofía, en Estambul"
+   }
+  },
+  "fuego": {
+   "file": "Greekfire-madridskylitzes1.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Greek fire, in a medieval chronicle",
+    "es": "El fuego griego, en una crónica medieval"
+   }
+  },
+  "murallas": {
+   "file": "Walls_of_Constantinople.JPG",
+   "author": "Bigdaddy1204",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The walls of Constantinople",
+    "es": "Las murallas de Constantinopla"
+   }
+  },
+  "cruzados": {
+   "file": "Eugène_Delacroix_-_Prise_de_Constantinople_par_les_croisés_(12_avril_1204).jpg",
+   "author": "Eugène Delacroix",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Crusaders in Constantinople, by Delacroix",
+    "es": "Los cruzados en Constantinopla, de Delacroix"
+   }
+  },
+  "mehmed": {
+   "file": "Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+   "author": "Gentile Bellini",
+   "license": "Public domain",
+   "caption": {
+    "en": "Sultan Mehmed II, by Gentile Bellini",
+    "es": "El sultán Mehmed II, de Gentile Bellini"
+   }
+  },
+  "canon": {
+   "file": "Dardanelles_Gun_Turkish_Bronze_15c.png",
+   "author": "The Land",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ottoman bronze cannon, 15th century",
+    "es": "Cañón otomano de bronce, siglo XV"
+   }
+  },
+  "barcos": {
+   "file": "Kusatma_Zonaro.jpg",
+   "author": "Fausto Zonaro",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mehmed moves his ships over land, by Zonaro",
+    "es": "Mehmed pasa sus barcos por tierra, de Zonaro"
+   }
+  },
+  "asalto": {
+   "file": "Fall-of-constantinople-22.jpg",
+   "author": "Theophilos Chatzimichael",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last battle, a Greek painting",
+    "es": "La última batalla, cuadro griego"
+   }
+  }
+ },
+ "videos": {
+  "sofia": {
+   "file": "Die_Hagia_Sophia_in_Istanbul.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/95/Die_Hagia_Sophia_in_Istanbul.webm/Die_Hagia_Sophia_in_Istanbul.webm.480p.vp9.webm",
+   "author": "ZDF/Terra X/Bilderfest",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Hagia Sophia, Istanbul (Terra X)",
+    "es": "Santa Sofía, Estambul (Terra X)"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Constantinople, January 532. The city is on fire. Down at the harbour, the ships are ready. The emperor is about to run.",
+     "es": "Constantinopla, enero del 532. La ciudad está en llamas. En el puerto, los barcos están listos. El emperador está a punto de huir."
+    }
+   ],
+   "image": "hipodromo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "music": "06_intenso",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Then his wife stands up. She was once an actress, and her father looked after the bears at the circus.",
+     "es": "Entonces se levanta su mujer. Antes fue actriz, y su padre cuidaba los osos del circo."
+    }
+   ],
+   "image": "teodora",
+   "from": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“There is the sea,” she says, “and there are the ships. Go, if you like. But I agree with the old saying.”",
+     "es": "«Ahí está el mar», dice, «y ahí están los barcos. Vete si quieres. Pero yo estoy de acuerdo con el viejo dicho.»"
+    }
+   ],
+   "image": "corte",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.4,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“Purple is a good colour to die in.”",
+     "es": "«La púrpura es un buen color para morir.»"
+    }
+   ],
+   "image": "teodora",
+   "from": [
+    0.5,
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.7,
+    0.35
+   ],
+   "cut": "hit",
+   "after": 1.5
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Byzantium",
+    "es": "Bizancio"
+   },
+   "subtitle": {
+    "en": "A good colour to die in",
+    "es": "Un buen color para morir"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "Only an emperor could dress in that purple. His name was Justinian, hers was Theodora, and it had been illegal for them to marry. So they had the law changed.",
+     "es": "Solo un emperador podía vestir esa púrpura. Él se llamaba Justiniano, ella Teodora, y su boda era ilegal. Así que cambiaron la ley."
+    }
+   ],
+   "image": "justiniano",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.55
+   ],
+   "chapter": {
+    "en": "The purple",
+    "es": "La púrpura"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The trouble began at the horse races. There were two teams, the Blues and the Greens, and their fans hated each other. That week, for once, they joined together, against him.",
+     "es": "El lío empezó en las carreras de caballos. Había dos equipos, los azules y los verdes, y sus hinchas se odiaban. Esa semana, por una vez, se unieron contra él."
+    }
+   ],
+   "image": "caballos",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.8
+   ],
+   "ask": {
+    "q": {
+     "en": "His wife has spoken. What does Justinian do?",
+     "es": "Su mujer ya ha hablado. ¿Qué hace Justiniano?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "He takes the ship",
+       "es": "Coge el barco"
+      },
+      "echo": {
+       "en": "He wanted to. But he could not, not after that speech. He stayed.",
+       "es": "Eso quería. Pero después de aquel discurso no pudo. Se quedó."
+      }
+     },
+     {
+      "text": {
+       "en": "He stays and fights",
+       "es": "Se queda y lucha"
+      },
+      "echo": {
+       "en": "He stays. And what comes next is terrible.",
+       "es": "Se queda. Y lo que viene es terrible."
+      }
+     }
+    ]
+   },
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "His generals closed in on the stadium. One historian of the time says that thirty thousand people died there. None of them had weapons.",
+     "es": "Sus generales rodearon el estadio. Un historiador de la época dice que allí murieron treinta mil personas. Ninguna iba armada."
+    }
+   ],
+   "image": "belisario",
+   "from": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "cut": "hit",
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "The great church had burned down too. In less than six years, he built this one in its place.",
+     "es": "También se había quemado la gran iglesia. En menos de seis años levantó esta en su lugar."
+    }
+   ],
+   "image": "fuera",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "chapter": {
+    "en": "The dream",
+    "es": "El sueño"
+   },
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "When he walked in, they say that he spoke to the wisest king in the Bible. “Solomon, I have beaten you.”",
+     "es": "Cuentan que, al entrar, le habló al rey más sabio de la Biblia. «Salomón, te he vencido.»"
+    }
+   ],
+   "video": "sofia",
+   "start": 6,
+   "image": "dentro",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "And he wanted more. He sent his armies to take back Africa, and Italy, and Rome itself. For a moment, it looked possible.",
+     "es": "Y quería más. Mandó a sus ejércitos a recuperar África, e Italia, y la propia Roma. Por un momento pareció posible."
+    }
+   ],
+   "map": {
+    "year": 565,
+    "from": [
+     15,
+     38,
+     2.4
+    ],
+    "to": [
+     20,
+     39.5,
+     3.1
+    ],
+    "marks": [
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     },
+     {
+      "at": [
+       12.48,
+       41.89
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     },
+     {
+      "at": [
+       10.32,
+       36.85
+      ],
+      "label": {
+       "en": "Carthage",
+       "es": "Cartago"
+      }
+     }
+    ],
+    "date": {
+     "en": "565 AD",
+     "es": "565 d. C."
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then the plague came. He caught it, and he lived. Thousands of others did not. It was the last time that anyone nearly put Rome back together.",
+     "es": "Entonces llegó la peste. Él la cogió, y vivió. Muchísimos otros no. Fue la última vez que alguien estuvo cerca de volver a unir Roma."
+    }
+   ],
+   "image": "dentro",
+   "from": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The empire got smaller, century after century. Its enemies called at the door again and again: Persians, Arabs, Bulgarians, Vikings from Russia.",
+     "es": "El imperio se fue encogiendo, siglo tras siglo. Sus enemigos llamaron a la puerta una y otra vez: persas, árabes, búlgaros, vikingos de Rusia."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     33,
+     39,
+     3
+    ],
+    "to": [
+     31,
+     40.3,
+     4
+    ],
+    "marks": [
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 1000",
+     "es": "hacia el 1000"
+    }
+   },
+   "chapter": {
+    "en": "The walls",
+    "es": "Las murallas"
+   },
+   "music": "09_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "But it had these walls. And it had a weapon.",
+     "es": "Pero tenía estas murallas. Y tenía un arma."
+    }
+   ],
+   "image": "murallas",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "A liquid fire, that they shot from their ships. The recipe was a state secret. They kept it so well that we still do not know it.",
+     "es": "Un fuego líquido que lanzaban desde los barcos. La receta era secreto de Estado. La guardaron tan bien que todavía no la conocemos."
+    }
+   ],
+   "image": "fuego",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "For almost nine hundred years, nobody got in. And when somebody finally did, in 1204, they were not enemies. They were Christians, on their way to a holy war.",
+     "es": "Durante casi novecientos años no entró nadie. Y cuando por fin alguien entró, en 1204, no eran enemigos. Eran cristianos, de camino a una guerra santa."
+    }
+   ],
+   "image": "cruzados",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "cut": "hit",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "It never really recovered. By 1453, the Roman Empire was one tired city. And outside the walls was a sultan of twenty-one, called Mehmed.",
+     "es": "Nunca se recuperó del todo. En 1453, el Imperio romano era poco más que una ciudad cansada. Y ante las murallas había un sultán de veintiún años, Mehmed."
+    }
+   ],
+   "image": "mehmed",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "chapter": {
+    "en": "The last day",
+    "es": "El último día"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He had a cannon that could throw a stone of two hundred and seventy kilos. Its maker had offered it to the Romans first. They could not afford it.",
+     "es": "Tenía un cañón que lanzaba piedras de doscientos setenta kilos. Su inventor se lo había ofrecido antes a los romanos. No pudieron pagarlo."
+    }
+   ],
+   "image": "canon",
+   "from": [
+    0.12,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A chain closed the harbour. So he covered a road with greased logs, and pulled his ships over the hill.",
+     "es": "Una cadena cerraba el puerto. Así que cubrió un camino con troncos engrasados y pasó los barcos por encima de la colina."
+    }
+   ],
+   "image": "barcos",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Inside, there were seven thousand men. After fifty-three days, on a Tuesday, before sunrise, he sent in everybody he had.",
+     "es": "Dentro había siete mil hombres. Tras cincuenta y tres días, un martes, antes del amanecer, lanzó a todos los que tenía."
+    }
+   ],
+   "image": "asalto",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The last emperor was called Constantine, like the man who had founded the city. They say that when the wall fell, he took off his purple clothes, and ran into the fight like any other soldier.",
+     "es": "El último emperador se llamaba Constantino, como el hombre que fundó la ciudad. Dicen que, cuando cayó la muralla, se quitó la ropa púrpura y corrió a luchar como un soldado más."
+    }
+   ],
+   "image": "murallas",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.5
+   ],
+   "music": "10_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody is sure what happened to him. Without the purple, he looked like everybody else.",
+     "es": "Nadie sabe seguro qué fue de él. Sin la púrpura, era igual que todos."
+    }
+   ],
+   "image": "asalto",
+   "from": [
+    0.55,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.45
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "We call them Byzantines. They never heard that word. Until that Tuesday morning, they called themselves Romans.",
+     "es": "Nosotros los llamamos bizantinos. Ellos nunca oyeron esa palabra. Hasta aquel martes por la mañana, se llamaron a sí mismos romanos."
+    }
+   ],
+   "image": "teodora",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "after": 4.0
+  }
+ ]
+}
