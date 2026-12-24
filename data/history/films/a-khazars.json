@@ -1,0 +1,1307 @@
+{
+ "id": "a-khazars",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Khazaria": "#0f766e",
+  "Byzantine Empire": "#6d28d9",
+  "Umayyad Caliphate": "#15803d",
+  "Abbasid Caliphate": "#15803d",
+  "Kievan Rus'": "#b91c1c",
+  "Caliphate of Córdoba": "#a16207"
+ },
+ "images": {
+  "kf": {
+   "file": "Grav- och boplatsområde Spillingsåkern L1976 7568 RAÄ-nr Othem 179 5 Gotland.jpg",
+   "author": "Ny Björn Gustafsson",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The field at Spillings, Gotland",
+    "es": "El campo de Spillings, Gotland"
+   }
+  },
+  "kh": {
+   "file": "Spillings Silver Hoard 1.jpg",
+   "author": "W.carter",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Spillings treasure",
+    "es": "El tesoro de Spillings"
+   }
+  },
+  "kd": {
+   "file": "Coins Spilling Silver Hoard 2 closeup.jpg",
+   "author": "W.carter",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Coins from the treasure",
+    "es": "Monedas del tesoro"
+   }
+  },
+  "kcp": {
+   "file": "Khazar coin Spillings Hoard.jpg",
+   "author": "W.carter",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Khazar coin",
+    "es": "La moneda jázara"
+   }
+  },
+  "ktp": {
+   "file": "Khazar coin with tag Spillings Hoard.jpg",
+   "author": "W.carter",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The coin, in the museum",
+    "es": "La moneda, en el museo"
+   }
+  },
+  "kh2": {
+   "file": "Spillings Silver Hoard 2 closeup.jpg",
+   "author": "W.carter",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Silver from the treasure",
+    "es": "Plata del tesoro"
+   }
+  },
+  "hz": {
+   "file": "ВП посуда хазарская 8-9 век.jpg",
+   "author": "Водник",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Khazar pots, 8th or 9th century",
+    "es": "Vasijas jázaras, siglo VIII o IX"
+   }
+  },
+  "ks": {
+   "file": "Sarkel.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The ruins of Sarkel, before the dam",
+    "es": "Las ruinas de Sarkel, antes del embalse"
+   }
+  },
+  "kl": {
+   "file": "Lebedev Svyatoslavs meeting with Emperor John.jpg",
+   "author": "Klavdy Lebedev",
+   "license": "Public domain",
+   "caption": {
+    "en": "Prince Sviatoslav, by Klavdy Lebedev",
+    "es": "El príncipe Sviatoslav, de Klavdy Lebedev"
+   }
+  },
+  "he": {
+   "file": "02022 0833 replica of an early medieval peakedked helmet with rosette fittings, between 10th and 11th century, Khazar Khaganate period.jpg",
+   "author": "Silar",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A copy of a helmet from the steppe",
+    "es": "Copia de un casco de la estepa"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Gotland, Sweden, July 1999. A television crew has come to this field to film a report about treasure thieves. They finish, and they leave. Twenty minutes later, the metal detector goes off.",
+     "es": "Gotland, Suecia, julio de 1999. Un equipo de televisión ha venido a este campo a grabar un reportaje sobre ladrones de tesoros. Terminan, y se van. Veinte minutos después, suena el detector de metales."
+    }
+   ],
+   "image": "kf",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Sixty-seven kilos of silver. It is the biggest Viking treasure that has ever been found. There are fourteen thousand coins, and almost all of them are Arab.",
+     "es": "Sesenta y siete kilos de plata. Es el mayor tesoro vikingo que se ha encontrado nunca. Hay catorce mil monedas, y casi todas son árabes."
+    }
+   ],
+   "image": "kh",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.6,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But there is one that isn't right. It looks Arab. The letters are Arab. An Arab coin says that Muhammad is the apostle of God. This one says something else.",
+     "es": "Pero hay una que no cuadra. Parece árabe. Las letras son árabes. Una moneda árabe dice que Mahoma es el apóstol de Dios. Esta dice otra cosa."
+    }
+   ],
+   "image": "kcp",
+   "from": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Khazars",
+    "es": "Los jázaros"
+   },
+   "subtitle": {
+    "en": "One word changed",
+    "es": "Una palabra cambiada"
+   },
+   "image": "kh2",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Moses is the apostle of God.",
+     "es": "Moisés es el apóstol de Dios."
+    }
+   ],
+   "image": "ktp",
+   "from": [
+    0.5,
+    0.48,
+    0.85
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 1,
+   "quote": 1,
+   "chapter": {
+    "en": "The word",
+    "es": "La palabra"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The label says 766. But specialists think that the coin copies an old date too, and that they struck it around 837.",
+     "es": "La etiqueta dice 766. Pero los especialistas creen que la moneda copia también una fecha vieja, y que la acuñaron hacia el 837."
+    }
+   ],
+   "image": "ktp",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.42,
+    0.52,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It isn't a mistake. Somebody cut that name on purpose. In a country that is on no map today.",
+     "es": "No es un error. Alguien grabó ese nombre a propósito. En un país que hoy no está en ningún mapa."
+    }
+   ],
+   "map": {
+    "year": 800,
+    "from": [
+     32,
+     50,
+     2.5
+    ],
+    "to": [
+     36.5,
+     50,
+     2.95
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 837",
+     "es": "Hacia 837"
+    },
+    "marks": [
+     {
+      "at": [
+       18.75,
+       57.75
+      ],
+      "label": {
+       "en": "Gotland",
+       "es": "Gotland"
+      }
+     },
+     {
+      "at": [
+       42,
+       47
+      ],
+      "label": {
+       "en": "The Khazars",
+       "es": "Los jázaros"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They were horsemen who had come from Asia. And they had stopped in the best place in the world, between two seas. For three hundred years, everything that went from the cold north to Baghdad went through their house. And it paid.",
+     "es": "Eran jinetes que habían venido de Asia. Y se habían parado en el mejor sitio del mundo, entre dos mares. Durante trescientos años, todo lo que iba del norte frío a Bagdad pasaba por su casa. Y pagaba."
+    }
+   ],
+   "map": {
+    "year": 800,
+    "from": [
+     42,
+     44,
+     3.6
+    ],
+    "to": [
+     45,
+     46,
+     4.3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "8th century",
+     "es": "Siglo VIII"
+    },
+    "route": [
+     [
+      [
+       45,
+       56
+      ],
+      [
+       48.5,
+       53
+      ],
+      [
+       46,
+       49
+      ],
+      [
+       47.8,
+       46.1
+      ],
+      [
+       49.5,
+       42
+      ],
+      [
+       49,
+       38
+      ],
+      [
+       44.4,
+       33.3
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       47.8,
+       46.1
+      ],
+      "label": {
+       "en": "Atil",
+       "es": "Atil"
+      }
+     },
+     {
+      "at": [
+       44.4,
+       33.3
+      ],
+      "label": {
+       "en": "Baghdad",
+       "es": "Bagdad"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Between two seas",
+    "es": "Entre dos mares"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They had two kings. One gave the orders. The other, the khagan, was sacred, and almost nobody saw him. They say that on his first day they put a cord round his neck, and pulled. And when he could hardly breathe, they asked him a question.",
+     "es": "Tenían dos reyes. Uno mandaba. El otro, el kan, era sagrado, y casi nadie lo veía. Dicen que el primer día le ponían un cordón al cuello, y tiraban. Y cuando casi no podía respirar, le hacían una pregunta."
+    }
+   ],
+   "image": "he",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "How many years do you want to reign?",
+     "es": "¿Cuántos años quieres reinar?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Five. Just in case",
+       "es": "Cinco. Por si acaso"
+      },
+      "echo": {
+       "en": "Careful. They say that when your years were over, they killed you.",
+       "es": "Cuidado. Dicen que cuando se acababan tus años, te mataban."
+      }
+     },
+     {
+      "text": {
+       "en": "Fifty",
+       "es": "Cincuenta"
+      },
+      "echo": {
+       "en": "A traveller wrote that nobody was allowed more than forty.",
+       "es": "Un viajero escribió que a nadie le dejaban pasar de cuarenta."
+      }
+     },
+     {
+      "text": {
+       "en": "I can't speak, let go of me",
+       "es": "No puedo hablar, suéltame"
+      },
+      "echo": {
+       "en": "That was the idea. They believed that it was the sky that answered.",
+       "es": "De eso se trataba. Tenías que contestar casi sin aire."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Everybody wanted them as friends. An emperor of Constantinople whose nose had been cut off hid among them, and married the khagan's sister. Years later, a Khazar princess had a son there who became emperor. They called him Leo the Khazar.",
+     "es": "Todos los querían de amigos. Un emperador de Constantinopla al que le habían cortado la nariz se escondió entre ellos, y se casó con la hermana del kan. Años después, una princesa jázara tuvo allí un hijo que llegó a emperador. Lo llamaban León el Jázaro."
+    }
+   ],
+   "map": {
+    "year": 700,
+    "from": [
+     37,
+     44.5,
+     4
+    ],
+    "to": [
+     34,
+     43,
+     4.7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "8th century",
+     "es": "Siglo VIII"
+    },
+    "route": [
+     [
+      [
+       47.8,
+       46.1
+      ],
+      [
+       44,
+       45.3
+      ],
+      [
+       39,
+       45.2
+      ],
+      [
+       35.5,
+       44.6
+      ],
+      [
+       32,
+       43
+      ],
+      [
+       28.98,
+       41.01
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     },
+     {
+      "at": [
+       47.8,
+       46.1
+      ],
+      "label": {
+       "en": "Atil",
+       "es": "Atil"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "To the south were the Arabs. A hundred years of war. In 737, an Arab general reached the Volga, and made the khagan promise that he would be a Muslim. The general went home. And so did the promise.",
+     "es": "Al sur estaban los árabes. Cien años de guerra. En 737, un general árabe llegó hasta el Volga, y le hizo prometer al kan que sería musulmán. El general se fue a casa. Y la promesa también."
+    }
+   ],
+   "map": {
+    "year": 700,
+    "from": [
+     45,
+     41,
+     4.4
+    ],
+    "to": [
+     46.5,
+     45,
+     5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "737",
+     "es": "737"
+    },
+    "route": [
+     [
+      [
+       44.8,
+       40.2
+      ],
+      [
+       46.5,
+       41.8
+      ],
+      [
+       47.5,
+       43.2
+      ],
+      [
+       46.5,
+       45.5
+      ],
+      [
+       45.5,
+       48
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       47.8,
+       46.1
+      ],
+      "label": {
+       "en": "Atil",
+       "es": "Atil"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Now look at the map. To the west, a Christian emperor. To the south, a Muslim caliph. Both of them are bigger than you. And both of them want you to pray with them.",
+     "es": "Ahora mira el mapa. Al oeste, un emperador cristiano. Al sur, un califa musulmán. Los dos son más grandes que tú. Y los dos quieren que reces con ellos."
+    }
+   ],
+   "map": {
+    "year": 800,
+    "from": [
+     40,
+     41,
+     3.2
+    ],
+    "to": [
+     41,
+     42,
+     3.7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 800",
+     "es": "Hacia 800"
+    },
+    "marks": [
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "The emperor",
+       "es": "El emperador"
+      }
+     },
+     {
+      "at": [
+       44.4,
+       33.3
+      ],
+      "label": {
+       "en": "The caliph",
+       "es": "El califa"
+      }
+     },
+     {
+      "at": [
+       47.8,
+       46.1
+      ],
+      "label": {
+       "en": "You",
+       "es": "Tú"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are the king of the Khazars. What do you do?",
+     "es": "Eres el rey de los jázaros. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "I become a Christian",
+       "es": "Me hago cristiano"
+      },
+      "echo": {
+       "en": "Good. Now the emperor is your father, and he will give you orders like one.",
+       "es": "Bien. Ahora el emperador es tu padre, y te mandará como un padre."
+      }
+     },
+     {
+      "text": {
+       "en": "I become a Muslim",
+       "es": "Me hago musulmán"
+      },
+      "echo": {
+       "en": "Good. Now the caliph is above you.",
+       "es": "Bien. Ahora el califa está por encima de ti."
+      }
+     },
+     {
+      "text": {
+       "en": "Neither of them",
+       "es": "Ninguna de las dos"
+      },
+      "echo": {
+       "en": "That is what they did. But nobody expected the way they did it.",
+       "es": "Eso hicieron. Pero nadie se esperaba cómo."
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "The question",
+    "es": "La pregunta"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They tell it like this. King Bulan called a Christian, a Muslim and a Jew. He asked the Christian which of the other two was closer to the truth. The Jew, he said. He asked the Muslim. The Jew, he said. And the king had his answer.",
+     "es": "Lo cuentan así. El rey Bulan llamó a un cristiano, a un musulmán y a un judío. Le preguntó al cristiano cuál de los otros dos estaba más cerca de la verdad. El judío, dijo. Le preguntó al musulmán. El judío, dijo. Y el rey ya tenía su respuesta."
+    }
+   ],
+   "image": "hz",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It's almost too good. There are historians who think that it never happened. The Khazars left nothing in writing that tells us. Nothing, except this.",
+     "es": "Es casi demasiado bonito. Hay historiadores que creen que nunca pasó. Los jázaros no dejaron nada escrito que nos lo cuente. Nada, menos esto."
+    }
+   ],
+   "image": "kcp",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.44,
+    0.62
+   ],
+   "after": 1,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "More than a hundred years later, at the other end of Europe, lives Hasdai. He is the caliph's right hand in Córdoba, and he is a Jew. All his life he has heard that his people have no king, anywhere. And some merchants tell him that there is one.",
+     "es": "Más de cien años después, en la otra punta de Europa, vive Hasdai. Es la mano derecha del califa de Córdoba, y es judío. Toda su vida ha oído que su pueblo no tiene rey, en ninguna parte. Y unos mercaderes le dicen que hay uno."
+    }
+   ],
+   "map": {
+    "year": 900,
+    "from": [
+     8,
+     41,
+     3.2
+    ],
+    "to": [
+     -4,
+     38.2,
+     5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 950",
+     "es": "Hacia 950"
+    },
+    "marks": [
+     {
+      "at": [
+       -4.78,
+       37.88
+      ],
+      "label": {
+       "en": "Córdoba",
+       "es": "Córdoba"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The letter",
+    "es": "La carta"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He didn't believe them. He thought that they wanted to please him. Until ambassadors came from Constantinople, and he asked them.",
+     "es": "No se lo creyó. Pensó que querían quedar bien con él. Hasta que llegaron embajadores de Constantinopla, y les preguntó."
+    }
+   ],
+   "map": {
+    "year": 900,
+    "from": [
+     12,
+     40,
+     3.6
+    ],
+    "to": [
+     24,
+     41,
+     4.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 950",
+     "es": "Hacia 950"
+    },
+    "route": [
+     [
+      [
+       28.98,
+       41.01
+      ],
+      [
+       23.5,
+       37
+      ],
+      [
+       15,
+       36.2
+      ],
+      [
+       3,
+       37
+      ],
+      [
+       -4.78,
+       37.88
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It is quite true, and the name of that kingdom is al-Khazar.",
+     "es": "Es la pura verdad, y ese reino se llama al-Jazar."
+    }
+   ],
+   "map": {
+    "year": 900,
+    "from": [
+     44,
+     46,
+     4
+    ],
+    "to": [
+     46,
+     46.2,
+     4.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 950",
+     "es": "Hacia 950"
+    },
+    "marks": [
+     {
+      "at": [
+       47.8,
+       46.1
+      ],
+      "label": {
+       "en": "Atil",
+       "es": "Atil"
+      }
+     }
+    ]
+   },
+   "after": 1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So he writes a letter. His messenger gets as far as Constantinople, and they send him back. He tries again, by land. His letter goes from hand to hand, right across Europe. And one day, an answer comes. King Joseph has signed it.",
+     "es": "Así que escribe una carta. Su mensajero llega a Constantinopla, y lo mandan de vuelta. Lo intenta otra vez, por tierra. Su carta va de mano en mano, por toda Europa. Y un día llega una respuesta. La firma el rey José."
+    }
+   ],
+   "map": {
+    "year": 900,
+    "from": [
+     20,
+     45,
+     3.1
+    ],
+    "to": [
+     30,
+     47,
+     3.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 955",
+     "es": "Hacia 955"
+    },
+    "route": [
+     [
+      [
+       -4.78,
+       37.88
+      ],
+      [
+       2.5,
+       43
+      ],
+      [
+       10,
+       47
+      ],
+      [
+       17,
+       47.5
+      ],
+      [
+       24,
+       49.5
+      ],
+      [
+       30.52,
+       50.45
+      ],
+      [
+       40,
+       49
+      ],
+      [
+       47.8,
+       46.1
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -4.78,
+       37.88
+      ],
+      "label": {
+       "en": "Córdoba",
+       "es": "Córdoba"
+      }
+     },
+     {
+      "at": [
+       47.8,
+       46.1
+      ],
+      "label": {
+       "en": "King Joseph",
+       "es": "El rey José"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He tells him about his grandfathers, about his city on the river, about his vineyards. And he tells him what he does every day.",
+     "es": "Le habla de sus abuelos, de su ciudad en el río, de sus viñas. Y le cuenta lo que hace cada día."
+    }
+   ],
+   "image": "he",
+   "from": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.5
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "I guard the mouth of the river, and do not permit the Russians who come in ships to enter into the Caspian.",
+     "es": "Guardo la boca del río, y no dejo que los rusos que vienen en barcos entren en el Caspio."
+    }
+   ],
+   "map": {
+    "year": 900,
+    "from": [
+     47.5,
+     47,
+     5
+    ],
+    "to": [
+     48,
+     45.8,
+     6.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 955",
+     "es": "Hacia 955"
+    },
+    "marks": [
+     {
+      "at": [
+       47.8,
+       46.1
+      ],
+      "label": {
+       "en": "Atil",
+       "es": "Atil"
+      }
+     }
+    ]
+   },
+   "after": 0.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He had just written down his own end. Those Russians in their ships came from the north. Many were Vikings from Sweden. People like the ones who had hidden our coin.",
+     "es": "Acababa de escribir su propio final. Aquellos rusos de los barcos venían del norte. Muchos eran vikingos de Suecia. Gente como la que había escondido nuestra moneda."
+    }
+   ],
+   "map": {
+    "year": 900,
+    "from": [
+     28,
+     54,
+     3.6
+    ],
+    "to": [
+     27,
+     54.5,
+     3.95
+    ],
+    "clear": 1,
+    "date": {
+     "en": "10th century",
+     "es": "Siglo X"
+    },
+    "route": [
+     [
+      [
+       18.75,
+       57.75
+      ],
+      [
+       24,
+       59.3
+      ],
+      [
+       31.3,
+       60
+      ],
+      [
+       31.3,
+       58
+      ],
+      [
+       31,
+       55
+      ],
+      [
+       30.52,
+       50.45
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       18.75,
+       57.75
+      ],
+      "label": {
+       "en": "Gotland",
+       "es": "Gotland"
+      }
+     },
+     {
+      "at": [
+       30.52,
+       50.45
+      ],
+      "label": {
+       "en": "Kiev",
+       "es": "Kiev"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In the letter, Joseph invites Hasdai to come and live with him. You would be my father, he writes, and I your son. Hasdai never went. There was no time.",
+     "es": "En la carta, José invita a Hasdai a irse a vivir con él. Tú serías mi padre, le escribe, y yo tu hijo. Hasdai nunca fue. No dio tiempo."
+    }
+   ],
+   "image": "hz",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.9
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "This is Sviatoslav, prince of Kiev. The one in white, in the boat. He rowed like one of his men. In 965 he took the great fortress of the Khazars. And three or four years later, the capital.",
+     "es": "Este es Sviatoslav, príncipe de Kiev. El de blanco, el de la barca. Remaba como uno más. En 965 les tomó la gran fortaleza a los jázaros. Y tres o cuatro años después, la capital."
+    }
+   ],
+   "image": "kl",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.24,
+    0.55,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The raisin",
+    "es": "La pasa"
+   },
+   "music": "06_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Not a grape or a raisin remained in the land.",
+     "es": "No quedó en aquella tierra ni una uva ni una pasa."
+    }
+   ],
+   "image": "kl",
+   "from": [
+    0.24,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.22,
+    0.58,
+    0.45
+   ],
+   "after": 1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "This was the fortress, Sarkel. The White House. They photographed it in the nineteen thirties, while they were digging it. Today it's at the bottom of a reservoir. And the capital, with its vineyards, nobody has found for certain.",
+     "es": "Esta era la fortaleza, Sarkel. La Casa Blanca. La fotografiaron en los años treinta, mientras la excavaban. Hoy está en el fondo de un embalse. Y la capital, con sus viñas, nadie la ha encontrado con seguridad."
+    }
+   ],
+   "image": "ks",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "after": 0.6,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "When there is so little left of a people, others fill in the gaps. Someone said that the Jews of Europe weren't really Jews, that they came from the Khazars. It is still repeated, almost always to hurt them. Their genes say no. And their languages do too.",
+     "es": "Cuando queda tan poco de un pueblo, los demás rellenan los huecos. Alguien dijo que los judíos de Europa no eran judíos de verdad, que venían de los jázaros. Se sigue repitiendo, casi siempre para hacerles daño. Sus genes dicen que no. Y sus lenguas también."
+    }
+   ],
+   "image": "kd",
+   "from": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.25,
+    0.55,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But one day, in that country, someone took a stamp and cut a different name in it. Somebody paid with that coin. It went up the great rivers. It crossed the Baltic. And it ended up under the floor of a farm.",
+     "es": "Pero un día, en aquel país, alguien cogió un cuño y grabó en él otro nombre. Alguien pagó con esa moneda. Subió por los grandes ríos. Cruzó el Báltico. Y acabó bajo el suelo de una granja."
+    }
+   ],
+   "map": {
+    "year": 800,
+    "from": [
+     40,
+     50,
+     3.6
+    ],
+    "to": [
+     24,
+     56.5,
+     4.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "9th century",
+     "es": "Siglo IX"
+    },
+    "route": [
+     [
+      [
+       47.8,
+       46.1
+      ],
+      [
+       46,
+       49
+      ],
+      [
+       48.5,
+       53
+      ],
+      [
+       45,
+       56.3
+      ],
+      [
+       38,
+       57.8
+      ],
+      [
+       31.3,
+       58.8
+      ],
+      [
+       31.3,
+       60
+      ],
+      [
+       24,
+       59.3
+      ],
+      [
+       18.75,
+       57.75
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       47.8,
+       46.1
+      ],
+      "label": {
+       "en": "The Khazars",
+       "es": "Los jázaros"
+      }
+     },
+     {
+      "at": [
+       18.75,
+       57.75
+      ],
+      "label": {
+       "en": "Gotland",
+       "es": "Gotland"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The journey",
+    "es": "El viaje"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "And there it waited for more than eleven hundred years, among fourteen thousand coins that said the same thing. It's the only one that says who they were.",
+     "es": "Y allí esperó más de mil cien años, entre catorce mil monedas que decían lo mismo. Es la única que dice quiénes eran ellos."
+    }
+   ],
+   "image": "kcp",
+   "from": [
+    0.5,
+    0.44,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

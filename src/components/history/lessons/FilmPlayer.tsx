@@ -274,7 +274,7 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
             />
           )}
           {s.title && (
-            <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center">
+            <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/60 px-6 text-center">
               <h2 className="font-serif text-5xl font-bold leading-tight text-white sm:text-7xl">{say(s.title)}</h2>
               <p className="mt-4 font-serif text-xl italic text-amber-200 sm:text-2xl">{s.subtitle && say(s.subtitle)}</p>
             </div>

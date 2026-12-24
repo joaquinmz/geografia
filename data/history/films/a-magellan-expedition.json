@@ -272,20 +272,15 @@
    "after": 0.6
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "The lost day",
-    "El día perdido"
-   ],
-   "subtitle": [
-    "The first ship around the world",
-    "El primer barco que dio la vuelta al mundo"
-   ],
+   "say": [],
+   "title": {
+    "en": "The lost day",
+    "es": "El día perdido"
+   },
+   "subtitle": {
+    "en": "The first ship around the world",
+    "es": "El primer barco que dio la vuelta al mundo"
+   },
    "image": "casa",
    "from": [
     0.4,
@@ -297,7 +292,7 @@
     0.45,
     0.9
    ],
-   "after": 0.6,
+   "after": 4.6,
    "music": "05_intenso"
   },
   {
