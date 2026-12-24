@@ -1,0 +1,1428 @@
+{
+ "id": "a-bactria",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Greco-Bactrian Kingdom": "#d9a441",
+  "Yuezhi": "#7fae86",
+  "Kushan Empire": "#7fae86",
+  "Roman Empire": "#c9655a",
+  "Han Dynasty": "#7a8fd6",
+  "Seleucid Empire": "#7a8fa6",
+  "Afghanistan": "#d9a441"
+ },
+ "images": {
+  "crown": {
+   "file": "Tillya Tepe crown.jpg",
+   "author": "H Sinica",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The crown of Tillya Tepe, gold, 1st century",
+    "es": "La corona de Tillya Tepe, oro, siglo I"
+   }
+  },
+  "crown2p": {
+   "file": "TilliaTepeCrown2.jpg",
+   "author": "World Imaging",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The crown of Tillya Tepe, gold, 1st century",
+    "es": "La corona de Tillya Tepe, oro, siglo I"
+   }
+  },
+  "crown3": {
+   "file": "TillyaTepeCrown.jpg",
+   "author": "Artacoana",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The crown of Tillya Tepe, tomb VI",
+    "es": "La corona de Tillya Tepe, tumba VI"
+   }
+  },
+  "crown3p": {
+   "file": "TillyaTepeCrown.jpg",
+   "author": "Artacoana",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The crown of Tillya Tepe, tomb VI",
+    "es": "La corona de Tillya Tepe, tumba VI"
+   }
+  },
+  "reco": {
+   "file": "TilliaTepeReconstitution.jpg",
+   "author": "PHGCOM",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "How they were dressed: tombs IV and II, modern drawing",
+    "es": "Cómo iban vestidos: tumbas IV y II, dibujo moderno"
+   }
+  },
+  "ram": {
+   "file": "Bactrian treasure - ram figurine.jpg",
+   "author": "Robert Kluijver",
+   "license": "Public domain",
+   "caption": {
+    "en": "The golden ram, just out of the vault in Kabul",
+    "es": "El carnero de oro, recién salido de la cámara de Kabul"
+   }
+  },
+  "ramp": {
+   "file": "Bactrian treasure - ram figurine.jpg",
+   "author": "Robert Kluijver",
+   "license": "Public domain",
+   "caption": {
+    "en": "The golden ram, just out of the vault in Kabul",
+    "es": "El carnero de oro, recién salido de la cámara de Kabul"
+   }
+  },
+  "arm": {
+   "file": "MenInArm4.JPG",
+   "author": "World Imaging",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Clasps with warriors, tomb III",
+    "es": "Broches con guerreros, tumba III"
+   }
+  },
+  "dag": {
+   "file": "TillyaTepeDagger.jpg",
+   "author": "Artacoana",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The dagger of tomb IV",
+    "es": "El puñal de la tumba IV"
+   }
+  },
+  "hands": {
+   "file": "Tillya tepe.jpg",
+   "author": "NTNU Vitenskapsmuseet",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A piece of the treasure, on tour in Norway, 2012",
+    "es": "Una pieza del tesoro, de gira en Noruega, 2012"
+   }
+  },
+  "statp": {
+   "file": "Tillya Tepe statuette.jpg",
+   "author": "H Sinica",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The Aphrodite of Bactria, gold",
+    "es": "La Afrodita de Bactria, oro"
+   }
+  },
+  "expo": {
+   "file": "Exhibition at Museum of Ethnography, Afghanistan (2011), 1112.0495.tif",
+   "author": "Etnografiska museet (Julia Baramno)",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The treasure in Stockholm, 2011",
+    "es": "El tesoro en Estocolmo, 2011"
+   }
+  },
+  "kin": {
+   "file": "KineasInscriptionSharp.jpg",
+   "author": "World Imaging",
+   "license": "Public domain",
+   "caption": {
+    "en": "The stone of Kineas, Ai-Khanoum",
+    "es": "La piedra de Cineas, Ai-Janum"
+   }
+  },
+  "cap": {
+   "file": "AiKhanumCapitals.jpg",
+   "author": "Artacoana",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Greek columns from Ai-Khanoum, before 145 BC",
+    "es": "Columnas griegas de Ai-Janum, antes del 145 a. C."
+   }
+  },
+  "cyb": {
+   "file": "AiKhanoumPlateSharp.jpg",
+   "author": "World Imaging",
+   "license": "Public domain",
+   "caption": {
+    "en": "Silver disc from Ai-Khanoum, 3rd century BC",
+    "es": "Disco de plata de Ai-Janum, siglo III a. C."
+   }
+  },
+  "gar": {
+   "file": "Ai-Khanoum gargoyles, National Museum of Afghanistan.jpg",
+   "author": "Ninara",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Fountain spouts from Ai-Khanoum",
+    "es": "Caños de fuente de Ai-Janum"
+   }
+  },
+  "man": {
+   "file": "Ai Khanoum Portrait of a man, found in the administrative palace.jpg",
+   "author": "Marco Prins",
+   "license": "CC0",
+   "caption": {
+    "en": "A man of Ai-Khanoum, found in the palace",
+    "es": "Un hombre de Ai-Janum, hallado en el palacio"
+   }
+  },
+  "belt": {
+   "file": "TillyaTepeBelt.jpg",
+   "author": "Artacoana",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The gold belt of tomb IV",
+    "es": "El cinturón de oro de la tumba IV"
+   }
+  },
+  "neckp": {
+   "file": "TilliaTepeNecklace.jpg",
+   "author": "World Imaging",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A necklace from Tillya Tepe",
+    "es": "Un collar de Tillya Tepe"
+   }
+  },
+  "rings": {
+   "file": "TilliaTepeRings.jpg",
+   "author": "World Imaging",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Rings from Tillya Tepe",
+    "es": "Anillos de Tillya Tepe"
+   }
+  },
+  "lionp": {
+   "file": "LionRider3.jpg",
+   "author": "World Imaging",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Clasps from Tillya Tepe",
+    "es": "Broches de Tillya Tepe"
+   }
+  },
+  "cloth": {
+   "file": "ClotheDecorations.JPG",
+   "author": "PHGCOM",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Gold sewn on clothes, Tillya Tepe",
+    "es": "Oro cosido en la ropa, Tillya Tepe"
+   }
+  },
+  "sun": {
+   "file": "AiKhanoumSunDial.jpg",
+   "author": "World Imaging",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A sundial from Ai-Khanoum",
+    "es": "Un reloj de sol de Ai-Janum"
+   }
+  },
+  "eukp": {
+   "file": "Battriana, eucratide I, eukratideion (20 stateri), in oro, 171-145 ac ca.jpg",
+   "author": "Francesco Bini",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The gold coin of Eucratides, Paris",
+    "es": "La moneda de oro de Eucrátides, París"
+   }
+  },
+  "eukt": {
+   "file": "Tetradrachm Eukratides I obverse NMAT RN474-1 (cropped).jpg",
+   "author": "Marie-Lan Nguyen",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Eucratides, on a silver coin",
+    "es": "Eucrátides, en una moneda de plata"
+   }
+  },
+  "akl": {
+   "file": "Ai Khanoum landscape.jpg",
+   "author": "Autor desconocido",
+   "license": "CC0",
+   "caption": {
+    "en": "What is left of Ai-Khanoum, by the river",
+    "es": "Lo que queda de Ai-Janum, junto al río"
+   }
+  },
+  "mus3": {
+   "file": "Entrance to the National Museum - panoramio.jpg",
+   "author": "Masoud Akbari",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The museum of Kabul",
+    "es": "El museo de Kabul"
+   }
+  },
+  "eukr": {
+   "file": "Tetradrachm Eukratides I reverse NMAT RN474-1.jpg",
+   "author": "Marie-Lan Nguyen",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "“King Eucratides the Great”, silver",
+    "es": "«El gran rey Eucrátides», plata"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Kabul, 2004. About thirty people have squeezed into a small office of the central bank. They've come to open a safe. And nobody has the key.",
+     "es": "Kabul, 2004. Unas treinta personas se han apretado en un pequeño despacho del banco central. Han venido a abrir una caja fuerte. Y nadie tiene la llave."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     66,
+     32.5,
+     4.6
+    ],
+    "to": [
+     68.4,
+     34.4,
+     6.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "April 2004",
+     "es": "Abril de 2004"
+    },
+    "marks": [
+     {
+      "at": [
+       69.18,
+       34.52
+      ],
+      "label": {
+       "en": "Kabul",
+       "es": "Kabul"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Fifteen years earlier, somebody locked a treasure in there. More than twenty thousand pieces of gold. Since then the city has been bombed and looted, and nobody has seen it again.",
+     "es": "Quince años antes, alguien encerró ahí un tesoro. Más de veinte mil piezas de oro. Desde entonces la ciudad ha sido bombardeada y saqueada, y nadie lo ha vuelto a ver."
+    }
+   ],
+   "image": "cloth",
+   "from": [
+    0.6,
+    0.75,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.25,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They say that the Russians took it to Moscow. They say that it was melted down to buy weapons. And now a man walks in with a circular saw.",
+     "es": "Dicen que los rusos se lo llevaron a Moscú. Dicen que lo fundieron para comprar armas. Y ahora entra un hombre con una sierra circular."
+    }
+   ],
+   "image": "crown2p",
+   "from": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "after": 1
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Bactria",
+    "es": "Bactria"
+   },
+   "subtitle": {
+    "en": "The crown that folds",
+    "es": "La corona que se pliega"
+   },
+   "image": "crown",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "To know whose gold it was, you have to go back a long way. Alexander the Great marched as far as here, almost four thousand kilometres from home. Bactria, between the mountains and a great river.",
+     "es": "Para saber de quién era el oro hay que irse muy atrás. Alejandro Magno llegó marchando hasta aquí, a casi cuatro mil kilómetros de su casa. Bactria, entre las montañas y un gran río."
+    }
+   ],
+   "map": {
+    "year": -300,
+    "from": [
+     30,
+     38,
+     2.7
+    ],
+    "to": [
+     62,
+     36.5,
+     3.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "329 BC",
+     "es": "329 a. C."
+    },
+    "route": [
+     [
+      22.52,
+      40.76
+     ],
+     [
+      29,
+      37.5
+     ],
+     [
+      36,
+      36.6
+     ],
+     [
+      44.4,
+      32.5
+     ],
+     [
+      51.4,
+      35.7
+     ],
+     [
+      62.2,
+      34.35
+     ],
+     [
+      66.9,
+      36.76
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       64.5,
+       37.6
+      ],
+      "label": {
+       "en": "Bactria",
+       "es": "Bactria"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Alexander left. Thousands of his soldiers had to stay. Some of them had one single idea in their heads: to go home. They never did.",
+     "es": "Alejandro se fue. Miles de sus soldados tuvieron que quedarse. Algunos tenían una sola idea en la cabeza: volver a casa. Nunca volvieron."
+    }
+   ],
+   "image": "man",
+   "from": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Around 250 BC their governor stopped obeying, and called himself king. A Greek kingdom in the heart of Asia, with the desert on one side and India on the other.",
+     "es": "Hacia el 250 a. C. su gobernador dejó de obedecer y se hizo llamar rey. Un reino griego en el corazón de Asia, con el desierto a un lado y la India al otro."
+    }
+   ],
+   "map": {
+    "year": -200,
+    "from": [
+     62,
+     36,
+     3
+    ],
+    "to": [
+     66,
+     36,
+     4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "250 BC",
+     "es": "250 a. C."
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "We knew their kings by their coins, because their names are on them. But not one of their cities turned up. One archaeologist dug and dug, found nothing, and called it a mirage.",
+     "es": "A sus reyes los conocíamos por las monedas, porque ahí están sus nombres. Pero no aparecía ninguna de sus ciudades. Un arqueólogo cavó y cavó, no encontró nada, y lo llamó un espejismo."
+    }
+   ],
+   "image": "eukr",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And in 1961, the king of Afghanistan goes hunting near the border. In a village they show him a stone. It's carved with leaves. It's the top of a Greek column.",
+     "es": "Y en 1961, el rey de Afganistán va de caza cerca de la frontera. En un pueblo le enseñan una piedra. Tiene hojas talladas. Es el capitel de una columna griega."
+    }
+   ],
+   "image": "cap",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.45,
+    0.9
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The mirage",
+    "es": "El espejismo"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Under these fields there was a whole city. A palace with more than a hundred columns in one courtyard. A gymnasium. A theatre for five thousand people.",
+     "es": "Debajo de estos campos había una ciudad entera. Un palacio con más de cien columnas en un solo patio. Un gimnasio. Un teatro para cinco mil personas."
+    }
+   ],
+   "image": "akl",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The water of the fountains came out of these mouths.",
+     "es": "El agua de las fuentes salía por estas bocas."
+    }
+   ],
+   "image": "gar",
+   "from": [
+    0.3,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.36,
+    0.42,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And this sundial still knows what time it is.",
+     "es": "Y este reloj de sol todavía sabe qué hora es."
+    }
+   ],
+   "image": "sun",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.42,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And in the middle of the town, on this stone, someone had carved some advice, brought from Delphi, in Greece. A whole life, in five lines.",
+     "es": "Y en medio de la ciudad, en esta piedra, alguien había grabado unos consejos traídos de Delfos, en Grecia. Una vida entera, en cinco líneas."
+    }
+   ],
+   "image": "kin",
+   "from": [
+    0.38,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "As a child, behave. When you're young, control yourself. In the middle, be fair. When you're old, give good advice. And at the end, no regrets.",
+     "es": "De niño, pórtate bien. De joven, domínate. En la mitad, sé justo. De viejo, da buenos consejos. Y al final, sin lamentos."
+    }
+   ],
+   "image": "kin",
+   "from": [
+    0.735,
+    0.52,
+    0.5
+   ],
+   "to": [
+    0.76,
+    0.52,
+    0.36
+   ],
+   "after": 1.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "But this wasn't Greece. Look at this silver disc. The goddess on the chariot came with the Greeks. The lions pull her towards an altar with steps, like the ones in the East.",
+     "es": "Pero esto no era Grecia. Mira este disco de plata. La diosa del carro vino con los griegos. Los leones la llevan hacia un altar con escalones, como los de Oriente."
+    }
+   ],
+   "image": "cyb",
+   "from": [
+    0.25,
+    0.6,
+    0.75
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Their last great king was called Eucratides. He ordered the biggest gold coin of the ancient world. A hundred and sixty-nine grams, with two horsemen at full gallop.",
+     "es": "Su último gran rey se llamaba Eucrátides. Mandó hacer la moneda de oro más grande de la Antigüedad. Ciento sesenta y nueve gramos, con dos jinetes a todo galope."
+    }
+   ],
+   "image": "eukp",
+   "from": [
+    0.25,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is him, with his helmet on. They say that one of his sons killed him on the road, drove his chariot through the blood, and left him there without a grave.",
+     "es": "Este es él, con el casco puesto. Dicen que un hijo suyo lo mató en el camino, pasó con el carro por encima de la sangre, y lo dejó allí sin tumba."
+    }
+   ],
+   "image": "eukt",
+   "from": [
+    0.42,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And just then the steppe began to move. Near China, one people had been thrown off their land. They pushed others, and those pushed others. Around 145 BC the wave reached the Greek city.",
+     "es": "Y justo entonces empezó a moverse la estepa. Cerca de China, a un pueblo lo habían echado de su tierra. Empujó a otros, y esos a otros. Hacia el 145 a. C. la ola llegó a la ciudad griega."
+    }
+   ],
+   "map": {
+    "year": -200,
+    "from": [
+     92,
+     40,
+     3.2
+    ],
+    "to": [
+     73,
+     39.5,
+     3.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "145 BC",
+     "es": "145 a. C."
+    },
+    "route": [
+     [
+      99.5,
+      39
+     ],
+     [
+      89,
+      43.5
+     ],
+     [
+      80.5,
+      43.8
+     ],
+     [
+      72,
+      41.5
+     ],
+     [
+      69,
+      38.5
+     ],
+     [
+      69.41,
+      37.17
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       69.41,
+       37.17
+      ],
+      "label": {
+       "en": "The Greek city",
+       "es": "La ciudad griega"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The wave",
+    "es": "La ola"
+   },
+   "music": "05_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "The people left. The palace was looted, and one day it burned. And in Bactria there were new owners, who lived on horseback.",
+     "es": "La gente se fue. El palacio fue saqueado, y un día ardió. Y en Bactria había dueños nuevos, que vivían a caballo."
+    }
+   ],
+   "image": "akl",
+   "from": [
+    0.75,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "1978. The archaeologist Viktor Sarianidi is digging a low hill in the north of Afghanistan. People call it Tillya Tepe, the hill of gold. He isn't looking for gold. He's looking for a temple.",
+     "es": "1978. El arqueólogo Víktor Sarianidi excava una loma en el norte de Afganistán. La gente la llama Tillya Tepe, la colina de oro. Él no busca oro. Busca un templo."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     67.5,
+     35.5,
+     5
+    ],
+    "to": [
+     66.3,
+     36.5,
+     6.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1978",
+     "es": "1978"
+    },
+    "marks": [
+     {
+      "at": [
+       65.79,
+       36.7
+      ],
+      "label": {
+       "en": "Tillya Tepe",
+       "es": "Tillya Tepe"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The hill of gold",
+    "es": "La colina de oro"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Something small and yellow appears in the earth. Then another. Then thousands. The clothes had turned to dust, and what was sewn on them hadn't.",
+     "es": "En la tierra aparece algo pequeño y amarillo. Luego otro. Luego miles. La ropa se había hecho polvo, y lo que llevaba cosido no."
+    }
+   ],
+   "image": "cloth",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.7,
+    0.35
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Six graves, from two thousand years ago. Five women, and one man. This is more or less how they were dressed, with everything they wore in its place.",
+     "es": "Seis tumbas, de hace dos mil años. Cinco mujeres y un hombre. Así iban vestidos, más o menos, con cada cosa en su sitio."
+    }
+   ],
+   "image": "reco",
+   "from": [
+    0.32,
+    0.5,
+    1
+   ],
+   "to": [
+    0.63,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The man had a dagger. From the handle to the tip, animals biting each other.",
+     "es": "El hombre tenía un puñal. Del mango a la punta, animales que se muerden unos a otros."
+    }
+   ],
+   "image": "dag",
+   "from": [
+    0.5,
+    0.08,
+    0.19
+   ],
+   "to": [
+    0.5,
+    0.85,
+    0.19
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And next to his head, this. A ram five centimetres tall. Count the rings on its horns.",
+     "es": "Y junto a su cabeza, esto. Un carnero de cinco centímetros. Cuéntale los anillos de los cuernos."
+    }
+   ],
+   "image": "ram",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the graves there was a coin from Rome, minted in Lyon. A medal from India, with writing in Indian letters.",
+     "es": "En las tumbas había una moneda de Roma, acuñada en Lyon. Una medalla de la India, con letras indias."
+    }
+   ],
+   "map": {
+    "year": 0,
+    "from": [
+     14,
+     43,
+     3
+    ],
+    "to": [
+     58,
+     36,
+     2.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1st century",
+     "es": "Siglo I"
+    },
+    "route": [
+     [
+      4.83,
+      45.76
+     ],
+     [
+      12.5,
+      41.9
+     ],
+     [
+      29,
+      41
+     ],
+     [
+      36.2,
+      36.2
+     ],
+     [
+      44.4,
+      33.1
+     ],
+     [
+      51.4,
+      35.7
+     ],
+     [
+      65.79,
+      36.7
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       65.79,
+       36.7
+      ],
+      "label": {
+       "en": "Tillya Tepe",
+       "es": "Tillya Tepe"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And mirrors from China, laid on the chest of the dead. Everything in the world passed through this place. And they took a bit of each thing.",
+     "es": "Y espejos de China, puestos sobre el pecho de los muertos. Por este sitio pasaba el mundo entero. Y ellos se quedaban con un poco de cada cosa."
+    }
+   ],
+   "map": {
+    "year": 0,
+    "from": [
+     102,
+     36,
+     3
+    ],
+    "to": [
+     74,
+     37,
+     3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1st century",
+     "es": "Siglo I"
+    },
+    "route": [
+     [
+      112.4,
+      34.6
+     ],
+     [
+      103.8,
+      36
+     ],
+     [
+      94.7,
+      40.1
+     ],
+     [
+      80,
+      41
+     ],
+     [
+      73,
+      39.5
+     ],
+     [
+      65.79,
+      36.7
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       65.79,
+       36.7
+      ],
+      "label": {
+       "en": "Tillya Tepe",
+       "es": "Tillya Tepe"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Here's a soldier dressed as a Greek. When they made him, there hadn't been a Greek king here for more than a hundred years. And around him, dragons.",
+     "es": "Aquí hay un soldado vestido de griego. Cuando lo hicieron, hacía más de cien años que aquí no mandaba un rey griego. Y a su alrededor, dragones."
+    }
+   ],
+   "image": "arm",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.27,
+    0.3,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And this is Aphrodite, the Greek goddess of love. Someone here has given her wings. Nobody in Athens would have recognised her.",
+     "es": "Y esta es Afrodita, la diosa griega del amor. Aquí alguien le ha puesto alas. En Atenas no la habría reconocido nadie."
+    }
+   ],
+   "image": "statp",
+   "from": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.52,
+    0.45,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the sixth grave there was a young woman. In her hand she held a gold coin. Perhaps for the journey.",
+     "es": "En la sexta tumba había una mujer joven. En la mano llevaba una moneda de oro. Quizá para el viaje."
+    }
+   ],
+   "image": "neckp",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And on her head, this. Five trees of gold, with birds in the branches. And hundreds of little discs, so that everything trembled when she moved.",
+     "es": "Y en la cabeza, esto. Cinco árboles de oro, con pájaros en las ramas. Y cientos de disquitos, para que todo temblara cuando ella se movía."
+    }
+   ],
+   "image": "crown",
+   "from": [
+    0.3,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.7,
+    0.35,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But the crown has a secret. The five trees come off.",
+     "es": "Pero la corona tiene un secreto. Los cinco árboles se quitan."
+    }
+   ],
+   "image": "crown3p",
+   "from": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Why would you make a crown that comes apart?",
+     "es": "¿Para qué harías una corona que se desmonta?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "To pack it and take it with you",
+       "es": "Para guardarla y llevártela"
+      },
+      "echo": {
+       "en": "That's what we think. Each tree slides into little gold tubes. Taken apart, it lies flat, and it fits in a saddlebag. It's a crown for people who are always leaving.",
+       "es": "Eso creemos. Cada árbol entra en unos tubitos de oro. Desmontada queda plana, y cabe en una alforja. Es una corona para gente que siempre se está yendo."
+      }
+     },
+     {
+      "text": {
+       "en": "To share it out among five daughters",
+       "es": "Para repartirla entre cinco hijas"
+      },
+      "echo": {
+       "en": "A nice idea, but no. It's for travelling. Each tree slides into little gold tubes. Taken apart, it lies flat, and it fits in a saddlebag.",
+       "es": "Bonita idea, pero no. Es para viajar. Cada árbol entra en unos tubitos de oro. Desmontada queda plana, y cabe en una alforja."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They had conquered cities, palaces and theatres. And their queen's crown was still a thing you could pack.",
+     "es": "Habían conquistado ciudades, palacios y teatros. Y la corona de su reina seguía siendo algo que se mete en una bolsa."
+    }
+   ],
+   "image": "crown3",
+   "from": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In time, one of those tribes would build an empire, from here to the plains of India. The Kushans. They began like this, with their house on their backs.",
+     "es": "Con el tiempo, una de aquellas tribus levantaría un imperio, de aquí a las llanuras de la India. Los kushán. Empezaron así, con la casa a cuestas."
+    }
+   ],
+   "map": {
+    "year": 100,
+    "from": [
+     67,
+     36,
+     4
+    ],
+    "to": [
+     72,
+     32,
+     3.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "100 AD",
+     "es": "100 d. C."
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "February 1979. Sarianidi sees that there's a seventh grave. But the country is falling apart, and he has to go. He never opened it. The looters did.",
+     "es": "Febrero de 1979. Sarianidi ve que hay una séptima tumba. Pero el país se rompe, y tiene que irse. Nunca la abrió. La abrieron los saqueadores."
+    }
+   ],
+   "image": "hands",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The secret",
+    "es": "El secreto"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Ten years later the war is at the gates of Kabul. A few people from the museum wrap the gold in toilet paper, put it in plastic bags, and sign the labels. Six boxes go down to a vault.",
+     "es": "Diez años después, la guerra está a las puertas de Kabul. Unas pocas personas del museo envuelven el oro en papel higiénico, lo meten en bolsas de plástico y firman las etiquetas. Seis cajas bajan a una cámara acorazada."
+    }
+   ],
+   "image": "mus3",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And they promise not to say a word. Not when a rocket sets fire to the museum. Not when people say that they've sold it. Not when the Taliban come. For more than ten years, they say that they don't know.",
+     "es": "Y prometen no decir ni una palabra. Ni cuando un cohete incendia el museo. Ni cuando la gente dice que lo han vendido. Ni cuando llegan los talibanes. Durante más de diez años, dicen que no saben nada."
+    }
+   ],
+   "image": "belt",
+   "from": [
+    0.75,
+    0.4,
+    1
+   ],
+   "to": [
+    0.3,
+    0.4,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So, April 2004. The saw takes fifteen minutes. Sparks fly. And the archaeologist Fredrik Hiebert can only think of one thing. The heat.",
+     "es": "Así que, abril de 2004. La sierra tarda quince minutos. Saltan chispas. Y el arqueólogo Fredrik Hiebert solo puede pensar en una cosa. El calor."
+    }
+   ],
+   "image": "rings",
+   "from": [
+    0.68,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "06_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "I could just imagine opening the safe to find a big, hot lump of melted gold.",
+     "es": "Ya me imaginaba abrir la caja y encontrar un pegote grande y caliente de oro fundido."
+    }
+   ],
+   "image": "lionp",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "after": 1.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The door opens. Plastic bags, old labels, signatures. And inside, the ram. This photo is from those days, when it had just come out. It hadn't lost a single ring.",
+     "es": "Se abre la puerta. Bolsas de plástico, etiquetas viejas, firmas. Y dentro, el carnero. Esta foto es de aquellos días, recién salido. No había perdido ni un anillo."
+    }
+   ],
+   "image": "ramp",
+   "from": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "after": 1,
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And the crown did what it was made for. It travelled. Paris, Washington, London, Stockholm. For fourteen years, from one suitcase to the next.",
+     "es": "Y la corona hizo aquello para lo que la hicieron. Viajó. París, Washington, Londres, Estocolmo. Catorce años, de maleta en maleta."
+    }
+   ],
+   "image": "expo",
+   "from": [
+    0.28,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Greek city was less lucky. Nobody could put it in a bag. Treasure hunters have left it full of holes.",
+     "es": "La ciudad griega tuvo menos suerte. A ella nadie la podía meter en una bolsa. Los buscadores de tesoros la han dejado llena de agujeros."
+    }
+   ],
+   "image": "akl",
+   "from": [
+    0.35,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 2021 the Taliban came back, and announced that they were looking for the gold. As far as we know, it should be in the bank, in the dark. In public, it hasn't been seen again.",
+     "es": "En 2021 volvieron los talibanes, y anunciaron que buscaban el oro. Por lo que sabemos, debería estar en el banco, a oscuras. En público no se ha vuelto a ver."
+    }
+   ],
+   "image": "crown2p",
+   "from": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But that crown has already been two thousand years under a hill, and fifteen in a safe. It was made by people who knew that you always have to be ready to leave. And that you can come back.",
+     "es": "Pero esa corona ya ha pasado dos mil años bajo una colina, y quince en una caja fuerte. La hizo gente que sabía que siempre hay que estar listo para irse. Y que se puede volver."
+    }
+   ],
+   "image": "crown",
+   "from": [
+    0.6,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 3
+  }
+ ]
+}
