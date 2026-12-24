@@ -1,0 +1,631 @@
+{
+ "id": "a-norman-conquest",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of England": "#5a7aa8",
+  "Duchy of Normandy": "#a85a5a",
+  "Old Kingdom of Norway": "#8a7aa8"
+ },
+ "images": {
+  "rey": {
+   "file": "Bayeux_Tapestry_scene1_Edward.jpg",
+   "author": "Unknown embroiderers",
+   "license": "Public domain",
+   "caption": {
+    "en": "King Edward of England",
+    "es": "El rey Eduardo de Inglaterra"
+   }
+  },
+  "aelfgyva": {
+   "file": "BayeuxTapestryScene15.jpg",
+   "author": "Unknown embroiderers",
+   "license": "Public domain",
+   "caption": {
+    "en": "“Where a priest and Ælfgyva…”",
+    "es": "«Donde un cura y Ælfgyva…»"
+   }
+  },
+  "juramento": {
+   "file": "Bayeux_Tapestry_scene23_Harold_sacramentum_fecit_Willelmo_duci.jpg",
+   "author": "Unknown embroiderers",
+   "license": "Public domain",
+   "caption": {
+    "en": "Harold swears an oath to William",
+    "es": "Harold le hace un juramento a Guillermo"
+   }
+  },
+  "corona": {
+   "file": "Bayeux_Tapestry_scene29-30-31_Harold_coronation.jpg",
+   "author": "Unknown embroiderers",
+   "license": "Public domain",
+   "caption": {
+    "en": "Harold, king of England",
+    "es": "Harold, rey de Inglaterra"
+   }
+  },
+  "cometa": {
+   "file": "Bayeux_Tapestry_scene32_Halley_comet.jpg",
+   "author": "Unknown embroiderers",
+   "license": "Public domain",
+   "caption": {
+    "en": "“They wonder at the star”",
+    "es": "«Miran asombrados la estrella»"
+   }
+  },
+  "barcos": {
+   "file": "BayeuxTapestryScene38.jpg",
+   "author": "Unknown embroiderers",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Normans cross the sea",
+    "es": "Los normandos cruzan el mar"
+   }
+  },
+  "casa": {
+   "file": "BayeuxTapestryScene47.jpg",
+   "author": "Unknown embroiderers",
+   "license": "Public domain",
+   "caption": {
+    "en": "“Here a house is burned”",
+    "es": "«Aquí se quema una casa»"
+   }
+  },
+  "hermanos": {
+   "file": "Bayeux_Tapestry_scene44_William_Odo_Robert.jpg",
+   "author": "Unknown embroiderers",
+   "license": "Public domain",
+   "caption": {
+    "en": "William and his two brothers",
+    "es": "Guillermo y sus dos hermanos"
+   }
+  },
+  "caballeros": {
+   "file": "Bayeux_Tapestry_scene51_Battle_of_Hastings_Norman_knights_and_archers.jpg",
+   "author": "Unknown embroiderers",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hastings, 14 October 1066",
+    "es": "Hastings, 14 de octubre de 1066"
+   }
+  },
+  "casco": {
+   "file": "Bayeux_Tapestry_scene55_William_lifting_his_helmet.jpg",
+   "author": "Unknown embroiderers",
+   "license": "Public domain",
+   "caption": {
+    "en": "William shows his face",
+    "es": "Guillermo enseña la cara"
+   }
+  },
+  "muerte": {
+   "file": "Bayeux_Tapestry_scene57_Harold_death.jpg",
+   "author": "Unknown embroiderers",
+   "license": "Public domain",
+   "caption": {
+    "en": "“King Harold is killed”",
+    "es": "«El rey Harold ha muerto»"
+   }
+  },
+  "torre": {
+   "file": "Tower_of_London_White_Tower.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The White Tower, London",
+    "es": "La Torre Blanca, Londres"
+   }
+  },
+  "york": {
+   "file": "1259325_Cliffords_Tower,_exterior,_seen_from_the_South_York_20240521_0002_DxO.jpg",
+   "author": "Tilman2007",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A Norman hill for a castle, York",
+    "es": "Una colina normanda para un castillo, York"
+   }
+  },
+  "libro": {
+   "file": "Domesday_Book_-_Warwickshire.png",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A page of the Domesday Book, 1086",
+    "es": "Una página del Domesday Book, 1086"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This piece of cloth is almost seventy metres long, and more than nine hundred years old. There are six hundred and twenty-three people on it. Only a few of them are women. This one has a name, Ælfgyva. And nobody knows what she is doing there.",
+     "es": "Esta tela mide casi setenta metros y tiene más de novecientos años. En ella hay seiscientas veintitrés personas. Solo unas pocas son mujeres. Esta tiene nombre, Ælfgyva. Y nadie sabe qué hace ahí."
+    }
+   ],
+   "image": "aelfgyva",
+   "from": [
+    0.2,
+    0.52,
+    0.76
+   ],
+   "to": [
+    0.585,
+    0.52,
+    0.76
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The person who sewed her knew. She was probably a woman too. And she was probably on the side that lost.",
+     "es": "La persona que la bordó sí lo sabía. Probablemente también era una mujer. Y probablemente era del bando que perdió."
+    }
+   ],
+   "image": "aelfgyva",
+   "from": [
+    0.585,
+    0.52,
+    0.76
+   ],
+   "to": [
+    0.58,
+    0.5,
+    0.5
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Norman Conquest",
+    "es": "La conquista normanda"
+   },
+   "subtitle": {
+    "en": "The hands that sewed it",
+    "es": "Las manos que lo bordaron"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "The story begins with an old king without children, Edward of England. When he died, in January 1066, three men were sure that the crown was theirs.",
+     "es": "La historia empieza con un rey viejo y sin hijos, Eduardo de Inglaterra. Cuando murió, en enero de 1066, tres hombres estaban seguros de que la corona era suya."
+    }
+   ],
+   "image": "rey",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.5,
+    0.9
+   ],
+   "chapter": {
+    "en": "Three kings",
+    "es": "Tres reyes"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Harold was already there. He was the most powerful lord in England. The king died on the fifth of January. On the sixth, Harold already had the crown on his head.",
+     "es": "Harold ya estaba allí. Era el señor más poderoso de Inglaterra. El rey murió el 5 de enero. El 6, Harold ya llevaba la corona en la cabeza."
+    }
+   ],
+   "image": "corona",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.545,
+    0.47,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "William was the duke of Normandy, in France. He said that Edward had promised it to him. And look at this. Harold is touching two boxes with the bones of saints. According to the Normans, he was swearing to help William.",
+     "es": "Guillermo era el duque de Normandía, en Francia. Decía que Eduardo se la había prometido. Y mira esto. Harold está tocando dos cajas con huesos de santos. Según los normandos, juraba que ayudaría a Guillermo."
+    }
+   ],
+   "image": "juramento",
+   "from": [
+    0.22,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.47,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Then, in the spring, a star with a tail appeared. It was Halley’s comet, and this is the first picture of it that we have. Everybody agreed that it was a sign. Nobody agreed about who it was for.",
+     "es": "Luego, en primavera, apareció una estrella con cola. Era el cometa Halley, y esta es la primera imagen suya que tenemos. Todos estaban de acuerdo en que era una señal. Nadie se ponía de acuerdo en para quién."
+    }
+   ],
+   "image": "cometa",
+   "from": [
+    0.3,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.75,
+    0.35,
+    0.68
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The third one was the king of Norway, and he came first. In September, he landed in the north with three hundred ships. Harold marched up there, surprised him, and killed him. The survivors only needed twenty-four ships to go home.",
+     "es": "El tercero era el rey de Noruega, y llegó el primero. En septiembre desembarcó en el norte con trescientos barcos. Harold marchó hasta allí, lo sorprendió y lo mató. A los supervivientes les bastaron veinticuatro barcos para volver a casa."
+    }
+   ],
+   "map": {
+    "year": 1066,
+    "from": [
+     2.5,
+     56.5,
+     4.2
+    ],
+    "to": [
+     -1.0,
+     54.0,
+     6.2
+    ],
+    "route": [
+     [
+      5.3,
+      60.2
+     ],
+     [
+      2.5,
+      58.8
+     ],
+     [
+      -0.5,
+      56.8
+     ],
+     [
+      -0.6,
+      54.6
+     ],
+     [
+      -0.95,
+      53.95
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -0.91,
+       53.99
+      ],
+      "label": {
+       "en": "Stamford Bridge",
+       "es": "Stamford Bridge"
+      }
+     },
+     {
+      "at": [
+       -0.12,
+       51.5
+      ],
+      "label": {
+       "en": "London",
+       "es": "Londres"
+      }
+     }
+    ],
+    "date": {
+     "en": "25 September 1066",
+     "es": "25 de septiembre de 1066"
+    }
+   },
+   "chapter": {
+    "en": "The hill",
+    "es": "La colina"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Three days later, the wind changed in the south. And William crossed the sea, with thousands of men, and their horses.",
+     "es": "Tres días después cambió el viento en el sur. Y Guillermo cruzó el mar, con miles de hombres y sus caballos."
+    }
+   ],
+   "image": "barcos",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He burned houses near the coast, so that Harold would hurry. Look who they chose to put in front of the fire. A woman is leading a child by the hand.",
+     "es": "Quemó casas cerca de la costa para que Harold se diera prisa. Mira a quién decidieron poner delante del fuego. Una mujer lleva a un niño de la mano."
+    }
+   ],
+   "image": "casa",
+   "from": [
+    0.45,
+    0.46,
+    0.82
+   ],
+   "to": [
+    0.43,
+    0.52,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And now you are Harold. Your army has crossed England twice in three weeks. You could stay in London, and rest. But the enemy is burning your land.",
+     "es": "Y ahora tú eres Harold. Tu ejército ha cruzado Inglaterra dos veces en tres semanas. Podrías quedarte en Londres y descansar. Pero el enemigo está quemando tu tierra."
+    }
+   ],
+   "image": "corona",
+   "from": [
+    0.545,
+    0.47,
+    0.85
+   ],
+   "to": [
+    0.545,
+    0.42,
+    0.55
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you do?",
+     "es": "¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Wait for more men",
+       "es": "Esperar a más hombres"
+      },
+      "echo": {
+       "en": "Many historians think that he should have waited. He did not. He took a hill, near Hastings, and he stood on it.",
+       "es": "Muchos historiadores creen que debió esperar. No lo hizo. Ocupó una colina, cerca de Hastings, y se plantó en ella."
+      }
+     },
+     {
+      "text": {
+       "en": "Attack him now",
+       "es": "Atacarlo ya"
+      },
+      "echo": {
+       "en": "That is what he did. He took a hill, near Hastings, and he stood on it.",
+       "es": "Eso fue lo que hizo. Ocupó una colina, cerca de Hastings, y se plantó en ella."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "On the fourteenth of October, they fought from nine in the morning until it was dark. The English stood in a wall of shields. The Normans rode at it, again and again, and they could not break it.",
+     "es": "El 14 de octubre lucharon desde las nueve de la mañana hasta que oscureció. Los ingleses formaban un muro de escudos. Los normandos cargaban a caballo una y otra vez, y no conseguían romperlo."
+    }
+   ],
+   "image": "caballeros",
+   "from": [
+    0.12,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1
+   ],
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Somebody shouted that William was dead. So he pushed back his helmet, to show them his face. Then his men pretended to run. And some of the English left the hill, to run after them.",
+     "es": "Alguien gritó que Guillermo había muerto. Así que se echó atrás el casco para que le vieran la cara. Luego sus hombres fingieron que huían. Y algunos ingleses dejaron la colina para perseguirlos."
+    }
+   ],
+   "image": "casco",
+   "from": [
+    0.5,
+    0.36,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.22,
+    0.42
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "“Here King Harold is killed.” Is he the man with the arrow in his eye? Or the one who is falling, on the right? The cloth has been repaired so many times that we cannot be sure.",
+     "es": "«Aquí matan al rey Harold». ¿Es el hombre de la flecha en el ojo? ¿O el que cae, a la derecha? La tela se ha remendado tantas veces que no podemos estar seguros."
+    }
+   ],
+   "image": "muerte",
+   "from": [
+    0.2,
+    0.41,
+    0.8
+   ],
+   "to": [
+    0.7,
+    0.45,
+    0.8
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "William was crowned in London on Christmas Day. And then he had a problem. He had a few thousand men, in a country of about two million. So he built castles. This is one of them.",
+     "es": "A Guillermo lo coronaron en Londres el día de Navidad. Y entonces tuvo un problema. Tenía unos miles de hombres en un país de unos dos millones. Así que construyó castillos. Este es uno."
+    }
+   ],
+   "image": "torre",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "chapter": {
+    "en": "The bill",
+    "es": "La factura"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "When the north rebelled, he burned it. The houses, the animals, the seeds. A monk whose father had come with the Normans wrote that a hundred thousand people died of hunger. He could not forgive it.",
+     "es": "Cuando el norte se rebeló, lo quemó. Las casas, los animales, las semillas. Un monje cuyo padre había venido con los normandos escribió que cien mil personas murieron de hambre. No se lo podía perdonar."
+    }
+   ],
+   "image": "york",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.46,
+    0.88
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Twenty years later, he wanted to know exactly what he owned. This book is the answer. And it says that, of all the land in the south of England, the English still had about five per cent.",
+     "es": "Veinte años después quiso saber exactamente qué tenía. Este libro es la respuesta. Y dice que, de toda la tierra del sur de Inglaterra, a los ingleses les quedaba más o menos un cinco por ciento."
+    }
+   ],
+   "image": "libro",
+   "from": [
+    0.4,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The man on the left is William’s brother, Odo. He was a bishop, and he probably paid for the cloth. It was almost certainly made in England. So English hands sewed the story of how England was lost.",
+     "es": "El hombre de la izquierda es el hermano de Guillermo, Odón. Era obispo, y probablemente pagó la tela. Casi seguro que se hizo en Inglaterra. Así que unas manos inglesas bordaron la historia de cómo se perdió Inglaterra."
+    }
+   ],
+   "image": "hermanos",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.48,
+    0.7
+   ],
+   "chapter": {
+    "en": "The needle",
+    "es": "La aguja"
+   },
+   "music": "09_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They did what they were told. But they put in a house on fire, and a woman, and a child. They put in Harold as a brave man. And they put in Ælfgyva.",
+     "es": "Hicieron lo que les mandaron. Pero metieron una casa en llamas, una mujer y un niño. Metieron a Harold como un hombre valiente. Y metieron a Ælfgyva."
+    }
+   ],
+   "image": "casa",
+   "from": [
+    0.42,
+    0.47,
+    0.55
+   ],
+   "to": [
+    0.45,
+    0.46,
+    0.82
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The end of the cloth is missing. We do not have the last scene, or a single name of the people who made it. The king won everything. But it is their version that we are still looking at.",
+     "es": "Falta el final de la tela. No tenemos la última escena, ni un solo nombre de quienes la hicieron. El rey lo ganó todo. Pero lo que seguimos mirando es la versión de ellas."
+    }
+   ],
+   "image": "aelfgyva",
+   "from": [
+    0.58,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.62,
+    0.52,
+    0.76
+   ],
+   "after": 4.2
+  }
+ ]
+}

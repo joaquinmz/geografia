@@ -36,7 +36,7 @@ interface Props {
   onClose: () => void;
 }
 
-type FilterMode = 'all' | 'pending' | 'done';
+type FilterMode = 'all' | 'films' | 'pending' | 'done';
 
 /** Temario completo de clases de Historia con progreso, estrellas, buscador y compañero interactivo. */
 export const LessonsMenu: React.FC<Props> = ({
@@ -75,7 +75,8 @@ export const LessonsMenu: React.FC<Props> = ({
   const totalLessons = allInCourse.length;
   const readyAll = allInCourse.filter((l) => ready.includes(l.id)).length;
   const doneHere = allInCourse.filter((l) => done.includes(l.id)).length;
-  const nextPending = allInCourse.find((l) => ready.includes(l.id) && !done.includes(l.id)) ?? null;
+  const pending = allInCourse.filter((l) => ready.includes(l.id) && !done.includes(l.id));
+  const nextPending = pending.find((l) => hasFilm(l.id)) ?? pending[0] ?? null;
   const totalStars = Object.values(progress.stars).reduce((a, b) => a + b, 0);
 
   const pickCourse = (id: string) => {
@@ -99,6 +100,7 @@ export const LessonsMenu: React.FC<Props> = ({
 
   const q = search.trim().toLowerCase();
   const matchesFilter = (id: string, titleEs: string, titleEn: string, regEs: string, regEn: string) => {
+    if (filter === 'films' && !hasFilm(id)) return false;
     if (filter === 'done' && !done.includes(id)) return false;
     if (filter === 'pending' && (!ready.includes(id) || done.includes(id))) return false;
     if (q) {
@@ -114,8 +116,9 @@ export const LessonsMenu: React.FC<Props> = ({
 
   const featured = useMemo(() => {
     const avail = allInCourse.filter((l) => ready.includes(l.id));
-    // Poner primero las pendientes para invitar a seguir avanzando.
-    return [...avail.filter((l) => !done.includes(l.id)), ...avail.filter((l) => done.includes(l.id))].slice(0, 12);
+    // Primero lo pendiente y, dentro de eso, los documentales (sort es estable: respeta el orden del curso).
+    const rank = (id: string) => (done.includes(id) ? 2 : 0) + (hasFilm(id) ? 0 : 1);
+    return avail.sort((a, b) => rank(a.id) - rank(b.id)).slice(0, 12);
   }, [allInCourse, ready, done]);
 
   return (
@@ -326,10 +329,11 @@ export const LessonsMenu: React.FC<Props> = ({
               className="w-full rounded-xl border border-white/15 bg-surface-raised py-2 pl-9 pr-3 text-xs text-white placeholder:text-slate-400 focus:border-amber-400"
             />
           </div>
-          <div className="flex gap-1.5">
+          <div className="flex flex-wrap gap-1.5">
             {(
               [
                 { id: 'all', es: 'Todas', en: 'All' },
+                { id: 'films', es: 'Documentales', en: 'Documentaries' },
                 { id: 'pending', es: 'Por ver', en: 'To watch' },
                 { id: 'done', es: 'Completadas', en: 'Completed' },
               ] as const

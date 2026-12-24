@@ -1,0 +1,586 @@
+{
+ "id": "61-entreguerras",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "ruinas": {
+   "file": "El_poblado_de_Guernica_en_ruinas_tras_el_bombardeo.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Guernica after the bombing, 1937",
+    "es": "Guernica tras el bombardeo, 1937"
+   }
+  },
+  "calle": {
+   "file": "Bundesarchiv_Bild_183-H25224,_Guernica,_Ruinen.jpg",
+   "author": "Bundesarchiv",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Guernica, 1937",
+    "es": "Guernica, 1937"
+   }
+  },
+  "dinero": {
+   "file": "Bundesarchiv_Bild_183-R1215-506,_Berlin,_Reichsbank,_Geldauflieferungsstelle.jpg",
+   "author": "Bundesarchiv",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "New banknotes waiting at the bank, Berlin, 1923",
+    "es": "Billetes nuevos esperando en el banco, Berlín, 1923"
+   }
+  },
+  "pared": {
+   "file": "Bundesarchiv_Bild_102-00104,_Inflation,_Tapezieren_mit_Geldscheinen.jpg",
+   "author": "Bundesarchiv",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Money used as wallpaper, Germany, 1923",
+    "es": "Billetes usados como papel pintado, Alemania, 1923"
+   }
+  },
+  "baile": {
+   "file": "Bundesarchiv_Bild_183-K0623-0502-001,_Berlin,_Tanztee_im_\"Esplanade\".jpg",
+   "author": "Bundesarchiv",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "An afternoon of dancing in Berlin, 1920s",
+    "es": "Una tarde de baile en Berlín, años veinte"
+   }
+  },
+  "bolsa": {
+   "file": "Crowds_gathering_outside_New_York_Stock_Exchange.jpg",
+   "author": "Associated Press",
+   "license": "Public domain",
+   "caption": {
+    "en": "Outside the New York Stock Exchange, 1929",
+    "es": "Ante la Bolsa de Nueva York, 1929"
+   }
+  },
+  "sopa": {
+   "file": "Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Free soup in Chicago, paid for by Al Capone, 1931",
+    "es": "Sopa gratis en Chicago, pagada por Al Capone, 1931"
+   }
+  },
+  "madre": {
+   "file": "Poor_mother_and_children,_Oklahoma,_1936_by_Dorothea_Lange.jpg",
+   "author": "Dorothea Lange",
+   "license": "Public domain",
+   "caption": {
+    "en": "A family in Oklahoma, 1936",
+    "es": "Una familia en Oklahoma, 1936"
+   }
+  },
+  "roma": {
+   "file": "Naples_Fascist_rally_on_24_October_1922_(2).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mussolini and his men, October 1922",
+    "es": "Mussolini y sus hombres, octubre de 1922"
+   }
+  },
+  "marcha": {
+   "file": "Bundesarchiv_Bild_102-13378,_Braunschweig,_Hitler_bei_Marsch_der_SA.jpg",
+   "author": "Bundesarchiv",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Hitler salutes his men, 1932",
+    "es": "Hitler saluda a sus hombres, 1932"
+   }
+  },
+  "ventana": {
+   "file": "Bundesarchiv_Bild_146-1972-026-11,_Machtübernahme_Hitlers.jpg",
+   "author": "Robert Sennecke",
+   "license": "Public domain",
+   "caption": {
+    "en": "Berlin, the night of 30 January 1933",
+    "es": "Berlín, noche del 30 de enero de 1933"
+   }
+  },
+  "teruel": {
+   "file": "Soldrepteruel1937.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Republican soldiers at Teruel, 1937",
+    "es": "Soldados republicanos en Teruel, 1937"
+   }
+  },
+  "noticia": {
+   "file": "The_tragedy_of_Guernica_(George_Steer).jpg",
+   "author": "George Steer, The Times",
+   "license": "Public domain",
+   "caption": {
+    "en": "The article that told the world, 28 April 1937",
+    "es": "El artículo que lo contó al mundo, 28 de abril de 1937"
+   }
+  },
+  "pabellon": {
+   "file": "Pabellón_República.jpg",
+   "author": "Canaan",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Spanish pavilion of 1937, rebuilt in Barcelona",
+    "es": "El pabellón español de 1937, reconstruido en Barcelona"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "There is a story about Picasso. The Germans are in Paris. An officer sees, in his flat, a photo of a painting full of screaming people. “Did you do that?” he asks. And Picasso says: “No. You did.”",
+     "es": "Hay una historia sobre Picasso. Los alemanes están en París. Un oficial ve en su casa la foto de un cuadro lleno de gente que grita. «¿Usted ha hecho eso?», pregunta. Y Picasso dice: «No. Han sido ustedes.»"
+    }
+   ],
+   "image": "ruinas",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "music": "01_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Between two wars",
+    "es": "Entre dos guerras"
+   },
+   "subtitle": {
+    "en": "No. You did.",
+    "es": "No. Han sido ustedes."
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "So how does a country get there? It starts with money. In Germany, in 1922, a loaf of bread cost three marks. In November 1923, it cost eighty billion.",
+     "es": "¿Y cómo llega un país hasta ahí? Empieza por el dinero. En Alemania, en 1922, un pan costaba tres marcos. En noviembre de 1923 costaba ochenta mil millones."
+    }
+   ],
+   "image": "dinero",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.8
+   ],
+   "chapter": {
+    "en": "The bread",
+    "es": "El pan"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "People were paid, and ran to the shop before lunch, because after lunch it was worth less. In the end, it was cheaper to put the money on the wall.",
+     "es": "La gente cobraba y corría a la tienda antes de comer, porque después de comer valía menos. Al final salía más barato poner el dinero en la pared."
+    }
+   ],
+   "image": "pared",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "That same month, in a beer hall in Munich, a former soldier called Hitler tried to take power by force. He failed, and he went to prison. He learned something: next time, do it with votes.",
+     "es": "Ese mismo mes, en una cervecería de Múnich, un antiguo soldado llamado Hitler intentó tomar el poder por la fuerza. Fracasó y fue a la cárcel. Aprendió una cosa: la próxima vez, con votos."
+    }
+   ],
+   "image": "marcha",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.87,
+    0.5,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But then the money came back, and people danced. For five years, it looked as if everything would be all right.",
+     "es": "Pero luego el dinero volvió, y la gente bailó. Durante cinco años pareció que todo iba a salir bien."
+    }
+   ],
+   "image": "baile",
+   "from": [
+    0.85,
+    0.55,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.8
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "It depended on New York. In October 1929, the prices on Wall Street fell, and they went on falling for almost three years, until nine dollars of every ten were gone.",
+     "es": "Todo dependía de Nueva York. En octubre de 1929 cayeron los precios en Wall Street, y siguieron cayendo casi tres años, hasta que desaparecieron nueve dólares de cada diez."
+    }
+   ],
+   "image": "bolsa",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.75
+   ],
+   "cut": "hit",
+   "music": "06_intenso",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In America, one worker in four had no job. In Chicago, a gangster was giving away the soup.",
+     "es": "En Estados Unidos, uno de cada cuatro trabajadores se quedó sin empleo. En Chicago, la sopa la regalaba un gánster."
+    }
+   ],
+   "image": "sopa",
+   "from": [
+    0.85,
+    0.55,
+    1
+   ],
+   "to": [
+    0.25,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And when you cannot feed your children, you listen to anybody who says that he knows who is guilty.",
+     "es": "Y cuando no puedes dar de comer a tus hijos, escuchas a cualquiera que diga que sabe quién tiene la culpa."
+    }
+   ],
+   "image": "madre",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.65
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Italy had shown the way. In 1922, Mussolini marched on Rome with his men. The army could have stopped him. The king was afraid, and gave him the government.",
+     "es": "Italia había enseñado el camino. En 1922, Mussolini marchó sobre Roma con sus hombres. El ejército habría podido pararlo. El rey tuvo miedo y le dio el gobierno."
+    }
+   ],
+   "image": "roma",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.8
+   ],
+   "chapter": {
+    "en": "The door",
+    "es": "La puerta"
+   },
+   "music": "09_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Germany, January 1933. The Nazis are the biggest party, but they do not have half of the parliament. They need somebody to open the door. You are a rich, conservative politician. You have the ear of the president.",
+     "es": "Alemania, enero de 1933. Los nazis son el mayor partido, pero no tienen ni la mitad del parlamento. Necesitan que alguien les abra la puerta. Eres un político rico y conservador. El presidente te escucha."
+    }
+   ],
+   "image": "marcha",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.75
+   ],
+   "ask": {
+    "q": {
+     "en": "Do you open it?",
+     "es": "¿Se la abres?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes, and I control him",
+       "es": "Sí, y yo lo controlo"
+      },
+      "echo": {
+       "en": "That is exactly what they said. We will keep him under control.",
+       "es": "Es justo lo que dijeron. Lo tendremos controlado."
+      }
+     },
+     {
+      "text": {
+       "en": "No",
+       "es": "No"
+      },
+      "echo": {
+       "en": "They thought about it, and said yes. We will keep him under control.",
+       "es": "Se lo pensaron y dijeron que sí. Lo tendremos controlado."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "There were ten ministers, and only two were Nazis. By the end of March, he did not need the others, or the parliament. It had been legal. Almost all of it.",
+     "es": "Había diez ministros, y solo dos eran nazis. A finales de marzo ya no necesitaba a los demás, ni al parlamento. Había sido legal. Casi todo."
+    }
+   ],
+   "image": "ventana",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.54,
+    0.4,
+    0.6
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "In Spain, there was a young republic, and very little patience. In July 1936, part of the army rose against it. They thought that it would take days. It took almost three years, and Hitler and Mussolini helped them, with men and planes.",
+     "es": "En España había una república joven y muy poca paciencia. En julio de 1936, una parte del ejército se levantó contra ella. Creían que sería cosa de días. Duró casi tres años, y Hitler y Mussolini los ayudaron, con hombres y aviones."
+    }
+   ],
+   "map": {
+    "year": 1936,
+    "from": [
+     -3.7,
+     40.2,
+     5
+    ],
+    "to": [
+     -2.7,
+     42.6,
+     5.8
+    ],
+    "marks": [
+     {
+      "at": [
+       -2.68,
+       43.31
+      ],
+      "label": {
+       "en": "Guernica",
+       "es": "Guernica"
+      }
+     },
+     {
+      "at": [
+       -3.7,
+       40.42
+      ],
+      "label": {
+       "en": "Madrid",
+       "es": "Madrid"
+      }
+     }
+    ],
+    "date": {
+     "en": "1936 to 1939",
+     "es": "1936-1939"
+    }
+   },
+   "chapter": {
+    "en": "The market",
+    "es": "El mercado"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Brothers fought against brothers. Behind the lines, on both sides, neighbours killed neighbours. And people came from all over the world to fight here.",
+     "es": "Lucharon hermanos contra hermanos. Detrás de las líneas, en los dos bandos, unos vecinos mataron a otros. Y vino gente de todo el mundo a luchar aquí."
+    }
+   ],
+   "image": "teruel",
+   "from": [
+    0.8,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Guernica, the twenty-sixth of April 1937. It was a Monday, market day. The German and Italian planes came in the afternoon.",
+     "es": "Guernica, veintiséis de abril de 1937. Era lunes, día de mercado. Los aviones alemanes e italianos llegaron por la tarde."
+    }
+   ],
+   "image": "calle",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "cut": "hit",
+   "music": "02_parejo",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "Two days later, a journalist told the world. And the answer was ready. It was not us, they said. The reds burned their own town. In Spain, that was the official truth for decades.",
+     "es": "Dos días después, un periodista se lo contó al mundo. Y la respuesta ya estaba preparada. No hemos sido nosotros, dijeron. Los rojos han quemado su propio pueblo. En España fue la verdad oficial durante décadas."
+    }
+   ],
+   "image": "noticia",
+   "from": [
+    0.2,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.17,
+    0.2,
+    0.45
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Picasso was in Paris. The Republic had asked him for a big picture, and he had no idea what to paint. Then he read the news. It was hung in a building like this one. I cannot show it to you here. You already know it.",
+     "es": "Picasso estaba en París. La República le había pedido un cuadro grande y no sabía qué pintar. Entonces leyó la noticia. Se colgó en un edificio como este. Aquí no te lo puedo enseñar. Ya lo conoces."
+    }
+   ],
+   "image": "pabellon",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The painting",
+    "es": "El cuadro"
+   },
+   "music": "10_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In April 1939, Franco won. Five months later, all of Europe was at war. And Picasso gave an order about his painting: it does not go to Spain, until Spain is free.",
+     "es": "En abril de 1939 ganó Franco. Cinco meses después, toda Europa estaba en guerra. Y Picasso dio una orden sobre su cuadro: no va a España hasta que España sea libre."
+    }
+   ],
+   "image": "ruinas",
+   "from": [
+    0.65,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.9
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "He did not live to see it. The painting arrived in 1981, forty-four years late, behind thick glass, with armed guards. And nobody asked who had done it.",
+     "es": "Él no llegó a verlo. El cuadro llegó en 1981, con cuarenta y cuatro años de retraso, tras un cristal grueso y con guardias armados. Y nadie preguntó quién lo había hecho."
+    }
+   ],
+   "image": "calle",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 2.4
+  }
+ ]
+}

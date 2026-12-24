@@ -1,0 +1,729 @@
+{
+ "id": "a-hussite-wars",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of Bohemia": "#c9a24a",
+  "Holy Roman Empire": "#7a7f8a",
+  "Holy Roman Empire Minor States": "#7a7f8a"
+ },
+ "images": {
+  "domazlice": {
+   "file": "Josef_Mathauser_-_Bitva_u_Domažlic_14._srpna_roku_1431_(Historie_českého_národa_v_obrazech,_obr._054)_retouched.jpg",
+   "author": "Josef Mathauser",
+   "license": "Public domain",
+   "caption": {
+    "en": "Domažlice, 14 August 1431",
+    "es": "Domažlice, 14 de agosto de 1431"
+   }
+  },
+  "huida": {
+   "file": "Adolf_Liebscher_-_Křižáci_u_Domažlic_utíkají_před_blížícími_se_Husity.jpg",
+   "author": "Adolf Liebscher",
+   "license": "Public domain",
+   "caption": {
+    "en": "The crusaders run away",
+    "es": "Los cruzados huyen"
+   }
+  },
+  "libro": {
+   "file": "Hymn_book_of_jistebnice.jpg",
+   "author": "FDominec",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The hymn book of Jistebnice, facsimile",
+    "es": "El cancionero de Jistebnice, facsímil"
+   }
+  },
+  "predica": {
+   "file": "Černý,_Věnceslav_-_Mistr_Jan_Hus_káže_v_kapli_Betlémské.jpg",
+   "author": "Věnceslav Černý",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jan Hus in the Bethlehem Chapel, Prague",
+    "es": "Jan Hus en la capilla de Belén, Praga"
+   }
+  },
+  "diablo": {
+   "file": "Jensky_kodex_satan_prodava_odpustky.jpg",
+   "author": "Janíček Zmilelý z Písku",
+   "license": "Public domain",
+   "caption": {
+    "en": "The devil sells forgiveness",
+    "es": "El diablo vende el perdón"
+   }
+  },
+  "concilio": {
+   "file": "Václav_Brožík,_The_Condemnation_of_Jan_Hus.jpg",
+   "author": "Václav Brožík",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hus is condemned, by Václav Brožík",
+    "es": "La condena de Hus, de Václav Brožík"
+   }
+  },
+  "hoguera": {
+   "file": "Jan_Hus_at_the_Stake.jpg",
+   "author": "Janíček Zmilelý z Písku",
+   "license": "Public domain",
+   "caption": {
+    "en": "Constance, 6 July 1415",
+    "es": "Constanza, 6 de julio de 1415"
+   }
+  },
+  "ventana": {
+   "file": "Adolf_Liebscher_-_První_pražská_defenestrace,_1419_(Historie_českého_národa_v_obrazech,_obr._037)_retouched.jpg",
+   "author": "Adolf Liebscher",
+   "license": "Public domain",
+   "caption": {
+    "en": "Prague, 30 July 1419",
+    "es": "Praga, 30 de julio de 1419"
+   }
+  },
+  "zizka": {
+   "file": "Jensky_kodex_Zizka.jpg",
+   "author": "Janíček Zmilelý z Písku",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jan Žižka leads his army",
+    "es": "Jan Žižka guía a su ejército"
+   }
+  },
+  "carro": {
+   "file": "Husitsky_bojovy_vuz_replika.jpg",
+   "author": "Ludek",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A war wagon, replica",
+    "es": "Un carro de guerra, réplica"
+   }
+  },
+  "circulo": {
+   "file": "Wagenburg.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A circle of wagons, 15th century",
+    "es": "Un círculo de carros, siglo XV"
+   }
+  },
+  "vitkov": {
+   "file": "Adolf_Liebscher_-_Bitva_na_hoře_Vítkově_dne_14._července_roku_1420.jpg",
+   "author": "Adolf Liebscher",
+   "license": "Public domain",
+   "caption": {
+    "en": "The hill of Vítkov, July 1420",
+    "es": "La colina de Vítkov, julio de 1420"
+   }
+  },
+  "kutna": {
+   "file": "Hugo_Schüllinger_-_Zapálení_Kutné_Hory_a_útěk_vojů_Sikmundových_(Obrázkové_dějiny_národa_československého,_1923).jpg",
+   "author": "Hugo Schüllinger",
+   "license": "Public domain",
+   "caption": {
+    "en": "The king leaves Kutná Hora on fire",
+    "es": "El rey deja Kutná Hora en llamas"
+   }
+  },
+  "husitas": {
+   "file": "Husité_-_Jenský_kodex.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hussites, with the cup on the flag",
+    "es": "Husitas, con el cáliz en la bandera"
+   }
+  },
+  "estatua": {
+   "file": "Jan_Zizka_Vitkov_Prague_CZ_007.jpg",
+   "author": "Miaow Miaow",
+   "license": "Public domain",
+   "caption": {
+    "en": "Žižka, on the hill of Vítkov",
+    "es": "Žižka, en la colina de Vítkov"
+   }
+  },
+  "lipany": {
+   "file": "Bitva_u_Lipan_-_rozražení_hradby.jpg",
+   "author": "Věnceslav Černý",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lipany, 30 May 1434",
+    "es": "Lipany, 30 de mayo de 1434"
+   }
+  },
+  "despues": {
+   "file": "Po_bitvě_u_Lipan.jpg",
+   "author": "Věnceslav Černý",
+   "license": "Public domain",
+   "caption": {
+    "en": "After the battle",
+    "es": "Después de la batalla"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Bohemia, the fourteenth of August, 1431. An army of tens of thousands of crusaders is waiting for the enemy. They cannot see anybody yet. But they can hear something.",
+     "es": "Bohemia, 14 de agosto de 1431. Un ejército de decenas de miles de cruzados espera al enemigo. Todavía no ven a nadie. Pero oyen algo."
+    }
+   ],
+   "image": "huida",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It is a song. Thousands of people are singing it, and it is getting closer. And the story says that this was enough. The army ran.",
+     "es": "Es una canción. La cantan miles de personas, y se acerca. Y cuentan que con eso bastó. El ejército echó a correr."
+    }
+   ],
+   "image": "domazlice",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.85
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Hussite Wars",
+    "es": "Las guerras husitas"
+   },
+   "subtitle": {
+    "en": "The song",
+    "es": "La canción"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "It began with another voice. In Prague, there was a chapel for three thousand people, where a priest called Jan Hus spoke to them in Czech. Almost everything else in the Church was in Latin.",
+     "es": "Empezó con otra voz. En Praga había una capilla para tres mil personas, donde un cura llamado Jan Hus les hablaba en checo. Casi todo lo demás en la Iglesia era en latín."
+    }
+   ],
+   "image": "predica",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.6
+   ],
+   "chapter": {
+    "en": "A voice",
+    "es": "Una voz"
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Church was selling forgiveness, for money. Hus said that you could not buy it. His followers painted the seller like this.",
+     "es": "La Iglesia vendía el perdón por dinero. Hus decía que no se podía comprar. Sus seguidores pintaron así al vendedor."
+    }
+   ],
+   "image": "diablo",
+   "from": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.57,
+    0.35,
+    0.55
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He was called to explain himself, in Constance. The king promised that he would be safe on the journey. When he arrived, they put him in prison. They told him to say that he was wrong. He asked them to show him where.",
+     "es": "Lo llamaron a dar explicaciones en Constanza. El rey le prometió que viajaría seguro. Cuando llegó, lo metieron en la cárcel. Le pidieron que dijera que se equivocaba. Él pidió que le enseñaran en qué."
+    }
+   ],
+   "image": "concilio",
+   "from": [
+    0.25,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.57,
+    0.53,
+    0.85
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They burned him, and people who were there wrote that he was singing. Then they threw his ashes into the Rhine, so that there would be nothing left of him.",
+     "es": "Lo quemaron, y quienes estaban allí escribieron que cantaba. Luego tiraron sus cenizas al Rin, para que no quedara nada de él."
+    }
+   ],
+   "image": "hoguera",
+   "from": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.47,
+    0.4,
+    0.55
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Four years later, a crowd in Prague threw the men of the council out of their own window. And the Pope declared a crusade. Not against Jerusalem. Against Bohemia.",
+     "es": "Cuatro años después, en Praga, una multitud tiró a los concejales por su propia ventana. Y el papa declaró una cruzada. No contra Jerusalén. Contra Bohemia."
+    }
+   ],
+   "image": "ventana",
+   "from": [
+    0.25,
+    0.3,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "chapter": {
+    "en": "The whistle",
+    "es": "El silbato"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Look at what they have on their flag. It is a cup. In church, only the priest drank the wine. They wanted it for everybody. It was a war about who can drink.",
+     "es": "Mira qué llevan en la bandera. Es un cáliz. En misa, solo el cura bebía el vino. Ellos lo querían para todos. Era una guerra sobre quién puede beber."
+    }
+   ],
+   "image": "husitas",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.18,
+    0.26,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Most of them were farmers. The other side had knights. So they followed an old soldier with one eye, Jan Žižka.",
+     "es": "La mayoría eran campesinos. El otro bando tenía caballeros. Así que siguieron a un viejo soldado con un solo ojo, Jan Žižka."
+    }
+   ],
+   "image": "zizka",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.42,
+    0.65
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He looked at what farmers have. They have wagons. He put wood on the sides, and guns inside, and he tied them together in a circle.",
+     "es": "Miró qué tienen los campesinos. Tienen carros. Les puso tablas a los lados y armas de fuego dentro, y los ató unos a otros en círculo."
+    }
+   ],
+   "image": "carro",
+   "from": [
+    0.2,
+    0.45,
+    0.85
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A knight on a horse cannot jump over that. And the small guns had a funny name, píšťala. It means a whistle. It is probably where the word pistol comes from.",
+     "es": "Un caballero a caballo no puede saltar eso. Y las armas pequeñas tenían un nombre gracioso, píšťala. Significa silbato. Probablemente de ahí viene la palabra pistola."
+    }
+   ],
+   "image": "circulo",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.85
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "They tried it on a hill outside Prague. According to tradition, there were twenty-six men and three women up there, against thousands of horsemen. When help came, the knights fell back, and hundreds of them died. The hill has his name now.",
+     "es": "Lo probaron en una colina a las afueras de Praga. Según la tradición, allí arriba había veintiséis hombres y tres mujeres, contra miles de jinetes. Cuando llegó ayuda, los caballeros retrocedieron, y murieron cientos de ellos. Hoy la colina lleva su nombre."
+    }
+   ],
+   "image": "vitkov",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.47,
+    0.85
+   ],
+   "music": "06_intenso",
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The next year, in a siege, Žižka lost his other eye. From then on, he could not see a battle. He could only hear it. And he did not stop.",
+     "es": "Al año siguiente, en un asedio, Žižka perdió el otro ojo. Desde entonces ya no podía ver una batalla. Solo podía oírla. Y no paró."
+    }
+   ],
+   "image": "zizka",
+   "from": [
+    0.38,
+    0.42,
+    0.65
+   ],
+   "to": [
+    0.35,
+    0.47,
+    0.35
+   ],
+   "chapter": {
+    "en": "The blind man",
+    "es": "El ciego"
+   },
+   "music": "09_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "December 1421. A town has opened its gates to the enemy, and you are outside, in the dark, with an army all around you. You are blind. Your men are waiting for a word.",
+     "es": "Diciembre de 1421. Una ciudad le ha abierto las puertas al enemigo, y tú estás fuera, a oscuras, con un ejército rodeándote. Eres ciego. Tus hombres esperan una palabra."
+    }
+   ],
+   "image": "circulo",
+   "from": [
+    0.65,
+    0.45,
+    0.85
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.6
+   ],
+   "ask": {
+    "q": {
+     "en": "What is the order?",
+     "es": "¿Cuál es la orden?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Close the circle, and wait",
+       "es": "Cerrar el círculo y esperar"
+      },
+      "echo": {
+       "en": "That had always worked. But this time, the circle was a trap. So he did something new. He moved the guns.",
+       "es": "Eso siempre había funcionado. Pero esta vez el círculo era una trampa. Así que hizo algo nuevo. Movió los cañones."
+      }
+     },
+     {
+      "text": {
+       "en": "Drive straight at them",
+       "es": "Ir derechos hacia ellos"
+      },
+      "echo": {
+       "en": "That was the order. Until then, a circle of wagons was a place to hide. He turned it into something that moved.",
+       "es": "Esa fue la orden. Hasta entonces, un círculo de carros era un sitio donde esconderse. Él lo convirtió en algo que se movía."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The wagons drove forward, firing, and they broke through. A few weeks later he came back, and it was the king who ran.",
+     "es": "Los carros avanzaron disparando y se abrieron paso. Unas semanas después volvió, y el que huyó fue el rey."
+    }
+   ],
+   "image": "kutna",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.47,
+    0.85
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He died in 1424, and nobody had ever beaten him. An enemy wrote that he asked them to make a drum with his skin, so that he could still be heard. It is probably not true. But his soldiers did take a new name. They called themselves the Orphans.",
+     "es": "Murió en 1424, y nadie lo había derrotado. Un enemigo escribió que pidió que hicieran un tambor con su piel, para que se le siguiera oyendo. Probablemente no es verdad. Pero sus soldados sí tomaron un nombre nuevo. Se llamaron los Huérfanos."
+    }
+   ],
+   "image": "estatua",
+   "from": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Without him, they kept winning. In 1431, the fifth crusade ran from a song. Two years later, they marched to the Baltic, and they sang to the sea. So the Church did what it had not done with Hus. It invited them to talk.",
+     "es": "Sin él siguieron ganando. En 1431, la quinta cruzada huyó de una canción. Dos años después marcharon hasta el Báltico y le cantaron al mar. Así que la Iglesia hizo lo que no había hecho con Hus. Los invitó a hablar."
+    }
+   ],
+   "map": {
+    "year": 1420,
+    "from": [
+     14.5,
+     50.0,
+     4.8
+    ],
+    "to": [
+     16.5,
+     52.0,
+     5.6
+    ],
+    "route": [
+     [
+      14.42,
+      50.09
+     ],
+     [
+      15.2,
+      51.6
+     ],
+     [
+      16.2,
+      52.9
+     ],
+     [
+      17.6,
+      53.7
+     ],
+     [
+      18.65,
+      54.35
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       14.42,
+       50.09
+      ],
+      "label": {
+       "en": "Prague",
+       "es": "Praga"
+      }
+     },
+     {
+      "at": [
+       12.93,
+       49.44
+      ],
+      "label": {
+       "en": "Domažlice",
+       "es": "Domažlice"
+      }
+     },
+     {
+      "at": [
+       18.65,
+       54.35
+      ],
+      "label": {
+       "en": "Danzig",
+       "es": "Danzig"
+      }
+     }
+    ],
+    "date": {
+     "en": "1433",
+     "es": "1433"
+    }
+   },
+   "chapter": {
+    "en": "The cup",
+    "es": "El cáliz"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Some of them said yes. The others did not trust anybody. And in 1434, near a village called Lipany, Hussites fought against Hussites. There were wagons on both sides.",
+     "es": "Unos dijeron que sí. Los otros no se fiaban de nadie. Y en 1434, cerca de un pueblo llamado Lipany, lucharon husitas contra husitas. Había carros en los dos bandos."
+    }
+   ],
+   "image": "lipany",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.85
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody from outside had been able to break that circle. It was broken by people who knew how it worked.",
+     "es": "Nadie de fuera había podido romper ese círculo. Lo rompieron los que sabían cómo funcionaba."
+    }
+   ],
+   "image": "despues",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "And yet, two years later, the Church signed. In Bohemia, everybody could drink from the cup. It was eighty years before Luther.",
+     "es": "Y aun así, dos años después, la Iglesia firmó. En Bohemia, todos podían beber del cáliz. Faltaban ochenta años para Lutero."
+    }
+   ],
+   "image": "husitas",
+   "from": [
+    0.18,
+    0.26,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "For centuries, the song was only a story. Then, in 1872, somebody found this book in a small Czech town. And there it was, with the notes. It says that you should not be afraid of your enemies, and that you should not count them.",
+     "es": "Durante siglos, la canción fue solo una historia. Hasta que en 1872 alguien encontró este libro en un pueblo checo. Y allí estaba, con las notas. Dice que no tengas miedo de tus enemigos, y que no los cuentes."
+    }
+   ],
+   "image": "libro",
+   "from": [
+    0.35,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.65,
+    0.47,
+    0.55
+   ],
+   "music": "09_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "They threw a man into a river, so that nobody would hear him again.",
+     "es": "Tiraron a un hombre a un río para que nadie volviera a oírlo."
+    }
+   ],
+   "image": "hoguera",
+   "from": [
+    0.47,
+    0.4,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "after": 4.2
+  }
+ ]
+}

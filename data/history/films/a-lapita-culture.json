@@ -1,0 +1,719 @@
+{
+ "id": "a-lapita-culture",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "cara": {
+   "file": "Lapita_potsherd_from_Fiji_with_face_design.jpg",
+   "author": "Patrick Nunn",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A face on a piece of a pot, Fiji",
+    "es": "Una cara en un trozo de vasija, Fiyi"
+   }
+  },
+  "vila": {
+   "file": "PortVilaLapita.jpg",
+   "author": "Torbenbrinker",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A Lapita dish, Vanuatu",
+    "es": "Un plato lapita, Vanuatu"
+   }
+  },
+  "taumako": {
+   "file": "\"Prehistoric_pottery_from_the_island_of_Taumako\".jpg",
+   "author": "Nukuoro2",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Pots from the island of Taumako",
+    "es": "Vasijas de la isla de Taumako"
+   }
+  },
+  "mana": {
+   "file": "National_Museum_of_Ethnology,_Osaka_-_Reconstructed_Lapita_female.jpg",
+   "author": "Yanajin33",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A Lapita woman, reconstructed from her skull",
+    "es": "Una mujer lapita, reconstruida a partir de su cráneo"
+   }
+  },
+  "joyas": {
+   "file": "Shell_jewellery_from_the_Bourewa_Lapita_site,_Fiji.jpg",
+   "author": "Patrick Nunn",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Shell jewellery, Fiji",
+    "es": "Joyas de concha, Fiyi"
+   }
+  },
+  "otago": {
+   "file": "Display_of_objects_of_the_Lapita_culture,_Otago_Museum,_2016-01-29.jpg",
+   "author": "Szilas",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lapita objects, Otago Museum",
+    "es": "Objetos lapita, Museo de Otago"
+   }
+  },
+  "fosa": {
+   "file": "Bourewa_archaeological_site_(Fiji)_excavated_pits_in_2009_f.jpg",
+   "author": "Patrick Nunn",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A piece found at Bourewa, Fiji",
+    "es": "Un trozo encontrado en Bourewa, Fiyi"
+   }
+  },
+  "exca": {
+   "file": "Bourewa_archaeological_site_(Fiji)_excavated_pits_in_2009_g.jpg",
+   "author": "Patrick Nunn",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A stone tool in the earth, Bourewa, Fiji",
+    "es": "Una herramienta de piedra en la tierra, Bourewa, Fiyi"
+   }
+  },
+  "hoku": {
+   "file": "Canoe_hokulea_under_sail_profile.jpg",
+   "author": "Mms7",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Hōkūleʻa, a modern canoe built like the old ones",
+    "es": "Hōkūleʻa, una canoa moderna hecha como las antiguas"
+   }
+  },
+  "hoku2": {
+   "file": "Hokulea_at_Kailua.jpg",
+   "author": "Eric Guinther",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Hōkūleʻa arrives at a beach in Hawaii",
+    "es": "Hōkūleʻa llega a una playa de Hawái"
+   }
+  },
+  "mastil": {
+   "file": "Hōkūleʻa_mast.jpg",
+   "author": "Miliefsk",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The mast of Hōkūleʻa",
+    "es": "El mástil de la Hōkūleʻa"
+   }
+  },
+  "tongiaki": {
+   "file": "Tasman_engraving_of_Tongan_tongiaki.jpg",
+   "author": "A. Dalrymple",
+   "license": "Public domain",
+   "caption": {
+    "en": "A canoe in Tonga, seen by Europeans in 1643",
+    "es": "Una canoa en Tonga, vista por europeos en 1643"
+   }
+  },
+  "costa": {
+   "file": "South_Efate_coast,_Vanuatu,_June_2009_-_Flickr_-_PhillipC.jpg",
+   "author": "Phillip Capper",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The south coast of Efate, Vanuatu",
+    "es": "La costa sur de Éfaté, Vanuatu"
+   }
+  },
+  "playa": {
+   "file": "Efate_Beach_1.jpg",
+   "author": "HutheMeow",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A beach in Vanuatu",
+    "es": "Una playa de Vanuatu"
+   }
+  },
+  "fragata": {
+   "file": "20180807-Great_frigatebird_at_Genovesa_(9490).jpg",
+   "author": "Nicolas Völcker",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A frigatebird",
+    "es": "Un rabihorcado"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "On this island, in the Pacific, a man was driving a bulldozer. They were building a farm for prawns. He saw a piece of an old pot in the earth, and he stopped.",
+     "es": "En esta isla del Pacífico, un hombre conducía una excavadora. Estaban construyendo una granja de gambas. Vio un trozo de vasija antigua en la tierra, y paró."
+    }
+   ],
+   "image": "costa",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Under the machine, there was a cemetery. It was three thousand years old. About a hundred people. And not one of the adults had a head.",
+     "es": "Debajo de la máquina había un cementerio. Tenía tres mil años. Unas cien personas. Y ni uno solo de los adultos tenía cabeza."
+    }
+   ],
+   "image": "taumako",
+   "from": [
+    0.24,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    1
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Lapita",
+    "es": "Los lapita"
+   },
+   "subtitle": {
+    "en": "Nobody had ever been there",
+    "es": "Nadie había estado nunca allí"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "For tens of thousands of years, this was the end of the world. People had walked and paddled as far as the Solomon Islands. After that, the sea was empty to the horizon. Beyond it there were hundreds of islands, and nobody on any of them.",
+     "es": "Durante decenas de miles de años, esto fue el fin del mundo. La gente había llegado, andando y remando, hasta las islas Salomón. Después, el mar estaba vacío hasta el horizonte. Más allá había cientos de islas, y nadie en ninguna."
+    }
+   ],
+   "map": {
+    "year": -1000,
+    "from": [
+     150,
+     -6,
+     3.4
+    ],
+    "to": [
+     166,
+     -13,
+     3.6
+    ],
+    "marks": [
+     {
+      "at": [
+       159.9,
+       -9.4
+      ],
+      "label": {
+       "en": "Solomon Islands",
+       "es": "Islas Salomón"
+      }
+     },
+     {
+      "at": [
+       168.3,
+       -17.7
+      ],
+      "label": {
+       "en": "Efate",
+       "es": "Éfaté"
+      }
+     },
+     {
+      "at": [
+       178,
+       -17.8
+      ],
+      "label": {
+       "en": "Fiji",
+       "es": "Fiyi"
+      }
+     }
+    ],
+    "date": {
+     "en": "before 1000 BC",
+     "es": "antes de 1000 a. C."
+    }
+   },
+   "chapter": {
+    "en": "The edge",
+    "es": "El borde"
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Then somebody went. We have never found one of their boats. But a boat like this one can cross an ocean, with families, and pigs, and chickens, and small trees to plant.",
+     "es": "Entonces alguien fue. Nunca hemos encontrado una de sus barcas. Pero una como esta puede cruzar un océano, con familias, cerdos, gallinas y arbolitos para plantar."
+    }
+   ],
+   "image": "hoku",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    0.95
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They had no compass, and no map. The Pacific sailors of later times could read the stars, the shape of the waves, and the birds that go home to land in the evening. Perhaps these people could, too.",
+     "es": "No tenían brújula ni mapa. Los navegantes del Pacífico de épocas posteriores sabían leer las estrellas, la forma de las olas y las aves que vuelven a tierra al atardecer. Quizá ellos también."
+    }
+   ],
+   "image": "fragata",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.25,
+    0.45,
+    0.8
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And now it is you, on the last beach. Most of the year, the wind comes from the east, from the empty side. You want to look for land. And you want to live.",
+     "es": "Y ahora eres tú, en la última playa. Casi todo el año el viento viene del este, del lado vacío. Quieres buscar tierra. Y quieres vivir."
+    }
+   ],
+   "image": "playa",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.85,
+    0.47,
+    0.85
+   ],
+   "music": "02_parejo",
+   "ask": {
+    "q": {
+     "en": "Which way do you sail?",
+     "es": "¿Hacia dónde navegas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "With the wind",
+       "es": "Con el viento en popa"
+      },
+      "echo": {
+       "en": "It is easy, and it is fast. But if you find nothing, you have to come back against the wind, and you have no water left.",
+       "es": "Es fácil y es rápido. Pero si no encuentras nada, tienes que volver contra el viento, y ya no te queda agua."
+      }
+     },
+     {
+      "text": {
+       "en": "Against the wind",
+       "es": "Contra el viento"
+      },
+      "echo": {
+       "en": "It is slow and wet and hard. But if you find nothing, the wind will take you home.",
+       "es": "Es lento, duro y vas empapado. Pero si no encuentras nada, el viento te lleva a casa."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Many archaeologists think that this is how they did it. They did not get lost and land by accident. They went to look, and they came back, and they told the others.",
+     "es": "Muchos arqueólogos creen que lo hicieron así. No se perdieron y llegaron por casualidad. Fueron a mirar, volvieron y se lo contaron a los demás."
+    }
+   ],
+   "image": "mastil",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Between Vanuatu and Fiji, there are eight hundred kilometres of open water. They crossed it. Then Tonga. Then Samoa. The whole way, in about two hundred and fifty years.",
+     "es": "Entre Vanuatu y Fiyi hay ochocientos kilómetros de mar abierto. Lo cruzaron. Luego Tonga. Luego Samoa. Todo el camino, en unos doscientos cincuenta años."
+    }
+   ],
+   "map": {
+    "year": -1000,
+    "from": [
+     168,
+     -15,
+     4.2
+    ],
+    "to": [
+     176,
+     -16,
+     3.5
+    ],
+    "route": [
+     [
+      161,
+      -9.8
+     ],
+     [
+      166,
+      -10.7
+     ],
+     [
+      168.3,
+      -17.7
+     ],
+     [
+      178,
+      -17.8
+     ],
+     [
+      184.8,
+      -21.2
+     ],
+     [
+      188.2,
+      -13.8
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       168.3,
+       -17.7
+      ],
+      "label": {
+       "en": "Vanuatu",
+       "es": "Vanuatu"
+      }
+     },
+     {
+      "at": [
+       178,
+       -17.8
+      ],
+      "label": {
+       "en": "Fiji",
+       "es": "Fiyi"
+      }
+     },
+     {
+      "at": [
+       184.8,
+       -21.2
+      ],
+      "label": {
+       "en": "Tonga",
+       "es": "Tonga"
+      }
+     },
+     {
+      "at": [
+       188.2,
+       -13.8
+      ],
+      "label": {
+       "en": "Samoa",
+       "es": "Samoa"
+      }
+     }
+    ],
+    "date": {
+     "en": "1000 – 750 BC",
+     "es": "1000 – 750 a. C."
+    }
+   },
+   "chapter": {
+    "en": "The first morning",
+    "es": "La primera mañana"
+   },
+   "music": "06_intenso",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Think of that first morning. A beach where no human being has ever stood. The animals are not afraid of you, because they do not know what you are.",
+     "es": "Piensa en esa primera mañana. Una playa que ningún ser humano ha pisado jamás. Los animales no te tienen miedo, porque no saben lo que eres."
+    }
+   ],
+   "image": "playa",
+   "from": [
+    0.92,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.42,
+    0.7
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "There were crocodiles that lived on land. There were birds that could not fly. There was a giant turtle with horns on its head. We know that, because we have found the bones, with the rest of the dinner. The turtle is extinct.",
+     "es": "Había cocodrilos que vivían en tierra. Había aves que no volaban. Había una tortuga gigante con cuernos en la cabeza. Lo sabemos porque hemos encontrado los huesos, con los demás restos de la cena. La tortuga está extinguida."
+    }
+   ],
+   "image": "otago",
+   "from": [
+    0.35,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.45,
+    0.65,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And everywhere they went, they made the same pots. They pressed tiny teeth into the wet clay, line after line. An island thousands of kilometres away has the same patterns.",
+     "es": "Y allá donde iban hacían las mismas vasijas. Apretaban dientes diminutos contra el barro húmedo, línea tras línea. En una isla a miles de kilómetros aparecen los mismos dibujos."
+    }
+   ],
+   "image": "fosa",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.45,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And sometimes, from the patterns, somebody looks back at you.",
+     "es": "Y a veces, entre los dibujos, alguien te devuelve la mirada."
+    }
+   ],
+   "image": "cara",
+   "from": [
+    0.3,
+    0.42,
+    0.8
+   ],
+   "to": [
+    0.64,
+    0.4,
+    0.55
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "So, the heads. They had not been cut off in anger. The dead were buried, and after some time, when only bones were left, the family opened the grave. And they took the head with them.",
+     "es": "Volvamos a las cabezas. No las habían cortado con rabia. Enterraban a los muertos y, pasado un tiempo, cuando solo quedaban huesos, la familia abría la tumba. Y se llevaba la cabeza."
+    }
+   ],
+   "image": "vila",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.45,
+    0.85
+   ],
+   "chapter": {
+    "en": "The heads",
+    "es": "Las cabezas"
+   },
+   "music": "09_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In its place, they sometimes left rings made of shell. One old man was lying with three skulls on his chest. They were not his.",
+     "es": "En su lugar dejaban a veces unos anillos de concha. Un anciano yacía con tres cráneos sobre el pecho. No eran el suyo."
+    }
+   ],
+   "image": "joyas",
+   "from": [
+    0.5,
+    0.4,
+    0.75
+   ],
+   "to": [
+    0.42,
+    0.63,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Another skull was in a pot, with a dish on top, like a lid. And on the edge of a pot with bones in it, somebody had put little birds of clay. They are not looking out, at the sea. They are looking in.",
+     "es": "Otro cráneo estaba en una vasija, con un plato encima, como tapa. Y en el borde de una vasija con huesos, alguien había puesto pajaritos de barro. No miran hacia fuera, hacia el mar. Miran hacia dentro."
+    }
+   ],
+   "image": "vila",
+   "from": [
+    0.53,
+    0.42,
+    0.7
+   ],
+   "to": [
+    0.53,
+    0.4,
+    0.5
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is one of them, or what a museum thinks she looked like. She was buried in Fiji. The DNA from the cemetery says where they had begun, generations before. In Taiwan, or in the north of the Philippines.",
+     "es": "Esta es una de ellos, o cómo cree un museo que era. La enterraron en Fiyi. El ADN del cementerio dice de dónde habían salido, generaciones antes. De Taiwán, o del norte de Filipinas."
+    }
+   ],
+   "image": "mana",
+   "from": [
+    0.5,
+    0.45,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.55
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In Tonga and Samoa they stopped, for more than a thousand years. The pots got plainer, and then they stopped making them. But the boats did not stop for ever. Their descendants went on, to Hawaii, to Easter Island, to New Zealand.",
+     "es": "En Tonga y Samoa se pararon, durante más de mil años. Las vasijas se fueron volviendo más sencillas, y luego dejaron de hacerlas. Pero las barcas no pararon para siempre. Sus descendientes siguieron, hasta Hawái, la isla de Pascua y Nueva Zelanda."
+    }
+   ],
+   "image": "tongiaki",
+   "from": [
+    0.8,
+    0.5,
+    1
+   ],
+   "to": [
+    0.33,
+    0.5,
+    0.95
+   ],
+   "chapter": {
+    "en": "The name",
+    "es": "El nombre"
+   },
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And we do not know what they called themselves. In 1952, some archaeologists were digging in New Caledonia. They heard the people there say a word, and they wrote it down as Lapita. It means, “to dig a hole”.",
+     "es": "Y no sabemos cómo se llamaban a sí mismos. En 1952, unos arqueólogos excavaban en Nueva Caledonia. Oyeron una palabra a la gente de allí, y la apuntaron como «Lapita». Significa «cavar un agujero»."
+    }
+   ],
+   "image": "exca",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.7
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "They were the first to see half the islands of an ocean. They must have given a name to every one of them.",
+     "es": "Fueron los primeros en ver medio océano de islas. Tuvieron que ponerles nombre a todas."
+    }
+   ],
+   "image": "hoku2",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.47,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And the only name that we have for them is a mistake.",
+     "es": "Y el único nombre que tenemos para ellos es un error."
+    }
+   ],
+   "image": "hoku",
+   "from": [
+    0.52,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}
