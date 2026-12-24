@@ -1,0 +1,637 @@
+{
+ "id": "54-nacionalismos",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "nizza": {
+   "file": "The_house_in_which_Garibaldi_born_in_Nice.jpg",
+   "author": "Howard Blackett",
+   "license": "Public domain",
+   "caption": {
+    "en": "The house where Garibaldi was born, Nice",
+    "es": "La casa donde nació Garibaldi, Niza"
+   }
+  },
+  "gari": {
+   "file": "Giuseppe_Garibaldi_1861.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Giuseppe Garibaldi, 1861",
+    "es": "Giuseppe Garibaldi, 1861"
+   }
+  },
+  "camisa": {
+   "file": "Poncho_e_camicia_rossa_di_Garibaldi_-_Museo_del_Risorgimento_di_Milano.JPG",
+   "author": "Stefano Stabile",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "His poncho and his red shirt, Milan",
+    "es": "Su poncho y su camisa roja, Milán"
+   }
+  },
+  "barri": {
+   "file": "Horace_Vernet-Barricade_rue_Soufflot.jpg",
+   "author": "Horace Vernet",
+   "license": "Public domain",
+   "caption": {
+    "en": "Paris, 1848",
+    "es": "París, 1848"
+   }
+  },
+  "iglesia": {
+   "file": "Zeitgenössige_Lithografie_der_Nationalversammlung_in_der_Paulskirche.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The German parliament in a church, Frankfurt, 1848",
+    "es": "El Parlamento alemán en una iglesia, Fráncfort, 1848"
+   }
+  },
+  "cavour": {
+   "file": "Camillo_benso_Conte_di_Cavour_iii.jpg",
+   "author": "Michele Gordigiani",
+   "license": "Public domain",
+   "caption": {
+    "en": "Count Cavour",
+    "es": "El conde de Cavour"
+   }
+  },
+  "batalla": {
+   "file": "Battle_of_Calatafimi.jpg",
+   "author": "Remigio Legat",
+   "license": "Public domain",
+   "caption": {
+    "en": "Calatafimi, Sicily, May 1860",
+    "es": "Calatafimi, Sicilia, mayo de 1860"
+   }
+  },
+  "teano": {
+   "file": "REALISM_MURAL_19TH.jpg",
+   "author": "Pietro Aldi",
+   "license": "Public domain",
+   "caption": {
+    "en": "The king and Garibaldi, 26 October 1860",
+    "es": "El rey y Garibaldi, 26 de octubre de 1860"
+   }
+  },
+  "caprera": {
+   "file": "Garibaldi_at_Caprera.jpg",
+   "author": "Vincenzo Cabianca",
+   "license": "Public domain",
+   "caption": {
+    "en": "Garibaldi on his island",
+    "es": "Garibaldi en su isla"
+   }
+  },
+  "bis": {
+   "file": "Otto_Fürst_von_Bismarck.JPG",
+   "author": "Braun et Compagnie",
+   "license": "Public domain",
+   "caption": {
+    "en": "Otto von Bismarck",
+    "es": "Otto von Bismarck"
+   }
+  },
+  "charla": {
+   "file": "BismarckundNapoleonIII.jpg",
+   "author": "Wilhelm Camphausen",
+   "license": "Public domain",
+   "caption": {
+    "en": "Napoleon III and Bismarck, after the battle of Sedan",
+    "es": "Napoleón III y Bismarck, tras la batalla de Sedán"
+   }
+  },
+  "sitio": {
+   "file": "Siege_of_Paris.jpg",
+   "author": "Jean-Louis-Ernest Meissonier",
+   "license": "Public domain",
+   "caption": {
+    "en": "The siege of Paris, by Meissonier",
+    "es": "El sitio de París, de Meissonier"
+   }
+  },
+  "espejos": {
+   "file": "A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg",
+   "author": "Anton von Werner",
+   "license": "Public domain",
+   "caption": {
+    "en": "Versailles, 18 January 1871",
+    "es": "Versalles, 18 de enero de 1871"
+   }
+  },
+  "aze": {
+   "file": "Francesco_Hayez_-_Ritratto_di_Massimo_d’Azeglio.jpg",
+   "author": "Francesco Hayez",
+   "license": "Public domain",
+   "caption": {
+    "en": "Massimo d’Azeglio, painter and politician",
+    "es": "Massimo d’Azeglio, pintor y político"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In this house, in the city of Nice, a boy was born who would give his life to making Italy.",
+     "es": "En esta casa, en la ciudad de Niza, nació un niño que iba a dedicar su vida a crear Italia."
+    }
+   ],
+   "image": "nizza",
+   "from": [
+    0.25,
+    0.6,
+    1
+   ],
+   "to": [
+    0.47,
+    0.5,
+    0.8
+   ],
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He managed it. And when Italy finally existed, his city was in France.",
+     "es": "Lo consiguió. Y cuando Italia por fin existió, su ciudad estaba en Francia."
+    }
+   ],
+   "image": "gari",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.45,
+    0.2,
+    0.5
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "New nations",
+    "es": "Naciones nuevas"
+   },
+   "subtitle": {
+    "en": "Who draws the line?",
+    "es": "¿Quién dibuja la línea?"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "Around 1840, you could not travel to Germany, or to Italy. There were dozens of kingdoms, and cities, and dukes, each with its own ruler. People did not even understand each other’s Italian.",
+     "es": "Hacia 1840 no podías viajar a Alemania ni a Italia. Había decenas de reinos, ciudades y duques. Los italianos de una región ni siquiera entendían a los de otra."
+    }
+   ],
+   "map": {
+    "year": 1840,
+    "from": [
+     12,
+     48,
+     2.8
+    ],
+    "to": [
+     11,
+     47,
+     4
+    ],
+    "date": {
+     "en": "1840",
+     "es": "1840"
+    }
+   },
+   "chapter": {
+    "en": "A strange idea",
+    "es": "Una idea rara"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then an idea spread. People who speak alike should live in one country, and rule it themselves. In 1848, that idea set half of Europe on fire, from Sicily to Berlin.",
+     "es": "Entonces se extendió una idea: quienes hablan igual deberían vivir en un mismo país y gobernarlo ellos. En 1848, esa idea incendió media Europa, de Sicilia a Berlín."
+    }
+   ],
+   "image": "barri",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.4,
+    0.75
+   ],
+   "music": "06_intenso",
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "In Frankfurt, in a church, they wrote a constitution for Germany, and offered the crown to the king of Prussia. He said no. He did not want a crown from the people.",
+     "es": "En Fráncfort, en una iglesia, escribieron una constitución para Alemania y le ofrecieron la corona al rey de Prusia. Dijo que no. No quería una corona que viniera del pueblo."
+    }
+   ],
+   "image": "iglesia",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.5,
+    0.75
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "So others did it, in two very different ways. The first way was a shirt. Garibaldi had been condemned to death at home, and had learned to fight in South America. His men wore red.",
+     "es": "Así que lo hicieron otros, de dos formas muy distintas. La primera fue una camisa. A Garibaldi lo habían condenado a muerte en su tierra y aprendió a luchar en Sudamérica. Sus hombres vestían de rojo."
+    }
+   ],
+   "image": "camisa",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.65
+   ],
+   "chapter": {
+    "en": "A shirt",
+    "es": "Una camisa"
+   },
+   "music": "09_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In the north, a minister called Cavour needed the French army to throw out the Austrians. The French wanted to be paid. The price was Nice.",
+     "es": "En el norte, un ministro llamado Cavour necesitaba al ejército francés para echar a los austriacos. Los franceses querían cobrar. El precio fue Niza."
+    }
+   ],
+   "image": "cavour",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.55
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Garibaldi never forgave him. But weeks later, he sailed south, with a thousand men and old guns. They were students, and craftsmen. They took Sicily, and then they took Naples.",
+     "es": "Garibaldi nunca se lo perdonó. Pero unas semanas después zarpó hacia el sur con mil hombres y fusiles viejos. Eran estudiantes y artesanos. Tomaron Sicilia, y luego Nápoles."
+    }
+   ],
+   "image": "batalla",
+   "from": [
+    0.3,
+    0.6,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.7
+   ],
+   "music": "06_intenso",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Now half of Italy was his. And the king was coming down the road, with his own army.",
+     "es": "Ahora media Italia era suya. Y el rey venía por el camino con su ejército."
+    }
+   ],
+   "image": "teano",
+   "from": [
+    0.75,
+    0.55,
+    1
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.8
+   ],
+   "ask": {
+    "q": {
+     "en": "You do not like kings. You have half a country. What do you do?",
+     "es": "No te gustan los reyes. Tienes medio país. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Keep it",
+       "es": "Quedármelo"
+      },
+      "echo": {
+       "en": "There would have been a war between Italians. He shook the king’s hand, and gave him everything.",
+       "es": "Habría habido una guerra entre italianos. Le dio la mano al rey y se lo entregó todo."
+      }
+     },
+     {
+      "text": {
+       "en": "Give it to the king",
+       "es": "Dárselo al rey"
+      },
+      "echo": {
+       "en": "So did he. He shook the king’s hand, and gave him everything.",
+       "es": "Eso hizo él. Le dio la mano al rey y se lo entregó todo."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "He would not take any reward. He went home to a small island, and worked the land.",
+     "es": "No quiso ninguna recompensa. Se fue a una isla pequeña, a cultivar la tierra."
+    }
+   ],
+   "image": "caprera",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.57,
+    0.45,
+    0.8
+   ],
+   "music": "10_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The second way was a telegram. Otto von Bismarck ran Prussia. He said that the great questions would not be decided by speeches, but by iron and blood.",
+     "es": "La segunda forma fue un telegrama. Otto von Bismarck dirigía Prusia. Decía que las grandes cuestiones no se resolverían con discursos, sino con hierro y sangre."
+    }
+   ],
+   "image": "bis",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.52,
+    0.35,
+    0.6
+   ],
+   "chapter": {
+    "en": "A telegram",
+    "es": "Un telegrama"
+   },
+   "music": "02_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "He had already won two wars. He needed one more, against France, so that the other Germans would join him. In July 1870, his king sent him a message about a quarrel with the French ambassador.",
+     "es": "Ya había ganado dos guerras. Le faltaba una, contra Francia, para que los demás alemanes se unieran a él. En julio de 1870, su rey le mandó un mensaje sobre una discusión con el embajador francés."
+    }
+   ],
+   "image": "bis",
+   "from": [
+    0.52,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.52,
+    0.28,
+    0.4
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Bismarck made it shorter. He did not add anything. He only cut, until it sounded like an insult. Then he gave it to the newspapers. A few days later, France declared war.",
+     "es": "Bismarck lo acortó. Lo recortó hasta que sonó a insulto y se lo dio a los periódicos. Unos días después, Francia declaró la guerra."
+    }
+   ],
+   "image": "bis",
+   "from": [
+    0.52,
+    0.28,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Here is the emperor of France, six weeks later, with Bismarck. He is a prisoner.",
+     "es": "Este es el emperador de Francia, mes y medio después, con Bismarck. Está prisionero."
+    }
+   ],
+   "image": "charla",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.8
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "Paris held out for four months, until it was starving.",
+     "es": "París aguantó cuatro meses, hasta que se moría de hambre."
+    }
+   ],
+   "image": "sitio",
+   "from": [
+    0.7,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "music": "06_intenso",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And so Germany was born here. Not in Germany. In the palace of the French kings, in the Hall of Mirrors.",
+     "es": "Y así nació Alemania aquí. No en Alemania. En el palacio de los reyes de Francia, en el Salón de los Espejos."
+    }
+   ],
+   "image": "espejos",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.45,
+    0.75
+   ],
+   "music": "10_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The new Germany took Alsace. Italy had paid with Nice. In both places, people went to bed in one country, and woke up in another.",
+     "es": "La Alemania nueva se quedó con Alsacia. Italia había pagado con Niza. En los dos sitios, la gente se despertó un día en otro país."
+    }
+   ],
+   "map": {
+    "year": 1871,
+    "from": [
+     9,
+     47,
+     3.4
+    ],
+    "to": [
+     7.5,
+     48.5,
+     5.3
+    ],
+    "marks": [
+     {
+      "at": [
+       7.75,
+       48.58
+      ],
+      "label": {
+       "en": "Alsace",
+       "es": "Alsacia"
+      }
+     },
+     {
+      "at": [
+       7.26,
+       43.7
+      ],
+      "label": {
+       "en": "Nice",
+       "es": "Niza"
+      }
+     }
+    ],
+    "date": {
+     "en": "1871",
+     "es": "1871"
+    }
+   },
+   "chapter": {
+    "en": "The line",
+    "es": "La línea"
+   },
+   "music": "02_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "An Italian politician looked at his new country, and said: “We have made Italy. Now we must make Italians.”",
+     "es": "Un político italiano miró su país nuevo y dijo: «Italia está hecha. Ahora hay que hacer a los italianos»."
+    }
+   ],
+   "image": "aze",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "France did not forget that room. It would come back to it, in 1919.",
+     "es": "Francia no olvidó esa sala. Volvería a ella en 1919."
+    }
+   ],
+   "image": "espejos",
+   "from": [
+    0.38,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "In 1871, the people of Nice elected Garibaldi to the parliament of France. He wanted to talk about his city. They did not let him speak.",
+     "es": "En 1871, la gente de Niza eligió a Garibaldi para el Parlamento de Francia. Quería hablar de su ciudad. No lo dejaron."
+    }
+   ],
+   "image": "nizza",
+   "from": [
+    0.6,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.47,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}

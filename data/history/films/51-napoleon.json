@@ -1,0 +1,757 @@
+{
+ "id": "51-napoleon",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "First French Empire": "#4f74b3",
+  "United Kingdom": "#c9493a"
+ },
+ "images": {
+  "casa": {
+   "file": "Longwood_House_(16311222817).jpg",
+   "author": "David Stanley",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Longwood House, Saint Helena",
+    "es": "Longwood House, Santa Elena"
+   }
+  },
+  "sthelena": {
+   "file": "Napoleon_sainthelene.jpg",
+   "author": "František Xaver Sandmann",
+   "license": "Public domain",
+   "caption": {
+    "en": "Napoleon on Saint Helena",
+    "es": "Napoleón en Santa Elena"
+   }
+  },
+  "padre": {
+   "file": "Carlo_Buonaparte.jpg",
+   "author": "Attributed to Anton Raphael Mengs",
+   "license": "Public domain",
+   "caption": {
+    "en": "Carlo Buonaparte, his father",
+    "es": "Carlo Buonaparte, su padre"
+   }
+  },
+  "arcole": {
+   "file": "1801_Antoine-Jean_Gros_-_Bonaparte_on_the_Bridge_at_Arcole.jpg",
+   "author": "Antoine-Jean Gros",
+   "license": "Public domain",
+   "caption": {
+    "en": "General Bonaparte in Italy",
+    "es": "El general Bonaparte en Italia"
+   }
+  },
+  "golpe": {
+   "file": "Bouchot_-_Le_general_Bonaparte_au_Conseil_des_Cinq-Cents.jpg",
+   "author": "François Bouchot",
+   "license": "Public domain",
+   "caption": {
+    "en": "He takes power, November 1799",
+    "es": "Toma el poder, noviembre de 1799"
+   }
+  },
+  "corona": {
+   "file": "Jacques-Louis_David_-_The_Coronation_of_Napoleon_(1805-1807).jpg",
+   "author": "Jacques-Louis David",
+   "license": "Public domain",
+   "caption": {
+    "en": "Notre-Dame, 1804",
+    "es": "Notre Dame, 1804"
+   }
+  },
+  "trafalgar": {
+   "file": "Trafalgar-Auguste_Mayer.jpg",
+   "author": "Auguste Mayer",
+   "license": "Public domain",
+   "caption": {
+    "en": "Trafalgar, 21 October 1805",
+    "es": "Trafalgar, 21 de octubre de 1805"
+   }
+  },
+  "auster": {
+   "file": "La_bataille_d'Austerlitz._2_decembre_1805_(François_Gérard).jpg",
+   "author": "François Gérard",
+   "license": "Public domain",
+   "caption": {
+    "en": "Austerlitz, December 1805",
+    "es": "Austerlitz, diciembre de 1805"
+   }
+  },
+  "goya": {
+   "file": "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg",
+   "author": "Francisco de Goya",
+   "license": "Public domain",
+   "caption": {
+    "en": "Madrid, May 1808",
+    "es": "Madrid, mayo de 1808"
+   }
+  },
+  "moscu": {
+   "file": "Napoleon_in_burning_Moscow_-_Adam_Albrecht_(1841).jpg",
+   "author": "Albrecht Adam",
+   "license": "Public domain",
+   "caption": {
+    "en": "Moscow burns, September 1812",
+    "es": "Moscú arde, septiembre de 1812"
+   }
+  },
+  "retirada": {
+   "file": "Napoleons_retreat_from_Moscow_by_Adolph_Northen.jpg",
+   "author": "Adolph Northen",
+   "license": "Public domain",
+   "caption": {
+    "en": "The way back from Moscow",
+    "es": "El regreso de Moscú"
+   }
+  },
+  "elba": {
+   "file": "Beaume_-_Napoléon_Ier_quittant_l'île_d'Elbe_-_1836.jpg",
+   "author": "Joseph Beaume",
+   "license": "Public domain",
+   "caption": {
+    "en": "He leaves Elba, February 1815",
+    "es": "Se va de Elba, febrero de 1815"
+   }
+  },
+  "quinto": {
+   "file": "Retour_de_Napoleon_d'_Isle_d'Elbe,_by_Charles_de_Steuben.jpg",
+   "author": "Charles de Steuben",
+   "license": "Public domain",
+   "caption": {
+    "en": "The soldiers sent to stop him",
+    "es": "Los soldados que iban a detenerlo"
+   }
+  },
+  "estudio": {
+   "file": "Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+   "author": "Jacques-Louis David",
+   "license": "Public domain",
+   "caption": {
+    "en": "The emperor at his desk",
+    "es": "El emperador en su despacho"
+   }
+  },
+  "tumba": {
+   "file": "Napoleone_Bonaparte's_Tomb.jpg",
+   "author": "Livioandronico2013",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "His tomb in Paris",
+    "es": "Su tumba en París"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This house is on an island in the South Atlantic. It was damp, the wind never stopped, and there were rats.",
+     "es": "Esta casa está en una isla del Atlántico Sur. Era húmeda, el viento no paraba y había ratas."
+    }
+   ],
+   "image": "casa",
+   "from": [
+    0.4,
+    0.6,
+    1
+   ],
+   "to": [
+    0.72,
+    0.6,
+    0.7
+   ],
+   "music": "02_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Two thousand soldiers, and ten ships, were watching one man in it.",
+     "es": "Dos mil soldados y diez barcos vigilaban en ella a un solo hombre."
+    }
+   ],
+   "image": "sthelena",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.37,
+    0.55,
+    0.65
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Napoleon",
+    "es": "Napoleón"
+   },
+   "subtitle": {
+    "en": "Four islands",
+    "es": "Cuatro islas"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "The first island was Corsica. He was born here in 1769. France had bought it only a year before.",
+     "es": "La primera isla fue Córcega. Nació aquí en 1769. Francia la había comprado solo un año antes."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     5,
+     44,
+     3.4
+    ],
+    "to": [
+     9,
+     42,
+     5.3
+    ],
+    "marks": [
+     {
+      "at": [
+       8.74,
+       41.92
+      ],
+      "label": {
+       "en": "Ajaccio",
+       "es": "Ajaccio"
+      }
+     }
+    ],
+    "date": {
+     "en": "1769",
+     "es": "1769"
+    }
+   },
+   "chapter": {
+    "en": "The first island",
+    "es": "La primera isla"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "His family spoke Italian. When his father sent him to school in France, the other boys laughed at his accent. He sat alone, and read.",
+     "es": "Su familia hablaba italiano. Cuando su padre lo mandó a estudiar a Francia, los demás niños se reían de su acento. Se sentaba solo y leía."
+    }
+   ],
+   "image": "padre",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Then came the Revolution, and it needed soldiers. Nobody cared about his accent any more. He was a general at twenty-four.",
+     "es": "Luego llegó la Revolución, que necesitaba soldados. A nadie le importaba ya su acento. A los veinticuatro años era general."
+    }
+   ],
+   "image": "arcole",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.52,
+    0.3,
+    0.6
+   ],
+   "music": "06_intenso",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "At thirty, he took the whole country. He gave it roads, schools, and one clear book of laws. He also brought back slavery.",
+     "es": "A los treinta se quedó con el país entero. Le dio carreteras, escuelas y un libro de leyes claro. También devolvió la esclavitud."
+    }
+   ],
+   "image": "golpe",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "In 1804, the pope came to Paris to crown him. Napoleon took the crown, and did it himself.",
+     "es": "En 1804, el papa vino a París a coronarlo. Napoleón cogió la corona y se la puso él mismo."
+    }
+   ],
+   "image": "corona",
+   "from": [
+    0.68,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.57,
+    0.55,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "The second island was the one he could see from the beach. There were only a few miles of water in between. He had an army waiting on this side.",
+     "es": "La segunda isla era la que se veía desde la playa. Solo había unos kilómetros de agua en medio. En este lado tenía un ejército esperando."
+    }
+   ],
+   "map": {
+    "year": 1805,
+    "from": [
+     10,
+     47,
+     2.8
+    ],
+    "to": [
+     2,
+     50.5,
+     4.6
+    ],
+    "marks": [
+     {
+      "at": [
+       1.61,
+       50.73
+      ],
+      "label": {
+       "en": "Boulogne",
+       "es": "Boulogne"
+      }
+     },
+     {
+      "at": [
+       -0.13,
+       51.5
+      ],
+      "label": {
+       "en": "London",
+       "es": "Londres"
+      }
+     },
+     {
+      "at": [
+       -6.03,
+       36.18
+      ],
+      "label": {
+       "en": "Trafalgar",
+       "es": "Trafalgar"
+      }
+     }
+    ],
+    "date": {
+     "en": "1805",
+     "es": "1805"
+    }
+   },
+   "chapter": {
+    "en": "The second island",
+    "es": "La segunda isla"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He needed the sea for one day. At Trafalgar, he lost it for ever. Eighteen of his ships were taken or destroyed. The British did not lose one.",
+     "es": "Necesitaba el mar un solo día. En Trafalgar lo perdió para siempre. Dieciocho de sus barcos fueron capturados o destruidos. Los británicos no perdieron ninguno."
+    }
+   ],
+   "image": "trafalgar",
+   "from": [
+    0.25,
+    0.6,
+    1
+   ],
+   "to": [
+    0.68,
+    0.5,
+    0.9
+   ],
+   "music": "06_intenso",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "So he turned around, and took the land. Six weeks later, he beat two emperors in one day.",
+     "es": "Así que se dio la vuelta y se quedó con la tierra. Seis semanas después venció a dos emperadores en un día."
+    }
+   ],
+   "image": "auster",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.5,
+    0.8
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "If he could not reach the island, he would ruin it. Nobody in Europe was allowed to buy from Britain. And for that, he had to control every beach in Europe.",
+     "es": "Si no podía llegar a la isla, la arruinaría. Nadie en Europa podía comprar a los británicos. Y para eso tenía que controlar todas las playas de Europa."
+    }
+   ],
+   "image": "estudio",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "That took him to Spain, where he put his brother on the throne. Madrid rose up against him. This is what came next.",
+     "es": "Eso lo llevó a España, donde sentó a su hermano en el trono. Madrid se levantó contra él. Esto es lo que vino después."
+    }
+   ],
+   "image": "goya",
+   "from": [
+    0.65,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.33,
+    0.5,
+    0.6
+   ],
+   "music": "09_parejo",
+   "after": 1.8
+  },
+  {
+   "say": [
+    {
+     "en": "And it took him to Russia, with more than four hundred and fifty thousand men. He reached Moscow. It was empty, and then it began to burn.",
+     "es": "Y lo llevó a Rusia, con más de cuatrocientos cincuenta mil hombres. Llegó a Moscú. Estaba desierta, y empezó a arder."
+    }
+   ],
+   "image": "moscu",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.75
+   ],
+   "ask": {
+    "q": {
+     "en": "You have Moscow. The Tsar does not answer. What do you do?",
+     "es": "Tienes Moscú. El zar no contesta. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Wait for his letter",
+       "es": "Esperar su carta"
+      },
+      "echo": {
+       "en": "So did Napoleon. He waited for five weeks. The letter never came. The winter did.",
+       "es": "Eso hizo Napoleón. Esperó cinco semanas. La carta no llegó nunca. El invierno, sí."
+      }
+     },
+     {
+      "text": {
+       "en": "Leave today",
+       "es": "Irme hoy mismo"
+      },
+      "echo": {
+       "en": "He could not believe it was over. He waited five weeks for a letter. The winter came first.",
+       "es": "Él no podía creer que se había acabado. Esperó cinco semanas una carta. Antes llegó el invierno."
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "More than half of them died of hunger, of disease, and of cold. About one in four came home.",
+     "es": "El hambre, las enfermedades y el frío mataron a más de la mitad. Volvió más o menos uno de cada cuatro."
+    }
+   ],
+   "image": "retirada",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.54,
+    0.45,
+    0.75
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "The third island was Elba. His enemies had taken Paris, and they gave him this. He was the ruler of twelve thousand people.",
+     "es": "La tercera isla fue Elba. Sus enemigos habían tomado París y le dieron esto. Reinaba sobre doce mil personas."
+    }
+   ],
+   "map": {
+    "year": 1814,
+    "from": [
+     7,
+     46,
+     3.2
+    ],
+    "to": [
+     10.2,
+     42.8,
+     6
+    ],
+    "marks": [
+     {
+      "at": [
+       10.33,
+       42.81
+      ],
+      "label": {
+       "en": "Elba",
+       "es": "Elba"
+      }
+     },
+     {
+      "at": [
+       8.74,
+       41.92
+      ],
+      "label": {
+       "en": "Ajaccio",
+       "es": "Ajaccio"
+      }
+     }
+    ],
+    "date": {
+     "en": "1814",
+     "es": "1814"
+    }
+   },
+   "chapter": {
+    "en": "The third island",
+    "es": "La tercera isla"
+   },
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He could almost see the place where he was born. He planned roads. He lasted ten months. Then, one day, when the guard ships were away, he left.",
+     "es": "Casi podía ver el lugar donde había nacido. Planeó caminos. Aguantó diez meses. Y un día, cuando no estaban los barcos que lo vigilaban, se fue."
+    }
+   ],
+   "image": "elba",
+   "from": [
+    0.7,
+    0.55,
+    1
+   ],
+   "to": [
+    0.4,
+    0.65,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The king sent soldiers to stop him. He walked up to them alone, and he opened his coat. “If any of you will shoot his emperor, here I am.”",
+     "es": "El rey mandó soldados a detenerlo. Se acercó a ellos solo y se abrió el abrigo. «Si alguno quiere disparar a su emperador, aquí me tenéis»."
+    }
+   ],
+   "image": "quinto",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.7
+   ],
+   "music": "06_intenso",
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody did. They went with him. A hundred days later, in a wet field in Belgium, called Waterloo, it was over.",
+     "es": "Nadie disparó. Se fueron con él. Cien días después, en un campo mojado de Bélgica, en Waterloo, se acabó todo."
+    }
+   ],
+   "image": "quinto",
+   "from": [
+    0.65,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "So the fourth island had to be the loneliest that they could find. Africa is almost two thousand kilometres away.",
+     "es": "Por eso la cuarta isla tenía que ser la más solitaria que encontraran. África está a casi dos mil kilómetros."
+    }
+   ],
+   "map": {
+    "year": 1815,
+    "from": [
+     -10,
+     10,
+     1.6
+    ],
+    "to": [
+     -5.7,
+     -15.9,
+     3.6
+    ],
+    "marks": [
+     {
+      "at": [
+       -5.7,
+       -15.96
+      ],
+      "label": {
+       "en": "Saint Helena",
+       "es": "Santa Elena"
+      }
+     }
+    ],
+    "date": {
+     "en": "1815",
+     "es": "1815"
+    }
+   },
+   "chapter": {
+    "en": "The fourth island",
+    "es": "La cuarta isla"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He complained about the house. He told his story, again and again, to anybody who would write it down. He died there, six years later.",
+     "es": "Se quejaba de la casa. Contaba su historia, una y otra vez, a cualquiera que quisiera escribirla. Murió allí seis años después."
+    }
+   ],
+   "image": "sthelena",
+   "from": [
+    0.37,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "He asked to be buried by the Seine. It took nineteen years. Then perhaps a million people came to see him pass.",
+     "es": "Pidió que lo enterraran junto al Sena. Tardaron diecinueve años. Entonces salió a verlo pasar quizá un millón de personas."
+    }
+   ],
+   "image": "tumba",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "music": "10_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "He had almost all of Europe. And it was an island that he could never take.",
+     "es": "Tuvo casi toda Europa. Y lo que nunca pudo tomar fue una isla."
+    }
+   ],
+   "image": "estudio",
+   "from": [
+    0.5,
+    0.2,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.2
+  }
+ ]
+}

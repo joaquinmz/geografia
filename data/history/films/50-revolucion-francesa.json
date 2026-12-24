@@ -1,0 +1,685 @@
+{
+ "id": "50-revolucion-francesa",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of France": "#4f74b3"
+ },
+ "images": {
+  "luis": {
+   "file": "Duplessis_-_Louis_XVI_of_France,_oval,_Versailles.jpg",
+   "author": "Joseph-Siffred Duplessis",
+   "license": "Public domain",
+   "caption": {
+    "en": "Louis XVI",
+    "es": "Luis XVI"
+   }
+  },
+  "estados": {
+   "file": "Couder_Stati_generali.jpg",
+   "author": "Auguste Couder",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Estates General open at Versailles, May 1789",
+    "es": "Se abren los Estados Generales, mayo de 1789"
+   }
+  },
+  "tercero": {
+   "file": "Troisordres.jpg",
+   "author": "M. P.",
+   "license": "Public domain",
+   "caption": {
+    "en": "A cartoon of 1789: the people carry the priest and the noble",
+    "es": "Caricatura de 1789: el pueblo carga con el cura y el noble"
+   }
+  },
+  "pelota": {
+   "file": "Le_Serment_du_Jeu_de_paume.jpg",
+   "author": "Jacques-Louis David",
+   "license": "Public domain",
+   "caption": {
+    "en": "The oath in the tennis court",
+    "es": "El juramento en la cancha de pelota"
+   }
+  },
+  "bastilla": {
+   "file": "Prise_de_la_Bastille.jpg",
+   "author": "Jean-Pierre Houël",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Bastille, 14 July 1789",
+    "es": "La Bastilla, 14 de julio de 1789"
+   }
+  },
+  "derribo": {
+   "file": "The_Bastille_in_the_first_days_of_its_demolition,_by_Hubert_Robert_(cropped).jpg",
+   "author": "Hubert Robert",
+   "license": "Public domain",
+   "caption": {
+    "en": "They take the prison apart, stone by stone",
+    "es": "Desmontan la cárcel piedra a piedra"
+   }
+  },
+  "derechos": {
+   "file": "Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Rights of Man, 1789",
+    "es": "Los Derechos del Hombre, 1789"
+   }
+  },
+  "mujeres": {
+   "file": "A_Versailles,_à_Versailles_5_octobre_1789_-_Restoration.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The women march to Versailles, 5 October 1789",
+    "es": "Las mujeres marchan a Versalles, 5 de octubre de 1789"
+   }
+  },
+  "familia": {
+   "file": "Marie_Antoinette_and_her_Children_by_Élisabeth_Vigée-Lebrun.jpg",
+   "author": "Élisabeth Vigée Le Brun",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marie Antoinette and her children",
+    "es": "María Antonieta y sus hijos"
+   }
+  },
+  "varennes": {
+   "file": "Arrest_of_Louis_XVI_and_his_Family,_Varennes,_1791.jpg",
+   "author": "Thomas Falcon Marshall",
+   "license": "Public domain",
+   "caption": {
+    "en": "Arrested at Varennes, June 1791",
+    "es": "Detenidos en Varennes, junio de 1791"
+   }
+  },
+  "juicio": {
+   "file": "Plaidoyer_de_Louis_XVI_à_la_Convention_nationale.jpg",
+   "author": "Reinier Vinkeles",
+   "license": "Public domain",
+   "caption": {
+    "en": "The king is put on trial",
+    "es": "El rey, ante sus jueces"
+   }
+  },
+  "fin": {
+   "file": "Execution_of_Louis_XVI.jpg",
+   "author": "Isidore Stanislas Helman, after Charles Monnet",
+   "license": "Public domain",
+   "caption": {
+    "en": "Paris, 21 January 1793",
+    "es": "París, 21 de enero de 1793"
+   }
+  },
+  "robes": {
+   "file": "Robespierre.jpg",
+   "author": "Unknown",
+   "license": "CC0",
+   "caption": {
+    "en": "Maximilien Robespierre",
+    "es": "Maximilien Robespierre"
+   }
+  },
+  "ultimos": {
+   "file": "La_fournée_des_Girondins_10-11-1793.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Members of parliament go to their death, 1793",
+    "es": "Unos diputados van a la muerte, 1793"
+   }
+  },
+  "caida": {
+   "file": "Execution_robespierre,_saint_just....jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Robespierre’s turn, 28 July 1794",
+    "es": "Le toca a Robespierre, 28 de julio de 1794"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "When he was a boy, the king of France had a favourite hobby. Not hunting. Not horses. Locks.",
+     "es": "De niño, el rey de Francia tenía una afición favorita. No era la caza. Ni los caballos. Eran las cerraduras."
+    }
+   ],
+   "image": "luis",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "music": "02_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He liked to know how a door is kept shut. This is a story about doors. And in the end, his locksmith will give him away.",
+     "es": "Le gustaba saber cómo se cierra una puerta. Esta es una historia de puertas. Y al final lo delatará su cerrajero."
+    }
+   ],
+   "image": "luis",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.4
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The French Revolution",
+    "es": "La Revolución francesa"
+   },
+   "subtitle": {
+    "en": "The locksmith king",
+    "es": "El rey cerrajero"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "He was crowned very young. He had a debt that he could not pay, and nobles who would not help him.",
+     "es": "Lo coronaron muy joven. Tenía una deuda que no podía pagar y unos nobles que no querían ayudarlo."
+    }
+   ],
+   "map": {
+    "year": 1780,
+    "from": [
+     5,
+     47,
+     3.2
+    ],
+    "to": [
+     2.3,
+     48.7,
+     4.8
+    ],
+    "marks": [
+     {
+      "at": [
+       2.35,
+       48.86
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     },
+     {
+      "at": [
+       2.13,
+       48.8
+      ],
+      "label": {
+       "en": "Versailles",
+       "es": "Versalles"
+      }
+     }
+    ],
+    "date": {
+     "en": "1774",
+     "es": "1774"
+    }
+   },
+   "chapter": {
+    "en": "A locked room",
+    "es": "Una sala cerrada"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There were three groups in France. Priests, nobles, and everybody else. Everybody else paid.",
+     "es": "En Francia había tres grupos: el clero, la nobleza y todos los demás. Pagaban todos los demás."
+    }
+   ],
+   "image": "tercero",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.7
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "In 1789, the king called all three together, to ask for money. But each group had one vote. So it was always two against one. The third group asked to count heads instead. They argued about it for six weeks.",
+     "es": "En 1789, el rey los reunió a los tres para pedir dinero. Pero cada grupo tenía un voto. Así que siempre eran dos contra uno. El tercer grupo pidió contar cabezas. Discutieron seis semanas."
+    }
+   ],
+   "image": "estados",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "On the twentieth of June, they arrived in the morning, and their door was locked. There were soldiers in front of it.",
+     "es": "El 20 de junio llegaron por la mañana y su puerta estaba cerrada con llave. Delante había soldados."
+    }
+   ],
+   "image": "pelota",
+   "from": [
+    0.2,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.7
+   ],
+   "cut": "hit",
+   "music": "06_intenso",
+   "ask": {
+    "q": {
+     "en": "You are one of them. What do you do?",
+     "es": "Eres uno de ellos. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Go home and wait",
+       "es": "Irme a casa y esperar"
+      },
+      "echo": {
+       "en": "That is what the king wanted. But a doctor, called Guillotin, had an idea.",
+       "es": "Eso quería el rey. Pero un médico, un tal Guillotin, tuvo una idea."
+      }
+     },
+     {
+      "text": {
+       "en": "Find another room",
+       "es": "Buscar otra sala"
+      },
+      "echo": {
+       "en": "That is what a doctor said. His name was Guillotin.",
+       "es": "Eso dijo un médico. Se llamaba Guillotin."
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There was a tennis court nearby. They went in, and they swore that they would not separate until France had a constitution. Out of five hundred and seventy-seven, one man refused.",
+     "es": "Cerca había una cancha de pelota. Entraron y juraron no separarse hasta que Francia tuviera una constitución. De quinientos setenta y siete, uno se negó."
+    }
+   ],
+   "image": "pelota",
+   "from": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "Three weeks later, Paris was afraid of the king’s soldiers. People had found guns, but no powder. The powder was in here.",
+     "es": "Tres semanas después, París temía a los soldados del rey. La gente había encontrado fusiles, pero no pólvora. La pólvora estaba aquí dentro."
+    }
+   ],
+   "image": "bastilla",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The prison",
+    "es": "La cárcel"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It was a famous prison. That morning it had seven prisoners. A few men climbed onto a roof, and broke the chains of the bridge.",
+     "es": "Era una cárcel famosa. Aquella mañana tenía siete presos. Unos hombres treparon a un tejado y rompieron las cadenas del puente."
+    }
+   ],
+   "image": "bastilla",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.5
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "By November, there was almost nothing left of it. A clever builder sold the pieces.",
+     "es": "En noviembre ya casi no quedaba nada. Un constructor muy listo vendía los trozos."
+    }
+   ],
+   "image": "derribo",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In August, they wrote it down, for everybody. “Men are born free, and remain free, and equal in rights.”",
+     "es": "En agosto lo dejaron escrito, para todos. «Los hombres nacen y permanecen libres e iguales en derechos»."
+    }
+   ],
+   "image": "derechos",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "music": "10_parejo",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "But you cannot eat that. In October, the market women of Paris wanted bread. They walked to Versailles, six hours in the rain, and they brought cannons.",
+     "es": "Pero eso no se come. En octubre, las vendedoras de los mercados de París querían pan. Fueron andando a Versalles, seis horas bajo la lluvia, y se llevaron cañones."
+    }
+   ],
+   "image": "mujeres",
+   "from": [
+    0.25,
+    0.55,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.85
+   ],
+   "chapter": {
+    "en": "A small gate",
+    "es": "Una puerta pequeña"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "At six in the morning, somebody found a little gate. The guards had forgotten it. That day, the royal family left Versailles.",
+     "es": "A las seis de la mañana, alguien encontró una puerta pequeña. A los guardias se les había olvidado. Ese día, la familia real se fue de Versalles."
+    }
+   ],
+   "image": "familia",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In Paris, they were prisoners in a palace. One night in 1791, they got out. They had almost reached safety when somebody recognised them.",
+     "es": "En París eran prisioneros en un palacio. Una noche de 1791 se escaparon. Casi estaban a salvo cuando alguien los reconoció."
+    }
+   ],
+   "image": "varennes",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Then a man called Gamain came forward. He was a locksmith from Versailles, and he had put a secret safe in the king’s bedroom. It was full of letters.",
+     "es": "Entonces apareció un tal Gamain. Era cerrajero en Versalles y había instalado una caja fuerte secreta en el dormitorio del rey. Estaba llena de cartas."
+    }
+   ],
+   "image": "juicio",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.6,
+    0.55
+   ],
+   "chapter": {
+    "en": "The safe",
+    "es": "La caja fuerte"
+   },
+   "music": "02_parejo",
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "There were seven hundred and twenty-one votes. To kill him at once, they needed three hundred and sixty-one. They got three hundred and sixty-one.",
+     "es": "Votaron setecientos veintiuno. Para matarlo de inmediato hacían falta trescientos sesenta y uno. Salieron trescientos sesenta y uno."
+    }
+   ],
+   "image": "juicio",
+   "from": [
+    0.55,
+    0.4,
+    0.65
+   ],
+   "to": [
+    0.55,
+    0.32,
+    0.4
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "He asked the drummers to stop, and he said that he was innocent. Then somebody told the drums to start again.",
+     "es": "Pidió silencio a los tambores y dijo que era inocente. Entonces alguien mandó que volvieran a tocar."
+    }
+   ],
+   "image": "fin",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.24,
+    0.55,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 2.0
+  },
+  {
+   "say": [
+    {
+     "en": "This man had once made a speech against the death penalty. Now he sent people to it. Nearly seventeen thousand, in fourteen months.",
+     "es": "Este hombre había dado un discurso contra la pena de muerte. Ahora mandaba a la gente a ella. Casi diecisiete mil, en catorce meses."
+    }
+   ],
+   "image": "robes",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.42,
+    0.6
+   ],
+   "chapter": {
+    "en": "Nobody sleeps at home",
+    "es": "Nadie duerme en casa"
+   },
+   "music": "09_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In the end, about fifty members of parliament were too scared to sleep at home. A door did not help you any more.",
+     "es": "Al final, unos cincuenta diputados tenían demasiado miedo para dormir en casa. Una puerta ya no servía de nada."
+    }
+   ],
+   "image": "ultimos",
+   "from": [
+    0.32,
+    0.42,
+    0.8
+   ],
+   "to": [
+    0.62,
+    0.55,
+    0.8
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "So they came for him first.",
+     "es": "Así que fueron primero a por él."
+    }
+   ],
+   "image": "caida",
+   "from": [
+    0.35,
+    0.45,
+    1
+   ],
+   "to": [
+    0.7,
+    0.42,
+    0.7
+   ],
+   "after": 2.2
+  },
+  {
+   "say": [
+    {
+     "en": "And the key of the Bastille? It is not in France. Lafayette gave it to George Washington. It is still in his house.",
+     "es": "¿Y la llave de la Bastilla? No está en Francia. Lafayette se la regaló a George Washington. Sigue en su casa."
+    }
+   ],
+   "image": "derribo",
+   "from": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "music": "10_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The king of France knew everything about locks. He never knew when to open the door.",
+     "es": "El rey de Francia lo sabía todo de cerraduras. Nunca supo cuándo abrir la puerta."
+    }
+   ],
+   "image": "luis",
+   "from": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.5
+   ],
+   "after": 4.2
+  }
+ ]
+}
