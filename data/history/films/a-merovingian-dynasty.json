@@ -1,0 +1,1032 @@
+{
+ "id": "a-merovingian-dynasty",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of the Franks": "#c9a227",
+  "Merovingian Empire": "#c9a227",
+  "Kingdom of Neustria": "#c9a227",
+  "Visigothic Kingdom": "#7a8fa6",
+  "Burgundian Kingdom": "#7d9a6a"
+ },
+ "images": {
+  "ing": {
+   "file": "Ingres, Napoleon on his Imperial throne.jpg",
+   "author": "Jean-Auguste-Dominique Ingres",
+   "license": "Public domain",
+   "caption": {
+    "en": "Napoleon on his throne, by Ingres, 1806",
+    "es": "Napoleón en su trono, de Ingres, 1806"
+   }
+  },
+  "rob": {
+   "file": "Ingres, Napoleon on his Imperial throne.jpg",
+   "author": "Jean-Auguste-Dominique Ingres",
+   "license": "Public domain",
+   "caption": {
+    "en": "The emperor’s cloak, by Ingres, 1806",
+    "es": "El manto del emperador, de Ingres, 1806"
+   }
+  },
+  "ger": {
+   "file": "Napoleon in Coronation Robes by François Gérard.jpg",
+   "author": "François Gérard",
+   "license": "Public domain",
+   "caption": {
+    "en": "Napoleon in his coronation robes, by François Gérard",
+    "es": "Napoleón vestido para su coronación, de François Gérard"
+   }
+  },
+  "tou": {
+   "file": "Tournai - KMB - 16001000111584.jpg",
+   "author": "Berit Wallenberg",
+   "license": "Public domain",
+   "caption": {
+    "en": "Old houses by the grave of Childeric, Tournai, 1934",
+    "es": "Casas antiguas junto a la tumba de Childerico, Tournai, 1934"
+   }
+  },
+  "tomb": {
+   "file": "Childeric tomb 1.jpg",
+   "author": "Adam Cli",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Things from the tomb, in an old engraving",
+    "es": "Objetos de la tumba, en un grabado antiguo"
+   }
+  },
+  "cb": {
+   "file": "Childeric's bees.jpg",
+   "author": "Jean-Jacques Chifflet",
+   "license": "Public domain",
+   "caption": {
+    "en": "The bees of the tomb, drawn in 1655",
+    "es": "Las abejas de la tumba, dibujadas en 1655"
+   }
+  },
+  "ring": {
+   "file": "CHILDERICI REGIS.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The ring of King Childeric (copy)",
+    "es": "El anillo del rey Childerico (copia)"
+   }
+  },
+  "seal": {
+   "file": "Seal of Childeric I Tournai tomb.jpg",
+   "author": "PHGCOM",
+   "license": "Public domain",
+   "caption": {
+    "en": "The ring of King Childeric (copy)",
+    "es": "El anillo del rey Childerico (copia)"
+   }
+  },
+  "vas3": {
+   "file": "Clovis Ier et le vase de Soissons.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Clovis and the vase, in an old book",
+    "es": "Clodoveo y el jarrón, en un libro antiguo"
+   }
+  },
+  "vas2": {
+   "file": "Vengeance de Clovis.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The revenge of Clovis, 14th century",
+    "es": "La venganza de Clodoveo, siglo XIV"
+   }
+  },
+  "tol": {
+   "file": "Battle of Tolbiac.jpg",
+   "author": "Joseph Blanc",
+   "license": "Public domain",
+   "caption": {
+    "en": "Clovis in battle, by Joseph Blanc, Paris",
+    "es": "Clodoveo en la batalla, de Joseph Blanc, París"
+   }
+  },
+  "bap": {
+   "file": "Remi Clovis Reims (2).jpg",
+   "author": "Ricercastorica",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "“Here Saint Remigius baptised Clovis, king of the Franks”, Reims",
+    "es": "«Aquí bautizó san Remigio a Clodoveo, rey de los francos», Reims"
+   }
+  },
+  "card": {
+   "file": "Carte postale - Saint-Cloud - Massacre des Petits Enfants de Clovis par leurs oncles. Le plus jeune, Clodoald (Plus tard Saint Cloud) échappe au massacre (524).jpg",
+   "author": "Autor desconocido",
+   "license": "Licence Ouverte",
+   "caption": {
+    "en": "The murder of the grandsons, on an old postcard",
+    "es": "La muerte de los nietos, en una postal antigua"
+   }
+  },
+  "clod": {
+   "file": "Clodoald ou Saint-Cloud (522-560), petit-fils de Clovis Ier.jpg",
+   "author": "Polmars",
+   "license": "Public domain",
+   "caption": {
+    "en": "Clodoald becomes a monk",
+    "es": "Clodoaldo se hace monje"
+   }
+  },
+  "gals": {
+   "file": "King Chilperic murdered his wife Galswintha by Master of Marguerite d'Orléans.jpg",
+   "author": "Master of Marguerite d’Orléans",
+   "license": "Public domain",
+   "caption": {
+    "en": "The wedding, the murder and the death of Brunhilda, 15th century",
+    "es": "La boda, el crimen y la muerte de Brunilda, siglo XV"
+   }
+  },
+  "wal": {
+   "file": "Emmanuel Herman Joseph Wallet - Frédégonde armant les meurtriers de Sigebert.jpg",
+   "author": "Emmanuel Wallet",
+   "license": "Public domain",
+   "caption": {
+    "en": "Fredegund gives the killers their knives, by Emmanuel Wallet",
+    "es": "Fredegunda da los cuchillos a los asesinos, de Emmanuel Wallet"
+   }
+  },
+  "wit": {
+   "file": "Witt 1887 Fredegund tries to kill her daughter Rigunth.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Fredegund and her daughter, in a book of 1887",
+    "es": "Fredegunda y su hija, en un libro de 1887"
+   }
+  },
+  "fain": {
+   "file": "Lehugeur roi faineant.jpg",
+   "author": "Paul Lehugeur",
+   "license": "Public domain",
+   "caption": {
+    "en": "A “do-nothing king”, in an old French schoolbook",
+    "es": "Un «rey holgazán», en un viejo libro de texto francés"
+   }
+  },
+  "depo": {
+   "file": "Childéric III déposé (cropped).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last king is sent to the monastery",
+    "es": "Al último rey lo mandan al monasterio"
+   }
+  },
+  "lum": {
+   "file": "Evariste-Vital Luminais - Le dernier des Mérovingiens.jpg",
+   "author": "Évariste-Vital Luminais",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last of the Merovingians, by Évariste-Vital Luminais",
+    "es": "El último de los merovingios, de Évariste-Vital Luminais"
+   }
+  },
+  "swo": {
+   "file": "Sword of Childeric and Chrystal Globe Met DP886896.jpg",
+   "author": "Jules Jacquemart",
+   "license": "CC0",
+   "caption": {
+    "en": "The king’s sword, drawn by Jules Jacquemart, 1864",
+    "es": "La espada del rey, dibujada por Jules Jacquemart, 1864"
+   }
+  },
+  "sax": {
+   "file": "Scramasaxe de Childéric Ier.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "What is left of the king’s knife",
+    "es": "Lo que queda del cuchillo del rey"
+   }
+  },
+  "abe": {
+   "file": "Abeilles de Childéric Ier.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last two bees, Paris",
+    "es": "Las dos últimas abejas, París"
+   }
+  },
+  "abf": {
+   "file": "Abeilles de Childéric Ier.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last two bees, Paris",
+    "es": "Las dos últimas abejas, París"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This is Napoleon, in 1806. He has just made himself emperor, and he's put everything on. The laurels of Rome, the sword, two sceptres. But look at the cloak.",
+     "es": "Este es Napoleón, en 1806. Acaba de hacerse emperador, y se ha puesto de todo. Los laureles de Roma, la espada, dos cetros. Pero fíjate en el manto."
+    }
+   ],
+   "image": "ing",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.42,
+    0.5,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "06_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Bees. Dozens of golden bees. What does an emperor want with bees? To find out, we have to climb down into a hole.",
+     "es": "Abejas. Decenas de abejas de oro. ¿Para qué quiere abejas un emperador? Para saberlo hay que bajar a un agujero."
+    }
+   ],
+   "image": "rob",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.36,
+    0.5,
+    0.75
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Merovingians",
+    "es": "Los merovingios"
+   },
+   "subtitle": {
+    "en": "The kings with long hair",
+    "es": "Los reyes de pelo largo"
+   },
+   "image": "lum",
+   "from": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.5
+   ],
+   "after": 4.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Tournai, in what is now Belgium. The 27th of May, 1653. A workman, Adrien Quinquin, is digging next to a church. And his shovel hits gold.",
+     "es": "Tournai, en lo que hoy es Bélgica. 27 de mayo de 1653. Un obrero, Adrien Quinquin, cava junto a una iglesia. Y la pala da con oro."
+    }
+   ],
+   "image": "tou",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.85
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The hole",
+    "es": "El agujero"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It's a grave. There's a sword, an axe, gold coins, the head of a golden bull. And something very strange.",
+     "es": "Es una tumba. Hay una espada, un hacha, monedas de oro, la cabeza de un toro de oro. Y algo muy raro."
+    }
+   ],
+   "image": "tomb",
+   "from": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "to": [
+    0.35,
+    0.42,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Insects. More than three hundred of them, made of gold, with red wings. The doctor who drew them put them in two rows. Bees with eyes, and blind bees.",
+     "es": "Insectos. Más de trescientos, de oro, con las alas rojas. El médico que los dibujó los puso en dos filas. Abejas con ojos, y abejas ciegas."
+    }
+   ],
+   "image": "cb",
+   "from": [
+    0.3,
+    0.28,
+    0.5
+   ],
+   "to": [
+    0.42,
+    0.75,
+    0.5
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And a ring. With letters, back to front, because it was made for wax. Childerici regis. It belongs to King Childeric. He had been down there for nearly twelve hundred years.",
+     "es": "Y un anillo. Con letras, al revés, porque era para sellar cera. Childerici regis. Es del rey Childerico. Llevaba ahí abajo casi mil doscientos años."
+    }
+   ],
+   "image": "ring",
+   "from": [
+    0.45,
+    0.45,
+    1
+   ],
+   "to": [
+    0.38,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Look at his hair. It comes down over his shoulders. It isn't fashion. In this family the hair was the crown. A Greek who wrote about them says that the kings of the Franks were never allowed to cut it.",
+     "es": "Mira el pelo. Le cae por los hombros. No es moda. En esta familia, el pelo era la corona. Un griego que escribió sobre ellos dice que los reyes de los francos no podían cortárselo nunca."
+    }
+   ],
+   "image": "seal",
+   "from": [
+    0.45,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.48,
+    0.36,
+    0.45
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "When Childeric died, around 481, Rome had just fallen in the west. There was a king on every corner, and he was one of the small ones. His son wasn't. His son was Clovis.",
+     "es": "Cuando Childerico murió, hacia el 481, Roma acababa de caer en Occidente. Había un rey en cada esquina, y él era de los pequeños. Su hijo no. Su hijo era Clodoveo."
+    }
+   ],
+   "map": {
+    "year": 500,
+    "from": [
+     4,
+     47,
+     3.9
+    ],
+    "to": [
+     3.2,
+     48.5,
+     4.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 500",
+     "es": "Hacia el 500"
+    },
+    "marks": [
+     {
+      "at": [
+       3.39,
+       50.61
+      ],
+      "label": {
+       "en": "Tournai",
+       "es": "Tournai"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The son",
+    "es": "El hijo"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "They tell this about him. His men have robbed a church, and the bishop asks for one thing back, a vase. Clovis says yes. And a soldier breaks it with his axe. You'll get what you win, king, like everybody else.",
+     "es": "De él cuentan esto. Sus hombres han saqueado una iglesia, y el obispo pide que le devuelvan una cosa, un jarrón. Clodoveo dice que sí. Y un soldado lo rompe de un hachazo. Tendrás lo que te toque, rey, como todos."
+    }
+   ],
+   "image": "vas3",
+   "from": [
+    0.35,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.65,
+    0.7,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Clovis said nothing. A year later he was inspecting his troops, and he came to that soldier. Your axe is dirty. He threw it on the ground. And when the man bent down to pick it up.",
+     "es": "Clodoveo no dijo nada. Un año después pasaba revista, y llegó a aquel soldado. Llevas el hacha sucia. Se la tiró al suelo. Y cuando el hombre se agachó a cogerla."
+    }
+   ],
+   "image": "vas2",
+   "from": [
+    0.35,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.62,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is what you did to my vase.",
+     "es": "Esto hiciste tú con mi jarrón."
+    }
+   ],
+   "image": "vas2",
+   "from": [
+    0.42,
+    0.62,
+    0.6
+   ],
+   "to": [
+    0.62,
+    0.42,
+    0.5
+   ],
+   "after": 1.4,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "One day he was losing a battle, and his gods weren't answering. So he tried the god of his wife. If I win, I'll be baptised. And he won.",
+     "es": "Un día iba perdiendo una batalla, y sus dioses no contestaban. Así que probó con el dios de su mujer. Si gano, me bautizo. Y ganó."
+    }
+   ],
+   "image": "tol",
+   "from": [
+    0.7,
+    0.55,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.35,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It was here, in Reims. And almost all the kings of France, for a thousand years, came to this city to be crowned. Because of a man who had kept his word.",
+     "es": "Fue aquí, en Reims. Y casi todos los reyes de Francia, durante mil años, vinieron a esta ciudad a coronarse. Por un hombre que cumplió su palabra."
+    }
+   ],
+   "image": "bap",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.88
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He died in 511. And he divided his kingdom among his four sons, like somebody dividing a farm. From then on, every brother was a danger. And every nephew with long hair.",
+     "es": "Murió en 511. Y su reino se repartió entre sus cuatro hijos, como quien reparte una finca. Desde entonces cada hermano era un peligro. Y cada sobrino con el pelo largo."
+    }
+   ],
+   "map": {
+    "year": 500,
+    "from": [
+     2.5,
+     47.5,
+     4.2
+    ],
+    "to": [
+     2.5,
+     48,
+     4.7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "511",
+     "es": "511"
+    },
+    "marks": [
+     {
+      "at": [
+       2.35,
+       48.86
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     },
+     {
+      "at": [
+       4.03,
+       49.26
+      ],
+      "label": {
+       "en": "Reims",
+       "es": "Reims"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Scissors",
+    "es": "Tijeras"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "One of the four brothers dies. His three boys live in Paris with their grandmother, Clovis's widow. And one day a messenger arrives from their uncles. In one hand he has some scissors. In the other, a sword.",
+     "es": "Uno de los cuatro hermanos muere. Sus tres niños viven en París con su abuela, la viuda de Clodoveo. Y un día llega un mensajero de sus tíos. En una mano trae unas tijeras. En la otra, una espada."
+    }
+   ],
+   "image": "card",
+   "from": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.4,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are the grandmother. What do you choose?",
+     "es": "Eres la abuela. ¿Qué eliges?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The scissors",
+       "es": "Las tijeras"
+      },
+      "echo": {
+       "en": "They would have lived. But as nobodies, and only until their hair grew. She was out of her mind with grief, and she said something else.",
+       "es": "Habrían vivido. Pero como unos don nadie, y solo hasta que les creciera el pelo. Ella estaba loca de dolor, y dijo otra cosa."
+      }
+     },
+     {
+      "text": {
+       "en": "The sword",
+       "es": "La espada"
+      },
+      "echo": {
+       "en": "That is what she said. I would rather see them dead than with their hair cut. She said it out of grief. And the uncles took her at her word.",
+       "es": "Eso dijo ella. Prefiero verlos muertos que con el pelo cortado. Lo dijo de dolor. Y los tíos le tomaron la palabra."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They killed two of them. Somebody hid the third one, Clodoald. He grew up, he took some scissors, and he cut his own hair. He died in peace, a monk. Next to Paris there's a town that has his name, Saint-Cloud.",
+     "es": "Mataron a dos. Al tercero, Clodoaldo, alguien lo escondió. Creció, cogió unas tijeras y se cortó el pelo él mismo. Murió en paz, de monje. Al lado de París hay una ciudad que lleva su nombre, Saint-Cloud."
+    }
+   ],
+   "image": "clod",
+   "from": [
+    0.6,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.3,
+    0.4,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Then came the queens. On the right, King Chilperic is marrying a princess, Galswintha. On the left, he's strangling her. He was in love with a servant, called Fredegund.",
+     "es": "Luego llegaron las reinas. A la derecha, el rey Chilperico se casa con una princesa, Galsuinta. A la izquierda, la estrangula. Estaba enamorado de una criada, llamada Fredegunda."
+    }
+   ],
+   "image": "gals",
+   "from": [
+    0.7,
+    0.25,
+    0.45
+   ],
+   "to": [
+    0.2,
+    0.25,
+    0.4
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Two queens",
+    "es": "Dos reinas"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "And Fredegund was dangerous. Here she's giving two men some knives, for her husband's brother. There's poison on the blades. It worked.",
+     "es": "Y Fredegunda era peligrosa. Aquí les da unos cuchillos a dos hombres, para el hermano de su marido. Las hojas llevan veneno. Funcionó."
+    }
+   ],
+   "image": "wal",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.34,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They say that one day she got tired of arguing with her daughter. She opened a chest full of jewels. Take what you want. And when the girl put her head in, she let the lid fall.",
+     "es": "Dicen que un día se cansó de discutir con su hija. Abrió un cofre lleno de joyas. Coge lo que quieras. Y cuando la chica metió la cabeza, dejó caer la tapa."
+    }
+   ],
+   "image": "wit",
+   "from": [
+    0.55,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.62,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But the strangled princess had a sister. Queen Brunhilda. The two of them were at war for thirty years, with armies, with killers, with children who were kings.",
+     "es": "Pero la princesa estrangulada tenía una hermana. La reina Brunilda. Las dos estuvieron en guerra treinta años, con ejércitos, con asesinos, con niños que eran reyes."
+    }
+   ],
+   "image": "wal",
+   "from": [
+    0.34,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.36,
+    0.25,
+    0.35
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Fredegund died a queen. Brunhilda was nearly seventy when Fredegund's son caught her, in 613. He had her tied to a horse.",
+     "es": "Fredegunda murió siendo reina. Brunilda tenía casi setenta años cuando la atrapó el hijo de Fredegunda, en 613. Mandó atarla a un caballo."
+    }
+   ],
+   "image": "gals",
+   "from": [
+    0.4,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.35,
+    0.78,
+    0.4
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The kingdom was enormous. But the kings were children, or they died young. And somebody had to pay the bills, and lead the army. The steward of the palace.",
+     "es": "El reino era enorme. Pero los reyes eran niños, o morían jóvenes. Y alguien tenía que llevar las cuentas, y el ejército. El mayordomo de palacio."
+    }
+   ],
+   "map": {
+    "year": 700,
+    "from": [
+     4,
+     48,
+     3.6
+    ],
+    "to": [
+     5,
+     48.5,
+     4.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 700",
+     "es": "Hacia el 700"
+    }
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The ox cart",
+    "es": "El carro de bueyes"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They say that the last kings went about in a cart, pulled by oxen. That they sat on the throne, with their long hair, and repeated the answers they had been taught. But be careful. The man who tells us that worked for the family that threw them out.",
+     "es": "Dicen que los últimos reyes iban en un carro tirado por bueyes. Que se sentaban en el trono, con su pelo largo, y repetían las respuestas que les habían enseñado. Pero cuidado. El que lo cuenta trabajaba para la familia que los echó."
+    }
+   ],
+   "image": "fain",
+   "from": [
+    0.8,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 751 the steward was called Pepin. He sent the pope a question. Who should be king? The one who has the name, or the one who does the work? And the pope understood what the right answer was.",
+     "es": "En 751 el mayordomo se llamaba Pipino. Le mandó al papa una pregunta. ¿Quién debe ser rey? ¿El que tiene el nombre, o el que hace el trabajo? Y el papa entendió cuál era la respuesta correcta."
+    }
+   ],
+   "image": "depo",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They didn't kill the last king. There was no need. They sat him down in a monastery, and they cut his hair.",
+     "es": "Al último rey no lo mataron. No hacía falta. Lo sentaron en un monasterio y le cortaron el pelo."
+    }
+   ],
+   "image": "lum",
+   "from": [
+    0.55,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.36,
+    0.35
+   ],
+   "after": 2,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He was called Childeric. Like the one with the ring. Nearly three hundred years, and it all ended on the floor of a cell.",
+     "es": "Se llamaba Childerico. Como el del anillo. Casi trescientos años, y todo acabó en el suelo de una celda."
+    }
+   ],
+   "image": "lum",
+   "from": [
+    0.52,
+    0.4,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Pepin's son was Charlemagne, and nobody remembered the others. Until that shovel. They gave the treasure to Louis the Fourteenth. He looked at it, he wasn't impressed, and they put it in a drawer.",
+     "es": "El hijo de Pipino fue Carlomagno, y de los otros no se acordó nadie. Hasta aquella pala. Le regalaron el tesoro a Luis XIV. Lo miró, no le impresionó, y lo guardaron en un cajón."
+    }
+   ],
+   "image": "tomb",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.68,
+    0.35,
+    0.4
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The bees",
+    "es": "Las abejas"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "And in 1804 Napoleon needed something older than the lilies of the kings of France. Somebody remembered the drawer. The bees were older than Charlemagne. And they had no family left to complain.",
+     "es": "Y en 1804 Napoleón necesitaba algo más antiguo que las lises de los reyes de Francia. Alguien se acordó del cajón. Las abejas eran más viejas que Carlomagno. Y no les quedaba familia que protestara."
+    }
+   ],
+   "image": "ger",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.6,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In November 1831 some thieves got into the library in Paris. They took eighty kilos of gold, and they melted it. What they couldn't melt, they threw into the Seine, in bags.",
+     "es": "En noviembre de 1831 unos ladrones entraron en la biblioteca, en París. Se llevaron ochenta kilos de oro, y lo fundieron. Lo que no pudieron fundir lo tiraron al Sena, en bolsas."
+    }
+   ],
+   "image": "swo",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The police dragged the river. They found this, from the king's knife. The ring never came back. The ones that we've been looking at are copies.",
+     "es": "La policía dragó el río. Encontraron esto, del cuchillo del rey. El anillo no volvió nunca. Los que hemos visto son copias."
+    }
+   ],
+   "image": "sax",
+   "from": [
+    0.2,
+    0.5,
+    0.55
+   ],
+   "to": [
+    0.8,
+    0.5,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And of more than three hundred bees, two. One with eyes, and a blind one.",
+     "es": "Y de más de trescientas abejas, dos. Una con ojos, y una ciega."
+    }
+   ],
+   "image": "abe",
+   "from": [
+    0.68,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.32,
+    0.45,
+    0.8
+   ],
+   "after": 2.4,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And there are experts who say that they aren't bees at all. That they're cicadas, or flies. An emperor covered himself in an insect, and nobody was sure which one it was.",
+     "es": "Y hay expertos que dicen que ni siquiera son abejas. Que son cigarras, o moscas. Un emperador se cubrió de un insecto, y nadie estaba seguro de cuál era."
+    }
+   ],
+   "image": "rob",
+   "from": [
+    0.36,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.68,
+    0.35,
+    0.55
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "There were kings who cut each other's hair to keep this land for ever. This is what's left of the first one. It fits in your hand.",
+     "es": "Hubo reyes que se cortaron el pelo unos a otros por tener esta tierra para siempre. Esto es lo que queda del primero. Cabe en una mano."
+    }
+   ],
+   "image": "abf",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "after": 3
+  }
+ ]
+}

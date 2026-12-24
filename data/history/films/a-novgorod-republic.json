@@ -1,0 +1,1101 @@
+{
+ "id": "a-novgorod-republic",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Novgorod Republic": "#d9a441",
+  "Grand Principality of Moscow": "#c9655a",
+  "Teutonic Order": "#7a8fa6"
+ },
+ "images": {
+  "o200": {
+   "file": "Birch bark manuscript 200 Novgorod GIM.jpg",
+   "author": "Лапоть",
+   "license": "CC0",
+   "caption": {
+    "en": "Onfim’s drawing, 13th century",
+    "es": "El dibujo de Onfim, siglo XIII"
+   }
+  },
+  "g200": {
+   "file": "Онфим (200).gif",
+   "author": "Onfim / gramoty.ru",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Onfim’s drawing, copied line by line",
+    "es": "El dibujo de Onfim, copiado trazo a trazo"
+   }
+  },
+  "o201": {
+   "file": "Birch bark manuscript 201 Novgorod GIM.jpg",
+   "author": "Лапоть",
+   "license": "CC0",
+   "caption": {
+    "en": "Onfim’s homework: the alphabet and syllables",
+    "es": "Los deberes de Onfim: el alfabeto y sílabas"
+   }
+  },
+  "onf2": {
+   "file": "Onfim2.jpg",
+   "author": "Onfim",
+   "license": "Public domain",
+   "caption": {
+    "en": "Drawing by Onfim",
+    "es": "Dibujo de Onfim"
+   }
+  },
+  "bea": {
+   "file": "Bb199 right.gif",
+   "author": "Onfim / gramoty.ru",
+   "license": "Public domain",
+   "caption": {
+    "en": "Onfim’s beast, copied line by line",
+    "es": "La bestia de Onfim, copiada trazo a trazo"
+   }
+  },
+  "row": {
+   "file": "Bb206.gif",
+   "author": "Onfim / gramoty.ru",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Onfim and his friends?",
+    "es": "¿Onfim y sus amigos?"
+   }
+  },
+  "alf": {
+   "file": "Birch bark alphabet of Novgorod.jpg",
+   "author": "gramoty.ru",
+   "license": "CC BY 1.0",
+   "caption": {
+    "en": "An alphabet from Novgorod, about 1025–1050",
+    "es": "Un alfabeto de Nóvgorod, hacia 1025–1050"
+   }
+  },
+  "b109": {
+   "file": "Birch bark N109.jpg",
+   "author": "gramoty.ru",
+   "license": "CC BY 1.0",
+   "caption": {
+    "en": "Letter no. 109, about 1100",
+    "es": "Carta n.º 109, hacia 1100"
+   }
+  },
+  "b155": {
+   "file": "Berest gramata n 155.jpg",
+   "author": "Dmitry Krainev",
+   "license": "Public domain",
+   "caption": {
+    "en": "Letter no. 155, 12th century",
+    "es": "Carta n.º 155, siglo XII"
+   }
+  },
+  "b955": {
+   "file": "Новгородская берестяная грамота 955.jpg",
+   "author": "Milusha",
+   "license": "Public domain",
+   "caption": {
+    "en": "Milusha’s letter, 12th century (copy)",
+    "es": "La carta de Milusha, siglo XII (copia)"
+   }
+  },
+  "bb": {
+   "file": "Beresta.jpg",
+   "author": "Ghirlandajo",
+   "license": "Public domain",
+   "caption": {
+    "en": "A birch-bark letter from Novgorod",
+    "es": "Una carta de corteza de abedul, Nóvgorod"
+   }
+  },
+  "b292": {
+   "file": "Birch-bark letter 292 real.jpg",
+   "author": "gramoty.ru",
+   "license": "CC BY 1.0",
+   "caption": {
+    "en": "Letter no. 292, 13th century",
+    "es": "Carta n.º 292, siglo XIII"
+   }
+  },
+  "leb": {
+   "file": "LebedevK UnichNovgrodVecha.jpg",
+   "author": "Klavdiy Lebedev",
+   "license": "Public domain",
+   "caption": {
+    "en": "The end of the veche, by Klavdiy Lebedev, 1889",
+    "es": "El fin de la veche, de Klavdi Lébedev, 1889"
+   }
+  },
+  "win": {
+   "file": "Medieval Novgorod in Winter.jpg",
+   "author": "Apollinary Vasnetsov",
+   "license": "Public domain",
+   "caption": {
+    "en": "Medieval Novgorod in winter, by Apollinary Vasnetsov, 1909",
+    "es": "Nóvgorod medieval en invierno, de Apollinari Vasnetsov, 1909"
+   }
+  },
+  "sof": {
+   "file": "St. Sophia Cathedral in Veliky Novgorod (general view from the belfry).jpg",
+   "author": "Vityavo",
+   "license": "CC0",
+   "caption": {
+    "en": "Saint Sophia, Novgorod",
+    "es": "Santa Sofía, Nóvgorod"
+   }
+  },
+  "dra": {
+   "file": "Drainage system - 15c - Novgorod Kremlin Museum.jpg",
+   "author": "Лапоть",
+   "license": "CC0",
+   "caption": {
+    "en": "A wooden drain from Novgorod, 15th century",
+    "es": "Un desagüe de madera de Nóvgorod, siglo XV"
+   }
+  },
+  "icon": {
+   "file": "Battle between Novgorod and Suzdal.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The battle with Suzdal, icon from Novgorod",
+    "es": "La batalla contra Súzdal, icono de Nóvgorod"
+   }
+  },
+  "str": {
+   "file": "2006-07-xx Stralsund, Nikolaikirche, Russlandfahrergestühl, Tafel B.jpg",
+   "author": "Klugschnacker",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Hunters in Russia, carved in Stralsund, Germany",
+    "es": "Cazadores en Rusia, tallados en Stralsund, Alemania"
+   }
+  },
+  "dig": {
+   "file": "Зона археологических работ. Великий Новгород - panoramio.jpg",
+   "author": "Николай Максимович",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "“Archaeological work zone”, Novgorod",
+    "es": "«Zona de trabajos arqueológicos», Nóvgorod"
+   }
+  },
+  "arte": {
+   "file": "Artefacts with captions AncRus GIM.jpg",
+   "author": "Лапоть",
+   "license": "CC0",
+   "caption": {
+    "en": "Things found in old Russian towns",
+    "es": "Objetos hallados en antiguas ciudades rusas"
+   }
+  },
+  "ex1": {
+   "file": "Присоединение Великого Новгорода. Высылка в Москву знатных и именитых новгородцев..jpg",
+   "author": "Alexey Kivshenko",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marfa and the bell are taken away, by Alexey Kivshenko, 1880",
+    "es": "Se llevan a Marfa y la campana, de Alekséi Kivshenko, 1880"
+   }
+  },
+  "ex2": {
+   "file": "Проезд Марфы Посадницы и вечного колокола.jpg",
+   "author": "Andrei Ryabushkin",
+   "license": "Public domain",
+   "caption": {
+    "en": "Marfa and the bell on the road, by Andrei Ryabushkin, 1885",
+    "es": "Marfa y la campana, de camino, de Andréi Riabushkin, 1885"
+   }
+  },
+  "boy": {
+   "file": "Новгородские бояре Кузьмины. Деталь иконы Молящиеся новгородцы (ок. 1467 г.).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A family of Novgorod, on an icon of 1467",
+    "es": "Una familia de Nóvgorod, en un icono de 1467"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Nearly eight hundred years ago, in the north of Russia, a boy is doing his homework. He has to write the alphabet. He does two lines, and he gets bored.",
+     "es": "Hace casi ochocientos años, en el norte de Rusia, un niño está haciendo los deberes. Tiene que escribir el alfabeto. Hace dos líneas y se aburre."
+    }
+   ],
+   "image": "o200",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.25,
+    0.55
+   ],
+   "after": 0.6,
+   "music": "07_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "So he draws. A man on a horse, with a spear. Under the horse there's an enemy, and he's losing. And so that there can be no doubt who the hero is, he writes his name next to him. Onfim.",
+     "es": "Así que dibuja. Un hombre a caballo, con una lanza. Debajo del caballo hay un enemigo, y va perdiendo. Y para que no haya dudas de quién es el héroe, escribe su nombre al lado. Onfim."
+    }
+   ],
+   "image": "g200",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.62,
+    0.28,
+    0.55
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Novgorod",
+    "es": "Nóvgorod"
+   },
+   "subtitle": {
+    "en": "The boy who got bored",
+    "es": "El niño que se aburría"
+   },
+   "image": "win",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 4.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Onfim lived here. A city that ruled a country bigger than France, from the Baltic to the Ural mountains. In the rest of Russia people obeyed a prince. In Novgorod they hired one.",
+     "es": "Onfim vivía aquí. Una ciudad que mandaba en un país más grande que Francia, del Báltico a los montes Urales. En el resto de Rusia se obedecía a un príncipe. En Nóvgorod lo contrataban."
+    }
+   ],
+   "map": {
+    "year": 1300,
+    "from": [
+     36,
+     60,
+     3.2
+    ],
+    "to": [
+     44,
+     61,
+     3.05
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1250",
+     "es": "Hacia 1250"
+    },
+    "marks": [
+     {
+      "at": [
+       31.27,
+       58.52
+      ],
+      "label": {
+       "en": "Novgorod",
+       "es": "Nóvgorod"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "A prince for hire",
+    "es": "Se busca príncipe"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "He had a contract. He came with his soldiers, he defended the city, and if they didn't like him, they showed him the road. The first time was in 1136.",
+     "es": "Tenía un contrato. Venía con sus soldados, defendía la ciudad, y si no gustaba, le enseñaban el camino. La primera vez fue en 1136."
+    }
+   ],
+   "image": "win",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The ones who really gave the orders were a few rich families. This is one of them, all in a row. But for the big decisions they had to ask the city.",
+     "es": "Los que mandaban de verdad eran unas pocas familias ricas. Esta es una, toda en fila. Pero para las decisiones grandes tenían que preguntar a la ciudad."
+    }
+   ],
+   "image": "boy",
+   "from": [
+    0.15,
+    0.45,
+    1
+   ],
+   "to": [
+    0.8,
+    0.45,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A bell rang, and people ran to the square. War, peace, a new prince, a new bishop. They called it the veche. They voted by shouting. And they say that anybody could ring the bell.",
+     "es": "Sonaba una campana, y la gente corría a la plaza. Guerra, paz, un príncipe nuevo, un obispo nuevo. Lo llamaban la veche. Votaban a gritos. Y dicen que la campana la podía tocar cualquiera."
+    }
+   ],
+   "image": "sof",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.54,
+    0.42,
+    0.55
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 1170 a great army came to teach them some manners. They took an icon of the Virgin up onto the wall. An arrow hit it. They say that she turned her face away, and wept.",
+     "es": "En 1170 vino un gran ejército a enseñarles modales. Subieron a la muralla un icono de la Virgen. Una flecha le dio. Dicen que ella volvió la cara, y lloró."
+    }
+   ],
+   "image": "icon",
+   "from": [
+    0.35,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.25,
+    0.5,
+    0.34
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And Novgorod won. Three hundred years later they were still painting it, like a comic.",
+     "es": "Y Nóvgorod ganó. Trescientos años después lo seguían pintando, como en un cómic."
+    }
+   ],
+   "image": "icon",
+   "from": [
+    0.6,
+    0.2,
+    0.4
+   ],
+   "to": [
+    0.6,
+    0.82,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And where did the money come from? From this. A squirrel. Look up, in the tree. The whole of rich Europe wanted to wear fur, and the forests of Novgorod had no end.",
+     "es": "¿Y de dónde salía el dinero? De aquí. De una ardilla. Mira arriba, en el árbol. Toda la Europa rica quería vestirse de pieles, y los bosques de Nóvgorod no se acababan."
+    }
+   ],
+   "image": "str",
+   "from": [
+    0.45,
+    0.55,
+    0.95
+   ],
+   "to": [
+    0.7,
+    0.22,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Germans came for it by ship, across the Baltic. They paid in silver, cloth and salt. So here you had to count, sign, order and complain. The whole city needed to write.",
+     "es": "Los alemanes venían a buscarlas en barco, por el Báltico. Pagaban con plata, telas y sal. Así que aquí había que contar, firmar, encargar y quejarse. La ciudad entera necesitaba escribir."
+    }
+   ],
+   "map": {
+    "year": 1300,
+    "from": [
+     21,
+     57,
+     3.5
+    ],
+    "to": [
+     21,
+     57.2,
+     3.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1300",
+     "es": "Hacia 1300"
+    },
+    "route": [
+     [
+      [
+       10.69,
+       53.87
+      ],
+      [
+       13.5,
+       54.9
+      ],
+      [
+       17,
+       56.5
+      ],
+      [
+       18.29,
+       57.64
+      ],
+      [
+       21,
+       58.9
+      ],
+      [
+       25,
+       59.7
+      ],
+      [
+       29,
+       60
+      ],
+      [
+       31.1,
+       59.9
+      ],
+      [
+       31.27,
+       58.52
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       31.27,
+       58.52
+      ],
+      "label": {
+       "en": "Novgorod",
+       "es": "Nóvgorod"
+      }
+     },
+     {
+      "at": [
+       10.69,
+       53.87
+      ],
+      "label": {
+       "en": "Lübeck",
+       "es": "Lübeck"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Paper hasn't arrived. Parchment is an animal skin, and it's very dear. What do you write on?",
+     "es": "El papel no ha llegado. El pergamino es piel de animal, y cuesta mucho. ¿Dónde escribes?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "On a wax tablet",
+       "es": "En una tablilla de cera"
+      },
+      "echo": {
+       "en": "They had those, and they learned on them. But you can't put your wax tablet in a stranger's hand and hope to see it again.",
+       "es": "Las tenían, y aprendían con ellas. Pero no le das tu tablilla a un desconocido esperando volver a verla."
+      }
+     },
+     {
+      "text": {
+       "en": "On a tree",
+       "es": "En un árbol"
+      },
+      "echo": {
+       "en": "Exactly. The bark of the birch is thin and soft, and there's a birch behind every house. You scratch the letters with a point. No ink.",
+       "es": "Exacto. La corteza del abedul es fina y blanda, y hay un abedul detrás de cada casa. Rayas las letras con un punzón. Sin tinta."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "26 July, 1951. An archaeological dig in Novgorod. Nina Akulova, who works in a furniture factory, is cleaning an old wooden street. Between two planks there's a dirty roll of bark.",
+     "es": "26 de julio de 1951. Una excavación en Nóvgorod. Nina Akulova, que trabaja en una fábrica de muebles, limpia una calle antigua, de madera. Entre dos tablas hay un rollo sucio de corteza."
+    }
+   ],
+   "image": "dig",
+   "from": [
+    0.4,
+    0.6,
+    1
+   ],
+   "to": [
+    0.35,
+    0.68,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Under the street",
+    "es": "Debajo de la calle"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Under the mud there are letters. The head of the dig had been waiting for that moment for twenty years. And what did it say? It was a list of who owed what to a man called Foma.",
+     "es": "Debajo del barro hay letras. El jefe de la excavación llevaba veinte años esperando ese momento. ¿Y qué ponía? Era una lista de quién le debía qué a un tal Foma."
+    }
+   ],
+   "image": "bb",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.9
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "This city stands on wet clay. No air gets in, and nothing rots. When a street sank into the mud, they put another one on top. In one place they counted twenty-eight.",
+     "es": "Esta ciudad está sobre arcilla mojada. No entra el aire, y nada se pudre. Cuando una calle se hundía en el barro, ponían otra encima. En un sitio contaron veintiocho."
+    }
+   ],
+   "image": "dra",
+   "from": [
+    0.75,
+    0.4,
+    1
+   ],
+   "to": [
+    0.4,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Everything that fell on the ground stayed there, waiting. Combs, spoons, shoes, toys. And more than a thousand pieces of bark.",
+     "es": "Todo lo que se caía al suelo se quedaba allí, esperando. Peines, cucharas, zapatos, juguetes. Y más de mil trozos de corteza."
+    }
+   ],
+   "image": "arte",
+   "from": [
+    0.3,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.35,
+    0.3,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They were the voices of a whole city. This one is from about 1030. Somebody was learning the letters.",
+     "es": "Eran las voces de una ciudad entera. Esta es de hacia 1030. Alguien estaba aprendiendo las letras."
+    }
+   ],
+   "image": "alf",
+   "from": [
+    0.3,
+    0.25,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.72,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Voices",
+    "es": "Voces"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Around the year 1100, Zhiznomir writes to Mikula. You bought a slave in Pskov, and now the princess has arrested me for it.",
+     "es": "Hacia el año 1100, Zhiznomir le escribe a Mikula. Compraste una esclava en Pskov, y ahora la princesa me ha detenido a mí."
+    }
+   ],
+   "image": "b109",
+   "from": [
+    0.15,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.7,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Milusha writes to a friend. It's time that Big Plait married Snovid. The rest of the letter can't be read out in class.",
+     "es": "Milusha le escribe a una amiga. Ya va siendo hora de que Trenza Grande se case con Snovid. El resto de la carta no se puede leer en clase."
+    }
+   ],
+   "image": "b955",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.4,
+    0.8
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "A man called Mikita has something to ask. Marry me. I want you, and you want me. And he adds the name of a witness.",
+     "es": "Un tal Mikita tiene algo que preguntar. Cásate conmigo. Yo te quiero a ti, y tú a mí. Y añade el nombre de un testigo."
+    }
+   ],
+   "image": "b155",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And a woman, nine hundred years ago, writes this.",
+     "es": "Y una mujer, hace novecientos años, escribe esto."
+    }
+   ],
+   "image": "bb",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "I have sent to you three times this week. What do you have against me, that you haven't come to see me?",
+     "es": "Esta semana te he mandado recado tres veces. ¿Qué tienes contra mí, que no has venido a verme?"
+    }
+   ],
+   "image": "bb",
+   "from": [
+    0.55,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.25,
+    0.42,
+    0.8
+   ],
+   "after": 1.4,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They found it crumpled up, among the rubbish. He had read it. He never knew that we would too.",
+     "es": "La encontraron arrugada, entre la basura. Él la había leído. Nunca supo que la leeríamos nosotros también."
+    }
+   ],
+   "image": "win",
+   "from": [
+    0.2,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.7,
+    0.35
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And then, in July 1956, the same handwriting began to come out of the ground, over and over again. Big, crooked letters. Seventeen pieces, from one single boy.",
+     "es": "Y entonces, en julio de 1956, empezó a salir de la tierra la misma letra, una y otra vez. Grande, torcida. Diecisiete trozos, de un solo niño."
+    }
+   ],
+   "image": "o201",
+   "from": [
+    0.35,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Onfim",
+    "es": "Onfim"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He was about seven. Here he's practising, syllable by syllable. Lord, help your servant Onfim, he writes in one of them. He needed it.",
+     "es": "Tenía unos siete años. Aquí practica, sílaba a sílaba. Señor, ayuda a tu siervo Onfim, escribe en uno. Falta le hacía."
+    }
+   ],
+   "image": "o201",
+   "from": [
+    0.35,
+    0.8,
+    0.45
+   ],
+   "to": [
+    0.4,
+    0.4,
+    0.35
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And this is him too. It has a long neck, a curly tail, and something coming out of its mouth. It says, I am a wild beast.",
+     "es": "Y este también es él. Tiene el cuello largo, la cola enroscada y algo que le sale de la boca. Pone: soy una bestia salvaje."
+    }
+   ],
+   "image": "bea",
+   "from": [
+    0.5,
+    0.42,
+    0.9
+   ],
+   "to": [
+    0.52,
+    0.38,
+    0.62
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "But a polite one. In the box there's a message. Greetings from Onfim to Danilo. Danilo was probably the boy who sat next to him.",
+     "es": "Pero educada. En el recuadro hay un mensaje. Saludos de Onfim a Danilo. Danilo sería el niño que se sentaba a su lado."
+    }
+   ],
+   "image": "bea",
+   "from": [
+    0.53,
+    0.34,
+    0.6
+   ],
+   "to": [
+    0.55,
+    0.26,
+    0.46
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He never drew the same number of fingers twice. Three, five, eight. As many as there was room for.",
+     "es": "Nunca dibujaba dos veces el mismo número de dedos. Tres, cinco, ocho. Los que cupieran."
+    }
+   ],
+   "image": "onf2",
+   "from": [
+    0.18,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.52,
+    0.95
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And these may be his friends. All in a line, in the middle of the homework. One day all this fell into the mud, or somebody threw it out. And seven centuries of people walked over it.",
+     "es": "Y estos puede que sean sus amigos. Todos en fila, en mitad de los deberes. Un día todo esto se cayó al barro, o alguien lo tiró. Y le pasaron por encima siete siglos de gente."
+    }
+   ],
+   "image": "row",
+   "from": [
+    0.2,
+    0.5,
+    0.55
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.55
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Onfim's city lasted two hundred years more. Meanwhile, to the south, another one was growing. There the prince wasn't hired. Moscow.",
+     "es": "La ciudad de Onfim duró doscientos años más. Mientras, al sur, crecía otra. Allí el príncipe no estaba contratado. Moscú."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     36,
+     58,
+     3.6
+    ],
+    "to": [
+     34.8,
+     57.2,
+     4.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1400",
+     "es": "Hacia 1400"
+    },
+    "marks": [
+     {
+      "at": [
+       31.27,
+       58.52
+      ],
+      "label": {
+       "en": "Novgorod",
+       "es": "Nóvgorod"
+      }
+     },
+     {
+      "at": [
+       37.62,
+       55.75
+      ],
+      "label": {
+       "en": "Moscow",
+       "es": "Moscú"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The bell",
+    "es": "La campana"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1471 Moscow beat them in battle. The one who led the resistance was a widow, Marfa Boretskaya. They had executed one of her sons. She didn't give in.",
+     "es": "En 1471 Moscú los derrotó en batalla. La que dirigía la resistencia era una viuda, Marfa Borétskaya. Habían ejecutado a uno de sus hijos. Ella no cedió."
+    }
+   ],
+   "image": "leb",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.42,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1478 Ivan the Third came into the city. He took Marfa away. And he took one thing more. Look behind the soldiers, on the sledge.",
+     "es": "En 1478 Iván III entró en la ciudad. Se llevó a Marfa. Y se llevó una cosa más. Mira detrás de los soldados, en el trineo."
+    }
+   ],
+   "image": "ex1",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.745,
+    0.55,
+    0.5
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The bell. He hung it in Moscow, with the others. Without a bell nobody could call the city to the square. It was the voice of Novgorod, and he had turned it off.",
+     "es": "La campana. La colgó en Moscú, con las demás. Sin campana nadie podía llamar a la ciudad a la plaza. Era la voz de Nóvgorod, y la había apagado."
+    }
+   ],
+   "image": "ex2",
+   "from": [
+    0.22,
+    0.55,
+    0.95
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "He thought that the city would never speak again. And it had been talking the whole time, under the streets. They think that there are still about twenty thousand letters down there.",
+     "es": "Pensó que la ciudad no volvería a hablar. Y llevaba todo ese tiempo hablando, debajo de las calles. Creen que ahí abajo quedan todavía unas veinte mil cartas."
+    }
+   ],
+   "image": "b292",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "What was left",
+    "es": "Lo que quedó"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Princes paid painters to see themselves like this. On a horse, with a spear, over a dead enemy. We don't know the faces of most of them.",
+     "es": "Los príncipes pagaban a pintores para verse así. A caballo, con una lanza, sobre un enemigo muerto. De casi todos no conocemos la cara."
+    }
+   ],
+   "image": "icon",
+   "from": [
+    0.45,
+    0.8,
+    0.35
+   ],
+   "to": [
+    0.6,
+    0.8,
+    0.25
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Onfim did it for free, one day when he was bored. And he put his name on it, so that everybody would know who it was. It worked.",
+     "es": "Onfim lo hizo gratis, un día que se aburría. Y le puso su nombre, para que todo el mundo supiera quién era. Funcionó."
+    }
+   ],
+   "image": "g200",
+   "from": [
+    0.62,
+    0.28,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 3
+  }
+ ]
+}
