@@ -1,0 +1,1046 @@
+{
+ "id": "a-kingdom-of-sicily",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of Sicily": "#b91c1c",
+  "Emirate of Sicily": "#0f766e",
+  "County of Sicily": "#b91c1c",
+  "Holy Roman Empire": "#a16207"
+ },
+ "images": {
+  "s02": {
+   "file": "Weltliche Schatzkammer Wienc.jpg",
+   "author": "MyName (Gryffindor) stitched by Marku1988 This panoramic image was created with Autostitch (stitched images may differ from reality).",
+   "license": "Public domain",
+   "caption": {
+    "en": "The mantle of Roger II, Vienna",
+    "es": "El manto de Roger II, Viena"
+   }
+  },
+  "hem": {
+   "file": "Weltliche Schatzkammer Wienc.jpg",
+   "author": "MyName (Gryffindor) stitched by Marku1988 This panoramic image was created with Autostitch (stitched images may differ from reality).",
+   "license": "Public domain",
+   "caption": {
+    "en": "The letters on the hem",
+    "es": "Las letras del borde"
+   }
+  },
+  "s01": {
+   "file": "Roger II Sicily.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Roger, in a book of the 12th century",
+    "es": "Roger, en un libro del siglo XII"
+   }
+  },
+  "s03": {
+   "file": "Scribes 01 Kingdom of Sicily Petrus de Ebulo.PNG",
+   "author": "Peter of Eboli",
+   "license": "Public domain",
+   "caption": {
+    "en": "Greek, Arab and Latin clerks in Palermo, about 1196",
+    "es": "Escribanos griegos, árabes y latinos en Palermo, hacia 1196"
+   }
+  },
+  "s04": {
+   "file": "Jindrich6 triumf.jpg",
+   "author": "Peter of Eboli",
+   "license": "Public domain",
+   "caption": {
+    "en": "Henry VI enters Palermo",
+    "es": "Enrique VI entra en Palermo"
+   }
+  },
+  "s07": {
+   "file": "Vespro22.jpg",
+   "author": "Enzian44",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The church of the Vespers, Palermo",
+    "es": "La iglesia de las Vísperas, Palermo"
+   }
+  },
+  "s11": {
+   "file": "Panoramica Cattedrale di Palermo.jpg",
+   "author": "Kiban",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The cathedral of Palermo",
+    "es": "La catedral de Palermo"
+   }
+  },
+  "m1": {
+   "file": "Martorana RogerII2008.jpg",
+   "author": "Matthias Süßen",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "Christ crowns Roger. Mosaic in the Martorana, Palermo",
+    "es": "Cristo corona a Roger. Mosaico de la Martorana, Palermo"
+   }
+  },
+  "c1": {
+   "file": "Cappella Palatina (Palermo) 16 07 2019 33.jpg",
+   "author": "Effems",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The king's chapel, Palermo",
+    "es": "La capilla del rey, Palermo"
+   }
+  },
+  "c2": {
+   "file": "Cappella palatina palermo 2012.jpg",
+   "author": "Vaido Otsar",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The king's chapel, Palermo",
+    "es": "La capilla del rey, Palermo"
+   }
+  },
+  "t1": {
+   "file": "Tomb of Roger II of Sicily Front.jpg",
+   "author": "Moleskine",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The tomb of Roger II, Palermo",
+    "es": "La tumba de Roger II, Palermo"
+   }
+  },
+  "i1": {
+   "file": "TabulaRogeriana.jpg",
+   "author": "Konrad Miller",
+   "license": "Public domain",
+   "caption": {
+    "en": "The map of al-Idrisi, in a modern copy",
+    "es": "El mapa de al-Idrisi, en una copia moderna"
+   }
+  },
+  "i2": {
+   "file": "Al-Idrisi's world map.JPG",
+   "author": "al-Idrisi, copy of 1456",
+   "license": "Public domain",
+   "caption": {
+    "en": "The world, by al-Idrisi. The south is at the top",
+    "es": "El mundo, según al-Idrisi. El sur está arriba"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Vienna. In a dark room there is a red cloak, with a hundred thousand pearls. It weighs eleven kilos. For centuries, the emperors of Germany put it on when they were crowned.",
+     "es": "Viena. En una sala oscura hay una capa roja, con cien mil perlas. Pesa once kilos. Durante siglos, los emperadores de Alemania se la ponían para que los coronaran."
+    }
+   ],
+   "image": "s02",
+   "from": [
+    0.28,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Look at the hem. That is not a decoration. Those are letters. They're in Arabic. And we don't know that any of those emperors ever asked what they said.",
+     "es": "Mira el borde. No es un adorno. Son letras. Están en árabe. Y no nos consta que ninguno de aquellos emperadores preguntara nunca qué ponía."
+    }
+   ],
+   "image": "hem",
+   "from": [
+    0.12,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.6,
+    0.8
+   ],
+   "after": 1
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Kingdom of Sicily",
+    "es": "El Reino de Sicilia"
+   },
+   "subtitle": {
+    "en": "What does it say on the hem?",
+    "es": "¿Qué pone en el borde?"
+   },
+   "image": "s02",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "after": 4.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "It was made in Palermo. The island had belonged to Greeks, to Romans, to Byzantium. And for more than two hundred years, to the Arabs, who filled it with oranges, gardens and mosques.",
+     "es": "Se hizo en Palermo. La isla había sido de los griegos, de los romanos, de Bizancio. Y durante más de doscientos años, de los árabes, que la llenaron de naranjos, de jardines y de mezquitas."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     14,
+     38,
+     4.6
+    ],
+    "to": [
+     13.8,
+     37.8,
+     6.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 1000",
+     "es": "Hacia el año 1000"
+    },
+    "marks": [
+     {
+      "at": [
+       13.36,
+       38.12
+      ],
+      "label": {
+       "en": "Palermo",
+       "es": "Palermo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The youngest son",
+    "es": "El hijo pequeño"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Then some hungry knights came down from the north, from Normandy. Younger sons, with a horse and no land. In thirty years, two brothers took the whole island.",
+     "es": "Entonces bajaron del norte, de Normandía, unos caballeros con hambre. Hijos segundones, con caballo y sin tierras. En treinta años, dos hermanos se quedaron con la isla entera."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     6,
+     44,
+     4
+    ],
+    "to": [
+     14,
+     39,
+     5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1061",
+     "es": "1061"
+    },
+    "route": [
+     [
+      [
+       -0.4,
+       49.1
+      ],
+      [
+       2.5,
+       46
+      ],
+      [
+       7,
+       45
+      ],
+      [
+       12.5,
+       42
+      ],
+      [
+       15.2,
+       40.2
+      ],
+      [
+       15.65,
+       38.2
+      ],
+      [
+       13.36,
+       38.12
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       13.36,
+       38.12
+      ],
+      "label": {
+       "en": "Palermo",
+       "es": "Palermo"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is the son of one of them. His name is Roger. He grew up in Palermo, with Greek teachers, among people who spoke Arabic. At Christmas in 1130, he had himself crowned king.",
+     "es": "Este es hijo de uno de ellos. Se llama Roger. Se crio en Palermo, con maestros griegos, entre gente que hablaba árabe. En la Navidad de 1130 se hizo coronar rey."
+    }
+   ],
+   "image": "s01",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.28,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "You are the king. You are a Christian, and there are not many of you. On your island, some people pray in Greek. And many, many others pray facing Mecca.",
+     "es": "El rey eres tú. Eres cristiano, y sois pocos. En tu isla, unos rezan en griego. Y muchos, muchísimos, rezan mirando a La Meca."
+    }
+   ],
+   "image": "s01",
+   "from": [
+    0.53,
+    0.25,
+    0.5
+   ],
+   "to": [
+    0.53,
+    0.2,
+    0.35
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "How do you rule them?",
+     "es": "¿Cómo los gobiernas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Convert, or leave",
+       "es": "O se convierten, o se van"
+      },
+      "echo": {
+       "en": "And who works the land? Who runs the offices?",
+       "es": "¿Y quién trabaja la tierra? ¿Quién lleva las oficinas?"
+      }
+     },
+     {
+      "text": {
+       "en": "In Latin, for everybody",
+       "es": "En latín, para todos"
+      },
+      "echo": {
+       "en": "Then hardly anybody will understand you.",
+       "es": "No te va a entender casi nadie."
+      }
+     },
+     {
+      "text": {
+       "en": "In three languages",
+       "es": "En tres lenguas"
+      },
+      "echo": {
+       "en": "That is what he did. It was not kindness. It worked.",
+       "es": "Eso hizo. No era bondad. Es que funcionaba."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Here is his office. Look at the beards, and the hats. Those are Greeks. Those with the turban, Arabs. And those are the ones who write in Latin. Each one with his pen, under his own arch.",
+     "es": "Esta es la oficina. Fíjate en las barbas y en los gorros. Esos son griegos. Los del turbante, árabes. Y esos, los que escriben en latín. Cada uno con su pluma, debajo de su arco."
+    }
+   ],
+   "image": "s03",
+   "from": [
+    0.13,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.62,
+    0.6,
+    0.9
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Three pens",
+    "es": "Tres plumas"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On his coins he put Arabic, and the year of the Muslims. His navy was commanded by a Greek who had been trained in the lands of Islam. His title was emir. And from emir, through Sicily, comes the word admiral.",
+     "es": "En las monedas ponía árabe, y el año de los musulmanes. Su flota la mandaba un griego que se había formado en tierras del islam. Su título era emir. Y de emir, pasando por Sicilia, viene almirante."
+    }
+   ],
+   "map": {
+    "year": 1100,
+    "from": [
+     14,
+     37,
+     5
+    ],
+    "to": [
+     12.5,
+     36.5,
+     5.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1148",
+     "es": "1148"
+    },
+    "route": [
+     [
+      [
+       13.36,
+       38.12
+      ],
+      [
+       12.2,
+       38
+      ],
+      [
+       11.4,
+       37.3
+      ],
+      [
+       10.18,
+       36.8
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       13.36,
+       38.12
+      ],
+      "label": {
+       "en": "Palermo",
+       "es": "Palermo"
+      }
+     },
+     {
+      "at": [
+       10.18,
+       36.8
+      ],
+      "label": {
+       "en": "Tunis",
+       "es": "Túnez"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "That admiral paid for a church, and there he put the king. Look at him. The clothes are those of the emperor of Constantinople. The letters are Greek. And they say, king Roger.",
+     "es": "Aquel almirante pagó una iglesia, y dentro puso al rey. Míralo. La ropa es la del emperador de Constantinopla. Las letras son griegas. Y dicen, rey Roger."
+    }
+   ],
+   "image": "m1",
+   "from": [
+    0.4,
+    0.4,
+    1
+   ],
+   "to": [
+    0.3,
+    0.25,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And nobody crowns him but Christ himself. The Pope can sit down and wait. Roger had kept one of them prisoner, until he recognised him as king.",
+     "es": "Y no lo corona nadie más que Cristo. El papa, que espere sentado. A uno, Roger lo tuvo preso hasta que lo reconoció como rey."
+    }
+   ],
+   "image": "m1",
+   "from": [
+    0.7,
+    0.28,
+    0.56
+   ],
+   "to": [
+    0.42,
+    0.28,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "This is his chapel. The plan is from the churches of Rome. The gold is from Byzantium. And the ceiling, up there, in the dark, was made by Muslim craftsmen, with stars, and with people drinking and playing music.",
+     "es": "Esta es su capilla. La planta es de las iglesias de Roma. El oro, de Bizancio. Y el techo, ahí arriba, a oscuras, lo hicieron artesanos musulmanes, con estrellas, y con gente que bebe y toca música."
+    }
+   ],
+   "image": "c1",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "No other king in Europe had anything like it. Anyone who came in to pray didn't know which world they were in. That was the idea.",
+     "es": "Ningún otro rey de Europa tenía nada parecido. El que entraba a rezar no sabía en qué mundo estaba. Esa era la idea."
+    }
+   ],
+   "image": "c2",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.52,
+    0.35,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Roger was curious about everything. He sent for a scholar who had been born in Ceuta, al-Idrisi. And he gave him an order. I want to know what the world is like. The whole world.",
+     "es": "Roger sentía curiosidad por todo. Mandó llamar a un sabio nacido en Ceuta, al-Idrisi. Y le hizo un encargo. Quiero saber cómo es el mundo. Entero."
+    }
+   ],
+   "image": "i2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.6,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Ask the sailors",
+    "es": "Preguntad a los marineros"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It took them fifteen years. They questioned the travellers and the sailors who came through the ports, one by one. If two of them agreed, it was written down. If they didn't, it was thrown away.",
+     "es": "Tardaron quince años. Interrogaban a los viajeros y a los marineros que pasaban por los puertos, de uno en uno. Si coincidían, se apuntaba. Si no, se tiraba."
+    }
+   ],
+   "image": "i1",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It looks strange, doesn't it? Turn your phone upside down. There. The south is at the top, as the Arabs drew it. There's Italy. There's Spain. For three centuries there was nothing better.",
+     "es": "Es raro, ¿verdad? Pon el móvil del revés. Ahora sí. El sur está arriba, como lo dibujaban los árabes. Ahí está Italia. Ahí, España. En tres siglos no hubo nada mejor."
+    }
+   ],
+   "image": "i2",
+   "from": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.65,
+    0.62,
+    0.45
+   ],
+   "after": 2
+  },
+  {
+   "say": [
+    {
+     "en": "They engraved it on a disc of silver, of more than a hundred kilos. A few weeks later, the king died. And some years after that, in a revolt, the world disappeared. It was silver.",
+     "es": "Lo grabaron en un disco de plata, de más de cien kilos. Pocas semanas después, el rey murió. Y unos años más tarde, en una revuelta, el mundo desapareció. Era plata."
+    }
+   ],
+   "image": "t1",
+   "from": [
+    0.6,
+    0.6,
+    1
+   ],
+   "to": [
+    0.68,
+    0.7,
+    0.6
+   ],
+   "after": 0.8,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But he was no saint. The peasants who were Muslims were tied to the land. And at the end of his life, Roger had one of his own admirals burned alive, because he was a Muslim in secret.",
+     "es": "Pero tampoco era un santo. Los campesinos musulmanes estaban atados a la tierra. Y al final de su vida, Roger mandó quemar vivo a uno de sus propios almirantes, porque era musulmán en secreto."
+    }
+   ],
+   "image": "s11",
+   "from": [
+    0.12,
+    0.5,
+    1
+   ],
+   "to": [
+    0.22,
+    0.45,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Each to his own god",
+    "es": "Cada uno a su dios"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "With his grandson, a Muslim traveller came by. At court they told him a story. One day there was an earthquake, and in the palace the servants, terrified, started praying to Allah. They were supposed to be Christians. And the king came in.",
+     "es": "En tiempos de su nieto pasó por allí un viajero musulmán. En la corte le contaron una historia. Un día hubo un terremoto, y en el palacio los criados, aterrados, se pusieron a rezarle a Alá. Se suponía que eran cristianos. Y entró el rey."
+    }
+   ],
+   "image": "c2",
+   "from": [
+    0.3,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.75,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Let each of you pray to the God he adores, he told them. He who has faith in his God will feel peace in his heart.",
+     "es": "Que cada uno le rece al Dios que adora, les dijo. El que tenga fe en su Dios sentirá paz en el corazón."
+    }
+   ],
+   "image": "c2",
+   "from": [
+    0.52,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.52,
+    0.72,
+    0.35
+   ],
+   "after": 1.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "That king had no children. The crown went to his aunt, Constance. And Constance was married to the emperor of Germany. He came for it with an army.",
+     "es": "Aquel rey no tuvo hijos. La corona le tocaba a su tía, Constanza. Y Constanza estaba casada con el emperador de Alemania. Que vino a por ella con un ejército."
+    }
+   ],
+   "image": "s04",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.9
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The luggage",
+    "es": "El equipaje"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "On Christmas Day in 1194 he was crowned in Palermo. And when the treasure of the kings went north, among the luggage went the red cloak.",
+     "es": "El día de Navidad de 1194 lo coronaron en Palermo. Y cuando el tesoro de los reyes se fue al norte, en el equipaje iba la capa roja."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     14,
+     41,
+     4.6
+    ],
+    "to": [
+     14.5,
+     43,
+     4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1194",
+     "es": "1194"
+    },
+    "route": [
+     [
+      [
+       13.36,
+       38.12
+      ],
+      [
+       14.2,
+       40.8
+      ],
+      [
+       12.5,
+       42
+      ],
+      [
+       11.3,
+       44.5
+      ],
+      [
+       11.5,
+       47
+      ],
+      [
+       11,
+       49.4
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       13.36,
+       38.12
+      ],
+      "label": {
+       "en": "Palermo",
+       "es": "Palermo"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Their son, Frederick, spoke Arabic as well, and he loved books. But the Muslims of the mountains rose up. And he emptied the island. He sent them, thousands and thousands, to a town on the mainland, Lucera.",
+     "es": "El hijo de los dos, Federico, también hablaba árabe, y le gustaban los libros. Pero los musulmanes de las montañas se rebelaron. Y él vació la isla. Los mandó, a miles y miles, a un pueblo de la península, Lucera."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     14,
+     38.6,
+     5.6
+    ],
+    "to": [
+     14.8,
+     40,
+     5.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "From 1224",
+     "es": "Desde 1224"
+    },
+    "route": [
+     [
+      [
+       13.3,
+       37.8
+      ],
+      [
+       14.6,
+       38.2
+      ],
+      [
+       15.7,
+       38.6
+      ],
+      [
+       16,
+       40
+      ],
+      [
+       15.34,
+       41.5
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       13.36,
+       38.12
+      ],
+      "label": {
+       "en": "Palermo",
+       "es": "Palermo"
+      }
+     },
+     {
+      "at": [
+       15.34,
+       41.5
+      ],
+      "label": {
+       "en": "Lucera",
+       "es": "Lucera"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There they lived for seventy-five years, with their mosques. In 1300, another king sold them as slaves. And in Sicily, nobody could read the hem any more.",
+     "es": "Allí vivieron setenta y cinco años, con sus mezquitas. En 1300, otro rey los vendió como esclavos. Y en Sicilia ya no quedaba nadie que supiera leer el borde."
+    }
+   ],
+   "image": "s03",
+   "from": [
+    0.38,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.38,
+    0.55,
+    0.45
+   ],
+   "after": 1,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The kingdom broke too. On Easter Monday in 1282, at the door of this church, the people of Palermo rose up against a French king. And from then on there were two kingdoms, and both of them were called Sicily.",
+     "es": "El reino también se rompió. El lunes de Pascua de 1282, a la puerta de esta iglesia, la gente de Palermo se levantó contra un rey francés. Y desde entonces hubo dos reinos, y los dos se llamaban Sicilia."
+    }
+   ],
+   "image": "s07",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Meanwhile, in Germany, they kept crowning emperors with it. Look at the cloak again. There is a lion on top of a camel. Many people have said that it is the Christian king, crushing the Arabs.",
+     "es": "Mientras, en Alemania seguían coronando emperadores con ella. Vuelve a mirar la capa. Hay un león encima de un camello. Mucha gente ha dicho que es el rey cristiano, aplastando a los árabes."
+    }
+   ],
+   "image": "s02",
+   "from": [
+    0.75,
+    0.45,
+    1
+   ],
+   "to": [
+    0.8,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The hem",
+    "es": "El borde"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Perhaps. But then, why did he sign it in their language? What do you think it says?",
+     "es": "Puede ser. Pero entonces, ¿por qué lo firma en su lengua? ¿Qué crees que pone?"
+    }
+   ],
+   "image": "hem",
+   "from": [
+    0.9,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.8
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What does it say on the hem?",
+     "es": "¿Qué pone en el borde?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "A Christian prayer",
+       "es": "Una oración cristiana"
+      },
+      "echo": {
+       "en": "It would be normal. But no.",
+       "es": "Sería lo normal. Pero no."
+      }
+     },
+     {
+      "text": {
+       "en": "Death to the infidels",
+       "es": "Muerte a los infieles"
+      },
+      "echo": {
+       "en": "In their own language? No.",
+       "es": "¿En su propia lengua? No."
+      }
+     },
+     {
+      "text": {
+       "en": "Good wishes for the king",
+       "es": "Buenos deseos para el rey"
+      },
+      "echo": {
+       "en": "Yes. From people who knew how to say it nicely.",
+       "es": "Sí. De gente que sabía decirlo bonito."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It says that it was made in the royal workshop. It wishes him happiness, honour, prosperity and fame. In rhyme. And it is signed, in Sicily, in the year 528. Counting from the journey of Muhammad.",
+     "es": "Dice que se hizo en el taller real. Le desea felicidad, honor, prosperidad y fama. En rima. Y está fechado, en Sicilia, en el año 528. Contando desde el viaje de Mahoma."
+    }
+   ],
+   "image": "hem",
+   "from": [
+    0.88,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.2,
+    0.55,
+    0.8
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Roger understood it, of course. It was his language too. The ones who came after wore it for centuries, very straight, very serious. With a poem in Arabic round their feet.",
+     "es": "Roger lo entendía, claro. También era su lengua. Los que vinieron después la llevaron durante siglos, muy tiesos, muy serios. Con un poema en árabe alrededor de los pies."
+    }
+   ],
+   "image": "s02",
+   "from": [
+    0.5,
+    0.85,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

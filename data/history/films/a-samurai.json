@@ -175,20 +175,15 @@
    "after": 0.8
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "Samurai",
-    "Samuráis"
-   ],
-   "subtitle": [
-    "The man in the photograph",
-    "El hombre de la foto"
-   ],
+   "say": [],
+   "title": {
+    "en": "Samurai",
+    "es": "Samuráis"
+   },
+   "subtitle": {
+    "en": "The man in the photograph",
+    "es": "El hombre de la foto"
+   },
    "image": "seki",
    "from": [
     0.45,
@@ -200,7 +195,7 @@
     0.55,
     0.8
    ],
-   "after": 0.6,
+   "after": 4.6,
    "music": "05_intenso"
   },
   {

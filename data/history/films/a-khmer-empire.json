@@ -1,0 +1,934 @@
+{
+ "id": "a-khmer-empire",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Khmer Empire": "#b45309",
+  "Ayutthaya Kingdom": "#1d4ed8",
+  "Yuan Dynasty": "#7c3aed"
+ },
+ "images": {
+  "awbk": {
+   "file": "Angkor Wat viewed from Phnom Bakheng, Cambodia (9716020650).jpg",
+   "author": "Gary Todd from Xinzheng, China",
+   "license": "CC0",
+   "caption": {
+    "en": "Angkor Wat, in the forest",
+    "es": "Angkor Wat, en el bosque"
+   }
+  },
+  "spac": {
+   "file": "Angkor Ruins from Space.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Angkor from space",
+    "es": "Angkor desde el espacio"
+   }
+  },
+  "bayo": {
+   "file": "Prasat Bayon 2014.JPG",
+   "author": "Dmitry A. Mottl",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Bayon, in the middle of Angkor Thom",
+    "es": "El Bayón, en el centro de Angkor Thom"
+   }
+  },
+  "gat2": {
+   "file": "2016 Angkor, Angkor Thom, Brama południowa (21).jpg",
+   "author": "Marcin Konsek",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The south gate of Angkor Thom",
+    "es": "La puerta sur de Angkor Thom"
+   }
+  },
+  "gat3": {
+   "file": "20171126 South gate of Angkor Thom 4733 DxO.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The moat and the bridge of Angkor Thom",
+    "es": "El foso y el puente de Angkor Thom"
+   }
+  },
+  "mark": {
+   "file": "Bayonmarket01.JPG",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A market, on a wall of the Bayon",
+    "es": "Un mercado, en una pared del Bayón"
+   }
+  },
+  "home": {
+   "file": "Angkor - Bayon - 052 At Home (8581882636).jpg",
+   "author": "Photo Dharma from Penang, Malaysia",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A house, on a wall of the Bayon",
+    "es": "Una casa, en una pared del Bayón"
+   }
+  },
+  "birt": {
+   "file": "Angkor - Bayon - 057 Childbirth (8580786377).jpg",
+   "author": "Photo Dharma from Penang, Malaysia",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A birth, on a wall of the Bayon",
+    "es": "Un parto, en una pared del Bayón"
+   }
+  },
+  "rel2": {
+   "file": "Bas-reliefs du Bayon (Angkor) (6912574919).jpg",
+   "author": "Jean-Pierre Dalbéra from Paris, France",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "People, on a wall of the Bayon",
+    "es": "Gente, en una pared del Bayón"
+   }
+  },
+  "nava": {
+   "file": "Naval Battle Bayon1108.jpg",
+   "author": "Michael Gunther",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A battle on the lake, on a wall of the Bayon",
+    "es": "Una batalla en el lago, en una pared del Bayón"
+   }
+  },
+  "j7gu": {
+   "file": "Jayavarman VII Guimet 90508 3.jpg",
+   "author": "Vassil",
+   "license": "Public domain",
+   "caption": {
+    "en": "King Jayavarman VII",
+    "es": "El rey Jayavarman VII"
+   }
+  },
+  "eleph": {
+   "file": "Terraza de los Elefantes, Angkor Thom, Camboya, 2013-08-16, DD 03.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Terrace of the Elephants",
+    "es": "La Terraza de los Elefantes"
+   }
+  },
+  "brid": {
+   "file": "The corbel span of Spean Praptos.JPG",
+   "author": "Travelpleb",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A bridge on the old road, still standing",
+    "es": "Un puente del camino antiguo, todavía en pie"
+   }
+  },
+  "mebo": {
+   "file": "West Mebon Vishnu.jpg",
+   "author": "Clay Gilliland",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "A bronze god that lay in the reservoir",
+    "es": "Un dios de bronce que estaba en el embalse"
+   }
+  },
+  "mouh": {
+   "file": "Henri Mouhot.jpg",
+   "author": "H. Rousseau",
+   "license": "Public domain",
+   "caption": {
+    "en": "Henri Mouhot",
+    "es": "Henri Mouhot"
+   }
+  },
+  "mou2": {
+   "file": "Facade of Angkor Wat.jpg",
+   "author": "Henri Mouhot",
+   "license": "Public domain",
+   "caption": {
+    "en": "Angkor Wat, drawn by Henri Mouhot, around 1860",
+    "es": "Angkor Wat, dibujado por Henri Mouhot, hacia 1860"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "April 2012. Cambodia. A helicopter goes up and down above the forest, for almost two weeks. It is firing a laser at the ground.",
+     "es": "Abril de 2012. Camboya. Un helicóptero va y viene por encima del bosque, durante casi dos semanas. Va disparando un láser contra el suelo."
+    }
+   ],
+   "image": "awbk",
+   "from": [
+    0.38,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Everybody knows this temple. They aren't looking for the temple. They are looking for something much bigger, that everybody walks past, and nobody sees.",
+     "es": "Este templo lo conoce todo el mundo. No buscan el templo. Buscan algo mucho más grande, por donde pasa todo el mundo, y que nadie ve."
+    }
+   ],
+   "image": "awbk",
+   "from": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.28
+   ],
+   "after": 1
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Khmer Empire",
+    "es": "El Imperio jemer"
+   },
+   "subtitle": {
+    "en": "Where is everybody?",
+    "es": "¿Dónde está la gente?"
+   },
+   "image": "bayo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.7
+   ],
+   "after": 4.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "To find it, we need somebody who was there. In 1296 a Chinese ship leaves for the south, with a group of diplomats. One of them, Zhou Daguan, writes everything down.",
+     "es": "Para encontrarlo, nos hace falta alguien que estuviera allí. En 1296, un barco chino sale hacia el sur, con un grupo de diplomáticos. Uno de ellos, Zhou Daguan, lo apunta todo."
+    }
+   ],
+   "map": {
+    "year": 1300,
+    "from": [
+     118,
+     25,
+     4.2
+    ],
+    "to": [
+     106.5,
+     13.5,
+     4.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1296",
+     "es": "1296"
+    },
+    "route": [
+     [
+      [
+       121.55,
+       29.87
+      ],
+      [
+       120,
+       25.5
+      ],
+      [
+       117,
+       22
+      ],
+      [
+       111.5,
+       18
+      ],
+      [
+       109.22,
+       13.77
+      ],
+      [
+       107.4,
+       10.2
+      ],
+      [
+       106.3,
+       10.2
+      ],
+      [
+       104.92,
+       11.56
+      ],
+      [
+       103.87,
+       13.41
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       103.87,
+       13.41
+      ],
+      "label": {
+       "en": "Angkor",
+       "es": "Angkor"
+      }
+     },
+     {
+      "at": [
+       121.55,
+       29.87
+      ],
+      "label": {
+       "en": "Ningbo",
+       "es": "Ningbo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The guest",
+    "es": "El invitado"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He goes up the Mekong, and it takes him a dozen days to cross a lake. And in August he gets here. A moat. A bridge, with a row of giants on each side, holding a snake. And over the gate, faces, looking at him.",
+     "es": "Sube por el Mekong, y cruza un lago en una docena de días. Y en agosto llega aquí. Un foso. Un puente, con una fila de gigantes a cada lado, sujetando una serpiente. Y encima de la puerta, unas caras, mirándolo."
+    }
+   ],
+   "image": "gat3",
+   "from": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.22,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The gate is open all day, he writes, and at night they close it.",
+     "es": "La puerta está abierta todo el día, escribe, y por la noche la cierran."
+    }
+   ],
+   "image": "gat2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.4
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He is going to stay for eleven months, in a house near the north gate. He looks at everything, like a neighbour behind a curtain. And thanks to him we know what the stones don't say.",
+     "es": "Se va a quedar once meses, en una casa cerca de la puerta norte. Lo mira todo, como un vecino detrás de la cortina. Y gracias a él sabemos lo que las piedras no dicen."
+    }
+   ],
+   "image": "gat2",
+   "from": [
+    0.55,
+    0.62,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.3
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Here, he says, the women do the trading. They have no shops. They put a mat on the ground, each in her own place, and they pay rent for it. And if you come from China to do business, the first thing that you do is find a wife here.",
+     "es": "Aquí, dice, las que comercian son las mujeres. No hay tiendas. Ponen una estera en el suelo, cada una en su sitio, y pagan un alquiler. Y si vienes de China a hacer negocios, lo primero que haces es buscarte una mujer de aquí."
+    }
+   ],
+   "image": "mark",
+   "from": [
+    0.35,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The market",
+    "es": "El mercado"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And there they are. This isn't the king. It isn't a god. It is people at home, on the wall of a temple. A hundred years before Zhou, a king let them in.",
+     "es": "Y aquí están. No es el rey. No es un dios. Es gente en su casa, en la pared de un templo. Cien años antes de Zhou, un rey los dejó entrar."
+    }
+   ],
+   "image": "home",
+   "from": [
+    0.35,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A birth. The mother is lying down, and other women are helping her.",
+     "es": "Un parto. La madre está tumbada, y otras mujeres la ayudan."
+    }
+   ],
+   "image": "birt",
+   "from": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.48,
+    0.6,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The palace comes out for a walk. First the soldiers, the flags, the music. Then the women of the palace, with lighted candles, in the middle of the day. Carts of gold. And at the end, on an elephant, the king, with a sword in his hand.",
+     "es": "El palacio sale de paseo. Primero los soldados, las banderas, la música. Luego las mujeres del palacio, con velas encendidas, en pleno día. Carros de oro. Y al final, sobre un elefante, el rey, con una espada en la mano."
+    }
+   ],
+   "image": "eleph",
+   "from": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.6,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But where did they all live? Look at the photographs. There are temples, and more temples. There isn't one house. Zhou gives us the answer, as if it were nothing. The houses of the people had roofs of straw.",
+     "es": "Pero ¿dónde vivían todos? Mirad las fotos. Hay templos, y más templos. No hay ni una casa. Zhou nos da la respuesta, como si nada. Las casas de la gente tenían el techo de paja."
+    }
+   ],
+   "image": "bayo",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Stone was only for the gods. Even the king lived in wood. So when the people left, the city rotted away. And only the houses of the gods were left.",
+     "es": "La piedra era solo para los dioses. Hasta el rey vivía entre madera. Así que, cuando la gente se fue, la ciudad se pudrió. Y solo quedaron las casas de los dioses."
+    }
+   ],
+   "image": "home",
+   "from": [
+    0.4,
+    0.25,
+    0.6
+   ],
+   "to": [
+    0.3,
+    0.35,
+    0.4
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "This is the king who let them in. Jayavarman the Seventh. In 1177 his neighbours, the Chams, had taken the capital, and killed the king. He was already over fifty.",
+     "es": "Este es el rey que los dejó entrar. Jayavarman séptimo. En 1177, sus vecinos, los chams, habían tomado la capital y matado al rey. Él ya había cumplido los cincuenta."
+    }
+   ],
+   "image": "j7gu",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The king with his eyes closed",
+    "es": "El rey de los ojos cerrados"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It took him four years to throw them out. They fought on the lake, boat against boat.",
+     "es": "Tardó cuatro años en echarlos. Lucharon en el lago, barca contra barca."
+    }
+   ],
+   "image": "nava",
+   "from": [
+    0.55,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.5
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "He had himself carved like this. No crown. With his eyes closed. And he had this written on a stone. He suffered from the illnesses of his people more than from his own.",
+     "es": "Se hizo retratar así. Sin corona. Con los ojos cerrados. Y mandó escribir esto en una piedra. Que sufría por las enfermedades de sus súbditos más que por las suyas."
+    }
+   ],
+   "image": "j7gu",
+   "from": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.48,
+    0.32,
+    0.35
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "He built a hundred and two hospitals. And along the roads, a hundred and twenty-one houses with a fire lit, one every fifteen kilometres or so, where a traveller could stop. Eight hundred years later, there are bridges on those roads that are still standing.",
+     "es": "Construyó ciento dos hospitales. Y en los caminos, ciento veintiuna casas con un fuego encendido, una cada quince kilómetros más o menos, para que el viajero pudiera parar. Ochocientos años después, algún puente de aquellos caminos sigue en pie."
+    }
+   ],
+   "image": "brid",
+   "from": [
+    0.3,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But to look after just one of his temples, it took eighty thousand people. His own inscription says so. They couldn't write theirs.",
+     "es": "Eso sí. Para mantener uno de sus templos hacían falta ochenta mil personas. Lo dice su propia inscripción. Ellos no pudieron escribir la suya."
+    }
+   ],
+   "image": "rel2",
+   "from": [
+    0.45,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.4,
+    0.55,
+    0.65
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "So, you are in the helicopter. The laser goes through the leaves, and it draws the ground. What do you think that you will see?",
+     "es": "Bueno, estáis en el helicóptero. El láser se cuela entre las hojas, y dibuja el suelo. ¿Qué creéis que vais a ver?"
+    }
+   ],
+   "image": "awbk",
+   "from": [
+    0.3,
+    0.65,
+    0.6
+   ],
+   "to": [
+    0.7,
+    0.65,
+    0.5
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What is under the forest?",
+     "es": "¿Qué hay debajo del bosque?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "More temples",
+       "es": "Más templos"
+      },
+      "echo": {
+       "en": "Some, yes. But that wasn't the important thing.",
+       "es": "Alguno, sí. Pero lo importante no era eso."
+      }
+     },
+     {
+      "text": {
+       "en": "Streets",
+       "es": "Calles"
+      },
+      "echo": {
+       "en": "Streets. Straight ones, one after another. With ponds in between.",
+       "es": "Calles. Rectas, una tras otra. Con estanques entre medias."
+      }
+     },
+     {
+      "text": {
+       "en": "Nothing. The wood has gone",
+       "es": "Nada. La madera ya no está"
+      },
+      "echo": {
+       "en": "The wood, no. But people had built their houses on little hills of earth. And the hills are still there.",
+       "es": "La madera, no. Pero la gente hacía las casas sobre montoncitos de tierra. Y los montoncitos siguen ahí."
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "The laser",
+    "es": "El láser"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The city. Under the trees, around the temples, there was the whole city. Streets, ponds, and the little hills where the houses had stood. A thousand square kilometres. Perhaps seven hundred and fifty thousand people.",
+     "es": "La ciudad. Debajo de los árboles, alrededor de los templos, estaba la ciudad entera. Calles, estanques, y los montoncitos donde habían estado las casas. Mil kilómetros cuadrados. Quizá setecientas cincuenta mil personas."
+    }
+   ],
+   "image": "spac",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.55
+   ],
+   "after": 1,
+   "cut": "hit",
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And you can see from space one of the things that they built. That dark rectangle isn't a lake. It is almost eight kilometres long, and they made it by hand. They kept the rain of the monsoon there.",
+     "es": "Y desde el espacio se ve una de sus obras. Ese rectángulo oscuro no es un lago. Mide casi ocho kilómetros de largo, y lo hicieron a mano. Guardaban la lluvia de los meses de monzón."
+    }
+   ],
+   "image": "spac",
+   "from": [
+    0.33,
+    0.37,
+    0.4
+   ],
+   "to": [
+    0.33,
+    0.37,
+    0.22
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "On an island in the middle lay this god of bronze, asleep on the water.",
+     "es": "En una isla, en el centro, estaba tumbado este dios de bronce, durmiendo sobre el agua."
+    }
+   ],
+   "image": "mebo",
+   "from": [
+    0.55,
+    0.45,
+    0.95
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A machine like that works very well, if the rain does what it always does. In the fourteenth century, it stopped doing it. Years without water. And then, all at once, too much. The floods broke the canals.",
+     "es": "Una máquina así funciona muy bien, si la lluvia hace lo de siempre. En el siglo catorce dejó de hacerlo. Años sin agua. Y luego, de golpe, demasiada. Las inundaciones rompieron los canales."
+    }
+   ],
+   "image": "spac",
+   "from": [
+    0.4,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.35,
+    0.85,
+    0.45
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The rain",
+    "es": "La lluvia"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And from the west came the Siamese. In 1431 they took the city. The court went south, near the river and the sea. And the people went too, little by little.",
+     "es": "Y por el oeste venían los siameses. En 1431 tomaron la ciudad. La corte se fue al sur, cerca del río y del mar. Y la gente también, poco a poco."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     102,
+     13.6,
+     5.4
+    ],
+    "to": [
+     103.2,
+     12.9,
+     6.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1431",
+     "es": "1431"
+    },
+    "route": [
+     [
+      [
+       100.56,
+       14.35
+      ],
+      [
+       102,
+       14.1
+      ],
+      [
+       103.87,
+       13.41
+      ]
+     ],
+     [
+      [
+       103.87,
+       13.41
+      ],
+      [
+       104.3,
+       12.6
+      ],
+      [
+       104.92,
+       11.56
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       103.87,
+       13.41
+      ],
+      "label": {
+       "en": "Angkor",
+       "es": "Angkor"
+      }
+     },
+     {
+      "at": [
+       100.56,
+       14.35
+      ],
+      "label": {
+       "en": "Ayutthaya",
+       "es": "Ayutthaya"
+      }
+     },
+     {
+      "at": [
+       104.92,
+       11.56
+      ],
+      "label": {
+       "en": "Phnom Penh",
+       "es": "Nom Pen"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1860 a Frenchman, Henri Mouhot, came here, and he drew it. And in Europe they said that he had discovered a lost city.",
+     "es": "En 1860 pasó por aquí un francés, Henri Mouhot, y lo dibujó. Y en Europa se dijo que había descubierto una ciudad perdida."
+    }
+   ],
+   "image": "mouh",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.45
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Lost?",
+    "es": "¿Perdida?"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But look at his drawing. Down here, on the right. There are two people. Nobody had lost the temple. The monks had never stopped coming.",
+     "es": "Pero fijaos en su dibujo. Aquí abajo, a la derecha. Hay dos personas. El templo no lo había perdido nadie. Los monjes nunca dejaron de venir."
+    }
+   ],
+   "image": "mou2",
+   "from": [
+    0.58,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.665,
+    0.84,
+    0.32
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "It wasn't the temple that was lost. It was the woman with the mat, and the ones who were helping at the birth. Hundreds of thousands of small lives, under the leaves. A man who noticed everything, and a laser, have given them back to us.",
+     "es": "Lo que se había perdido no era el templo. Era la mujer de la estera, y las que ayudaban en el parto. Cientos de miles de vidas pequeñas, debajo de las hojas. Nos las han devuelto un señor que se fijaba en todo, y un láser."
+    }
+   ],
+   "image": "mark",
+   "from": [
+    0.62,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.83,
+    0.7,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "If you go there one day, everybody will be looking up. Look at the ground. That little hill, with a tree on it, was perhaps somebody's house.",
+     "es": "Si vais algún día, todo el mundo estará mirando hacia arriba. Mirad al suelo. Ese montoncito, con un árbol encima, a lo mejor era una casa."
+    }
+   ],
+   "image": "awbk",
+   "from": [
+    0.55,
+    0.8,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

@@ -1,0 +1,868 @@
+{
+ "id": "a-mississippian-period-archaeology",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "m1": {
+   "file": "Cahokia 21-1000x381.jpg",
+   "author": "Michael Hampshire for the Cahokia Mounds State Historic Site.",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Cahokia as it may have looked. A modern painting",
+    "es": "Cahokia como pudo ser. Un cuadro moderno"
+   }
+  },
+  "m2": {
+   "file": "Cahokia copper repousse plate falcon dancer recovered at Etowah mounds 13th century background removed.jpg",
+   "author": "John P. Rogan",
+   "license": "CC0",
+   "caption": {
+    "en": "The falcon dancer, in copper",
+    "es": "El hombre halcón, en cobre"
+   }
+  },
+  "m2v": {
+   "file": "Cahokia copper repousse plate falcon dancer recovered at Etowah mounds 13th century background removed.jpg",
+   "author": "John P. Rogan",
+   "license": "CC0",
+   "caption": {
+    "en": "The falcon dancer, in copper",
+    "es": "El hombre halcón, en cobre"
+   }
+  },
+  "m3": {
+   "file": "Keller figurine.jpg",
+   "author": "TimVickers",
+   "license": "Public domain",
+   "caption": {
+    "en": "A woman of red stone, found near Cahokia",
+    "es": "Una mujer de piedra roja, hallada cerca de Cahokia"
+   }
+  },
+  "m4": {
+   "file": "Monks Mound in July.JPG",
+   "author": "Skubasteve834",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Monks Mound today",
+    "es": "Monks Mound hoy"
+   }
+  },
+  "m6": {
+   "file": "Natchez Paramount chief.jpg",
+   "author": "Antoine-Simon Le Page du Pratz",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Great Sun of the Natchez, carried on a litter. 18th century",
+    "es": "El Gran Sol de los natchez, llevado en andas. Siglo XVIII"
+   }
+  },
+  "m7": {
+   "file": "Corncobs.jpg",
+   "author": "User:Asbestos",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Maize",
+    "es": "Maíz"
+   }
+  },
+  "ma": {
+   "file": "Woodhenge Cahokia 3998.jpg",
+   "author": "QuartierLatin1968",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The circle of posts, put up again",
+    "es": "El círculo de postes, levantado otra vez"
+   }
+  },
+  "n1": {
+   "file": "Great River Road - An Aerial View of Monks Mound - NARA - 7718947.jpg",
+   "author": "U.S. Department of Transportation",
+   "license": "Public domain",
+   "caption": {
+    "en": "Monks Mound from the air",
+    "es": "Monks Mound desde el aire"
+   }
+  },
+  "n2": {
+   "file": "Cahokia monks mound McAdams 1887.jpg",
+   "author": "W. R. Brink & Co.",
+   "license": "Public domain",
+   "caption": {
+    "en": "Monks Mound, drawn in 1882",
+    "es": "Monks Mound, dibujado en 1882"
+   }
+  },
+  "n3": {
+   "file": "Cahokia Woodhenge at dawn.png",
+   "author": "Julia King",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Dawn at the circle of posts",
+    "es": "Amanece en el círculo de postes"
+   }
+  },
+  "n4": {
+   "file": "Cahokia Aerial HRoe 2015.jpg",
+   "author": "Herb Roe",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The city from above. A modern painting",
+    "es": "La ciudad desde arriba. Un cuadro moderno"
+   }
+  },
+  "n5": {
+   "file": "Monks Mound at Sunrise.jpg",
+   "author": "King Lambird",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Monks Mound at sunrise",
+    "es": "Monks Mound al amanecer"
+   }
+  },
+  "n7": {
+   "file": "Mound 72.png",
+   "author": "Julia King",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Mound 72",
+    "es": "El montículo 72"
+   }
+  },
+  "n8": {
+   "file": "Atop-monks-mound.JPG",
+   "author": "Skubasteve834",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The road through the city, from the top",
+    "es": "La carretera que cruza la ciudad, desde arriba"
+   }
+  },
+  "n9": {
+   "file": "Crab Nebula.jpg",
+   "author": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Crab Nebula: what is left of the star of 1054",
+    "es": "La nebulosa del Cangrejo: lo que queda de la estrella de 1054"
+   }
+  },
+  "b1": {
+   "file": "Big Mound during destruction. The last of the Big Mound.jpg",
+   "author": "Thomas M. Easterly",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last of the Big Mound, St. Louis, 1869",
+    "es": "Lo último del Gran Montículo, San Luis, 1869"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "You've just bought a house near St. Louis, in the middle of the twentieth century. It's cheap, it's quiet, it has a garden. And behind the garden there's a green hill, thirty metres high.",
+     "es": "Acabas de comprar una casa cerca de San Luis, a mediados del siglo veinte. Es barata, es tranquila, tiene jardín. Y detrás del jardín hay una colina verde, de treinta metros de alto."
+    }
+   ],
+   "image": "m4",
+   "from": [
+    0.3,
+    0.6,
+    1
+   ],
+   "to": [
+    0.42,
+    0.55,
+    0.85
+   ],
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit",
+   "ask": {
+    "q": {
+     "en": "What do you do with the garden?",
+     "es": "¿Qué haces con el jardín?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "I climb the hill to look at the view",
+       "es": "Subo a la colina a ver las vistas"
+      },
+      "echo": {
+       "en": "Good idea. You would be standing on the floor of a palace, or of a temple.",
+       "es": "Buena idea. Estarías pisando el suelo de un palacio, o de un templo."
+      }
+     },
+     {
+      "text": {
+       "en": "I ask who made the hill",
+       "es": "Pregunto quién hizo la colina"
+      },
+      "echo": {
+       "en": "Almost nobody asked. That is what this lesson is about.",
+       "es": "Casi nadie preguntó. De eso va esta clase."
+      }
+     },
+     {
+      "text": {
+       "en": "I put in a swimming pool",
+       "es": "Pongo una piscina"
+      },
+      "echo": {
+       "en": "Somebody did exactly that.",
+       "es": "Alguien hizo exactamente eso."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "One of the neighbours put in a swimming pool. He dug it at the foot of the biggest pyramid in North America.",
+     "es": "Un vecino puso una piscina. La cavó al pie de la pirámide más grande de Norteamérica."
+    }
+   ],
+   "image": "n1",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Cahokia",
+    "es": "Cahokia"
+   },
+   "subtitle": {
+    "en": "The swimming pool",
+    "es": "La piscina"
+   },
+   "image": "n5",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    1
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1811 a young lawyer, Henry Brackenridge, was walking across this plain. And he began to count. A mound. Another one. Another. There were about a hundred. And in the middle, one the size of an Egyptian pyramid.",
+     "es": "En 1811 un abogado joven, Henry Brackenridge, cruzaba esta llanura a pie. Y empezó a contar. Un montículo. Otro. Otro. Había unos cien. Y en medio, uno del tamaño de una pirámide de Egipto."
+    }
+   ],
+   "map": {
+    "year": 1820,
+    "from": [
+     -90.1,
+     38.6,
+     4
+    ],
+    "to": [
+     -90.12,
+     38.65,
+     9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1811",
+     "es": "1811"
+    },
+    "marks": [
+     {
+      "at": [
+       -90.062,
+       38.66
+      ],
+      "label": {
+       "en": "Cahokia",
+       "es": "Cahokia"
+      }
+     },
+     {
+      "at": [
+       -90.19,
+       38.63
+      ],
+      "label": {
+       "en": "St. Louis",
+       "es": "San Luis"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Nobody listens",
+    "es": "Nadie hace caso"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He understood it at once. This wasn't a hill, it was a city. He published it in the newspaper of St. Louis. Nobody took any notice. So he wrote to a former president, Thomas Jefferson.",
+     "es": "Lo entendió enseguida. Aquello no era una colina, era una ciudad. Lo publicó en el periódico de San Luis. Nadie le hizo caso. Así que escribió a un expresidente, Thomas Jefferson."
+    }
+   ],
+   "image": "n2",
+   "from": [
+    0.3,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.95
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "I never before had an idea that they were so numerous.",
+     "es": "Nunca me había hecho idea de que fueran tantos."
+    }
+   ],
+   "image": "n2",
+   "from": [
+    0.12,
+    0.85,
+    0.4
+   ],
+   "to": [
+    0.3,
+    0.7,
+    0.6
+   ],
+   "after": 0.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "That's what Jefferson answered. Very polite. And that was that. Some monks came to live here, and they gave the big one its name: Monks Mound. In 1831 a man built his house on the top, and he dug a well in it.",
+     "es": "Eso contestó Jefferson. Muy educado. Y ahí quedó la cosa. Unos monjes vinieron a vivir aquí, y le dieron el nombre al grande: el Montículo de los Monjes. En 1831 un hombre se hizo la casa en lo alto, y cavó un pozo."
+    }
+   ],
+   "image": "m4",
+   "from": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.52,
+    0.44,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "On the other side of the river, in St. Louis, there were so many that they called it Mound City. This photograph is from 1869. It's the last piece of the biggest one. They carried it away in carts, to lay a railway on top of it.",
+     "es": "Al otro lado del río, en San Luis, había tantos que la llamaban la Ciudad de los Montículos. Esta foto es de 1869. Es el último trozo del más grande. Se lo llevaron en carros, para poner encima una vía de tren."
+    }
+   ],
+   "image": "b1",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "after": 1.4,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "People said that the Indians couldn't have made this. That it must have been someone else, some lost people. Or that it was just sand from the river. Anything was better than asking.",
+     "es": "La gente decía que esto no podían haberlo hecho los indios. Que habría sido otro, algún pueblo perdido. O que era arena del río, y ya está. Cualquier cosa era mejor que preguntar."
+    }
+   ],
+   "image": "b1",
+   "from": [
+    0.3,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So let's ask. We go back a thousand years.",
+     "es": "Así que preguntemos. Volvemos mil años atrás."
+    }
+   ],
+   "image": "n5",
+   "from": [
+    0.55,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.55,
+    0.28,
+    0.35
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Here there was a village, one of many. They grew maize. And around the year 1050 something happened, very fast. In a few years the village became a city.",
+     "es": "Aquí había un pueblo, uno de tantos. Cultivaban maíz. Y hacia el año 1050 pasó algo, muy deprisa. En pocos años el pueblo se hizo ciudad."
+    }
+   ],
+   "image": "m7",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "A thousand years ago",
+    "es": "Hace mil años"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In July 1054 a new star appeared in the sky. You could see it in the daytime, for twenty-three days. In China they wrote it down. What did they think about it here? We don't know. But some archaeologists look at the two dates, and they wonder.",
+     "es": "En julio de 1054 apareció en el cielo una estrella nueva. Se veía de día, durante veintitrés días. En China lo apuntaron. ¿Qué pensaron aquí? No lo sabemos. Pero algunos arqueólogos miran las dos fechas, y se lo preguntan."
+    }
+   ],
+   "image": "n9",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They flattened a square of twenty hectares, by hand. And they raised the mound. There were no horses, no oxen, no wheels. Only baskets. More than twenty kilos of earth in each one.",
+     "es": "Allanaron una plaza de veinte hectáreas, a mano. Y levantaron el montículo. No había caballos, ni bueyes, ni ruedas. Solo cestas. Más de veinte kilos de tierra en cada una."
+    }
+   ],
+   "image": "n4",
+   "from": [
+    0.2,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "On the top, a building thirty metres long. And below, ten, perhaps fifteen thousand people. Farmers, potters, people who came from far away. We don't know how many. The archaeologists still argue about it.",
+     "es": "Arriba, un edificio de treinta metros de largo. Y abajo, diez, quizá quince mil personas. Campesinos, alfareros, gente que venía de lejos. No sabemos cuántos. Los arqueólogos siguen discutiéndolo."
+    }
+   ],
+   "image": "m1",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A circle of posts told them when the sun was changing its path. And on the square they played a game. Someone rolled a disc of stone, and the others threw their spears to where they thought it was going to stop.",
+     "es": "Un círculo de postes les decía cuándo cambiaba el sol de camino. Y en la plaza jugaban a un juego. Alguien echaba a rodar un disco de piedra, y los demás lanzaban las lanzas a donde creían que se iba a parar."
+    }
+   ],
+   "image": "n3",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.82,
+    0.5,
+    0.95
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Their things travelled half a continent. This man with the wings of a falcon is made of copper. He was found in Georgia, almost eight hundred kilometres away.",
+     "es": "Sus cosas viajaban por medio continente. Este hombre con alas de halcón es de cobre. Lo encontraron en Georgia, a casi ochocientos kilómetros."
+    }
+   ],
+   "image": "m2v",
+   "from": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In 1967 an archaeologist, Melvin Fowler, noticed a small mound. It was turned. All of them looked north, south, east or west. This one didn't. He started to dig.",
+     "es": "En 1967 un arqueólogo, Melvin Fowler, se fijó en un montículo pequeño. Estaba torcido. Todos miraban al norte, al sur, al este o al oeste. Este no. Se puso a cavar."
+    }
+   ],
+   "image": "n7",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Mound 72",
+    "es": "El montículo 72"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Inside there were two people, lying on thousands of shell beads. The beads made the shape of a bird. Near them, four men without a head and without hands, with their arms linked. And in a pit, in two neat layers, fifty-three young women.",
+     "es": "Dentro había dos personas, tumbadas sobre miles de cuentas de concha. Las cuentas hacían la forma de un pájaro. Cerca, cuatro hombres sin cabeza y sin manos, con los brazos enlazados. Y en una fosa, en dos capas ordenadas, cincuenta y tres mujeres jóvenes."
+    }
+   ],
+   "image": "m2",
+   "from": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.4
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "They hadn't died in a war. Someone had chosen them.",
+     "es": "No habían muerto en una guerra. Alguien las había elegido."
+    }
+   ],
+   "image": "n7",
+   "from": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.65,
+    0.45
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "For more than forty years the books said: two great lords, two men. In 2016 they looked at the bones again. What did they find?",
+     "es": "Durante más de cuarenta años los libros dijeron: dos grandes señores, dos hombres. En 2016 volvieron a mirar los huesos. ¿Qué encontraron?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "That they were brothers",
+       "es": "Que eran hermanos"
+      },
+      "echo": {
+       "en": "No. The mistake was a simpler one.",
+       "es": "No. El error era más sencillo."
+      }
+     },
+     {
+      "text": {
+       "en": "That one of the two was a woman",
+       "es": "Que uno de los dos era una mujer"
+      },
+      "echo": {
+       "en": "Yes. A man and a woman. Nobody had imagined it, so nobody had looked.",
+       "es": "Sí. Un hombre y una mujer. Nadie se lo había imaginado, así que nadie lo había mirado."
+      }
+     },
+     {
+      "text": {
+       "en": "That they were from Mexico",
+       "es": "Que venían de México"
+      },
+      "echo": {
+       "en": "No. They were from here. The mistake was a simpler one.",
+       "es": "No. Eran de aquí. El error era más sencillo."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "A man and a woman. And there are more women in this story. This one is made of red stone. She is kneeling on something that looks like cobs of maize. Some think that she's a goddess. The mother of the earth, and of everything that grows.",
+     "es": "Un hombre y una mujer. Y hay más mujeres en esta historia. Esta es de piedra roja. Está arrodillada sobre algo que parecen mazorcas de maíz. Algunos creen que es una diosa. La madre de la tierra, y de todo lo que crece."
+    }
+   ],
+   "image": "m3",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.55,
+    0.25,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Then it ended. Around 1175 they put a wall round the centre, and they rebuilt it again and again. The river flooded. There were droughts. People began to leave. And by 1350 there was hardly anyone here.",
+     "es": "Después se acabó. Hacia 1175 rodearon el centro con una empalizada, y la rehicieron una y otra vez. El río se desbordó. Hubo sequías. La gente empezó a irse. Y hacia 1350 aquí ya no quedaba casi nadie."
+    }
+   ],
+   "image": "ma",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.57,
+    0.5,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The one who stays",
+    "es": "El que se queda"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But a people doesn't end because a city ends. Four centuries later, further down the river, the French met the Natchez. They had mounds. And they had a chief called the Great Sun, who was carried on men's shoulders.",
+     "es": "Pero un pueblo no se acaba porque se acabe una ciudad. Cuatro siglos después, río abajo, los franceses conocieron a los natchez. Tenían montículos. Y tenían un jefe que se llamaba Gran Sol, y que iba a hombros de otros hombres."
+    }
+   ],
+   "image": "m6",
+   "from": [
+    0.65,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.56,
+    0.38,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the fifties the government decided to build a motorway through the city. It cut it in two. The archaeologists ran ahead of the machines, saving what they could. By then there was an estate of houses here. And a drive-in cinema.",
+     "es": "En los años cincuenta el gobierno decidió pasar una autopista por la ciudad. La partió en dos. Los arqueólogos corrían delante de las máquinas, salvando lo que podían. Para entonces ya había aquí una urbanización. Y un autocine."
+    }
+   ],
+   "image": "n8",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Later the state bought the houses, and took them away. They filled in the swimming pool.",
+     "es": "Más tarde el estado compró las casas, y las quitó. Rellenaron la piscina."
+    }
+   ],
+   "image": "m4",
+   "from": [
+    0.5,
+    0.7,
+    0.8
+   ],
+   "to": [
+    0.35,
+    0.6,
+    0.7
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In St. Louis only one mound is left. It had houses on it too. In 2009 a part of it was bought by the Osage, a people who count the builders among their ancestors. The first thing they did was to take down the house. And in 2025 they announced that the whole mound was theirs.",
+     "es": "En San Luis solo queda un montículo. También tenía casas encima. En 2009 compraron una parte los osage, un pueblo que cuenta a los constructores entre sus antepasados. Lo primero que hicieron fue desmontar la casa. Y en 2025 anunciaron que el montículo entero era suyo."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     -91,
+     38.3,
+     5
+    ],
+    "to": [
+     -90.15,
+     38.62,
+     8.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "2009",
+     "es": "2009"
+    },
+    "marks": [
+     {
+      "at": [
+       -90.19,
+       38.63
+      ],
+      "label": {
+       "en": "St. Louis",
+       "es": "San Luis"
+      }
+     },
+     {
+      "at": [
+       -90.062,
+       38.66
+      ],
+      "label": {
+       "en": "Cahokia",
+       "es": "Cahokia"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "We don't even know what the city was called. Cahokia is the name of other people, who came to live nearby much later.",
+     "es": "Ni siquiera sabemos cómo se llamaba la ciudad. Cahokia es el nombre de otra gente, que vino a vivir cerca mucho después."
+    }
+   ],
+   "image": "n4",
+   "from": [
+    0.45,
+    0.25,
+    0.45
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So the next time you see a hill that is too well made, ask. Before you get the spade.",
+     "es": "Así que la próxima vez que veas una colina demasiado bien hecha, pregunta. Antes de sacar la pala."
+    }
+   ],
+   "image": "n5",
+   "from": [
+    0.55,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.5,
+   "music": "02_parejo"
+  }
+ ]
+}

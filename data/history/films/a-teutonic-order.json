@@ -1,0 +1,1062 @@
+{
+ "id": "a-teutonic-order",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Teutonic Order": "#1f2937",
+  "Kingdom of Poland": "#b91c1c",
+  "Grand Duchy of Lithuania": "#0f766e",
+  "Duchy of Masovia": "#a16207",
+  "Nazi Germany": "#1f2937",
+  "Second Polish Republic": "#b91c1c"
+ },
+ "images": {
+  "mat": {
+   "file": "Jan Matejko, Bitwa pod Grunwaldem.jpg",
+   "author": "Jan Matejko",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Battle of Grunwald, by Jan Matejko, 1878",
+    "es": "La batalla de Grunwald, de Jan Matejko, 1878"
+   }
+  },
+  "mv": {
+   "file": "Jan Matejko, Bitwa pod Grunwaldem.jpg",
+   "author": "Jan Matejko",
+   "license": "Public domain",
+   "caption": {
+    "en": "The duke of Lithuania, Vytautas",
+    "es": "El duque de Lituania, Vytautas"
+   }
+  },
+  "mm": {
+   "file": "Jan Matejko, Bitwa pod Grunwaldem.jpg",
+   "author": "Jan Matejko",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Grand Master of the Order",
+    "es": "El gran maestre de la Orden"
+   }
+  },
+  "mr": {
+   "file": "Jan Matejko, Bitwa pod Grunwaldem.jpg",
+   "author": "Jan Matejko",
+   "license": "Public domain",
+   "caption": {
+    "en": "A knight of the Order falls",
+    "es": "Cae un caballero de la Orden"
+   }
+  },
+  "mb": {
+   "file": "Jan Matejko, Bitwa pod Grunwaldem.jpg",
+   "author": "Jan Matejko",
+   "license": "Public domain",
+   "caption": {
+    "en": "On the ground",
+    "es": "En el suelo"
+   }
+  },
+  "hc": {
+   "file": "Prussian Homage.jpg",
+   "author": "Jan Matejko",
+   "license": "Public domain",
+   "caption": {
+    "en": "Albert kneels before the king of Poland, by Matejko",
+    "es": "Alberto se arrodilla ante el rey de Polonia, de Matejko"
+   }
+  },
+  "t04": {
+   "file": "Codex Manesse Tannhäuser.jpg",
+   "author": "Meister des Codex Manesse",
+   "license": "Public domain",
+   "caption": {
+    "en": "The white cloak with the black cross",
+    "es": "La capa blanca con la cruz negra"
+   }
+  },
+  "t07": {
+   "file": "Paide ordulinnuse varemed 2013.JPG",
+   "author": "Ivo Kruusamägi",
+   "license": "CC BY-SA 3.0 ee",
+   "caption": {
+    "en": "A castle of the Order, in Estonia",
+    "es": "Un castillo de la Orden, en Estonia"
+   }
+  },
+  "t02": {
+   "file": "Marienburg 2004 Panorama.jpg",
+   "author": "Thomas Stegh",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Marienburg, today Malbork, in Poland",
+    "es": "Marienburg, hoy Malbork, en Polonia"
+   }
+  },
+  "t03": {
+   "file": "Reliquary made in Elbing in 1388 for Teutonic komtur Thiele von Lorich, military Trophy of King of Poland, Grand Duke of Lithuania Jogaila (Ladislaus II) in 1410.png",
+   "author": "Maciej Szczepańczyk",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The portable altar that the king of Poland took",
+    "es": "El altar de viaje que se llevó el rey de Polonia"
+   }
+  },
+  "t15": {
+   "file": "Stamp of the Teutonic Knights, 14th century.jpg",
+   "author": "P. Frank Bayard",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A seal of the Order, 14th century",
+    "es": "Un sello de la Orden, siglo XIV"
+   }
+  },
+  "t18": {
+   "file": "Hermann Brommer Orden.jpg",
+   "author": "Jürgen Bäurer",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A cross of the Order today",
+    "es": "Una cruz de la Orden de hoy"
+   }
+  },
+  "t20": {
+   "file": "German National People's Party Poster Teutonic Knights (1920).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "«Save the East», a German election poster, 1920",
+    "es": "«Salvad el Este», cartel electoral alemán, 1920"
+   }
+  },
+  "t13": {
+   "file": "2005-11-03 Bad Mergentheim Deutschordensschloss Seitenansicht.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A castle of the Order in Germany",
+    "es": "Un castillo de la Orden en Alemania"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Warsaw, September 1939. Bombs are falling. And a cart leaves the city, pulled by horses. It belongs to the rubbish service. On it there is a roll, very long, and very heavy.",
+     "es": "Varsovia, septiembre de 1939. Caen bombas. Y de la ciudad sale un carro tirado por caballos. Es del servicio de basuras. Encima lleva un rollo, muy largo, y muy pesado."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     21,
+     52,
+     5
+    ],
+    "to": [
+     21.8,
+     51.75,
+     7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1939",
+     "es": "1939"
+    },
+    "route": [
+     [
+      [
+       21.01,
+       52.23
+      ],
+      [
+       21.6,
+       51.9
+      ],
+      [
+       22.0,
+       51.5
+      ],
+      [
+       22.57,
+       51.25
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       21.01,
+       52.23
+      ],
+      "label": {
+       "en": "Warsaw",
+       "es": "Varsovia"
+      }
+     },
+     {
+      "at": [
+       22.57,
+       51.25
+      ],
+      "label": {
+       "en": "Lublin",
+       "es": "Lublin"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "It's this. A painting ten metres wide. The Germans are looking for it. They'll offer ten million marks to whoever tells them where it is. And for whoever hides it, death.",
+     "es": "Es esto. Un cuadro de diez metros de ancho. Los alemanes lo buscan. Ofrecerán diez millones de marcos al que diga dónde está. Y al que lo esconda, la muerte."
+    }
+   ],
+   "image": "mat",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Teutonic Order",
+    "es": "La Orden Teutónica"
+   },
+   "subtitle": {
+    "en": "The painting they wanted dead",
+    "es": "El cuadro que querían muerto"
+   },
+   "image": "mv",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "What can there be in a painting for it to be so frightening? This story begins with something very different. With a hospital.",
+     "es": "¿Qué puede haber en un cuadro para que dé tanto miedo? Esta historia empieza con algo muy distinto. Con un hospital."
+    }
+   ],
+   "image": "t15",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The hospital",
+    "es": "El hospital"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It is 1190, and the crusaders are besieging the city of Acre. The German soldiers are dying, and nobody understands what they say. So some merchants from Bremen and Lübeck set up a hospital for them.",
+     "es": "Es 1190, y los cruzados están sitiando la ciudad de Acre. Los soldados alemanes se mueren, y nadie los entiende. Así que unos mercaderes de Bremen y de Lübeck les montan un hospital."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     25,
+     43,
+     3.4
+    ],
+    "to": [
+     35.2,
+     33.2,
+     6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1190",
+     "es": "1190"
+    },
+    "marks": [
+     {
+      "at": [
+       35.07,
+       32.93
+      ],
+      "label": {
+       "en": "Acre",
+       "es": "Acre"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Eight years later, the nurses had swords. They were monks, and knights. They wore this. A white cloak, with a black cross.",
+     "es": "Ocho años después, los enfermeros llevaban espada. Eran monjes, y caballeros. Vestían así. Una capa blanca, con una cruz negra."
+    }
+   ],
+   "image": "t04",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.47,
+    0.45,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But the Holy Land was being lost, and an order like that needs a war. The king of Hungary gave them one, on his border. Until he saw that they wanted to keep the land. In 1225 he threw them out.",
+     "es": "Pero Tierra Santa se estaba perdiendo, y una orden así necesita una guerra. El rey de Hungría les dio una, en su frontera. Hasta que vio que se querían quedar con la tierra. En 1225 los echó."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     26,
+     45.5,
+     5
+    ],
+    "to": [
+     25,
+     46,
+     5.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1225",
+     "es": "1225"
+    },
+    "marks": [
+     {
+      "at": [
+       25.5,
+       45.7
+      ],
+      "label": {
+       "en": "Their castles",
+       "es": "Sus castillos"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The next year, a Polish duke writes to them. He has some neighbours to the north who are pagans, and who attack him. They are called the Prussians.",
+     "es": "Al año siguiente les escribe un duque polaco. Tiene al norte unos vecinos que son paganos, y que lo atacan. Se llaman prusianos."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     21,
+     53,
+     5
+    ],
+    "to": [
+     21,
+     53.6,
+     6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1226",
+     "es": "1226"
+    },
+    "marks": [
+     {
+      "at": [
+       20.5,
+       52.6
+      ],
+      "label": {
+       "en": "The duke",
+       "es": "El duque"
+      }
+     },
+     {
+      "at": [
+       20.8,
+       54.3
+      ],
+      "label": {
+       "en": "The Prussians",
+       "es": "Los prusianos"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are the duke. Do you call the monks with swords?",
+     "es": "Eres el duque. ¿Llamas a los monjes con espada?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes. They are professionals",
+       "es": "Sí. Son profesionales"
+      },
+      "echo": {
+       "en": "So he thought. Remember Hungary.",
+       "es": "Eso pensó él. Acuérdate de Hungría."
+      }
+     },
+     {
+      "text": {
+       "en": "Yes, but only for a while",
+       "es": "Sí, pero solo un rato"
+      },
+      "echo": {
+       "en": "They stayed for three hundred years.",
+       "es": "Se quedaron trescientos."
+      }
+     },
+     {
+      "text": {
+       "en": "No. I ask my neighbours for peace",
+       "es": "No. Hago las paces"
+      },
+      "echo": {
+       "en": "Nobody will ever make a painting about you. And how lucky.",
+       "es": "Nadie te hará nunca un cuadro. Y qué suerte."
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "The name",
+    "es": "El nombre"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He called them. It took them more than fifty years. Baptism, or the sword. The Prussians rebelled, again and again. Their leader, Herkus Monte, ended up hanged.",
+     "es": "Los llamó. Tardaron más de cincuenta años. O bautismo, o espada. Los prusianos se rebelaron, una y otra vez. Su jefe, Herkus Monte, acabó ahorcado."
+    }
+   ],
+   "image": "t07",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Their language died out. And the new owners kept even the name. When you hear Prussian, you think of a German with a pointed helmet. The Prussians were the others.",
+     "es": "Su lengua se apagó. Y los nuevos dueños se quedaron hasta con el nombre. Cuando oyes prusiano, piensas en un alemán con un casco de pincho. Los prusianos eran los otros."
+    }
+   ],
+   "image": "t15",
+   "from": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.4
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "This was their capital. Marienburg. A whole state governed by monks. It sold grain and amber to half of Europe. And every year, knights came from France and from England to hunt pagans, as if it were a sport.",
+     "es": "Esta era su capital. Marienburg. Un estado entero gobernado por monjes. Vendía grano y ámbar a media Europa. Y todos los años venían caballeros de Francia y de Inglaterra a cazar paganos, como si fuera un deporte."
+    }
+   ],
+   "image": "t02",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "There was only one pagan country left. Lithuania. And in 1386, its great duke did something terrible. He got baptised. He married the queen of Poland, and he became king. There was nobody left to convert.",
+     "es": "Solo quedaba un país pagano. Lituania. Y en 1386 su gran duque hizo una cosa terrible. Se bautizó. Se casó con la reina de Polonia, y se convirtió en rey. Ya no quedaba nadie a quien convertir."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     23,
+     53.5,
+     4.6
+    ],
+    "to": [
+     22.5,
+     53.3,
+     5.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1386",
+     "es": "1386"
+    },
+    "marks": [
+     {
+      "at": [
+       19.03,
+       54.04
+      ],
+      "label": {
+       "en": "Marienburg",
+       "es": "Marienburg"
+      }
+     },
+     {
+      "at": [
+       19.94,
+       50.06
+      ],
+      "label": {
+       "en": "Kraków",
+       "es": "Cracovia"
+      }
+     },
+     {
+      "at": [
+       25.28,
+       54.69
+      ],
+      "label": {
+       "en": "Vilnius",
+       "es": "Vilna"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The fifteenth of July, 1410. The two armies are face to face, near a village called Grunwald. It is very hot. The knights of the Order have been in the sun for hours, inside their armour. And the king of Poland is hearing mass.",
+     "es": "El 15 de julio de 1410. Los dos ejércitos están frente a frente, cerca de un pueblo que se llama Grunwald. Hace muchísimo calor. Los caballeros de la Orden llevan horas al sol, metidos en la armadura. Y el rey de Polonia está oyendo misa."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     20,
+     53.6,
+     7
+    ],
+    "to": [
+     20.08,
+     53.49,
+     9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "15 July 1410",
+     "es": "15 de julio de 1410"
+    },
+    "marks": [
+     {
+      "at": [
+       20.08,
+       53.49
+      ],
+      "label": {
+       "en": "Grunwald",
+       "es": "Grunwald"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Two swords",
+    "es": "Dos espadas"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In the end, the Grand Master sends him two heralds, with two swords, unsheathed. A present. To help him, they say. So that he stops hiding in the woods.",
+     "es": "Al final, el gran maestre le manda dos heraldos con dos espadas desnudas. Un regalo. Para ayudarle, dicen. Para que deje de esconderse en el bosque."
+    }
+   ],
+   "image": "mm",
+   "from": [
+    0.4,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.3,
+    0.45
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are the king. What do you do with the swords?",
+     "es": "Eres el rey. ¿Qué haces con las espadas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "I send them back",
+       "es": "Las devuelvo"
+      },
+      "echo": {
+       "en": "With honour. And without swords.",
+       "es": "Con honor. Y sin espadas."
+      }
+     },
+     {
+      "text": {
+       "en": "I accept them",
+       "es": "Las acepto"
+      },
+      "echo": {
+       "en": "So did he. He said that he did not need them. And he kept them.",
+       "es": "Él también. Dijo que no le hacían falta. Y se las quedó."
+      }
+     },
+     {
+      "text": {
+       "en": "I arrest the heralds",
+       "es": "Detengo a los heraldos"
+      },
+      "echo": {
+       "en": "That is not done. Not even then.",
+       "es": "Eso no se hace. Ni entonces."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They fought for hours. The one in red is the duke of Lithuania, the king's cousin. His horsemen had run away. Or that is what it looked like. Because then they came back, from behind.",
+     "es": "Pelearon durante horas. El de rojo es el duque de Lituania, el primo del rey. Sus jinetes habían huido. O eso parecía. Porque luego volvieron, por detrás."
+    }
+   ],
+   "image": "mv",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "06_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "And the one in white is the Grand Master. The painter has put the spear a moment before it reaches him.",
+     "es": "Y el de blanco es el gran maestre. El pintor ha dejado la lanza un momento antes de que le llegue."
+    }
+   ],
+   "image": "mm",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In the camp of the Order, the Poles found carts full of chains. They had brought them for the prisoners. They were used. The other way round. Of the two hundred and seventy brothers who had come, more than two hundred died.",
+     "es": "En el campamento de la Orden, los polacos encontraron carros llenos de cadenas. Las habían traído para los prisioneros. Se usaron. Al revés. De los doscientos setenta hermanos que habían ido, murieron más de doscientos."
+    }
+   ],
+   "image": "mr",
+   "from": [
+    0.6,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.3,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The king took this home, among other things. A little altar for travelling. But Marienburg held out. The Order didn't die that day. It died later, of debts.",
+     "es": "El rey se llevó a casa esto, entre otras cosas. Un altarcito de viaje. Pero Marienburg aguantó. La Orden no murió aquel día. Murió después, de deudas."
+    }
+   ],
+   "image": "t03",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1525, its last Grand Master in Prussia took off the white cloak, became a Protestant, and kept the land for himself. In exchange, he had to do this. To kneel before the king of Poland. He was his uncle.",
+     "es": "En 1525, su último gran maestre en Prusia se quitó la capa blanca, se hizo protestante, y se quedó con la tierra para él. A cambio, tuvo que hacer esto. Arrodillarse ante el rey de Polonia. Era su tío."
+    }
+   ],
+   "image": "hc",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.35,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "That could have been the end. But in 1914 the Germans beat the Russians near there. And they gave that battle the name of a village that wasn't even the right one. Tannenberg. It is what they called Grunwald. Five hundred years later, they had got even.",
+     "es": "Ahí se podría haber acabado. Pero en 1914 los alemanes derrotaron a los rusos cerca de allí. Y a esa batalla le pusieron el nombre de un pueblo que ni siquiera era el del combate. Tannenberg. Así llaman ellos a Grunwald. Quinientos años después, se habían desquitado."
+    }
+   ],
+   "map": {
+    "year": 1900,
+    "from": [
+     21,
+     53.5,
+     5
+    ],
+    "to": [
+     20.4,
+     53.6,
+     7.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1914",
+     "es": "1914"
+    },
+    "marks": [
+     {
+      "at": [
+       20.13,
+       53.49
+      ],
+      "label": {
+       "en": "Tannenberg",
+       "es": "Tannenberg"
+      }
+     },
+     {
+      "at": [
+       20.48,
+       53.78
+      ],
+      "label": {
+       "en": "The real battle",
+       "es": "La batalla real"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The costume",
+    "es": "El disfraz"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Look at this poster from 1920. Save the East, it says. The monks of the hospital have become a costume. And the Nazis loved it.",
+     "es": "Mira este cartel de 1920. Salvad el Este, dice. Los monjes del hospital se han convertido en un disfraz. Y a los nazis les encantaba."
+    }
+   ],
+   "image": "t20",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The costume, yes. The real monks, no. The Order still existed. It was small, and it took care of the sick. In 1938 the Nazis banned it.",
+     "es": "El disfraz, sí. Los monjes de verdad, no. La Orden seguía existiendo. Era pequeña, y cuidaba enfermos. En 1938, los nazis la prohibieron."
+    }
+   ],
+   "image": "t13",
+   "from": [
+    0.7,
+    0.4,
+    1
+   ],
+   "to": [
+    0.72,
+    0.3,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And that is why they are looking for the painting. Because in it, they lose. The cart gets to Lublin, on the ninth of September. A bomb falls on the museum. The two men who had saved it are killed.",
+     "es": "Y por eso buscan el cuadro. Porque en él pierden. El carro llega a Lublin el 9 de septiembre. Sobre el museo cae una bomba. Mueren los dos hombres que lo habían salvado."
+    }
+   ],
+   "image": "mb",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The hole",
+    "es": "El hoyo"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The painting is untouched. They take it, hidden under old furniture, to the depot of the city carts. They dig a hole in a shed. They put it in, they cover it with boards, and they pave the floor over it.",
+     "es": "El cuadro, intacto. Se lo llevan, tapado con muebles viejos, al depósito de los carros municipales. Cavan un hoyo en un cobertizo. Lo meten, lo tapan con tablas, y empiedran el suelo por encima."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     22.5,
+     51.3,
+     7
+    ],
+    "to": [
+     22.57,
+     51.25,
+     10
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Lublin",
+     "es": "Lublin"
+    },
+    "marks": [
+     {
+      "at": [
+       22.57,
+       51.25
+      ],
+      "label": {
+       "en": "The depot",
+       "es": "El depósito"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Gestapo asked a lot of people. Some were promised a passport, and money. Others were shot. Nobody talked. Until one day the Polish radio in London said that the painting was safe, in Great Britain. It was a lie. And they stopped looking.",
+     "es": "La Gestapo preguntó a mucha gente. A unos les prometieron un pasaporte, y dinero. A otros los fusilaron. No habló nadie. Hasta que un día la radio polaca de Londres dijo que el cuadro estaba a salvo, en Gran Bretaña. Era mentira. Y dejaron de buscar."
+    }
+   ],
+   "image": "mat",
+   "from": [
+    0.535,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.535,
+    0.4,
+    0.4
+   ],
+   "after": 1,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the seventeenth of October, 1944, they lifted the stones. It was wet, torn, and rotten along the bottom. But it was all there.",
+     "es": "El 17 de octubre de 1944 levantaron las piedras. Estaba mojado, roto, y podrido por abajo. Pero estaba entero."
+    }
+   ],
+   "image": "mb",
+   "from": [
+    0.7,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.3,
+    0.6,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Three months later, the Germans blew up the monument of Tannenberg themselves, so that the Russians wouldn't. With its stones, among other things, monuments were made in Warsaw.",
+     "es": "Tres meses después, los propios alemanes volaron el monumento de Tannenberg, para que no lo volaran los rusos. Con sus piedras se hicieron, entre otras cosas, monumentos en Varsovia."
+    }
+   ],
+   "image": "t20",
+   "from": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Order is still there, in Vienna. They are priests and nuns, and they look after the sick. In the end, they have gone back to the hospital.",
+     "es": "La Orden sigue existiendo, en Viena. Son curas y monjas, y cuidan enfermos. Al final, han vuelto al hospital."
+    }
+   ],
+   "image": "t18",
+   "from": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.55
+   ],
+   "after": 1,
+   "chapter": {
+    "en": "Back",
+    "es": "La vuelta"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And the painting is in Warsaw. When you go, look at the bottom part, the part that rotted in the hole. It's only cloth, with paint on it. And there were people who preferred to die than to say where it was.",
+     "es": "Y el cuadro está en Varsovia. Cuando vayas, mira la parte de abajo, la que se pudrió en el hoyo. No es más que tela, con pintura encima. Y hubo gente que prefirió morir antes que decir dónde estaba."
+    }
+   ],
+   "image": "mb",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

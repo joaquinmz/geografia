@@ -1,0 +1,946 @@
+{
+ "id": "a-lydia",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Lydia": "#b45309",
+  "Achaemenid Empire": "#1d4ed8",
+  "Persia": "#1d4ed8"
+ },
+ "images": {
+  "gold": {
+   "file": "KINGS of LYDIA. Kroisos. Circa 561-546 BC. AV Stater (16mm, 10.73 g). Heavy series. Sardes mint.jpg",
+   "author": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A gold coin of Croesus",
+    "es": "Una moneda de oro de Creso"
+   }
+  },
+  "gol2": {
+   "file": "KINGS of LYDIA. Kroisos. Circa 561-546 BC. AV Stater (16mm, 10.73 g). Heavy series. Sardes mint.jpg",
+   "author": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A gold coin of Croesus",
+    "es": "Una moneda de oro de Creso"
+   }
+  },
+  "sil2": {
+   "file": "KINGS of LYDIA. Kroisos. Circa 560-546 BC. AR Stater.jpg",
+   "author": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A silver coin of Croesus",
+    "es": "Una moneda de plata de Creso"
+   }
+  },
+  "bmc2": {
+   "file": "BMC 06.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "An older coin, of gold and silver mixed",
+    "es": "Una moneda más antigua, de oro y plata mezclados"
+   }
+  },
+  "hon": {
+   "file": "Honthorst solon and croesus.jpg",
+   "author": "Gerard van Honthorst",
+   "license": "Public domain",
+   "caption": {
+    "en": "Croesus and Solon, by Gerard van Honthorst, 1624",
+    "es": "Creso y Solón, por Gerard van Honthorst, 1624"
+   }
+  },
+  "knu": {
+   "file": "Knüpfer, Nikolaus - Solon before Croesus - Google Art Project.jpg",
+   "author": "Nikolaus Knüpfer",
+   "license": "Public domain",
+   "caption": {
+    "en": "Solon before Croesus, by Nikolaus Knüpfer",
+    "es": "Solón ante Creso, por Nikolaus Knüpfer"
+   }
+  },
+  "fra": {
+   "file": "Frans Francken (II) - Croesus shows Solon his treasures.jpg",
+   "author": "Frans Francken II",
+   "license": "Public domain",
+   "caption": {
+    "en": "Croesus shows his treasures, by Frans Francken",
+    "es": "Creso enseña sus tesoros, por Frans Francken"
+   }
+  },
+  "vig": {
+   "file": "Claude Vignon - Croesus and Solon.jpg",
+   "author": "Claude Vignon",
+   "license": "Public domain",
+   "caption": {
+    "en": "Croesus and Solon, by Claude Vignon",
+    "es": "Creso y Solón, por Claude Vignon"
+   }
+  },
+  "cyr": {
+   "file": "Gaspar van den Hoecke - Croesus before Cyrus.jpg",
+   "author": "Gaspar van den Hoecke",
+   "license": "Public domain",
+   "caption": {
+    "en": "Croesus is taken to the fire, by Gaspar van den Hoecke",
+    "es": "Llevan a Creso a la hoguera, por Gaspar van den Hoecke"
+   }
+  },
+  "pyre": {
+   "file": "Kroisos stake Louvre G197.jpg",
+   "author": "Bibi Saint-Pol",
+   "license": "Public domain",
+   "caption": {
+    "en": "Croesus on the fire, on a Greek vase, about 500 BC",
+    "es": "Creso en la hoguera, en un vaso griego, hacia 500 a. C."
+   }
+  },
+  "cro0": {
+   "file": "Croesus portrait.jpg",
+   "author": "Marco Prins",
+   "license": "CC0",
+   "caption": {
+    "en": "Croesus, on the same vase",
+    "es": "Creso, en el mismo vaso"
+   }
+  },
+  "sard": {
+   "file": "Sardis acropolis.jpg",
+   "author": "Klaus-Peter Simon",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The rock of Sardis",
+    "es": "La roca de Sardes"
+   }
+  },
+  "temp": {
+   "file": "Temple of Artemis Sardis Turkey4.jpg",
+   "author": "simonjenkins' photos",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Sardis today",
+    "es": "Sardes hoy"
+   }
+  },
+  "bint": {
+   "file": "Bin Tepe, funeral mound.jpg",
+   "author": "Jona Lendering",
+   "license": "CC0",
+   "caption": {
+    "en": "A hill for a dead king, near Sardis",
+    "es": "Una colina para un rey muerto, cerca de Sardes"
+   }
+  },
+  "xer": {
+   "file": "Xerxes I tomb Lydian soldier circa 470 BCE cleaned up.jpg",
+   "author": "A.Davey",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "A Lydian soldier, on the tomb of a Persian king",
+    "es": "Un soldado lidio, en la tumba de un rey persa"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "A man is sitting on a pile of wood. He is wearing his best clothes, and a crown of leaves. Down here, another man is lighting the fire.",
+     "es": "Hay un hombre sentado encima de un montón de leña. Lleva su mejor ropa, y una corona de hojas. Aquí abajo, otro le está prendiendo fuego."
+    }
+   ],
+   "image": "pyre",
+   "from": [
+    0.42,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.7,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He was the richest man in the world. And they say that, on top of the wood, he said a name, three times. It wasn't the name of a god.",
+     "es": "Era el hombre más rico del mundo. Y dicen que, encima de la leña, pronunció un nombre, tres veces. No era el nombre de ningún dios."
+    }
+   ],
+   "image": "cro0",
+   "from": [
+    0.55,
+    0.4,
+    1
+   ],
+   "to": [
+    0.6,
+    0.35,
+    0.55
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Lydia",
+    "es": "Lidia"
+   },
+   "subtitle": {
+    "en": "The richest man in the world",
+    "es": "El hombre más rico del mundo"
+   },
+   "image": "gol2",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.7
+   ],
+   "after": 4.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "His kingdom was called Lydia. It was in what is now the west of Turkey, between the Greek cities of the coast and the great empires of Asia. And a small river ran through the capital, with something shining in the sand.",
+     "es": "Su reino se llamaba Lidia. Estaba en lo que hoy es el oeste de Turquía, entre las ciudades griegas de la costa y los grandes imperios de Asia. Y por la capital pasaba un riachuelo, con algo que brillaba en la arena."
+    }
+   ],
+   "map": {
+    "year": -600,
+    "from": [
+     30,
+     38.6,
+     4.4
+    ],
+    "to": [
+     28.6,
+     38.5,
+     6.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 600 BC",
+     "es": "Hacia 600 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       28.04,
+       38.49
+      ],
+      "label": {
+       "en": "Sardis",
+       "es": "Sardes"
+      }
+     },
+     {
+      "at": [
+       23.73,
+       37.97
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "A lion and a bull",
+    "es": "Un león y un toro"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In the river there was gold, mixed with silver. And with that metal, before anybody else as far as we know, they did this. A small lump, that always weighs the same, with a lion on it. The lion says, you don't have to weigh it. The king has weighed it for you.",
+     "es": "En el río había oro, mezclado con plata. Y con ese metal, antes que nadie que sepamos, hicieron esto. Una bolita que pesa siempre lo mismo, con un león encima. El león dice: no hace falta que la peses. Ya la ha pesado el rey."
+    }
+   ],
+   "image": "bmc2",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.52,
+    0.42,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Croesus went further. He separated the metals. A coin of pure gold, and another one of silver. A lion and a bull, face to face. It is the size of a fingernail. You have one of its great-grandchildren in your pocket.",
+     "es": "Creso fue más lejos. Separó los metales. Una moneda de oro puro, y otra de plata. Un león y un toro, cara a cara. Es del tamaño de una uña. En el bolsillo llevas a una de sus bisnietas."
+    }
+   ],
+   "image": "gol2",
+   "from": [
+    0.5,
+    0.45,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Herodotus, who tells almost all of this story, says that they were also the first to have shops.",
+     "es": "Heródoto, que es quien cuenta casi toda esta historia, dice que también fueron los primeros en tener tiendas."
+    }
+   ],
+   "image": "sil2",
+   "from": [
+    0.5,
+    0.42,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.95
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So everybody went to Sardis to look at so much gold. And one day, they say, there came a wise man from Athens. Solon. He had written the laws of his city, and he had gone travelling so that nobody could ask him to change them.",
+     "es": "Así que todo el mundo iba a Sardes a ver tanto oro. Y un día, cuentan, llegó un sabio de Atenas. Solón. Había escrito las leyes de su ciudad, y se había ido de viaje para que nadie le pidiera cambiarlas."
+    }
+   ],
+   "image": "knu",
+   "from": [
+    0.72,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.66,
+    0.55,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The question",
+    "es": "La pregunta"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They took him round all the rooms. The chests, the cups, the piles of gold. And then Croesus asked him, as if it didn't matter. You have seen so much of the world. Who is the happiest man that you know?",
+     "es": "Lo pasearon por todas las salas. Los cofres, las copas, los montones de oro. Y entonces Creso le preguntó, como quien no quiere la cosa. Tú que has visto tanto mundo. ¿Quién es el hombre más feliz que conoces?"
+    }
+   ],
+   "image": "fra",
+   "from": [
+    0.8,
+    0.65,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.6,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "You are Solon. The king is smiling. There is a lot of gold in this room.",
+     "es": "Tú eres Solón. El rey está sonriendo. En esta sala hay mucho oro."
+    }
+   ],
+   "image": "hon",
+   "from": [
+    0.4,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.88,
+    0.25,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What do you say to him?",
+     "es": "¿Qué le dices?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "You, my king",
+       "es": "Tú, majestad"
+      },
+      "echo": {
+       "en": "He would have given you a bag of gold. And nobody would remember your name.",
+       "es": "Te habría dado una bolsa de oro. Y nadie se acordaría de tu nombre."
+      }
+     },
+     {
+      "text": {
+       "en": "A man called Tellus",
+       "es": "Un tal Telo"
+      },
+      "echo": {
+       "en": "That is what he said. The king had never heard of him.",
+       "es": "Eso dijo. El rey no había oído hablar de él en su vida."
+      }
+     },
+     {
+      "text": {
+       "en": "I can't know that yet",
+       "es": "Todavía no se puede saber"
+      },
+      "echo": {
+       "en": "That came later. And it was the part that hurt.",
+       "es": "Eso vino después. Y fue lo que más dolió."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Tellus of Athens, says Solon. A man like any other. He had good sons, he saw his grandchildren, and he died defending his city.",
+     "es": "Telo, de Atenas, dice Solón. Un hombre normal. Tuvo buenos hijos, vio crecer a sus nietos, y murió defendiendo su ciudad."
+    }
+   ],
+   "image": "hon",
+   "from": [
+    0.85,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.85,
+    0.15,
+    0.35
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And second? Two brothers, who pulled their mother's cart to the temple, because the oxen were late. And the king loses his patience. And me?",
+     "es": "¿Y el segundo? Dos hermanos que tiraron del carro de su madre hasta el templo, porque los bueyes no llegaban. Y el rey pierde la paciencia. ¿Y yo?"
+    }
+   ],
+   "image": "vig",
+   "from": [
+    0.55,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.52,
+    0.36,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "You are very rich, says Solon. But a life is about seventy years long, and there are no two days the same. Until a man is dead, don't call him happy. Call him lucky.",
+     "es": "Tú eres muy rico, dice Solón. Pero una vida son unos setenta años, y no hay dos días iguales. Hasta que un hombre no ha muerto, no lo llames feliz. Llámalo afortunado."
+    }
+   ],
+   "image": "vig",
+   "from": [
+    0.75,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.78,
+    0.72,
+    0.4
+   ],
+   "after": 1.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Croesus thought that he was a fool, and he sent him away. Soon afterwards his son died, at a hunt, by the spear of the man who was supposed to be looking after him.",
+     "es": "Creso pensó que era tonto, y lo despidió. Poco después murió su hijo, en una cacería, por la lanza del hombre que tenía que cuidarlo."
+    }
+   ],
+   "image": "bint",
+   "from": [
+    0.4,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.8,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And in the east, somebody was growing. Cyrus, king of the Persians. Croesus wanted to know if he should attack first. But he was a careful man. Before he asked the oracles, he set them an exam.",
+     "es": "Y en el este crecía alguien. Ciro, rey de los persas. Creso quería saber si debía atacar primero. Pero era un hombre prudente. Antes de preguntar a los oráculos, les puso un examen."
+    }
+   ],
+   "map": {
+    "year": -600,
+    "from": [
+     42,
+     35,
+     3.2
+    ],
+    "to": [
+     34,
+     37,
+     3.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 547 BC",
+     "es": "Hacia 547 a. C."
+    },
+    "route": [
+     [
+      [
+       53.17,
+       30.2
+      ],
+      [
+       48.5,
+       34
+      ],
+      [
+       43,
+       36.5
+      ],
+      [
+       38,
+       38.5
+      ],
+      [
+       34.6,
+       40.0
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       28.04,
+       38.49
+      ],
+      "label": {
+       "en": "Sardis",
+       "es": "Sardes"
+      }
+     },
+     {
+      "at": [
+       53.17,
+       30.2
+      ],
+      "label": {
+       "en": "Persia",
+       "es": "Persia"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The oracle",
+    "es": "El oráculo"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "What is the king doing, on the hundredth day? He had chosen something that nobody could guess. He was cooking a tortoise with a lamb, in a pot of bronze. And from Delphi, they say, they answered. I can smell a tortoise.",
+     "es": "¿Qué está haciendo el rey en el día cien? Había elegido algo que no podía adivinar nadie. Estaba cocinando una tortuga con un cordero, en una olla de bronce. Y desde Delfos, dicen, contestaron. Huelo a tortuga."
+    }
+   ],
+   "map": {
+    "year": -600,
+    "from": [
+     26,
+     38.3,
+     5.6
+    ],
+    "to": [
+     24,
+     38.4,
+     6.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 547 BC",
+     "es": "Hacia 547 a. C."
+    },
+    "route": [
+     [
+      [
+       28.04,
+       38.49
+      ],
+      [
+       26.6,
+       38.3
+      ],
+      [
+       25,
+       37.9
+      ],
+      [
+       23.9,
+       38
+      ],
+      [
+       22.5,
+       38.48
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       22.5,
+       38.48
+      ],
+      "label": {
+       "en": "Delphi",
+       "es": "Delfos"
+      }
+     },
+     {
+      "at": [
+       28.04,
+       38.49
+      ],
+      "label": {
+       "en": "Sardis",
+       "es": "Sardes"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So he filled Delphi with gifts. A whole lion, of gold. And then he asked. Do I attack the Persians? And they answered him. If you do, you will destroy a great empire.",
+     "es": "Así que llenó Delfos de regalos. Un león entero, de oro. Y entonces preguntó. ¿Ataco a los persas? Y le contestaron. Si lo haces, destruirás un gran imperio."
+    }
+   ],
+   "image": "gold",
+   "from": [
+    0.3,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.2,
+    0.35,
+    0.35
+   ],
+   "after": 1.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He didn't ask which one.",
+     "es": "No preguntó cuál."
+    }
+   ],
+   "image": "cro0",
+   "from": [
+    0.62,
+    0.38,
+    0.6
+   ],
+   "to": [
+    0.62,
+    0.37,
+    0.3
+   ],
+   "after": 1.5,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "He crossed the river that was the frontier. There was a battle, and nobody won. Winter was coming, so he went home, and he sent his soldiers away until the spring. That was how wars were done. Nobody had told Cyrus.",
+     "es": "Cruzó el río que hacía de frontera. Hubo una batalla, y no ganó nadie. Llegaba el invierno, así que se volvió a casa, y despidió a los soldados hasta la primavera. Así se hacían las guerras. A Ciro no se lo había dicho nadie."
+    }
+   ],
+   "map": {
+    "year": -600,
+    "from": [
+     32,
+     39,
+     5
+    ],
+    "to": [
+     29.5,
+     38.7,
+     5.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "547 BC",
+     "es": "547 a. C."
+    },
+    "route": [
+     [
+      [
+       28.04,
+       38.49
+      ],
+      [
+       31,
+       39.2
+      ],
+      [
+       34.6,
+       40.0
+      ]
+     ],
+     [
+      [
+       34.6,
+       40.0
+      ],
+      [
+       31.5,
+       38.6
+      ],
+      [
+       28.04,
+       38.49
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       28.04,
+       38.49
+      ],
+      "label": {
+       "en": "Sardis",
+       "es": "Sardes"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The great empire",
+    "es": "El gran imperio"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The Persians appeared in front of Sardis. The Lydians were famous for their horsemen. So Cyrus put the camels in front. The horses smelled them, and turned round.",
+     "es": "Los persas aparecieron delante de Sardes. Los lidios tenían una caballería famosa. Así que Ciro puso delante los camellos. Los caballos los olieron, y dieron media vuelta."
+    }
+   ],
+   "image": "xer",
+   "from": [
+    0.5,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But they still had the rock. Nobody could climb that. For two weeks nothing happened. And then a soldier on the wall dropped his helmet. He came down, picked it up, and went back up. A Persian was watching.",
+     "es": "Pero quedaba la roca. Por ahí no subía nadie. Durante dos semanas no pasó nada. Y entonces, a un soldado de la muralla se le cayó el casco. Bajó, lo recogió, y volvió a subir. Un persa lo estaba mirando."
+    }
+   ],
+   "image": "sard",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.35,
+    0.32,
+    0.45
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "That was how the gold, the shops and the lion fell. And the great empire was his own.",
+     "es": "Así cayeron el oro, las tiendas y el león. Y el gran imperio era el suyo."
+    }
+   ],
+   "image": "temp",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And so we come back to the wood. The fire is lit. And he says it, three times. Solon. Solon. Solon.",
+     "es": "Y así volvemos a la leña. El fuego está encendido. Y lo dice, tres veces. Solón. Solón. Solón."
+    }
+   ],
+   "image": "cyr",
+   "from": [
+    0.52,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.52,
+    0.55,
+    0.5
+   ],
+   "after": 1.2,
+   "chapter": {
+    "en": "A name",
+    "es": "Un nombre"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Cyrus, they say, wanted to know who that was. And when they told him the story, he looked at the man on the fire, and he thought that he was a man too. He ordered them to put it out. They couldn't. And then, out of a clear sky, it began to rain.",
+     "es": "Ciro, dicen, quiso saber quién era ese. Y cuando le contaron la historia, miró al hombre de la hoguera, y pensó que él también era un hombre. Mandó que la apagaran. No podían. Y entonces, con el cielo despejado, se puso a llover."
+    }
+   ],
+   "image": "cyr",
+   "from": [
+    0.17,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.15,
+    0.35,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Is it true? Probably not. Many historians think that Solon and Croesus never met. Some think that Croesus died that year. But the Greeks were already painting it, fifty years later. They needed it to be true.",
+     "es": "¿Es verdad? Seguramente no. Muchos historiadores creen que Solón y Creso no se vieron nunca. Algunos creen que Creso murió aquel año. Pero los griegos ya lo pintaban, unos cincuenta años después. Necesitaban que fuera verdad."
+    }
+   ],
+   "image": "pyre",
+   "from": [
+    0.45,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.25,
+    0.45
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "What is true is this. The kingdom disappeared, and so did its language, and its king. The coin remained. The Persians went on making it, and the Greeks made their own, and then everybody.",
+     "es": "Lo que sí es verdad es esto. Desapareció el reino, y su lengua, y su rey. La moneda se quedó. La siguieron haciendo los persas, y las hicieron los griegos, y luego todo el mundo."
+    }
+   ],
+   "image": "sil2",
+   "from": [
+    0.45,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The next time that you have one in your hand, look at it. It is very useful, for almost everything. There is one question that it can't answer. And one of the men who invented it was the one who asked.",
+     "es": "La próxima vez que tengas una en la mano, mírala. Sirve para casi todo. Solo hay una pregunta que no sabe contestar. Y la hizo uno de los que la inventaron."
+    }
+   ],
+   "image": "gol2",
+   "from": [
+    0.5,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.48,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

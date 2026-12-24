@@ -242,20 +242,15 @@
    "after": 0.9
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "The Templars",
-    "Los templarios"
-   ],
-   "subtitle": [
-    "Two men on one horse",
-    "Dos hombres en un caballo"
-   ],
+   "say": [],
+   "title": {
+    "en": "The Templars",
+    "es": "Los templarios"
+   },
+   "subtitle": {
+    "en": "Two men on one horse",
+    "es": "Dos hombres en un caballo"
+   },
    "image": "paris",
    "from": [
     0.5,
@@ -267,7 +262,7 @@
     0.3,
     0.7
    ],
-   "after": 0.6,
+   "after": 4.6,
    "music": "05_intenso"
   },
   {

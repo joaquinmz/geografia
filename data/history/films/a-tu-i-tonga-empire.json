@@ -1,0 +1,935 @@
+{
+ "id": "a-tu-i-tonga-empire",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "salote": {
+   "file": "Salote Tupou III of Tonga in coronation robe.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Queen Sālote of Tonga, in the robe of her own coronation",
+    "es": "La reina Sālote de Tonga, con el manto de su propia coronación"
+   }
+  },
+  "salote2": {
+   "file": "Queen Salote beside the Ha'amonga 'a Maui.jpg",
+   "author": "The National Archives UK",
+   "license": "No known copyright restrictions",
+   "caption": {
+    "en": "Queen Sālote beside the three stones",
+    "es": "La reina Sālote junto a las tres piedras"
+   }
+  },
+  "sea": {
+   "file": "The Harbour, Tonga (9014725308).jpg",
+   "author": "Powerhouse Museum",
+   "license": "Public domain",
+   "caption": {
+    "en": "A harbour in Tonga",
+    "es": "Un puerto de Tonga"
+   }
+  },
+  "tort": {
+   "file": "TuiMalila.jpg",
+   "author": "Jcsommerer",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tu'i Malila, preserved in Tonga",
+    "es": "Tu'i Malila, disecada, en Tonga"
+   }
+  },
+  "recep": {
+   "file": "Cartes et figures du troisième voyage de Cook, 1785 Réception du capitaine Cook a Hapaee (19386794779).jpg",
+   "author": "Universidad de Sevilla, Fondo Antiguo",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Cook is received at Haʻapai, 1777",
+    "es": "Recibimiento a Cook en Haʻapai, 1777"
+   }
+  },
+  "poul": {
+   "file": "Webber, John - Poulaho king of the Friendly Islands -Tonga- & Woman of Eaoo -Eua Island, Tonga-, published in London by Alexander Hogg in 1790.jpg",
+   "author": "John Webber",
+   "license": "Public domain",
+   "caption": {
+    "en": "Paulaho, the Tu'i Tonga, 1777",
+    "es": "Paulaho, el Tu'i Tonga, 1777"
+   }
+  },
+  "kava": {
+   "file": "A gathering at the ceremonial drinking of kava in the Friend Wellcome V0019243.jpg",
+   "author": "Wellcome Collection, after John Webber",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Paulaho drinking kava, 1777",
+    "es": "Paulaho bebiendo kava, 1777"
+   }
+  },
+  "gate": {
+   "file": "Haʻamonga ʻa Maui - 2012.jpg",
+   "author": "Vilimaka Foliaki",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Haʻamonga ʻa Maui, Tonga",
+    "es": "Haʻamonga ʻa Maui, Tonga"
+   }
+  },
+  "gateo": {
+   "file": "Front view of Ha'amonga 'a Maui, Mua, Tonga, c. 1880 to 1889.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The three stones, about 1880",
+    "es": "Las tres piedras, hacia 1880"
+   }
+  },
+  "tomb": {
+   "file": "Paepae ʻo Teleʻa.jpg",
+   "author": "Tauʻolunga",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "A royal tomb at Lapaha, Tonga",
+    "es": "Una tumba real de Lapaha, Tonga"
+   }
+  },
+  "george": {
+   "file": "George Tupou I, c. 1880s.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "George Tupou I, king of Tonga",
+    "es": "Jorge Tupou I, rey de Tonga"
+   }
+  },
+  "kalia": {
+   "file": "Tasman-dagboek-a.jpg",
+   "author": "Isaack Gilsemans",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tongan boats and Dutch ships, drawn in 1643",
+    "es": "Barcos de Tonga y naves holandesas, dibujo de 1643"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "London, June 1953. The coronation of Elizabeth the Second. It's pouring with rain, and all the carriages have their hoods up. All but one. In it there's a very tall woman, getting soaked, waving, and laughing.",
+     "es": "Londres, junio de 1953. La coronación de Isabel Segunda. Llueve a cántaros, y todos los coches llevan la capota puesta. Todos menos uno. En él va una mujer muy alta, empapándose, saludando, y riéndose."
+    }
+   ],
+   "image": "salote",
+   "from": [
+    0.6,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.22,
+    0.4
+   ],
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "She's Queen Sālote, of Tonga. Her kingdom is the size of a city. A thousand years ago, half the Pacific sent it presents.",
+     "es": "Es la reina Sālote, de Tonga. Su reino es del tamaño de una ciudad. Hace mil años, medio Pacífico le mandaba regalos."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     -175,
+     -19,
+     2.6
+    ],
+    "to": [
+     -175.2,
+     -20.6,
+     6.5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1953",
+     "es": "1953"
+    },
+    "marks": [
+     {
+      "at": [
+       -175.2,
+       -21.17
+      ],
+      "label": {
+       "en": "Tonga",
+       "es": "Tonga"
+      }
+     }
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The empire of Tonga",
+    "es": "El imperio de Tonga"
+   },
+   "subtitle": {
+    "en": "Two shells",
+    "es": "Dos caparazones"
+   },
+   "image": "sea",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "That same year, Elizabeth went to Tonga. And they introduced her to somebody very old, who lived in the palace garden. Blind, with the shell full of dents. A horse had kicked it, and a cart had gone over it. This is a tortoise.",
+     "es": "Aquel mismo año, Isabel fue a Tonga. Y le presentaron a alguien muy viejo, que vivía en el jardín del palacio. Ciego, con el caparazón lleno de abolladuras. Le había dado una coz un caballo, y le había pasado un carro por encima. Es una tortuga."
+    }
+   ],
+   "image": "tort",
+   "from": [
+    0.72,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.45,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The tortoise",
+    "es": "La tortuga"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They said that Captain Cook had left it there, in 1777. Cook wrote everything down, and he didn't write that. Perhaps it was one of his men. Perhaps another ship. But let's go back to that summer, because he did write something else.",
+     "es": "Decían que la había dejado allí el capitán Cook, en 1777. Cook lo apuntaba todo, y eso no lo apuntó. Quizá fuera uno de sus hombres. Quizá otro barco. Pero volvamos a aquel verano, porque sí apuntó otra cosa."
+    }
+   ],
+   "image": "recep",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They received him so well that he called these the Friendly Islands. There was dancing, and boxing, and food for everybody. Thirty years later, an English boy who lived here heard the rest of the story.",
+     "es": "Lo recibieron tan bien que las llamó las Islas de los Amigos. Hubo bailes, y boxeo, y comida para todos. Treinta años después, un chico inglés que vivía aquí oyó el resto de la historia."
+    }
+   ],
+   "image": "recep",
+   "from": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What was it that Cook never knew?",
+     "es": "¿Qué fue lo que Cook nunca supo?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "That the party was for someone else",
+       "es": "Que la fiesta era para otro"
+      },
+      "echo": {
+       "en": "No. It was for him, very much so.",
+       "es": "No. Era para él, y tanto que sí."
+      }
+     },
+     {
+      "text": {
+       "en": "That they were going to kill him",
+       "es": "Que iban a matarlo"
+      },
+      "echo": {
+       "en": "That is what they told the boy. At the party itself. The chiefs could not agree on how, and it came to nothing.",
+       "es": "Eso le contaron al chico. En la propia fiesta. Los jefes no se pusieron de acuerdo en cómo, y quedó en nada."
+      }
+     },
+     {
+      "text": {
+       "en": "That the food was poisoned",
+       "es": "Que la comida estaba envenenada"
+      },
+      "echo": {
+       "en": "No. But you are close.",
+       "es": "No. Pero te acercas."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Cook asked who was in charge. They showed him one chief. Then another, more important. And in the end this man, whom all the others bowed down to. His name was Paulaho. He was the Tu'i Tonga.",
+     "es": "Cook preguntó quién mandaba. Le enseñaron a un jefe. Luego a otro, más importante. Y al final a este hombre, ante el que se agachaban todos los demás. Se llamaba Paulaho. Era el Tu'i Tonga."
+    }
+   ],
+   "image": "poul",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.8,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The Tu'i Tonga wasn't just a king. They said that the first of them, eight hundred years before, had been the son of a god and a woman from the island. And nobody could see him eat.",
+     "es": "El Tu'i Tonga no era solo un rey. Decían que el primero, ochocientos años antes, había sido hijo de un dios y de una mujer de la isla. Y nadie podía verlo comer."
+    }
+   ],
+   "image": "kava",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In July there was a great ceremony. Hundreds of men, in a line, carrying yams on sticks. The king was going to eat with his son. Cook asked, and he wrote down the answer.",
+     "es": "En julio hubo una gran ceremonia. Cientos de hombres, en fila, llevando ñames en palos. El rey iba a comer con su hijo. Cook preguntó, y apuntó la respuesta."
+    }
+   ],
+   "image": "recep",
+   "from": [
+    0.25,
+    0.78,
+    0.5
+   ],
+   "to": [
+    0.6,
+    0.78,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A thing that had never yet been done.",
+     "es": "Una cosa que no se había hecho nunca."
+    }
+   ],
+   "image": "kava",
+   "from": [
+    0.62,
+    0.72,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.72,
+    0.45
+   ],
+   "after": 0.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "What Cook saw was the end of something. To see the beginning we have to go back to another king, and another shell.",
+     "es": "Lo que vio Cook era el final de algo. Para ver el principio hay que volver a otro rey, y a otro caparazón."
+    }
+   ],
+   "image": "gateo",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.9
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Around the year 1200 a king put up these three stones. They're coral. Each one weighs as much as several lorries. They say that he had two sons who didn't get on, and that he built it for them. One stone for each. And the third, on top, so that they'd never come apart.",
+     "es": "Hacia el año 1200 un rey levantó estas tres piedras. Son de coral. Cada una pesa como varios camiones. Dicen que tenía dos hijos que no se llevaban bien, y que lo hizo para ellos. Una piedra para cada uno. Y la tercera, encima, para que no se separasen nunca."
+    }
+   ],
+   "image": "gate",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The turtle",
+    "es": "La otra tortuga"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "His name was Tu'itātui. Around him the legends are dark. In one, somebody in Samoa kills a sacred turtle, Sāngone, and eats it. The king wants the shell. He sends men, and they come back without it.",
+     "es": "Se llamaba Tu'itātui. Las leyendas que lo rodean son oscuras. En una, alguien mata en Samoa a una tortuga sagrada, Sāngone, y se la come. El rey quiere el caparazón. Manda hombres, y vuelven sin él."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     -174,
+     -17,
+     4
+    ],
+    "to": [
+     -173.5,
+     -17.2,
+     4.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1200",
+     "es": "Hacia 1200"
+    },
+    "route": [
+     [
+      [
+       -175.2,
+       -21.17
+      ],
+      [
+       -174.4,
+       -18.5
+      ],
+      [
+       -173.2,
+       -16
+      ],
+      [
+       -172.1,
+       -13.8
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -175.2,
+       -21.17
+      ],
+      "label": {
+       "en": "Tonga",
+       "es": "Tonga"
+      }
+     },
+     {
+      "at": [
+       -172.1,
+       -13.8
+      ],
+      "label": {
+       "en": "Samoa",
+       "es": "Samoa"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So he sends his half brother, who is clever. There they give him riddles. He guesses them all. And under a tree, buried, there was the shell. It crossed the sea, and the kings of Tonga kept it for six hundred years. Or so they say.",
+     "es": "Así que manda a su medio hermano, que es listo. Allí le ponen adivinanzas. Las acierta todas. Y bajo un árbol, enterrado, estaba el caparazón. Cruzó el mar, y los reyes de Tonga lo guardaron seiscientos años. O eso dicen."
+    }
+   ],
+   "image": "sea",
+   "from": [
+    0.7,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "It's a legend. But legends have an address. Did Tonga really rule over the sea? For a long time many people thought it was just boasting. How do you find an empire in the water?",
+     "es": "Es una leyenda. Pero las leyendas tienen dirección. ¿De verdad mandaba Tonga en el mar? Durante mucho tiempo muchos pensaron que era presumir. ¿Cómo se encuentra un imperio en el agua?"
+    }
+   ],
+   "image": "sea",
+   "from": [
+    0.4,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.9
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You have no walls, no coins, no writing. What do you look for?",
+     "es": "No hay murallas, ni monedas, ni escritura. ¿Qué buscas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Sunken boats",
+       "es": "Barcos hundidos"
+      },
+      "echo": {
+       "en": "They were made of wood. The sea has left almost nothing.",
+       "es": "Eran de madera. El mar no ha dejado casi nada."
+      }
+     },
+     {
+      "text": {
+       "en": "Stones that are from somewhere else",
+       "es": "Piedras que no son de allí"
+      },
+      "echo": {
+       "en": "Exactly. A stone cannot lie about where it was born.",
+       "es": "Exacto. Una piedra no puede mentir sobre dónde nació."
+      }
+     },
+     {
+      "text": {
+       "en": "Bones of soldiers",
+       "es": "Huesos de soldados"
+      },
+      "echo": {
+       "en": "They would not tell you who gave the orders.",
+       "es": "No te dirían quién daba las órdenes."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "In the tombs of the kings, at Lapaha, there were stone tools. In 2014 they were analysed, one by one. Two out of three were not from Tonga. They were from Fiji. From Samoa. And one had come from near Tahiti, two thousand five hundred kilometres away.",
+     "es": "En las tumbas de los reyes, en Lapaha, había herramientas de piedra. En 2014 las analizaron, una por una. Dos de cada tres no eran de Tonga. Eran de Fiyi. De Samoa. Y alguna había venido de cerca de Tahití, a dos mil quinientos kilómetros."
+    }
+   ],
+   "map": {
+    "year": 1300,
+    "from": [
+     -172,
+     -18,
+     3
+    ],
+    "to": [
+     -166,
+     -17.5,
+     2.7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1200–1500",
+     "es": "1200-1500"
+    },
+    "route": [
+     [
+      [
+       -181.9,
+       -17.8
+      ],
+      [
+       -178.5,
+       -19.5
+      ],
+      [
+       -175.2,
+       -21.17
+      ]
+     ],
+     [
+      [
+       -172.1,
+       -13.8
+      ],
+      [
+       -173.6,
+       -17.5
+      ],
+      [
+       -175.2,
+       -21.17
+      ]
+     ],
+     [
+      [
+       -149.5,
+       -17.6
+      ],
+      [
+       -160,
+       -20
+      ],
+      [
+       -175.2,
+       -21.17
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -175.2,
+       -21.17
+      ],
+      "label": {
+       "en": "Tonga",
+       "es": "Tonga"
+      }
+     },
+     {
+      "at": [
+       -181.9,
+       -17.8
+      ],
+      "label": {
+       "en": "Fiji",
+       "es": "Fiyi"
+      }
+     },
+     {
+      "at": [
+       -172.1,
+       -13.8
+      ],
+      "label": {
+       "en": "Samoa",
+       "es": "Samoa"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "This is one of those tombs. The blocks were cut from the coral of the shore, and they fit without cement. Every year, at harvest time, the boats came from the islands, with the first yams, and mats, and food. For the son of the god.",
+     "es": "Esta es una de esas tumbas. Los bloques los cortaron del coral de la orilla, y encajan sin cemento. Todos los años, en la cosecha, llegaban los barcos de las islas, con los primeros ñames, y esteras, y comida. Para el hijo del dios."
+    }
+   ],
+   "image": "tomb",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And these are the boats. Two hulls, one deck, and room for a hundred people.",
+     "es": "Y estos son los barcos. Dos cascos, una cubierta, y sitio para cien personas."
+    }
+   ],
+   "image": "kalia",
+   "from": [
+    0.25,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.3,
+    0.6,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But a god who gives orders makes enemies. Samoa threw them out. Several kings were murdered, one of them while he was bathing. His son looked for the killers from island to island. And when he came back, he had understood something.",
+     "es": "Pero un dios que da órdenes se hace enemigos. Samoa los echó. A varios reyes los asesinaron, a uno mientras se bañaba. Su hijo buscó a los asesinos de isla en isla. Y cuando volvió, había entendido algo."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     -175,
+     -17,
+     3.8
+    ],
+    "to": [
+     -176,
+     -16.5,
+     4.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1450",
+     "es": "Hacia 1450"
+    },
+    "route": [
+     [
+      [
+       -175.2,
+       -21.17
+      ],
+      [
+       -175.9,
+       -17.5
+      ],
+      [
+       -176.2,
+       -13.3
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -175.2,
+       -21.17
+      ],
+      "label": {
+       "en": "Tonga",
+       "es": "Tonga"
+      }
+     },
+     {
+      "at": [
+       -176.2,
+       -13.3
+      ],
+      "label": {
+       "en": "'Uvea",
+       "es": "'Uvea"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The one who rules, and the one who eats alone",
+    "es": "El que manda, y el que come solo"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "From then on there'd be two. The Tu'i Tonga would be sacred, and he'd be left in peace. The one who gave the orders would be another, his brother. That's why Cook got in such a muddle when he asked who was in charge.",
+     "es": "Desde entonces habría dos. El Tu'i Tonga sería sagrado, y lo dejarían en paz. El que daba las órdenes sería otro, su hermano. Por eso Cook se hizo tanto lío cuando preguntó quién mandaba."
+    }
+   ],
+   "image": "poul",
+   "from": [
+    0.45,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1826 the last one, Laufilitonga, wanted to rule again. He lost the battle. The winner made himself king, he had himself baptised, and he took the name of the kings of England. George.",
+     "es": "En 1826 el último, Laufilitonga, quiso volver a mandar. Perdió la batalla. El que ganó se hizo rey, se bautizó, y se puso el nombre de los reyes de Inglaterra. Jorge."
+    }
+   ],
+   "image": "george",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They say that Laufilitonga sold the shell of the sacred turtle to a passing ship. George went after it. He got back a part. With the rest, someone had made a fish hook.",
+     "es": "Dicen que Laufilitonga vendió el caparazón de la tortuga sagrada a un barco que pasaba. Jorge lo buscó. Recuperó una parte. Con el resto, alguien había hecho un anzuelo."
+    }
+   ],
+   "image": "kalia",
+   "from": [
+    0.8,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.8,
+    0.45,
+    0.5
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "All round them the islands were falling, one after another. French, British, German. Tonga signed treaties, wrote a constitution, and never stopped having its own king. There's almost no other place in the Pacific that can say that.",
+     "es": "A su alrededor las islas iban cayendo, una tras otra. Francesas, británicas, alemanas. Tonga firmó tratados, escribió una constitución, y nunca dejó de tener su propio rey. Casi ningún otro sitio del Pacífico puede decirlo."
+    }
+   ],
+   "map": {
+    "year": 1920,
+    "from": [
+     -175,
+     -18,
+     2.8
+    ],
+    "to": [
+     -175,
+     -18.5,
+     3.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1900",
+     "es": "1900"
+    },
+    "marks": [
+     {
+      "at": [
+       -175.2,
+       -21.17
+      ],
+      "label": {
+       "en": "Tonga",
+       "es": "Tonga"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And Sālote, the woman in the rain, was the great-great-granddaughter of the one who won. She wrote a song about Sāngone. And in London she wouldn't have the hood. In Tonga, when you honour somebody, you don't copy what they do.",
+     "es": "Y Sālote, la mujer de la lluvia, era tataranieta del que ganó. Escribió una canción sobre Sāngone. Y en Londres no quiso la capota. En Tonga, cuando honras a alguien, no copias lo que hace."
+    }
+   ],
+   "image": "salote2",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.65,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The tortoise died in 1966. When they opened it, they found out that the old king of the garden was a female. Two hundred years, perhaps, of watching kings go by. And nobody had asked.",
+     "es": "La tortuga murió en 1966. Al abrirla, descubrieron que el viejo rey del jardín era hembra. Casi doscientos años, quizá, viendo pasar reyes. Y nadie se lo había preguntado."
+    }
+   ],
+   "image": "tort",
+   "from": [
+    0.6,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.72,
+    0.5,
+    1
+   ],
+   "after": 1.6,
+   "music": "02_parejo"
+  }
+ ]
+}
