@@ -1,0 +1,1055 @@
+{
+ "id": "r10-india-contemporanea",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Republic of India": "#c2410c"
+ },
+ "images": {
+  "kalpa": {
+   "file": "Kalpa Village.jpg",
+   "author": "Sapna Sony",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Kalpa, in the Himalayas",
+    "es": "Kalpa, en el Himalaya"
+   }
+  },
+  "morn": {
+   "file": "Kalpa-50-Morgenerwachen-gje.jpg",
+   "author": "Gerd Eichmann",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Dawn in Kalpa",
+    "es": "Amanecer en Kalpa"
+   }
+  },
+  "kail": {
+   "file": "Kinnaur Kailash from Kalpa on june 2015.jpg",
+   "author": "Goutam1962",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The mountains from Kalpa",
+    "es": "Las montañas desde Kalpa"
+   }
+  },
+  "school": {
+   "file": "Primary School, Kalpa, Kinnaur.jpg",
+   "author": "Sapna Sony",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The primary school in Kalpa",
+    "es": "La escuela de Kalpa"
+   }
+  },
+  "chini": {
+   "file": "Chini village and Kila (Kalpa), Kinnaur, Himachal Pradesh 01.jpg",
+   "author": "Amanpanta1990",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The old village of Kalpa",
+    "es": "El pueblo viejo de Kalpa"
+   }
+  },
+  "train": {
+   "file": "A refugee special train at Ambala Station during partition of India.jpg",
+   "author": "Photo Division, Government of India",
+   "license": "Public domain",
+   "caption": {
+    "en": "A refugee train at Ambala, 1947",
+    "es": "Un tren de refugiados en Ambala, 1947"
+   }
+  },
+  "migr": {
+   "file": "Hindus and Sikh on train to India.jpg",
+   "author": "Technark-1",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Refugees on a train to India, 1947",
+    "es": "Refugiados en un tren hacia la India, 1947"
+   }
+  },
+  "nehru": {
+   "file": "Lord Mountbatten swears in Jawaharlal Nehru as the first Prime Minister of free India on Aug 15, 1947.jpg",
+   "author": "photodivision.gov.in",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nehru is sworn in, 15 August 1947",
+    "es": "Nehru jura el cargo, 15 de agosto de 1947"
+   }
+  },
+  "nkids": {
+   "file": "Jawaharlal Nehru with school children at Durgapur copy.jpg",
+   "author": "Pic courtesy DSP PR",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Nehru with schoolchildren",
+    "es": "Nehru con unos escolares"
+   }
+  },
+  "box": {
+   "file": "Indian election 1952 ballot boxes.jpeg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Voting in 1952: one box for each candidate",
+    "es": "Votando en 1952: una urna por candidato"
+   }
+  },
+  "poster": {
+   "file": "Young female voters reading an election poster for Congress candidate Daljit Singh in Delhi, January 1952.jpg",
+   "author": "Government of India, Photo Division",
+   "license": "Public domain",
+   "caption": {
+    "en": "An election poster in Delhi, January 1952",
+    "es": "Un cartel electoral en Delhi, enero de 1952"
+   }
+  },
+  "queue": {
+   "file": "Muslim Pardahnishin women voters wait in a queue for their turn to cast their votes at a polling booth near Jama Masjid, Delhi (1952).jpg",
+   "author": "Government of India, Photo Division",
+   "license": "Public domain",
+   "caption": {
+    "en": "Women queue to vote in Delhi, 1952",
+    "es": "Mujeres en la cola para votar, Delhi, 1952"
+   }
+  },
+  "queuem": {
+   "file": "A large queue of Muslim voters at a polling station near Jama Masjid, Delhi on 14 January 1952.jpg",
+   "author": "Government of India, Photo Division",
+   "license": "Public domain",
+   "caption": {
+    "en": "Voters in Delhi, 14 January 1952",
+    "es": "Votantes en Delhi, 14 de enero de 1952"
+   }
+  },
+  "ink": {
+   "file": "A Polling Officer applies indelible ink mark on the forefinger of a female voter in Delhi (1952).jpg",
+   "author": "Government of India, Photo Division",
+   "license": "Public domain",
+   "caption": {
+    "en": "A mark of ink on the finger, Delhi, 1952",
+    "es": "Una marca de tinta en el dedo, Delhi, 1952"
+   }
+  },
+  "slip": {
+   "file": "A Polling Officer is seen issuing an identity Slip to a voter outside the Town Hall Polling Booth, Delhi in 1952.jpg",
+   "author": "Government of India, Photo Division",
+   "license": "Public domain",
+   "caption": {
+    "en": "A polling station in Delhi, 1952",
+    "es": "Un colegio electoral en Delhi, 1952"
+   }
+  },
+  "punjab": {
+   "file": "Punjab Monsoon.jpg",
+   "author": "Sanyam Bahga",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Fields in Punjab",
+    "es": "Campos del Punyab"
+   }
+  },
+  "indira": {
+   "file": "Indira Gandhi 1977.jpg",
+   "author": "Autor desconocido",
+   "license": "CC0",
+   "caption": {
+    "en": "Indira Gandhi, 1977",
+    "es": "Indira Gandhi, 1977"
+   }
+  },
+  "fam": {
+   "file": "Indira Gandhi, Jawaharlal Nehru, Rajiv Gandhi and Sanjay Gandhi.jpg",
+   "author": "Royroydeb",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nehru, his daughter Indira and her sons",
+    "es": "Nehru, su hija Indira y los hijos de ella"
+   }
+  },
+  "info": {
+   "file": "Infosys (4911287704).jpg",
+   "author": "Ashwin Kumar from Bangalore, India",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "A technology campus in Bangalore",
+    "es": "Un campus tecnológico en Bangalore"
+   }
+  },
+  "dhar": {
+   "file": "Dharavi India.jpg",
+   "author": "YGLvoices",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Dharavi, Mumbai",
+    "es": "Dharavi, Bombay"
+   }
+  },
+  "home": {
+   "file": "A senior citizen above 80 is casting his vote from home in Bhopal-01.jpg",
+   "author": "Suyash Dwivedi",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Another voter over eighty votes at home, in Bhopal",
+    "es": "Otro votante de más de ochenta años vota en casa, en Bhopal"
+   }
+  },
+  "stamp": {
+   "file": "Stamp of India - 2010 - Colnect 259550 - Election Commission of India.jpeg",
+   "author": "India Post",
+   "license": "GODL-India",
+   "caption": {
+    "en": "A stamp of the Election Commission, 2010",
+    "es": "Un sello de la Comisión Electoral, 2010"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "The Himalayas, the twenty-fifth of October, 1951. Six in the morning. A schoolteacher is waiting outside a closed door.",
+     "es": "El Himalaya, 25 de octubre de 1951. Las seis de la mañana. Un maestro espera delante de una puerta cerrada."
+    }
+   ],
+   "image": "morn",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He has to work today, in another village, ten kilometres away. So he asks a favour. Could they open the door early, just for him?",
+     "es": "Hoy le toca trabajar en otro pueblo, a diez kilómetros. Así que pide un favor. ¿Podrían abrir antes, solo para él?"
+    }
+   ],
+   "image": "school",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They let him in at half past six. And without knowing it, he does something that nobody in his country has done before.",
+     "es": "Le dejan entrar a las seis y media. Y, sin saberlo, hace algo que nadie en su país ha hecho antes."
+    }
+   ],
+   "image": "chini",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.65
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "India after Gandhi",
+    "es": "India tras Gandhi"
+   },
+   "subtitle": {
+    "en": "The first vote",
+    "es": "El primer voto"
+   },
+   "after": 2.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Four years earlier. At midnight, on the fifteenth of August, 1947, India is free. Jawaharlal Nehru is its first prime minister.",
+     "es": "Cuatro años antes. A medianoche, el 15 de agosto de 1947, la India es libre. Jawaharlal Nehru es su primer jefe de Gobierno."
+    }
+   ],
+   "image": "nehru",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Midnight",
+    "es": "Medianoche"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But the British have cut the country in two. India here. And on both sides of it, a new country for Muslims, Pakistan. A London lawyer drew the line in five weeks.",
+     "es": "Pero los británicos han partido el país en dos. Aquí la India. Y a los dos lados, un país nuevo para los musulmanes, Pakistán. Un abogado de Londres trazó la línea en cinco semanas."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     80,
+     24,
+     3
+    ],
+    "to": [
+     80,
+     26,
+     3.5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "August 1947",
+     "es": "Agosto de 1947"
+    },
+    "marks": [
+     {
+      "at": [
+       77.209,
+       28.614
+      ],
+      "label": {
+       "en": "Delhi",
+       "es": "Delhi"
+      }
+     },
+     {
+      "at": [
+       74.34,
+       31.55
+      ],
+      "label": {
+       "en": "Lahore",
+       "es": "Lahore"
+      }
+     },
+     {
+      "at": [
+       90.41,
+       23.81
+      ],
+      "label": {
+       "en": "Dhaka",
+       "es": "Daca"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Fourteen million people find out that they live on the wrong side. They walk. They climb onto trains.",
+     "es": "Catorce millones de personas descubren que viven en el lado equivocado. Se van a pie. Se suben a los trenes."
+    }
+   ],
+   "image": "migr",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Hindus, Sikhs and Muslims kill each other on the way. About a million die.",
+     "es": "Hindúes, sijes y musulmanes se matan por el camino. Muere alrededor de un millón."
+    }
+   ],
+   "image": "train",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And five months later, a Hindu shoots Gandhi, for being too kind to the Muslims.",
+     "es": "Y cinco meses después, un hindú mata a Gandhi a tiros, por ser demasiado bueno con los musulmanes."
+    }
+   ],
+   "image": "kail",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "This country is poor, it is bleeding, and it speaks hundreds of languages. Eighty-five in every hundred adults can't read.",
+     "es": "Este país es pobre, está sangrando y habla cientos de lenguas. Ochenta y cinco de cada cien adultos no saben leer."
+    }
+   ],
+   "image": "queuem",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The bet",
+    "es": "La apuesta"
+   },
+   "music": "03_parejo",
+   "ask": {
+    "q": {
+     "en": "You are writing its laws. Who can vote?",
+     "es": "Escribes sus leyes. ¿Quién puede votar?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Those who can read",
+       "es": "Quien sepa leer"
+      },
+      "echo": {
+       "en": "That was the old British idea. India said no. Everybody.",
+       "es": "Esa era la vieja idea británica. La India dijo que no. Todos."
+      }
+     },
+     {
+      "text": {
+       "en": "Everybody, from day one",
+       "es": "Todos, desde el primer día"
+      },
+      "echo": {
+       "en": "That is what India did. Men and women, rich and poor.",
+       "es": "Eso hizo la India. Hombres y mujeres, ricos y pobres."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "A hundred and seventy-six million voters. Nobody had ever tried anything like it.",
+     "es": "Ciento setenta y seis millones de votantes. Nadie había intentado nunca nada parecido."
+    }
+   ],
+   "image": "poster",
+   "from": [
+    0.3,
+    0.45,
+    1
+   ],
+   "to": [
+    0.35,
+    0.4,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But how do you vote, if you can't read? They give each candidate a box, with a drawing on it. A pair of bulls. A hut. An ear of corn. Two million boxes, made of steel.",
+     "es": "Pero ¿cómo votas si no sabes leer? A cada candidato le dan una urna con un dibujo. Una pareja de bueyes. Una choza. Una espiga. Dos millones de urnas, de acero."
+    }
+   ],
+   "image": "box",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And to stop people voting twice, scientists make an ink that won't wash off.",
+     "es": "Y para que nadie vote dos veces, unos científicos inventan una tinta que no se borra."
+    }
+   ],
+   "image": "ink",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.28,
+    0.55,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Some women won't give their names. They are only somebody's wife, they say, or somebody's mother. Almost three million of them are crossed off the list.",
+     "es": "Algunas mujeres no quieren dar su nombre. Dicen que son la mujer de alguien, o la madre de alguien. A casi tres millones las tachan de la lista."
+    }
+   ],
+   "image": "slip",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The boxes go by train, by camel, on people's backs. At one place in the forest, the only visitors all day are two panthers and an elephant.",
+     "es": "Las urnas van en tren, en camello, a la espalda. En un sitio del bosque, los únicos que aparecen en todo el día son dos panteras y un elefante."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     79,
+     22,
+     3.2
+    ],
+    "to": [
+     80,
+     23,
+     3.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1951–1952",
+     "es": "1951-1952"
+    },
+    "route": [
+     [
+      [
+       77.209,
+       28.614
+      ],
+      [
+       78.254,
+       31.537
+      ]
+     ],
+     [
+      [
+       77.209,
+       28.614
+      ],
+      [
+       72.9,
+       26.9
+      ]
+     ],
+     [
+      [
+       77.209,
+       28.614
+      ],
+      [
+       85.1,
+       20.9
+      ]
+     ],
+     [
+      [
+       77.209,
+       28.614
+      ],
+      [
+       92.7,
+       23.7
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       77.209,
+       28.614
+      ],
+      "label": {
+       "en": "Delhi",
+       "es": "Delhi"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the high mountains they have to vote first, months before the rest, because the snow is coming. And so we come back to the teacher.",
+     "es": "En las montañas tienen que votar los primeros, meses antes que el resto, porque llega la nieve. Y así volvemos al maestro."
+    }
+   ],
+   "image": "kalpa",
+   "from": [
+    0.4,
+    0.45,
+    1
+   ],
+   "to": [
+    0.35,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Half past six",
+    "es": "Las seis y media"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "His name is Shyam Saran Negi. He is thirty-four. He votes, and then he sets off to do his job. Nobody claps. Nobody knows.",
+     "es": "Se llama Shyam Saran Negi. Tiene treinta y cuatro años. Vota, y se marcha a trabajar. Nadie aplaude. Nadie lo sabe."
+    }
+   ],
+   "map": {
+    "year": 1960,
+    "from": [
+     78.2,
+     31.2,
+     7
+    ],
+    "to": [
+     78.35,
+     31.55,
+     9.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "25 October 1951",
+     "es": "25 de octubre de 1951"
+    },
+    "route": [
+     [
+      78.254,
+      31.537
+     ],
+     [
+      78.42,
+      31.6
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       78.254,
+       31.537
+      ],
+      "label": {
+       "en": "Kalpa",
+       "es": "Kalpa"
+      }
+     },
+     {
+      "at": [
+       78.42,
+       31.6
+      ],
+      "label": {
+       "en": "Moorang",
+       "es": "Moorang"
+      }
+     }
+    ]
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The democracy works. But it doesn't fill anybody's stomach. In the sixties the rains fail, twice.",
+     "es": "La democracia funciona. Pero no llena el estómago a nadie. En los años sesenta fallan las lluvias, dos veces."
+    }
+   ],
+   "image": "nkids",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Hunger, and fear",
+    "es": "Hambre y miedo"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Scientists bring a new kind of wheat, short and strong. In a few years, India can feed itself.",
+     "es": "Los científicos traen un trigo nuevo, corto y fuerte. En unos años, la India puede alimentarse sola."
+    }
+   ],
+   "image": "punjab",
+   "from": [
+    0.35,
+    0.6,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nehru's daughter, Indira, governs now. In June 1975 a court says that she cheated in an election. And instead of leaving, she turns off the lights.",
+     "es": "Ahora gobierna la hija de Nehru, Indira. En junio de 1975 un tribunal dice que hizo trampas en unas elecciones. Y ella, en vez de irse, apaga la luz."
+    }
+   ],
+   "image": "indira",
+   "from": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Really. They cut the electricity to the newspapers. More than a hundred thousand people are arrested. Millions of men are sterilised, most of them by force.",
+     "es": "De verdad. Cortan la electricidad a los periódicos. Detienen a más de cien mil personas. Esterilizan a millones de hombres, a la mayoría por la fuerza."
+    }
+   ],
+   "image": "indira",
+   "from": [
+    0.5,
+    0.38,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.3
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "After twenty-one months she calls an election. She thinks that she is going to win.",
+     "es": "A los veintiún meses convoca elecciones. Cree que va a ganar."
+    }
+   ],
+   "image": "fam",
+   "from": [
+    0.42,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.38,
+    0.3,
+    0.42
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are one of the poorest voters in India. What do you do?",
+     "es": "Eres uno de los votantes más pobres de la India. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Vote for her. I am afraid",
+       "es": "Votarla. Tengo miedo"
+      },
+      "echo": {
+       "en": "Many were afraid. But the box is secret.",
+       "es": "Muchos tenían miedo. Pero la urna es secreta."
+      }
+     },
+     {
+      "text": {
+       "en": "Vote against her",
+       "es": "Votar contra ella"
+      },
+      "echo": {
+       "en": "So did most of them. The box is secret.",
+       "es": "Eso hizo la mayoría. La urna es secreta."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "She loses. She even loses her own seat. And she goes. People who couldn't read had just thrown out a government.",
+     "es": "Pierde. Pierde hasta su propio escaño. Y se va. Gente que no sabía leer acababa de echar a un Gobierno."
+    }
+   ],
+   "image": "queue",
+   "from": [
+    0.5,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In the nineties the country opens to the world. In Bangalore, engineers write programs for half the planet.",
+     "es": "En los noventa el país se abre al mundo. En Bangalore, los ingenieros escriben programas para medio planeta."
+    }
+   ],
+   "image": "info",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The ink",
+    "es": "La tinta"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And next to the towers, this. India is still both things.",
+     "es": "Y al lado de las torres, esto. La India sigue siendo las dos cosas."
+    }
+   ],
+   "image": "dhar",
+   "from": [
+    0.35,
+    0.6,
+    1
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The line from 1947 hasn't healed either. India and Pakistan have fought several wars, and now they both have the atomic bomb.",
+     "es": "La línea de 1947 tampoco se ha curado. La India y Pakistán han tenido varias guerras, y ahora los dos tienen la bomba atómica."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     78,
+     26,
+     3.4
+    ],
+    "to": [
+     74.5,
+     31.5,
+     4.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Since 1947",
+     "es": "Desde 1947"
+    },
+    "marks": [
+     {
+      "at": [
+       74.34,
+       31.55
+      ],
+      "label": {
+       "en": "Lahore",
+       "es": "Lahore"
+      }
+     },
+     {
+      "at": [
+       77.209,
+       28.614
+      ],
+      "label": {
+       "en": "Delhi",
+       "es": "Delhi"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 2007 somebody at the Election Commission looks through the old papers, and finds a teacher's name. He is ninety. He hasn't missed one single election.",
+     "es": "En 2007 alguien de la Comisión Electoral busca en los papeles viejos y encuentra el nombre de un maestro. Tiene noventa años. No se ha saltado ni unas elecciones."
+    }
+   ],
+   "image": "stamp",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.25,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In November 2022 he is a hundred and five, and he can't walk to the school. So they bring the paper to his house. His thirty-fourth vote. Three days later, he dies.",
+     "es": "En noviembre de 2022 tiene ciento cinco años, y no puede ir andando a la escuela. Así que le llevan la papeleta a casa. Su voto número treinta y cuatro. Tres días después, muere."
+    }
+   ],
+   "image": "home",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "At the next election, six hundred and forty-two million people voted. More than ever before, anywhere on Earth. All of them with a little ink on one finger.",
+     "es": "En las siguientes elecciones generales votaron seiscientos cuarenta y dos millones de personas. Más que nunca, en ningún lugar del mundo. Todas con un poco de tinta en un dedo."
+    }
+   ],
+   "image": "stamp",
+   "from": [
+    0.2,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.3,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It began with a man who had to go to work, and asked if he could be first.",
+     "es": "Empezó con un hombre que tenía que ir a trabajar, y preguntó si podía ser el primero."
+    }
+   ],
+   "image": "kail",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.5
+  }
+ ]
+}
