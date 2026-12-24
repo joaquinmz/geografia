@@ -293,7 +293,7 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
         {started && !ended && !shot.title && (
           <div className="absolute inset-x-5 top-0" style={{ paddingTop: 'calc(env(safe-area-inset-top, 0px) + 18px)' }}>
             {chapterNew && (
-              <p key={`c${shot.t0}`} className="film-line font-serif text-2xl font-semibold text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">{say(shot.chapter!)}</p>
+              <p key={`c${shot.t0}`} className="film-line font-serif text-2xl font-semibold text-white [text-shadow:0_0_3px_rgba(0,0,0,0.95),0_2px_14px_rgba(0,0,0,0.95)]">{say(shot.chapter!)}</p>
             )}
             {shot.map?.date && (
               <p key={shot.t0} className="film-line w-fit rounded-lg bg-slate-950/70 px-3 py-1 font-serif text-xl font-semibold text-amber-200">{say(shot.map.date)}</p>

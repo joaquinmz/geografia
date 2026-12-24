@@ -1,0 +1,642 @@
+{
+ "id": "31-jemeres",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Khmer Empire": "#c9973a"
+ },
+ "images": {
+  "selva": {
+   "file": "Ta_Phrom,_Angkor,_Camboya,_2013-08-16,_DD_01.JPG",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Ta Prohm, Angkor",
+    "es": "Ta Prohm, Angkor"
+   }
+  },
+  "delaporte": {
+   "file": "View_of_the_West_Entrance_of_Angkor_Wat_by_Delaporte_1873.jpg",
+   "author": "Louis Delaporte",
+   "license": "Public domain",
+   "caption": {
+    "en": "Angkor Wat, drawn by Louis Delaporte, 1873",
+    "es": "Angkor Wat, dibujo de Louis Delaporte, 1873"
+   }
+  },
+  "foto1866": {
+   "file": "Angkor1866.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Angkor Wat, photographed in 1866",
+    "es": "Angkor Wat, fotografiado en 1866"
+   }
+  },
+  "amanecer": {
+   "file": "Angkor_sunrise.JPG",
+   "author": "Magentic Manifestations",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Sunrise at Angkor Wat",
+    "es": "Amanecer en Angkor Wat"
+   }
+  },
+  "foso": {
+   "file": "Angkor_Wat,_foso_03.jpg",
+   "author": "LBM1948",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The moat of Angkor Wat",
+    "es": "El foso de Angkor Wat"
+   }
+  },
+  "aire": {
+   "file": "Angkor-Wat-from-the-air.JPG",
+   "author": "Charles J Sharp",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "Angkor Wat from the air",
+    "es": "Angkor Wat desde el aire"
+   }
+  },
+  "surya": {
+   "file": "Suryavarman_II_Angkor_Wat_0869.jpg",
+   "author": "Michael Gunther",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "King Suryavarman II, carved at Angkor Wat",
+    "es": "El rey Suryavarman II, tallado en Angkor Wat"
+   }
+  },
+  "espacio": {
+   "file": "Angkor_Ruins_from_Space.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Angkor from space",
+    "es": "Angkor desde el espacio"
+   }
+  },
+  "mercado": {
+   "file": "Bayonmarket01.JPG",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A market, carved at the Bayon",
+    "es": "Un mercado, tallado en el Bayón"
+   }
+  },
+  "casa": {
+   "file": "Angkor_-_Bayon_-_052_At_Home_(8581882636).jpg",
+   "author": "Photo Dharma",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "At home, carved at the Bayon",
+    "es": "En casa, tallado en el Bayón"
+   }
+  },
+  "naval": {
+   "file": "Naval_Battle_Bayon1108.jpg",
+   "author": "Michael Gunther",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The naval battle, carved at the Bayon",
+    "es": "La batalla naval, tallada en el Bayón"
+   }
+  },
+  "rey": {
+   "file": "Jayavarman_VII_Guimet_90508_3.jpg",
+   "author": "Vassil",
+   "license": "Public domain",
+   "caption": {
+    "en": "King Jayavarman VII (Guimet Museum)",
+    "es": "El rey Jayavarman VII (Museo Guimet)"
+   }
+  },
+  "caras": {
+   "file": "Prasat_Bayon_2014.JPG",
+   "author": "Dmitry A. Mottl",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Bayon",
+    "es": "El Bayón"
+   }
+  },
+  "naga": {
+   "file": "Angkor_Wat_naga_and_guardian_lion.JPG",
+   "author": "Hzh",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A stone naga, the serpent with many heads, Angkor Wat",
+    "es": "Un naga de piedra, la serpiente de muchas cabezas, Angkor Wat"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In 1860, a French traveller came out of the forest of Cambodia, and saw five stone towers.",
+     "es": "En 1860, un viajero francés salió de la selva de Camboya y vio cinco torres de piedra."
+    }
+   ],
+   "image": "selva",
+   "from": [
+    0.55,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "music": "10_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "He wrote that it was grander than anything left to us by Greece or Rome. And in Europe, they said that he had discovered a lost city.",
+     "es": "Escribió que era más grandioso que todo lo que nos dejaron Grecia o Roma. Y en Europa dijeron que había descubierto una ciudad perdida."
+    }
+   ],
+   "image": "delaporte",
+   "from": [
+    0.25,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There were monks living in it.",
+     "es": "Dentro vivían unos monjes."
+    }
+   ],
+   "image": "foto1866",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.35,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.6
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Angkor",
+    "es": "Angkor"
+   },
+   "subtitle": {
+    "en": "Lost to whom?",
+    "es": "¿Perdida para quién?"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "The people who built it were the Khmer. In 802, one of their princes went up a mountain, and declared himself ruler of the universe.",
+     "es": "Quienes la levantaron fueron los jemeres. En el año 802, uno de sus príncipes subió a una montaña y se proclamó soberano del universo."
+    }
+   ],
+   "map": {
+    "year": 1150,
+    "from": [
+     95,
+     22,
+     2.8
+    ],
+    "to": [
+     103.87,
+     13.41,
+     5
+    ],
+    "marks": [
+     {
+      "at": [
+       103.87,
+       13.41
+      ],
+      "label": {
+       "en": "Angkor",
+       "es": "Angkor"
+      }
+     }
+    ],
+    "date": {
+     "en": "802 to 1431",
+     "es": "802 a 1431"
+    }
+   },
+   "chapter": {
+    "en": "The stone",
+    "es": "La piedra"
+   },
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Three hundred years later, this king began his temple. All those fans are for him.",
+     "es": "Trescientos años después, este rey empezó su templo. Todos esos abanicos son para él."
+    }
+   ],
+   "image": "surya",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.3,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "It is the largest religious monument in the world. Thousands of people cut the stone, and carried it here, and carved it, by hand.",
+     "es": "Es el monumento religioso más grande del mundo. Miles de personas cortaron la piedra, la trajeron y la tallaron a mano."
+    }
+   ],
+   "image": "aire",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Most temples here look to the east, where the sun comes up. This one looks to the west. It was probably going to be his tomb.",
+     "es": "Casi todos los templos de aquí miran al este, por donde sale el sol. Este mira al oeste. Seguramente iba a ser su tumba."
+    }
+   ],
+   "image": "amanecer",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.45,
+    0.7
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "But the temple was only the middle of something. In 2007, scientists looked at it from the sky. Around it, there had been a city of a thousand square kilometres.",
+     "es": "Pero el templo solo era el centro de algo. En 2007, unos científicos lo estudiaron desde el cielo. Alrededor había una ciudad de mil kilómetros cuadrados."
+    }
+   ],
+   "image": "espacio",
+   "from": [
+    0.45,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.48,
+    0.38,
+    0.55
+   ],
+   "chapter": {
+    "en": "The city",
+    "es": "La ciudad"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "No city on Earth had ever covered so much ground. And do you see these lines? They are not roads. They are water.",
+     "es": "Ninguna ciudad había ocupado nunca tanto terreno. Y la recorría toda una red de agua."
+    }
+   ],
+   "image": "espacio",
+   "from": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.32,
+    0.36,
+    0.35
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The rain here comes all at once, and then it stops. So they built lakes, and canals, to keep the rain. In a good year, they had three harvests of rice.",
+     "es": "Aquí la lluvia llega toda de golpe y luego para. Así que hicieron lagos y canales para guardar la lluvia. Llegaron a tener tres cosechas de arroz al año."
+    }
+   ],
+   "image": "foso",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In August 1296, a Chinese diplomat arrived. His name was Zhou Daguan, and he was there to collect information. A polite word for that is “ambassador”.",
+     "es": "En agosto de 1296 llegó un diplomático chino. Se llamaba Zhou Daguan y venía a recoger información. La palabra educada es «embajador»."
+    }
+   ],
+   "image": "naga",
+   "from": [
+    0.4,
+    0.45,
+    1
+   ],
+   "to": [
+    0.3,
+    0.4,
+    0.6
+   ],
+   "ask": {
+    "q": {
+     "en": "He goes to the market. Something there surprises him. What?",
+     "es": "Va al mercado y algo le sorprende. ¿Qué?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "It is made of gold",
+       "es": "Es de oro"
+      },
+      "echo": {
+       "en": "The palace had plenty of gold. The market had mats on the ground.",
+       "es": "Oro había en el palacio. En el mercado había esteras en el suelo."
+      }
+     },
+     {
+      "text": {
+       "en": "It is run by women",
+       "es": "Lo llevan las mujeres"
+      },
+      "echo": {
+       "en": "Yes. He wrote it down.",
+       "es": "Sí. Y lo apuntó."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "“The people here who know how to trade”, he wrote, “are all women.”",
+     "es": "«Aquí, quienes saben comerciar», escribió, «son todas mujeres»."
+    }
+   ],
+   "image": "mercado",
+   "from": [
+    0.3,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.65,
+    0.65
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "There they are, on the wall of a temple, eight hundred years old. Somebody is buying. Somebody is cooking. Nobody in this picture is a king.",
+     "es": "Ahí están, en la pared de un templo de hace ochocientos años. En esta imagen nadie es rey."
+    }
+   ],
+   "image": "casa",
+   "from": [
+    0.35,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "In 1177, enemies from the coast came up the river, and across the lake. They looted the capital, and killed the king.",
+     "es": "En 1177, unos enemigos de la costa subieron por el río y cruzaron el lago. Saquearon la capital y mataron al rey."
+    }
+   ],
+   "image": "naval",
+   "from": [
+    0.4,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.65
+   ],
+   "chapter": {
+    "en": "The faces",
+    "es": "Las caras"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The man who threw them out was more than fifty. His face is calm. He was a Buddhist, and he built a hundred and two hospitals.",
+     "es": "El hombre que los echó tenía más de cincuenta años. Su cara es tranquila. Era budista, y construyó ciento dos hospitales."
+    }
+   ],
+   "image": "rey",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "music": "02_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "He also built this. Two hundred and sixteen giant faces, smiling, in every direction. Many people think that they are all him.",
+     "es": "También construyó esto. Doscientas dieciséis caras gigantes, sonriendo en todas direcciones. Muchos creen que todas son la suya."
+    }
+   ],
+   "image": "caras",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.35,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Then the rain changed. First there was far too much, and then, for years, there was almost none. The canals broke. Enemies came from the west. People began to move south.",
+     "es": "Luego cambió la lluvia. Primero cayó demasiada, y después casi nada. Los canales se rompieron. Llegaron enemigos del oeste. La gente empezó a irse al sur."
+    }
+   ],
+   "image": "foso",
+   "from": [
+    0.8,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "chapter": {
+    "en": "The forest",
+    "es": "La selva"
+   },
+   "music": "10_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "The houses had been made of wood, so they disappeared. The trees came back. But the great temple was never empty.",
+     "es": "Las casas eran de madera y desaparecieron. Volvieron los árboles. Pero el gran templo nunca se quedó vacío."
+    }
+   ],
+   "image": "selva",
+   "from": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Pilgrims came from as far away as Japan. In 1632, one of them spent the New Year here, and wrote his name.",
+     "es": "Venían peregrinos hasta de Japón. En 1632, uno de ellos celebró aquí el Año Nuevo, y quedó escrito su nombre."
+    }
+   ],
+   "image": "foto1866",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "So nobody discovered Angkor. The Khmer took the Frenchman there, and showed it to him.",
+     "es": "Así que nadie descubrió Angkor. Los jemeres se la enseñaron al francés."
+    }
+   ],
+   "image": "delaporte",
+   "from": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.6
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Today, the temple is on the flag of Cambodia.",
+     "es": "Hoy el templo está en la bandera de Camboya."
+    },
+    {
+     "en": "And there are still monks living in it.",
+     "es": "Y dentro sigue habiendo monjes."
+    }
+   ],
+   "image": "amanecer",
+   "from": [
+    0.6,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}

@@ -1,0 +1,718 @@
+{
+ "id": "22-islam",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Rashidun Caliphate": "#5f9a6a",
+  "Umayyad Caliphate": "#5f9a6a",
+  "Abbasid Caliphate": "#c9973f"
+ },
+ "images": {
+  "monte": {
+   "file": "Jabbal_An-Nour_-_Makkah_(2241558560).jpg",
+   "author": "Wal N.",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The mountain of the cave of Hira, Mecca",
+    "es": "El monte de la cueva de Hira, La Meca"
+   }
+  },
+  "cueva": {
+   "file": "Cave_Hira.jpg",
+   "author": "User Nazli",
+   "license": "Public domain",
+   "caption": {
+    "en": "The cave of Hira",
+    "es": "La cueva de Hira"
+   }
+  },
+  "coran": {
+   "file": "Birmingham_Quran_manuscript_full.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A very old Quran, Birmingham",
+    "es": "Un Corán muy antiguo, Birmingham"
+   }
+  },
+  "kaaba": {
+   "file": "Kaaba_Masjid_Haraam_Makkah.jpg",
+   "author": "Muhammad Mahdi Karim",
+   "license": "GFDL 1.2",
+   "caption": {
+    "en": "The Kaaba, Mecca",
+    "es": "La Kaaba, La Meca"
+   }
+  },
+  "medina": {
+   "file": "Quba_Mosque.JPG",
+   "author": "Adiput",
+   "license": "Public domain",
+   "caption": {
+    "en": "The mosque of Quba, Medina",
+    "es": "La mezquita de Quba, Medina"
+   }
+  },
+  "azul": {
+   "file": "Folio_from_a_Koran_(8th-9th_century).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "A page of the Quran, 8th or 9th century",
+    "es": "Una página del Corán, siglo VIII o IX"
+   }
+  },
+  "cupula": {
+   "file": "Dome_of_the_Rock_Jerusalem_2010.jpg",
+   "author": "Carlosgrebolledo",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Dome of the Rock, Jerusalem",
+    "es": "La Cúpula de la Roca, Jerusalén"
+   }
+  },
+  "mosaico": {
+   "file": "Damascus_Barada_Panel_of_Umayyad_Mosque_8131.jpg",
+   "author": "Dosseman",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Mosaic of the Great Mosque of Damascus",
+    "es": "Mosaico de la Gran Mezquita de Damasco"
+   }
+  },
+  "tours": {
+   "file": "Charles_Martel_at_Battle_of_Tours,_Great_Chronicles_of_France_(27686528435).jpg",
+   "author": "Levan Ramishvili",
+   "license": "Public domain",
+   "caption": {
+    "en": "The battle of Tours, medieval chronicle",
+    "es": "La batalla de Poitiers, crónica medieval"
+   }
+  },
+  "folio": {
+   "file": "Folio_from_the_\"Tashkent_Qur'an\"_MET_DP234018.jpg",
+   "author": "Unknown",
+   "license": "CC0",
+   "caption": {
+    "en": "A page of a giant Quran (Metropolitan Museum)",
+    "es": "Página de un Corán gigante (Museo Metropolitano)"
+   }
+  },
+  "escuela": {
+   "file": "Mustansiriyah_Madrasah_(29804968741).jpg",
+   "author": "David Stanley",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The Mustansiriya school, Baghdad",
+    "es": "La escuela Mustansiriya, Bagdad"
+   }
+  },
+  "astrolabio": {
+   "file": "Khalili_Collection_Islamic_Art_sci_0161.1_crop.jpg",
+   "author": "Khalili Collection",
+   "license": "CC BY-SA 3.0 igo",
+   "caption": {
+    "en": "Scientific instrument (Khalili Collection)",
+    "es": "Instrumento científico (Colección Khalili)"
+   }
+  },
+  "algebra": {
+   "file": "Man_Florence,_Ashburnham_1166_fol_12r.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Medieval scholars at work",
+    "es": "Sabios medievales trabajando"
+   }
+  },
+  "calle": {
+   "file": "شارع_المتنبي_صباحا.jpg",
+   "author": "Mondalawy",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Al-Mutanabbi, the street of the booksellers, Baghdad",
+    "es": "Al-Mutanabbi, la calle de los libreros, Bagdad"
+   }
+  }
+ },
+ "videos": {
+  "meca": {
+   "file": "Handelsplatz_Mekka.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/Handelsplatz_Mekka.webm/Handelsplatz_Mekka.webm.480p.vp9.webm",
+   "author": "ZDF/Terra X/Spiegel TV",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Mecca as a trading town (Terra X)",
+    "es": "La Meca, ciudad de comercio (Terra X)"
+   }
+  },
+  "roca": {
+   "file": "Dome_of_the_Rock_December_2019.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f4/Dome_of_the_Rock_December_2019.webm/Dome_of_the_Rock_December_2019.webm.480p.vp9.webm",
+   "author": "براء",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "The Dome of the Rock, Jerusalem",
+    "es": "La Cúpula de la Roca, Jerusalén"
+   }
+  },
+  "bagdad": {
+   "file": "Die_Gründung_Bagdads_im_8._Jahrhundert_(CC_BY-SA_4.0).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6e/Die_Gr%C3%BCndung_Bagdads_im_8._Jahrhundert_%28CC_BY-SA_4.0%29.webm/Die_Gr%C3%BCndung_Bagdads_im_8._Jahrhundert_%28CC_BY-SA_4.0%29.webm.480p.vp9.webm",
+   "author": "ZDF/Terra X/Gruppe 5",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The round city of Baghdad, reconstruction (Terra X)",
+    "es": "La ciudad redonda de Bagdad, reconstrucción (Terra X)"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "A mountain outside Mecca, in Arabia. The year is about 610. A man of forty has gone up there to be alone.",
+     "es": "Un monte a las afueras de La Meca, en Arabia. Es, más o menos, el año 610. Un hombre de cuarenta años ha subido para estar solo."
+    }
+   ],
+   "image": "monte",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.65
+   ],
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "According to Muslim tradition, an angel comes to him in this cave, holds him so tightly that he can hardly breathe, and gives him an order. One word.",
+     "es": "Según la tradición musulmana, un ángel se le aparece en esta cueva, lo aprieta tan fuerte que casi no puede respirar y le da una orden. Una sola palabra."
+    }
+   ],
+   "image": "cueva",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "“Read”, says the angel.",
+     "es": "«Lee», dice el ángel."
+    }
+   ],
+   "image": "coran",
+   "from": [
+    0.25,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.3,
+    0.45,
+    0.4
+   ],
+   "cut": "hit",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "And the man answers: “I cannot read.”",
+     "es": "Y el hombre contesta: «No sé leer.»"
+    }
+   ],
+   "image": "cueva",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.4
+   ],
+   "after": 1.3
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Islam",
+    "es": "El islam"
+   },
+   "subtitle": {
+    "en": "The first word",
+    "es": "La primera palabra"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "His name was Muhammad. He had lost both his parents by the age of six. He had married a rich older widow called Khadija, and he had worked in the caravan trade.",
+     "es": "Se llamaba Mahoma. A los seis años ya había perdido a su padre y a su madre. Se había casado con una mujer rica y mayor que él, Jadiya, y conocía el comercio de las caravanas."
+    }
+   ],
+   "video": "meca",
+   "start": 6,
+   "image": "monte",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The message",
+    "es": "El mensaje"
+   },
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "He ran home shaking. He thought that he was going mad. It was Khadija who believed him first.",
+     "es": "Volvió a casa aterrado. Creía que se estaba volviendo loco. La primera que le creyó fue Jadiya."
+    }
+   ],
+   "image": "cueva",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "His message was simple: there is only one God. But the holy house of Mecca had three hundred and sixty of them, and pilgrims were good for business.",
+     "es": "Su mensaje era sencillo: hay un solo Dios. Pero la casa sagrada de La Meca tenía trescientos sesenta ídolos, y los peregrinos traían dinero."
+    }
+   ],
+   "image": "kaaba",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "ask": {
+    "q": {
+     "en": "It is 622. Eleven men with swords are coming for him tonight. What does he do?",
+     "es": "Es el año 622. Once hombres con espadas vienen a por él esta noche. ¿Qué hace?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "He fights",
+       "es": "Lucha"
+      },
+      "echo": {
+       "en": "Not this time. He leaves in secret, while his cousin sleeps in his bed to fool them.",
+       "es": "Esta vez no. Se va en secreto, mientras su primo duerme en su cama para engañarlos."
+      }
+     },
+     {
+      "text": {
+       "en": "He escapes",
+       "es": "Huye"
+      },
+      "echo": {
+       "en": "Yes. In secret, while his cousin sleeps in his bed to fool them.",
+       "es": "Sí. En secreto, mientras su primo duerme en su cama para engañarlos."
+      }
+     }
+    ]
+   },
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "He hid in a cave for three days, and then he rode north to Medina. For Muslims, that journey is the beginning of time. Their calendar starts there.",
+     "es": "Se escondió tres días en una cueva y luego cabalgó al norte, hasta Medina. Para los musulmanes, ese viaje es el principio del tiempo: ahí empieza su calendario."
+    }
+   ],
+   "map": {
+    "year": 622,
+    "from": [
+     39.8,
+     22,
+     5.2
+    ],
+    "to": [
+     39.75,
+     23.3,
+     5.8
+    ],
+    "route": [
+     [
+      39.83,
+      21.42
+     ],
+     [
+      39.1,
+      22.3
+     ],
+     [
+      39.0,
+      23.4
+     ],
+     [
+      39.61,
+      24.47
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       39.83,
+       21.42
+      ],
+      "label": {
+       "en": "Mecca",
+       "es": "La Meca"
+      }
+     },
+     {
+      "at": [
+       39.61,
+       24.47
+      ],
+      "label": {
+       "en": "Medina",
+       "es": "Medina"
+      }
+     }
+    ],
+    "date": {
+     "en": "622 AD",
+     "es": "622 d. C."
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Eight years later, he came home, with ten thousand men. There was almost no fighting. Two years after that, he was dead.",
+     "es": "Ocho años después volvió a casa con diez mil hombres. Casi no hubo lucha. Dos años más tarde había muerto."
+    }
+   ],
+   "image": "medina",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.75
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "What happened next surprised everyone. The Romans and the Persians had been fighting each other for so long that they were both exhausted.",
+     "es": "Lo que pasó después sorprendió a todos. Los romanos y los persas llevaban tanto tiempo luchando entre sí que estaban agotados."
+    }
+   ],
+   "map": {
+    "year": 650,
+    "from": [
+     42,
+     29,
+     3.2
+    ],
+    "to": [
+     38,
+     31,
+     2.6
+    ],
+    "date": {
+     "en": "c. 650",
+     "es": "hacia el 650"
+    }
+   },
+   "chapter": {
+    "en": "The empire",
+    "es": "El imperio"
+   },
+   "music": "09_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "In a hundred years, the new religion had reached Spain on one side, and the edge of India on the other.",
+     "es": "En cien años, la nueva religión había llegado a España por un lado, y a las puertas de la India por el otro."
+    }
+   ],
+   "map": {
+    "year": 740,
+    "from": [
+     40,
+     31,
+     2.6
+    ],
+    "to": [
+     30,
+     32,
+     1.7
+    ],
+    "date": {
+     "en": "c. 740",
+     "es": "hacia el 740"
+    }
+   },
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In Jerusalem, they built this. It is the oldest Islamic building that is still standing.",
+     "es": "En Jerusalén levantaron esto. Es la obra de arquitectura islámica más antigua que sigue en pie."
+    }
+   ],
+   "video": "roca",
+   "start": 1,
+   "image": "cupula",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "And in Damascus, a wall of gold. There are trees, rivers and palaces, and not one person. They put their faith in words, not in faces. Even their coins had only writing on them.",
+     "es": "Y en Damasco, una pared de oro. Hay árboles, ríos y palacios, y ni una sola persona. Pusieron su fe en las palabras, no en las caras. Hasta sus monedas llevaban solo escritura."
+    }
+   ],
+   "image": "mosaico",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In the west, the Franks stopped them. In the east, in 751, they beat a Chinese army. And among the prisoners, there was a treasure.",
+     "es": "En el oeste los frenaron los francos. En el este, en el 751, derrotaron a un ejército chino. Y entre los prisioneros había un tesoro."
+    }
+   ],
+   "image": "tours",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.85
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Men who knew how to make paper.",
+     "es": "Hombres que sabían hacer papel."
+    }
+   ],
+   "image": "folio",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "cut": "hit",
+   "music": "02_parejo",
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "A new family of caliphs built a new capital, and they made it perfectly round. Baghdad. It would have a million people.",
+     "es": "Una nueva familia de califas construyó una capital nueva, y la hizo redonda del todo. Bagdad. Llegaría a tener un millón de habitantes."
+    }
+   ],
+   "video": "bagdad",
+   "start": 14,
+   "image": "escuela",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The books",
+    "es": "Los libros"
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Skins were expensive. Paper was cheap. For the first time, you could make a living just by writing books, and selling them.",
+     "es": "El pergamino era caro. El papel, barato. Por primera vez se podía vivir solo de escribir libros y venderlos."
+    }
+   ],
+   "image": "escuela",
+   "from": [
+    0.3,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So they went looking for everything that anyone had ever written, in Greek, in Persian, in the languages of India, and they put it into Arabic. The best translators were paid like football players.",
+     "es": "Así que buscaron todo lo que alguien hubiera escrito, en griego, en persa, en las lenguas de la India, y lo pasaron al árabe. A los mejores traductores les pagaban como a futbolistas."
+    }
+   ],
+   "image": "algebra",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "One of the scholars was called al-Khwarizmi. From the title of his book, we get the word “algebra”. And from his own name, “algorithm”.",
+     "es": "Uno de aquellos sabios se llamaba al-Juarismi. Del título de su libro viene la palabra «álgebra». Y de su propio nombre, «algoritmo»."
+    }
+   ],
+   "image": "astrolabio",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "This is Baghdad today: the street of the booksellers.",
+     "es": "Esto es Bagdad hoy: la calle de los libreros."
+    }
+   ],
+   "image": "calle",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.65
+   ],
+   "music": "10_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Fourteen centuries ago, a man in a cave said that he could not read.",
+     "es": "Hace catorce siglos, un hombre dijo en una cueva que no sabía leer."
+    },
+    {
+     "en": "Nearly two billion people now know that first word.",
+     "es": "Hoy casi dos mil millones de personas conocen aquella primera palabra."
+    }
+   ],
+   "image": "azul",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 4.0
+  }
+ ]
+}

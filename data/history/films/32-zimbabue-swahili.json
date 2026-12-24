@@ -1,0 +1,613 @@
+{
+ "id": "32-zimbabue-swahili",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Ming Dynasty": "#b8433a"
+ },
+ "images": {
+  "torre": {
+   "file": "Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg",
+   "author": "Andrew Moore",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The conical tower, Great Zimbabwe",
+    "es": "La torre cónica, Gran Zimbabue"
+   }
+  },
+  "muro": {
+   "file": "Wall_of_the_great_enclosure,_Great_Zimbabwe.JPG",
+   "author": "Jens Klinzing",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The wall of the Great Enclosure",
+    "es": "El muro del Gran Recinto"
+   }
+  },
+  "aire": {
+   "file": "Great-zim-aerial-looking-West.JPG",
+   "author": "Janice Bell",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Great Zimbabwe from the air",
+    "es": "Gran Zimbabue desde el aire"
+   }
+  },
+  "este": {
+   "file": "Eastern-enclosure-great-zimbabwe.jpg",
+   "author": "ctsnow",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The Eastern Enclosure, Great Zimbabwe",
+    "es": "El Recinto Oriental, Gran Zimbabue"
+   }
+  },
+  "pajaros": {
+   "file": "Soapstone_birds_on_pedestals.jpg",
+   "author": "James Theodore Bent",
+   "license": "Public domain",
+   "caption": {
+    "en": "The soapstone birds, 1890s",
+    "es": "Los pájaros de esteatita, década de 1890"
+   }
+  },
+  "kilwa": {
+   "file": "City_of_Kilwa,_1572.jpg",
+   "author": "Georg Braun and Frans Hogenberg",
+   "license": "Public domain",
+   "caption": {
+    "en": "Kilwa in 1572",
+    "es": "Kilwa en 1572"
+   }
+  },
+  "mezquita": {
+   "file": "Inside_the_great_mosque_of_Kilwa.jpg",
+   "author": "Robin Chew",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Inside the Great Mosque of Kilwa",
+    "es": "Dentro de la Gran Mezquita de Kilwa"
+   }
+  },
+  "ruinas": {
+   "file": "Kilwa-Kisiwani-ruins-tanzania.jpg",
+   "author": "CosMapi",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Ruins of Kilwa, Tanzania",
+    "es": "Ruinas de Kilwa, Tanzania"
+   }
+  },
+  "barca": {
+   "file": "Boat_Kilwa_Kisiwani.jpg",
+   "author": "Halidtz",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A boat at Kilwa",
+    "es": "Una barca en Kilwa"
+   }
+  },
+  "ceramica": {
+   "file": "British_Museum_Kilwa_pot_sherds.jpg",
+   "author": "Unknown",
+   "license": "CC0",
+   "caption": {
+    "en": "Broken pots found at Kilwa (British Museum)",
+    "es": "Trozos de vasijas de Kilwa (Museo Británico)"
+   }
+  },
+  "jirafa": {
+   "file": "Chen_Zhang's_painting_of_a_giraffe_and_its_attendant.jpg",
+   "author": "Chen Zhang",
+   "license": "Public domain",
+   "caption": {
+    "en": "A giraffe in China, by Chen Zhang",
+    "es": "Una jirafa en China, de Chen Zhang"
+   }
+  },
+  "zhenghe": {
+   "file": "《鄭和歸來》。_藝術家弗拉基米爾·科索夫_2018.jpg",
+   "author": "Vladimir Kosov",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The return of Zheng He, a modern painting",
+    "es": "El regreso de Zheng He, cuadro moderno"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In the 1970s, an archaeologist was working here, in southern Africa. A visitor might ask him the simplest question in the world.",
+     "es": "En los años setenta, un arqueólogo trabajaba aquí, en el sur de África. Cualquiera podía hacerle la pregunta más sencilla del mundo."
+    }
+   ],
+   "image": "torre",
+   "from": [
+    0.38,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.3,
+    0.6
+   ],
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Who built this?",
+     "es": "¿Quién construyó esto?"
+    },
+    {
+     "en": "He knew the answer. And he was told that if he said it in public, he would lose his job.",
+     "es": "Él sabía la respuesta. Y le avisaron de que, si la decía en público, perdería el trabajo."
+    }
+   ],
+   "image": "muro",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.75
+   ],
+   "cut": "hit",
+   "after": 1.4
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Great Zimbabwe",
+    "es": "Gran Zimbabue"
+   },
+   "subtitle": {
+    "en": "The forbidden answer",
+    "es": "La respuesta prohibida"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Look at it from the air. The great wall is eleven metres high. And there is nothing between the stones. No cement. Every piece holds the next one.",
+     "es": "Míralo desde el aire. El gran muro mide once metros de alto. Y entre las piedras no hay nada, ni una gota de cemento."
+    }
+   ],
+   "image": "aire",
+   "from": [
+    0.25,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "chapter": {
+    "en": "The house of stone",
+    "es": "La casa de piedra"
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Seven hundred years ago, up to ten thousand people lived around it. They kept cattle, and they worked with gold.",
+     "es": "Hace setecientos años vivían a su alrededor hasta diez mil personas. Tenían ganado y trabajaban el oro."
+    }
+   ],
+   "image": "muro",
+   "from": [
+    0.7,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "When people dug in the ground, they found glass beads, bowls from Persia, and plates from China.",
+     "es": "Cuando excavaron la tierra, encontraron cuentas de vidrio, cuencos de Persia y platos de China."
+    }
+   ],
+   "image": "este",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "China! How does a plate from China get here, to the middle of Africa? Follow the gold. It goes down to the sea, and then north along the coast.",
+     "es": "¡De China! ¿Cómo llega un plato chino hasta aquí, al interior de África? Sigue el oro. Baja al mar y luego sube por la costa."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     31,
+     -18,
+     3.6
+    ],
+    "to": [
+     36,
+     -14,
+     4.3
+    ],
+    "route": [
+     [
+      30.93,
+      -20.27
+     ],
+     [
+      34.74,
+      -20.15
+     ],
+     [
+      37.5,
+      -17.8
+     ],
+     [
+      40.9,
+      -15
+     ],
+     [
+      40.8,
+      -11.5
+     ],
+     [
+      39.52,
+      -8.96
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       30.93,
+       -20.27
+      ],
+      "label": {
+       "en": "Great Zimbabwe",
+       "es": "Gran Zimbabue"
+      }
+     },
+     {
+      "at": [
+       34.74,
+       -20.15
+      ],
+      "label": {
+       "en": "Sofala",
+       "es": "Sofala"
+      }
+     },
+     {
+      "at": [
+       39.52,
+       -8.96
+      ],
+      "label": {
+       "en": "Kilwa",
+       "es": "Kilwa"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 1400",
+     "es": "hacia 1400"
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is Kilwa, a city on an island. In 1331, a traveller who had seen half the world said that it was one of the most beautiful cities in it.",
+     "es": "Esto es Kilwa, una ciudad en una isla. En 1331, un viajero que había visto medio mundo dijo que era una de las ciudades más hermosas de la Tierra."
+    }
+   ],
+   "image": "kilwa",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.6
+   ],
+   "chapter": {
+    "en": "The coast",
+    "es": "La costa"
+   },
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Its people were African, and Muslim. They called themselves Swahili, the people of the coast. They built this mosque out of coral, from the sea.",
+     "es": "Su gente era africana y musulmana. Los llamaban suajilis, la gente de la costa. Esta mezquita la hicieron con coral."
+    }
+   ],
+   "image": "mezquita",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.55,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And they had learned a secret. For half the year, the wind blows towards India. Then it turns around, and brings you home.",
+     "es": "Y vivían de un secreto. Una parte del año, el viento sopla hacia la India. Luego da la vuelta y te trae a casa."
+    }
+   ],
+   "image": "barca",
+   "from": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.45,
+    0.65,
+    0.55
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "So gold and ivory went out. Cloth and plates came back. Even the coins of Kilwa have been found at Great Zimbabwe.",
+     "es": "Así que salían oro y marfil, y volvían telas y platos. Hasta en Gran Zimbabue han aparecido monedas de Kilwa."
+    }
+   ],
+   "image": "ceramica",
+   "from": [
+    0.2,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.35,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Then, one day, China came in person. Admiral Zheng He sailed with three hundred ships, and almost twenty-eight thousand men.",
+     "es": "Y un día, China vino en persona. El almirante Zheng He navegaba con trescientos barcos y casi veintiocho mil hombres."
+    }
+   ],
+   "image": "zhenghe",
+   "from": [
+    0.25,
+    0.6,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The visitors",
+    "es": "Los visitantes"
+   },
+   "music": "06_intenso",
+   "ask": {
+    "q": {
+     "en": "He takes home a present from Africa. What does the emperor get?",
+     "es": "Se lleva a casa un regalo de África. ¿Qué recibe el emperador?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "A lion",
+       "es": "Un león"
+      },
+      "echo": {
+       "en": "Close. Something with a longer neck.",
+       "es": "Casi. Algo con el cuello más largo."
+      }
+     },
+     {
+      "text": {
+       "en": "A giraffe",
+       "es": "Una jirafa"
+      },
+      "echo": {
+       "en": "Yes. All the way to China, by boat.",
+       "es": "Sí. Hasta China, en barco."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody at the court had seen a giraffe. They decided that it was a magic animal, and that it had come because the emperor was so good.",
+     "es": "En la corte creyeron que era un animal mágico, y que su llegada probaba que el cielo estaba con el emperador."
+    }
+   ],
+   "image": "jirafa",
+   "from": [
+    0.5,
+    0.68,
+    0.45
+   ],
+   "to": [
+    0.55,
+    0.62,
+    0.6
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "China stopped coming. The Portuguese arrived instead. In July 1505, they robbed Kilwa, and burned it to the ground.",
+     "es": "China dejó de venir. En su lugar llegaron los portugueses. En julio de 1505 saquearon Kilwa y la quemaron hasta los cimientos."
+    }
+   ],
+   "image": "ruinas",
+   "from": [
+    0.3,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "And by then, Great Zimbabwe was emptying too. We do not know why.",
+     "es": "Gran Zimbabue también acabó vacía. No sabemos por qué."
+    }
+   ],
+   "image": "este",
+   "from": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.6
+   ],
+   "chapter": {
+    "en": "The answer",
+    "es": "La respuesta"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "When Europeans took this country, they saw the walls, and said that Africans could never have done it. It had to be somebody else. Anybody else.",
+     "es": "Cuando los europeos se quedaron con este país, vieron los muros y dijeron que los africanos no podían haberlos hecho. Tenía que ser otro. Cualquier otro."
+    }
+   ],
+   "image": "torre",
+   "from": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "If Africans had built a city like this, why did they need to be ruled? So the answer became dangerous. It was cut from guidebooks, from school books, and from the radio.",
+     "es": "Si los africanos habían levantado una ciudad así, ¿por qué había que gobernarlos? La respuesta se volvió peligrosa. La quitaron de las guías, de los libros de texto y de la radio."
+    }
+   ],
+   "image": "muro",
+   "from": [
+    0.6,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.7,
+    0.45,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "But eight stone birds had been standing in those ruins. In 1980, the country became free. It put the bird on its flag, and it took a new name.",
+     "es": "Pero en aquellas ruinas había ocho pájaros de piedra. En 1980, el país logró la independencia. Puso el pájaro en su bandera y tomó un nombre nuevo."
+    }
+   ],
+   "image": "pajaros",
+   "from": [
+    0.51,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.51,
+    0.32,
+    0.6
+   ],
+   "music": "10_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Who built this? The ancestors of the Shona, who still live here. Now it is written on every map of the world.",
+     "es": "¿Quién construyó esto? Los antepasados de los shona, que siguen viviendo aquí. Hoy la respuesta sale en todos los mapas."
+    },
+    {
+     "en": "Zimbabwe. It means “house of stone”.",
+     "es": "Zimbabue. Significa «casa de piedra»."
+    }
+   ],
+   "image": "aire",
+   "from": [
+    0.25,
+    0.65,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}

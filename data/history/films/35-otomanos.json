@@ -1,0 +1,667 @@
+{
+ "id": "35-otomanos",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Ottoman Empire": "#b8433a"
+ },
+ "images": {
+  "mehmed": {
+   "file": "Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+   "author": "Gentile Bellini",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mehmed II, by Gentile Bellini",
+    "es": "Mehmed II, de Gentile Bellini"
+   }
+  },
+  "entrada": {
+   "file": "Zonaro_GatesofConst.jpg",
+   "author": "Fausto Zonaro",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mehmed enters Constantinople, by Fausto Zonaro",
+    "es": "Mehmed entra en Constantinopla, de Fausto Zonaro"
+   }
+  },
+  "osman": {
+   "file": "I_Osman.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Osman I, Ottoman miniature",
+    "es": "Osmán I, miniatura otomana"
+   }
+  },
+  "muros": {
+   "file": "Walls_of_Constantinople.JPG",
+   "author": "Bigdaddy1204",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The walls of Constantinople",
+    "es": "Las murallas de Constantinopla"
+   }
+  },
+  "canon": {
+   "file": "Dardanelles_Gun_Turkish_Bronze_15c.png",
+   "author": "The Land",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ottoman bronze gun of 1464",
+    "es": "Cañón otomano de bronce, 1464"
+   }
+  },
+  "barcos": {
+   "file": "Kusatma_Zonaro.jpg",
+   "author": "Fausto Zonaro",
+   "license": "Public domain",
+   "caption": {
+    "en": "The ships go over the hill, by Fausto Zonaro",
+    "es": "Los barcos cruzan la colina, de Fausto Zonaro"
+   }
+  },
+  "asedio": {
+   "file": "Siege_constantinople_bnf_fr2691.jpg",
+   "author": "Philippe de Mazerolles (attributed)",
+   "license": "Public domain",
+   "caption": {
+    "en": "The siege of 1453, French miniature",
+    "es": "El asedio de 1453, miniatura francesa"
+   }
+  },
+  "sofia": {
+   "file": "Hagia_Sophia_(228968325).jpeg",
+   "author": "Adli Wahid",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Hagia Sophia, Istanbul",
+    "es": "Santa Sofía, Estambul"
+   }
+  },
+  "nave": {
+   "file": "Gaspare_Fossati_-_Louis_Haghe_-_Vue_générale_de_la_grande_nef,_en_regardant_l'occident_(Hagia_Sophia_-_Ayasofya_Mosque_nave).jpg",
+   "author": "Gaspare Fossati and Louis Haghe",
+   "license": "Public domain",
+   "caption": {
+    "en": "Hagia Sophia as a mosque, 1852",
+    "es": "Santa Sofía como mezquita, 1852"
+   }
+  },
+  "patriarca": {
+   "file": "Gennadios_II_and_Mehmed_II.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Mehmed and the Greek patriarch, 20th-century mosaic",
+    "es": "Mehmed y el patriarca griego, mosaico del siglo XX"
+   }
+  },
+  "suleiman": {
+   "file": "EmperorSuleiman.jpg",
+   "author": "Circle of Titian",
+   "license": "Public domain",
+   "caption": {
+    "en": "Suleiman, circle of Titian",
+    "es": "Solimán, círculo de Tiziano"
+   }
+  },
+  "mezquita": {
+   "file": "Cour_mosquee_Suleymaniye_Istanbul.jpg",
+   "author": "Myrabella",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The mosque of Suleiman, Istanbul",
+    "es": "La mezquita de Solimán, Estambul"
+   }
+  },
+  "cena": {
+   "file": "Jean_Baptiste_Vanmour_-_Dinner_at_the_Palace_in_Honour_of_an_Ambassador_-_Google_Art_Project.jpg",
+   "author": "Jean Baptiste Vanmour",
+   "license": "Public domain",
+   "caption": {
+    "en": "Dinner for an ambassador, by J. B. Vanmour",
+    "es": "Cena para un embajador, de J. B. Vanmour"
+   }
+  },
+  "harput": {
+   "file": "Column_of_deportees_walking_through_Harput_vilayet_during_the_Armenian_genocide.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Armenians deported through Harput",
+    "es": "Armenios deportados, en Harput"
+   }
+  },
+  "ultimo": {
+   "file": "Sultanvahideddin.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The last sultan leaves his palace, 1922",
+    "es": "El último sultán deja su palacio, 1922"
+   }
+  }
+ },
+ "videos": {
+  "topkapi": {
+   "file": "İstanbul_-_Topkapı_Sarayı_-_II.Avlu_(Divan_Meydanı)_-_Mart_2013.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bc/%C4%B0stanbul_-_Topkap%C4%B1_Saray%C4%B1_-_II.Avlu_%28Divan_Meydan%C4%B1%29_-_Mart_2013.webm/%C4%B0stanbul_-_Topkap%C4%B1_Saray%C4%B1_-_II.Avlu_%28Divan_Meydan%C4%B1%29_-_Mart_2013.webm.480p.vp9.webm",
+   "author": "VikiPicture",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Topkapı Palace, Istanbul",
+    "es": "Palacio de Topkapi, Estambul"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "On the twenty-ninth of May, 1453, a young man of twenty-one rode into one of the most famous cities in the world. It was his.",
+     "es": "El 29 de mayo de 1453, un joven de veintiún años entró a caballo en una de las ciudades más famosas del mundo. Era suya."
+    }
+   ],
+   "image": "entrada",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "He walked through the ruined palace of the emperors. And he did not shout, or laugh. He said two lines of an old Persian poem.",
+     "es": "Caminó por el palacio en ruinas de los emperadores. No gritó ni se rio. Recitó dos versos de un viejo poema persa."
+    },
+    {
+     "en": "“The spider weaves the curtains in the palace of the kings.”",
+     "es": "«La araña teje las cortinas en el palacio de los reyes»."
+    }
+   ],
+   "image": "mehmed",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.45,
+    0.38,
+    0.6
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Ottomans",
+    "es": "Los otomanos"
+   },
+   "subtitle": {
+    "en": "The spider and the palace",
+    "es": "La araña y el palacio"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "His family had begun with a man called Osman, and a dream. Osman saw a tree grow out of his own body, until its shadow covered the world.",
+     "es": "Su familia empezó con un hombre llamado Osmán y un sueño. Osmán vio crecer un árbol de su propio cuerpo, hasta que su sombra cubrió el mundo."
+    }
+   ],
+   "image": "osman",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "chapter": {
+    "en": "The dream",
+    "es": "El sueño"
+   },
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "A hundred and fifty years later, the tree had grown around both sides of the sea. And in the middle, there was one hole. Constantinople.",
+     "es": "Siglo y medio después, el árbol había crecido a los dos lados del mar. Y en medio quedaba un hueco: Constantinopla."
+    }
+   ],
+   "map": {
+    "year": 1440,
+    "from": [
+     30,
+     39.5,
+     4.4
+    ],
+    "to": [
+     28,
+     40.5,
+     4.9
+    ],
+    "marks": [
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     },
+     {
+      "at": [
+       26.56,
+       41.68
+      ],
+      "label": {
+       "en": "Edirne",
+       "es": "Edirne"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 1450",
+     "es": "hacia 1450"
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "These walls had protected it for a thousand years. Behind them, there were only seven thousand soldiers left.",
+     "es": "Estas murallas la habían protegido durante mil años. Detrás solo quedaban siete mil soldados."
+    }
+   ],
+   "image": "muros",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.45,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Then an engineer called Orban came to see the emperor. He could make a gun bigger than any other. The emperor did not have the money.",
+     "es": "Entonces un ingeniero llamado Orbán fue a ver al emperador. Podía fabricar un cañón más grande que ninguno. El emperador no tenía dinero."
+    }
+   ],
+   "image": "canon",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "chapter": {
+    "en": "1453",
+    "es": "1453"
+   },
+   "music": "06_intenso",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "So Orban went to the sultan. The sultan did.",
+     "es": "Así que Orbán fue a ver al sultán. El sultán sí tenía."
+    }
+   ],
+   "image": "canon",
+   "from": [
+    0.15,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.17,
+    0.5,
+    0.5
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "The stones that it threw weighed as much as three men. But there was still the harbour, and a great iron chain across it. No ship could pass.",
+     "es": "Las piedras que lanzaba pesaban lo que tres hombres. Pero quedaba el puerto, cerrado con una gran cadena. Ningún barco podía pasar."
+    }
+   ],
+   "image": "asedio",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.65
+   ],
+   "ask": {
+    "q": {
+     "en": "You are Mehmed. How do you get your ships past the chain?",
+     "es": "Eres Mehmed. ¿Cómo pasas tus barcos al otro lado de la cadena?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Break it",
+       "es": "Romperla"
+      },
+      "echo": {
+       "en": "He tried to get through, and failed. Then he had a better idea.",
+       "es": "Lo intentó y no pudo. Luego tuvo una idea mejor."
+      }
+     },
+     {
+      "text": {
+       "en": "Go over the land",
+       "es": "Por tierra"
+      },
+      "echo": {
+       "en": "Yes. You think like a sultan.",
+       "es": "Sí. Piensas como un sultán."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "He put his ships on greased logs, and pulled them over a hill. In the morning, they were inside the harbour.",
+     "es": "Puso los barcos sobre troncos engrasados y los arrastró por encima de una colina, hasta dentro del puerto."
+    }
+   ],
+   "image": "barcos",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The city held for fifty-three days. The last emperor died in the fighting, and nobody ever found his body. Thousands of people were sold as slaves.",
+     "es": "La ciudad resistió cincuenta y tres días. El último emperador desapareció en la batalla. A miles de personas las vendieron como esclavas."
+    }
+   ],
+   "image": "asedio",
+   "from": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.35,
+    0.45,
+    0.6
+   ],
+   "music": "09_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "In the great church, he found one of his own men breaking the floor. He struck him with his sword. The people are yours, he said. The buildings are mine.",
+     "es": "En la gran iglesia encontró a uno de sus hombres rompiendo el suelo. Lo golpeó con la espada. El botín es vuestro, le dijo. Los edificios son míos."
+    }
+   ],
+   "image": "sofia",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.8
+   ],
+   "chapter": {
+    "en": "The city",
+    "es": "La ciudad"
+   },
+   "music": "10_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "The church became a mosque. But he also let the Greeks keep their own Church, and he invited artists from Italy. One of them painted his portrait.",
+     "es": "La iglesia se convirtió en mezquita. Pero dejó que los griegos conservaran su Iglesia, y llamó a artistas de Italia. Uno pintó su retrato."
+    }
+   ],
+   "image": "nave",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And he took a new title: Caesar of Rome. In his own eyes, the empire had not fallen. It had only changed owner.",
+     "es": "Y tomó un título nuevo: césar de Roma. A sus ojos, el imperio no había caído. Solo había cambiado de dueño."
+    }
+   ],
+   "image": "patriarca",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.4,
+    0.35,
+    0.65
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "He built his own palace, too. The spider would have to wait.",
+     "es": "También se construyó un palacio propio. La araña tendría que esperar."
+    }
+   ],
+   "video": "topkapi",
+   "start": 3,
+   "image": "cena",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Seventy years later, this was the sultan: Suleiman. His armies went as far as Vienna. There, it rained and rained, and the big guns got stuck in the mud.",
+     "es": "Setenta años después, el sultán era este: Solimán. Sus ejércitos llegaron hasta Viena. Llovió y llovió, y los grandes cañones se atascaron en el barro."
+    }
+   ],
+   "image": "suleiman",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.65
+   ],
+   "chapter": {
+    "en": "The shadow",
+    "es": "La sombra"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He wrote poems, too, and signed them “Lover”. He married a woman who had come to his palace as a slave. No sultan did such things.",
+     "es": "También escribía poemas, y los firmaba como «Amante». Se casó con una mujer de su harén, algo que los sultanes ya no hacían."
+    }
+   ],
+   "image": "mezquita",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Now the shadow of the tree covered three continents: from Hungary to Egypt, and from Algeria to Iraq.",
+     "es": "Ahora la sombra del árbol cubría tres continentes: de Hungría a Egipto y de Argelia a Irak."
+    }
+   ],
+   "map": {
+    "year": 1560,
+    "from": [
+     28,
+     44,
+     3.6
+    ],
+    "to": [
+     32,
+     33,
+     2.9
+    ],
+    "date": {
+     "en": "1560",
+     "es": "1560"
+    }
+   },
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "It took centuries to shrink. And as it died, in the First World War, it turned on its own people, and murdered the Armenians.",
+     "es": "Tardó siglos en encogerse. Y mientras moría, en la Primera Guerra Mundial, se volvió contra su propia gente y exterminó a los armenios."
+    }
+   ],
+   "image": "harput",
+   "from": [
+    0.45,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.45
+   ],
+   "music": "09_parejo",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "In November 1922, a man left by the back door of a palace in Istanbul. He was the last sultan, and he came from the family of Osman. Six hundred years, and always the same family.",
+     "es": "En noviembre de 1922, un hombre salió de un palacio de Estambul para no volver. Era el último sultán, y descendía de Osmán: seiscientos años de la misma familia."
+    }
+   ],
+   "image": "ultimo",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.8
+   ],
+   "music": "10_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Today the palace of the sultans is a museum. You can buy a ticket.",
+     "es": "Hoy el palacio de los sultanes es un museo. Puedes comprar una entrada."
+    },
+    {
+     "en": "He knew. On the best day of his life, he already knew.",
+     "es": "Él lo sabía. En el mejor día de su vida, ya lo sabía."
+    }
+   ],
+   "image": "mehmed",
+   "from": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.4
+   ],
+   "after": 4.0
+  }
+ ]
+}

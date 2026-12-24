@@ -1,0 +1,691 @@
+{
+ "id": "33-peste-negra",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Golden Horde": "#8a6a3a",
+  "Republic of Genoa": "#b8433a",
+  "Mamluk Sultanate": "#5f9a6a"
+ },
+ "images": {
+  "danza": {
+   "file": "Nuremberg_chronicles_-_Dance_of_Death_(CCLXIIIIv).jpg",
+   "author": "Michael Wolgemut",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Dance of Death, 1493",
+    "es": "La danza de la muerte, 1493"
+   }
+  },
+  "montes": {
+   "file": "Taldyk_pass_(3600_m).jpg",
+   "author": "Gustavo Jeronimo",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A mountain road in Kyrgyzstan",
+    "es": "Un camino de montaña en Kirguistán"
+   }
+  },
+  "caravana": {
+   "file": "Caravane_sur_la_Route_de_la_soie_-_Atlas_catalan.jpg",
+   "author": "Cresques Abraham",
+   "license": "Public domain",
+   "caption": {
+    "en": "A caravan, from the Catalan Atlas",
+    "es": "Una caravana, del Atlas catalán"
+   }
+  },
+  "caffa": {
+   "file": "THEODOSIA_01.jpg",
+   "author": "Qypchak",
+   "license": "Public domain",
+   "caption": {
+    "en": "The fortress of Caffa, Crimea",
+    "es": "La fortaleza de Caffa, Crimea"
+   }
+  },
+  "estrecho": {
+   "file": "Lo_stretto_di_Messina.jpg",
+   "author": "MarcoCrupi",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The strait of Messina, Sicily",
+    "es": "El estrecho de Mesina, Sicilia"
+   }
+  },
+  "triunfo": {
+   "file": "The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg",
+   "author": "Pieter Bruegel the Elder",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Triumph of Death, by Pieter Bruegel",
+    "es": "El triunfo de la muerte, de Pieter Brueghel"
+   }
+  },
+  "entierro": {
+   "file": "Doutielt3.jpg",
+   "author": "Pierart dou Tielt",
+   "license": "Public domain",
+   "caption": {
+    "en": "People of Tournai bury their dead, c. 1353",
+    "es": "Los vecinos de Tournai entierran a sus muertos, hacia 1353"
+   }
+  },
+  "hoguera": {
+   "file": "Doutielt1.jpg",
+   "author": "Pierart dou Tielt",
+   "license": "Public domain",
+   "caption": {
+    "en": "Jews burned alive during the plague, c. 1353",
+    "es": "Judíos quemados vivos durante la peste, hacia 1353"
+   }
+  },
+  "florencia": {
+   "file": "Francesco_Rosselli_(attribution)._Pianta_della_Catena,_1470.jpg",
+   "author": "Francesco Rosselli (attributed)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Florence in 1470",
+    "es": "Florencia en 1470"
+   }
+  },
+  "decameron": {
+   "file": "1916-a-tale-from-the-decameron-.jpg",
+   "author": "John William Waterhouse",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Tale from the Decameron, by J. W. Waterhouse",
+    "es": "Un cuento del Decamerón, de J. W. Waterhouse"
+   }
+  },
+  "revuelta": {
+   "file": "DeathWatTylerFull.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Peasants’ Revolt of 1381",
+    "es": "La revuelta campesina de 1381"
+   }
+  },
+  "bacteria": {
+   "file": "Yersinia_pestis_fluorescent.jpeg",
+   "author": "CDC",
+   "license": "Public domain",
+   "caption": {
+    "en": "Yersinia pestis under the microscope",
+    "es": "Yersinia pestis al microscopio"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "There is a graveyard in the mountains of Kyrgyzstan. The stones have names on them, and dates. And in two years, 1338 and 1339, there are suddenly far too many.",
+     "es": "En las montañas de Kirguistán hay un cementerio. Las lápidas llevan nombres y fechas. Y en dos años, 1338 y 1339, de pronto hay demasiadas."
+    }
+   ],
+   "image": "montes",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "music": "09_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "On some of them, there is one more word. Pestilence.",
+     "es": "En algunas hay una palabra más: pestilencia."
+    }
+   ],
+   "image": "danza",
+   "from": [
+    0.3,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.35,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.4
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Black Death",
+    "es": "La peste negra"
+   },
+   "subtitle": {
+    "en": "The answer in the teeth",
+    "es": "La respuesta en los dientes"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "From there, it probably travelled the way everything travelled, with the merchants.",
+     "es": "Desde allí viajó seguramente como viajaba todo, con los mercaderes."
+    }
+   ],
+   "image": "caravana",
+   "from": [
+    0.35,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.52,
+    0.6
+   ],
+   "chapter": {
+    "en": "The road",
+    "es": "El camino"
+   },
+   "music": "01_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Eight years later, it had reached the Black Sea.",
+     "es": "Ocho años después había llegado al mar Negro."
+    }
+   ],
+   "map": {
+    "year": 1300,
+    "from": [
+     72,
+     42,
+     3.4
+    ],
+    "to": [
+     42,
+     44,
+     3.4
+    ],
+    "route": [
+     [
+      76.5,
+      42.5
+     ],
+     [
+      66,
+      43.5
+     ],
+     [
+      54,
+      46
+     ],
+     [
+      46,
+      47
+     ],
+     [
+      39.5,
+      46.5
+     ],
+     [
+      35.38,
+      45.03
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       76.5,
+       42.5
+      ],
+      "label": {
+       "en": "Issyk-Kul",
+       "es": "Issyk-Kul"
+      }
+     },
+     {
+      "at": [
+       35.38,
+       45.03
+      ],
+      "label": {
+       "en": "Caffa",
+       "es": "Caffa"
+      }
+     }
+    ],
+    "date": {
+     "en": "1338 to 1346",
+     "es": "1338 a 1346"
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This was Caffa, an Italian port in Crimea. The story says that a Mongol army threw its own dead over these walls. The man who wrote that was not there.",
+     "es": "Esto era Caffa, un puerto italiano en Crimea. Cuentan que un ejército mongol lanzó a sus propios muertos por encima de estos muros. Quien lo escribió no estaba allí."
+    }
+   ],
+   "image": "caffa",
+   "from": [
+    0.35,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "It did not need an army. It needed a boat. In October 1347, twelve ships came into Sicily.",
+     "es": "No necesitaba un ejército. Necesitaba un barco. En octubre de 1347, doce naves llegaron a Sicilia."
+    }
+   ],
+   "image": "estrecho",
+   "from": [
+    0.2,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "By the next summer, it was in France, and in England. In 1349, a single ship took it to Norway.",
+     "es": "Al verano siguiente ya estaba en Francia y en Inglaterra. Y en 1349, un solo barco lo llevó a Noruega."
+    }
+   ],
+   "map": {
+    "year": 1300,
+    "from": [
+     13,
+     41,
+     3.8
+    ],
+    "to": [
+     12,
+     50,
+     2.9
+    ],
+    "marks": [
+     {
+      "at": [
+       15.55,
+       38.19
+      ],
+      "label": {
+       "en": "Messina",
+       "es": "Mesina"
+      }
+     },
+     {
+      "at": [
+       2.35,
+       48.86
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     },
+     {
+      "at": [
+       -0.12,
+       51.5
+      ],
+      "label": {
+       "en": "London",
+       "es": "Londres"
+      }
+     },
+     {
+      "at": [
+       5.32,
+       60.39
+      ],
+      "label": {
+       "en": "Bergen",
+       "es": "Bergen"
+      }
+     }
+    ],
+    "date": {
+     "en": "1347 to 1349",
+     "es": "1347 a 1349"
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It began with a swelling, under the arm. In Florence, they said that it grew as large as an apple. Then came the black spots. After that, you had a few days.",
+     "es": "Empezaba con un bulto en la axila. En Florencia decían que crecía hasta ser como una manzana. Luego salían manchas negras. Después te quedaban unos días."
+    }
+   ],
+   "image": "florencia",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.4,
+    0.8
+   ],
+   "chapter": {
+    "en": "The city",
+    "es": "La ciudad"
+   },
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In Siena, there was a man called Agnolo. He wrote down what he saw. Fathers left their children. Nobody would bury the dead, for money or for friendship.",
+     "es": "En Siena vivía un hombre llamado Agnolo, que escribió lo que veía. Los padres abandonaban a sus hijos. Nadie enterraba a los muertos, ni por dinero ni por amistad."
+    }
+   ],
+   "image": "entierro",
+   "from": [
+    0.4,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.6,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“And I, Agnolo”, he wrote, “buried my five children with my own hands.”",
+     "es": "«Y yo, Agnolo», escribió, «enterré a mis cinco hijos con mis propias manos»."
+    }
+   ],
+   "image": "entierro",
+   "from": [
+    0.6,
+    0.7,
+    0.65
+   ],
+   "to": [
+    0.5,
+    0.7,
+    0.5
+   ],
+   "cut": "hit",
+   "after": 2.0
+  },
+  {
+   "say": [
+    {
+     "en": "Between a third and a half of Europe died. In Cairo, more than a third. He believed that it was the end of the world, and so did everybody he knew.",
+     "es": "Murió entre un tercio y la mitad de Europa. En El Cairo, más de un tercio. Él creía que era el fin del mundo, y todos a su alrededor también."
+    }
+   ],
+   "image": "triunfo",
+   "from": [
+    0.2,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.65,
+    0.75
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "So they asked the question that you would ask. Why?",
+     "es": "Así que se hicieron la misma pregunta que te harías tú: ¿por qué?"
+    }
+   ],
+   "image": "danza",
+   "from": [
+    0.85,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "chapter": {
+    "en": "Why?",
+    "es": "¿Por qué?"
+   },
+   "music": "02_parejo",
+   "ask": {
+    "q": {
+     "en": "The best doctors in Paris give an answer. What do they blame?",
+     "es": "Los mejores médicos de París dan una respuesta. ¿A qué le echan la culpa?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Dirty water",
+       "es": "El agua sucia"
+      },
+      "echo": {
+       "en": "That would have been a better guess.",
+       "es": "Habría sido una idea mejor."
+      }
+     },
+     {
+      "text": {
+       "en": "The planets",
+       "es": "Los planetas"
+      },
+      "echo": {
+       "en": "Yes. The planets had poisoned the air.",
+       "es": "Sí. Los astros habían envenenado el aire."
+      }
+     }
+    ]
+   },
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "The doctors blamed the stars. The priests blamed sin. And ordinary people looked for somebody who lived closer.",
+     "es": "Los médicos culparon a las estrellas. Los curas, al pecado. Y la gente buscó a alguien que viviera más cerca."
+    }
+   ],
+   "image": "triunfo",
+   "from": [
+    0.6,
+    0.65,
+    0.6
+   ],
+   "to": [
+    0.3,
+    0.6,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They said that the Jews had poisoned the wells. In February 1349, in Strasbourg, they murdered about two thousand of them.",
+     "es": "Dijeron que los judíos habían envenenado los pozos. En febrero de 1349, en Estrasburgo, asesinaron a unos dos mil."
+    }
+   ],
+   "image": "hoguera",
+   "from": [
+    0.3,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.7
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Others ran away, and told each other stories. A writer from Florence put ten of them in a house in the country, and made a masterpiece.",
+     "es": "Otros huyeron y se contaron historias. Un escritor de Florencia metió a diez jóvenes en una casa de campo y escribió una obra maestra."
+    }
+   ],
+   "image": "decameron",
+   "from": [
+    0.25,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.55,
+    0.75
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "When it was over, there was plenty of land, and nobody to work on it. For the first time, a poor man could name his price.",
+     "es": "Cuando terminó, había tierra de sobra y nadie que la trabajara. Por primera vez, un pobre podía ponerle precio a su trabajo."
+    }
+   ],
+   "image": "revuelta",
+   "from": [
+    0.25,
+    0.65,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.75
+   ],
+   "chapter": {
+    "en": "After",
+    "es": "Después"
+   },
+   "music": "06_intenso",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "In England, the king made higher wages illegal. It did not work. Thirty years later, the poor marched on London.",
+     "es": "En Inglaterra, el rey prohibió subir los sueldos. No funcionó. Treinta años después, los pobres marcharon sobre Londres."
+    }
+   ],
+   "image": "revuelta",
+   "from": [
+    0.65,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And at Dubrovnik, somebody finally had a good idea. Ships had to wait before anybody came ashore. First thirty days, and later forty. In Italian, forty is “quaranta”. Quarantine.",
+     "es": "Y en Dubrovnik alguien tuvo por fin una buena idea. Los barcos debían esperar antes de desembarcar. Primero treinta días, luego cuarenta. De ahí viene «cuarentena»."
+    }
+   ],
+   "image": "estrecho",
+   "from": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.35,
+    0.5,
+    1
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "The real answer came in 1894, in Hong Kong. It was alive, and it was far too small to see. It travelled inside a flea.",
+     "es": "La verdadera respuesta llegó en 1894, en Hong Kong. Estaba viva y era demasiado pequeña para verla. Viajaba dentro de una pulga."
+    }
+   ],
+   "image": "bacteria",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.5
+   ],
+   "music": "09_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Then, in 2022, scientists looked inside the teeth of seven people from that graveyard in the mountains. And there it was.",
+     "es": "Y en 2022, unos científicos miraron dentro de los dientes de siete personas de aquel cementerio en las montañas. Y allí estaba."
+    },
+    {
+     "en": "Everybody who had asked why was already dead. But somebody had written the date on a stone.",
+     "es": "Todos los que habían preguntado por qué llevaban siglos muertos. Pero alguien había grabado la fecha en una piedra."
+    }
+   ],
+   "image": "montes",
+   "from": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}
