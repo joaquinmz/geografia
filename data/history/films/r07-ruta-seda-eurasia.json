@@ -43,7 +43,7 @@
     "es": "Una caravana en el Atlas catalán, 1375"
    }
   },
-  "cup": {
+  "cupv": {
    "file": "Green glass Roman cup unearthed at Eastern Han tomb, Guixian, China.jpg",
    "author": "John Hill",
    "license": "Public domain",
@@ -254,6 +254,7 @@
      39,
      3.4
     ],
+    "clear": 1,
     "date": {
      "en": "313",
      "es": "313"
@@ -349,7 +350,7 @@
      "es": "¿Qué llevaban? Mira esta copa. Es vidrio romano. Apareció en una tumba china."
     }
    ],
-   "image": "cup",
+   "image": "cupv",
    "from": [
     0.5,
     0.5,
@@ -357,8 +358,8 @@
    ],
    "to": [
     0.5,
-    0.4,
-    0.7
+    0.5,
+    0.8
    ],
    "after": 0.8,
    "chapter": {
@@ -406,6 +407,7 @@
      40,
      3.6
     ],
+    "clear": 1,
     "date": {
      "en": "138 BC",
      "es": "138 a. C."
@@ -478,6 +480,7 @@
      38,
      2.5
     ],
+    "clear": 1,
     "date": {
      "en": "100 AD",
      "es": "100 d. C."
@@ -734,6 +737,7 @@
      35,
      4.6
     ],
+    "clear": 1,
     "date": {
      "en": "313",
      "es": "313"
