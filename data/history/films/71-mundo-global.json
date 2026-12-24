@@ -1,0 +1,1144 @@
+{
+ "id": "71-mundo-global",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "China": "#b91c1c"
+ },
+ "images": {
+  "ship": {
+   "file": "Aerial photograph of a cargo ship.jpg",
+   "author": "Wilfredo Rafael Rodríguez Hernández",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A cargo ship from the air",
+    "es": "Un carguero desde el aire"
+   }
+  },
+  "ducks": {
+   "file": "Yellow rubber ducks.jpg",
+   "author": "Artem.G",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Rubber ducks",
+    "es": "Patitos de goma"
+   }
+  },
+  "duckb": {
+   "file": "Rubber Duck Reflection.jpg",
+   "author": "Nick Amoscato",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A rubber duck",
+    "es": "Un patito de goma"
+   }
+  },
+  "duck": {
+   "file": "Yellow rubber duck.jpg",
+   "author": "terri_bateman",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A rubber duck",
+    "es": "Un patito de goma"
+   }
+  },
+  "mcl": {
+   "file": "Malcolm McLean at railing, Port Newark, 1957 (7312751706).jpg",
+   "author": "Maersk Line",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Malcom McLean with his containers, 1960s",
+    "es": "Malcom McLean con sus contenedores, años sesenta"
+   }
+  },
+  "felix": {
+   "file": "2025-10-19 - EVER ALOT, Port of Felixstowe - 05.jpg",
+   "author": "Amanda Slater",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Unloading a ship at Felixstowe, England",
+    "es": "Descargando un barco en Felixstowe, Inglaterra"
+   }
+  },
+  "port": {
+   "file": "Containerhafen in Bremerhaven.jpg",
+   "author": "Wolfgang Kundel",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The port of Bremerhaven, Germany",
+    "es": "El puerto de Bremerhaven, Alemania"
+   }
+  },
+  "shang": {
+   "file": "Crowded Bund on summer evening.jpg",
+   "author": "Daniel Case",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Shanghai",
+    "es": "Shanghái"
+   }
+  },
+  "ebb": {
+   "file": "Curtis Ebbesmeyer-2.JPG",
+   "author": "NOAA",
+   "license": "Public domain",
+   "caption": {
+    "en": "Curtis Ebbesmeyer, with toys from the sea",
+    "es": "Curtis Ebbesmeyer, con juguetes del mar"
+   }
+  },
+  "web": {
+   "file": "The world’s first web server, exhibited at CERN in Geneva. DSC03299.jpg",
+   "author": "Peter Arnold",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The first web server, at CERN",
+    "es": "El primer servidor web, en el CERN"
+   }
+  },
+  "eur": {
+   "file": "Croatian euro coins (10).jpg",
+   "author": "European Commission",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Euro coins",
+    "es": "Monedas de euro"
+   }
+  },
+  "wtc": {
+   "file": "WTC smoking on 9-11.jpeg",
+   "author": "Flickr user Michael Foran",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "New York, 11 September 2001",
+    "es": "Nueva York, 11 de septiembre de 2001"
+   }
+  },
+  "leh": {
+   "file": "Lehman Brothers Times Square by David Shankbone.jpg",
+   "author": "David Shankbone",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Lehman Brothers, New York",
+    "es": "Lehman Brothers, Nueva York"
+   }
+  },
+  "rock": {
+   "file": "Northern Rock Queue.jpg",
+   "author": "Dominic Alves from Brighton, England",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "People queue to take out their money, England, 2007",
+    "es": "Gente haciendo cola para sacar su dinero, Inglaterra, 2007"
+   }
+  },
+  "phone": {
+   "file": "Hand held phones.JPG",
+   "author": "Ed Poor at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Two phones at the wheel",
+    "es": "Dos móviles al volante"
+   }
+  },
+  "agb": {
+   "file": "Day 4 Agbogloshie (25891029818).jpg",
+   "author": "Fairphone",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Pieces of old phones, Accra, Ghana",
+    "es": "Trozos de móviles viejos, Acra, Ghana"
+   }
+  },
+  "wuh": {
+   "file": "2020-3-20 黄冈送别山东援鄂医疗队 黄梅戏大剧院.jpg",
+   "author": "Walter Grassroot",
+   "license": "CC0",
+   "caption": {
+    "en": "Doctors in Huanggang, near Wuhan, March 2020",
+    "es": "Médicos en Huanggang, cerca de Wuhan, marzo de 2020"
+   }
+  },
+  "sign": {
+   "file": "COVID-19 highway sign in Toronto, March 2020.jpg",
+   "author": "EelamStyleZ",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Toronto, March 2020",
+    "es": "Toronto, marzo de 2020"
+   }
+  },
+  "shelf": {
+   "file": "Empty shelves at Coles during the COVID-19 pandemic in Brisbane, Australia.jpg",
+   "author": "Chris Olszewski",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A supermarket in Brisbane, Australia, 2020",
+    "es": "Un supermercado de Brisbane, Australia, 2020"
+   }
+  },
+  "given": {
+   "file": "Container Ship 'Ever Given' stuck in the Suez Canal, Egypt - March 24th, 2021 cropped.jpg",
+   "author": "Copernicus Sentinel data, Pierre Markuse",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The Ever Given across the canal, 24 March 2021",
+    "es": "El Ever Given cruzado en el canal, 24 de marzo de 2021"
+   }
+  },
+  "jam": {
+   "file": "Suez Canal traffic jam seen from space.jpg",
+   "author": "European Space Agency",
+   "license": "CC BY-SA 3.0 IGO",
+   "caption": {
+    "en": "Ships waiting, before and during the block",
+    "es": "Barcos esperando, antes y durante el atasco"
+   }
+  },
+  "sup": {
+   "file": "Sign about delivery bottlenecks due to March 2021 Suez Canal obstruction at German supermarket.jpg",
+   "author": "Marsupium",
+   "license": "CC0",
+   "caption": {
+    "en": "A supermarket in Germany, spring 2021",
+    "es": "Un supermercado de Alemania, primavera de 2021"
+   }
+  },
+  "ever": {
+   "file": "Ever Given IMO 9811000 C Hamburg 06-02-2023 (2).jpg",
+   "author": "Wolfgang Fricke",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The Ever Given in Hamburg, 2023",
+    "es": "El Ever Given en Hamburgo, 2023"
+   }
+  }
+ },
+ "videos": {
+  "paris": {
+   "file": "Paris agreement signed.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/64/Paris_agreement_signed.webm/Paris_agreement_signed.webm.480p.vp9.webm",
+   "author": "EU2016 Dutch presidency of the European Union",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The Paris Agreement, December 2015",
+    "es": "El Acuerdo de París, diciembre de 2015"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "The north Pacific, the tenth of January, 1992. There is a storm. A ship leans too far, and twelve containers go into the sea.",
+     "es": "El Pacífico norte, 10 de enero de 1992. Hay tormenta. Un barco se inclina demasiado, y doce contenedores caen al mar."
+    }
+   ],
+   "image": "ship",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "One of them breaks open. And twenty-eight thousand eight hundred bath toys come out.",
+     "es": "Uno se abre. Y salen veintiocho mil ochocientos juguetes de bañera."
+    }
+   ],
+   "image": "ducks",
+   "from": [
+    0.3,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "This is the story of the world you live in. And the one who is going to show it to you is a duck.",
+     "es": "Esta es la historia del mundo en el que vives. Y te la va a enseñar un pato."
+    }
+   ],
+   "image": "duckb",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.45
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The globalized world",
+    "es": "El mundo globalizado"
+   },
+   "subtitle": {
+    "en": "The journey of a duck",
+    "es": "El viaje de un pato"
+   },
+   "after": 2.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "The duck was made in China, for an American company. It left Hong Kong, on a ship from Taiwan, to be sold in the United States. That sounds normal to you.",
+     "es": "El pato se hizo en China, para una empresa estadounidense. Salió de Hong Kong, en un barco de Taiwán, para venderse en Estados Unidos. A ti te suena normal."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     120,
+     24,
+     3
+    ],
+    "to": [
+     165,
+     38,
+     1.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "January 1992",
+     "es": "Enero de 1992"
+    },
+    "route": [
+     [
+      114.2,
+      22.3
+     ],
+     [
+      128,
+      28
+     ],
+     [
+      145,
+      37
+     ],
+     [
+      162,
+      43
+     ],
+     [
+      178.1,
+      44.7
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       114.2,
+       22.3
+      ],
+      "label": {
+       "en": "Hong Kong",
+       "es": "Hong Kong"
+      }
+     },
+     {
+      "at": [
+       178.1,
+       44.7
+      ],
+      "label": {
+       "en": "The storm",
+       "es": "La tormenta"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The box",
+    "es": "La caja"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It wasn't, until this man. Malcom McLean had a trucking company. In 1956 he put fifty-eight metal boxes on an old ship, and sent them from New Jersey to Texas.",
+     "es": "No lo era, hasta este hombre. Malcom McLean tenía una empresa de camiones. En 1956 puso cincuenta y ocho cajas de metal en un barco viejo, y las mandó de Nueva Jersey a Texas."
+    }
+   ],
+   "image": "mcl",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.25,
+    0.35,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Until that day, men carried the cargo on board, piece by piece. It cost almost six dollars a ton. With the boxes, it cost sixteen cents.",
+     "es": "Hasta ese día, los hombres subían la carga a mano, pieza a pieza. Costaba casi seis dólares la tonelada. Con las cajas, costaba dieciséis centavos."
+    }
+   ],
+   "image": "felix",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Those sixteen cents changed the planet. If it costs almost nothing to move a thing, you can make it anywhere.",
+     "es": "Esos dieciséis centavos cambiaron el planeta. Si mover algo no cuesta casi nada, puedes hacerlo en cualquier sitio."
+    }
+   ],
+   "image": "port",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Whole cities grew because of it. In others, the factory closed.",
+     "es": "Hay ciudades enteras que crecieron por eso. En otras, cerró la fábrica."
+    }
+   ],
+   "image": "shang",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Ten months after the storm, on a beach in Sitka, Alaska, somebody finds ten little animals.",
+     "es": "Diez meses después de la tormenta, en una playa de Sitka, en Alaska, alguien encuentra diez animalitos."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     -170,
+     48,
+     2.2
+    ],
+    "to": [
+     -150,
+     53,
+     2.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "November 1992",
+     "es": "Noviembre de 1992"
+    },
+    "route": [
+     [
+      -181.9,
+      44.7
+     ],
+     [
+      -168,
+      47
+     ],
+     [
+      -152,
+      51
+     ],
+     [
+      -140,
+      55
+     ],
+     [
+      -135.34,
+      57.05
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -135.34,
+       57.05
+      ],
+      "label": {
+       "en": "Sitka",
+       "es": "Sitka"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Two nets",
+    "es": "Dos redes"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In Seattle, a scientist called Curtis Ebbesmeyer studies ocean currents. Now he has almost twenty-nine thousand toys floating around, and nobody is driving them.",
+     "es": "En Seattle, un científico llamado Curtis Ebbesmeyer estudia las corrientes del mar. Ahora tiene casi veintinueve mil juguetes flotando, y nadie los lleva."
+    }
+   ],
+   "image": "ebb",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So he builds a net of people. About a thousand beachcombers, who tell him what they find, and where.",
+     "es": "Así que monta una red de personas. Unos mil buscadores de playa, que le cuentan qué encuentran, y dónde."
+    }
+   ],
+   "image": "ebb",
+   "from": [
+    0.55,
+    0.7,
+    0.5
+   ],
+   "to": [
+    0.62,
+    0.68,
+    0.35
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In those same years, someone opens a much bigger net. Tim Berners-Lee invented the Web in Geneva, on this computer. In 1993 it was opened to everybody.",
+     "es": "Por esos mismos años, alguien abre una red mucho más grande. Tim Berners-Lee inventó la Web en Ginebra, en este ordenador. En 1993 se abrió para todo el mundo."
+    }
+   ],
+   "image": "web",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Things travel. Messages travel. And in Europe, so do people. Passport controls disappear, and on the first of January 2002, twelve countries wake up with the same coins.",
+     "es": "Viajan las cosas. Viajan los mensajes. Y en Europa, también las personas. Desaparecen los controles de pasaporte, y el 1 de enero de 2002 doce países se despiertan con las mismas monedas."
+    }
+   ],
+   "image": "eur",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Meanwhile the ducks go round the Pacific, once every three years. And some of them, Ebbesmeyer thinks, have gone north, into the ice.",
+     "es": "Mientras, los patos dan vueltas al Pacífico, una cada tres años. Y algunos, cree Ebbesmeyer, se han ido al norte, al hielo."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     -165,
+     45,
+     1.5
+    ],
+    "to": [
+     -168,
+     58,
+     1.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1995",
+     "es": "1995"
+    },
+    "route": [
+     [
+      [
+       -140,
+       55
+      ],
+      [
+       -155,
+       57
+      ],
+      [
+       -172,
+       53
+      ],
+      [
+       -190,
+       48
+      ],
+      [
+       -205,
+       40
+      ],
+      [
+       -185,
+       34
+      ],
+      [
+       -160,
+       34
+      ],
+      [
+       -138,
+       42
+      ],
+      [
+       -135,
+       50
+      ],
+      [
+       -140,
+       55
+      ]
+     ],
+     [
+      [
+       -172,
+       53
+      ],
+      [
+       -172,
+       59
+      ],
+      [
+       -168.8,
+       66
+      ],
+      [
+       -165,
+       72
+      ],
+      [
+       -150,
+       78
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -122.45,
+       47.27
+      ],
+      "label": {
+       "en": "Tacoma",
+       "es": "Tacoma"
+      }
+     }
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But if the door is open, it is open for everything.",
+     "es": "Pero si la puerta está abierta, está abierta para todo."
+    }
+   ],
+   "image": "duckb",
+   "from": [
+    0.5,
+    0.55,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "Open doors",
+    "es": "Puertas abiertas"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "On the eleventh of September, 2001, nineteen men take four planes full of people, and use them as weapons. Two thousand nine hundred and seventy-seven people die.",
+     "es": "El 11 de septiembre de 2001, diecinueve hombres secuestran cuatro aviones llenos de gente y los usan como armas. Mueren dos mil novecientas setenta y siete personas."
+    }
+   ],
+   "image": "wtc",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.7
+   ],
+   "after": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "In 2007, loans on American houses start to go bad. And in England, people queue in the street to take their money out of the bank.",
+     "es": "En 2007 empiezan a fallar las hipotecas de casas estadounidenses. Y en Inglaterra, la gente hace cola en la calle para sacar su dinero del banco."
+    }
+   ],
+   "image": "rock",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A year later, Lehman Brothers falls, in New York. A crisis can travel faster than any ship. It doesn't need a box.",
+     "es": "Un año después cae Lehman Brothers, en Nueva York. Una crisis viaja más rápido que cualquier barco. No necesita caja."
+    }
+   ],
+   "image": "leh",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 2003, the company that made the ducks offers a hundred dollars for every one that is found on the Atlantic coast. They have been in the sea for eleven years.",
+     "es": "En 2003, la empresa que hizo los patos ofrece cien dólares por cada uno que aparezca en la costa del Atlántico. Llevan once años en el mar."
+    }
+   ],
+   "image": "duck",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The colour",
+    "es": "El color"
+   },
+   "music": "09_parejo",
+   "ask": {
+    "q": {
+     "en": "What colour are you looking for?",
+     "es": "¿De qué color lo buscas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yellow",
+       "es": "Amarillo"
+      },
+      "echo": {
+       "en": "Then you will walk past it. The sun and the salt have turned them white.",
+       "es": "Entonces pasarás de largo. El sol y la sal los han vuelto blancos."
+      }
+     },
+     {
+      "text": {
+       "en": "White",
+       "es": "Blanco"
+      },
+      "echo": {
+       "en": "Yes. The sun and the salt have taken the yellow.",
+       "es": "Sí. El sol y la sal se han llevado el amarillo."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "By now you probably have a phone in your pocket. Since 2014, more than a billion are sold every year.",
+     "es": "A estas alturas ya llevas un móvil en el bolsillo. Desde 2014 se venden más de mil millones al año."
+    }
+   ],
+   "image": "phone",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "When they die, some of them travel again. These are in Ghana.",
+     "es": "Cuando se mueren, algunos vuelven a viajar. Estos están en Ghana."
+    }
+   ],
+   "image": "agb",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.55
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "And the air is like the sea. Nobody has a piece of it. In 2015, a hundred and ninety-six delegations agree, in Paris, to stop the planet from getting too hot. Agreeing was the easy part.",
+     "es": "Y el aire es como el mar. Nadie tiene un trozo. En 2015, ciento noventa y seis delegaciones acuerdan, en París, evitar que el planeta se caliente demasiado. Ponerse de acuerdo era lo fácil."
+    }
+   ],
+   "video": "paris",
+   "start": 4,
+   "map": {
+    "year": 2020,
+    "from": [
+     2.3,
+     48.9,
+     3
+    ],
+    "to": [
+     10,
+     40,
+     1.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "December 2015",
+     "es": "Diciembre de 2015"
+    },
+    "marks": [
+     {
+      "at": [
+       2.35,
+       48.85
+      ],
+      "label": {
+       "en": "Paris",
+       "es": "París"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "December 2019. Some people in Wuhan are ill. It is a virus, and it does what everything does now. It takes a plane.",
+     "es": "Diciembre de 2019. En Wuhan hay gente enferma. Es un virus, y hace lo que ahora hace todo. Coge un avión."
+    }
+   ],
+   "image": "wuh",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.35,
+    0.75,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Closed",
+    "es": "Cerrado"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In three months it is a pandemic. Cities stop, one after another.",
+     "es": "En tres meses es una pandemia. Las ciudades se paran, una detrás de otra."
+    }
+   ],
+   "image": "sign",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "More than seven million deaths have been counted. The real number is higher. And people discover how far away everything is made.",
+     "es": "Se han contado más de siete millones de muertes. El número real es mayor. Y la gente descubre lo lejos que se fabrica todo."
+    }
+   ],
+   "image": "shelf",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And then, on the twenty-third of March, 2021, a ship gets stuck in the Suez Canal. It is four hundred metres long. The canal isn't.",
+     "es": "Y entonces, el 23 de marzo de 2021, un barco se queda atascado en el canal de Suez. Mide cuatrocientos metros. El canal, no."
+    }
+   ],
+   "image": "given",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.46,
+    0.45
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The other ship",
+    "es": "El otro barco"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "For six days nothing goes through. Every white dot is a ship, waiting. More than four hundred of them.",
+     "es": "Durante seis días no pasa nada. Cada punto blanco es un barco, esperando. Más de cuatrocientos."
+    }
+   ],
+   "image": "jam",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“Dear customer,” says a supermarket in Germany. “Because of the problem in Suez, some things from Asia are missing.”",
+     "es": "«Querido cliente», dice un supermercado de Alemania. «Por el problema de Suez, faltan algunas cosas de Asia»."
+    }
+   ],
+   "image": "sup",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.92
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the end it was the moon that helped. A very high tide lifted it off the sand. And if you had been on the bank, you would have read a name on its side.",
+     "es": "Al final ayudó la luna. Una marea muy alta lo levantó de la arena. Y si hubieras estado en la orilla, habrías leído un nombre en su costado."
+    }
+   ],
+   "image": "ever",
+   "from": [
+    0.2,
+    0.45,
+    1
+   ],
+   "to": [
+    0.24,
+    0.47,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Evergreen. The same company that lost the ducks.",
+     "es": "Evergreen. La misma empresa que perdió los patos."
+    }
+   ],
+   "image": "ever",
+   "from": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "to": [
+    0.77,
+    0.52,
+    0.85
+   ],
+   "after": 1.4,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "“You can learn a lot from a duck on a beach,” says Curtis Ebbesmeyer.",
+     "es": "«Se puede aprender mucho de un pato en una playa», dice Curtis Ebbesmeyer."
+    }
+   ],
+   "image": "ebb",
+   "from": [
+    0.55,
+    0.25,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "quote": 1,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "About two thousand of those toys may still be going round the Pacific. We built a world where a box can get anywhere. They are the ones who fell out of it, and kept going.",
+     "es": "Puede que unos dos mil de esos juguetes sigan dando vueltas al Pacífico. Construimos un mundo en el que una caja llega a cualquier parte. Ellos son los que se cayeron, y siguieron."
+    }
+   ],
+   "image": "ship",
+   "from": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.6
+  }
+ ]
+}

@@ -1,0 +1,843 @@
+{
+ "id": "a-little-ice-age",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Sweden": "#1d4ed8",
+  "Swedish Empire": "#1d4ed8",
+  "Denmark": "#b91c1c",
+  "Denmark-Norway": "#b91c1c"
+ },
+ "images": {
+  "brue": {
+   "file": "Pieter Bruegel the Elder - Hunters in the Snow (Winter) - Google Art Project.jpg",
+   "author": "Pieter Bruegel the Elder",
+   "license": "Public domain",
+   "caption": {
+    "en": "«The Hunters in the Snow», by Pieter Bruegel, 1565",
+    "es": "«Los cazadores en la nieve», de Pieter Bruegel, 1565"
+   }
+  },
+  "hval": {
+   "file": "Hvalsey Church.jpg",
+   "author": "Number 57 at English Wikipedia",
+   "license": "CC0",
+   "caption": {
+    "en": "The church of Hvalsey, Greenland",
+    "es": "La iglesia de Hvalsey, Groenlandia"
+   }
+  },
+  "belt": {
+   "file": "Tåget över stora bält.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Swedish army on the frozen sea, 1658",
+    "es": "El ejército sueco sobre el mar helado, 1658"
+   }
+  },
+  "frost": {
+   "file": "16 The Frost Fair.JPG",
+   "author": "Rita Greer",
+   "license": "FAL",
+   "caption": {
+    "en": "The frost fair of 1684, painted by Rita Greer in 2009",
+    "es": "La feria del hielo de 1684, pintada por Rita Greer en 2009"
+   }
+  },
+  "skat": {
+   "file": "Reverend Robert Walker (1755 - 1808) Skating on Duddingston Loch.jpg",
+   "author": "Henry Raeburn",
+   "license": "Public domain",
+   "caption": {
+    "en": "A church minister, skating near Edinburgh, 1790s",
+    "es": "Un pastor protestante, patinando cerca de Edimburgo, hacia 1795"
+   }
+  },
+  "aver": {
+   "file": "Hendrick Avercamp - Winterlandschap met ijsvermaak.jpg",
+   "author": "Hendrick Avercamp",
+   "license": "Public domain",
+   "caption": {
+    "en": "Winter in Holland, by Hendrick Avercamp, around 1608",
+    "es": "Invierno en Holanda, de Hendrick Avercamp, hacia 1608"
+   }
+  },
+  "feb": {
+   "file": "Les Très Riches Heures du duc de Berry février.jpg",
+   "author": "Limbourg brothers",
+   "license": "Public domain",
+   "caption": {
+    "en": "February, in the book of hours of the duke of Berry, 15th century",
+    "es": "Febrero, en el libro de horas del duque de Berry, siglo XV"
+   }
+  },
+  "sein": {
+   "file": "La Seine le 3 Janvier 1880 - Vue du quai Saint-Michel.jpg",
+   "author": "Auguste Hippolyte Collard",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Seine, Paris, 3 January 1880",
+    "es": "El Sena, París, 3 de enero de 1880"
+   }
+  },
+  "venne": {
+   "file": "Winter (Adriaen van de Venne).jpg",
+   "author": "Adriaen van de Venne",
+   "license": "Public domain",
+   "caption": {
+    "en": "Winter, by Adriaen van de Venne, 17th century",
+    "es": "Invierno, de Adriaen van de Venne, siglo XVII"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Three men come home. They have been out all day, with a crowd of dogs. And all that they have caught is this. One thin fox.",
+     "es": "Tres hombres vuelven a casa. Han estado fuera todo el día, con un montón de perros. Y lo único que han cazado es esto. Un zorro flaco."
+    }
+   ],
+   "image": "brue",
+   "from": [
+    0.25,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.27,
+    0.66,
+    0.45
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody looks at them. Not even the dogs are happy. This is 1565, and almost nobody before had painted the cold like this.",
+     "es": "Nadie los mira. Ni los perros están contentos. Es 1565, y pocas veces hasta entonces había pintado alguien así el frío."
+    }
+   ],
+   "image": "brue",
+   "from": [
+    0.2,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "",
+     "es": ""
+    }
+   ],
+   "title": [
+    "The Little Ice Age",
+    "La Pequeña Edad de Hielo"
+   ],
+   "subtitle": [
+    "Less than one degree",
+    "Menos de un grado"
+   ],
+   "image": "venne",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "It didn't come in one night. Bruegel had no thermometer. Nobody had. There were only people who noticed small things. The harvest is late. The harbour is shut. The grandfather says that it wasn't like this.",
+     "es": "No llegó en una noche. Bruegel no tenía termómetro. Nadie lo tenía. Solo había gente que notaba cosas pequeñas. La cosecha viene tarde. El puerto está cerrado. El abuelo dice que antes no era así."
+    }
+   ],
+   "image": "feb",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.35,
+    0.85,
+    0.4
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The last wedding",
+    "es": "La última boda"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The first who noticed were the ones who lived at the edge. Here, in Greenland. The Vikings had been here for four hundred years, with their cows, their churches, and their bishop.",
+     "es": "Los primeros en notarlo fueron los que vivían en el borde. Aquí, en Groenlandia. Los vikingos llevaban aquí cuatrocientos años, con sus vacas, sus iglesias y su obispo."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     -20,
+     62,
+     2.4
+    ],
+    "to": [
+     -42,
+     61.5,
+     4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1408",
+     "es": "1408"
+    },
+    "route": [
+     [
+      [
+       -21.9,
+       64.1
+      ],
+      [
+       -32,
+       62.5
+      ],
+      [
+       -42,
+       59.6
+      ],
+      [
+       -45.78,
+       60.83
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -21.9,
+       64.1
+      ],
+      "label": {
+       "en": "Iceland",
+       "es": "Islandia"
+      }
+     },
+     {
+      "at": [
+       -45.78,
+       60.83
+      ],
+      "label": {
+       "en": "Hvalsey",
+       "es": "Hvalsey"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In September 1408 there was a wedding in this church. Sigrid and Thorstein. We know who was there. We know that they were married as they should be, with witnesses.",
+     "es": "En septiembre de 1408 hubo una boda en esta iglesia. Sigrid y Thorstein. Sabemos quién estuvo. Sabemos que se casaron como es debido, con testigos."
+    }
+   ],
+   "image": "hval",
+   "from": [
+    0.4,
+    0.55,
+    1
+   ],
+   "to": [
+    0.7,
+    0.6,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And that is all. After that wedding, not one more word has reached us from the Vikings of Greenland. When ships came again, there were only walls. The couple had moved to Iceland. The cold wasn't the only reason. But every year the ice came closer to the door.",
+     "es": "Y eso es todo. Después de esa boda, no nos ha llegado ni una palabra más de los vikingos de Groenlandia. Cuando volvieron los barcos, solo quedaban paredes. Los novios se habían ido a Islandia. El frío no fue la única razón. Pero cada año el hielo estaba más cerca de la puerta."
+    }
+   ],
+   "image": "hval",
+   "from": [
+    0.7,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "Then it came south. Look at Holland, a few years after Bruegel. The canals are roads. Everybody is out. Rich, poor, a dog, a man who has just fallen over.",
+     "es": "Luego bajó al sur. Mirad Holanda, unos años después de Bruegel. Los canales son carreteras. Todo el mundo está fuera. Ricos, pobres, un perro, uno que se acaba de caer."
+    }
+   ],
+   "image": "aver",
+   "from": [
+    0.25,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.75,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The ice is a road",
+    "es": "El hielo es un camino"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A boat with a sail, on the ice. People get used to anything. But in the bad years the wheat is lost, and nobody can pay for the bread. The paintings don't show that. The people who bought paintings had bread.",
+     "es": "Un barco de vela, sobre el hielo. La gente se acostumbra a todo. Pero en los años malos el trigo se pierde, y el pan se pone por las nubes. Eso los cuadros no lo enseñan. Los que compraban cuadros tenían pan."
+    }
+   ],
+   "image": "venne",
+   "from": [
+    0.47,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.7,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And where some people see ice, a soldier sees a bridge. January 1658. The king of Sweden is on the wrong side of the water, with an army that is far from home. Copenhagen is over there, on its island, safe.",
+     "es": "Y donde unos ven hielo, un militar ve un puente. Enero de 1658. El rey de Suecia está en el lado malo del agua, con un ejército que está lejos de casa. Copenhague está allí, en su isla, a salvo."
+    }
+   ],
+   "map": {
+    "year": 1660,
+    "from": [
+     10.5,
+     55.6,
+     6
+    ],
+    "to": [
+     11,
+     55.4,
+     6.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "January 1658",
+     "es": "Enero de 1658"
+    },
+    "marks": [
+     {
+      "at": [
+       9.75,
+       55.56
+      ],
+      "label": {
+       "en": "The Swedes",
+       "es": "Los suecos"
+      }
+     },
+     {
+      "at": [
+       12.57,
+       55.68
+      ],
+      "label": {
+       "en": "Copenhagen",
+       "es": "Copenhague"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And then the sea freezes. All of it. An officer goes out at night, to try the ice.",
+     "es": "Y entonces se hiela el mar. Entero. Un oficial sale de noche, a probar el hielo."
+    }
+   ],
+   "image": "belt",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "He comes back, and says that perhaps it will hold. You are the king. What do you do?",
+     "es": "Vuelve, y dice que a lo mejor aguanta. Tú eres el rey. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Cross, everybody at once",
+       "es": "Cruzamos, todos a la vez"
+      },
+      "echo": {
+       "en": "It would break. A horse with a man on it weighs half a ton.",
+       "es": "Se rompería. Un caballo con su jinete pesa media tonelada."
+      }
+     },
+     {
+      "text": {
+       "en": "Cross, far apart, leading the horses",
+       "es": "Cruzamos, separados, a pie junto al caballo"
+      },
+      "echo": {
+       "en": "That is how you walk on ice. And that is how most of them arrived.",
+       "es": "Así se anda sobre el hielo. Y así llegó la mayoría."
+      }
+     },
+     {
+      "text": {
+       "en": "Wait for the ships",
+       "es": "Esperamos a los barcos"
+      },
+      "echo": {
+       "en": "What ships? They are frozen too.",
+       "es": "¿Qué barcos? También están helados."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "On the thirtieth of January they went. Two squadrons fell through, men and horses, and the water closed over them. The others walked round the hole. A week later they crossed the big one, at night, with half a metre of water on top of the ice.",
+     "es": "El treinta de enero salieron. Dos escuadrones se hundieron, hombres y caballos, y el agua se cerró encima. Los demás rodearon el agujero. Una semana después cruzaron el grande, con medio metro de agua por encima del hielo."
+    }
+   ],
+   "map": {
+    "year": 1660,
+    "from": [
+     10.2,
+     55.35,
+     7.2
+    ],
+    "to": [
+     11.5,
+     55.15,
+     7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "30 January – 15 February 1658",
+     "es": "30 de enero – 15 de febrero de 1658"
+    },
+    "route": [
+     [
+      [
+       9.75,
+       55.56
+      ],
+      [
+       9.85,
+       55.4
+      ],
+      [
+       10.39,
+       55.4
+      ],
+      [
+       10.79,
+       55.31
+      ],
+      [
+       10.8,
+       54.95
+      ],
+      [
+       11.14,
+       54.83
+      ],
+      [
+       12.0,
+       54.95
+      ],
+      [
+       12.05,
+       55.3
+      ],
+      [
+       12.57,
+       55.68
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       10.39,
+       55.4
+      ],
+      "label": {
+       "en": "Odense",
+       "es": "Odense"
+      }
+     },
+     {
+      "at": [
+       12.57,
+       55.68
+      ],
+      "label": {
+       "en": "Copenhagen",
+       "es": "Copenhague"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Denmark had walls, and ships, and cannons. Nobody had thought of closing the sea. It gave up a large part of its land to make them go home. That is why the south of Sweden is Swedish. Because of two weeks of frost.",
+     "es": "Dinamarca tenía murallas, y barcos, y cañones. A nadie se le había ocurrido cerrar el mar. Entregó buena parte de su tierra para que se fueran. Por eso el sur de Suecia es sueco. Por dos semanas de helada."
+    }
+   ],
+   "image": "belt",
+   "from": [
+    0.35,
+    0.8,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.7,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In London they took it better. In 1684, the coldest winter that England has ever measured, the Thames was a street. There were shops, horses, puppets. And a printer who had carried his press onto the ice.",
+     "es": "En Londres se lo tomaron mejor. En 1684, el invierno más frío que se ha medido en Inglaterra, el Támesis era una calle. Había tiendas, caballos, marionetas. Y un impresor que había llevado su prensa al hielo."
+    }
+   ],
+   "image": "frost",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.75,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The fair",
+    "es": "La feria"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He sold cards with your name on them, for sixpence. Even the king bought one. Printed on the ice.",
+     "es": "Vendía tarjetas con tu nombre, a seis peniques. Hasta el rey compró una. Impresa sobre el hielo."
+    }
+   ],
+   "image": "frost",
+   "from": [
+    0.25,
+    0.8,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.75,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And here is the strange part. Two years later, England had one of the mildest winters in its history. That is how climate changes. It doesn't go down like a lift. It is like a drunk man on the stairs.",
+     "es": "Y ahora, lo raro. Dos años después, Inglaterra tuvo uno de los inviernos más suaves de su historia. Así cambia el clima. No baja como un ascensor. Baja como un borracho por una escalera."
+    }
+   ],
+   "image": "skat",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.35,
+    0.55
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "So who did it? People had an answer. They looked for a witch. It took scientists centuries to look for something else.",
+     "es": "¿Y quién tuvo la culpa? La gente tenía una respuesta. Buscaban a una bruja. Los científicos tardaron siglos en buscar otra cosa."
+    }
+   ],
+   "image": "brue",
+   "from": [
+    0.8,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.7,
+    0.25,
+    0.45
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Who did it?",
+    "es": "¿Quién fue?"
+   },
+   "music": "07_parejo",
+   "ask": {
+    "q": {
+     "en": "What would you say?",
+     "es": "¿Tú qué dirías?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The sun",
+       "es": "El sol"
+      },
+      "echo": {
+       "en": "It was quieter for a time, with almost no spots. But the cold had begun before.",
+       "es": "Estuvo más tranquilo una temporada, casi sin manchas. Pero el frío había empezado antes."
+      }
+     },
+     {
+      "text": {
+       "en": "The volcanoes",
+       "es": "Los volcanes"
+      },
+      "echo": {
+       "en": "A big eruption covers the sun for a year or two. And there were several, one after another.",
+       "es": "Una gran erupción tapa el sol un año o dos. Y hubo varias, una detrás de otra."
+      }
+     },
+     {
+      "text": {
+       "en": "Us",
+       "es": "Nosotros"
+      },
+      "echo": {
+       "en": "Perhaps a little. After the great plagues, forests grew where there had been fields. It is still discussed.",
+       "es": "Quizá un poco. Tras las grandes epidemias crecieron bosques donde había campos. Todavía se discute."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Probably a bit of everything. And it wasn't the whole planet at the same time. Here it was one century, there another. In the north of the world, the difference was less than one degree.",
+     "es": "Probablemente, un poco de todo. Y no fue en todo el planeta a la vez. Aquí fue en un siglo, allí en otro. En el norte del mundo, la diferencia fue de menos de un grado."
+    }
+   ],
+   "map": {
+    "year": 1600,
+    "from": [
+     -20,
+     45,
+     1.4
+    ],
+    "to": [
+     10,
+     50,
+     1.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1300 – 1850",
+     "es": "1300 – 1850"
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Less than one degree. You wouldn't notice it in this room. And it closed a sea, it moved a border, and it left a church without people.",
+     "es": "Menos de un grado. En esta habitación ni lo notarías. Y cerró un mar, movió una frontera, y dejó una iglesia sin gente."
+    }
+   ],
+   "image": "aver",
+   "from": [
+    0.6,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The last fair on the Thames was in 1814. It lasted four days, and somebody walked an elephant across. Then they pulled down the old bridge, the river ran faster, and the winters were softer. It has never frozen like that again.",
+     "es": "La última feria del Támesis fue en 1814. Duró cuatro días, y alguien cruzó con un elefante. Luego derribaron el puente viejo, el río corrió más deprisa, y los inviernos se suavizaron. No ha vuelto a helarse así."
+    }
+   ],
+   "map": {
+    "year": 1820,
+    "from": [
+     -0.6,
+     51.5,
+     7
+    ],
+    "to": [
+     -0.09,
+     51.508,
+     10.5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "February 1814",
+     "es": "Febrero de 1814"
+    },
+    "marks": [
+     {
+      "at": [
+       -0.09,
+       51.51
+      ],
+      "label": {
+       "en": "London",
+       "es": "Londres"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The end of winter",
+    "es": "El final del invierno"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "This is one of the last. Paris, January 1880. By now there is a photographer. And there are chimneys, on every roof.",
+     "es": "Este es uno de los últimos. París, enero de 1880. Ya hay fotógrafo. Y hay chimeneas, en todos los tejados."
+    }
+   ],
+   "image": "sein",
+   "from": [
+    0.3,
+    0.55,
+    1
+   ],
+   "to": [
+    0.75,
+    0.35,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Since then, the temperature of the planet has gone up by more than one degree. The whole planet, this time, and all at once. And now we have thermometers.",
+     "es": "Desde entonces, la temperatura del planeta ha subido más de un grado. Del planeta entero, esta vez, y todo a la vez. Y ahora sí tenemos termómetros."
+    }
+   ],
+   "image": "sein",
+   "from": [
+    0.85,
+    0.25,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "So look at them again, the three hunters. They are tired, and they look at the ground. From where they are, at the top of the hill, they are the only ones who could see the whole valley. They haven't noticed yet.",
+     "es": "Así que volved a mirarlos, a los tres cazadores. Están cansados, y miran al suelo. Desde donde están, en lo alto de la cuesta, son los únicos que podrían ver el valle entero. Todavía no se han dado cuenta."
+    }
+   ],
+   "image": "brue",
+   "from": [
+    0.32,
+    0.68,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

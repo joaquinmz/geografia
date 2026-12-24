@@ -1,0 +1,1134 @@
+{
+ "id": "70-fin-urss",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Union of Soviet Socialist Republics": "#b91c1c",
+  "Russian Federation": "#b91c1c",
+  "German Democratic Republic": "#b45309",
+  "Republic of Poland": "#b45309",
+  "Hungarian People's Republic": "#b45309",
+  "Socialist Republic of Romania": "#b45309",
+  "Czech Republic": "#b45309"
+ },
+ "images": {
+  "strip": {
+   "file": "Berlin Wall death strip, 1977.jpg",
+   "author": "George Garrigues (GeorgeLouis)",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Berlin Wall in 1977",
+    "es": "El Muro de Berlín en 1977"
+   }
+  },
+  "guard": {
+   "file": "Berliner Mauer, ostdeutscher Grenzer beobachtet Räumung des Kubat-Dreieck.jpg",
+   "author": "Neptuul",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "An East German guard looks over the wall",
+    "es": "Un guardia de Alemania Oriental mira por encima del muro"
+   }
+  },
+  "schab": {
+   "file": "Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg",
+   "author": "Thomas Lehmann",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "The press conference, 9 November 1989",
+    "es": "La rueda de prensa, 9 de noviembre de 1989"
+   }
+  },
+  "dpa": {
+   "file": "Dpa-Eilmeldung zum Mauerfall, 09.11.1989.jpg",
+   "author": "Writtenby",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The news, four minutes past seven",
+    "es": "La noticia, a las siete y cuatro"
+   }
+  },
+  "gdan": {
+   "file": "Strajk sierpniowy w Stoczni Gdańskiej im. Lenina 05.jpg",
+   "author": "Zygmunt Błażek",
+   "license": "CC BY-SA 3.0 pl",
+   "caption": {
+    "en": "The strike at the Gdańsk shipyard, 1980",
+    "es": "La huelga en los astilleros de Gdansk, 1980"
+   }
+  },
+  "kol": {
+   "file": "Kolejka.jpeg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A queue outside a shop in Poland",
+    "es": "Una cola delante de una tienda en Polonia"
+   }
+  },
+  "gorb": {
+   "file": "RIAN archive 485307 Mikhail Gorbachev.jpg",
+   "author": "Yuryi Abramochkin / Юрий Абрамочкин",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Mikhail Gorbachev",
+    "es": "Mijaíl Gorbachov"
+   }
+  },
+  "hon": {
+   "file": "Bundesarchiv Bild 183-1986-0421-044, Berlin, XI. SED-Parteitag, Erich Honecker.jpg",
+   "author": "Rainer Mittelstädt",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Erich Honecker, leader of East Germany",
+    "es": "Erich Honecker, líder de Alemania Oriental"
+   }
+  },
+  "plane": {
+   "file": "Airplane over the Baltic Way.jpeg",
+   "author": "Janina Kafemanaitė-Lesickienė",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Baltic chain from the road",
+    "es": "La cadena del Báltico desde la carretera"
+   }
+  },
+  "radio": {
+   "file": "Portable radio and badge for the Baltic unity from 1989, Latvia.JPG",
+   "author": "Scanned by Europeana 1989",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A radio from that day",
+    "es": "Una radio de aquel día"
+   }
+  },
+  "leip": {
+   "file": "Bundesarchiv Bild 183-1990-0922-002, Leipzig, Montagsdemonstration.jpg",
+   "author": "Friedrich Gahlbeck",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Monday in Leipzig",
+    "es": "Un lunes en Leipzig"
+   }
+  },
+  "born": {
+   "file": "Bundesarchiv Bild 183-1989-1118-028, Berlin, Grenzübergang Bornholmer Straße.jpg",
+   "author": "Lochmann, Hans Peter",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Bornholmer Strasse, November 1989",
+    "es": "Bornholmer Strasse, noviembre de 1989"
+   }
+  },
+  "chk": {
+   "file": "Bundesarchiv Bild 183-1989-1110-018, Berlin, Checkpoint Charlie, Nacht des Mauerfalls.jpg",
+   "author": "Klaus Oberst",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Checkpoint Charlie, the same night",
+    "es": "Checkpoint Charlie, la misma noche"
+   }
+  },
+  "gate": {
+   "file": "West and East Germans at the Brandenburg Gate in 1989.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "On top of the wall, November 1989",
+    "es": "Encima del muro, noviembre de 1989"
+   }
+  },
+  "spec": {
+   "file": "Mauerspecht 1989.jpg",
+   "author": "Skäpperöd",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Taking the wall home, 1989",
+    "es": "Llevándose el muro a casa, 1989"
+   }
+  },
+  "jug": {
+   "file": "Juggling on the Berlin Wall 1a.jpg",
+   "author": "Juggling_on_the_Berlin_Wall_1.jpg: Yann Forget derivative work: Durova (talk)",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A juggler on the wall, 1989",
+    "es": "Un malabarista sobre el muro, 1989"
+   }
+  },
+  "crane": {
+   "file": "Crane removed part of Wall Brandenburg Gate.jpg",
+   "author": "SSGT F. Lee Corkran",
+   "license": "Public domain",
+   "caption": {
+    "en": "A crane takes the wall away",
+    "es": "Una grúa se lleva el muro"
+   }
+  },
+  "prag": {
+   "file": "Praha 1989-11-25, Letná, dav (01).jpg",
+   "author": "ŠJů (cs:ŠJů)",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Prague, 25 November 1989",
+    "es": "Praga, 25 de noviembre de 1989"
+   }
+  },
+  "reich": {
+   "file": "Bundesarchiv Bild 183-1990-1003-417, Berlin, Flaggen vor dem Reichstag.jpg",
+   "author": "Uhlemann, Thomas",
+   "license": "CC BY-SA 3.0 de",
+   "caption": {
+    "en": "Berlin, 3 October 1990",
+    "es": "Berlín, 3 de octubre de 1990"
+   }
+  },
+  "yel": {
+   "file": "1991 coup attempt1.jpg",
+   "author": "Almog",
+   "license": "Public domain",
+   "caption": {
+    "en": "Tanks in Red Square, August 1991",
+    "es": "Tanques en la Plaza Roja, agosto de 1991"
+   }
+  },
+  "barr": {
+   "file": "1991-Barrikad-BelyDom.jpg",
+   "author": "Ivan Petrovich Vtorov",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A barricade in Moscow, August 1991",
+    "es": "Una barricada en Moscú, agosto de 1991"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "East Berlin, the ninth of November, 1989. It is almost seven in the evening. A border officer is eating a sandwich in the canteen, and the television is on.",
+     "es": "Berlín Este, 9 de noviembre de 1989. Son casi las siete de la tarde. Un oficial de fronteras se come un bocadillo en la cantina, con la televisión puesta."
+    }
+   ],
+   "image": "strip",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A politician is reading a note that somebody has just given him. East Germans can travel, it says. To the West. A journalist asks: from when?",
+     "es": "Un político lee una nota que le acaban de dar. Los alemanes orientales pueden viajar, dice. A Occidente. Un periodista pregunta: ¿desde cuándo?"
+    }
+   ],
+   "image": "schab",
+   "from": [
+    0.3,
+    0.6,
+    1
+   ],
+   "to": [
+    0.68,
+    0.35,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "“As far as I know, it takes effect immediately, without delay.”",
+     "es": "«Que yo sepa, entra en vigor de inmediato, sin demora»."
+    }
+   ],
+   "image": "dpa",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.8
+   ],
+   "after": 1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The officer almost chokes on his bread. Because his job, for twenty-eight years, has been to keep that gate shut.",
+     "es": "El oficial casi se atraganta con el pan. Porque su trabajo, desde hace veintiocho años, es que esa puerta esté cerrada."
+    }
+   ],
+   "image": "guard",
+   "from": [
+    0.55,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.45
+   ],
+   "after": 0.9,
+   "cut": "hit"
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The fall of the Wall",
+    "es": "La caída del Muro"
+   },
+   "subtitle": {
+    "en": "The man at the gate",
+    "es": "El hombre de la puerta"
+   },
+   "after": 2.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "His name is Harald Jäger. He joined the border police at eighteen, in 1961. That was the year the wall went up. Not to keep anybody out. To keep its own people in.",
+     "es": "Se llama Harald Jäger. Entró en la policía de fronteras a los dieciocho, en 1961. Ese año se levantó el muro. No para que no entrara nadie. Para que no saliera su propia gente."
+    }
+   ],
+   "image": "strip",
+   "from": [
+    0.55,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The wall",
+    "es": "El muro"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And behind it, a whole world. Poland, Hungary, Czechoslovakia, Romania. All of them obey Moscow. When one tries to leave, the tanks come.",
+     "es": "Y detrás, un mundo entero. Polonia, Hungría, Checoslovaquia, Rumanía. Todos obedecen a Moscú. Cuando uno intenta irse, llegan los tanques."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     20,
+     51,
+     3.2
+    ],
+    "to": [
+     26,
+     51,
+     2.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1980",
+     "es": "1980"
+    },
+    "marks": [
+     {
+      "at": [
+       13.4,
+       52.55
+      ],
+      "label": {
+       "en": "Berlin",
+       "es": "Berlín"
+      }
+     },
+     {
+      "at": [
+       37.6,
+       55.75
+      ],
+      "label": {
+       "en": "Moscow",
+       "es": "Moscú"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It starts in a shipyard. Gdańsk, August 1980. The workers go on strike, and they win something that isn't supposed to exist: a free trade union. Solidarity.",
+     "es": "Empieza en unos astilleros. Gdansk, agosto de 1980. Los obreros van a la huelga y ganan algo que no debería existir: un sindicato libre. Solidaridad."
+    }
+   ],
+   "image": "gdan",
+   "from": [
+    0.42,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.45,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Cracks",
+    "es": "Grietas"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In a year it has ten million members. The government sends the army into the streets, and bans it. But the queues are still there, and so are the ten million.",
+     "es": "En un año tiene diez millones de miembros. El gobierno saca el ejército a la calle y lo prohíbe. Pero las colas siguen ahí, y los diez millones también."
+    }
+   ],
+   "image": "kol",
+   "from": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1985 there is a new man in Moscow. Mikhail Gorbachev wants to save the system. So he lets people say what is wrong with it.",
+     "es": "En 1985 hay un hombre nuevo en Moscú. Mijaíl Gorbachov quiere salvar el sistema. Así que deja que la gente diga qué falla."
+    }
+   ],
+   "image": "gorb",
+   "from": [
+    0.55,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.25,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And he lets the neighbours go their own way. His people make a joke about it. They call it the Sinatra doctrine, because of the song. My Way.",
+     "es": "Y deja que los vecinos vayan por su camino. Su gente hace una broma. La llaman la doctrina Sinatra, por la canción. «A mi manera»."
+    }
+   ],
+   "image": "gorb",
+   "from": [
+    0.6,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.25,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "1989. In Poland, Solidarity wins the first free seats. In Hungary, they cut the fence. In August they organise a picnic at the border, and hundreds of East Germans walk into Austria.",
+     "es": "1989. En Polonia, Solidaridad gana los primeros escaños libres. En Hungría cortan la valla. En agosto organizan un pícnic en la frontera, y cientos de alemanes orientales pasan andando a Austria."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     18,
+     51,
+     4
+    ],
+    "to": [
+     16.8,
+     48.6,
+     5.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "August 1989",
+     "es": "Agosto de 1989"
+    },
+    "route": [
+     [
+      13.4,
+      52.55
+     ],
+     [
+      14.4,
+      50.1
+     ],
+     [
+      17.1,
+      48.15
+     ],
+     [
+      17.2,
+      47.75
+     ],
+     [
+      16.6,
+      47.73
+     ],
+     [
+      16.37,
+      48.2
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       18.65,
+       54.36
+      ],
+      "label": {
+       "en": "Gdańsk",
+       "es": "Gdansk"
+      }
+     },
+     {
+      "at": [
+       16.6,
+       47.73
+      ],
+      "label": {
+       "en": "The picnic",
+       "es": "El pícnic"
+      }
+     },
+     {
+      "at": [
+       13.4,
+       52.55
+      ],
+      "label": {
+       "en": "Berlin",
+       "es": "Berlín"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "1989",
+    "es": "1989"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Four days later, in the Baltic republics, people get out of their cars and hold hands. The radio tells them when.",
+     "es": "Cuatro días después, en las repúblicas bálticas, la gente se baja del coche y se da la mano. La radio les dice cuándo."
+    }
+   ],
+   "image": "radio",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Up to two million people. Tallinn, Riga, Vilnius. For fifteen minutes, one line, six hundred and seventy-five kilometres long.",
+     "es": "Hasta dos millones de personas. Tallin, Riga, Vilna. Durante quince minutos, una sola fila de seiscientos setenta y cinco kilómetros."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     24.8,
+     57.2,
+     4.8
+    ],
+    "to": [
+     24.6,
+     57,
+     5.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "23 August 1989",
+     "es": "23 de agosto de 1989"
+    },
+    "route": [
+     [
+      24.75,
+      59.44
+     ],
+     [
+      24.9,
+      58.4
+     ],
+     [
+      24.1,
+      56.95
+     ],
+     [
+      24.6,
+      55.8
+     ],
+     [
+      25.28,
+      54.69
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       24.75,
+       59.44
+      ],
+      "label": {
+       "en": "Tallinn",
+       "es": "Tallin"
+      }
+     },
+     {
+      "at": [
+       24.1,
+       56.95
+      ],
+      "label": {
+       "en": "Riga",
+       "es": "Riga"
+      }
+     },
+     {
+      "at": [
+       25.28,
+       54.69
+      ],
+      "label": {
+       "en": "Vilnius",
+       "es": "Vilna"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody shoots.",
+     "es": "Nadie dispara."
+    }
+   ],
+   "image": "plane",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.4,
+    0.8
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "East Germany is the hard one. Its leader says the wall will still be there in a hundred years. In Leipzig, on Mondays, people go out to disagree.",
+     "es": "Alemania Oriental es la difícil. Su líder dice que el muro seguirá ahí dentro de cien años. En Leipzig, los lunes, la gente sale a llevarle la contraria."
+    }
+   ],
+   "image": "hon",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "On the ninth of October there are seventy thousand. There is a rumour of a massacre. The order never comes. Two weeks later there are three hundred thousand.",
+     "es": "El 9 de octubre son setenta mil. Corre el rumor de una masacre. La orden no llega. Dos semanas después son trescientos mil."
+    }
+   ],
+   "image": "leip",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.75
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "And that brings us back to the sandwich.",
+     "es": "Y eso nos devuelve al bocadillo."
+    }
+   ],
+   "image": "dpa",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.35,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Half past eleven",
+    "es": "Las once y media"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "By half past eight there are hundreds of people at Jäger's gate. He phones his boss. No orders. He phones again. He will phone about thirty times.",
+     "es": "A las ocho y media hay cientos de personas en la puerta de Jäger. Llama a su jefe. No hay órdenes. Vuelve a llamar. Llamará unas treinta veces."
+    }
+   ],
+   "image": "born",
+   "from": [
+    0.3,
+    0.6,
+    1
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Let the loudest ones out, they tell him. And don't let them come back. He does it. Now everybody shouts.",
+     "es": "Deja salir a los que más gritan, le dicen. Y que no vuelvan. Lo hace. Ahora gritan todos."
+    }
+   ],
+   "image": "chk",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.6,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And once, on the phone, he hears them talking about him.",
+     "es": "Y una vez, por teléfono, los oye hablar de él."
+    }
+   ],
+   "image": "guard",
+   "from": [
+    0.6,
+    0.42,
+    0.5
+   ],
+   "to": [
+    0.6,
+    0.42,
+    0.32
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "“Is he capable of assessing the situation, or is he simply a coward?”",
+     "es": "«¿Es capaz de valorar la situación, o es simplemente un cobarde?»."
+    }
+   ],
+   "image": "guard",
+   "from": [
+    0.6,
+    0.42,
+    0.32
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.6
+   ],
+   "after": 1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "A quarter past eleven. Tens of thousands of people. The ones in front can't breathe. Your men have guns, and they are looking at you.",
+     "es": "Las once y cuarto. Decenas de miles de personas. Los de delante no pueden ni moverse. Tus hombres están armados, y te miran a ti."
+    }
+   ],
+   "image": "born",
+   "from": [
+    0.55,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.45
+   ],
+   "after": 0.4,
+   "ask": {
+    "q": {
+     "en": "What is your order?",
+     "es": "¿Qué ordenas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Wait for instructions",
+       "es": "Esperar instrucciones"
+      },
+      "echo": {
+       "en": "He had waited for four hours. Nobody was going to give any.",
+       "es": "Llevaba cuatro horas esperando. Nadie iba a darlas."
+      }
+     },
+     {
+      "text": {
+       "en": "Open the gate",
+       "es": "Abrir la puerta"
+      },
+      "echo": {
+       "en": "So did he. His men froze. He had to say it twice.",
+       "es": "Él también. Sus hombres se quedaron helados. Tuvo que decirlo dos veces."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "“I am going to end all controls and let the people out.”",
+     "es": "«Voy a suspender todos los controles y dejar salir a la gente»."
+    }
+   ],
+   "image": "chk",
+   "from": [
+    0.6,
+    0.55,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.2,
+   "quote": 1,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "One gate opens, and then all of them. By morning people are standing on top of the wall.",
+     "es": "Se abre una puerta, y luego todas. Por la mañana hay gente de pie encima del muro."
+    }
+   ],
+   "image": "gate",
+   "from": [
+    0.3,
+    0.45,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In Moscow it is after midnight, and nobody wakes Gorbachev up.",
+     "es": "En Moscú es más de medianoche, y nadie despierta a Gorbachov."
+    }
+   ],
+   "image": "jug",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They take the wall home, piece by piece.",
+     "es": "Se llevan el muro a casa, a trozos."
+    }
+   ],
+   "image": "spec",
+   "from": [
+    0.55,
+    0.6,
+    1
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then it is Prague's turn, without a shot. Then Bucharest, where they do shoot. In a year there is only one Germany.",
+     "es": "Luego le toca a Praga, sin un solo tiro. Luego a Bucarest, donde sí disparan. En un año solo hay una Alemania."
+    }
+   ],
+   "image": "prag",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And in August 1991, it reaches Moscow. Old comrades cut off Gorbachev's phone, on holiday, and send three hundred and fifty tanks into the city. They want everything to go back.",
+     "es": "Y en agosto de 1991 llega a Moscú. Unos viejos camaradas le cortan el teléfono a Gorbachov, de vacaciones, y mandan trescientos cincuenta tanques a la ciudad. Quieren que todo vuelva atrás."
+    }
+   ],
+   "image": "yel",
+   "from": [
+    0.2,
+    0.55,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Moscow",
+    "es": "Moscú"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "People build a barricade in front of the parliament. Boris Yeltsin climbs onto a tank and talks to them. And now it is the soldiers who have to choose.",
+     "es": "La gente levanta una barricada delante del parlamento. Borís Yeltsin se sube a un tanque y les habla. Y ahora son los soldados los que tienen que elegir."
+    }
+   ],
+   "image": "barr",
+   "from": [
+    0.6,
+    0.45,
+    1
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A major turns his tanks around, to protect the people. Three young men die that week. In three days it is over.",
+     "es": "Un comandante pone sus tanques del lado de la gente. Esos días mueren tres hombres. En tres días se acaba."
+    }
+   ],
+   "image": "barr",
+   "from": [
+    0.3,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "On Christmas Day, 1991, at a quarter to eight in the evening, the red flag comes down from the Kremlin. One country has become fifteen.",
+     "es": "El 25 de diciembre de 1991, a las ocho menos cuarto de la tarde, bajan la bandera roja del Kremlin. Un país se ha convertido en quince."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     40,
+     54,
+     2.6
+    ],
+    "to": [
+     50,
+     52,
+     1.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "25 December 1991",
+     "es": "25 de diciembre de 1991"
+    },
+    "marks": [
+     {
+      "at": [
+       37.6,
+       55.75
+      ],
+      "label": {
+       "en": "Moscow",
+       "es": "Moscú"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Harald Jäger lost his job, and for a while nobody wanted to give him another. Later he sold newspapers.",
+     "es": "Harald Jäger se quedó sin trabajo, y durante un tiempo nadie quiso darle otro. Después vendió periódicos."
+    }
+   ],
+   "image": "crane",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "That morning, when it was getting light, he had phoned his sister and told her what he had done. She said: “You did well.”",
+     "es": "Aquella mañana, cuando empezaba a clarear, llamó a su hermana y le contó lo que había hecho. Ella le dijo: «Has hecho bien»."
+    }
+   ],
+   "image": "gate",
+   "from": [
+    0.55,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "All those years he had waited for orders. The only time that nobody gave him one, he opened the door.",
+     "es": "Todos esos años había esperado órdenes. La única vez que nadie le dio ninguna, abrió la puerta."
+    }
+   ],
+   "image": "reich",
+   "from": [
+    0.35,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.6
+  }
+ ]
+}

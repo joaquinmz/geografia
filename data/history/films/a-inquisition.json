@@ -1,0 +1,888 @@
+{
+ "id": "a-inquisition",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Crown of Castile": "#b45309",
+  "Spain": "#b45309",
+  "Castile": "#b45309"
+ },
+ "images": {
+  "berr": {
+   "file": "Pedro Berruguete Saint Dominic Presiding over an Auto-da-fe 1495.jpg",
+   "author": "Pedro Berruguete",
+   "license": "Public domain",
+   "caption": {
+    "en": "An auto-da-fé, by Pedro Berruguete",
+    "es": "Un auto de fe, por Pedro Berruguete"
+   }
+  },
+  "gali": {
+   "file": "Galileo before the Holy Office - Joseph-Nicolas Robert-Fleury, 1847.png",
+   "author": "Joseph-Nicolas Robert-Fleury",
+   "license": "Public domain",
+   "caption": {
+    "en": "Galileo in front of the Roman Inquisition",
+    "es": "Galileo ante la Inquisición romana"
+   }
+  },
+  "vaud": {
+   "file": "Champion des dames Vaudoises.JPG",
+   "author": "Martin Le France (1410-1461)",
+   "license": "Public domain",
+   "caption": {
+    "en": "One of the first pictures of a witch on a broom, about 1451",
+    "es": "Una de las primeras imágenes de una bruja en escoba, hacia 1451"
+   }
+  },
+  "zia": {
+   "file": "Description et Figure du Sabbat des Sorciers - Jan Ziarnko (1613). Tableau de l’inconstance des mauvais anges et demons by Pierre de Lancre.jpg",
+   "author": "Jan Ziarnko",
+   "license": "Public domain",
+   "caption": {
+    "en": "A witches' sabbath, in a French book of 1613",
+    "es": "Un aquelarre, en un libro francés de 1613"
+   }
+  },
+  "cave": {
+   "file": "Grotte de zugarramurdi.jpg",
+   "author": "Pantxoa",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The cave of Zugarramurdi",
+    "es": "La cueva de Zugarramurdi"
+   }
+  },
+  "goya": {
+   "file": "Scene from an Inquisition by Goya.jpg",
+   "author": "Francisco de Goya",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Inquisition, by Goya",
+    "es": "La Inquisición, por Goya"
+   }
+  },
+  "samb": {
+   "file": "Sambenito.jpg",
+   "author": "Gerold Bornhauser",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A sambenito, the shirt of the guilty",
+    "es": "Un sambenito, la camisa de los culpables"
+   }
+  },
+  "rizi": {
+   "file": "An auto-da-fé in the Great Square in Madrid with the inquisi Wellcome V0041644.jpg",
+   "author": "Wellcome Collection",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "An auto-da-fé in Madrid",
+    "es": "Un auto de fe en Madrid"
+   }
+  },
+  "proc": {
+   "file": "An auto-da-fé procession in a marketplace with priests carry Wellcome V0041649.jpg",
+   "author": "Wellcome Collection",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The procession of the prisoners",
+    "es": "La procesión de los presos"
+   }
+  },
+  "tort": {
+   "file": "A torture chamber of the Spanish Inquisition with with suspe Wellcome V0041643.jpg",
+   "author": "Wellcome Collection",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "An 18th-century engraving. On the right, the secretaries",
+    "es": "Un grabado del siglo XVIII. A la derecha, los secretarios"
+   }
+  },
+  "arch": {
+   "file": "Detalle Archivo Secreto 2.jpg",
+   "author": "toledo.es",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The drawers of an old archive, Toledo",
+    "es": "Los cajones de un archivo antiguo, Toledo"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Here are twenty-two jars. Inside, there is the cream that witches put on their bodies to fly. They have been brought to the Inquisition as proof.",
+     "es": "Aquí hay veintidós frascos. Dentro está el ungüento que se ponen las brujas en el cuerpo para volar. Los han traído a la Inquisición como prueba."
+    }
+   ],
+   "image": "arch",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The year is 1611. And one inquisitor does something that nobody had thought of doing. He calls a doctor, and an animal, and he tries it.",
+     "es": "Es el año 1611. Y un inquisidor hace algo que a nadie se le había ocurrido. Llama a un médico, coge un animal, y lo prueba."
+    }
+   ],
+   "image": "vaud",
+   "from": [
+    0.25,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.22,
+    0.25,
+    0.42
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "",
+     "es": ""
+    }
+   ],
+   "title": [
+    "The Inquisition",
+    "La Inquisición"
+   ],
+   "subtitle": [
+    "The man who asked for proof",
+    "El hombre que pidió pruebas"
+   ],
+   "image": "goya",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The word only means: to ask questions. Before, if you were accused, you fought, or you put your hand in the fire, and God decided. In the thirteenth century, the Church said: no. Now there will be judges, and witnesses, and paper.",
+     "es": "La palabra solo significa: hacer preguntas. Antes, si te acusaban, luchabas, o metías la mano en el fuego, y Dios decidía. En el siglo XIII la Iglesia dijo: no. Ahora habrá jueces, y testigos, y papel."
+    }
+   ],
+   "image": "berr",
+   "from": [
+    0.6,
+    0.3,
+    0.55
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Questions",
+    "es": "Preguntas"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It was modern. And it was terrible. Because if you need a confession, you will find a way to get one.",
+     "es": "Era moderno. Y era terrible. Porque si necesitas una confesión, encontrarás la manera de sacarla."
+    }
+   ],
+   "image": "tort",
+   "from": [
+    0.3,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.25,
+    0.65,
+    0.55
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Look at the right-hand side. Two men, writing. They wrote down every question, and every scream. That is why we know so much. Nobody has ever kept better records of his own crimes.",
+     "es": "Mirad a la derecha. Dos hombres, escribiendo. Anotaban cada pregunta y cada grito. Por eso sabemos tanto. Nadie ha llevado nunca mejor el registro de sus propios crímenes."
+    }
+   ],
+   "image": "tort",
+   "from": [
+    0.75,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.84,
+    0.68,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Spain got its own in 1478, and it belonged to the king. It was made to hunt Jews who had become Christians, and might still be Jews at home. In fifty years it killed about two thousand people.",
+     "es": "España tuvo la suya en 1478, y era del rey. Se creó para perseguir a los judíos que se habían hecho cristianos y que quizá seguían siendo judíos en casa. En cincuenta años mató a unas dos mil personas."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     -4,
+     40,
+     4.6
+    ],
+    "to": [
+     -5.2,
+     38.4,
+     5.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1478 – 1530",
+     "es": "1478 – 1530"
+    },
+    "marks": [
+     {
+      "at": [
+       -5.98,
+       37.39
+      ],
+      "label": {
+       "en": "Seville",
+       "es": "Sevilla"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "If you were lucky, you got this. You wore it to church, for years. And when it fell to pieces, they hung it on the wall, with your name on it, so that your grandchildren could see it.",
+     "es": "Si tenías suerte, te tocaba esto. Lo llevabas a la iglesia, durante años. Y cuando se caía a pedazos, lo colgaban en la pared, con tu nombre, para que lo vieran tus nietos."
+    }
+   ],
+   "image": "samb",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Now, up here. Zugarramurdi, a village in the mountains, next to France. In December 1608, a servant girl comes home. She is twenty. She says that on the other side she was a witch.",
+     "es": "Y ahora, aquí arriba. Zugarramurdi, un pueblo en las montañas, junto a Francia. En diciembre de 1608 vuelve a casa una criada. Tiene veinte años. Dice que al otro lado era bruja."
+    }
+   ],
+   "map": {
+    "year": 1600,
+    "from": [
+     -1.9,
+     42.9,
+     7
+    ],
+    "to": [
+     -1.6,
+     43.2,
+     9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "December 1608",
+     "es": "Diciembre de 1608"
+    },
+    "marks": [
+     {
+      "at": [
+       -1.54,
+       43.27
+      ],
+      "label": {
+       "en": "Zugarramurdi",
+       "es": "Zugarramurdi"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The village",
+    "es": "El pueblo"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And she says that she has seen some of the neighbours there, with the devil. She gives their names.",
+     "es": "Y dice que ha visto allí a algunos vecinos, con el diablo. Da nombres."
+    }
+   ],
+   "image": "cave",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.48,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So what does the village do? Ten people go to the church, and confess in front of everybody. The neighbours forgive them. And that should have been the end.",
+     "es": "¿Y qué hace el pueblo? Diez personas van a la iglesia y confiesan delante de todos. Los vecinos las perdonan. Y ahí debería haber acabado todo."
+    }
+   ],
+   "image": "cave",
+   "from": [
+    0.45,
+    0.45,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But somebody told the Inquisition. An old woman walked to Logroño with her two daughters, to explain that it wasn't true, that they had only confessed because they were afraid. They were locked up.",
+     "es": "Pero alguien avisó a la Inquisición. Una anciana fue a Logroño con sus dos hijas, a explicar que no era verdad, que solo habían confesado por miedo. Las encerraron."
+    }
+   ],
+   "map": {
+    "year": 1600,
+    "from": [
+     -1.6,
+     43.1,
+     8.4
+    ],
+    "to": [
+     -2.05,
+     42.85,
+     7.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "February 1609",
+     "es": "Febrero de 1609"
+    },
+    "route": [
+     [
+      [
+       -1.54,
+       43.27
+      ],
+      [
+       -1.65,
+       42.82
+      ],
+      [
+       -2.03,
+       42.67
+      ],
+      [
+       -2.45,
+       42.47
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -1.54,
+       43.27
+      ],
+      "label": {
+       "en": "Zugarramurdi",
+       "es": "Zugarramurdi"
+      }
+     },
+     {
+      "at": [
+       -2.45,
+       42.47
+      ],
+      "label": {
+       "en": "Logroño",
+       "es": "Logroño"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They were questioned for months. And little by little, they gave the judges what they wanted. The flying. The poison. The dance with the devil. Every detail.",
+     "es": "Las interrogaron durante meses. Y poco a poco, les dieron a los jueces lo que querían. Los vuelos. El veneno. El baile con el diablo. Con todo detalle."
+    }
+   ],
+   "image": "zia",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There were three judges. Two of them were sure. The third one had just arrived. His name was Alonso de Salazar, and he asked a question that spoiled everything. How do we know?",
+     "es": "Eran tres jueces. Dos estaban seguros. El tercero acababa de llegar. Se llamaba Alonso de Salazar, e hizo una pregunta que lo estropeó todo. ¿Y cómo lo sabemos?"
+    }
+   ],
+   "image": "gali",
+   "from": [
+    0.63,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.72,
+    0.42,
+    0.4
+   ],
+   "after": 0.9,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He lost the vote. In November 1610, thousands of people came to Logroño to watch. Six were burned alive. Five more had already died in prison, so they burned their statues, and their bones.",
+     "es": "Perdió la votación. En noviembre de 1610, miles de personas fueron a Logroño a mirar. A seis los quemaron vivos. Otros cinco ya habían muerto en la cárcel, así que quemaron sus estatuas, y sus huesos."
+    }
+   ],
+   "image": "proc",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.75,
+    0.75,
+    0.6
+   ],
+   "after": 1.4,
+   "cut": "hit",
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "And did the witches disappear? No. They multiplied. Priests talked about them in every church, and children began to dream about them. Soon there were thousands.",
+     "es": "¿Y desaparecieron las brujas? No. Se multiplicaron. Los curas hablaban de ellas en todas las iglesias, y los niños empezaron a soñar con ellas. Pronto eran miles."
+    }
+   ],
+   "image": "zia",
+   "from": [
+    0.7,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.2,
+    0.6,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Twenty-two jars",
+    "es": "Veintidós frascos"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "So in May 1611 the Inquisition sent a judge to the mountains, to bring them to repentance. It sent the one who had voted against.",
+     "es": "Así que en mayo de 1611 la Inquisición mandó a un juez a las montañas, a que se arrepintieran. Mandó al que había votado en contra."
+    }
+   ],
+   "map": {
+    "year": 1600,
+    "from": [
+     -2.2,
+     42.8,
+     7.4
+    ],
+    "to": [
+     -1.8,
+     43.15,
+     8.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "May – December 1611",
+     "es": "Mayo – diciembre de 1611"
+    },
+    "route": [
+     [
+      [
+       -2.45,
+       42.47
+      ],
+      [
+       -1.65,
+       42.82
+      ],
+      [
+       -1.67,
+       43.13
+      ],
+      [
+       -1.54,
+       43.27
+      ],
+      [
+       -1.98,
+       43.32
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -2.45,
+       42.47
+      ],
+      "label": {
+       "en": "Logroño",
+       "es": "Logroño"
+      }
+     },
+     {
+      "at": [
+       -1.98,
+       43.32
+      ],
+      "label": {
+       "en": "San Sebastián",
+       "es": "San Sebastián"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Eight months, and one thousand eight hundred people confess to you that they are witches. You are Salazar. What do you do?",
+     "es": "Ocho meses, y mil ochocientas personas te confiesan que son brujas. Eres Salazar. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Believe them: they can't all be lying",
+       "es": "Creerlas: no pueden mentir todas"
+      },
+      "echo": {
+       "en": "That is what every judge in Europe was doing. Salazar did something else. He checked.",
+       "es": "Eso hacían todos los jueces de Europa. Salazar hizo otra cosa. Lo comprobó."
+      }
+     },
+     {
+      "text": {
+       "en": "Check it",
+       "es": "Comprobarlo"
+      },
+      "echo": {
+       "en": "That is what he did. It sounds easy. In the whole of Europe, almost nobody was doing it.",
+       "es": "Eso hizo. Parece fácil. En toda Europa casi nadie lo hacía."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Some children said that they had danced with the devil in a certain field, on a certain night. Salazar's secretaries had been in that field, that night. They hadn't seen anybody.",
+     "es": "Unos niños decían que habían bailado con el diablo en cierto prado, cierta noche. Los secretarios de Salazar habían estado en ese prado, esa noche. No habían visto a nadie."
+    }
+   ],
+   "image": "zia",
+   "from": [
+    0.12,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.15,
+    0.55,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He took the witches, one by one, to the place where they met. Where did you sit? Where did you eat? Which way did you come in? They all said something different.",
+     "es": "Llevó a las brujas, de una en una, al lugar donde se reunían. ¿Dónde os sentabais? ¿Dónde comíais? ¿Por dónde entrabais? Cada una decía una cosa."
+    }
+   ],
+   "image": "cave",
+   "from": [
+    0.45,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.48,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And the twenty-two jars? The doctors looked at them. The animals ate them, and felt fine. It was nothing. People had cooked it at home, because the judges kept asking for it.",
+     "es": "¿Y los veintidós frascos? Los médicos los miraron. Los animales se los comieron, y tan tranquilos. No era nada. La gente lo había cocinado en casa, porque los jueces no paraban de pedirlo."
+    }
+   ],
+   "image": "vaud",
+   "from": [
+    0.22,
+    0.68,
+    0.45
+   ],
+   "to": [
+    0.25,
+    0.45,
+    1
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Eighty-one people asked him if they could take back what they had said. They had accused their neighbours, and their families, and themselves.",
+     "es": "Ochenta y una personas le preguntaron si podían retirar lo que habían dicho. Habían acusado a sus vecinos, y a sus familias, y a sí mismas."
+    }
+   ],
+   "image": "goya",
+   "from": [
+    0.75,
+    0.65,
+    0.6
+   ],
+   "to": [
+    0.7,
+    0.6,
+    0.4
+   ],
+   "after": 1,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He went home, and he wrote it all down. Thousands of pages. I have not found one single proof, he said, not even the slightest sign, that one act of witchcraft has really happened.",
+     "es": "Volvió a casa y lo escribió todo. Miles de páginas. No he hallado una sola prueba, dijo, ni el menor indicio, de que haya ocurrido de verdad un solo acto de brujería."
+    }
+   ],
+   "image": "arch",
+   "from": [
+    0.7,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.65,
+    0.3,
+    0.35
+   ],
+   "after": 0.8,
+   "quote": 1,
+   "chapter": {
+    "en": "One sentence",
+    "es": "Una frase"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "And then he wrote the best sentence in the history of the Inquisition. There were no witches, and nobody was bewitched, until people began to talk and write about them.",
+     "es": "Y entonces escribió la mejor frase de la historia de la Inquisición. No hubo brujas ni embrujados hasta que se comenzó a tratar y escribir de ellos."
+    }
+   ],
+   "image": "arch",
+   "from": [
+    0.3,
+    0.55,
+    0.6
+   ],
+   "to": [
+    0.35,
+    0.55,
+    0.32
+   ],
+   "after": 1.4,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "His colleagues were furious. But in 1614, Madrid agreed with him. From then on, a confession was not enough. You had to show that it had happened.",
+     "es": "Sus colegas se pusieron furiosos. Pero en 1614, Madrid le dio la razón. Desde entonces, una confesión no bastaba. Había que demostrar que había pasado."
+    }
+   ],
+   "image": "rizi",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In the rest of Europe, about forty thousand people were killed as witches. In Spain, the Inquisition almost stopped burning them, long before most of the others. Because of one man, and a few jars.",
+     "es": "En el resto de Europa mataron por brujería a unas cuarenta mil personas. En España, la Inquisición casi dejó de quemarlas, mucho antes que la mayoría. Por un hombre, y unos frascos."
+    }
+   ],
+   "map": {
+    "year": 1620,
+    "from": [
+     8,
+     48,
+     3.4
+    ],
+    "to": [
+     -1,
+     43,
+     4.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1614",
+     "es": "1614"
+    }
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Don't make a hero of it. The Inquisition went on for two centuries more. It burned people for what they read, and for how they prayed. It silenced Galileo. It never asked for proof of God.",
+     "es": "No la convirtáis en heroína. La Inquisición siguió dos siglos más. Quemó a gente por lo que leía y por cómo rezaba. Calló a Galileo. Nunca pidió pruebas de Dios."
+    }
+   ],
+   "image": "gali",
+   "from": [
+    0.3,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.39,
+    0.52,
+    0.45
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "In the drawer",
+    "es": "En el cajón"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And Salazar's report? They put it in a drawer. Nobody read it for almost three hundred years.",
+     "es": "¿Y el informe de Salazar? Lo metieron en un cajón. Nadie lo leyó en casi trescientos años."
+    }
+   ],
+   "image": "arch",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.36,
+    0.75,
+    0.35
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "That is a pity. It wasn't really about witches. It was about what happens when thousands of people repeat the same thing, and nobody opens the jar.",
+     "es": "Es una pena. En realidad no trataba de brujas. Trataba de lo que pasa cuando miles de personas repiten lo mismo, y nadie abre el frasco."
+    }
+   ],
+   "image": "vaud",
+   "from": [
+    0.22,
+    0.25,
+    0.4
+   ],
+   "to": [
+    0.3,
+    0.4,
+    1
+   ],
+   "after": 2.5
+  }
+ ]
+}

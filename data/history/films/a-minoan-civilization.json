@@ -1,0 +1,880 @@
+{
+ "id": "a-minoan-civilization",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Minoan civilization": "#1d4ed8",
+  "New Kingdom of Egypt": "#b45309",
+  "Mycenaean Greece": "#b91c1c"
+ },
+ "images": {
+  "wome": {
+   "file": "Knossos women fresco.jpg",
+   "author": "Gleb Simonov",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Ladies in Blue, Knossos",
+    "es": "Las damas de azul, Cnosos"
+   }
+  },
+  "port": {
+   "file": "Knossos - North Portico 02.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The palace of Knossos today",
+    "es": "El palacio de Cnosos hoy"
+   }
+  },
+  "stai": {
+   "file": "Knossos Großes Treppenhaus 04.jpg",
+   "author": "Olaf Tausch",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The great staircase, rebuilt by Evans",
+    "es": "La gran escalera, reconstruida por Evans"
+   }
+  },
+  "evan": {
+   "file": "Sir Arthur John Evans.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Arthur Evans",
+    "es": "Arthur Evans"
+   }
+  },
+  "lily": {
+   "file": "Evans Fresco Drawing P8a Priest King relief.jpg",
+   "author": "Émile Gilliéron",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The prince of the lilies, drawn by Émile Gilliéron",
+    "es": "El príncipe de los lirios, dibujado por Émile Gilliéron"
+   }
+  },
+  "snak": {
+   "file": "Θεά των Όφεων 6393 (cropped).JPG",
+   "author": "C messier",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The goddess with the snakes, Knossos",
+    "es": "La diosa de las serpientes, Cnosos"
+   }
+  },
+  "bull": {
+   "file": "Knossos bull leaping fresco.jpg",
+   "author": "Gleb Simonov",
+   "license": "Public domain",
+   "caption": {
+    "en": "The leap over the bull, around 1450 BC",
+    "es": "El salto del toro, hacia 1450 a. C."
+   }
+  },
+  "leap": {
+   "file": "The Bull Leaper Knossos 1500BC.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A leaper made of ivory, Knossos",
+    "es": "Un saltador de marfil, Cnosos"
+   }
+  },
+  "zakr": {
+   "file": "Zakros bull's head rhyton archnmus Heraklion.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "caption": {
+    "en": "A bull's head for pouring wine, Zakros",
+    "es": "Una cabeza de toro para servir el vino, Zakros"
+   }
+  },
+  "octo": {
+   "file": "AMI - Oktopusvase.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "Public domain",
+   "caption": {
+    "en": "A jar with an octopus, around 1500 BC",
+    "es": "Una vasija con un pulpo, hacia 1500 a. C."
+   }
+  },
+  "pith": {
+   "file": "Pithoi storage jars at Knossos.jpg",
+   "author": "Harrieta171",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Jars for oil and grain, Knossos",
+    "es": "Tinajas para aceite y grano, Cnosos"
+   }
+  },
+  "rekh": {
+   "file": "Cretans Bringing Gifts, Tomb of Rekhmire.jpg",
+   "author": "Nina M. Davies",
+   "license": "Public domain",
+   "caption": {
+    "en": "Cretans with presents, on the wall of an Egyptian tomb",
+    "es": "Cretenses con regalos, en la pared de una tumba egipcia"
+   }
+  },
+  "spri": {
+   "file": "Akrotiri Spring Fresco room.jpg",
+   "author": "Gleb Simonov",
+   "license": "Public domain",
+   "caption": {
+    "en": "A room in Akrotiri, on the island of Thera",
+    "es": "Una habitación de Akrotiri, en la isla de Tera"
+   }
+  },
+  "disc": {
+   "file": "Phaistos Disc — Side A.jpg",
+   "author": "Gleb Simonov",
+   "license": "Public domain",
+   "caption": {
+    "en": "The disc of Phaistos",
+    "es": "El disco de Festo"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "These are the three most famous women of Crete. They are three thousand five hundred years old. Look at the eyes, the lips, the little curl on the forehead.",
+     "es": "Estas son las tres mujeres más famosas de Creta. Tienen tres mil quinientos años. Fijaos en los ojos, los labios, el ricito de la frente."
+    }
+   ],
+   "image": "wome",
+   "from": [
+    0.2,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.62,
+    0.25,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And now look at the grey patches, down here. The rough ones. Those are three thousand five hundred years old. The faces are from the twentieth century.",
+     "es": "Y ahora fijaos en las manchas grises, aquí abajo. Las rugosas. Esas tienen tres mil quinientos años. Las caras son del siglo veinte."
+    }
+   ],
+   "image": "wome",
+   "from": [
+    0.62,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.74,
+    0.68,
+    0.5
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "",
+     "es": ""
+    }
+   ],
+   "title": [
+    "The Minoans",
+    "Los minoicos"
+   ],
+   "subtitle": [
+    "How much of this is true?",
+    "¿Cuánto de esto es verdad?"
+   ],
+   "image": "port",
+   "from": [
+    0.7,
+    0.4,
+    1
+   ],
+   "to": [
+    0.7,
+    0.35,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "This man was rich, short-sighted, and very stubborn. In 1900 Arthur Evans bought a hill in Crete, and began to dig. And under the grass there was a palace.",
+     "es": "Este hombre era rico, miope y muy cabezota. En 1900, Arthur Evans había comprado una colina en Creta, y se puso a cavar. Y debajo de la hierba había un palacio."
+    }
+   ],
+   "image": "evan",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The man with the hill",
+    "es": "El hombre de la colina"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It had corridors that turned, and turned again. Stairs, wells of light, hundreds of rooms. Older than Homer, older than Greece. And he remembered a story. A king called Minos. A labyrinth. And in the middle, a monster with the head of a bull.",
+     "es": "Tenía pasillos que giraban, y volvían a girar. Escaleras, pozos de luz, cientos de habitaciones. Más viejo que Homero, más viejo que Grecia. Y se acordó de una historia. Un rey que se llamaba Minos. Un laberinto. Y en el centro, un monstruo con cabeza de toro."
+    }
+   ],
+   "map": {
+    "year": -1500,
+    "from": [
+     25,
+     36.5,
+     4.8
+    ],
+    "to": [
+     25.1,
+     35.4,
+     7.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 1500 BC",
+     "es": "Hacia 1500 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       25.16,
+       35.3
+      ],
+      "label": {
+       "en": "Knossos",
+       "es": "Cnosos"
+      }
+     },
+     {
+      "at": [
+       23.73,
+       37.97
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So he called them Minoans. It isn't their name. We don't know their name. That is the first thing that he gave them.",
+     "es": "Así que los llamó minoicos. No es su nombre. Su nombre no lo sabemos. Es lo primero que les regaló."
+    }
+   ],
+   "image": "stai",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The palace was falling down in the rain. So he held it up with concrete. And then he went on. A second floor. Red columns. Painted walls. What you visit in Knossos today is partly from the Bronze Age, and partly from the age of the motor car.",
+     "es": "El palacio se le caía con la lluvia. Así que lo sujetó con hormigón. Y luego siguió. Un segundo piso. Columnas rojas. Paredes pintadas. Lo que visitas hoy en Cnosos es en parte de la Edad del Bronce, y en parte de la época de los primeros coches."
+    }
+   ],
+   "image": "port",
+   "from": [
+    0.35,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.68,
+    0.35,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "A little concrete",
+    "es": "Un poco de hormigón"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The paintings came out of the ground like this. In pieces, as small as a hand. He had an artist, Émile Gilliéron, with a son who had the same name. And they were very good. Too good.",
+     "es": "Las pinturas salían de la tierra así. A trozos, del tamaño de una mano. Tenía un artista, Émile Gilliéron, con un hijo que se llamaba igual. Y eran muy buenos. Demasiado buenos."
+    }
+   ],
+   "image": "bull",
+   "from": [
+    0.42,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Give them an ear, an arm and a leg, and they gave you back a prince. Here he is. With a crown of feathers, walking among flowers. Evans himself had thought at first that they came from two different people. Perhaps the body is a boxer. Perhaps the crown belongs to a priestess.",
+     "es": "Les dabas una oreja, un brazo y una pierna, y te devolvían un príncipe. Aquí está. Con su corona de plumas, paseando entre flores. El propio Evans había pensado al principio que eran trozos de dos personas distintas. Quizá el cuerpo sea de un boxeador. Quizá la corona sea de una sacerdotisa."
+    }
+   ],
+   "image": "lily",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And she? The most famous goddess of Crete came out of the ground without a head. They made her one. And they put the cat on top.",
+     "es": "¿Y ella? La diosa más famosa de Creta salió de la tierra sin cabeza. Le hicieron una. Y le pusieron el gato encima."
+    }
+   ],
+   "image": "snak",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.17,
+    0.3
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "The people of the island were watching. They began to make goddesses at home, and to sell them. Very good ones. Some went to museums in America.",
+     "es": "La gente de la isla miraba. Empezaron a hacer diosas en casa, y a venderlas. Muy buenas. Algunas acabaron en museos de América."
+    }
+   ],
+   "image": "snak",
+   "from": [
+    0.45,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.7,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So now you don't believe anything any more. Very well. You are the archaeologist. Let's see what is left, if we take away Evans.",
+     "es": "Así que ya no os creéis nada. Muy bien. Tú eres el arqueólogo. Vamos a ver qué queda, si quitamos a Evans."
+    }
+   ],
+   "image": "stai",
+   "from": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What would you look for?",
+     "es": "¿Tú qué buscarías?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Something that he never touched",
+       "es": "Algo que él no tocara"
+      },
+      "echo": {
+       "en": "Exactly. There is a town that he never saw. We are going there.",
+       "es": "Exacto. Hay una ciudad que él no vio nunca. Vamos para allá."
+      }
+     },
+     {
+      "text": {
+       "en": "What other countries said",
+       "es": "Lo que dijeron otros países"
+      },
+      "echo": {
+       "en": "Very good. The Egyptians painted them. And they had no reason to lie.",
+       "es": "Muy bien. Los egipcios los pintaron. Y no tenían por qué mentir."
+      }
+     },
+     {
+      "text": {
+       "en": "What they wrote",
+       "es": "Lo que ellos escribieron"
+      },
+      "echo": {
+       "en": "A very good idea. With one small problem. You will see.",
+       "es": "Una idea muy buena. Con un pequeño problema. Ya lo verás."
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "What is left",
+    "es": "Lo que queda"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Egypt. The tomb of a minister, painted around 1450 before Christ. These two come from an island in the middle of the sea, says the text. Long hair in curls. A short skirt, with colours. They are carrying cups.",
+     "es": "Egipto. La tumba de un ministro, pintada hacia 1450 antes de Cristo. Estos dos vienen de las islas del centro del mar, dice el texto. El pelo largo, con rizos. Una falda corta, de colores. Llevan copas."
+    }
+   ],
+   "image": "rekh",
+   "from": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.33,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "So they were real, and they were everywhere. Copper from Cyprus, ivory from Syria, and oil and cloth to pay for it. Their ships went out from here, and nobody stopped them.",
+     "es": "Así que eran de verdad, y estaban en todas partes. Cobre de Chipre, marfil de Siria, y aceite y telas para pagarlo. Sus barcos salían de aquí, y nadie los paraba."
+    }
+   ],
+   "map": {
+    "year": -1500,
+    "from": [
+     29,
+     34,
+     4.6
+    ],
+    "to": [
+     28,
+     34,
+     4.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 1500 BC",
+     "es": "Hacia 1500 a. C."
+    },
+    "route": [
+     [
+      [
+       25.16,
+       35.3
+      ],
+      [
+       26.26,
+       35.1
+      ],
+      [
+       29,
+       34
+      ],
+      [
+       31,
+       31.6
+      ]
+     ],
+     [
+      [
+       26.26,
+       35.1
+      ],
+      [
+       29.5,
+       35
+      ],
+      [
+       32.4,
+       34.6
+      ],
+      [
+       35.6,
+       35.5
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       25.16,
+       35.3
+      ],
+      "label": {
+       "en": "Knossos",
+       "es": "Cnosos"
+      }
+     },
+     {
+      "at": [
+       31.2,
+       30.6
+      ],
+      "label": {
+       "en": "Egypt",
+       "es": "Egipto"
+      }
+     },
+     {
+      "at": [
+       33.2,
+       35.1
+      ],
+      "label": {
+       "en": "Cyprus",
+       "es": "Chipre"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They looked at the sea as nobody had looked at it before. This octopus has been holding on to its jar for three thousand five hundred years.",
+     "es": "Miraban el mar como no lo había mirado nadie. Este pulpo lleva tres mil quinientos años agarrado a su vasija."
+    }
+   ],
+   "image": "octo",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And the bull? The bull is true as well. It is on seals, on rings, in gold. This one was for pouring wine.",
+     "es": "¿Y el toro? El toro también es verdad. Está en sellos, en anillos, en oro. Este era para servir el vino."
+    }
+   ],
+   "image": "zakr",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.62,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And this is a boy, or a girl, in the air. It is made of ivory. They took hold of the horns, or they jumped from the front, and they went over the animal. Some people who work with bulls say that it is impossible. There it is.",
+     "es": "Y este es un chico, o una chica, en el aire. Es de marfil. Se agarraban a los cuernos, o se lanzaban de frente, y pasaban por encima del animal. Hay gente que trabaja con toros y dice que es imposible. Ahí está."
+    }
+   ],
+   "image": "leap",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.72,
+    0.5,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And then there is the town that Evans never saw. It is on another island, Thera. Around 1600 before Christ the mountain in the middle of the island exploded. It buried everything under metres of ash.",
+     "es": "Y luego está la ciudad que Evans no vio nunca. Está en otra isla, Tera. Hacia 1600 antes de Cristo, la montaña del centro de la isla explotó. Lo enterró todo bajo metros de ceniza."
+    }
+   ],
+   "map": {
+    "year": -1500,
+    "from": [
+     25.3,
+     35.9,
+     6.6
+    ],
+    "to": [
+     25.4,
+     36.4,
+     9.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 1600 BC",
+     "es": "Hacia 1600 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       25.4,
+       36.4
+      ],
+      "label": {
+       "en": "Thera",
+       "es": "Tera"
+      }
+     },
+     {
+      "at": [
+       25.16,
+       35.3
+      ],
+      "label": {
+       "en": "Knossos",
+       "es": "Cnosos"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "cut": "hit",
+   "chapter": {
+    "en": "The room",
+    "es": "La habitación"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They have found houses with three floors, jars, beds. But no bodies. People had time to leave. And in one of the rooms, there was this.",
+     "es": "Han encontrado casas de tres pisos, tinajas, camas. Pero ningún cuerpo. A la gente le dio tiempo a irse. Y en una de las habitaciones estaba esto."
+    }
+   ],
+   "image": "pith",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is real. Three walls, almost complete. It is spring. There are red lilies on the rocks, and swallows, playing in the air. There is no king, no god, no monster. Somebody wanted to wake up and see this.",
+     "es": "Esto sí es de verdad. Tres paredes, casi enteras. Es primavera. Hay lirios rojos en las rocas, y golondrinas jugando en el aire. No hay rey, ni dios, ni monstruo. Alguien quería despertarse y ver esto."
+    }
+   ],
+   "image": "spri",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.55
+   ],
+   "after": 1.5,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Around 1450 the palaces of Crete burned, one after another. We don't know who did it. Soon afterwards, in Knossos, they were writing in Greek. The guests had moved into the house.",
+     "es": "Hacia 1450, los palacios de Creta ardieron, uno tras otro. No sabemos quién fue. Poco después, en Cnosos, se escribía en griego. Los invitados se habían quedado con la casa."
+    }
+   ],
+   "map": {
+    "year": -1400,
+    "from": [
+     24.5,
+     36.8,
+     5.8
+    ],
+    "to": [
+     25,
+     35.6,
+     6.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "After 1450 BC",
+     "es": "Después de 1450 a. C."
+    },
+    "route": [
+     [
+      [
+       22.75,
+       37.73
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       24.2,
+       35.7
+      ],
+      [
+       25.16,
+       35.3
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       25.16,
+       35.3
+      ],
+      "label": {
+       "en": "Knossos",
+       "es": "Cnosos"
+      }
+     },
+     {
+      "at": [
+       22.75,
+       37.73
+      ],
+      "label": {
+       "en": "Mycenae",
+       "es": "Micenas"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Their own words",
+    "es": "Sus propias palabras"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "But before that, they had written in their own language. There are hundreds of tablets. And this. Forty-five different signs, pressed into the clay, one by one. A man with feathers. A fish. A house. And nobody, in more than a hundred years, has been able to read one word.",
+     "es": "Pero antes habían escrito en su propia lengua. Hay cientos de tablillas. Y esto. Cuarenta y cinco signos distintos, apretados en el barro, uno por uno. Un hombre con plumas. Un pez. Una casa. Y nadie, en más de cien años, ha podido leer una palabra."
+    }
+   ],
+   "image": "disc",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.45,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Evans gave them a name, a king, a palace with two floors, and three beautiful faces. It isn't exactly a lie. He couldn't stand the holes.",
+     "es": "Evans les dio un nombre, un rey, un palacio de dos pisos, y tres caras preciosas. No es exactamente una mentira. Es que no soportaba los huecos."
+    }
+   ],
+   "image": "wome",
+   "from": [
+    0.4,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Now you know where to look. When you go to a museum, look for the rough part. The part that is broken. That is where they are.",
+     "es": "Ahora ya sabéis dónde mirar. Cuando vayáis a un museo, buscad la parte rugosa. La que está rota. Ahí es donde están ellos."
+    }
+   ],
+   "image": "wome",
+   "from": [
+    0.74,
+    0.7,
+    0.35
+   ],
+   "to": [
+    0.62,
+    0.55,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

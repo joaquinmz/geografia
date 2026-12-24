@@ -1,0 +1,886 @@
+{
+ "id": "a-scythians",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Scythia": "#a16207",
+  "Achaemenid Empire": "#7c3aed"
+ },
+ "images": {
+  "comb": {
+   "file": "Scythian comb.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A golden comb, 4th century BC",
+    "es": "Un peine de oro, siglo IV a. C."
+   }
+  },
+  "hero": {
+   "file": "Herodotos Met 91.8.jpg",
+   "author": "Marie-Lan Nguyen",
+   "license": "Public domain",
+   "caption": {
+    "en": "Herodotus",
+    "es": "Heródoto"
+   }
+  },
+  "kvas": {
+   "file": "Vas d'or amb representació d'escites, kurgan de Kul-Oba, segona meitat del segle IV aC.JPG",
+   "author": "Joanbanjo",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The golden cup of Kul-Oba, 4th century BC",
+    "es": "La copa de oro de Kul-Oba, siglo IV a. C."
+   }
+  },
+  "pect": {
+   "file": "Pektoral111.JPG",
+   "author": "Terminator",
+   "license": "Public domain",
+   "caption": {
+    "en": "A golden necklace from a royal tomb, 4th century BC",
+    "es": "Un collar de oro de una tumba real, siglo IV a. C."
+   }
+  },
+  "arch": {
+   "file": "Scythians shooting with bows Kertch antique Panticapeum Ukrainia 4th century BCE.jpg",
+   "author": "PHGCOM",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Two archers, 4th century BC",
+    "es": "Dos arqueros, siglo IV a. C."
+   }
+  },
+  "plat": {
+   "file": "Skythian archer plate BM E135 by Epiktetos.jpg",
+   "author": "Epiktetos (signed)",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Scythian archer, on a Greek plate",
+    "es": "Un arquero escita, en un plato griego"
+   }
+  },
+  "delc": {
+   "file": "Eugène Delacroix - Ovide chez les Scythes (1862).jpg",
+   "author": "Eugène Delacroix",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Scythians, as Eugène Delacroix imagined them, 1862",
+    "es": "Los escitas, como los imaginó Eugène Delacroix, 1862"
+   }
+  },
+  "stag": {
+   "file": "Placa en forma de cérvol tombat, trobada al túmul de Kostromskoy a Kuban, segle VII aC.JPG",
+   "author": "Joanbanjo",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A golden stag, 7th century BC",
+    "es": "Un ciervo de oro, siglo VII a. C."
+   }
+  },
+  "head": {
+   "file": "Ancient Siberian head, Hermitage Museum, St. Petersburg.jpg",
+   "author": "Garrett Ziegler",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The man from the ice. Saint Petersburg",
+    "es": "El hombre del hielo. San Petersburgo"
+   }
+  },
+  "carr": {
+   "file": "Ancient Siberian carriage, Hermitage Museum, St. Petersburg.jpg",
+   "author": "Garrett Ziegler",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "A wagon from the ice, more than 2,200 years old",
+    "es": "Un carro sacado del hielo, de más de 2.200 años"
+   }
+  },
+  "mask": {
+   "file": "Ancient Siberian horse mask, Hermitage Museum, St. Petersburg.jpg",
+   "author": "Garrett Ziegler",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "A horse mask, with antlers",
+    "es": "Una máscara de caballo, con cuernos de ciervo"
+   }
+  },
+  "tatu": {
+   "file": "Pazyryk-2 man, back and left arm (circa 300 BCE).jpg",
+   "author": "State Hermitage Museum",
+   "license": "Public domain",
+   "caption": {
+    "en": "His skin",
+    "es": "Su piel"
+   }
+  },
+  "carp": {
+   "file": "Pazyryk carpet.jpg",
+   "author": "State Hermitage Museum",
+   "license": "Public domain",
+   "caption": {
+    "en": "The oldest carpet of its kind in the world",
+    "es": "La alfombra de nudos más antigua del mundo"
+   }
+  },
+  "hrsm": {
+   "file": "PazyrikHorseman.JPG",
+   "author": "State Hermitage Museum",
+   "license": "Public domain",
+   "caption": {
+    "en": "A rider, on a felt hanging from the ice",
+    "es": "Un jinete, en un tapiz de fieltro sacado del hielo"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This man told stories. He travelled to the edge of the world, he said, and he wrote down what he heard. And some of it was so strange that people called him the father of lies.",
+     "es": "Este hombre contaba historias. Viajó hasta el borde del mundo, decía, y apuntó lo que le contaban. Y parte de aquello era tan raro que lo llamaron el padre de las mentiras."
+    }
+   ],
+   "image": "hero",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.3,
+    0.55
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "His worst stories are about one people. Riders without houses. Women who fight. Men who get into a tent, breathe smoke, and howl with joy. Nobody can live like that, said the Greeks.",
+     "es": "Sus peores historias son sobre un solo pueblo. Jinetes sin casa. Mujeres que luchan. Hombres que se meten en una tienda, respiran humo, y aúllan de alegría. Así no puede vivir nadie, decían los griegos."
+    }
+   ],
+   "image": "delc",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "",
+     "es": ""
+    }
+   ],
+   "title": [
+    "The Scythians",
+    "Los escitas"
+   ],
+   "subtitle": [
+    "Three lies",
+    "Tres mentiras"
+   ],
+   "image": "comb",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.55
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Here. An ocean of grass, from the Black Sea to the mountains of Asia. For centuries, whoever wanted to cross it had to ask the Scythians.",
+     "es": "Aquí. Un océano de hierba, desde el mar Negro hasta las montañas de Asia. Durante siglos, quien quisiera cruzarlo tenía que pedir permiso a los escitas."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     60,
+     48,
+     2.2
+    ],
+    "to": [
+     34,
+     46.8,
+     4.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "5th century BC",
+     "es": "Siglo V a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       23.73,
+       37.97
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     },
+     {
+      "at": [
+       31.9,
+       46.62
+      ],
+      "label": {
+       "en": "Olbia",
+       "es": "Olbia"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The sea of grass",
+    "es": "El mar de hierba"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They had no writing. So they can't defend themselves. All that we know about them was written by their neighbours, and neighbours are not always kind.",
+     "es": "No tenían escritura. Así que no pueden defenderse. Todo lo escrito sobre ellos lo escribieron sus vecinos, y los vecinos no siempre son amables."
+    }
+   ],
+   "image": "plat",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.25,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "First lie. They have no towns, says Herodotus. They have no fields. They carry their houses with them, and they shoot from the back of a horse. How do you fight against a people who aren't anywhere?",
+     "es": "Primera mentira. No tienen ciudades, dice Heródoto. No tienen campos. Llevan la casa con ellos, y disparan desde el caballo. ¿Cómo se lucha contra un pueblo que no está en ningún sitio?"
+    }
+   ],
+   "image": "arch",
+   "from": [
+    0.25,
+    0.4,
+    1
+   ],
+   "to": [
+    0.32,
+    0.35,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "First lie: nobody can beat them",
+    "es": "Primera mentira: nadie puede con ellos"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Darius of Persia tried. He came around 513 before Christ, with the biggest army of his time. And the Scythians went away. He followed them. And they went away again.",
+     "es": "Darío de Persia lo intentó. Vino hacia el 513 antes de Cristo, con el mayor ejército de su tiempo. Y los escitas se fueron. Los siguió. Y se volvieron a ir."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     29,
+     44.5,
+     4.6
+    ],
+    "to": [
+     36,
+     47.5,
+     4.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 513 BC",
+     "es": "Hacia 513 a. C."
+    },
+    "route": [
+     [
+      [
+       26.5,
+       41.8
+      ],
+      [
+       28.1,
+       45.2
+      ],
+      [
+       31.9,
+       46.62
+      ],
+      [
+       36,
+       47.6
+      ],
+      [
+       40.5,
+       48.3
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       31.9,
+       46.62
+      ],
+      "label": {
+       "en": "Olbia",
+       "es": "Olbia"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So he wrote to their king. Why do you run? Stay and fight, or surrender. And the king answered. I am not running. This is how I live. We have no towns that you can burn. But find the graves of our fathers, and touch them. Then you will see if we fight.",
+     "es": "Así que escribió a su rey. ¿Por qué huyes? Quédate y lucha, o ríndete. Y el rey contestó. No estoy huyendo. Yo vivo así. No tenemos ciudades que puedas quemar. Pero encuentra las tumbas de nuestros padres, y tócalas. Entonces verás si luchamos."
+    }
+   ],
+   "image": "hrsm",
+   "from": [
+    0.45,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.45
+   ],
+   "after": 1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And then he sent him a present. A bird, a mouse, a frog, and five arrows. No letter.",
+     "es": "Y luego le mandó un regalo. Un pájaro, un ratón, una rana y cinco flechas. Sin carta."
+    }
+   ],
+   "image": "kvas",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are Darius. What does it mean?",
+     "es": "Tú eres Darío. ¿Qué significa?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "They give me their land, water and weapons",
+       "es": "Me entregan su tierra, su agua y sus armas"
+      },
+      "echo": {
+       "en": "That is what Darius thought too. He was very pleased. For a while.",
+       "es": "Eso pensó también Darío. Se puso muy contento. Un rato."
+      }
+     },
+     {
+      "text": {
+       "en": "It is a threat",
+       "es": "Es una amenaza"
+      },
+      "echo": {
+       "en": "One of his generals said the same. Listen to him.",
+       "es": "Lo mismo dijo uno de sus generales. Escúchalo."
+      }
+     },
+     {
+      "text": {
+       "en": "It is a joke",
+       "es": "Es una broma"
+      },
+      "echo": {
+       "en": "With the Scythians, a joke and a threat were often the same thing.",
+       "es": "Con los escitas, una broma y una amenaza podían ser lo mismo."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It means this. Unless you can fly like a bird, or hide in the earth like a mouse, or jump into the water like a frog, you will never go home. The arrows are for you.",
+     "es": "Significa esto. Si no sabéis volar como un pájaro, o esconderos en la tierra como un ratón, o saltar al agua como una rana, no volveréis a casa. Las flechas son para vosotros."
+    }
+   ],
+   "image": "arch",
+   "from": [
+    0.15,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.18,
+    0.3,
+    0.4
+   ],
+   "after": 0.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "One day, at last, the two armies stood face to face. And a hare ran between them. And the Scythians forgot about the battle, and rode off after the hare. Darius looked at that. And he said: we are leaving.",
+     "es": "Un día, por fin, los dos ejércitos se pusieron frente a frente. Y entre los dos cruzó una liebre. Y los escitas se olvidaron de la batalla, y salieron detrás de la liebre. Darío miró aquello. Y dijo: nos vamos."
+    }
+   ],
+   "image": "comb",
+   "from": [
+    0.3,
+    0.2,
+    0.45
+   ],
+   "to": [
+    0.68,
+    0.2,
+    0.4
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Second lie. Their girls ride and hunt with the men, says Herodotus. They dress like them. They are the daughters of the Amazons. The Greeks liked that story very much. On vases.",
+     "es": "Segunda mentira. Sus chicas cabalgan y cazan con los hombres, dice Heródoto. Se visten como ellos. Son hijas de las amazonas. A los griegos les encantaba esa historia. En los jarrones."
+    }
+   ],
+   "image": "plat",
+   "from": [
+    0.45,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.65,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Second lie: the Amazons",
+    "es": "Segunda mentira: las amazonas"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Then people began to open the graves of the steppe. And when they found a skeleton with a bow and an axe, they wrote in the notebook: man. Of course. Who else?",
+     "es": "Luego la gente empezó a abrir las tumbas de la estepa. Y cuando encontraban un esqueleto con un arco y un hacha, apuntaban en el cuaderno: hombre. Claro. ¿Quién si no?"
+    }
+   ],
+   "image": "stag",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1988, in Siberia, they found a boy. A little warrior, with an axe, a bow, and ten arrows. Not even fourteen years old. In 2020 they read the DNA of the boy. It was a girl.",
+     "es": "En 1988, en Siberia, encontraron a un niño. Un pequeño guerrero, con un hacha, un arco y diez flechas. No tenía ni catorce años. En 2020 leyeron el ADN del niño. Era una niña."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     90,
+     51,
+     4
+    ],
+    "to": [
+     93,
+     51.8,
+     5.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1988 – 2020",
+     "es": "1988 – 2020"
+    },
+    "marks": [
+     {
+      "at": [
+       93.5,
+       51.9
+      ],
+      "label": {
+       "en": "Tuva",
+       "es": "Tuvá"
+      }
+     }
+    ]
+   },
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "About three hundred armed women have been found by now. One in three, in the graves of the Scythians. Some have old wounds. There were no Amazons. There were these women. And somebody had told Herodotus.",
+     "es": "Ya han encontrado unas trescientas mujeres armadas. Una de cada tres, en las tumbas de los escitas. Algunas tienen heridas antiguas. Las amazonas no existieron. Existieron estas mujeres. Y alguien se lo había contado a Heródoto."
+    }
+   ],
+   "image": "stag",
+   "from": [
+    0.6,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.3,
+    0.6,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And the third lie. When they bury a king, he says, they fill him with herbs, they cover him with wax, and they kill his horses, to go with him. And afterwards they make a little tent, and put hot stones in it, and throw hemp on the stones. And they howl like wolves.",
+     "es": "Y la tercera mentira. Cuando entierran a un rey, dice, lo rellenan de hierbas, lo cubren de cera, y matan a sus caballos, para que vayan con él. Y después montan una tienda pequeña, meten piedras calientes, y echan cáñamo encima. Y aúllan como lobos."
+    }
+   ],
+   "image": "kvas",
+   "from": [
+    0.35,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.65,
+    0.6,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Third lie: the tent",
+    "es": "Tercera mentira: la tienda"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "To know if it was true, somebody would have had to keep a grave closed for two thousand three hundred years, at the right temperature. And somebody did. The cold.",
+     "es": "Para saber si era verdad, alguien tendría que haber guardado una tumba cerrada dos mil trescientos años, a la temperatura justa. Y alguien lo hizo. El frío."
+    }
+   ],
+   "map": {
+    "year": -300,
+    "from": [
+     80,
+     49,
+     3.6
+    ],
+    "to": [
+     87.5,
+     50.6,
+     6.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 300 BC",
+     "es": "Hacia 300 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       87.95,
+       50.73
+      ],
+      "label": {
+       "en": "Pazyryk",
+       "es": "Pazyryk"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "High up in the Altai, water had run into the tombs of their cousins, and frozen. In 1947 the archaeologist Sergei Rudenko poured hot water on the ice. And very slowly, it gave things back.",
+     "es": "En lo alto del Altái, el agua se había metido en las tumbas de unos primos suyos, y se había helado. En 1947, el arqueólogo Serguéi Rudenko fue derritiendo el hielo. Y muy despacio, el hielo fue devolviendo cosas."
+    }
+   ],
+   "image": "hrsm",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A wagon, with its wheels. In case the road was long.",
+     "es": "Un carro, con sus ruedas. Por si el camino era largo."
+    }
+   ],
+   "image": "carr",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The horses, dressed as deer.",
+     "es": "Los caballos, disfrazados de ciervos."
+    }
+   ],
+   "image": "mask",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.48,
+    0.45,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A carpet. Two metres of wool, with its red still red. There is no older one like it in the world.",
+     "es": "Una alfombra. Dos metros de lana, con el rojo todavía rojo. No hay otra igual más antigua en el mundo."
+    }
+   ],
+   "image": "carp",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And him. He was nearly sixty. He had died in a fight. And his skin was covered with animals.",
+     "es": "Y a él. Tenía casi sesenta años. Había muerto peleando. Y tenía la piel cubierta de animales."
+    }
+   ],
+   "image": "head",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.65
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Look. This is his back, and part of his arm. Those dark lines are animals. Somebody drew them with a needle, before Rome was an empire.",
+     "es": "Mirad. Esto es su espalda, y parte del brazo. Esas líneas oscuras son animales. Alguien los dibujó con una aguja, antes de que Roma fuera un imperio."
+    }
+   ],
+   "image": "tatu",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.68,
+    0.45
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And in the same tombs there were six thin sticks, tied at the top. A little tent. A metal pot, full of stones. And a leather bag with something inside. Hemp seeds.",
+     "es": "Y en las mismas tumbas había seis palos finos, atados por arriba. Una tienda pequeña. Un recipiente de metal, lleno de piedras. Y una bolsa con algo dentro. Semillas de cáñamo."
+    }
+   ],
+   "image": "head",
+   "from": [
+    0.45,
+    0.38,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "after": 1.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It was all there. The herbs, the horses, the smoke. Everything, just as the liar had said.",
+     "es": "Estaba todo. Las hierbas, los caballos, el humo. Todo, tal como había dicho el mentiroso."
+    }
+   ],
+   "image": "hero",
+   "from": [
+    0.46,
+    0.28,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The liar",
+    "es": "El mentiroso"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And there is something that he didn't tell us. Look closely at their gold. There are no gods, and no kings on thrones. Two men sewing a shirt. Sheep. A foal with its mother.",
+     "es": "Y hay algo que no nos contó. Mirad su oro de cerca. No hay reyes en tronos. Hay dos hombres cosiendo una camisa. Ovejas. Un potro con su madre."
+    }
+   ],
+   "image": "pect",
+   "from": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And on this cup, a man is putting the string on his bow, with his whole body. And on the other side, a friend has his fingers in another man's mouth. He has a bad tooth.",
+     "es": "Y en esta copa, un hombre le pone la cuerda a su arco, con todo el cuerpo. Y por el otro lado, un amigo le mete los dedos en la boca a otro. Le duele una muela."
+    }
+   ],
+   "image": "kvas",
+   "from": [
+    0.62,
+    0.58,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The Scythians disappeared among other peoples. They never wrote one word. They only left the graves of their fathers. And it was a good answer, the one that they gave Darius. If you want to know who we are, look there.",
+     "es": "Los escitas se perdieron entre otros pueblos. No escribieron nunca ni una palabra. Solo dejaron las tumbas de sus padres. Y era una buena respuesta, la que le dieron a Darío. Si quieres saber quiénes somos, busca ahí."
+    }
+   ],
+   "image": "hrsm",
+   "from": [
+    0.52,
+    0.3,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

@@ -1,0 +1,1269 @@
+{
+ "id": "a-magellan-expedition",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of Portugal": "#15803d",
+  "Crown of Castile": "#b45309"
+ },
+ "images": {
+  "orte": {
+   "file": "Detail from a map of Ortelius - Magellan's ship Victoria.png",
+   "author": "Abraham Ortelius",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Victoria, on a map by Ortelius, 1589",
+    "es": "La Victoria, en un mapa de Ortelius, 1589"
+   }
+  },
+  "elc": {
+   "file": "Juan Sebastián Elcano, anonymous 19th century painting.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Juan Sebastián Elcano, imagined in the 19th century",
+    "es": "Juan Sebastián Elcano, imaginado en el siglo XIX"
+   }
+  },
+  "mag": {
+   "file": "Ferdinand Magellan.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Ferdinand Magellan",
+    "es": "Fernando de Magallanes"
+   }
+  },
+  "repl": {
+   "file": "ReplicaNaoVictoriaMagallanes.jpg",
+   "author": "Juanmatassi",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A copy of the Victoria, Punta Arenas, Chile",
+    "es": "Una réplica de la Victoria, Punta Arenas, Chile"
+   }
+  },
+  "mend": {
+   "file": "Killing of Luiz Mendoza.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The mutiny at San Julián",
+    "es": "El motín de San Julián"
+   }
+  },
+  "stra": {
+   "file": "Magellan expedition by Stradanus.jpg",
+   "author": "Johannes Stradanus (Jan van der Straet)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Magellan in the strait, by Stradanus",
+    "es": "Magallanes en el estrecho, por Stradanus"
+   }
+  },
+  "casa": {
+   "file": "Descubrimiento del Estrecho de Magallanes.jpg",
+   "author": "Álvaro Casanova Zenteno",
+   "license": "Public domain",
+   "caption": {
+    "en": "The fleet, by Álvaro Casanova Zenteno",
+    "es": "La flota, por Álvaro Casanova Zenteno"
+   }
+  },
+  "death": {
+   "file": "Magellans death.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The death of Magellan, in a 19th-century print",
+    "es": "La muerte de Magallanes, en un grabado del siglo XIX"
+   }
+  },
+  "karl": {
+   "file": "Bernard van Orley (1487-1541) Karel V - Koninklijk klooster van Brou (cropped).jpg",
+   "author": "Manner of Bernard van Orley / Bernard van Orley / After Bernard van Orley",
+   "license": "Public domain",
+   "caption": {
+    "en": "Charles, king of Spain",
+    "es": "Carlos I de España"
+   }
+  },
+  "lett": {
+   "file": "Elkano - gutuna erregeari.jpg",
+   "author": "Juan Sebastián Elcano",
+   "license": "Public domain",
+   "caption": {
+    "en": "Elcano's letter to the king, 6 September 1522",
+    "es": "La carta de Elcano al rey, 6 de septiembre de 1522"
+   }
+  },
+  "pig": {
+   "file": "Pigafetta.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Antonio Pigafetta",
+    "es": "Antonio Pigafetta"
+   }
+  },
+  "jour": {
+   "file": "Journal of Magellan's Voyage p77.png",
+   "author": "Antonio Pigafetta",
+   "license": "Public domain",
+   "caption": {
+    "en": "A page of Pigafetta's journal",
+    "es": "Una página del diario de Pigafetta"
+   }
+  },
+  "coa": {
+   "file": "Escudo Armas Juan Sebastian Elcano.png",
+   "author": "Historica imagen",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Elcano's coat of arms",
+    "es": "El escudo de armas de Elcano"
+   }
+  },
+  "zulo": {
+   "file": "Juan Sebastian Elkano Ignacio Zuloagaren irudimenezko koadroa.jpg",
+   "author": "Ignacio Zuloaga",
+   "license": "Public domain",
+   "caption": {
+    "en": "Elcano, by Ignacio Zuloaga",
+    "es": "Elcano, por Ignacio Zuloaga"
+   }
+  },
+  "glor": {
+   "file": "Las Glorias Nacionales, 1852 \"Juan Sebastian Elcano\". (4013953698).jpg",
+   "author": "Imprenta de Luis Tasso",
+   "license": "Public domain",
+   "caption": {
+    "en": "Elcano, in a book of 1852",
+    "es": "Elcano, en un libro de 1852"
+   }
+  },
+  "will": {
+   "file": "Testamento de Juan Sebastián Elcano en su navío.jpg",
+   "author": "F. Guevara",
+   "license": "Public domain",
+   "caption": {
+    "en": "The death of Elcano, by F. Guevara, 1920",
+    "es": "La muerte de Elcano, por F. Guevara, 1920"
+   }
+  },
+  "opac": {
+   "file": "Ortelius - Maris Pacifici 1589.jpg",
+   "author": "Abraham Ortelius",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Pacific, by Abraham Ortelius, 1589",
+    "es": "El Pacífico, por Abraham Ortelius, 1589"
+   }
+  },
+  "clov2": {
+   "file": "Menjemur Cengkih.jpg",
+   "author": "Herusutimbul",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Cloves drying in Indonesia",
+    "es": "Clavo secándose en Indonesia"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "July 1522. A ship full of holes comes into the harbour of an island in the Atlantic. The men on board are so hungry that they can hardly stand.",
+     "es": "Julio de 1522. Un barco lleno de agujeros llega al puerto de una isla del Atlántico. Los hombres de a bordo tienen tanta hambre que apenas se tienen en pie."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     -14,
+     24,
+     2.6
+    ],
+    "to": [
+     -23,
+     16,
+     4.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "9 July 1522?",
+     "es": "¿9 de julio de 1522?"
+    },
+    "marks": [
+     {
+      "at": [
+       -23.5,
+       14.92
+      ],
+      "label": {
+       "en": "Cape Verde",
+       "es": "Cabo Verde"
+      }
+     }
+    ]
+   },
+   "after": 0.4,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They send a boat for rice. And somebody asks a very simple question. What day is it?",
+     "es": "Mandan un bote a por arroz. Y alguien hace una pregunta muy sencilla. ¿Qué día es hoy?"
+    }
+   ],
+   "image": "orte",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.43,
+    0.42,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Thursday.",
+     "es": "Jueves."
+    }
+   ],
+   "image": "orte",
+   "from": [
+    0.43,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.43,
+    0.42,
+    0.55
+   ],
+   "after": 0.8,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "That is impossible. On the ship, it is Wednesday. One of them has written down every single day for three years, and he has not missed one.",
+     "es": "Eso es imposible. En el barco es miércoles. Uno de ellos lleva tres años apuntando todos y cada uno de los días, y no se ha saltado ninguno."
+    }
+   ],
+   "image": "jour",
+   "from": [
+    0.35,
+    0.45,
+    1
+   ],
+   "to": [
+    0.35,
+    0.35,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "",
+     "es": ""
+    }
+   ],
+   "title": [
+    "The lost day",
+    "El día perdido"
+   ],
+   "subtitle": [
+    "The first ship around the world",
+    "El primer barco que dio la vuelta al mundo"
+   ],
+   "image": "casa",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.9
+   ],
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Three years before, five ships and about two hundred and seventy men leave Spain. The captain is Ferdinand Magellan. He is looking for the spice islands, by going west.",
+     "es": "Tres años antes, cinco barcos y unos doscientos setenta hombres salen de España. El capitán es Fernando de Magallanes. Busca las islas de las especias, yendo hacia el oeste."
+    }
+   ],
+   "image": "mag",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Two men on the list",
+    "es": "Dos hombres de la lista"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Two other names on that list matter today. Antonio Pigafetta, an Italian who has no job on board. He just wants to see the world. He keeps the diary.",
+     "es": "Hoy importan otros dos nombres de esa lista. Antonio Pigafetta, un italiano sin ningún puesto a bordo. Solo quiere ver el mundo. Es el que lleva el diario."
+    }
+   ],
+   "image": "pig",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And a sailor from the Basque coast, Juan Sebastián Elcano. He has sold his ship to foreigners, which is against the law. He is here to get a pardon.",
+     "es": "Y un marino de la costa vasca, Juan Sebastián Elcano. Ha vendido su barco a extranjeros, y eso va contra la ley. Está aquí para conseguir un perdón."
+    }
+   ],
+   "image": "elc",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.48,
+    0.3,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It starts badly. In the cold of Patagonia, the Spanish captains rebel against Magellan. And Elcano is with the rebels.",
+     "es": "Empieza mal. En el frío de la Patagonia, los capitanes españoles se rebelan contra Magallanes. Y Elcano está con los rebeldes."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     -55,
+     -35,
+     2.8
+    ],
+    "to": [
+     -65,
+     -48,
+     4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "April 1520",
+     "es": "Abril de 1520"
+    },
+    "marks": [
+     {
+      "at": [
+       -67.7,
+       -49.3
+      ],
+      "label": {
+       "en": "San Julián",
+       "es": "San Julián"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Magellan has one captain stabbed, another beheaded, and a third left on the beach. Elcano spends the winter in chains, cleaning the bottom of the ships.",
+     "es": "Magallanes manda apuñalar a un capitán, decapitar a otro y abandonar a un tercero en la playa. Elcano pasa el invierno encadenado, limpiando el fondo de los barcos."
+    }
+   ],
+   "image": "mend",
+   "from": [
+    0.75,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.42,
+    0.5,
+    0.8
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "He needs sailors too much to kill them all. Remember that. It is the reason why we know how this ends.",
+     "es": "Necesita demasiado a los marineros como para matarlos a todos. Recordadlo. Es la razón de que sepamos cómo acaba esto."
+    }
+   ],
+   "image": "elc",
+   "from": [
+    0.48,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.48,
+    0.28,
+    0.42
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They find the strait. They cross the Pacific, and nineteen men die of scurvy. They reach the Philippines.",
+     "es": "Encuentran el estrecho. Cruzan el Pacífico, y diecinueve hombres mueren de escorbuto. Llegan a Filipinas."
+    }
+   ],
+   "image": "opac",
+   "from": [
+    0.8,
+    0.75,
+    0.6
+   ],
+   "to": [
+    0.2,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Only one ship",
+    "es": "Un solo barco"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And there, on a beach, in April 1521, Magellan dies in a war that was not his. He never went around the world.",
+     "es": "Y allí, en una playa, en abril de 1521, Magallanes muere en una guerra que no era la suya. Él nunca dio la vuelta al mundo."
+    }
+   ],
+   "image": "death",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.5
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "There aren't enough men left for three ships, so they burn one. In November, the last two arrive at a small green island, Tidore. It smells of cloves.",
+     "es": "No quedan hombres suficientes para tres barcos, así que queman uno. En noviembre, los dos últimos llegan a una pequeña isla verde, Tidore. Huele a clavo."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     122,
+     8,
+     3.4
+    ],
+    "to": [
+     126,
+     1.5,
+     5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "November 1521",
+     "es": "Noviembre de 1521"
+    },
+    "route": [
+     [
+      124.0,
+      10.3
+     ],
+     [
+      121,
+      5
+     ],
+     [
+      125,
+      3.5
+     ],
+     [
+      127.4,
+      0.68
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       127.4,
+       0.68
+      ],
+      "label": {
+       "en": "Tidore",
+       "es": "Tidore"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Half a ducat for a sack here. Forty-two in Seville. They say that the sailors sold their capes, their shoes and their shirts to buy a little more.",
+     "es": "Aquí, medio ducado por un saco. En Sevilla, cuarenta y dos. Dicen que los marineros vendieron sus capas, sus zapatos y sus camisas para comprar un poco más."
+    }
+   ],
+   "image": "clov2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They load the ships until they can hardly float. And on the day they leave, one of the two begins to sink. It can't go.",
+     "es": "Cargan los barcos hasta que casi no flotan. Y el día que se marchan, uno de los dos empieza a hundirse. No puede ir."
+    }
+   ],
+   "image": "casa",
+   "from": [
+    0.33,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "That leaves the smallest but one, the Victoria. And the captain, because almost everybody above him is dead, is the man from the chains. Elcano.",
+     "es": "Queda uno de los más pequeños, la Victoria. Y el capitán, porque casi todos los que tenía por encima están muertos, es el hombre de las cadenas. Elcano."
+    }
+   ],
+   "image": "repl",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.9
+   ],
+   "after": 0.4,
+   "ask": {
+    "q": {
+     "en": "You are Elcano. How do you go home?",
+     "es": "Eres Elcano. ¿Cómo vuelves a casa?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "East, the way we came",
+       "es": "Hacia el este, por donde vinimos"
+      },
+      "echo": {
+       "en": "The other ship tried that. The wind sent it back, and the Portuguese took it. Elcano chose the west, across half a world that belonged to Portugal.",
+       "es": "El otro barco lo intentó. El viento lo devolvió, y los portugueses lo capturaron. Elcano eligió el oeste, a través de medio mundo que era de Portugal."
+      }
+     },
+     {
+      "text": {
+       "en": "West, through enemy sea",
+       "es": "Hacia el oeste, por mar enemigo"
+      },
+      "echo": {
+       "en": "That was his choice. Half a world that belonged to Portugal, without stopping in a single port.",
+       "es": "Eso eligió. Medio mundo que era de Portugal, sin parar en un solo puerto."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "So, no ports. Portugal has all of them. From Timor, he goes down into the empty south, where nobody will see him.",
+     "es": "Así que nada de puertos. Todos son de Portugal. Desde Timor, baja hacia el sur vacío, donde nadie lo verá."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     118,
+     -6,
+     3
+    ],
+    "to": [
+     78,
+     -25,
+     1.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "February 1522",
+     "es": "Febrero de 1522"
+    },
+    "route": [
+     [
+      127.4,
+      0.68
+     ],
+     [
+      124.5,
+      -9.2
+     ],
+     [
+      105,
+      -22
+     ],
+     [
+      80,
+      -36
+     ],
+     [
+      50,
+      -39
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       127.4,
+       0.68
+      ],
+      "label": {
+       "en": "Tidore",
+       "es": "Tidore"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "No ports",
+    "es": "Sin puertos"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "For nine weeks, the wind holds them in front of the Cape of Good Hope. The most dangerous cape in the world, says Pigafetta. The meat goes bad. All they have left is rice, and water.",
+     "es": "Durante nueve semanas, el viento los retiene frente al cabo de Buena Esperanza. El cabo más peligroso del mundo, dice Pigafetta. La carne se pudre. Solo les quedan arroz y agua."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     45,
+     -38,
+     2.8
+    ],
+    "to": [
+     22,
+     -35,
+     3.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "May 1522",
+     "es": "Mayo de 1522"
+    },
+    "route": [
+     [
+      62,
+      -38.5
+     ],
+     [
+      40,
+      -38.5
+     ],
+     [
+      18.5,
+      -36.5
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       18.47,
+       -34.36
+      ],
+      "label": {
+       "en": "Cape of Good Hope",
+       "es": "Cabo de Buena Esperanza"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then two months to the north. One after another, they throw twenty-one bodies into the sea. The Christians, he writes, float with their faces to the sky.",
+     "es": "Luego, dos meses hacia el norte. Uno tras otro, tiran veintiún cuerpos al mar. Los cristianos, escribe, flotan con la cara hacia el cielo."
+    }
+   ],
+   "image": "stra",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And that is how they come to Cape Verde. It is Portuguese. If the Portuguese find the cloves, it is over.",
+     "es": "Y así llegan a Cabo Verde. Es portugués. Si los portugueses encuentran el clavo, se acabó."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     -4,
+     -8,
+     2.3
+    ],
+    "to": [
+     -22,
+     14,
+     4.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "July 1522",
+     "es": "Julio de 1522"
+    },
+    "route": [
+     [
+      18.5,
+      -36.5
+     ],
+     [
+      5,
+      -18
+     ],
+     [
+      -14,
+      0
+     ],
+     [
+      -23.5,
+      14.92
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -23.5,
+       14.92
+      ],
+      "label": {
+       "en": "Cape Verde",
+       "es": "Cabo Verde"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Wednesday, Thursday",
+    "es": "Miércoles, jueves"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "So they tell a lie. We come from America, and a storm has broken our mast. And it works. The boat goes, and comes back with rice.",
+     "es": "Así que mienten. Venimos de América, y una tormenta nos ha roto el mástil. Y funciona. El bote va, y vuelve con arroz."
+    }
+   ],
+   "image": "orte",
+   "from": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.43,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It comes back with that word, too. Thursday. Pigafetta reads his diary again, day by day. There is no mistake.",
+     "es": "Vuelve también con aquella palabra. Jueves. Pigafetta repasa su diario, día por día. No hay ningún error."
+    }
+   ],
+   "image": "jour",
+   "from": [
+    0.35,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.5
+   ],
+   "after": 0.4,
+   "ask": {
+    "q": {
+     "en": "Three years, and not one day missing. Who is wrong, the diary or the island?",
+     "es": "Tres años, y no falta ni un día. ¿Quién se equivoca, el diario o la isla?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The diary",
+       "es": "El diario"
+      },
+      "echo": {
+       "en": "And yet there is no mistake in it. Wait a moment. The answer is in the sky.",
+       "es": "Y, sin embargo, no hay ningún error en él. Esperad un momento. La respuesta está en el cielo."
+      }
+     },
+     {
+      "text": {
+       "en": "The island",
+       "es": "La isla"
+      },
+      "echo": {
+       "en": "But there the bells ring on time, every Sunday. Wait a moment. The answer is in the sky.",
+       "es": "Pero allí las campanas suenan a su hora, todos los domingos. Esperad un momento. La respuesta está en el cielo."
+      }
+     },
+     {
+      "text": {
+       "en": "Neither",
+       "es": "Ninguno"
+      },
+      "echo": {
+       "en": "Exactly. They are both right. And the answer is in the sky.",
+       "es": "Exacto. Los dos tienen razón. Y la respuesta está en el cielo."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "But there is no time to think. The boat goes to land once more, with thirteen men. And it doesn't come back. Somebody has seen the cloves.",
+     "es": "Pero no hay tiempo para pensar. El bote va a tierra una vez más, con trece hombres. Y no vuelve. Alguien ha visto el clavo."
+    }
+   ],
+   "image": "clov2",
+   "from": [
+    0.5,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "after": 0.6,
+   "cut": "hit",
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Elcano has a ship that is sinking, and a few sick men at the pumps. If he waits, he loses them all. He cuts the rope, and leaves the thirteen behind.",
+     "es": "Elcano tiene un barco que se hunde y unos pocos enfermos en las bombas de agua. Si espera, los pierde a todos. Suelta amarras y deja atrás a los trece."
+    }
+   ],
+   "image": "glor",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "On the sixth of September, 1522, a ship comes into Sanlúcar. It left with two hundred and seventy men, and four more ships. And before he goes ashore, the captain writes to the king.",
+     "es": "El seis de septiembre de 1522, un barco entra en Sanlúcar. Salió con doscientos setenta hombres, y otros cuatro barcos. Y antes de bajar a tierra, el capitán escribe al rey."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     -14,
+     27,
+     3
+    ],
+    "to": [
+     -8.5,
+     36,
+     5.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "6 September 1522",
+     "es": "6 de septiembre de 1522"
+    },
+    "route": [
+     [
+      -23.5,
+      14.92
+     ],
+     [
+      -29,
+      33
+     ],
+     [
+      -15,
+      38
+     ],
+     [
+      -6.35,
+      36.78
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -6.35,
+       36.78
+      ],
+      "label": {
+       "en": "Sanlúcar",
+       "es": "Sanlúcar"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Eighteen",
+    "es": "Dieciocho"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "We have arrived, only eighteen men, with one of the five ships that Your Majesty sent.",
+     "es": "Hemos llegado dieciocho hombres solamente, con una de las cinco naves que envió Vuestra Majestad."
+    }
+   ],
+   "image": "lett",
+   "from": [
+    0.3,
+    0.25,
+    0.6
+   ],
+   "to": [
+    0.65,
+    0.25,
+    0.5
+   ],
+   "after": 0.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He doesn't ask for gold first. He asks for the thirteen from Cape Verde. The king writes to Portugal, and they come home.",
+     "es": "No pide primero oro. Pide a los trece de Cabo Verde. El rey escribe a Portugal, y ellos vuelven a casa."
+    }
+   ],
+   "image": "karl",
+   "from": [
+    0.5,
+    0.45,
+    1
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In Seville, the eighteen walk through the streets to church. Barefoot, in their shirts, with a candle in their hands. They had promised it, in a storm.",
+     "es": "En Sevilla, los dieciocho van por las calles a la iglesia. Descalzos, en camisa, con una vela en la mano. Lo habían prometido, en una tormenta."
+    }
+   ],
+   "image": "zulo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.25,
+    0.5
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And the day? They had been running after the sun. Every day at sea was a few minutes longer than a day on land. Over three years, those minutes add up to exactly twenty-four hours.",
+     "es": "¿Y el día? Habían ido corriendo detrás del sol. Cada día en el mar duraba unos minutos más que un día en tierra. En tres años, esos minutos suman exactamente veinticuatro horas."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     -60,
+     5,
+     1.3
+    ],
+    "to": [
+     60,
+     5,
+     1.3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1519 – 1522",
+     "es": "1519 – 1522"
+    },
+    "route": [
+     [
+      [
+       -6.35,
+       36.78
+      ],
+      [
+       -25,
+       0
+      ],
+      [
+       -40,
+       -25
+      ],
+      [
+       -67.7,
+       -49.3
+      ],
+      [
+       -71,
+       -53.5
+      ]
+     ],
+     [
+      [
+       127.4,
+       0.68
+      ],
+      [
+       124.5,
+       -9.2
+      ],
+      [
+       80,
+       -36
+      ],
+      [
+       18.5,
+       -36.5
+      ],
+      [
+       -14,
+       0
+      ],
+      [
+       -23.5,
+       14.92
+      ],
+      [
+       -6.35,
+       36.78
+      ]
+     ]
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Where the day was",
+    "es": "Dónde estaba el día"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They saw the sun rise one time less than everybody who had stayed at home. Nobody had ever noticed it before, because nobody had ever come back from the other side.",
+     "es": "Vieron salir el sol una vez menos que todos los que se habían quedado en casa. Nadie lo había notado nunca, porque nadie había vuelto nunca por el otro lado."
+    }
+   ],
+   "image": "repl",
+   "from": [
+    0.6,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The king gave Elcano a shield with cinnamon, nutmeg and cloves on it. On top there is a globe, and it speaks. You were the first to go around me.",
+     "es": "El rey le dio a Elcano un escudo con canela, nuez moscada y clavo. Encima hay un globo, y habla: «Fuiste el primero en darme la vuelta»."
+    }
+   ],
+   "image": "coa",
+   "from": [
+    0.5,
+    0.65,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.17,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He went back to sea, of course. And he died there, four years later, in the middle of the Pacific.",
+     "es": "Volvió al mar, claro. Y allí murió, cuatro años después, en mitad del Pacífico."
+    }
+   ],
+   "image": "will",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.5,
+    0.9
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "But look for his name in the famous diary, the one with every single day in it. The mutineer who brought them home. It isn't there.",
+     "es": "Pero buscad su nombre en el famoso diario, el que tiene apuntados todos y cada uno de los días. El amotinado que los trajo a casa. No está."
+    }
+   ],
+   "image": "jour",
+   "from": [
+    0.35,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.35,
+    0.4,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Pigafetta found the day that was missing. The man that was missing, he kept to himself.",
+     "es": "Pigafetta encontró el día que faltaba. El hombre que faltaba se lo calló."
+    }
+   ],
+   "image": "elc",
+   "from": [
+    0.48,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.48,
+    0.28,
+    0.42
+   ],
+   "after": 2.5
+  }
+ ]
+}
