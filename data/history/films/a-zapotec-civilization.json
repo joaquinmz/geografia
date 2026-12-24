@@ -1,0 +1,771 @@
+{
+ "id": "a-zapotec-civilization",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "dz1": {
+   "file": "Monte Alban Danzante Carving HQ.jpg",
+   "author": "Luidger",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A carved stone from Monte Albán",
+    "es": "Piedra tallada de Monte Albán"
+   }
+  },
+  "dz2": {
+   "file": "Monte Albán, Oaxaca, México, 2024-12-27, DD 21.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A “dancer” from Monte Albán",
+    "es": "Un «danzante» de Monte Albán"
+   }
+  },
+  "dz3": {
+   "file": "Monte Alban Danzante 55.jpg",
+   "author": "HJPD",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "A “dancer”, with signs beside the head",
+    "es": "Un «danzante», con signos junto a la cabeza"
+   }
+  },
+  "dzrow": {
+   "file": "Gallery of the Danzantes, Monte Albán, Oaxaca - 2025.jpg",
+   "author": "MAHC-oaxaca",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The gallery of the “dancers”",
+    "es": "La galería de los «danzantes»"
+   }
+  },
+  "mon3": {
+   "file": "Mogotemonument3.JPG",
+   "author": "Maunus",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The stone from San José Mogote",
+    "es": "La piedra de San José Mogote"
+   }
+  },
+  "plaza": {
+   "file": "Monte Albán, Oaxaca, México, 2024-12-27, DD 16.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Monte Albán, Oaxaca, Mexico",
+    "es": "Monte Albán, Oaxaca, México"
+   }
+  },
+  "plaza2": {
+   "file": "Monte Alban 2024.jpg",
+   "author": "Parislover07",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Monte Albán today",
+    "es": "Monte Albán hoy"
+   }
+  },
+  "bj": {
+   "file": "Building J, Monte Alban, Oaxaca, Mexico.jpg",
+   "author": "Mesoamerican",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Building J, Monte Albán",
+    "es": "El edificio J de Monte Albán"
+   }
+  },
+  "urn": {
+   "file": "Urna funeraria zapoteca (M. América Inv.85-1-127) 01.jpg",
+   "author": "Luis García",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A Zapotec funeral urn",
+    "es": "Urna funeraria zapoteca"
+   }
+  },
+  "t7b": {
+   "file": "A Pectoral from Monte Albán.jpg",
+   "author": "ArbyBB",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A gold pectoral from Monte Albán",
+    "es": "Pectoral de oro de Monte Albán"
+   }
+  },
+  "juarez": {
+   "file": "Benito juarez circa 1868 cropped.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "Benito Juárez, about 1868",
+    "es": "Benito Juárez, hacia 1868"
+   }
+  },
+  "people": {
+   "file": "Niños Zapotecos del Istmo de Tehuantepec escuchando en su Lengua Zapoteca la Convencion Anual.jpg",
+   "author": "BenjaminGandiaga",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Listening to a talk in Zapotec, Isthmus of Tehuantepec",
+    "es": "Escuchando una charla en zapoteco, istmo de Tehuantepec"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Mexico, 1806. A retired captain is climbing a mountain with a man who draws. The king of Spain has sent them, to look for old stones. And at the top there are some, standing in a row. Naked men, with their arms in the air and their knees bent.",
+     "es": "México, 1806. Un capitán retirado sube a una montaña con un hombre que dibuja. Los ha mandado el rey de España, a buscar piedras antiguas. Y arriba hay algunas, puestas en fila. Hombres desnudos, con los brazos en el aire y las rodillas dobladas."
+    }
+   ],
+   "image": "dz1",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They seem to be dancing. And that's what people called them. The dancers.",
+     "es": "Parece que bailan. Y así los llamó la gente. Los danzantes."
+    }
+   ],
+   "image": "dz2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    0.7
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Look at the face. Are they dancing?",
+     "es": "Mírales la cara. ¿Están bailando?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Yes, look at the arms",
+       "es": "Sí, mira los brazos"
+      },
+      "echo": {
+       "en": "Look at the eyes. They are closed.",
+       "es": "Mira los ojos. Están cerrados."
+      }
+     },
+     {
+      "text": {
+       "en": "No, they are swimming",
+       "es": "No, están nadando"
+      },
+      "echo": {
+       "en": "Somebody did say that, seriously. But look at the mouth.",
+       "es": "Hubo quien lo dijo, en serio. Pero mira la boca."
+      }
+     },
+     {
+      "text": {
+       "en": "No. They are dead",
+       "es": "No. Están muertos"
+      },
+      "echo": {
+       "en": "Yes. It took more than a century for someone to say so.",
+       "es": "Sí. Tardó más de un siglo en decirlo alguien."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Zapotecs",
+    "es": "Los zapotecas"
+   },
+   "subtitle": {
+    "en": "The dancers",
+    "es": "Los danzantes"
+   },
+   "image": "plaza",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Closed eyes, open mouths, bodies thrown on the ground. Some have been cut, and the blood is carved like flowers. They were enemies. There are more than three hundred. And next to some of them there's a small sign. Their name.",
+     "es": "Ojos cerrados, bocas abiertas, cuerpos tirados en el suelo. A algunos los han cortado, y la sangre está tallada como si fueran flores. Eran enemigos. Hay más de trescientos. Y junto a algunos hay un signo pequeño. Su nombre."
+    }
+   ],
+   "image": "dz3",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.32,
+    0.5,
+    1
+   ],
+   "after": 1,
+   "chapter": {
+    "en": "Three hundred names",
+    "es": "Trescientos nombres"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "To understand it we have to go down to the valley, two thousand five hundred years ago. It has the shape of a Y. Three arms, three peoples, and in the middle a piece of land where nobody dared to live.",
+     "es": "Para entenderlo hay que bajar al valle, hace dos mil quinientos años. Tiene forma de Y griega. Tres brazos, tres pueblos, y en medio un trozo de tierra donde nadie se atrevía a vivir."
+    }
+   ],
+   "map": {
+    "year": -600,
+    "from": [
+     -96.7,
+     17,
+     6.5
+    ],
+    "to": [
+     -96.72,
+     17.02,
+     8.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 600 BC",
+     "es": "Hacia 600 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       -96.8,
+       17.17
+      ],
+      "label": {
+       "en": "San José Mogote",
+       "es": "San José Mogote"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In the biggest village somebody burned the temple of the others, or the others burned theirs. And they carved a stone like these. A dead man, with a sign between his feet. One Earthquake, some read. It's one of the first words written in America.",
+     "es": "En el pueblo más grande alguien quemó el templo de los otros, o los otros quemaron el suyo. Y tallaron una piedra como estas. Un hombre muerto, con un signo entre los pies. Uno Terremoto, leen algunos. Es una de las primeras palabras escritas de América."
+    }
+   ],
+   "image": "mon3",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.95
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And do you know where they put it? On the floor, in a passage. So that everybody who went by would step on him.",
+     "es": "¿Y sabes dónde la pusieron? En el suelo, en un pasillo. Para que todo el que pasara lo pisase."
+    }
+   ],
+   "image": "mon3",
+   "from": [
+    0.45,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.75
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Then, around 500 BC, something strange happens. Almost everybody leaves the village. And they go up to the empty land, to the top of a mountain four hundred metres high. Where there's no water.",
+     "es": "Entonces, hacia el año 500 antes de Cristo, pasa algo raro. Casi todos se van del pueblo. Y suben a la tierra vacía, a lo alto de una montaña de cuatrocientos metros. Donde no hay agua."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     -96.75,
+     17.1,
+     8.8
+    ],
+    "to": [
+     -96.76,
+     17.08,
+     9.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 500 BC",
+     "es": "Hacia 500 a. C."
+    },
+    "route": [
+     [
+      [
+       -96.8,
+       17.17
+      ],
+      [
+       -96.79,
+       17.1
+      ],
+      [
+       -96.77,
+       17.04
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -96.8,
+       17.17
+      ],
+      "label": {
+       "en": "San José Mogote",
+       "es": "San José Mogote"
+      }
+     },
+     {
+      "at": [
+       -96.77,
+       17.04
+      ],
+      "label": {
+       "en": "Monte Albán",
+       "es": "Monte Albán"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The mountain",
+    "es": "La montaña"
+   },
+   "music": "09_parejo",
+   "ask": {
+    "q": {
+     "en": "Why would you build a city where there is no water?",
+     "es": "¿Por qué harías una ciudad donde no hay agua?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "To be nearer to the gods",
+       "es": "Para estar más cerca de los dioses"
+      },
+      "echo": {
+       "en": "Perhaps that too. But first, for something simpler.",
+       "es": "Quizá también. Pero primero, por algo más sencillo."
+      }
+     },
+     {
+      "text": {
+       "en": "So that nobody can climb up to get you",
+       "es": "Para que nadie suba a por ti"
+      },
+      "echo": {
+       "en": "Yes. Later they built walls as well.",
+       "es": "Sí. Más tarde hicieron también murallas."
+      }
+     },
+     {
+      "text": {
+       "en": "Because of the view",
+       "es": "Por las vistas"
+      },
+      "echo": {
+       "en": "Do not laugh. From up there you can see the three valleys. And they can all see you.",
+       "es": "No te rías. Desde arriba se ven los tres valles. Y todos te ven a ti."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They cut off the top of the mountain. They made a square three hundred metres long, and they covered it in white plaster. The food, the wood, the water: everything went up on people's backs. For a thousand years.",
+     "es": "Le cortaron la punta a la montaña. Hicieron una plaza de trescientos metros de largo, y la cubrieron de yeso blanco. La comida, la leña, el agua: todo subía a la espalda de la gente. Durante mil años."
+    }
+   ],
+   "image": "plaza",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And at the entrance, the dead. Imagine that you're coming to pay what you owe, and you've got to walk past three hundred men who said no.",
+     "es": "Y a la entrada, los muertos. Imagínate que vienes a pagar lo que debes, y tienes que pasar por delante de trescientos hombres que dijeron que no."
+    }
+   ],
+   "image": "dzrow",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 1,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Later they invented something cleaner. This building looks like an arrow. On its walls there are more than forty stones, each with the sign of a place. And under some of them, a head upside down. That meant: this one is ours now.",
+     "es": "Más tarde inventaron algo más limpio. Este edificio parece una flecha. En sus muros hay más de cuarenta piedras, cada una con el signo de un lugar. Y debajo de algunas, una cabeza boca abajo. Quería decir: este ya es nuestro."
+    }
+   ],
+   "image": "bj",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Seventeen thousand people lived up there. They had their own calendar, their own writing, a ball court. They buried their dead under the floor of the house, with jars that have the face of a god. And we still can't read almost anything of what they wrote.",
+     "es": "Allí arriba vivían diecisiete mil personas. Tenían su calendario, su escritura, una cancha de pelota. A sus muertos los enterraban bajo el suelo de la casa, con urnas que tienen cara de dios. Y todavía no sabemos leer casi nada de lo que escribieron."
+    }
+   ],
+   "image": "urn",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They called themselves the people of the clouds. And one day, some eleven hundred years ago, they came down from them. There was no great fire. They went back to the valley, to their fields. The mountain was left alone.",
+     "es": "Se llamaban a sí mismos la gente de las nubes. Y un día, hace unos mil cien años, bajaron de ellas. No hubo un gran incendio. Volvieron al valle, a sus campos. La montaña se quedó sola."
+    }
+   ],
+   "image": "plaza2",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "after": 1,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Not completely alone. In January 1932 the archaeologist Alfonso Caso opened a tomb, number seven. There were gold necklaces, pearls, a skull covered in turquoise. More than two hundred things. It was the greatest treasure ever found in Mexico.",
+     "es": "No del todo sola. En enero de 1932 el arqueólogo Alfonso Caso abrió una tumba, la número siete. Había collares de oro, perlas, un cráneo cubierto de turquesa. Más de doscientas cosas. Era el mayor tesoro que se había encontrado en México."
+    }
+   ],
+   "image": "t7b",
+   "from": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Tomb seven",
+    "es": "La tumba siete"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The tomb was Zapotec. The gold was not. Their neighbours, the Mixtecs, had opened it centuries later, and had put their own dead in it. The most important one, with all that treasure, was a great lord. A man. Everybody wrote it.",
+     "es": "La tumba era zapoteca. El oro no. Sus vecinos, los mixtecos, la habían abierto siglos después, y habían metido a sus propios muertos. El más importante, el de todo aquel tesoro, era un gran señor. Un hombre. Lo escribieron todos."
+    }
+   ],
+   "image": "t7b",
+   "from": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the nineties two archaeologists looked at the list again. Between the gold there were spindles, and small bowls to spin in, and tools for weaving carved in bone. The tools of a woman. And the jaw that was with those bones, someone had already noted it: female. And had put it to one side.",
+     "es": "En los años noventa dos arqueólogos volvieron a mirar la lista. Entre el oro había husos, y cuencos pequeños para hilar, y herramientas de tejer talladas en hueso. Las herramientas de una mujer. Y la mandíbula que estaba con aquellos huesos, alguien ya lo había apuntado: femenina. Y la había dejado aparte."
+    }
+   ],
+   "image": "t7b",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1,
+   "ask": {
+    "q": {
+     "en": "So who was in tomb seven?",
+     "es": "Entonces, ¿quién estaba en la tumba siete?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "A king",
+       "es": "Un rey"
+      },
+      "echo": {
+       "en": "It is still written on many signs. It may be true.",
+       "es": "Aún lo pone en muchos carteles. Puede ser verdad."
+      }
+     },
+     {
+      "text": {
+       "en": "A queen, or a priestess",
+       "es": "Una reina, o una sacerdotisa"
+      },
+      "echo": {
+       "en": "Many think so today. It has not been proved.",
+       "es": "Muchos lo creen hoy. No está demostrado."
+      }
+     },
+     {
+      "text": {
+       "en": "We do not know yet",
+       "es": "Todavía no lo sabemos"
+      },
+      "echo": {
+       "en": "That is it. They have asked for the bones to be looked at again.",
+       "es": "Eso es. Han pedido que se vuelvan a mirar los huesos."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "It's the same thing that happened with the dancers. You look at something, you give it a name, and the name stops you from looking.",
+     "es": "Es lo mismo que pasó con los danzantes. Miras una cosa, le pones un nombre, y el nombre no te deja seguir mirando."
+    }
+   ],
+   "image": "dz1",
+   "from": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "after": 1,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And the Zapotecs? In that same year, 1806, while the captain was drawing dead stones, a boy was born in a village in those mountains. An orphan, a shepherd. Until he was twelve he spoke only Zapotec.",
+     "es": "¿Y los zapotecas? Aquel mismo año, 1806, mientras el capitán dibujaba piedras muertas, en un pueblo de esas montañas nació un niño. Huérfano, pastor. Hasta los doce años solo habló zapoteco."
+    }
+   ],
+   "map": {
+    "year": 1800,
+    "from": [
+     -96.7,
+     17.1,
+     7
+    ],
+    "to": [
+     -96.62,
+     17.2,
+     8.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1806",
+     "es": "1806"
+    },
+    "route": [
+     [
+      [
+       -96.49,
+       17.32
+      ],
+      [
+       -96.58,
+       17.2
+      ],
+      [
+       -96.73,
+       17.06
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -96.49,
+       17.32
+      ],
+      "label": {
+       "en": "Guelatao",
+       "es": "Guelatao"
+      }
+     },
+     {
+      "at": [
+       -96.73,
+       17.06
+      ],
+      "label": {
+       "en": "Oaxaca",
+       "es": "Oaxaca"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The same year",
+    "es": "El mismo año"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He went down to the city, where his sister was a cook. He learned Spanish, he studied law. And in 1858 he became president of Mexico. Benito Juárez.",
+     "es": "Bajó a la ciudad, donde su hermana era cocinera. Aprendió español, estudió leyes. Y en 1858 llegó a presidente de México. Benito Juárez."
+    }
+   ],
+   "image": "juarez",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Today several hundred thousand people still speak Zapotec. If you want to know what they were like, you don't need to climb the mountain. You can ask.",
+     "es": "Hoy varios cientos de miles de personas siguen hablando zapoteco. Si quieres saber cómo eran, no hace falta subir a la montaña. Se les puede preguntar."
+    }
+   ],
+   "image": "people",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.5,
+    1
+   ],
+   "after": 1.5
+  }
+ ]
+}

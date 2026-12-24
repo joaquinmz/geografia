@@ -1,0 +1,1208 @@
+{
+ "id": "a-vandals",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Vandals": "#b45309",
+  "Vandal Kingdom": "#b45309",
+  "Roman Empire": "#7f1d1d",
+  "Western Roman Empire": "#7f1d1d",
+  "Eastern Roman Empire": "#6d28d9"
+ },
+ "images": {
+  "j1": {
+   "file": "Tête roi Juda001.JPG",
+   "author": "Harmonia Amanda",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A head from the front of Notre-Dame",
+    "es": "Una cabeza de la fachada de Notre-Dame"
+   }
+  },
+  "j2": {
+   "file": "Tête roi Juda002.JPG",
+   "author": "Harmonia Amanda",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A king of Judah, Cluny Museum, Paris",
+    "es": "Un rey de Judá, Museo de Cluny, París"
+   }
+  },
+  "j3": {
+   "file": "Head of a king of Judah MNMA Cl. 23002.jpg",
+   "author": "Jastrow",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "A king of Judah, 13th century",
+    "es": "Un rey de Judá, siglo XIII"
+   }
+  },
+  "j4": {
+   "file": "Paris 5e Musée de Cluny Têtes des rois de Juda 239.jpg",
+   "author": "GFreihalter",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The heads, today",
+    "es": "Las cabezas, hoy"
+   }
+  },
+  "greg": {
+   "file": "Henri Gregoire.jpg",
+   "author": "Pierre Joseph Célestin François",
+   "license": "Public domain",
+   "caption": {
+    "en": "Henri Grégoire",
+    "es": "Henri Grégoire"
+   }
+  },
+  "tit": {
+   "file": "Arch of Titus Menorah.png",
+   "author": "Steerpike",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The relief on the Arch of Titus, in a copy",
+    "es": "El relieve del arco de Tito, en una copia"
+   }
+  },
+  "v00": {
+   "file": "Halsring neck ring with plug clasp from the Vandalic Treasure of Osztrópataka displayed at the Kunsthistorisches Museum in Vienna, Austria.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A gold neck ring, found in Slovakia",
+    "es": "Un collar de oro, encontrado en Eslovaquia"
+   }
+  },
+  "v01": {
+   "file": "Vandal cavalryman, c. AD 500, from a mosaic pavement at Bordj Djedid near Carthage.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A mosaic from Carthage, about 500",
+    "es": "Un mosaico de Cartago, hacia el 500"
+   }
+  },
+  "v04p": {
+   "file": "KHM Wien VIIb 105 - Vandalic goldfoil jewelry, c. 300 AD.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "Vandal gold, about 300",
+    "es": "Oro vándalo, hacia el 300"
+   }
+  },
+  "coin": {
+   "file": "Vandal Kingdom Hilderic Denarius.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A coin of the Vandal king Hilderic",
+    "es": "Una moneda del rey vándalo Hilderico"
+   }
+  },
+  "gelp": {
+   "file": "Vandalen- Gelimer - Münzkabinett, Berlin - 5502968.jpg",
+   "author": "Reinhard Saczewski",
+   "license": "Public domain",
+   "caption": {
+    "en": "A coin of Gelimer, the last king",
+    "es": "Una moneda de Gelimer, el último rey"
+   }
+  },
+  "bk": {
+   "file": "Genseric sacking rome 456.jpg",
+   "author": "Karl Bryullov",
+   "license": "Public domain",
+   "caption": {
+    "en": "King Gaiseric, as Karl Briullov imagined him",
+    "es": "El rey Genserico, como lo imaginó Karl Briullov"
+   }
+  },
+  "bp": {
+   "file": "Genseric sacking rome 456.jpg",
+   "author": "Karl Bryullov",
+   "license": "Public domain",
+   "caption": {
+    "en": "Pope Leo, in the same painting",
+    "es": "El papa León, en el mismo cuadro"
+   }
+  },
+  "bm": {
+   "file": "Genseric sacking rome 456.jpg",
+   "author": "Karl Bryullov",
+   "license": "Public domain",
+   "caption": {
+    "en": "The candlestick of the Temple of Jerusalem",
+    "es": "El candelabro del Templo de Jerusalén"
+   }
+  },
+  "v10": {
+   "file": "Meister von San Vitale in Ravenna 013.jpg",
+   "author": "Meister von San Vitale in Ravenna",
+   "license": "Public domain",
+   "caption": {
+    "en": "Many think this is Belisarius. Ravenna",
+    "es": "Muchos creen que es Belisario. Rávena"
+   }
+  },
+  "v11": {
+   "file": "Heinrich Leutemann, Plünderung Roms durch die Vandalen (c. 1860–1880).jpg",
+   "author": "Heinrich Leutemann",
+   "license": "Public domain",
+   "caption": {
+    "en": "Rome in 455, in a 19th century engraving",
+    "es": "Roma en 455, en un grabado del siglo XIX"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Paris, 1793. The Revolution has already cut off the head of one king. Now it goes for twenty-eight more. They are made of stone, and they've stood on the front of Notre-Dame for more than five hundred years.",
+     "es": "París, 1793. La Revolución ya le ha cortado la cabeza a un rey. Ahora va a por otros veintiocho. Son de piedra, y llevan más de quinientos años en la fachada de Notre-Dame."
+    }
+   ],
+   "image": "j1",
+   "from": [
+    0.5,
+    0.4,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.65
+   ],
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "There's only one problem. They aren't kings of France. They are kings from the Bible.",
+     "es": "Solo hay un problema. No son reyes de Francia. Son reyes de la Biblia."
+    }
+   ],
+   "image": "j2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "This priest, Henri Grégoire, watches the statues, the books and the paintings disappear. He wants to stop it. He needs an insult, and he can't find one that is strong enough. So he invents it.",
+     "es": "Este sacerdote, Henri Grégoire, ve desaparecer las estatuas, los libros y los cuadros. Quiere pararlo. Necesita un insulto, y no encuentra ninguno lo bastante fuerte. Así que se lo inventa."
+    }
+   ],
+   "image": "greg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Vandals",
+    "es": "Los vándalos"
+   },
+   "subtitle": {
+    "en": "The insult",
+    "es": "El insulto"
+   },
+   "image": "v01",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.4,
+    0.7
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "I created the word to kill the thing.",
+     "es": "Creé la palabra para matar la cosa."
+    }
+   ],
+   "image": "greg",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.5
+   ],
+   "after": 0.8,
+   "quote": 1,
+   "chapter": {
+    "en": "The word",
+    "es": "La palabra"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Vandalism. It worked. Soon it was all over Europe. And nobody asked the obvious question. Who were the Vandals?",
+     "es": "Vandalismo. Funcionó. Pronto estaba en toda Europa. Y nadie hizo la pregunta evidente. ¿Quiénes eran los vándalos?"
+    }
+   ],
+   "image": "j3",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Let's begin with this. A neck ring, of solid gold. The people who wore it lived beyond the Danube, right outside the door of Rome.",
+     "es": "Empecemos por esto. Un collar, de oro. Los que lo llevaban vivían al otro lado del Danubio, justo a la puerta de Roma."
+    }
+   ],
+   "image": "v00",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.62,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The door of Rome",
+    "es": "La puerta de Roma"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "One winter, around the year 406, they cross the Rhine with their families. They say it was the last night of the year. Three years later they are in Spain.",
+     "es": "Un invierno, hacia el año 406, cruzan el Rin con sus familias. Dicen que fue la última noche del año. Tres años después están en España."
+    }
+   ],
+   "map": {
+    "year": 400,
+    "from": [
+     6,
+     49,
+     4.2
+    ],
+    "to": [
+     1,
+     44,
+     3.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "406–409",
+     "es": "406–409"
+    },
+    "route": [
+     [
+      [
+       8.27,
+       50.0
+      ],
+      [
+       4,
+       48
+      ],
+      [
+       0.5,
+       45
+      ],
+      [
+       -1.8,
+       43.3
+      ],
+      [
+       -4,
+       39.5
+      ],
+      [
+       -5.5,
+       37.4
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       8.27,
+       50.0
+      ],
+      "label": {
+       "en": "The Rhine",
+       "es": "El Rin"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 428 they get a new king. He's the son of a slave. He limps, because he once fell off his horse. They say that he spoke little, and thought a lot. His name is Gaiseric.",
+     "es": "En 428 tienen un rey nuevo. Es hijo de una esclava. Cojea, porque una vez se cayó del caballo. Dicen que hablaba poco, y que pensaba mucho. Se llama Genserico."
+    }
+   ],
+   "image": "bk",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.7
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are Gaiseric. You have a whole people with you, and nowhere to live. Where do you go?",
+     "es": "Eres Genserico. Llevas un pueblo entero contigo, y no tenéis dónde vivir. ¿Adónde vas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "To Rome. It is the capital",
+       "es": "A Roma. Es la capital"
+      },
+      "echo": {
+       "en": "Everybody thinks of that. He will go too, but later.",
+       "es": "Eso se le ocurre a todo el mundo. Él también irá, pero más tarde."
+      }
+     },
+     {
+      "text": {
+       "en": "To Africa. That is where the bread is",
+       "es": "A África. Allí está el pan"
+      },
+      "echo": {
+       "en": "That is what he thought. Rome ate wheat from Africa.",
+       "es": "Eso pensó él. Roma comía trigo de África."
+      }
+     },
+     {
+      "text": {
+       "en": "Back home, to the Danube",
+       "es": "A casa, al Danubio"
+      },
+      "echo": {
+       "en": "The Huns are there now. That is why you left.",
+       "es": "Allí están ahora los hunos. Por eso os fuisteis."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Africa. The bread of Rome came from there. In 429 he puts his whole people on boats, crosses the strait, and walks east for a year.",
+     "es": "África. De allí venía el pan de Roma. En 429 mete a su pueblo entero en barcos, cruza el estrecho, y camina un año hacia el este."
+    }
+   ],
+   "map": {
+    "year": 400,
+    "from": [
+     -3,
+     36.5,
+     4.6
+    ],
+    "to": [
+     5,
+     36.5,
+     4.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "429–430",
+     "es": "429–430"
+    },
+    "route": [
+     [
+      [
+       -5.6,
+       36.02
+      ],
+      [
+       -5.3,
+       35.6
+      ],
+      [
+       -2,
+       34.9
+      ],
+      [
+       2,
+       36.2
+      ],
+      [
+       5,
+       36.4
+      ],
+      [
+       7.75,
+       36.88
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -5.6,
+       36.02
+      ],
+      "label": {
+       "en": "The strait",
+       "es": "El estrecho"
+      }
+     },
+     {
+      "at": [
+       7.75,
+       36.88
+      ],
+      "label": {
+       "en": "Hippo",
+       "es": "Hipona"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "One city resists him, Hippo. Inside, its old bishop is dying. He is Saint Augustine, the most famous writer of his time. He dies with the Vandals at the walls.",
+     "es": "Una ciudad se le resiste, Hipona. Dentro se está muriendo su viejo obispo. Es san Agustín, el escritor más famoso de su tiempo. Muere con los vándalos en las murallas."
+    }
+   ],
+   "map": {
+    "year": 400,
+    "from": [
+     7.5,
+     36.6,
+     6.2
+    ],
+    "to": [
+     7.7,
+     36.8,
+     7.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "August 430",
+     "es": "Agosto de 430"
+    },
+    "marks": [
+     {
+      "at": [
+       7.75,
+       36.88
+      ],
+      "label": {
+       "en": "Hippo",
+       "es": "Hipona"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 439 he takes Carthage, the second city of the West. And they stay. Many think that this is one of the new neighbours. He is leaving his house, and he waves.",
+     "es": "En 439 toma Cartago, la segunda ciudad de Occidente. Y se quedan. Muchos creen que este es uno de los nuevos vecinos. Sale de su casa, y saluda."
+    }
+   ],
+   "image": "v01",
+   "from": [
+    0.3,
+    0.45,
+    1
+   ],
+   "to": [
+    0.75,
+    0.4,
+    0.75
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The neighbours",
+    "es": "Los vecinos"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Does he look like a man who has come to break things? They kept the streets. They repaired buildings. There were still schools, and poets. And their kings signed their coins in Latin.",
+     "es": "¿Tiene pinta de haber venido a romper cosas? Conservaron las calles. Arreglaron edificios. Seguía habiendo escuelas, y poetas. Y sus reyes firmaban las monedas en latín."
+    }
+   ],
+   "image": "coin",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.75
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A Roman who went to Carthage wrote what surprised him most.",
+     "es": "Un romano que fue a Cartago escribió lo que más le sorprendió."
+    }
+   ],
+   "image": "v04p",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.6,
+    0.5
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "Of all the nations which we know, that of the Vandals is the most luxurious.",
+     "es": "De todos los pueblos que conocemos, el de los vándalos es el más dado al lujo."
+    }
+   ],
+   "image": "v04p",
+   "from": [
+    0.36,
+    0.6,
+    0.36
+   ],
+   "to": [
+    0.62,
+    0.6,
+    0.36
+   ],
+   "after": 0.6,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "A bath every day. Silk clothes. Music, theatre, horse races. Rome had not fallen in Carthage. It had changed owner.",
+     "es": "Un baño cada día. Ropa de seda. Música, teatro, carreras de caballos. En Cartago, Roma no había caído. Había cambiado de dueño."
+    }
+   ],
+   "image": "v01",
+   "from": [
+    0.72,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.95
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But there is something we have to talk about. June 455. The emperor of Rome has been murdered. He had promised his daughter to Gaiseric's son. So Gaiseric comes, with his fleet.",
+     "es": "Pero hay una cosa de la que tenemos que hablar. Junio de 455. Han asesinado al emperador de Roma. Le había prometido su hija al hijo de Genserico. Así que Genserico viene, con su flota."
+    }
+   ],
+   "map": {
+    "year": 500,
+    "from": [
+     11.5,
+     38.5,
+     5
+    ],
+    "to": [
+     12,
+     40.5,
+     5.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "June 455",
+     "es": "Junio de 455"
+    },
+    "route": [
+     [
+      [
+       10.32,
+       36.85
+      ],
+      [
+       11.2,
+       38
+      ],
+      [
+       11.6,
+       40.2
+      ],
+      [
+       12.48,
+       41.89
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       10.32,
+       36.85
+      ],
+      "label": {
+       "en": "Carthage",
+       "es": "Cartago"
+      }
+     },
+     {
+      "at": [
+       12.48,
+       41.89
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Fourteen days",
+    "es": "Catorce días"
+   },
+   "music": "05_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They say that Pope Leo went out to meet him, and asked him for one thing. No fire. No killing. No torture. And Gaiseric agreed.",
+     "es": "Dicen que el papa León salió a su encuentro, y le pidió una cosa. Ni fuego. Ni muertes. Ni tortura. Y Genserico aceptó."
+    }
+   ],
+   "image": "bp",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And then, for fourteen days, they emptied Rome. Without hurrying. They took the statues, the gold, and half the roof of the temple of Jupiter. They took an empress, and her two daughters.",
+     "es": "Y entonces, durante catorce días, vaciaron Roma. Sin prisa. Se llevaron las estatuas, el oro, y medio tejado del templo de Júpiter. Se llevaron a una emperatriz, y a sus dos hijas."
+    }
+   ],
+   "image": "v11",
+   "from": [
+    0.35,
+    0.4,
+    1
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And, look, this. The treasure of the Temple of Jerusalem. But wait a moment. What was it doing in Rome?",
+     "es": "Y, mira, esto. El tesoro del Templo de Jerusalén. Pero espera un momento. ¿Qué hacía en Roma?"
+    }
+   ],
+   "image": "bm",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.4,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "This was it doing. Here are the Romans, almost four hundred years before, stealing it. Nobody called it vandalism. They built an arch for it.",
+     "es": "Hacía esto. Aquí están los romanos, casi cuatrocientos años antes, robándolo. Nadie lo llamó vandalismo. Le hicieron un arco."
+    }
+   ],
+   "image": "tit",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "after": 1,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Don't think that the Vandals were good. They came back with thousands of prisoners, to sell. The bishop of Carthage sold the gold of his churches to buy people back. They were like everybody else. They were just worse at making arches.",
+     "es": "No creas que los vándalos eran buenos. Volvieron con miles de prisioneros, para venderlos. El obispo de Cartago vendió el oro de sus iglesias para rescatar gente. Eran como todos los demás. Solo que se les daban peor los arcos."
+    }
+   ],
+   "image": "v00",
+   "from": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.75,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 468 the emperors send a fleet against them. They say, a thousand ships. Gaiseric asks for five days to think. On the fifth, the wind changes. And he sends them ships with nobody on board. On fire.",
+     "es": "En 468 los emperadores mandan una flota contra ellos. Dicen que mil barcos. Genserico pide cinco días para pensar. Al quinto, el viento cambia. Y les manda barcos sin nadie a bordo. Ardiendo."
+    }
+   ],
+   "map": {
+    "year": 500,
+    "from": [
+     13,
+     37.6,
+     5.6
+    ],
+    "to": [
+     11,
+     37.1,
+     7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "468",
+     "es": "468"
+    },
+    "route": [
+     [
+      [
+       10.32,
+       36.85
+      ],
+      [
+       10.6,
+       37.05
+      ],
+      [
+       11.05,
+       37.08
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       10.32,
+       36.85
+      ],
+      "label": {
+       "en": "Carthage",
+       "es": "Cartago"
+      }
+     },
+     {
+      "at": [
+       11.05,
+       37.08
+      ],
+      "label": {
+       "en": "The Roman fleet",
+       "es": "La flota romana"
+      }
+     }
+    ]
+   },
+   "after": 0.8,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "It lasted for almost a hundred years. Then came this man, or so they think. General Belisarius, from Constantinople. In 533 he lands with fifteen thousand soldiers. By Christmas, there is no kingdom left.",
+     "es": "Duró casi cien años. Luego llegó este hombre, o eso se cree. El general Belisario, de Constantinopla. En 533 desembarca con quince mil soldados. En Navidad ya no queda reino."
+    }
+   ],
+   "image": "v10",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The lyre",
+    "es": "La lira"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The last king, Gelimer, runs away to a mountain. They surround him all winter. And one day he sends his enemy a letter. He asks for three things. A loaf of bread. A sponge. And a lyre.",
+     "es": "El último rey, Gelimer, huye a una montaña. Lo rodean todo el invierno. Y un día le manda una carta a su enemigo. Le pide tres cosas. Un pan. Una esponja. Y una lira."
+    }
+   ],
+   "map": {
+    "year": 500,
+    "from": [
+     9,
+     36.6,
+     6
+    ],
+    "to": [
+     7.4,
+     36.7,
+     7.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Winter 533–534",
+     "es": "Invierno de 533–534"
+    },
+    "marks": [
+     {
+      "at": [
+       7.2,
+       36.75
+      ],
+      "label": {
+       "en": "Somewhere here",
+       "es": "Por aquí"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What does a king who has lost everything want a lyre for?",
+     "es": "¿Para qué quiere una lira un rey que lo ha perdido todo?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "To send a signal",
+       "es": "Para hacer una señal"
+      },
+      "echo": {
+       "en": "That is what a general would think. No.",
+       "es": "Eso pensaría un general. No."
+      }
+     },
+     {
+      "text": {
+       "en": "To sell it for food",
+       "es": "Para venderla y comer"
+      },
+      "echo": {
+       "en": "Up there there is nobody to sell it to.",
+       "es": "Allí arriba no hay a quién vendérsela."
+      }
+     },
+     {
+      "text": {
+       "en": "To sing",
+       "es": "Para cantar"
+      },
+      "echo": {
+       "en": "Yes. He had written a song about what had happened to him.",
+       "es": "Sí. Había escrito una canción sobre lo que le había pasado."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The bread, because he hadn't seen any for months. The sponge, for a swollen eye. And the lyre, because he had written a song about his misfortune, and he wanted to sing it.",
+     "es": "El pan, porque llevaba meses sin verlo. La esponja, para un ojo hinchado. Y la lira, porque había escrito una canción sobre su desgracia, y quería cantarla."
+    }
+   ],
+   "image": "gelp",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.45,
+    0.85
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They gave him the three things. He surrendered, and they walked him through Constantinople, behind his own treasure. The gold of Jerusalem was there, on its third journey. He didn't cry. He only repeated one sentence.",
+     "es": "Le dieron las tres cosas. Se rindió, y lo pasearon por Constantinopla, detrás de su propio tesoro. Allí iba el oro de Jerusalén, en su tercer viaje. No lloró. Solo repetía una frase."
+    }
+   ],
+   "map": {
+    "year": 500,
+    "from": [
+     18,
+     38.5,
+     4
+    ],
+    "to": [
+     27,
+     40.5,
+     5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "534",
+     "es": "534"
+    },
+    "route": [
+     [
+      [
+       10.32,
+       36.85
+      ],
+      [
+       15,
+       36
+      ],
+      [
+       22.5,
+       36
+      ],
+      [
+       25.5,
+       39
+      ],
+      [
+       28.98,
+       41.01
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       10.32,
+       36.85
+      ],
+      "label": {
+       "en": "Carthage",
+       "es": "Cartago"
+      }
+     },
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Vanity of vanities, all is vanity.",
+     "es": "Vanidad de vanidades, todo es vanidad."
+    }
+   ],
+   "image": "gelp",
+   "from": [
+    0.48,
+    0.45,
+    0.85
+   ],
+   "to": [
+    0.48,
+    0.44,
+    0.72
+   ],
+   "after": 1,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "His soldiers were sent to the border with Persia, and nothing more was heard of them. They left us no book telling their side. The others told it. And one day, someone needed an insult.",
+     "es": "A sus soldados los mandaron a la frontera con Persia, y no se supo más de ellos. No nos dejaron ningún libro con su versión. La contaron los otros. Y un día, alguien necesitó un insulto."
+    }
+   ],
+   "image": "v01",
+   "from": [
+    0.75,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1
+   ],
+   "after": 0.6,
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Paris again. 1977. Some workmen are digging in the centre, and in the earth they find faces. Twenty-one of those twenty-eight kings.",
+     "es": "París otra vez. 1977. Unos obreros cavan en el centro, y en la tierra encuentran caras. Veintiuno de aquellos veintiocho reyes."
+    }
+   ],
+   "image": "j4",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The faces",
+    "es": "Las caras"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Look at him. No nose, and no chin. The Vandals had been gone for seven hundred years when somebody carved him. The people who did this lived here, in Paris.",
+     "es": "Míralo. Sin nariz, y sin barbilla. Los vándalos llevaban setecientos años desaparecidos cuando alguien lo talló. Los que le hicieron esto vivían aquí, en París."
+    }
+   ],
+   "image": "j1",
+   "from": [
+    0.5,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.85
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "But when you break something like this, nobody likes to give it their own name.",
+     "es": "Pero cuando rompes algo así, a nadie le gusta ponerle su propio nombre."
+    }
+   ],
+   "image": "j1",
+   "from": [
+    0.5,
+    0.4,
+    0.85
+   ],
+   "to": [
+    0.5,
+    0.4,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

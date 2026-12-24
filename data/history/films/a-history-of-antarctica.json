@@ -259,20 +259,15 @@
    "quote": 1
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "Antarctica",
-    "La Antártida"
-   ],
-   "subtitle": [
-    "The story of one biscuit",
-    "La historia de una galleta"
-   ],
+   "say": [],
+   "title": {
+    "en": "Antarctica",
+    "es": "La Antártida"
+   },
+   "subtitle": {
+    "en": "The story of one biscuit",
+    "es": "La historia de una galleta"
+   },
    "image": "end",
    "from": [
     0.6,
@@ -284,7 +279,7 @@
     0.35,
     0.6
    ],
-   "after": 0.6,
+   "after": 4.6,
    "music": "08_parejo"
   },
   {

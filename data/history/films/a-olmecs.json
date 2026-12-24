@@ -1,0 +1,977 @@
+{
+ "id": "a-olmecs",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Olmec Civilization": "#0f766e"
+ },
+ "images": {
+  "f3": {
+   "file": "La Venta Offering 4.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The offering of La Venta",
+    "es": "La ofrenda de La Venta"
+   }
+  },
+  "o00": {
+   "file": "San Lorenzo Monument 3.jpg",
+   "author": "Maribel Ponce Ixba (frida27ponce)",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A head from San Lorenzo",
+    "es": "Una cabeza de San Lorenzo"
+   }
+  },
+  "o21": {
+   "file": "Olmec Head No. 1 at Xalapa, Veracruz, Mexico.jpg",
+   "author": "Mesoamerican",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "«The King», the first head of San Lorenzo",
+    "es": "«El Rey», la primera cabeza de San Lorenzo"
+   }
+  },
+  "h6": {
+   "file": "Sanlorenzohead6.jpg",
+   "author": "Maunus",
+   "license": "Public domain",
+   "caption": {
+    "en": "Another head from San Lorenzo",
+    "es": "Otra cabeza de San Lorenzo"
+   }
+  },
+  "h4": {
+   "file": "San Lorenzo Monument 4 crop.jpg",
+   "author": "Marshall Astor",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Another one",
+    "es": "Otra más"
+   }
+  },
+  "o16": {
+   "file": "La Venta Altar 5 (Ruben Charles).jpg",
+   "author": "Ruben Charles, (http://www.rubencharles.com)",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A throne from La Venta",
+    "es": "Un trono de La Venta"
+   }
+  },
+  "o09": {
+   "file": "Mask MET AO1977.187.33.jpg",
+   "author": "Autor desconocido",
+   "license": "CC0",
+   "caption": {
+    "en": "A mask of jade",
+    "es": "Una máscara de jade"
+   }
+  },
+  "o10": {
+   "file": "Mask, Gulf Coast Olmec culture, Rio Pesquero, Veracruz state, Middle Formative period, c. 900-500 BC, jadeite - Dallas Museum of Art - DSC04570.jpg",
+   "author": "Daderot",
+   "license": "Public domain",
+   "caption": {
+    "en": "A mask, 900 to 500 BC",
+    "es": "Una máscara, 900-500 a. C."
+   }
+  },
+  "o19": {
+   "file": "Kunz Axe.jpg",
+   "author": "No machine-readable author provided. Madman2001 assumed (based on copyright claims).",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "An axe with a face",
+    "es": "Un hacha con cara"
+   }
+  },
+  "o01": {
+   "file": "Señor de las limas 2.jpg",
+   "author": "Mag2017",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Lord of Las Limas",
+    "es": "El Señor de Las Limas"
+   }
+  },
+  "o04": {
+   "file": "Seated Figure MET DP295629.jpg",
+   "author": "Autor desconocido",
+   "license": "CC0",
+   "caption": {
+    "en": "A baby of clay",
+    "es": "Un bebé de barro"
+   }
+  },
+  "o03": {
+   "file": "La Venta Pirámide cara sur.jpg",
+   "author": "Alfonsobouchot",
+   "license": "Public domain",
+   "caption": {
+    "en": "The pyramid of La Venta",
+    "es": "La pirámide de La Venta"
+   }
+  },
+  "o07": {
+   "file": "La Venta Mosaic (Ruben Charles).jpg",
+   "author": "Ruben Charles, (http://www.rubencharles.com)",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "One of the buried floors of La Venta",
+    "es": "Uno de los suelos enterrados de La Venta"
+   }
+  },
+  "o17": {
+   "file": "Tumba Olmeca.jpg",
+   "author": "JETOVAR",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A tomb of stone columns, La Venta",
+    "es": "Una tumba de columnas de piedra, La Venta"
+   }
+  },
+  "o06": {
+   "file": "Estatuilla de Tuxtla.jpg",
+   "author": "Adrian Hernandez",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Tuxtla statuette, with one of the oldest dates in America",
+    "es": "La estatuilla de Tuxtla, con una de las fechas más antiguas de América"
+   }
+  },
+  "o20": {
+   "file": "La Venta Stele 19 (Delange).jpg",
+   "author": "Audrey and George Delange",
+   "license": "Attribution",
+   "caption": {
+    "en": "A man and a snake, La Venta",
+    "es": "Un hombre y una serpiente, La Venta"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Mexico, 1955. It is getting late, and the archaeologists are about to pick up their things. Then, in the sand, something green appears.",
+     "es": "México, 1955. Se hace tarde, y los arqueólogos están a punto de recoger. Entonces, en la arena, aparece algo verde."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     -96,
+     19,
+     4.6
+    ],
+    "to": [
+     -94.03,
+     18,
+     8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1955",
+     "es": "1955"
+    },
+    "marks": [
+     {
+      "at": [
+       -94.03,
+       18.1
+      ],
+      "label": {
+       "en": "La Venta",
+       "es": "La Venta"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "There are sixteen little men, no taller than your hand. They're standing. They're close together. It looks like a meeting. And we have just walked in.",
+     "es": "Son dieciséis hombrecillos, no más altos que tu mano. Están de pie. Están muy juntos. Parece una reunión. Y acabamos de entrar sin llamar."
+    }
+   ],
+   "image": "f3",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Olmecs",
+    "es": "Los olmecas"
+   },
+   "subtitle": {
+    "en": "The meeting",
+    "es": "La reunión"
+   },
+   "image": "f3",
+   "from": [
+    0.66,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.68,
+    0.4,
+    0.45
+   ],
+   "after": 4.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "A hundred years before, in the same jungle, a farm worker was clearing the forest to plant maize. He saw a cauldron, upside down, half buried. He started to dig. And the cauldron had eyes.",
+     "es": "Cien años antes, en aquella misma selva, un peón estaba limpiando monte para plantar maíz. Vio un caldero, boca abajo, medio enterrado. Se puso a cavar. Y el caldero tenía ojos."
+    }
+   ],
+   "image": "o21",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.45
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The cauldron",
+    "es": "El caldero"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Seventeen have been found. Some weigh more than twenty tonnes. And no two are the same. This one is serious. There is one that smiles. They're portraits.",
+     "es": "Han aparecido diecisiete. Algunas pesan más de veinte toneladas. Y no hay dos iguales. Esta está seria. Hay una que sonríe. Son retratos."
+    }
+   ],
+   "image": "o00",
+   "from": [
+    0.52,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.6,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They're from here. The coast of the Gulf of Mexico, all rivers and mud. The oldest are more than three thousand years old. Rome didn't exist. Nor did the cities of the Maya.",
+     "es": "Son de aquí. De la costa del golfo de México, toda ríos y barro. Las más antiguas tienen más de tres mil años. Roma no existía. Las ciudades de los mayas tampoco."
+    }
+   ],
+   "map": {
+    "year": -1000,
+    "from": [
+     -96,
+     20,
+     4
+    ],
+    "to": [
+     -94.7,
+     18.1,
+     6.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1200 BC",
+     "es": "1200 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       -94.76,
+       17.75
+      ],
+      "label": {
+       "en": "San Lorenzo",
+       "es": "San Lorenzo"
+      }
+     },
+     {
+      "at": [
+       -94.03,
+       18.1
+      ],
+      "label": {
+       "en": "La Venta",
+       "es": "La Venta"
+      }
+     },
+     {
+      "at": [
+       -95.44,
+       18.47
+      ],
+      "label": {
+       "en": "Tres Zapotes",
+       "es": "Tres Zapotes"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And here comes the problem. In that mud there isn't one stone. The nearest ones are in those mountains, tens of kilometres away. They have no horses. They have no carts.",
+     "es": "Y aquí viene el problema. En ese barro no hay ni una piedra. Las más cercanas están en aquellas montañas, a decenas de kilómetros. No tienen caballos. No tienen carros."
+    }
+   ],
+   "map": {
+    "year": -1000,
+    "from": [
+     -94.8,
+     18.2,
+     7
+    ],
+    "to": [
+     -94.8,
+     18.1,
+     7.6
+    ],
+    "clear": 1,
+    "route": [
+     [
+      [
+       -95.15,
+       18.45
+      ],
+      [
+       -95.1,
+       18.15
+      ],
+      [
+       -94.9,
+       17.95
+      ],
+      [
+       -94.76,
+       17.75
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -95.15,
+       18.45
+      ],
+      "label": {
+       "en": "The mountains",
+       "es": "Las montañas"
+      }
+     },
+     {
+      "at": [
+       -94.76,
+       17.75
+      ],
+      "label": {
+       "en": "San Lorenzo",
+       "es": "San Lorenzo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "How do you move twenty tonnes?",
+     "es": "¿Cómo mueves veinte toneladas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "On a raft, by river",
+       "es": "En balsa, por el río"
+      },
+      "echo": {
+       "en": "Perhaps. If the raft doesn't sink.",
+       "es": "Quizá. Si la balsa no se hunde."
+      }
+     },
+     {
+      "text": {
+       "en": "Pulling, on logs",
+       "es": "Tirando, sobre troncos"
+      },
+      "echo": {
+       "en": "Perhaps. With hundreds of people, and in the dry season.",
+       "es": "Quizá. Con cientos de personas, y en época seca."
+      }
+     },
+     {
+      "text": {
+       "en": "I don't know",
+       "es": "No lo sé"
+      },
+      "echo": {
+       "en": "Correct. Nobody does.",
+       "es": "Correcto. Nadie lo sabe."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "A lot has been said about these faces. That they came from Africa, for example. There isn't one proof. They're the kings of this place, with a helmet that was different for each of them.",
+     "es": "De estas caras se ha dicho de todo. Que vinieron de África, por ejemplo. No hay ni una prueba. Son los reyes de este sitio, con un casco distinto para cada uno."
+    }
+   ],
+   "image": "h6",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And this is where they sat. A throne. A man comes out of a cave, with a child asleep in his arms. Now look carefully at the size of the stone.",
+     "es": "Y aquí se sentaban. Es un trono. Un hombre sale de una cueva, con un niño dormido en brazos. Ahora fíjate en el tamaño de la piedra."
+    }
+   ],
+   "image": "o16",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.62,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "At least two of the heads used to be a throne. The marks are still there, behind. Perhaps the king died, and out of his chair they took his face.",
+     "es": "Al menos dos de las cabezas antes fueron un trono. Por detrás aún se ven las marcas. Quizá el rey moría, y de su silla sacaban su cara."
+    }
+   ],
+   "image": "h4",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "What were they called? We don't know. Olmec means the people of the rubber. It's what the Aztecs called the ones who lived there two thousand years later.",
+     "es": "¿Cómo se llamaban? No lo sabemos. Olmeca quiere decir gente del hule, del caucho. Así llamaban los aztecas a los que vivían allí dos mil años después."
+    }
+   ],
+   "image": "o20",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.55,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The people of the rubber",
+    "es": "La gente del caucho"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It isn't a bad name, though. In a bog near San Lorenzo there were a dozen rubber balls. They're three and a half thousand years old. In Europe, it would take us three thousand years to see something bounce like that.",
+     "es": "No es mal nombre, de todas formas. En un pantano cerca de San Lorenzo había una docena de pelotas de goma. Tienen tres mil quinientos años. En Europa tardaríamos tres mil en ver algo que botara así."
+    }
+   ],
+   "map": {
+    "year": -1000,
+    "from": [
+     -94.7,
+     17.8,
+     8
+    ],
+    "to": [
+     -94.65,
+     17.75,
+     9.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1600 BC",
+     "es": "1600 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       -94.76,
+       17.75
+      ],
+      "label": {
+       "en": "San Lorenzo",
+       "es": "San Lorenzo"
+      }
+     },
+     {
+      "at": [
+       -94.66,
+       17.67
+      ],
+      "label": {
+       "en": "The bog",
+       "es": "El pantano"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And they were mad about this. Green stone. Jade. It is extremely hard, and they had no metal. They wore it down with sand, and string, and years.",
+     "es": "Y los volvía locos esto. La piedra verde. El jade. Es durísimo, y ellos no tenían metal. Lo iban gastando con arena, con cuerda y con años."
+    }
+   ],
+   "image": "o09",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Look at the mouth. It turns down, like that of a baby about to cry. Or like that of a jaguar. They put it everywhere. On the axes.",
+     "es": "Mira la boca. Se tuerce hacia abajo, como la de un bebé a punto de llorar. O como la de un jaguar. La ponían en todas partes. En las hachas."
+    }
+   ],
+   "image": "o19",
+   "from": [
+    0.5,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And on the babies. Is it a god? A child that is half jaguar? They didn't leave the instructions.",
+     "es": "Y en los bebés. ¿Es un dios? ¿Un niño medio jaguar? No dejaron las instrucciones."
+    }
+   ],
+   "image": "o04",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.25,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In 1965, two children, Rosa and Severiano, dug this up near their village. They took it home, and made it an altar. They called it the Virgin of Las Limas.",
+     "es": "En 1965, dos niños, Rosa y Severiano, desenterraron esto cerca de su pueblo. Se lo llevaron a casa y le pusieron un altar. La llamaban la Virgen de Las Limas."
+    }
+   ],
+   "image": "o01",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.45
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The Virgin of Las Limas",
+    "es": "La Virgen de Las Limas"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The museum asked for it, and promised a school in exchange. Five years later it was stolen. It turned up in Texas, in a motel room. It was so famous that nobody dared to buy it.",
+     "es": "El museo se la pidió, y a cambio prometió una escuela. Cinco años después la robaron. Apareció en Texas, en la habitación de un motel. Era tan famosa que nadie se atrevió a comprarla."
+    }
+   ],
+   "image": "o01",
+   "from": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.65,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But let us go back to La Venta. Around 900 BC, San Lorenzo is left empty, and this becomes the great city. They build a mountain, of earth, thirty metres high. It is still there.",
+     "es": "Pero volvamos a La Venta. Hacia el 900 antes de Cristo, San Lorenzo se queda vacía, y la gran ciudad pasa a ser esta. Levantan una montaña, de tierra, de treinta metros. Ahí sigue."
+    }
+   ],
+   "image": "o03",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Under the floor",
+    "es": "Debajo del suelo"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And in front of it they make this. A floor of green blocks, polished, each one in its place. It must have taken them months. And as soon as it was finished, they covered it with earth.",
+     "es": "Y delante hacen esto. Un suelo de bloques verdes, pulidos, cada uno en su sitio. Tuvieron que tardar meses. Y nada más terminarlo, lo taparon con tierra."
+    }
+   ],
+   "image": "o07",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.65,
+    0.7
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Why bury it?",
+     "es": "¿Para qué lo entierran?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "So that it is not stolen",
+       "es": "Para que no lo roben"
+      },
+      "echo": {
+       "en": "A floor of tonnes and tonnes?",
+       "es": "¿Un suelo de toneladas y toneladas?"
+      }
+     },
+     {
+      "text": {
+       "en": "Because it is not for us",
+       "es": "Porque no es para nosotros"
+      },
+      "echo": {
+       "en": "It is the best idea we have. It was for someone below.",
+       "es": "Es la mejor idea que tenemos. Era para alguien de abajo."
+      }
+     },
+     {
+      "text": {
+       "en": "They did not like it",
+       "es": "No les gustó"
+      },
+      "echo": {
+       "en": "They did it more than once. They liked it.",
+       "es": "Lo hicieron más de una vez. Sí que les gustó."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They did the same with the meeting. Look at them well. Almost all of them are of green stone. But this one, with his back to the wall, is of another kind, rough, like sand. And the others are looking at him. Is he the boss, or is he the prisoner?",
+     "es": "Con la reunión hicieron lo mismo. Fíjate bien. Casi todos son de piedra verde. Pero este, el que está de espaldas a la pared, es de otra, áspera, como de arena. Y los demás están vueltos hacia él. ¿Es el jefe, o es el preso?"
+    }
+   ],
+   "image": "f3",
+   "from": [
+    0.45,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.68,
+    0.42,
+    0.5
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The hole",
+    "es": "El agujero"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "We will never know. When they were all in their places, they covered them with white sand. And over the sand they put a floor. And another. And another.",
+     "es": "No lo sabremos nunca. Cuando estuvieron todos en su sitio, los taparon con arena blanca. Y encima de la arena pusieron un suelo. Y otro. Y otro."
+    }
+   ],
+   "image": "f3",
+   "from": [
+    0.57,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And now comes the best part. When they dug it up, the archaeologists saw a mark in those floors. About a hundred years later, somebody had made a hole. Right here. Not a metre further away.",
+     "es": "Y ahora viene lo mejor. Al excavar, los arqueólogos vieron una marca en esos suelos. Unos cien años después, alguien había hecho un agujero. Justo aquí. Ni un metro más allá."
+    }
+   ],
+   "image": "o17",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They went down until they could see the heads. They checked that they were all there. And they closed it again.",
+     "es": "Bajaron hasta que se vieron las cabezas. Comprobaron que estaban todos. Y lo volvieron a tapar."
+    }
+   ],
+   "image": "f3",
+   "from": [
+    0.4,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.68,
+    0.35,
+    0.4
+   ],
+   "after": 2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Think about it. For four or five generations, somebody had been telling somebody else. Under this floor, there, there is a meeting. And one day they wanted to make sure that it was true.",
+     "es": "Piénsalo. Durante cuatro o cinco generaciones, alguien se lo había ido contando a alguien. Debajo de este suelo, ahí, hay una reunión. Y un día quisieron asegurarse de que era verdad."
+    }
+   ],
+   "image": "o10",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Around 400 BC, La Venta was left empty as well. We don't know why. Perhaps the river moved. But the others kept the pyramids, the ball game, the jade, and the jaguar. The Maya. The Aztecs.",
+     "es": "Hacia el 400 antes de Cristo, La Venta también se quedó vacía. No sabemos por qué. Quizá se movió el río. Pero los demás se quedaron con las pirámides, con el juego de pelota, con el jade y con el jaguar. Los mayas. Los aztecas."
+    }
+   ],
+   "map": {
+    "year": -500,
+    "from": [
+     -94,
+     18,
+     5
+    ],
+    "to": [
+     -93.5,
+     18.5,
+     4.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "400 BC",
+     "es": "400 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       -94.03,
+       18.1
+      ],
+      "label": {
+       "en": "La Venta",
+       "es": "La Venta"
+      }
+     },
+     {
+      "at": [
+       -99.13,
+       19.43
+      ],
+      "label": {
+       "en": "Aztecs",
+       "es": "Aztecas"
+      }
+     },
+     {
+      "at": [
+       -89.62,
+       17.22
+      ],
+      "label": {
+       "en": "Maya",
+       "es": "Mayas"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And in that same land, somebody began to write down the date, with dots and lines. We can read what day it was. But not what they were called.",
+     "es": "Y en esa misma tierra, alguien empezó a escribir la fecha, con puntos y rayas. Sabemos leer qué día era. Pero no cómo se llamaban."
+    }
+   ],
+   "image": "o06",
+   "from": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.6,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Now they're in Mexico City, behind a glass, and thousands of people walk in on them every day. They don't turn round. The meeting hasn't finished.",
+     "es": "Ahora están en Ciudad de México, detrás de un cristal, y todos los días miles de personas les interrumpen. No se vuelven. La reunión no ha terminado."
+    }
+   ],
+   "image": "f3",
+   "from": [
+    0.66,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.5,
+   "music": "03_parejo"
+  }
+ ]
+}

@@ -1,0 +1,838 @@
+{
+ "id": "a-moche-culture",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Moche culture": "#b91c1c",
+  "Moche": "#b91c1c"
+ },
+ "images": {
+  "sol": {
+   "file": "Huaca del Sol - Août 2007.jpg",
+   "author": "Martin St-Amant (S23678)",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The Huaca del Sol, a pyramid of mud bricks",
+    "es": "La Huaca del Sol, una pirámide de adobe"
+   }
+  },
+  "site": {
+   "file": "Site of Huaca Rajada.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Sipán, in the north of Peru",
+    "es": "Sipán, en el norte del Perú"
+   }
+  },
+  "coll": {
+   "file": "CollarDeOroRostrosFelinosMochica.jpg",
+   "author": "Rowanwindwhistler",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A gold necklace, Moche",
+    "es": "Un collar de oro, moche"
+   }
+  },
+  "head": {
+   "file": "Headdress ornament Moche - Peru.jpg",
+   "author": "Thad Zajdowicz from Pasadena, California, USA",
+   "license": "CC0",
+   "caption": {
+    "en": "A gold ornament for the head, Moche",
+    "es": "Un adorno de oro para la cabeza, moche"
+   }
+  },
+  "port": {
+   "file": "Moche portrait ceramic Quai Branly 71.1930.19.162 n2.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "A portrait in clay, Moche",
+    "es": "Un retrato de barro, moche"
+   }
+  },
+  "war": {
+   "file": "Moche warrior pot at the British Museum.jpg",
+   "author": "BabelStone",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A warrior in clay, Moche",
+    "es": "Un guerrero de barro, moche"
+   }
+  },
+  "pris": {
+   "file": "Moche - Seated Prisoner Stirrup Vessel - Walters 482840 - Left Side.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A prisoner in clay, with a rope round his neck",
+    "es": "Un prisionero de barro, con una cuerda al cuello"
+   }
+  },
+  "tumi": {
+   "file": "Ceremonial Knife (Tumi) MET 1987.394.150.jpg",
+   "author": "Autor desconocido",
+   "license": "CC0",
+   "caption": {
+    "en": "A ceremonial knife",
+    "es": "Un cuchillo ceremonial"
+   }
+  },
+  "aiap": {
+   "file": "MáscaraDeAiApaecCobreYConchaMochica.jpg",
+   "author": "Rowanwindwhistler",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A god with fangs, of copper and shell",
+    "es": "Un dios con colmillos, de cobre y concha"
+   }
+  },
+  "luna": {
+   "file": "H Luna Frisorestaurado lou.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A wall of the Huaca de la Luna",
+    "es": "Una pared de la Huaca de la Luna"
+   }
+  },
+  "sipa": {
+   "file": "Tomb of Lord of Sipán 01.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The tomb, as they found it. Reconstruction",
+    "es": "La tumba, como la encontraron. Reconstrucción"
+   }
+  },
+  "tum1": {
+   "file": "TumbaSeñorSipán1 lou.jpg",
+   "author": "Lou",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The guard, above the tomb. Reconstruction",
+    "es": "El guardián, encima de la tumba. Reconstrucción"
+   }
+  },
+  "face": {
+   "file": "Señor de Sípan - Reconstrucción Facial Forense.jpg",
+   "author": "Cícero Moraes",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Lord of Sipán, rebuilt from his skull",
+    "es": "El Señor de Sipán, reconstruido a partir de su cráneo"
+   }
+  },
+  "recr": {
+   "file": "Espectáculo de recreación histórica del Señor de Sipán en Huaca Rajada (2007).jpg",
+   "author": "chiclayonortea",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "A show in Sipán, 2007",
+    "es": "Un espectáculo en Sipán, 2007"
+   }
+  },
+  "mask": {
+   "file": "Moche - Mask Adornment - Walters 2009203 - Three Quarter Left.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A mask of copper, Moche",
+    "es": "Una máscara de cobre, moche"
+   }
+  },
+  "buri": {
+   "file": "Moche Burial Mask, Peru.jpg",
+   "author": "Thad Zajdowicz from Pasadena, California, USA",
+   "license": "CC0",
+   "caption": {
+    "en": "A mask for a dead man, Moche",
+    "es": "Una máscara para un muerto, moche"
+   }
+  },
+  "boat": {
+   "file": "Peru Huanchaco Typical Fisherman reed boats.jpg",
+   "author": "No machine-readable author provided. T029248 assumed (based on copyright claims).",
+   "license": "Public domain",
+   "caption": {
+    "en": "Boats of reeds, in Huanchaco today",
+    "es": "Barcas de totora, en Huanchaco, hoy"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "February 1987. A village in the north of Peru, at night. A man is digging a tunnel in the dark, under an old hill of mud. He pushes his bar into the roof. And it begins to rain gold.",
+     "es": "Febrero de 1987. Un pueblo del norte del Perú, de noche. Un hombre cava un túnel a oscuras, debajo de una vieja colina de barro. Mete la barra en el techo. Y empieza a llover oro."
+    }
+   ],
+   "image": "site",
+   "from": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.72,
+    0.55,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "For several nights they carry it out, in sacks for rice. The pots get in the way, so they break them. They are robbing a king that nobody knew about.",
+     "es": "Durante varias noches lo sacan en sacos de arroz. Las vasijas estorban, así que las rompen. Están robando a un rey del que nadie sabía nada."
+    }
+   ],
+   "image": "coll",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.7,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Moche",
+    "es": "Los moches"
+   },
+   "subtitle": {
+    "en": "The drawing that was true",
+    "es": "El dibujo que era verdad"
+   },
+   "image": "head",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "after": 4.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Then they fought over the money, and one of them went to the police. The police called an archaeologist, Walter Alva. And they showed him what they had found in a house. It was gold.",
+     "es": "Luego se pelearon por el dinero, y uno de ellos fue a la policía. La policía llamó a un arqueólogo, Walter Alva. Y le enseñaron lo que habían encontrado en una casa. Era oro."
+    }
+   ],
+   "image": "coll",
+   "from": [
+    0.3,
+    0.8,
+    0.5
+   ],
+   "to": [
+    0.35,
+    0.8,
+    0.3
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The archaeologist and the police",
+    "es": "El arqueólogo y la policía"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In one of the raids, a robber was killed. The village was against Alva. To them, the thief was him. And he began to dig anyway, while at night the police fired bursts to frighten away intruders.",
+     "es": "En una de las redadas mataron a uno de los ladrones. El pueblo estaba en contra de Alva. Para ellos, el ladrón era él. Y se puso a excavar de todas formas, con la policía disparando ráfagas por la noche para asustar a los intrusos."
+    }
+   ],
+   "image": "site",
+   "from": [
+    0.25,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The robbers had emptied one tomb. But the hill was big. And who were these people? We are on the coast of Peru. It is a desert, cut by rivers that come down from the Andes.",
+     "es": "Los ladrones habían vaciado una tumba. Pero la colina era grande. ¿Y quién era esta gente? Estamos en la costa del Perú. Es un desierto, cortado por ríos que bajan de los Andes."
+    }
+   ],
+   "map": {
+    "year": 500,
+    "from": [
+     -77.5,
+     -9.5,
+     4.4
+    ],
+    "to": [
+     -79,
+     -7.6,
+     6.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "100–800",
+     "es": "100-800"
+    },
+    "marks": [
+     {
+      "at": [
+       -79.6,
+       -6.8
+      ],
+      "label": {
+       "en": "Sipán",
+       "es": "Sipán"
+      }
+     },
+     {
+      "at": [
+       -78.99,
+       -8.13
+      ],
+      "label": {
+       "en": "Moche",
+       "es": "Moche"
+      }
+     },
+     {
+      "at": [
+       -77.04,
+       -12.05
+      ],
+      "label": {
+       "en": "Lima",
+       "es": "Lima"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They brought the water down in canals, and they farmed where nothing grows. They fished in boats of reeds, and people still make them. They lived many centuries before the Incas.",
+     "es": "Bajaron el agua con canales, y cultivaron donde no crece nada. Pescaban en barcas de totora, y todavía se hacen. Vivieron muchos siglos antes que los incas."
+    }
+   ],
+   "image": "boat",
+   "from": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.48,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This hill was a building. The Huaca del Sol. They made it by hand, brick by brick, out of mud. There are thought to be more than a hundred million.",
+     "es": "Esta colina era un edificio. La Huaca del Sol. La hicieron a mano, ladrillo a ladrillo, de barro. Se calcula que lleva más de cien millones."
+    }
+   ],
+   "image": "sol",
+   "from": [
+    0.25,
+    0.55,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And they had no writing. They had this. Look at him. It isn't a king in general. It is one man, with his own nose. Somebody who knew him made him in clay.",
+     "es": "Y no tenían escritura. Tenían esto. Miradlo. No es un rey cualquiera. Es un hombre concreto, con su nariz. Alguien que lo conocía lo hizo en barro."
+    }
+   ],
+   "image": "port",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.65,
+    0.45
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "A people that drew everything",
+    "es": "Un pueblo que lo dibujaba todo"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They told everything on their pots. How to fish, how to cure, how to make love, how to fight. And one scene, that came back again and again.",
+     "es": "En sus vasijas lo contaban todo. Cómo se pesca, cómo se cura, cómo se hace el amor, cómo se pelea. Y una escena, que se repetía una y otra vez."
+    }
+   ],
+   "image": "war",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Two warriors fight. The one who loses doesn't die. They take off his clothes, and they lead him away, with a rope round his neck.",
+     "es": "Dos guerreros luchan. El que pierde no muere. Lo desnudan, y se lo llevan atado, con una cuerda al cuello."
+    }
+   ],
+   "image": "pris",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.3,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And then, in front of a man who is shining, they cut their throats. He has a half-moon on his head. There is a figure like a bird beside him. And they give him a cup. It is the blood of the prisoners.",
+     "es": "Y luego, delante de un hombre que brilla, les cortan el cuello. Él lleva una media luna en la cabeza. Un personaje con forma de pájaro está a su lado. Y le dan una copa. Es la sangre de los prisioneros."
+    }
+   ],
+   "image": "tumi",
+   "from": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.75,
+    0.5
+   ],
+   "after": 1.4,
+   "cut": "hit",
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The experts had known those drawings for years. What was it? A myth, with gods? Or something that they really did?",
+     "es": "Los expertos conocían esos dibujos desde hacía años. ¿Qué era? ¿Un mito, con dioses? ¿O algo que hacían de verdad?"
+    }
+   ],
+   "image": "aiap",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "You are the archaeologist. You only have the drawings. What do you say?",
+     "es": "Tú eres el arqueólogo. Solo tienes los dibujos. ¿Qué dices?"
+    }
+   ],
+   "image": "luna",
+   "from": [
+    0.48,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.52,
+    0.45
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What is that scene?",
+     "es": "¿Qué es esa escena?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "A story about gods",
+       "es": "Una historia de dioses"
+      },
+      "echo": {
+       "en": "Sensible. There is a man who is half bird. But wait until you see what is under the hill.",
+       "es": "Es razonable. Hay un señor que es medio pájaro. Pero espera a ver lo que hay debajo de la colina."
+      }
+     },
+     {
+      "text": {
+       "en": "Something that really happened",
+       "es": "Algo que pasaba de verdad"
+      },
+      "echo": {
+       "en": "Brave. You need proof. And it is under the hill.",
+       "es": "Valiente. Te hacen falta pruebas. Y están debajo de la colina."
+      }
+     },
+     {
+      "text": {
+       "en": "A warning to the enemy",
+       "es": "Un aviso a los enemigos"
+      },
+      "echo": {
+       "en": "It could be both. A warning works better if it is true.",
+       "es": "Podría ser las dos cosas. Un aviso funciona mejor si es verdad."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Alva goes on digging. And the first thing that he finds is a man. A guard, above the tomb. And the warriors beside it have no feet. As if somebody had made sure that they would never leave their post.",
+     "es": "Alva sigue cavando. Y lo primero que encuentra es un hombre. Un guardián, encima de la tumba. Y a los guerreros de al lado les faltan los pies. Como si alguien se hubiera asegurado de que no dejaran nunca su puesto."
+    }
+   ],
+   "image": "tum1",
+   "from": [
+    0.5,
+    0.2,
+    0.4
+   ],
+   "to": [
+    0.48,
+    0.4,
+    0.75
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "Under the guard",
+    "es": "Debajo del guardián"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "If there is a guard, there is something to guard. Below there were beams of wood. And under the beams, this.",
+     "es": "Si hay un guardián, hay algo que guardar. Debajo había vigas de madera. Y debajo de las vigas, esto."
+    }
+   ],
+   "image": "tum1",
+   "from": [
+    0.4,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.88,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A coffin, closed for more than one thousand five hundred years. Around him, three young women, two men, a child, and a dog. And in the middle, a man of about forty, covered in gold.",
+     "es": "Un ataúd, cerrado durante más de mil quinientos años. Alrededor, tres mujeres jóvenes, dos hombres, un niño y un perro. Y en el centro, un hombre de unos cuarenta años, cubierto de oro."
+    }
+   ],
+   "image": "sipa",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.45,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Round his neck, peanuts. Ten of gold on the right, and ten of silver on the left. The sun and the moon.",
+     "es": "Al cuello, cacahuetes. Diez de oro a la derecha, y diez de plata a la izquierda. El sol y la luna."
+    }
+   ],
+   "image": "face",
+   "from": [
+    0.52,
+    0.78,
+    0.4
+   ],
+   "to": [
+    0.52,
+    0.82,
+    0.28
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And then somebody remembered the drawings. The half-moon on the head. The big discs in his ears. The thing in his hand. Almost all of it was there. Piece by piece. He was the man who was shining.",
+     "es": "Y entonces alguien se acordó de los dibujos. La media luna en la cabeza. Los discos en las orejas. Lo que lleva en la mano. Allí estaba casi todo. Pieza por pieza. Era el hombre que brillaba."
+    }
+   ],
+   "image": "face",
+   "from": [
+    0.52,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.52,
+    0.5,
+    1
+   ],
+   "after": 1.5,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "In another tomb there was a priest, with an owl on his head, and a cup in his hand. And years later, further south, in San José de Moro, they found the priestesses. Several of them. When one died, another put on the clothes.",
+     "es": "En otra tumba había un sacerdote, con un búho en la cabeza y una copa en la mano. Y años después, más al sur, en San José de Moro, encontraron a las sacerdotisas. A varias. Cuando una moría, otra se ponía la ropa."
+    }
+   ],
+   "image": "recr",
+   "from": [
+    0.31,
+    0.42,
+    0.95
+   ],
+   "to": [
+    0.31,
+    0.4,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So it wasn't only a myth. It was a ceremony. And the one who drank from the cup had a face, and arthritis in his back.",
+     "es": "Así que no era solo un mito. Era una ceremonia. Y el que bebía de la copa tenía una cara, y artrosis en la espalda."
+    }
+   ],
+   "image": "face",
+   "from": [
+    0.52,
+    0.58,
+    0.35
+   ],
+   "to": [
+    0.52,
+    0.57,
+    0.22
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 2006 they opened another bundle, further down the coast. With weapons, with jewels, and the skin covered in tattoos. Until then, people thought that only men had ruled there. It was a woman, and she was about twenty-five.",
+     "es": "En 2006 abrieron otro fardo, más al sur. Con armas, con joyas, y la piel llena de tatuajes. Hasta entonces se creía que allí mandaban solo los hombres. Era una mujer, y tenía unos veinticinco años."
+    }
+   ],
+   "map": {
+    "year": 500,
+    "from": [
+     -79.4,
+     -7.2,
+     6.8
+    ],
+    "to": [
+     -79.3,
+     -7.8,
+     8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 450",
+     "es": "Hacia 450"
+    },
+    "marks": [
+     {
+      "at": [
+       -79.31,
+       -7.91
+      ],
+      "label": {
+       "en": "The Lady of Cao",
+       "es": "La Señora de Cao"
+      }
+     },
+     {
+      "at": [
+       -79.6,
+       -6.8
+      ],
+      "label": {
+       "en": "Sipán",
+       "es": "Sipán"
+      }
+     },
+     {
+      "at": [
+       -78.99,
+       -8.13
+      ],
+      "label": {
+       "en": "Moche",
+       "es": "Moche"
+      }
+     }
+    ]
+   },
+   "after": 0.8,
+   "chapter": {
+    "en": "The lady",
+    "es": "La señora"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And how did it end? In the ice of the Andes you can read the weather of those years. Around the year 560, perhaps thirty years of rain and floods. And then, thirty of drought. However much blood you offer it, the sky doesn't listen.",
+     "es": "¿Y cómo acabó? En el hielo de los Andes se puede leer el tiempo que hizo aquellos años. Hacia el año 560, quizá treinta años de lluvias e inundaciones. Y luego, treinta de sequía. Por mucha sangre que le ofrezcas, el cielo no escucha."
+    }
+   ],
+   "image": "luna",
+   "from": [
+    0.48,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.48,
+    0.5,
+    0.28
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The sky",
+    "es": "El cielo"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They didn't disappear in one day. They built defences, and they fought over what was left. And little by little, they became somebody else.",
+     "es": "No desaparecieron en un día. Construyeron defensas, y se pelearon por lo que quedaba. Y poco a poco se convirtieron en otros."
+    }
+   ],
+   "image": "mask",
+   "from": [
+    0.5,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Today he has a museum for himself. It is one of the richest tombs ever found in America. And it was saved because some thieves couldn't agree.",
+     "es": "Hoy tiene un museo entero para él. Es una de las tumbas más ricas que se han encontrado en América. Y se salvó porque unos ladrones no se pusieron de acuerdo."
+    }
+   ],
+   "image": "buri",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The Moche couldn't write. But they left us a message, on hundreds of pots. We are like this, they said. And for years, we answered, what a lovely story.",
+     "es": "Los moches no sabían escribir. Pero nos dejaron un mensaje, en cientos de vasijas. Somos así, decían. Y durante años les contestamos: qué cuento tan bonito."
+    }
+   ],
+   "image": "port",
+   "from": [
+    0.6,
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

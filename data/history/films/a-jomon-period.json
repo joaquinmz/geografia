@@ -1,0 +1,907 @@
+{
+ "id": "a-jomon-period",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "footv": {
+   "file": "Periodo jomon, impronta di piede di bambino 2000-1000 a.c..JPG",
+   "author": "Sailko",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A child's foot in clay, 2000–1000 BC. National Museum, Tokyo",
+    "es": "El pie de un niño en barro, 2000-1000 a. C. Museo Nacional de Tokio"
+   }
+  },
+  "pot2": {
+   "file": "Sannai Jomon. Pottery used for infant burial.jpg",
+   "author": "Ismoon",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A pot used to bury a baby, Sannai-Maruyama",
+    "es": "Vasija usada para enterrar a un bebé, Sannai-Maruyama"
+   }
+  },
+  "cord": {
+   "file": "Middle Jomon Period rope pottery 5000-4000BC.jpg",
+   "author": "Chris 73",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A pot marked with cord",
+    "es": "Una vasija marcada con cuerda"
+   }
+  },
+  "old": {
+   "file": "花見山遺跡出土 隆線文土器.JPG",
+   "author": "Saigen Jiro",
+   "license": "Public domain",
+   "caption": {
+    "en": "Some of the oldest pots in the world, Yokohama",
+    "es": "Algunas de las vasijas más antiguas del mundo, Yokohama"
+   }
+  },
+  "odai": {
+   "file": "Odai Yamamoto I potsherds.jpg",
+   "author": "Mccunicano",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Pieces of the oldest pot in Japan, Odai Yamamoto",
+    "es": "Trozos de la vasija más antigua de Japón, Odai Yamamoto"
+   }
+  },
+  "flame": {
+   "file": "Flame and water pots prehistoric ceramic art from Japan (8127348597).jpg",
+   "author": "Paul Hudson",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A flame pot",
+    "es": "Una vasija de llamas"
+   }
+  },
+  "morse": {
+   "file": "EdwardSMorse.jpg",
+   "author": "Frank W. Benson",
+   "license": "Public domain",
+   "caption": {
+    "en": "Edward S. Morse, years later",
+    "es": "Edward S. Morse, años después"
+   }
+  },
+  "sm1": {
+   "file": "Sannai IMG 20161009 141851.jpg",
+   "author": "G41rn8",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Figures of clay from the town of Sannai-Maruyama",
+    "es": "Figuras de barro del pueblo de Sannai-Maruyama"
+   }
+  },
+  "dogu1": {
+   "file": "中空土偶.jpg",
+   "author": "Hakodate Jomon Culture Center",
+   "license": "CC0",
+   "caption": {
+    "en": "The hollow figure of Hakodate, about 1400 BC",
+    "es": "La figura hueca de Hakodate, hacia 1400 a. C."
+   }
+  },
+  "dogu2": {
+   "file": "Dogu Miyagi 1000 BCE 400 BCE.jpg",
+   "author": "World Imaging",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A clay figure, 1000–400 BC",
+    "es": "Una figura de barro, 1000-400 a. C."
+   }
+  },
+  "sea": {
+   "file": "Kakinoshima Site (distant view) 01.jpg",
+   "author": "Indiana jo",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Kakinoshima, near Hakodate, and the sea",
+    "es": "Kakinoshima, cerca de Hakodate, y el mar"
+   }
+  },
+  "kak": {
+   "file": "Kakinoshima Site 05.jpg",
+   "author": "Indiana jo",
+   "license": "CC0",
+   "caption": {
+    "en": "Kakinoshima. There were houses here",
+    "es": "Kakinoshima. Aquí hubo casas"
+   }
+  },
+  "t1": {
+   "file": "140913 Sannai-Maruyama site Aomori Japan01bs6bs6.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "Sannai-Maruyama, with some buildings put up again",
+    "es": "Sannai-Maruyama, con algunos edificios reconstruidos"
+   }
+  },
+  "t3": {
+   "file": "六本柱建物 (Sannai-Maruyama Site) 13 Jan, 2013 - panoramio.jpg",
+   "author": "Hiroaki Kaneko",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The six posts, in the snow",
+    "es": "Los seis postes, en la nieve"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Someone is holding a small child by the ankle. In front of them there's a piece of wet clay. They press the foot into it, gently, and they lift it out. This happened in Japan, more than three thousand years ago.",
+     "es": "Alguien sujeta a un niño pequeño por el tobillo. Delante hay un trozo de barro húmedo. Aprieta el pie contra el barro, despacio, y lo levanta. Esto pasó en Japón, hace más de tres mil años."
+    }
+   ],
+   "image": "footv",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "The foot is still there. With its toes.",
+     "es": "El pie sigue ahí. Con sus dedos."
+    }
+   ],
+   "image": "footv",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.58,
+    0.27,
+    0.36
+   ],
+   "after": 1
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Jōmon",
+    "es": "Los jōmon"
+   },
+   "subtitle": {
+    "en": "The footprint",
+    "es": "La huella"
+   },
+   "image": "sea",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "In June 1877 an American has just landed in Japan. Edward Morse studies shells. He takes the train to Tokyo, he looks out of the window, and by the track he sees a white stripe in the earth. Shells. Thousands of them.",
+     "es": "En junio de 1877 un estadounidense acaba de llegar a Japón. Edward Morse estudia conchas. Coge el tren a Tokio, mira por la ventanilla, y junto a la vía ve una franja blanca en la tierra. Conchas. Miles."
+    }
+   ],
+   "map": {
+    "year": 1880,
+    "from": [
+     139.7,
+     35.6,
+     7
+    ],
+    "to": [
+     139.69,
+     35.52,
+     10
+    ],
+    "clear": 1,
+    "date": {
+     "en": "20 June 1877",
+     "es": "20 de junio de 1877"
+    },
+    "route": [
+     [
+      [
+       139.64,
+       35.45
+      ],
+      [
+       139.73,
+       35.59
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       139.73,
+       35.59
+      ],
+      "label": {
+       "en": "Omori",
+       "es": "Omori"
+      }
+     },
+     {
+      "at": [
+       139.64,
+       35.45
+      ],
+      "label": {
+       "en": "Yokohama",
+       "es": "Yokohama"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "A stripe by the railway",
+    "es": "Una franja junto a la vía"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Anyone else would have seen mud. He sees dinner. Someone sat here and ate, for a very long time, and threw the shells away.",
+     "es": "Otro habría visto barro. Él ve una cena. Alguien se sentó aquí a comer, durante muchísimo tiempo, y fue tirando las conchas."
+    }
+   ],
+   "image": "morse",
+   "from": [
+    0.5,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.33,
+    0.65
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Among the shells there are broken pots. And the clay has marks on it, in rows, always the same. Somebody had taken a cord, and had rolled it over the wet pot. Cord-marked, he called it. In Japanese, jōmon. That's how a whole people got its name. From a piece of string.",
+     "es": "Entre las conchas hay cacharros rotos. Y el barro tiene marcas, en filas, siempre iguales. Alguien había cogido una cuerda, y la había hecho rodar sobre el cacharro húmedo. Marcado con cuerda, lo llamó él. En japonés, jōmon. Así se quedó con nombre un pueblo entero. Por un trozo de cuerda."
+    }
+   ],
+   "image": "cord",
+   "from": [
+    0.48,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.45
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody knew how old they were. When they could measure it, they didn't believe it. The oldest pots in Japan are about sixteen thousand years old. There was still ice over half of Europe.",
+     "es": "Nadie sabía lo viejos que eran. Cuando lo pudieron medir, no se lo creían. Los cacharros más antiguos de Japón tienen unos dieciséis mil años. Media Europa seguía bajo el hielo."
+    }
+   ],
+   "image": "odai",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It was the wrong way round. Everybody had learned it like this at school. First people sow. Then they stop moving. And then, because they've got something to keep, they make pots. These people had the pots, and they didn't sow anything.",
+     "es": "Estaba al revés. Todos lo habían aprendido así en la escuela. Primero la gente siembra. Luego deja de moverse. Y luego, como ya tiene algo que guardar, hace cacharros. Esta gente tenía los cacharros, y no sembraba nada."
+    }
+   ],
+   "image": "old",
+   "from": [
+    0.2,
+    0.55,
+    1
+   ],
+   "to": [
+    0.52,
+    0.45,
+    0.8
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "So what did they want a pot for?",
+     "es": "Entonces, ¿para qué querían un cacharro?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "To keep seeds in",
+       "es": "Para guardar semillas"
+      },
+      "echo": {
+       "en": "They had none to keep. Not yet.",
+       "es": "No tenían ninguna que guardar. Todavía no."
+      }
+     },
+     {
+      "text": {
+       "en": "To cook fish",
+       "es": "Para cocinar pescado"
+      },
+      "echo": {
+       "en": "Yes. The burnt fat is still stuck to the clay.",
+       "es": "Sí. La grasa quemada sigue pegada al barro."
+      }
+     },
+     {
+      "text": {
+       "en": "For their dead",
+       "es": "Para sus muertos"
+      },
+      "echo": {
+       "en": "Later, some of them. But the first ones are black with smoke.",
+       "es": "Más tarde, algunos. Pero los primeros están negros de humo."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "In 2013 some scientists scraped the inside of a hundred pots. In the black crust there was still fat. Almost all of it was from the water. Fish, some fifteen thousand years old. The first soup that we know of.",
+     "es": "En 2013 unos científicos rascaron por dentro cien cacharros. En la costra negra todavía había grasa. Casi toda era del agua. Pescado, de hace hasta quince mil años. La primera sopa que conocemos."
+    }
+   ],
+   "image": "old",
+   "from": [
+    0.75,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.52,
+    0.4,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They didn't need to sow, because the land gave them everything. Salmon in the rivers. Deer in the forest. Shellfish on the beach. And in the autumn, chestnuts.",
+     "es": "No les hacía falta sembrar, porque la tierra se lo daba todo. Salmones en los ríos. Ciervos en el bosque. Marisco en la playa. Y en otoño, castañas."
+    }
+   ],
+   "image": "sea",
+   "from": [
+    0.75,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.45,
+    0.6,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The town with no fields",
+    "es": "El pueblo sin campos"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1992, in Aomori, they were going to build a baseball stadium. They started to dig, and they came across a town. More than six hundred houses, one on top of another, from fifteen hundred years of people living in the same place.",
+     "es": "En 1992, en Aomori, iban a construir un estadio de béisbol. Empezaron a cavar, y se toparon con un pueblo. Más de seiscientas casas, unas encima de otras, de mil quinientos años de gente viviendo en el mismo sitio."
+    }
+   ],
+   "image": "t1",
+   "from": [
+    0.75,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.25,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And six holes, in two rows. In each one there was the stump of a chestnut tree, a metre thick. They have put it up again. They don't know if it was a tower, or a temple, or a place to watch the sea from.",
+     "es": "Y seis agujeros, en dos filas. En cada uno había un tocón de castaño, de un metro de grueso. Lo han vuelto a levantar. No saben si era una torre, o un templo, o un sitio para vigilar el mar."
+    }
+   ],
+   "image": "t3",
+   "from": [
+    0.3,
+    0.55,
+    1
+   ],
+   "to": [
+    0.28,
+    0.4,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "They stopped the stadium. The matches are played somewhere else.",
+     "es": "Pararon el estadio. Los partidos se juegan en otro sitio."
+    }
+   ],
+   "image": "sm1",
+   "from": [
+    0.72,
+    0.4,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.42,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And when you have time, you do this. It's a pot for cooking, some five thousand years old. It has flames, or waves, or cockerels. Nobody knows. It must have been awful to wash.",
+     "es": "Y cuando tienes tiempo, haces esto. Es una olla, de hace unos cinco mil años. Tiene llamas, u olas, o gallos. Nadie lo sabe. Fregarla tenía que ser horrible."
+    }
+   ],
+   "image": "flame",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.48,
+    0.38,
+    0.6
+   ],
+   "after": 1.2,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They looked at the bones, too. About two and a half thousand people. They were looking for blows, arrows, wounds. They found them in fewer than two adults out of every hundred. In other peoples who lived by hunting, it was twelve, or fourteen.",
+     "es": "También miraron los huesos. Los de unas dos mil quinientas personas. Buscaban golpes, flechas, heridas. Las encontraron en menos de dos adultos de cada cien. En otros pueblos que vivían de la caza, eran doce, o catorce."
+    }
+   ],
+   "image": "sm1",
+   "from": [
+    0.4,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.4,
+    0.4,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But don't imagine paradise. Many children died very young. They put the smallest ones into a pot, the same pots they cooked with, and they buried them close to the house.",
+     "es": "Pero no te imagines el paraíso. Muchos niños morían muy pronto. A los más pequeños los metían en un cacharro, de los mismos con los que cocinaban, y los enterraban cerca de casa."
+    }
+   ],
+   "image": "pot2",
+   "from": [
+    0.48,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.4,
+    0.65
+   ],
+   "after": 1.2,
+   "chapter": {
+    "en": "The children",
+    "es": "Los niños"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And that brings us back to the foot. The oldest are from the north, near Hakodate. Seventeen, in one place, almost seven thousand years old. The smallest foot is six centimetres long. Some have the hand on the other side. And near the heel, a small hole. To put a cord through, and hang it up.",
+     "es": "Y eso nos lleva otra vez al pie. Los más antiguos son del norte, de cerca de Hakodate. Diecisiete, en un solo sitio, de hace casi siete mil años. El pie más pequeño mide seis centímetros. Algunos tienen la mano por el otro lado. Y cerca del talón, un agujerito. Para pasar una cuerda, y colgarlo."
+    }
+   ],
+   "map": {
+    "year": -3000,
+    "from": [
+     140,
+     39,
+     4.6
+    ],
+    "to": [
+     141,
+     41.9,
+     7.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 4500 BC",
+     "es": "Hacia 4500 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       140.95,
+       41.93
+      ],
+      "label": {
+       "en": "The footprints",
+       "es": "Las huellas"
+      }
+     },
+     {
+      "at": [
+       140.7,
+       40.81
+      ],
+      "label": {
+       "en": "The town",
+       "es": "El pueblo"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They weren't in the graves of children. They were in big graves, of grown-up people.",
+     "es": "No estaban en tumbas de niños. Estaban en tumbas grandes, de gente mayor."
+    }
+   ],
+   "image": "footv",
+   "from": [
+    0.45,
+    0.55,
+    0.6
+   ],
+   "to": [
+    0.35,
+    0.45,
+    0.4
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What was a footprint like this for?",
+     "es": "¿Para qué era una huella así?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "To wish the child a long life",
+       "es": "Para desearle una vida larga"
+      },
+      "echo": {
+       "en": "Many think so. It is what you do when a lot of them die.",
+       "es": "Muchos lo creen. Es lo que haces cuando se mueren muchos."
+      }
+     },
+     {
+      "text": {
+       "en": "To remember a child who had died",
+       "es": "Para recordar a un niño que había muerto"
+      },
+      "echo": {
+       "en": "It could be. It hung in the house, and one day it went with the mother or the father.",
+       "es": "Puede ser. Colgaba en casa, y un día se fue con la madre o con el padre."
+      }
+     },
+     {
+      "text": {
+       "en": "We will never know",
+       "es": "Nunca lo sabremos"
+      },
+      "echo": {
+       "en": "That is the honest answer. But think where you keep your own.",
+       "es": "Esa es la respuesta honrada. Pero piensa dónde guardas tú las tuyas."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Now another child. Irie, on the coast of Hokkaido, four thousand years ago. When this one was very small, there was an illness. Perhaps it was polio. And the arms and the legs stopped growing.",
+     "es": "Ahora otro niño, u otra niña. Irie, en la costa de Hokkaido, hace cuatro mil años. De muy pequeño tuvo una enfermedad. Quizá fuera la polio. Y los brazos y las piernas dejaron de crecer."
+    }
+   ],
+   "map": {
+    "year": -1800,
+    "from": [
+     141,
+     41.9,
+     6
+    ],
+    "to": [
+     140.85,
+     42.5,
+     8.3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1800 BC",
+     "es": "Hacia 1800 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       140.8,
+       42.54
+      ],
+      "label": {
+       "en": "Irie",
+       "es": "Irie"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You live by hunting and fishing. This child will never walk, or hold a spoon. What do your people do?",
+     "es": "Vives de cazar y pescar. Este niño no andará nunca, ni sostendrá una cuchara. ¿Qué hace tu gente?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "They leave it behind",
+       "es": "Lo abandonan"
+      },
+      "echo": {
+       "en": "That is what people used to say about prehistory. The bones say something else.",
+       "es": "Eso se decía de la prehistoria. Los huesos dicen otra cosa."
+      }
+     },
+     {
+      "text": {
+       "en": "They look after it for a few months",
+       "es": "Lo cuidan unos meses"
+      },
+      "echo": {
+       "en": "Longer. Much longer.",
+       "es": "Más. Mucho más."
+      }
+     },
+     {
+      "text": {
+       "en": "They look after it always",
+       "es": "Lo cuidan siempre"
+      },
+      "echo": {
+       "en": "Yes. And the bones can prove it.",
+       "es": "Sí. Y los huesos lo demuestran."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The person in that grave was between seventeen and twenty years old. For more than ten years somebody had fed them, washed them, moved them, every day. Archaeology almost never finds love. This time it did.",
+     "es": "La persona de esa tumba tenía entre diecisiete y veinte años. Durante más de diez, alguien le había dado de comer, le había lavado, le había movido, todos los días. La arqueología casi nunca encuentra el amor. Esta vez sí."
+    }
+   ],
+   "image": "kak",
+   "from": [
+    0.7,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.8
+   ],
+   "after": 1.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1975 a woman was digging potatoes in her field, near Hakodate. The hoe hit something hollow. It was this. She's more than three thousand years old. Now she's a national treasure.",
+     "es": "En 1975 una mujer sacaba patatas en su campo, cerca de Hakodate. La azada dio con algo hueco. Era esto. Tiene más de tres mil años. Ahora es un tesoro nacional."
+    }
+   ],
+   "image": "dogu1",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.45
+   ],
+   "after": 0.8,
+   "chapter": {
+    "en": "The rice",
+    "es": "El arroz"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They lived like this for more than ten thousand years. Think about that number. From them to us there's less time than from the first of them to the last.",
+     "es": "Vivieron así más de diez mil años. Piensa en ese número. De ellos a nosotros hay menos tiempo que de los primeros a los últimos."
+    }
+   ],
+   "image": "dogu2",
+   "from": [
+    0.48,
+    0.33,
+    0.5
+   ],
+   "to": [
+    0.48,
+    0.5,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Then, almost three thousand years ago, some boats arrived from Korea. They brought rice, and metal. For a long time they all lived side by side. With the rice came the fields. And with the fields, the owners.",
+     "es": "Después, hace casi tres mil años, llegaron unos barcos de Corea. Traían arroz, y metal. Durante mucho tiempo vivieron unos al lado de otros. Con el arroz llegaron los campos. Y con los campos, los dueños."
+    }
+   ],
+   "map": {
+    "year": -900,
+    "from": [
+     131,
+     36,
+     4.3
+    ],
+    "to": [
+     131.5,
+     34.2,
+     5.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 900 BC",
+     "es": "Hacia 900 a. C."
+    },
+    "route": [
+     [
+      [
+       127.8,
+       35.2
+      ],
+      [
+       128.9,
+       34.6
+      ],
+      [
+       129.6,
+       34.1
+      ],
+      [
+       130.3,
+       33.5
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       130.4,
+       33.55
+      ],
+      "label": {
+       "en": "Kyushu",
+       "es": "Kyushu"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The Jōmon didn't disappear. About one tenth of what the Japanese carry in their blood today is theirs. And in the north, among the Ainu, much more.",
+     "es": "Los jōmon no desaparecieron. Más o menos una décima parte de lo que los japoneses llevan hoy en la sangre es suya. Y en el norte, entre los ainu, mucho más."
+    }
+   ],
+   "image": "dogu2",
+   "from": [
+    0.48,
+    0.75,
+    0.5
+   ],
+   "to": [
+    0.48,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They left no writing, no kings, and no names. They left this. Someone small, who didn't want to keep still. And someone who wanted to keep them.",
+     "es": "No dejaron escritura, ni reyes, ni nombres. Dejaron esto. Alguien pequeño, que no quería estarse quieto. Y alguien que quería guardarlo."
+    }
+   ],
+   "image": "footv",
+   "from": [
+    0.55,
+    0.3,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.8,
+   "music": "02_parejo"
+  }
+ ]
+}

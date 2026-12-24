@@ -1,0 +1,880 @@
+{
+ "id": "a-chola-dynasty",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "nat": {
+   "file": "NatarajaMET.JPG",
+   "author": "Kaysov",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "Shiva dancing, a Chola bronze (New York)",
+    "es": "Shiva danzando, bronce chola (Nueva York)"
+   }
+  },
+  "nat2": {
+   "file": "Shiva as the Lord of Dance LACMA edit.jpg",
+   "author": "LACMA",
+   "license": "Public domain",
+   "caption": {
+    "en": "Shiva dancing, a Chola bronze (Los Angeles)",
+    "es": "Shiva danzando, bronce chola (Los Ángeles)"
+   }
+  },
+  "tower": {
+   "file": "Gopuram Corner View of Thanjavur Brihadeeswara Temple..JPG",
+   "author": "KARTY JazZ",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The great temple of Thanjavur",
+    "es": "El gran templo de Thanjavur"
+   }
+  },
+  "insc": {
+   "file": "Suchindram inscription of Rajaraja I.jpg",
+   "author": "T. A. Gopinatha Rao",
+   "license": "Public domain",
+   "caption": {
+    "en": "An inscription of King Rajaraja",
+    "es": "Inscripción del rey Rajaraja"
+   }
+  },
+  "utt": {
+   "file": "Uthiramerur temple.jpg",
+   "author": "sowri",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A temple at Uttaramerur",
+    "es": "Un templo de Uttaramerur"
+   }
+  },
+  "gcp": {
+   "file": "Gangaikonda Cholapuram view.jpg",
+   "author": "Saranya Chidambaram",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The temple of Rajendra's capital",
+    "es": "El templo de la capital de Rajendra"
+   }
+  },
+  "seal": {
+   "file": "Chola emblem-Copper plate grant, Govt Museum-Egmore-Chennai.jpg",
+   "author": "Yercaud-elango",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The seal of the Cholas, with the tiger and the fish",
+    "es": "El sello de los chola, con el tigre y los peces"
+   }
+  },
+  "chan": {
+   "file": "Chola Sculpture of Chandikeshvara, 1150-1200 CE, Ashmolean Museum, Oxford.jpg",
+   "author": "SpeakingArch",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A Chola bronze, 1150–1200 (Oxford)",
+    "es": "Bronce chola, 1150-1200 (Oxford)"
+   }
+  },
+  "devi": {
+   "file": "Devi, Late Chola, 12th-13th century CE, South India, National Museum, New Delhi.jpg",
+   "author": "SpeakingArch",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A goddess, late Chola bronze (Delhi)",
+    "es": "Una diosa, bronce chola tardío (Delhi)"
+   }
+  },
+  "pad": {
+   "file": "A Lush Paddy field in VEDAL.jpg",
+   "author": "Rajmohannatesan",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A rice field in Tamil Nadu",
+    "es": "Un arrozal de Tamil Nadu"
+   }
+  },
+  "w3": {
+   "file": "Panchaloha-Lost-wax casting-Swamimalai-WUS-03154.jpg",
+   "author": "Rainer Halama",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A wax model on its clay, Swamimalai, 2025",
+    "es": "Modelo de cera sobre el barro, Swamimalai, 2025"
+   }
+  },
+  "w4": {
+   "file": "Panchaloha-Lost-wax casting-Swamimalai-WUS-03159.jpg",
+   "author": "Rainer Halama",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A clay mould, Swamimalai, 2025",
+    "es": "Un molde de barro, Swamimalai, 2025"
+   }
+  },
+  "w5": {
+   "file": "Panchaloha-Lost-wax casting-Swamimalai-WUS-03162.jpg",
+   "author": "Rainer Halama",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A workshop in Swamimalai, 2025",
+    "es": "Un taller de Swamimalai, 2025"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "One night in 2006, in the south of India, some men go into a small temple that nobody uses. They're looking for a god. He's a metre and thirty tall, he's made of bronze, and he's dancing.",
+     "es": "Una noche de 2006, en el sur de la India, unos hombres entran en un templo pequeño que ya nadie usa. Buscan a un dios. Mide un metro treinta, es de bronce, y está bailando."
+    }
+   ],
+   "image": "nat",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "05_intenso",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Two years later, an art gallery in Australia pays five million dollars for him. It's got all the papers. And nobody in the village has noticed anything.",
+     "es": "Dos años después, un museo de Australia paga por él cinco millones de dólares. Tiene todos los papeles. Y en el pueblo nadie se ha dado cuenta de nada."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     100,
+     0,
+     1.6
+    ],
+    "to": [
+     125,
+     -14,
+     2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "2008",
+     "es": "2008"
+    },
+    "route": [
+     [
+      [
+       79.22,
+       11.06
+      ],
+      [
+       95,
+       0
+      ],
+      [
+       118,
+       -18
+      ],
+      [
+       149.13,
+       -35.3
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       79.22,
+       11.06
+      ],
+      "label": {
+       "en": "The village",
+       "es": "El pueblo"
+      }
+     }
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Cholas",
+    "es": "Los chola"
+   },
+   "subtitle": {
+    "en": "The god who went to Australia",
+    "es": "El dios que se fue a Australia"
+   },
+   "image": "tower",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "To know what had been stolen we have to go back a thousand years, to a widow. Sembiyan Mahadevi had been queen. She lost her husband young, she put on white, and she had a long life ahead of her. She spent it building.",
+     "es": "Para saber qué habían robado hay que volver mil años atrás, a una viuda. Sembiyan Mahadevi había sido reina. Perdió pronto a su marido, se vistió de blanco, y le quedaba mucha vida por delante. La pasó construyendo."
+    }
+   ],
+   "image": "devi",
+   "from": [
+    0.5,
+    0.22,
+    0.42
+   ],
+   "to": [
+    0.5,
+    0.17,
+    0.3
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The widow",
+    "es": "La viuda"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Where there were temples of brick, she had them made again in stone. And she wanted the god to be able to go out. The big one, of stone, can't move. But a bronze can be dressed, put on some men's shoulders, and taken out to see the village.",
+     "es": "Donde había templos de ladrillo, los mandó hacer otra vez de piedra. Y quiso que el dios pudiera salir. El grande, el de piedra, no se mueve. Pero a uno de bronce se le puede vestir, subir a hombros, y sacar a ver el pueblo."
+    }
+   ],
+   "image": "chan",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.55,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is how they did it. You make the god in wax, with everything, down to the rings. You cover him in clay.",
+     "es": "Lo hacían así. Haces el dios de cera, con todo, hasta los anillos. Lo cubres de barro."
+    }
+   ],
+   "image": "w3",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.4,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "You heat it, and the wax runs out. Into the hole that's left, you pour the metal. And then you break the mould. There can never be two the same.",
+     "es": "Lo calientas, y la cera se va. En el hueco que queda, echas el metal. Y luego rompes el molde. Nunca puede haber dos iguales."
+    }
+   ],
+   "image": "w4",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Look at him. With one hand he beats the drum: the world begins. In another he holds the fire: the world ends. With his foot he's stepping on a dwarf, who is ignorance. And the hand in front is telling you: don't be afraid.",
+     "es": "Míralo. Con una mano toca el tambor: el mundo empieza. En otra lleva el fuego: el mundo se acaba. Con el pie pisa a un enano, que es la ignorancia. Y la mano de delante te dice: no tengas miedo."
+    }
+   ],
+   "image": "nat",
+   "from": [
+    0.2,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.8
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Around the year 1000 the king is called Rajaraja. The king of kings. In a few years he raises this, all of it in granite, sixty metres high. It was one of the tallest buildings in the world.",
+     "es": "Hacia el año 1000 el rey se llama Rajaraja. El rey de reyes. En pocos años levanta esto, todo de granito, de unos sesenta metros. Era de los edificios más altos del mundo."
+    }
+   ],
+   "image": "tower",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The king of kings",
+    "es": "El rey de reyes"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And he had everything written down on the walls. Each jewel, with its weight. Each lamp. The names of the people who worked there. A temple was a bank, a school, and a town hall. And its accounts were in the stone, so that everybody could read them.",
+     "es": "Y mandó escribirlo todo en las paredes. Cada joya, con su peso. Cada lámpara. Los nombres de los que trabajaban allí. Un templo era un banco, una escuela y un ayuntamiento. Y sus cuentas estaban en la piedra, para que las leyera cualquiera."
+    }
+   ],
+   "image": "insc",
+   "from": [
+    0.3,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In a village called Uttaramerur, the wall says how to choose who's in charge. You write the names on palm leaves. You put them in a pot. And a child takes them out.",
+     "es": "En un pueblo, Uttaramerur, la pared dice cómo se elige a los que mandan. Escribes los nombres en hojas de palma. Los metes en una olla. Y los saca un niño."
+    }
+   ],
+   "image": "utt",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "Who was not allowed to stand? It is written there, in the year 919.",
+     "es": "¿Quién no se podía presentar? Lo pone allí, en el año 919."
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Someone who had been in charge recently",
+       "es": "El que había mandado hace poco"
+      },
+      "echo": {
+       "en": "Right. Three years out. But there is more.",
+       "es": "Eso es. Tres años fuera. Pero hay más."
+      }
+     },
+     {
+      "text": {
+       "en": "Someone who had not handed in the accounts",
+       "es": "El que no había entregado las cuentas"
+      },
+      "echo": {
+       "en": "Right. Neither he nor his relatives.",
+       "es": "Eso es. Ni él ni sus parientes."
+      }
+     },
+     {
+      "text": {
+       "en": "Someone who had no land",
+       "es": "El que no tenía tierra"
+      },
+      "echo": {
+       "en": "Right too. All three. This was not for everybody: no women, and nobody poor.",
+       "es": "También. Las tres. Esto no era para todos: ni mujeres, ni pobres."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "His son was called Rajendra. He took his army to the Ganges, and he brought back the holy water in pots, to fill a lake. And when there was no more land left, he looked at the sea.",
+     "es": "Su hijo se llamaba Rajendra. Llevó su ejército hasta el Ganges, y se trajo el agua sagrada en vasijas, para llenar un lago. Y cuando se le acabó la tierra, miró al mar."
+    }
+   ],
+   "image": "gcp",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "On the other side was Srivijaya. It controlled the strait where all the ships to China had to pass. In 1025 the fleet of the Cholas crossed the ocean with the monsoon, and appeared where nobody was expecting it. City after city. They captured the king. And they took away the gate of his capital, covered in jewels.",
+     "es": "Al otro lado estaba Srivijaya. Controlaba el estrecho por el que tenían que pasar todos los barcos que iban a China. En 1025 la flota de los chola cruzó el océano con el monzón, y apareció por donde nadie la esperaba. Ciudad tras ciudad. Capturaron al rey. Y se llevaron la puerta de su capital, cubierta de joyas."
+    }
+   ],
+   "map": {
+    "year": 1000,
+    "from": [
+     90,
+     8,
+     3.2
+    ],
+    "to": [
+     93,
+     3,
+     3.3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1025",
+     "es": "1025"
+    },
+    "route": [
+     [
+      [
+       79.85,
+       10.76
+      ],
+      [
+       86,
+       5
+      ],
+      [
+       94,
+       -1
+      ],
+      [
+       101,
+       -5.5
+      ],
+      [
+       104.76,
+       -2.99
+      ]
+     ],
+     [
+      [
+       104.76,
+       -2.99
+      ],
+      [
+       104.2,
+       1.2
+      ],
+      [
+       101.5,
+       3.2
+      ],
+      [
+       100.4,
+       5.7
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       79.13,
+       10.78
+      ],
+      "label": {
+       "en": "Thanjavur",
+       "es": "Thanjavur"
+      }
+     },
+     {
+      "at": [
+       104.76,
+       -2.99
+      ],
+      "label": {
+       "en": "Palembang",
+       "es": "Palembang"
+      }
+     }
+    ]
+   },
+   "after": 0.8,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "They didn't stay. It was a blow, not a conquest. A thousand years ago somebody in Tamil Nadu already understood that the money is where the ships go by.",
+     "es": "No se quedaron. Fue un golpe, no una conquista. Hace mil años alguien en Tamil Nadu ya había entendido que el dinero está por donde pasan los barcos."
+    }
+   ],
+   "image": "seal",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the thirteenth century the empire came to an end. Later came wars, and other armies. And in many villages the priests did something: they dug a hole, and they put the gods in it. Some were forgotten. Even today a farmer sometimes finds one with his plough.",
+     "es": "En el siglo trece el imperio se acabó. Después llegaron guerras, y otros ejércitos. Y en muchos pueblos los sacerdotes hicieron una cosa: cavaron un hoyo, y metieron a los dioses. Algunos quedaron olvidados. Todavía hoy un campesino encuentra alguno con el arado."
+    }
+   ],
+   "image": "pad",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The hole",
+    "es": "El hoyo"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The one in our village had been luckier. Until 2006. The thieves took eight, little by little. They were paid a few thousand dollars. And a dealer in New York, with a shop in Manhattan, wrote out some papers: bought in 1971. Before the law that forbade it.",
+     "es": "El de nuestro pueblo había tenido más suerte. Hasta 2006. Los ladrones se llevaron ocho, poco a poco. Les pagaron unos miles de dólares. Y un marchante de Nueva York, con tienda en Manhattan, escribió unos papeles: comprado en 1971. Antes de la ley que lo prohibía."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     0,
+     25,
+     1.2
+    ],
+    "to": [
+     -20,
+     30,
+     1.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "2006",
+     "es": "2006"
+    },
+    "route": [
+     [
+      [
+       79.22,
+       11.06
+      ],
+      [
+       40,
+       35
+      ],
+      [
+       -20,
+       48
+      ],
+      [
+       -73.96,
+       40.77
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -73.96,
+       40.77
+      ],
+      "label": {
+       "en": "New York",
+       "es": "Nueva York"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The photograph",
+    "es": "La fotografía"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 2008 some officials came to put an iron gate on the temple, so that nothing would be stolen. They opened the door.",
+     "es": "En 2008 unos funcionarios vinieron a poner una reja en el templo, para que no robaran nada. Abrieron la puerta."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     79.2,
+     11,
+     5.5
+    ],
+    "to": [
+     79.2,
+     11.0,
+     8.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "2008",
+     "es": "2008"
+    },
+    "marks": [
+     {
+      "at": [
+       79.22,
+       11.06
+      ],
+      "label": {
+       "en": "The village",
+       "es": "El pueblo"
+      }
+     }
+    ]
+   },
+   "after": 1.4,
+   "ask": {
+    "q": {
+     "en": "The papers say he left India in 1971. How do you prove that it is a lie?",
+     "es": "Los papeles dicen que salió de la India en 1971. ¿Cómo demuestras que es mentira?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "With the word of the villagers",
+       "es": "Con la palabra de los vecinos"
+      },
+      "echo": {
+       "en": "A gallery with lawyers wants something else. But the villagers remembered one thing.",
+       "es": "Un museo con abogados quiere otra cosa. Pero los vecinos se acordaron de algo."
+      }
+     },
+     {
+      "text": {
+       "en": "With a photograph",
+       "es": "Con una fotografía"
+      },
+      "echo": {
+       "en": "Yes. If somebody had taken one after 1971.",
+       "es": "Sí. Si alguien la hubiera hecho después de 1971."
+      }
+     },
+     {
+      "text": {
+       "en": "By analysing the metal",
+       "es": "Analizando el metal"
+      },
+      "echo": {
+       "en": "It would tell you how old he is. Not when he left.",
+       "es": "Te diría su edad. No cuándo se fue."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "In the village they remembered some French people with a camera. It had been around 1994. The police went to their institute, in Pondicherry, and there he was, in the archive. The same marks, one by one. In 1994 the god was still at home.",
+     "es": "En el pueblo se acordaban de unos franceses con una cámara. Había sido hacia 1994. La policía fue a su instituto, en Pondicherry, y allí estaba, en el archivo. Las mismas señales, una por una. En 1994 el dios seguía en casa."
+    }
+   ],
+   "image": "nat2",
+   "from": [
+    0.4,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.4
+   ],
+   "after": 1,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In September 2014 the prime minister of Australia flew to Delhi. He was bringing a passenger who had paid no ticket.",
+     "es": "En septiembre de 2014 el primer ministro de Australia voló a Delhi. Llevaba un pasajero que no había pagado billete."
+    }
+   ],
+   "map": {
+    "year": 2000,
+    "from": [
+     115,
+     -6,
+     1.7
+    ],
+    "to": [
+     108,
+     0,
+     1.9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "September 2014",
+     "es": "Septiembre de 2014"
+    },
+    "route": [
+     [
+      [
+       149.13,
+       -35.3
+      ],
+      [
+       120,
+       -18
+      ],
+      [
+       95,
+       8
+      ],
+      [
+       77.2,
+       28.6
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       77.2,
+       28.6
+      ],
+      "label": {
+       "en": "Delhi",
+       "es": "Delhi"
+      }
+     }
+    ]
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "He didn't go back to his temple, because it isn't safe. He went to a store of gods, with cameras and guards. In 2016 they brought him his wife, who had been travelling too.",
+     "es": "No volvió a su templo, porque no es seguro. Fue a un almacén de dioses, con cámaras y guardias. En 2016 le llevaron a su esposa, que también había salido de viaje."
+    }
+   ],
+   "image": "chan",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In the villages by the river there are families who still make them, with wax and clay, as the widow ordered. And they still break the mould.",
+     "es": "En los pueblos del río hay familias que los siguen haciendo, con cera y barro, como mandaba la viuda. Y siguen rompiendo el molde."
+    }
+   ],
+   "image": "w5",
+   "from": [
+    0.62,
+    0.4,
+    1
+   ],
+   "to": [
+    0.6,
+    0.35,
+    0.75
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Because for them it isn't a statue. A statue belongs to whoever buys it. A god belongs to whoever is waiting for him.",
+     "es": "Porque para ellos no es una estatua. Una estatua es de quien la compra. Un dios es de quien lo espera."
+    }
+   ],
+   "image": "nat",
+   "from": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1.8
+  }
+ ]
+}
