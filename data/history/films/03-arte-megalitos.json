@@ -1,0 +1,1228 @@
+{
+ "id": "03-arte-megalitos",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "maria": {
+   "file": "María_Sanz_de_Sautuola.jpg",
+   "author": "Santander Prehistory Museum",
+   "license": "Public domain",
+   "caption": {
+    "en": "María Sanz de Sautuola, about 1875-1879",
+    "es": "María Sanz de Sautuola, hacia 1875-1879"
+   }
+  },
+  "techo": {
+   "file": "Reproduction_cave_of_Altamira_01.jpg",
+   "author": "Matthias Kabel",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "Painted ceiling of Altamira (replica)",
+    "es": "Techo pintado de Altamira (réplica)"
+   }
+  },
+  "bisonte": {
+   "file": "9_Bisonte_Magdaleniense_polícromo.jpg",
+   "author": "Museo de Altamira y D. Rodríguez",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Bison, Altamira",
+    "es": "Bisonte, Altamira"
+   }
+  },
+  "leones": {
+   "file": "Lions_painting,_Chauvet_Cave_(museum_replica).jpg",
+   "author": "HTO",
+   "license": "Public domain",
+   "caption": {
+    "en": "Lions, Chauvet Cave (museum replica)",
+    "es": "Leones, cueva de Chauvet (réplica de museo)"
+   }
+  },
+  "caballos": {
+   "file": "Paintings_from_the_Chauvet_cave_(museum_replica).jpg",
+   "author": "HTO",
+   "license": "Public domain",
+   "caption": {
+    "en": "Horses and rhinoceroses, Chauvet Cave (museum replica)",
+    "es": "Caballos y rinocerontes, cueva de Chauvet (réplica de museo)"
+   }
+  },
+  "manos": {
+   "file": "SantaCruz-CuevaManos-P2210651b.jpg",
+   "author": "Mariano",
+   "license": "Public domain",
+   "caption": {
+    "en": "Cueva de las Manos, Argentina",
+    "es": "Cueva de las Manos, Argentina"
+   }
+  },
+  "lascaux": {
+   "file": "Lascaux_II.jpg",
+   "author": "Jack Versloot",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Lascaux II, exact copy of the cave",
+    "es": "Lascaux II, copia exacta de la cueva"
+   }
+  },
+  "entrada": {
+   "file": "Lascaux_entrance.jpg",
+   "author": "Ethan Doyle White",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Entrance to Lascaux today",
+    "es": "La entrada de Lascaux hoy"
+   }
+  },
+  "carnac": {
+   "file": "Carnac_Ménec_alignments.jpg",
+   "author": "Stevage",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "Standing stones at Carnac, Brittany",
+    "es": "Menhires de Carnac, Bretaña"
+   }
+  },
+  "merlin": {
+   "file": "BLEgerton3028Fol30rStonehengeCropped.jpg",
+   "author": "Anonymous",
+   "license": "Public domain",
+   "caption": {
+    "en": "A giant helps Merlin build Stonehenge, 14th century",
+    "es": "Un gigante ayuda a Merlín a construir Stonehenge, siglo XIV"
+   }
+  },
+  "heere": {
+   "file": "Stonehenge_Lucas_de_Heere.jpg",
+   "author": "Lucas de Heere",
+   "license": "Public domain",
+   "caption": {
+    "en": "Stonehenge, by Lucas de Heere (16th century)",
+    "es": "Stonehenge, de Lucas de Heere (siglo XVI)"
+   }
+  },
+  "constable": {
+   "file": "Constable_-_Stonehenge,_1629-1888,_2006AK8142.jpg",
+   "author": "John Constable",
+   "license": "Public domain",
+   "caption": {
+    "en": "Stonehenge, by John Constable",
+    "es": "Stonehenge, de John Constable"
+   }
+  },
+  "newgrange": {
+   "file": "Irelands_history.jpg",
+   "author": "Tjp finn",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Newgrange, Ireland",
+    "es": "Newgrange, Irlanda"
+   }
+  },
+  "pasillo": {
+   "file": "Passage_leading_towards_chamber_of_Newgrange_passage_tomb_in_Ireland.jpg",
+   "author": "O'Dea",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The passage, Newgrange",
+    "es": "El corredor de Newgrange"
+   }
+  },
+  "triskel": {
+   "file": "Triskele_pattern_on_orthostat_C10_at_Newgrange.jpg",
+   "author": "O'Dea",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Triple spiral in the chamber, Newgrange",
+    "es": "Triple espiral de la cámara, Newgrange"
+   }
+  },
+  "boveda": {
+   "file": "Corbelled_ceiling_of_Newgrange_passage_tomb.jpg",
+   "author": "O'Dea",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Ceiling of the chamber, Newgrange",
+    "es": "Techo de la cámara, Newgrange"
+   }
+  },
+  "stone": {
+   "file": "Stonehenge2007_07_30.jpg",
+   "author": "Gareth Wiscombe",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Stonehenge, England",
+    "es": "Stonehenge, Inglaterra"
+   }
+  },
+  "ocaso": {
+   "file": "Stonehenge_cloudy_sunset.jpg",
+   "author": "Jeffrey Pfau",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Stonehenge at sunset",
+    "es": "Stonehenge al atardecer"
+   }
+  },
+  "heel": {
+   "file": "Sun_behind_the_Heel_Stone.jpg",
+   "author": "Andrew Dunn",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Summer solstice sunrise at Stonehenge, 2005",
+    "es": "Amanecer del solsticio de verano en Stonehenge, 2005"
+   }
+  },
+  "rinos": {
+   "file": "Rhinos_Chauvet_Cave.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Rhinoceroses, Chauvet Cave",
+    "es": "Rinocerontes, cueva de Chauvet"
+   }
+  },
+  "toro": {
+   "file": "Lascaux_painting.jpg",
+   "author": "EU",
+   "license": "Public domain",
+   "caption": {
+    "en": "Aurochs, Lascaux",
+    "es": "Uros, Lascaux"
+   }
+  },
+  "luz": {
+   "file": "2013_Solstice_Newgrange.jpg",
+   "author": "Dentp",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Sunlight inside Newgrange, 17 December 2013",
+    "es": "El sol dentro de Newgrange, 17 de diciembre de 2013"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Spain, 1879. An eight-year-old girl leads her father into a cave.",
+     "es": "España, 1879. Una niña de ocho años lleva a su padre a una cueva."
+    },
+    {
+     "en": "Her name is María.",
+     "es": "Se llama María."
+    }
+   ],
+   "image": "maria",
+   "from": [
+    0.53,
+    0.45,
+    1
+   ],
+   "to": [
+    0.53,
+    0.35,
+    0.7
+   ],
+   "music": "10_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And there, on the rock, is a herd of bison.",
+     "es": "Y allí, en la roca, hay una manada de bisontes."
+    },
+    {
+     "en": "Red, black, and almost alive.",
+     "es": "Rojos, negros y casi vivos."
+    }
+   ],
+   "image": "techo",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.8,
+    0.4,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Her father tells the world that they were painted by Stone Age hunters.",
+     "es": "Su padre cuenta al mundo que los pintaron cazadores de la Edad de Piedra."
+    },
+    {
+     "en": "And the world calls him a fraud.",
+     "es": "Y el mundo lo llama farsante."
+    }
+   ],
+   "image": "bisonte",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.78,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Cave Painters and Megalith Builders",
+    "es": "Pintores de cuevas y constructores de megalitos"
+   },
+   "subtitle": {
+    "en": "The people nobody believed in",
+    "es": "La gente en la que nadie creyó"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "The cave is called Altamira. The father, Marcelino Sanz de Sautuola, published his discovery in 1880.",
+     "es": "La cueva se llama Altamira. El padre, Marcelino Sanz de Sautuola, publicó el hallazgo en 1880."
+    },
+    {
+     "en": "The leading experts in France would not hear of it.",
+     "es": "Los grandes expertos de Francia no quisieron ni oír hablar de ello."
+    }
+   ],
+   "image": "techo",
+   "from": [
+    0.7,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.75
+   ],
+   "chapter": {
+    "en": "The fraud",
+    "es": "El farsante"
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Prehistoric people, some of them argued, were simply not capable of abstract thought.",
+     "es": "La gente prehistórica, decían algunos, sencillamente no era capaz de pensar en abstracto."
+    },
+    {
+     "en": "Besides, the colours were too fresh. And where was the soot from the lamps?",
+     "es": "Además, los colores estaban demasiado frescos. ¿Y dónde estaba el hollín de las lámparas?"
+    }
+   ],
+   "image": "bisonte",
+   "from": [
+    0.3,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Now you are the expert. The paintings are superb, and there is not a trace of smoke.",
+     "es": "Ahora el experto eres tú. Las pinturas son soberbias y no hay ni rastro de humo."
+    }
+   ],
+   "image": "bisonte",
+   "from": [
+    0.8,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "ask": {
+    "q": {
+     "en": "What is your verdict?",
+     "es": "¿Cuál es tu veredicto?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "It is a forgery",
+       "es": "Es una falsificación"
+      },
+      "echo": {
+       "en": "Then you are in excellent company. And you are wrong.",
+       "es": "Entonces estás en excelente compañía. Y te equivocas."
+      }
+     },
+     {
+      "text": {
+       "en": "It is genuine",
+       "es": "Es auténtica"
+      },
+      "echo": {
+       "en": "Then get ready: in Lisbon, they are going to laugh at you.",
+       "es": "Pues prepárate: en Lisboa se van a reír de ti."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "At a congress in Lisbon, he was loudly ridiculed.",
+     "es": "En un congreso en Lisboa se burlaron de él abiertamente."
+    },
+    {
+     "en": "Somebody even claimed that he had paid an artist to do it.",
+     "es": "Alguien llegó a decir que había pagado a un pintor para hacerlo."
+    }
+   ],
+   "image": "maria",
+   "from": [
+    0.54,
+    0.32,
+    0.6
+   ],
+   "to": [
+    0.54,
+    0.29,
+    0.42
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "It took more than twenty years, and a whole string of other painted caves, before the experts gave in.",
+     "es": "Hicieron falta más de veinte años, y toda una serie de cuevas pintadas, para que los expertos cedieran."
+    },
+    {
+     "en": "In 1902, one of his fiercest critics, Émile Cartailhac, published an apology.",
+     "es": "En 1902, uno de sus críticos más feroces, Émile Cartailhac, publicó una disculpa."
+    },
+    {
+     "en": "He called it “Mea culpa of a sceptic.”",
+     "es": "La tituló «Mea culpa de un escéptico»."
+    }
+   ],
+   "image": "techo",
+   "from": [
+    0.5,
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Sautuola had been dead for fourteen years.",
+     "es": "Sautuola llevaba catorce años muerto."
+    }
+   ],
+   "image": "techo",
+   "from": [
+    0.2,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.2,
+    0.4,
+    0.4
+   ],
+   "cut": "hit",
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "So who were these people nobody believed in?",
+     "es": "¿Y quiénes eran esas personas en las que nadie creyó?"
+    },
+    {
+     "en": "Let us go to a cave in the south of France: Chauvet. Its oldest paintings are some 36,000 years old.",
+     "es": "Vamos a una cueva del sur de Francia: Chauvet. Sus pinturas más antiguas tienen unos 36 000 años."
+    }
+   ],
+   "map": {
+    "year": -36000,
+    "from": [
+     4.4,
+     46,
+     4
+    ],
+    "to": [
+     4.4164,
+     44.39,
+     6.6
+    ],
+    "marks": [
+     {
+      "at": [
+       4.4164,
+       44.3875
+      ],
+      "label": {
+       "en": "Chauvet",
+       "es": "Chauvet"
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "In the dark",
+    "es": "A oscuras"
+   },
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Lions.",
+     "es": "Leones."
+    },
+    {
+     "en": "Not animals they ate, but animals that could eat them.",
+     "es": "No los animales que se comían, sino los que podían comérselos."
+    }
+   ],
+   "image": "leones",
+   "from": [
+    0.8,
+    0.45,
+    0.75
+   ],
+   "to": [
+    0.25,
+    0.3,
+    0.7
+   ],
+   "cut": "hit",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Before they painted, they often scraped the wall clean.",
+     "es": "Antes de pintar, muchas veces raspaban la pared hasta dejarla limpia."
+    }
+   ],
+   "image": "caballos",
+   "from": [
+    0.35,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.2
+  },
+  {
+   "say": [
+    {
+     "en": "Then they engraved the outlines, so that in the light of a torch the animals seem to move.",
+     "es": "Luego grababan los contornos, de modo que, a la luz de una antorcha, los animales parecen moverse."
+    }
+   ],
+   "image": "rinos",
+   "from": [
+    0.2,
+    0.55,
+    0.95
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.9
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Later, a child walked in here, and left footprints in the soft clay.",
+     "es": "Más tarde, un niño entró aquí y dejó sus huellas en el barro blando."
+    },
+    {
+     "en": "Then the mountain slid down over the entrance.",
+     "es": "Después, la montaña se derrumbó sobre la entrada."
+    },
+    {
+     "en": "Nobody disturbed that silence until 1994.",
+     "es": "Nadie rompió ese silencio hasta 1994."
+    }
+   ],
+   "image": "leones",
+   "from": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.78,
+    0.45,
+    0.6
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "And on walls all over the world, people left this.",
+     "es": "Y en paredes de todo el mundo, la gente dejó esto."
+    },
+    {
+     "en": "You press your hand against the rock, and blow pigment over it.",
+     "es": "Apoyas la mano en la roca y soplas pigmento por encima."
+    },
+    {
+     "en": "The oldest one dated so far is in Indonesia: at least 67,800 years old.",
+     "es": "La más antigua fechada hasta ahora está en Indonesia: tiene al menos 67 800 años."
+    }
+   ],
+   "image": "manos",
+   "from": [
+    0.2,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Nobody needs to translate it for you.",
+     "es": "No hace falta que nadie te la traduzca."
+    }
+   ],
+   "image": "manos",
+   "from": [
+    0.55,
+    0.4,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.28
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "In 1940, an eighteen-year-old followed his dog, Robot, to a hole left by a fallen tree.",
+     "es": "En 1940, un chico de dieciocho años siguió a su perro, Robot, hasta el agujero que había dejado un árbol caído."
+    }
+   ],
+   "image": "entrada",
+   "from": [
+    0.46,
+    0.55,
+    1
+   ],
+   "to": [
+    0.46,
+    0.62,
+    0.5
+   ],
+   "chapter": {
+    "en": "The dog’s cave",
+    "es": "La cueva del perro"
+   },
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "It was Lascaux: more than six hundred paintings, at least 17,000 years old.",
+     "es": "Era Lascaux: más de seiscientas pinturas, de al menos 17 000 años."
+    },
+    {
+     "en": "And we all wanted to see them. Twelve hundred visitors came every day.",
+     "es": "Y todos queríamos verlas. Venían mil doscientos visitantes al día."
+    }
+   ],
+   "image": "lascaux",
+   "from": [
+    0.2,
+    0.45,
+    0.95
+   ],
+   "to": [
+    0.75,
+    0.45,
+    0.8
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Our breath began to rot the walls. In 1963, the cave was shut for good.",
+     "es": "Nuestro aliento empezó a pudrir las paredes. En 1963 la cueva se cerró para siempre."
+    },
+    {
+     "en": "They had survived everything, except us.",
+     "es": "Habían sobrevivido a todo, menos a nosotros."
+    }
+   ],
+   "image": "toro",
+   "from": [
+    0.3,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.45,
+    0.8
+   ],
+   "cut": "hit",
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Thousands of years went by. The ice melted. Hunters became farmers.",
+     "es": "Pasaron miles de años. El hielo se derritió. Los cazadores se hicieron agricultores."
+    },
+    {
+     "en": "And along the edge of Europe, they began to raise enormous stones.",
+     "es": "Y por el borde de Europa empezaron a levantar piedras enormes."
+    }
+   ],
+   "map": {
+    "year": -3300,
+    "from": [
+     4,
+     48,
+     3.4
+    ],
+    "to": [
+     -3.4,
+     50.6,
+     4.7
+    ],
+    "marks": [
+     {
+      "at": [
+       -3.0639,
+       47.5972
+      ],
+      "label": {
+       "en": "Carnac",
+       "es": "Carnac"
+      }
+     },
+     {
+      "at": [
+       -6.4756,
+       53.6947
+      ],
+      "label": {
+       "en": "Newgrange",
+       "es": "Newgrange"
+      }
+     },
+     {
+      "at": [
+       -1.8261,
+       51.1789
+      ],
+      "label": {
+       "en": "Stonehenge",
+       "es": "Stonehenge"
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "Giants and wizards",
+    "es": "Gigantes y magos"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "At Carnac, in Brittany, there are more than three thousand of them, row upon row.",
+     "es": "En Carnac, en Bretaña, hay más de tres mil, fila tras fila."
+    },
+    {
+     "en": "For centuries, people said that it was a Roman legion, turned to stone by Merlin the wizard.",
+     "es": "Durante siglos se dijo que era una legión romana que el mago Merlín había convertido en piedra."
+    }
+   ],
+   "image": "carnac",
+   "from": [
+    0.2,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And Stonehenge? This is the oldest known picture of it. A giant is doing all the work.",
+     "es": "¿Y Stonehenge? Esta es su imagen más antigua conocida. Todo el trabajo lo hace un gigante."
+    },
+    {
+     "en": "Merlin lends him a hand.",
+     "es": "Merlín le echa una mano."
+    }
+   ],
+   "image": "merlin",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.35,
+    0.6
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Later, a famous architect decided that it had to be Roman.",
+     "es": "Más tarde, un arquitecto famoso decidió que tenía que ser romano."
+    }
+   ],
+   "image": "heere",
+   "from": [
+    0.3,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Giants, wizards, Romans.",
+     "es": "Gigantes, magos, romanos."
+    },
+    {
+     "en": "Anybody, except the people who had actually lived there.",
+     "es": "Cualquiera, menos la gente que de verdad había vivido allí."
+    }
+   ],
+   "image": "constable",
+   "from": [
+    0.75,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.47,
+    0.6,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "So let us give them back their work. This is Newgrange, in Ireland, built around 3100 BC.",
+     "es": "Así que devolvámosles su obra. Esto es Newgrange, en Irlanda, construido hacia el 3100 a. C."
+    },
+    {
+     "en": "Two hundred thousand tonnes of earth and stone. It is older than the pyramids.",
+     "es": "Doscientas mil toneladas de tierra y piedra. Es más antiguo que las pirámides."
+    }
+   ],
+   "image": "newgrange",
+   "from": [
+    0.2,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.48,
+    0.6
+   ],
+   "chapter": {
+    "en": "Seventeen minutes",
+    "es": "Diecisiete minutos"
+   },
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Inside, a narrow passage leads into the dark, to a chamber for the dead.",
+     "es": "Dentro, un corredor estrecho lleva a la oscuridad, a una cámara para los muertos."
+    },
+    {
+     "en": "And above the door, there is a second, much smaller opening.",
+     "es": "Y sobre la puerta hay una segunda abertura, mucho más pequeña."
+    }
+   ],
+   "image": "pasillo",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1967, at the winter solstice, an archaeologist called Michael O’Kelly waited inside for the sunrise.",
+     "es": "En 1967, en el solsticio de invierno, un arqueólogo llamado Michael O’Kelly esperó dentro a que saliera el sol."
+    }
+   ],
+   "image": "boveda",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "A thin blade of light came through that opening, crossed the floor, and lit up the chamber.",
+     "es": "Un filo de luz entró por aquella abertura, cruzó el suelo e iluminó la cámara."
+    }
+   ],
+   "image": "luz",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.7,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "For seventeen minutes.",
+     "es": "Durante diecisiete minutos."
+    }
+   ],
+   "image": "triskel",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.5,
+    0.7
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Five thousand years ago, somebody must have watched the sky, winter after winter,",
+     "es": "Hace cinco mil años, alguien tuvo que observar el cielo, invierno tras invierno,"
+    },
+    {
+     "en": "and then built a hill around a single sunrise.",
+     "es": "y después levantó una colina en torno a un solo amanecer."
+    }
+   ],
+   "image": "newgrange",
+   "from": [
+    0.6,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.45,
+    0.95
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Then they built Stonehenge.",
+     "es": "Después construyeron Stonehenge."
+    },
+    {
+     "en": "Each of the great stones weighs about 25 tons. They were brought from a quarry 26 kilometres away.",
+     "es": "Cada una de las piedras grandes pesa unas 25 toneladas. Las trajeron de una cantera a 26 kilómetros."
+    }
+   ],
+   "image": "stone",
+   "from": [
+    0.25,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.7
+   ],
+   "chapter": {
+    "en": "The builders",
+    "es": "Los constructores"
+   },
+   "music": "09_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The smaller ones came from Wales, 240 kilometres away.",
+     "es": "Las pequeñas vinieron de Gales, a 240 kilómetros."
+    },
+    {
+     "en": "And in 2024, scientists found that one of them matches rocks in the north of Scotland, almost 700 kilometres away.",
+     "es": "Y en 2024 unos científicos descubrieron que una de ellas coincide con rocas del norte de Escocia, a casi 700 kilómetros."
+    }
+   ],
+   "map": {
+    "year": -2500,
+    "from": [
+     -3,
+     51.6,
+     6
+    ],
+    "to": [
+     -3,
+     54.3,
+     4.6
+    ],
+    "route": [
+     [
+      -3.3,
+      58.6
+     ],
+     [
+      -2.2,
+      57
+     ],
+     [
+      -1.9,
+      55
+     ],
+     [
+      -1.4,
+      53
+     ],
+     [
+      -1.8261,
+      51.1789
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -4.75,
+       51.95
+      ],
+      "label": {
+       "en": "Preseli Hills",
+       "es": "Colinas de Preseli"
+      }
+     },
+     {
+      "at": [
+       -1.8261,
+       51.1789
+      ],
+      "label": {
+       "en": "Stonehenge",
+       "es": "Stonehenge"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Up there, the stones are joined like carpentry, with joints cut to fit.",
+     "es": "Allí arriba, las piedras encajan como en carpintería, con juntas talladas a medida."
+    }
+   ],
+   "image": "stone",
+   "from": [
+    0.62,
+    0.55,
+    0.5
+   ],
+   "to": [
+    0.38,
+    0.54,
+    0.42
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "The whole monument faces sunrise in midsummer, and sunset in midwinter.",
+     "es": "Todo el monumento mira al amanecer del solsticio de verano y al atardecer del de invierno."
+    },
+    {
+     "en": "And as many as four thousand people may have gathered nearby to celebrate.",
+     "es": "Y puede que hasta cuatro mil personas se reunieran cerca para celebrarlo."
+    }
+   ],
+   "image": "ocaso",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "They still do.",
+     "es": "Todavía lo hacen."
+    }
+   ],
+   "image": "heel",
+   "from": [
+    0.3,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.51,
+    0.65,
+    0.65
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "There was never anything missing in these people.",
+     "es": "A esta gente nunca le faltó nada."
+    },
+    {
+     "en": "Not the hands. Not the mind. All that was missing was our imagination.",
+     "es": "Ni las manos ni la cabeza. Lo único que faltaba era nuestra imaginación."
+    }
+   ],
+   "image": "manos",
+   "from": [
+    0.4,
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "music": "10_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "It took the experts twenty years to see it.",
+     "es": "Los expertos tardaron veinte años en verlo."
+    },
+    {
+     "en": "An eight-year-old girl had only needed to look.",
+     "es": "A una niña de ocho años le bastó con mirar."
+    }
+   ],
+   "image": "maria",
+   "from": [
+    0.5,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.4,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}

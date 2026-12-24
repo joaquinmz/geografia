@@ -1,0 +1,725 @@
+{
+ "id": "20-caida-roma",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Western Roman Empire": "#a8483f",
+  "Eastern Roman Empire": "#8a6fa8",
+  "Hunnic Empire": "#c9973f",
+  "Huns": "#c9973f",
+  "Visigoths": "#5f9a6a",
+  "Visigothic Kingdom": "#5f9a6a",
+  "Vandals": "#4f7fa8",
+  "Vandal Kingdom": "#4f7fa8"
+ },
+ "images": {
+  "gallinas": {
+   "file": "John_William_Waterhouse_-_The_Favorites_of_the_Emperor_Honorius_-_1883.jpg",
+   "author": "John William Waterhouse",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Favourites of the Emperor Honorius, 1883",
+    "es": "Los favoritos del emperador Honorio, 1883"
+   }
+  },
+  "honorio": {
+   "file": "Consular_diptych_Probus_406.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The emperor Honorius, carved in 406",
+    "es": "El emperador Honorio, tallado en el 406"
+   }
+  },
+  "atenas": {
+   "file": "Alaric_entering_Athens.jpg",
+   "author": "Allan Stewart",
+   "license": "Public domain",
+   "caption": {
+    "en": "Alaric enters Athens, a modern painting",
+    "es": "Alarico entra en Atenas, cuadro moderno"
+   }
+  },
+  "saco": {
+   "file": "Visigoths_sack_Rome.jpg",
+   "author": "Joseph-Noël Sylvestre",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Sack of Rome, 1890",
+    "es": "El saqueo de Roma, 1890"
+   }
+  },
+  "luminais": {
+   "file": "Evariste-Vital_Luminais_-_Le_Sac_de_Rome.jpg",
+   "author": "Évariste-Vital Luminais",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Sack of Rome",
+    "es": "El saqueo de Roma"
+   }
+  },
+  "muerte": {
+   "file": "Death_of_Alaric.jpg",
+   "author": "Heinrich Leutemann",
+   "license": "Public domain",
+   "caption": {
+    "en": "The burial of Alaric",
+    "es": "El entierro de Alarico"
+   }
+  },
+  "hunos": {
+   "file": "Attila_et_les_Huns_par_Georges-Antoine_Rochegrosse.jpg",
+   "author": "Georges Rochegrosse",
+   "license": "Public domain",
+   "caption": {
+    "en": "Attila and the Huns, a modern painting",
+    "es": "Atila y los hunos, cuadro moderno"
+   }
+  },
+  "guerrero": {
+   "file": "Nemzeti_Múzeum_-_Attila-kiállítás_-_Hun_harcos.jpg",
+   "author": "OrionNimrod",
+   "license": "CC0",
+   "caption": {
+    "en": "A Hun warrior, model (Hungarian National Museum)",
+    "es": "Guerrero huno, maqueta (Museo Nacional de Hungría)"
+   }
+  },
+  "leon": {
+   "file": "Leoattila-Raphael.jpg",
+   "author": "Raphael",
+   "license": "Public domain",
+   "caption": {
+    "en": "Pope Leo meets Attila, by Raphael",
+    "es": "El papa León ante Atila, de Rafael"
+   }
+  },
+  "boda": {
+   "file": "Paczka_Ferenc_-_Attila_halála_-_1884.jpg",
+   "author": "Ferenc Paczka",
+   "license": "Public domain",
+   "caption": {
+    "en": "The death of Attila, 1884",
+    "es": "La muerte de Atila, 1884"
+   }
+  },
+  "vandalos": {
+   "file": "Genseric_sacking_rome_456.jpg",
+   "author": "Karl Bryullov",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Vandals in Rome, a modern painting",
+    "es": "Los vándalos en Roma, cuadro moderno"
+   }
+  },
+  "moneda": {
+   "file": "Gold_Solidus_of_Romulus_Augustulus.jpg",
+   "author": "American Numismatic Society",
+   "license": "CC0",
+   "caption": {
+    "en": "Gold coin of Romulus Augustus",
+    "es": "Moneda de oro de Rómulo Augusto"
+   }
+  },
+  "entrega": {
+   "file": "Romulus_Augustulus_and_Odoacer.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Romulus gives up the crown, a modern drawing",
+    "es": "Rómulo entrega la corona, dibujo moderno"
+   }
+  },
+  "odoacro": {
+   "file": "Coin_of_Odoacer_at_the_British_Museum_(obverse).png",
+   "author": "British Museum (photo)",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Coin of Odoacer (British Museum)",
+    "es": "Moneda de Odoacro (Museo Británico)"
+   }
+  },
+  "castillo": {
+   "file": "Napoli-casteldell'ovo02.jpg",
+   "author": "currybet",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Castel dell’Ovo, Naples",
+    "es": "Castel dell’Ovo, Nápoles"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "The year is 410. In his palace in Ravenna, the emperor of Rome gets terrible news. Rome has perished.",
+     "es": "Es el año 410. En su palacio de Rávena, el emperador de Roma recibe una noticia terrible: Roma ha perecido."
+    }
+   ],
+   "image": "gallinas",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.25,
+    0.55,
+    0.85
+   ],
+   "music": "06_intenso",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "“But that is impossible,” he cries. “She was eating from my hand a moment ago!”",
+     "es": "«Pero eso es imposible», grita. «¡Si hace un momento estaba comiendo de mi mano!»"
+    }
+   ],
+   "image": "honorio",
+   "from": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.2,
+    0.35
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Rome was the name of his favourite chicken.",
+     "es": "Roma era el nombre de su gallina favorita."
+    }
+   ],
+   "image": "gallinas",
+   "from": [
+    0.72,
+    0.78,
+    0.5
+   ],
+   "to": [
+    0.72,
+    0.82,
+    0.36
+   ],
+   "cut": "hit",
+   "after": 1.4
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The fall of Rome",
+    "es": "La caída de Roma"
+   },
+   "subtitle": {
+    "en": "The emperor and the chicken",
+    "es": "El emperador y la gallina"
+   },
+   "after": 4.8
+  },
+  {
+   "say": [
+    {
+     "en": "It is probably just a joke. An old writer put it in his book more than a century later. But the Romans had good reason to be angry.",
+     "es": "Seguramente es solo un chiste. Un escritor antiguo lo puso en su libro más de un siglo después. Pero los romanos tenían motivos para estar furiosos."
+    }
+   ],
+   "image": "gallinas",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "chapter": {
+    "en": "The soldier",
+    "es": "El soldado"
+   },
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "A generation earlier, a whole people had crossed the Danube, running from the Huns. They were the Goths. They asked Rome for shelter, and Rome let them starve.",
+     "es": "Una generación antes, un pueblo entero había cruzado el Danubio huyendo de los hunos. Eran los godos. Pidieron refugio a Roma, y Roma los dejó pasar hambre."
+    }
+   ],
+   "map": {
+    "year": 400,
+    "from": [
+     18,
+     42,
+     3.4
+    ],
+    "to": [
+     24,
+     44.5,
+     4.6
+    ],
+    "marks": [
+     {
+      "at": [
+       26.5,
+       44.1
+      ],
+      "label": {
+       "en": "The Danube",
+       "es": "El Danubio"
+      }
+     }
+    ],
+    "date": {
+     "en": "376 AD",
+     "es": "376 d. C."
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "One of them grew up and joined the Roman army. His name was Alaric. In a single battle, ten thousand of his men died for the emperor. He expected a promotion. He got almost nothing.",
+     "es": "Uno de ellos creció y se alistó en el ejército romano. Se llamaba Alarico. En una sola batalla murieron diez mil de sus hombres por el emperador. Esperaba un ascenso. No le dieron casi nada."
+    }
+   ],
+   "image": "atenas",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "So he marched on Rome. He did not want to destroy the empire. He wanted a place in it.",
+     "es": "Así que marchó sobre Roma. No quería destruir el imperio. Quería un sitio en él."
+    }
+   ],
+   "map": {
+    "year": 400,
+    "from": [
+     13,
+     45,
+     4.4
+    ],
+    "to": [
+     12.6,
+     42.4,
+     5.8
+    ],
+    "marks": [
+     {
+      "at": [
+       12.2,
+       44.42
+      ],
+      "label": {
+       "en": "Ravenna",
+       "es": "Rávena"
+      }
+     },
+     {
+      "at": [
+       12.48,
+       41.89
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     }
+    ],
+    "date": {
+     "en": "408 AD",
+     "es": "408 d. C."
+    }
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "He asked for all the gold, all the silver, and every barbarian slave. “And what will you leave us?” said the Romans.",
+     "es": "Pidió todo el oro, toda la plata y a todos los esclavos bárbaros. «¿Y qué nos dejarás a nosotros?», dijeron los romanos."
+    }
+   ],
+   "image": "luminais",
+   "from": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.6
+   ],
+   "ask": {
+    "q": {
+     "en": "What did Alaric answer?",
+     "es": "¿Qué contestó Alarico?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "“Your lives”",
+       "es": "«La vida»"
+      },
+      "echo": {
+       "en": "Exactly. And they paid.",
+       "es": "Exacto. Y pagaron."
+      }
+     },
+     {
+      "text": {
+       "en": "“Your city”",
+       "es": "«La ciudad»"
+      },
+      "echo": {
+       "en": "Even less than that. “Your lives,” he said. And they paid.",
+       "es": "Menos todavía. «La vida», dijo. Y pagaron."
+      }
+     }
+    ]
+   },
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "Five thousand pounds of gold. Thirty thousand of silver. And, because life is strange, three thousand pounds of pepper.",
+     "es": "Cinco mil libras de oro. Treinta mil de plata. Y, porque la vida es rara, tres mil libras de pimienta."
+    }
+   ],
+   "image": "luminais",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.75
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "But the emperor, safe in Ravenna, kept saying no. So, one night in August, somebody opened a gate. It was the first time in eight hundred years.",
+     "es": "Pero el emperador, a salvo en Rávena, seguía diciendo que no. Así que, en agosto del 410, alguien abrió una puerta. Era la primera vez en ochocientos años."
+    }
+   ],
+   "image": "saco",
+   "from": [
+    0.6,
+    0.11,
+    0.26
+   ],
+   "to": [
+    0.6,
+    0.1,
+    0.2
+   ],
+   "cut": "hit",
+   "music": "06_intenso",
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Alaric died a few months later. The story says that his men moved a river, buried him under it, and let the water come back.",
+     "es": "Alarico murió pocos meses después. Cuentan que sus hombres desviaron un río, lo enterraron debajo y dejaron volver el agua."
+    }
+   ],
+   "image": "muerte",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.65
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Then came the Huns themselves. Their king was Attila, and he had an excuse. The emperor’s sister had sent him her ring.",
+     "es": "Luego llegaron los propios hunos. Su rey era Atila, y tenía una excusa: la hermana del emperador le había mandado su anillo."
+    }
+   ],
+   "image": "hunos",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.45,
+    0.8
+   ],
+   "chapter": {
+    "en": "The ring",
+    "es": "El anillo"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "She only wanted help. Her family was forcing her to marry a man she hated. Attila called it a wedding, and asked for half of the empire as a present.",
+     "es": "Ella solo quería ayuda: su familia la obligaba a casarse. Atila lo llamó boda, y pidió medio imperio como regalo."
+    }
+   ],
+   "image": "guerrero",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He burned the north of Italy. Then a pope went out to meet him, and Attila turned back. Nobody knows exactly why.",
+     "es": "Arrasó el norte de Italia. Entonces un papa salió a su encuentro, y Atila se dio la vuelta. Nadie sabe exactamente por qué."
+    }
+   ],
+   "image": "leon",
+   "from": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.3,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The next year, he did get married, to somebody else. He died on the wedding night, possibly of a nosebleed.",
+     "es": "Al año siguiente sí que se casó, con otra. Murió en la noche de bodas, quizá por una hemorragia de nariz."
+    }
+   ],
+   "image": "boda",
+   "from": [
+    0.3,
+    0.62,
+    0.5
+   ],
+   "to": [
+    0.32,
+    0.64,
+    0.42
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "And two years after that, the Vandals sailed in from Africa, and emptied Rome for two weeks. By now, the west was an empire in name only.",
+     "es": "Y dos años después, los vándalos llegaron por mar desde África y vaciaron Roma durante dos semanas. El Occidente ya solo era un imperio de nombre."
+    }
+   ],
+   "image": "vandalos",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Its last emperor was a boy. He had two great names: Romulus, like the man who founded Rome, and Augustus, like the first emperor. People called him Augustulus. “Little Augustus.”",
+     "es": "Su último emperador era un crío. Tenía dos nombres enormes: Rómulo, como el fundador de Roma, y Augusto, como el primer emperador. La gente lo llamaba Augústulo: «el pequeño Augusto»."
+    }
+   ],
+   "image": "moneda",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.6
+   ],
+   "chapter": {
+    "en": "The boy",
+    "es": "El niño"
+   },
+   "music": "09_parejo",
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In 476, a soldier called Odoacer killed his father, and took his place. But he looked at the boy, and he felt sorry for him.",
+     "es": "En el 476, un soldado llamado Odoacro mató a su padre y ocupó su lugar. Pero miró al niño y le dio pena."
+    }
+   ],
+   "image": "odoacro",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.65
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "And the crown? The Senate sent it to Constantinople, with a polite message. One emperor is enough for the world.",
+     "es": "¿Y la corona? El Senado la mandó a Constantinopla con un mensaje muy educado: con un emperador basta para el mundo."
+    }
+   ],
+   "image": "entrega",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Because the other half of Rome was still there. In the east, it would go on for another thousand years.",
+     "es": "Porque la otra mitad de Roma seguía ahí. En el este duraría otros mil años."
+    }
+   ],
+   "map": {
+    "year": 500,
+    "from": [
+     18,
+     40,
+     3.2
+    ],
+    "to": [
+     29,
+     40.6,
+     4.6
+    ],
+    "marks": [
+     {
+      "at": [
+       28.98,
+       41.01
+      ],
+      "label": {
+       "en": "Constantinople",
+       "es": "Constantinopla"
+      }
+     }
+    ],
+    "date": {
+     "en": "476 AD",
+     "es": "476 d. C."
+    }
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The boy was given a pension, and a house by the sea, near Naples. That is how the Western Empire ended. Not with a fire. With a retirement.",
+     "es": "Al niño le dieron una pensión y una casa junto al mar, cerca de Nápoles. Así acabó el Imperio de Occidente. No con un incendio, sino con una jubilación."
+    }
+   ],
+   "image": "castillo",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "music": "10_parejo",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "There is a castle there now. It is called Castel dell’Ovo.",
+     "es": "Ahora hay allí un castillo. Se llama Castel dell’Ovo."
+    },
+    {
+     "en": "The Castle of the Egg.",
+     "es": "El Castillo del Huevo."
+    },
+    {
+     "en": "The chicken would have been proud.",
+     "es": "La gallina habría estado orgullosa."
+    }
+   ],
+   "image": "castillo",
+   "from": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.55
+   ],
+   "after": 4.0
+  }
+ ]
+}

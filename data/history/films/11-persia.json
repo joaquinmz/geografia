@@ -1,0 +1,914 @@
+{
+  "id": "11-persia",
+  "voice": "kokoro bm_george",
+  "heroes": {
+    "Achaemenid Empire": "#d08c3a"
+  },
+  "images": {
+    "jinete": {
+      "file": "The_Darius_seal._Darius_stands_in_a_royal_chariot_below_Ahura_Mazda_and_shoots_arrows_at_a_rampant_lion._From_Thebes,_Egypt._6th-5th_century_BCE._British_Museum_(cropped).jpg",
+      "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+      "license": "CC BY-SA 4.0",
+      "caption": {
+        "en": "The seal of King Darius",
+        "es": "El sello del rey Darío"
+      }
+    },
+    "ocaso": {
+      "file": "History_History_Travel_from_Shiraz_to_Isfahan,_Iran_(26376451617).jpg",
+      "author": "Ninara",
+      "license": "CC BY 2.0",
+      "caption": {
+        "en": "Persepolis at sunset",
+        "es": "Persépolis al atardecer"
+      }
+    },
+    "ciro": {
+      "file": "Cyrus_II_(The_Great)_(cropped).jpg",
+      "author": "Surenae",
+      "license": "CC BY-SA 4.0",
+      "caption": {
+        "en": "Relief at Pasargadae, traditionally Cyrus",
+        "es": "Relieve de Pasargada, según la tradición, Ciro"
+      }
+    },
+    "daniel": {
+      "file": "Rembrandt_Harmensz._van_Rijn_(Dutch_-_Daniel_and_Cyrus_before_the_Idol_Bel_-_Google_Art_Project.jpg",
+      "author": "Rembrandt",
+      "license": "Public domain",
+      "caption": {
+        "en": "Cyrus and Daniel, by Rembrandt",
+        "es": "Ciro y Daniel, de Rembrandt"
+      }
+    },
+    "cilindro": {
+      "file": "Cyrus_Cylinder_front.jpg",
+      "author": "Prioryman",
+      "license": "CC BY-SA 3.0",
+      "caption": {
+        "en": "The Cyrus Cylinder (British Museum)",
+        "es": "El Cilindro de Ciro (Museo Británico)"
+      }
+    },
+    "cilindro2": {
+      "file": "Cyrus_Cylinder_detail.jpg",
+      "author": "Fæ",
+      "license": "CC BY-SA 3.0",
+      "caption": {
+        "en": "The Cyrus Cylinder, detail",
+        "es": "El Cilindro de Ciro, detalle"
+      }
+    },
+    "tumba": {
+      "file": "Pasargad_Tomb_Cyrus3.jpg",
+      "author": "Bernd81",
+      "license": "CC BY-SA 4.0",
+      "caption": {
+        "en": "The tomb of Cyrus, Pasargadae",
+        "es": "La tumba de Ciro, Pasargada"
+      }
+    },
+    "behistun": {
+      "file": "Behistun_relief_Darius.jpg",
+      "author": "Patrick C, known as dynamomosquito on Flickr, and Pentocelo ",
+      "license": "CC BY-SA 2.0",
+      "caption": {
+        "en": "Darius at Behistun",
+        "es": "Darío en Behistún"
+      }
+    },
+    "moneda": {
+      "file": "Double_daric_330-300_obverse_CdM_Paris.jpg",
+      "author": "Marie-Lan Nguyen",
+      "license": "CC BY 2.5",
+      "caption": {
+        "en": "Double daric, a Persian gold coin",
+        "es": "Doble dárico, moneda de oro persa"
+      }
+    },
+    "sello": {
+      "file": "Khalili_Collection_Aramaic_Documents_IA_6F.jpg",
+      "author": "Khalili Collections",
+      "license": "CC BY 4.0",
+      "caption": {
+        "en": "Letter in Aramaic, the language of the empire’s offices",
+        "es": "Carta en arameo, la lengua de las oficinas del imperio"
+      }
+    },
+    "escalera": {
+      "file": "Persepolis_stairs_of_the_Apadana_relief.jpg",
+      "author": "Phillip Maiwald (Nikopol)",
+      "license": "CC BY-SA 3.0",
+      "caption": {
+        "en": "Staircase of the Apadana, Persepolis",
+        "es": "Escalera de la Apadana, Persépolis"
+      }
+    },
+    "pueblos": {
+      "file": "Xerxes_all_ethnicities.jpg",
+      "author": "A.Davey",
+      "license": "CC BY 2.0",
+      "caption": {
+        "en": "The peoples of the empire, royal tomb",
+        "es": "Los pueblos del imperio, tumba real"
+      }
+    },
+    "duelo": {
+      "file": "Greek-Persian_duel.jpg",
+      "author": "Unknown",
+      "license": "Public domain",
+      "caption": {
+        "en": "A Greek fights a Persian, Greek cup",
+        "es": "Un griego lucha contra un persa, copa griega"
+      }
+    },
+    "issos": {
+      "file": "Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg",
+      "author": "Unknown",
+      "license": "Public domain",
+      "caption": {
+        "en": "Alexander against Darius III, mosaic from Pompeii",
+        "es": "Alejandro contra Darío III, mosaico de Pompeya"
+      }
+    },
+    "incendio": {
+      "file": "Georges-Antoine_Rochegrosse_Incendie_de_Persepolis_1890.jpg",
+      "author": "Georges Rochegrosse",
+      "license": "Public domain",
+      "caption": {
+        "en": "The Burning of Persepolis, by Georges-Antoine Rochegrosse",
+        "es": "El incendio de Persépolis, de Georges-Antoine Rochegrosse"
+      }
+    },
+    "ruinas": {
+      "file": "General_view_of_the_ruins_of_Persepolis.jpg",
+      "author": "Gaston Maspero, A. H. Sayce",
+      "license": "Public domain",
+      "caption": {
+        "en": "The ruins of Persepolis",
+        "es": "Las ruinas de Persépolis"
+      }
+    }
+  },
+  "videos": {
+    "persepolis": {
+      "file": "Persepolis,_capital_of_Persia_(TerraX,_English_redub).webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b4/Persepolis%2C_capital_of_Persia_%28TerraX%2C_English_redub%29.webm/Persepolis%2C_capital_of_Persia_%28TerraX%2C_English_redub%29.webm.480p.vp9.webm",
+      "author": "ZDF/Terra X/interscience film/Faber Courtial, Gero von Boehm/Hassan Rashedi, And",
+      "license": "CC BY-SA 4.0",
+      "caption": {
+        "en": "Persepolis, reconstruction (Terra X)",
+        "es": "Persépolis, reconstrucción (Terra X)"
+      }
+    }
+  },
+  "shots": [
+    {
+      "say": [
+        {
+          "en": "“There is nothing in the world that travels faster than these Persian couriers.”",
+          "es": "«No hay nada en el mundo que viaje más rápido que estos correos persas»."
+        }
+      ],
+      "image": "jinete",
+      "from": [
+        0.3,
+        0.5,
+        1
+      ],
+      "to": [
+        0.6,
+        0.5,
+        0.7
+      ],
+      "quote": 1,
+      "music": "06_intenso",
+      "after": 0.6
+    },
+    {
+      "say": [
+        {
+          "en": "Two thousand seven hundred kilometres, from Susa to Sardis. On foot, it took ninety days. The king’s riders did it in nine.",
+          "es": "Dos mil setecientos kilómetros, de Susa a Sardes. A pie se tardaban noventa días. Los jinetes del rey lo hacían en nueve."
+        }
+      ],
+      "map": {
+        "year": -500,
+        "from": [
+          48.2,
+          32.2,
+          5.2
+        ],
+        "to": [
+          34,
+          36.6,
+          3.9
+        ],
+        "route": [
+          [
+            48.25,
+            32.19
+          ],
+          [
+            45.6,
+            33.6
+          ],
+          [
+            44.2,
+            35.3
+          ],
+          [
+            43.1,
+            36.4
+          ],
+          [
+            40.2,
+            37.4
+          ],
+          [
+            38.3,
+            38.4
+          ],
+          [
+            35.5,
+            39.4
+          ],
+          [
+            32.0,
+            39.65
+          ],
+          [
+            28.05,
+            38.49
+          ]
+        ],
+        "marks": [
+          {
+            "at": [
+              48.25,
+              32.19
+            ],
+            "label": {
+              "en": "Susa",
+              "es": "Susa"
+            }
+          },
+          {
+            "at": [
+              28.05,
+              38.49
+            ],
+            "label": {
+              "en": "Sardis",
+              "es": "Sardes"
+            }
+          }
+        ],
+        "date": {
+          "en": "c. 500 BC",
+          "es": "h. 500 a. C."
+        }
+      },
+      "after": 0.6
+    },
+    {
+      "say": [
+        {
+          "en": "The largest empire that the world had ever seen was held together by a road. And one day, the wrong man would ride down it.",
+          "es": "El mayor imperio que el mundo había visto se mantenía unido por un camino. Y un día, lo recorrería el hombre equivocado."
+        }
+      ],
+      "image": "ocaso",
+      "from": [
+        0.8,
+        0.5,
+        1
+      ],
+      "to": [
+        0.5,
+        0.5,
+        0.85
+      ],
+      "cut": "hit",
+      "after": 1.2
+    },
+    {
+      "say": [],
+      "title": {
+        "en": "The Persian Empire",
+        "es": "El Imperio persa"
+      },
+      "subtitle": {
+        "en": "A road works in both directions",
+        "es": "Un camino funciona en los dos sentidos"
+      },
+      "after": 4.6
+    },
+    {
+      "say": [
+        {
+          "en": "It began with Cyrus. In about twenty years, he took everything from the coast of Turkey to Central Asia.",
+          "es": "Empezó con Ciro. En unos veinte años conquistó todo, desde la costa de Turquía hasta Asia Central."
+        }
+      ],
+      "image": "ciro",
+      "from": [
+        0.5,
+        0.5,
+        1
+      ],
+      "to": [
+        0.5,
+        0.35,
+        0.6
+      ],
+      "chapter": {
+        "en": "The guest",
+        "es": "El invitado"
+      },
+      "music": "10_parejo",
+      "after": 0.4
+    },
+    {
+      "say": [
+        {
+          "en": "In 539 BC, he walked into Babylon, the greatest city on Earth. Now imagine that you are him. It has its own gods, and its own pride.",
+          "es": "En el 539 a. C. entró en Babilonia, la mayor ciudad de la Tierra. Ahora imagina que eres él. Tiene sus propios dioses y su propio orgullo."
+        }
+      ],
+      "image": "daniel",
+      "from": [
+        0.3,
+        0.5,
+        0.9
+      ],
+      "to": [
+        0.6,
+        0.5,
+        0.7
+      ],
+      "ask": {
+        "q": {
+          "en": "What do you do with its temples?",
+          "es": "¿Qué haces con sus templos?"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Tear them down",
+              "es": "Derribarlos"
+            },
+            "echo": {
+              "en": "That is what kings usually did. Cyrus did the opposite.",
+              "es": "Es lo que solían hacer los reyes. Ciro hizo lo contrario."
+            }
+          },
+          {
+            "text": {
+              "en": "Leave them alone",
+              "es": "Dejarlos en paz"
+            },
+            "echo": {
+              "en": "He went further than that. He said that their god had sent him.",
+              "es": "Fue aún más lejos. Dijo que lo enviaba el dios de ellos."
+            }
+          }
+        ]
+      },
+      "after": 0.4
+    },
+    {
+      "say": [
+        {
+          "en": "We still have his version, written on this clay cylinder. It says that he repaired the temples, and let people who had been taken from their homes go back.",
+          "es": "Aún tenemos su versión, escrita en este cilindro de arcilla. Dice que reparó los templos y dejó volver a la gente que habían arrancado de su hogar."
+        }
+      ],
+      "image": "cilindro",
+      "from": [
+        0.2,
+        0.5,
+        1
+      ],
+      "to": [
+        0.7,
+        0.5,
+        0.8
+      ],
+      "after": 0.6
+    },
+    {
+      "say": [
+        {
+          "en": "It is propaganda, of course. But the Jews of Babylon really did go home, and the Bible calls this foreign king a messiah.",
+          "es": "Es propaganda, claro. Pero los judíos de Babilonia volvieron de verdad a casa, y la Biblia llama mesías a este rey extranjero."
+        }
+      ],
+      "image": "cilindro2",
+      "from": [
+        0.3,
+        0.5,
+        0.8
+      ],
+      "to": [
+        0.6,
+        0.5,
+        0.5
+      ],
+      "after": 1.0
+    },
+    {
+      "say": [
+        {
+          "en": "He died far away, in a war that he had started. His tomb is this small, and it is still standing.",
+          "es": "Murió lejos, en una guerra que él mismo había empezado. Su tumba es así de pequeña, y sigue en pie."
+        }
+      ],
+      "image": "tumba",
+      "from": [
+        0.3,
+        0.5,
+        1
+      ],
+      "to": [
+        0.6,
+        0.5,
+        0.8
+      ],
+      "after": 0.9
+    },
+    {
+      "say": [
+        {
+          "en": "Then came Darius, who took the throne by force, and had his own version carved high on a cliff, in three languages.",
+          "es": "Luego llegó Darío, que tomó el trono por la fuerza e hizo tallar su propia versión en lo alto de un acantilado, en tres lenguas."
+        }
+      ],
+      "image": "behistun",
+      "from": [
+        0.5,
+        0.5,
+        1
+      ],
+      "to": [
+        0.5,
+        0.45,
+        0.6
+      ],
+      "chapter": {
+        "en": "The king of the road",
+        "es": "El rey del camino"
+      },
+      "music": "02_parejo",
+      "after": 0.5
+    },
+    {
+      "say": [
+        {
+          "en": "His problem was size. Greece to India. How do you rule a man that you will never meet?",
+          "es": "Su problema era el tamaño. De Grecia a la India. ¿Cómo gobiernas a un hombre al que nunca vas a conocer?"
+        }
+      ],
+      "map": {
+        "year": -500,
+        "from": [
+          48,
+          33,
+          3.0
+        ],
+        "to": [
+          50,
+          32,
+          2.5
+        ],
+        "date": {
+          "en": "c. 500 BC",
+          "es": "h. 500 a. C."
+        }
+      },
+      "after": 0.5
+    },
+    {
+      "say": [
+        {
+          "en": "He cut the empire into provinces. He gave it a gold coin that everyone would accept.",
+          "es": "Dividió el imperio en provincias. Le dio una moneda de oro que todo el mundo aceptara."
+        }
+      ],
+      "image": "moneda",
+      "from": [
+        0.5,
+        0.5,
+        1
+      ],
+      "to": [
+        0.5,
+        0.5,
+        0.7
+      ],
+      "after": 0.4
+    },
+    {
+      "say": [
+        {
+          "en": "And he improved the road, with stations all along it, where a tired rider could hand his message to a fresh one.",
+          "es": "Y mejoró el camino, con estaciones a lo largo de todo él, donde un jinete cansado podía pasar su mensaje a otro descansado."
+        }
+      ],
+      "map": {
+        "year": -490,
+        "from": [
+          44,
+          35,
+          7
+        ],
+        "to": [
+          33,
+          39,
+          6
+        ],
+        "route": [
+          [
+            48.25,
+            32.19
+          ],
+          [
+            45.6,
+            33.6
+          ],
+          [
+            44.2,
+            35.3
+          ],
+          [
+            43.1,
+            36.4
+          ],
+          [
+            40.2,
+            37.4
+          ],
+          [
+            38.3,
+            38.4
+          ],
+          [
+            35.5,
+            39.4
+          ],
+          [
+            32.0,
+            39.65
+          ],
+          [
+            28.05,
+            38.49
+          ]
+        ],
+        "marks": [
+          {
+            "at": [
+              43.1,
+              36.4
+            ]
+          },
+          {
+            "at": [
+              40.2,
+              37.4
+            ]
+          },
+          {
+            "at": [
+              38.3,
+              38.4
+            ]
+          },
+          {
+            "at": [
+              35.5,
+              39.4
+            ]
+          },
+          {
+            "at": [
+              32.0,
+              39.65
+            ]
+          }
+        ]
+      },
+      "after": 0.6
+    },
+    {
+      "say": [
+        {
+          "en": "“Neither snow nor rain nor heat nor gloom of night” would stop them, wrote Herodotus. He was a Greek, and he could not hide his admiration.",
+          "es": "«Ni la nieve, ni la lluvia, ni el calor, ni la oscuridad de la noche» los detenía, escribió Heródoto. Era griego, y no podía ocultar su admiración."
+        }
+      ],
+      "image": "sello",
+      "from": [
+        0.2,
+        0.5,
+        1
+      ],
+      "to": [
+        0.7,
+        0.5,
+        0.85
+      ],
+      "after": 1.0
+    },
+    {
+      "say": [
+        {
+          "en": "And in the middle of nowhere, Darius began to build this. Persepolis.",
+          "es": "Y en mitad de la nada, Darío empezó a construir esto. Persépolis."
+        }
+      ],
+      "video": "persepolis",
+      "start": 8,
+      "image": "escalera",
+      "from": [
+        0.2,
+        0.5,
+        1
+      ],
+      "to": [
+        0.7,
+        0.5,
+        0.85
+      ],
+      "chapter": {
+        "en": "The staircase",
+        "es": "La escalera"
+      },
+      "music": "10_parejo",
+      "after": 0.6
+    },
+    {
+      "say": [
+        {
+          "en": "Walk up the stairs, and look at the walls. Every people in the empire is here, in its own clothes, with its own hats.",
+          "es": "Sube por las escaleras y mira las paredes. Todos los pueblos del imperio están aquí, con su propia ropa y sus propios sombreros."
+        }
+      ],
+      "image": "pueblos",
+      "from": [
+        0.15,
+        0.5,
+        1
+      ],
+      "to": [
+        0.8,
+        0.5,
+        1
+      ],
+      "after": 0.6
+    },
+    {
+      "say": [
+        {
+          "en": "Other kings carved their enemies being tortured. Darius carved them bringing presents.",
+          "es": "Otros reyes tallaban a sus enemigos torturados. Darío los talló trayendo regalos."
+        }
+      ],
+      "image": "escalera",
+      "from": [
+        0.75,
+        0.5,
+        0.7
+      ],
+      "to": [
+        0.35,
+        0.5,
+        0.7
+      ],
+      "after": 0.7
+    },
+    {
+      "say": [
+        {
+          "en": "It is a lie as well, naturally. They did not have a choice. But it is a very different lie.",
+          "es": "También es mentira, naturalmente. No tenían elección. Pero es una mentira muy distinta."
+        }
+      ],
+      "image": "escalera",
+      "from": [
+        0.3,
+        0.45,
+        0.5
+      ],
+      "to": [
+        0.6,
+        0.5,
+        0.4
+      ],
+      "after": 1.1
+    },
+    {
+      "say": [
+        {
+          "en": "On the western edge, a few small Greek cities refused to join. Darius failed to take them. So did his son, Xerxes, who burned Athens.",
+          "es": "En el extremo occidental, unas pequeñas ciudades griegas se negaron a unirse. Darío no logró tomarlas. Tampoco su hijo, Jerjes, que quemó Atenas."
+        }
+      ],
+      "image": "duelo",
+      "from": [
+        0.5,
+        0.5,
+        1
+      ],
+      "to": [
+        0.5,
+        0.45,
+        0.7
+      ],
+      "chapter": {
+        "en": "The other direction",
+        "es": "El otro sentido"
+      },
+      "music": "01_parejo",
+      "after": 0.5
+    },
+    {
+      "say": [
+        {
+          "en": "The Greeks did not forget. A hundred and fifty years later, an army came from the west.",
+          "es": "Los griegos no lo olvidaron. Ciento cincuenta años después, llegó un ejército desde el oeste."
+        }
+      ],
+      "image": "issos",
+      "from": [
+        0.15,
+        0.5,
+        0.9
+      ],
+      "to": [
+        0.6,
+        0.5,
+        0.8
+      ],
+      "music": "06_intenso",
+      "after": 0.4
+    },
+    {
+      "say": [
+        {
+          "en": "In 330 BC, Alexander sent his soldiers to Persepolis by the fastest way there was: the Royal Road.",
+          "es": "En el 330 a. C., Alejandro envió a sus soldados a Persépolis por la vía más rápida que había: el Camino Real."
+        }
+      ],
+      "map": {
+        "year": -332,
+        "from": [
+          49,
+          32.5,
+          6
+        ],
+        "to": [
+          52,
+          30.6,
+          8.5
+        ],
+        "route": [
+          [
+            48.25,
+            32.19
+          ],
+          [
+            49.6,
+            31.2
+          ],
+          [
+            50.6,
+            30.6
+          ],
+          [
+            51.6,
+            30.2
+          ],
+          [
+            52.89,
+            29.93
+          ]
+        ],
+        "marks": [
+          {
+            "at": [
+              48.25,
+              32.19
+            ],
+            "label": {
+              "en": "Susa",
+              "es": "Susa"
+            }
+          },
+          {
+            "at": [
+              52.89,
+              29.93
+            ],
+            "label": {
+              "en": "Persepolis",
+              "es": "Persépolis"
+            }
+          }
+        ],
+        "date": {
+          "en": "330 BC",
+          "es": "330 a. C."
+        }
+      },
+      "cut": "hit",
+      "after": 1.2
+    },
+    {
+      "say": [
+        {
+          "en": "Some say that it was revenge for Athens. Some say that they were drunk. The palace burned.",
+          "es": "Unos dicen que fue una venganza por Atenas. Otros dicen que estaban borrachos. El palacio ardió."
+        }
+      ],
+      "image": "incendio",
+      "from": [
+        0.42,
+        0.18,
+        0.36
+      ],
+      "to": [
+        0.64,
+        0.18,
+        0.34
+      ],
+      "music": "09_parejo",
+      "after": 1.0
+    },
+    {
+      "say": [
+        {
+          "en": "And a strange thing happened. A wall fell on the palace archive, and saved it. Thousands of clay tablets, two thousand years under the rubble.",
+          "es": "Y ocurrió algo extraño. Un muro cayó sobre el archivo del palacio y lo salvó. Miles de tablillas de arcilla, dos mil años bajo los escombros."
+        }
+      ],
+      "image": "ruinas",
+      "from": [
+        0.2,
+        0.5,
+        1
+      ],
+      "to": [
+        0.7,
+        0.5,
+        0.85
+      ],
+      "after": 0.8
+    },
+    {
+      "say": [
+        {
+          "en": "When Alexander found the tomb of Cyrus, he did not burn it. He sent a man inside, to see how a great king was buried.",
+          "es": "Cuando Alejandro encontró la tumba de Ciro, no la quemó. Mandó entrar a un hombre para ver cómo se entierra a un gran rey."
+        }
+      ],
+      "image": "tumba",
+      "from": [
+        0.6,
+        0.5,
+        0.8
+      ],
+      "to": [
+        0.4,
+        0.5,
+        1
+      ],
+      "music": "10_parejo",
+      "after": 0.7
+    },
+    {
+      "say": [
+        {
+          "en": "Then he went back to the road, and used it to rule the empire.",
+          "es": "Luego volvió al camino, y lo usó para gobernar el imperio."
+        },
+        {
+          "en": "He had beaten Persia. He never found a better idea.",
+          "es": "Había vencido a Persia. Nunca encontró una idea mejor."
+        }
+      ],
+      "image": "ocaso",
+      "from": [
+        0.5,
+        0.45,
+        0.6
+      ],
+      "to": [
+        0.5,
+        0.5,
+        1
+      ],
+      "after": 4.0
+    }
+  ]
+}

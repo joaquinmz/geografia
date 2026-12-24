@@ -1,0 +1,1087 @@
+{
+ "id": "04-mesopotamia",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Sumerian City-States": "#e8b04b",
+  "Akkadian Empire": "#c8553d",
+  "Babylonia": "#8a5fb0"
+ },
+ "images": {
+  "cebada": {
+   "file": "Cuneiform_tablet-_administrative_account_of_barley_distribution_with_cylinder_seal_impression_of_a_male_figure,_hunting_dogs,_and_boars_MET_DT847.jpg",
+   "author": "The Metropolitan Museum of Art",
+   "license": "CC0",
+   "caption": {
+    "en": "Account of barley on clay, Sumer (Met Museum)",
+    "es": "Cuenta de cebada en arcilla, Sumeria (Met)"
+   }
+  },
+  "bola": {
+   "file": "Accountancy_clay_envelope_Louvre_Sb1932.jpg",
+   "author": "Marie-Lan Nguyen",
+   "license": "Public domain",
+   "caption": {
+    "en": "Clay envelope and its tokens (Louvre)",
+    "es": "Bola de arcilla con sus fichas (Louvre)"
+   }
+  },
+  "mascara": {
+   "file": "Warka_mask_(cropped).jpg",
+   "author": "Osama Shukir Muhammed Amin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Mask of Warka, Uruk (Iraq Museum)",
+    "es": "La máscara de Warka, Uruk (Museo de Irak)"
+   }
+  },
+  "vaso": {
+   "file": "Warka_vase_(background_retouched).jpg",
+   "author": "Osama Shukir Muhammed Amin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Warka Vase, Uruk (Iraq Museum)",
+    "es": "El vaso de Warka, Uruk (Museo de Irak)"
+   }
+  },
+  "templo": {
+   "file": "White_Temple_ziggurat_in_Uruk.jpg",
+   "author": "tobeytravels",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Remains of the White Temple, Uruk",
+    "es": "Restos del Templo Blanco, Uruk"
+   }
+  },
+  "disco": {
+   "file": "Disk_of_Enheduanna_(2).jpg",
+   "author": "Mefman00",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "Disk of Enheduanna, from Ur",
+    "es": "Disco de Enheduanna, de Ur"
+   }
+  },
+  "cabeza": {
+   "file": "Bronze_head_of_an_Akkadian_ruler,_discovered_in_Nineveh_in_1931,_presumably_depicting_either_Sargon_or_Sargon's_grandson_Naram-Sin_(Rijksmuseum_van_Oudheden).jpg",
+   "author": "Eric de Redelijkheid",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Head of an Akkadian ruler, perhaps Sargon or Naram-Sin",
+    "es": "Cabeza de un rey acadio, quizá Sargón o Naram-Sin"
+   }
+  },
+  "naram": {
+   "file": "Victory_stele_of_Naram_Sin_9068.jpg",
+   "author": "Rama",
+   "license": "CC BY-SA 3.0 fr",
+   "caption": {
+    "en": "Victory stele of Naram-Sin (Louvre)",
+    "es": "Estela de la victoria de Naram-Sin (Louvre)"
+   }
+  },
+  "enkidu": {
+   "file": "Enkidu,_Gilgamesh's_friend._From_Ur,_Iraq,_2027-1763_BCE._Iraq_Museum.jpg",
+   "author": "Osama Shukir Muhammed Amin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Enkidu, from Ur (Iraq Museum)",
+    "es": "Enkidu, de Ur (Museo de Irak)"
+   }
+  },
+  "tablav": {
+   "file": "Tablet_V_of_the_Epic_of_Gilgamesh.jpg",
+   "author": "Osama Shukir Muhammed Amin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Tablet V of the Epic of Gilgamesh",
+    "es": "Tablilla V de la Epopeya de Gilgamesh"
+   }
+  },
+  "lira": {
+   "file": "The_Queen's_gold_lyre_from_the_Royal_Cemetery_at_Ur._C._2500_BCE._Iraq_Museum.jpg",
+   "author": "Osama Shukir Muhammed Amin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Gold lyre from the Royal Cemetery at Ur",
+    "es": "Lira de oro del cementerio real de Ur"
+   }
+  },
+  "codigo": {
+   "file": "P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+   "author": "Mbzt",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The Code of Hammurabi (Louvre)",
+    "es": "El Código de Hammurabi (Louvre)"
+   }
+  },
+  "detalle": {
+   "file": "Code_of_Hammurabi_IMG_1937.JPG",
+   "author": "Deror avi",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The laws, carved in basalt (Louvre)",
+    "es": "Las leyes, grabadas en basalto (Louvre)"
+   }
+  },
+  "asur": {
+   "file": "Ashurbanipal_in_a_chariot,_wall_relief,_7th_century_BC,_from_Nineveh,_the_British_Museum.jpg",
+   "author": "Osama Shukir Muhammed Amin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Ashurbanipal in his chariot (British Museum)",
+    "es": "Asurbanipal en su carro (Museo Británico)"
+   }
+  },
+  "sala": {
+   "file": "Artist’s_impression_of_a_hall_in_an_Assyrian_palace_from_The_Monuments_of_Nineveh_by_Sir_Austen_Henry_Layard,_1853.jpg",
+   "author": "Austen Henry Layard",
+   "license": "Public domain",
+   "caption": {
+    "en": "An Assyrian palace, imagined in 1853",
+    "es": "Un palacio asirio, imaginado en 1853"
+   }
+  },
+  "biblio": {
+   "file": "Library_of_Ashurbanipal.jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "Tablets from the Library of Ashurbanipal (British Museum)",
+    "es": "Tablillas de la biblioteca de Asurbanipal (Museo Británico)"
+   }
+  },
+  "smith": {
+   "file": "Mr._George_Smith,_the_man_who_transliterated_and_read_the_so-called_the_Babylonian_Flood_Story_of_Tablet_XI.jpg",
+   "author": "Osama Shukir Muhammed Amin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "George Smith",
+    "es": "George Smith"
+   }
+  },
+  "diluvio": {
+   "file": "Tablet_XI_or_the_Flood_Tablet_of_the_Epic_of_Gilgamesh,_currently_housed_in_the_British_Museum_in_London.jpg",
+   "author": "Osama Shukir Muhammed Amin",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Flood Tablet (British Museum)",
+    "es": "La tablilla del Diluvio (Museo Británico)"
+   }
+  },
+  "leones": {
+   "file": "Striding_lions_-_Processional_Way_of_Babylon_-_Pergamonmuseum_-_Berlin_-_Germany_2017.jpg",
+   "author": "José Luiz",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Lions from the Processional Way of Babylon (Berlin)",
+    "es": "Leones de la Vía de las Procesiones de Babilonia (Berlín)"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This is not a poem. It is not a prayer.",
+     "es": "Esto no es un poema. Tampoco es una oración."
+    },
+    {
+     "en": "It is an account of barley, and it is about five thousand years old.",
+     "es": "Es una cuenta de cebada, y tiene unos cinco mil años."
+    }
+   ],
+   "image": "cebada",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A tablet very much like this one records 29,086 measures of barley, over 37 months.",
+     "es": "Una tablilla muy parecida a esta anota 29 086 medidas de cebada, a lo largo de 37 meses."
+    },
+    {
+     "en": "And it is signed by somebody called Kushim.",
+     "es": "Y la firma alguien llamado Kushim."
+    }
+   ],
+   "image": "cebada",
+   "from": [
+    0.7,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.35,
+    0.6,
+    0.4
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "It is the oldest written name we know. And it does not belong to a king, or to a prophet.",
+     "es": "Es el nombre escrito más antiguo que conocemos. Y no es de un rey, ni de un profeta."
+    },
+    {
+     "en": "As far as we can tell, Kushim was an accountant.",
+     "es": "Por lo que sabemos, Kushim llevaba las cuentas."
+    }
+   ],
+   "image": "cebada",
+   "from": [
+    0.4,
+    0.55,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Mesopotamia",
+    "es": "Mesopotamia"
+   },
+   "subtitle": {
+    "en": "How to live forever",
+    "es": "Cómo vivir para siempre"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Mesopotamia means the land between the rivers: the Tigris and the Euphrates, in what is now Iraq.",
+     "es": "Mesopotamia significa la tierra entre los ríos: el Tigris y el Éufrates, en el actual Irak."
+    },
+    {
+     "en": "In the south, people had water, sun, and a great deal of mud.",
+     "es": "En el sur, la gente tenía agua, sol y muchísimo barro."
+    }
+   ],
+   "map": {
+    "year": -3100,
+    "from": [
+     44,
+     35,
+     3.6
+    ],
+    "to": [
+     45.8,
+     31.8,
+     5.6
+    ],
+    "marks": [
+     {
+      "at": [
+       45.64,
+       31.32
+      ],
+      "label": {
+       "en": "Uruk",
+       "es": "Uruk"
+      }
+     },
+     {
+      "at": [
+       46.1,
+       30.96
+      ],
+      "label": {
+       "en": "Ur",
+       "es": "Ur"
+      }
+     },
+     {
+      "at": [
+       44.42,
+       32.54
+      ],
+      "label": {
+       "en": "Babylon",
+       "es": "Babilonia"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 3100 BC",
+     "es": "h. 3100 a. C."
+    }
+   },
+   "chapter": {
+    "en": "The city of mud",
+    "es": "La ciudad de barro"
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "With that mud, they built Uruk.",
+     "es": "Con ese barro construyeron Uruk."
+    },
+    {
+     "en": "Around 3100 BC, as many as fifty thousand people lived here. There was no larger city anywhere on Earth.",
+     "es": "Hacia el 3100 a. C. vivían aquí hasta cincuenta mil personas. No había una ciudad mayor en toda la Tierra."
+    }
+   ],
+   "image": "templo",
+   "from": [
+    0.2,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In a village, everybody remembers who owes barley to whom.",
+     "es": "En una aldea, todo el mundo recuerda quién le debe cebada a quién."
+    }
+   ],
+   "image": "vaso",
+   "from": [
+    0.5,
+    0.75,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.4
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "Among fifty thousand strangers, nobody can.",
+     "es": "Entre cincuenta mil desconocidos, nadie puede."
+    }
+   ],
+   "image": "mascara",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "At first they used small clay tokens, sealed inside a ball: so many sheep, so many jars.",
+     "es": "Al principio usaban fichas de arcilla, guardadas dentro de una bola: tantas ovejas, tantas jarras."
+    },
+    {
+     "en": "Then somebody realised that a mark on the outside was enough.",
+     "es": "Luego alguien se dio cuenta de que bastaba con una marca por fuera."
+    }
+   ],
+   "image": "bola",
+   "from": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.82,
+    0.42
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And that is how writing was born. Not to tell stories. To keep accounts.",
+     "es": "Y así nació la escritura. No para contar historias. Para llevar las cuentas."
+    }
+   ],
+   "image": "cebada",
+   "from": [
+    0.3,
+    0.3,
+    0.4
+   ],
+   "to": [
+    0.65,
+    0.35,
+    0.45
+   ],
+   "cut": "hit",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "But a mark that can hold a debt can also hold a voice.",
+     "es": "Pero una marca que puede guardar una deuda también puede guardar una voz."
+    }
+   ],
+   "image": "lira",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.82,
+    0.74,
+    0.42
+   ],
+   "chapter": {
+    "en": "The god king",
+    "es": "El rey dios"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is Enheduanna, a high priestess in the city of Ur.",
+     "es": "Esta es Enheduanna, suma sacerdotisa de la ciudad de Ur."
+    },
+    {
+     "en": "She is often called the first author in history whose name we know.",
+     "es": "Se la suele considerar la primera autora de la historia cuyo nombre conocemos."
+    }
+   ],
+   "image": "disco",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.57,
+    0.48,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Her father, Sargon, had conquered city after city, and built what is often called the first empire in the world.",
+     "es": "Su padre, Sargón, había conquistado una ciudad tras otra y levantado lo que suele llamarse el primer imperio del mundo."
+    }
+   ],
+   "image": "cabeza",
+   "from": [
+    0.6,
+    0.48,
+    1
+   ],
+   "to": [
+    0.68,
+    0.36,
+    0.55
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "From the Persian Gulf, it reached as far as the Mediterranean.",
+     "es": "Desde el golfo Pérsico llegaba hasta el Mediterráneo."
+    }
+   ],
+   "map": {
+    "year": -2240,
+    "from": [
+     44,
+     33,
+     3.8
+    ],
+    "to": [
+     42,
+     35,
+     4.4
+    ],
+    "date": {
+     "en": "c. 2250 BC",
+     "es": "h. 2250 a. C."
+    }
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "His grandson, Naram-Sin, went one step further. He declared himself a living god.",
+     "es": "Su nieto, Naram-Sin, dio un paso más. Se declaró dios en vida."
+    },
+    {
+     "en": "Within a century or so came drought, revolt, and invasion. The empire of the god was gone.",
+     "es": "Más o menos en un siglo llegaron la sequía, las revueltas y las invasiones. El imperio del dios había desaparecido."
+    }
+   ],
+   "image": "naram",
+   "from": [
+    0.5,
+    0.6,
+    1
+   ],
+   "to": [
+    0.55,
+    0.35,
+    0.5
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "On clay, they also wrote down the oldest great story that has survived.",
+     "es": "En arcilla escribieron también la gran historia más antigua que ha sobrevivido."
+    },
+    {
+     "en": "Its hero is a king of Uruk: Gilgamesh.",
+     "es": "Su héroe es un rey de Uruk: Gilgamesh."
+    }
+   ],
+   "image": "tablav",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "chapter": {
+    "en": "The man who would not die",
+    "es": "El hombre que no quería morir"
+   },
+   "music": "09_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Gilgamesh has one true friend, Enkidu. And the gods decide that Enkidu must die.",
+     "es": "Gilgamesh tiene un solo amigo de verdad, Enkidu. Y los dioses deciden que Enkidu debe morir."
+    },
+    {
+     "en": "Then the king understands that he will die too.",
+     "es": "Entonces el rey comprende que él también morirá."
+    }
+   ],
+   "image": "enkidu",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.6
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "So he walks to the end of the world, to find the only man the gods have made immortal.",
+     "es": "Así que camina hasta el fin del mundo en busca del único hombre al que los dioses hicieron inmortal."
+    },
+    {
+     "en": "“Stay awake for six days and seven nights,” he is told. He falls asleep at once.",
+     "es": "«Quédate despierto seis días y siete noches», le dicen. Se duerme enseguida."
+    }
+   ],
+   "image": "enkidu",
+   "from": [
+    0.5,
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.41,
+    0.32
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "They offer him one last gift: a plant, at the bottom of the sea, that makes you young again.",
+     "es": "Le ofrecen un último regalo: una planta, en el fondo del mar, que devuelve la juventud."
+    },
+    {
+     "en": "He dives, and he finds it. And while he is bathing, a snake eats it.",
+     "es": "Se sumerge y la encuentra. Y mientras se baña, una serpiente se la come."
+    }
+   ],
+   "image": "tablav",
+   "from": [
+    0.35,
+    0.6,
+    0.45
+   ],
+   "to": [
+    0.6,
+    0.7,
+    0.35
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "He goes home with nothing. And there, in front of him, stand the walls of Uruk.",
+     "es": "Vuelve a casa sin nada. Y allí, ante él, están las murallas de Uruk."
+    },
+    {
+     "en": "That is all the eternity he is going to get.",
+     "es": "Esa es toda la eternidad que va a tener."
+    }
+   ],
+   "image": "templo",
+   "from": [
+    0.8,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Another king tried stone. Around 1750 BC, Hammurabi of Babylon ruled almost all of Mesopotamia.",
+     "es": "Otro rey lo intentó con la piedra. Hacia el 1750 a. C., Hammurabi de Babilonia gobernaba casi toda Mesopotamia."
+    }
+   ],
+   "map": {
+    "year": -1750,
+    "from": [
+     44.4,
+     33,
+     4.4
+    ],
+    "to": [
+     44.42,
+     32.54,
+     5.8
+    ],
+    "marks": [
+     {
+      "at": [
+       44.42,
+       32.54
+      ],
+      "label": {
+       "en": "Babylon",
+       "es": "Babilonia"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 1750 BC",
+     "es": "h. 1750 a. C."
+    }
+   },
+   "chapter": {
+    "en": "The curse",
+    "es": "La maldición"
+   },
+   "music": "01_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "He had his laws carved on a pillar taller than a man,",
+     "es": "Mandó grabar sus leyes en un pilar más alto que un hombre,"
+    },
+    {
+     "en": "“to prevent the strong from oppressing the weak.”",
+     "es": "«para impedir que el fuerte oprima al débil»."
+    }
+   ],
+   "image": "codigo",
+   "from": [
+    0.5,
+    0.4,
+    0.75
+   ],
+   "to": [
+    0.5,
+    0.18,
+    0.33
+   ],
+   "quote": 1,
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Let us see how that worked. A house collapses, and it kills the owner’s son.",
+     "es": "Veamos cómo funcionaba. Una casa se derrumba y mata al hijo del dueño."
+    },
+    {
+     "en": "Law 230 names the punishment for the man who built it.",
+     "es": "La ley 230 fija el castigo para el que la construyó."
+    }
+   ],
+   "image": "detalle",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.35
+   ],
+   "ask": {
+    "q": {
+     "en": "Who has to pay, and how?",
+     "es": "¿Quién paga, y cómo?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The builder, with silver",
+       "es": "El constructor, con plata"
+      },
+      "echo": {
+       "en": "No. The builder’s son is put to death.",
+       "es": "No. Matan al hijo del constructor."
+      }
+     },
+     {
+      "text": {
+       "en": "The builder, with his life",
+       "es": "El constructor, con su vida"
+      },
+      "echo": {
+       "en": "Close, but worse. It is the builder’s son who is put to death.",
+       "es": "Casi, pero es peor. A quien matan es al hijo del constructor."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "But what worried the king most was being forgotten.",
+     "es": "Pero lo que más preocupaba al rey era que lo olvidaran."
+    },
+    {
+     "en": "So he added 281 lines of curses against anyone who damaged his name.",
+     "es": "Así que añadió 281 líneas de maldiciones contra quien dañara su nombre."
+    },
+    {
+     "en": "“A life that is no better than death.”",
+     "es": "«Una vida que no sea mejor que la muerte»."
+    }
+   ],
+   "image": "detalle",
+   "from": [
+    0.5,
+    0.6,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "quote": 1,
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Six centuries later, an enemy carried the stone away as loot. Seven columns of it were scraped off.",
+     "es": "Seis siglos después, un enemigo se llevó la piedra como botín. Le borraron siete columnas."
+    }
+   ],
+   "image": "codigo",
+   "from": [
+    0.5,
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.75,
+    0.27
+   ],
+   "cut": "hit",
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "A king of Assyria, Ashurbanipal, hunted lions. But he also collected books.",
+     "es": "Un rey de Asiria, Asurbanipal, cazaba leones. Pero también coleccionaba libros."
+    }
+   ],
+   "image": "asur",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.42,
+    0.75
+   ],
+   "chapter": {
+    "en": "The fire",
+    "es": "El fuego"
+   },
+   "music": "06_intenso",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "In his palace at Nineveh, he gathered thousands of tablets. Gilgamesh was among them.",
+     "es": "En su palacio de Nínive reunió miles de tablillas. Entre ellas estaba Gilgamesh."
+    }
+   ],
+   "image": "biblio",
+   "from": [
+    0.25,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.7,
+    0.55,
+    0.7
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "Around 612 BC, his empire fell.",
+     "es": "Hacia el 612 a. C. su imperio cayó."
+    }
+   ],
+   "image": "sala",
+   "from": [
+    0.2,
+    0.55,
+    1
+   ],
+   "to": [
+    0.66,
+    0.62,
+    0.75
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "When paper burns, it is lost. But clay is different. Fire bakes it.",
+     "es": "Cuando el papel arde, se pierde. Pero la arcilla es distinta. El fuego la cuece."
+    },
+    {
+     "en": "Most of the tablets we have today survived by accident, because the building around them burned down.",
+     "es": "La mayoría de las tablillas que tenemos hoy sobrevivieron por accidente, porque se quemó el edificio donde estaban."
+    }
+   ],
+   "image": "sala",
+   "from": [
+    0.35,
+    0.62,
+    0.7
+   ],
+   "to": [
+    0.35,
+    0.6,
+    0.4
+   ],
+   "cut": "hit",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "In 1872, in London, George Smith read some of those fragments aloud to an audience of Bible scholars.",
+     "es": "En 1872, en Londres, George Smith leyó en voz alta algunos de aquellos fragmentos ante un público de estudiosos de la Biblia."
+    }
+   ],
+   "image": "smith",
+   "from": [
+    0.55,
+    0.45,
+    1
+   ],
+   "to": [
+    0.57,
+    0.33,
+    0.55
+   ],
+   "music": "10_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "A flood. A man who builds a boat, and saves his family and the animals. A dove, sent out to look for land.",
+     "es": "Un diluvio. Un hombre que construye un barco y salva a su familia y a los animales. Una paloma enviada a buscar tierra."
+    },
+    {
+     "en": "Everybody in that room knew this story. Nobody knew it had been waiting in the clay.",
+     "es": "Todos en aquella sala conocían esa historia. Nadie sabía que llevaba siglos esperando en la arcilla."
+    }
+   ],
+   "image": "diluvio",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.5
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Today, there are about half a million of these tablets in museums. Few of them have been published.",
+     "es": "Hoy hay alrededor de medio millón de tablillas en los museos. Pocas se han publicado."
+    }
+   ],
+   "image": "biblio",
+   "from": [
+    0.75,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "chapter": {
+    "en": "Who lives forever",
+    "es": "Quién vive para siempre"
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And part of that world never died. They counted in sixties.",
+     "es": "Y una parte de aquel mundo no murió nunca. Contaban de sesenta en sesenta."
+    },
+    {
+     "en": "That is why your hour has sixty minutes.",
+     "es": "Por eso tu hora tiene sesenta minutos."
+    }
+   ],
+   "image": "leones",
+   "from": [
+    0.2,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "One king called himself a god. Another cursed the whole future.",
+     "es": "Un rey se proclamó dios. Otro maldijo a todo el que viniera después."
+    }
+   ],
+   "image": "naram",
+   "from": [
+    0.55,
+    0.33,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Kushim only wanted the barley to add up.",
+     "es": "Kushim solo quería que le cuadrara la cebada."
+    },
+    {
+     "en": "And five thousand years later, you have just heard that name.",
+     "es": "Y cinco mil años después, acabas de oír ese nombre."
+    }
+   ],
+   "image": "cebada",
+   "from": [
+    0.5,
+    0.5,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}

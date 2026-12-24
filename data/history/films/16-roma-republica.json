@@ -1,0 +1,770 @@
+{
+ "id": "16-roma-republica",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Roman Republic": "#a8483f",
+  "Carthage": "#5b7f95"
+ },
+ "images": {
+  "foro": {
+   "file": "Forum_Romanum_through_Arch_of_Septimius_Severus_Forum_Romanum_Rome.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "caption": {
+    "en": "The Roman Forum",
+    "es": "El Foro romano"
+   }
+  },
+  "denario": {
+   "file": "Cesar_Dictator_Perpetuo_denier_Gallica_23528_avers.jpg",
+   "author": "Gallica",
+   "license": "Public domain",
+   "caption": {
+    "en": "Caesar, “dictator for life”, coin of 44 BC",
+    "es": "César, «dictador perpetuo», moneda del 44 a. C."
+   }
+  },
+  "bruto": {
+   "file": "Capitoline_Brutus_Musei_Capitolini_MC1183_02.jpg",
+   "author": "MatthiasKabel",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The “Capitoline Brutus”",
+    "es": "El «Bruto capitolino»"
+   }
+  },
+  "senado": {
+   "file": "Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+   "author": "Cesare Maccari",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Senate, by Cesare Maccari, 1888",
+    "es": "El Senado, de Cesare Maccari, 1888"
+   }
+  },
+  "togado": {
+   "file": "Togato_Barberini.jpg",
+   "author": "Carlo Dell'Orto",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A nobleman with the heads of his ancestors",
+    "es": "Un noble con las cabezas de sus antepasados"
+   }
+  },
+  "pirro": {
+   "file": "Pyrrhus_MAN_Napoli_Inv6150_n03.jpg",
+   "author": "Marie-Lan Nguyen",
+   "license": "Public domain",
+   "caption": {
+    "en": "Pyrrhus (National Museum, Naples)",
+    "es": "Pirro (Museo Nacional, Nápoles)"
+   }
+  },
+  "barco": {
+   "file": "D473-birème_romaine-Liv2-ch10.png",
+   "author": "Élisée Reclus",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Roman warship",
+    "es": "Un barco de guerra romano"
+   }
+  },
+  "corinto": {
+   "file": "Tony_robert-fleury,_l'ultimo_giorno_di_corinto,_ante_1870.JPG",
+   "author": "Sailko",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The Last Day of Corinth, by Tony Robert-Fleury",
+    "es": "El último día de Corinto, de Tony Robert-Fleury"
+   }
+  },
+  "legion": {
+   "file": "Altar_Domitius_Ahenobarbus_Louvre_n3.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Citizens and soldiers, Roman relief (Louvre)",
+    "es": "Ciudadanos y soldados, relieve romano (Louvre)"
+   }
+  },
+  "via": {
+   "file": "Appian_Way.jpg",
+   "author": "Livioandronico2013",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Appian Way",
+    "es": "La Vía Apia"
+   }
+  },
+  "sila": {
+   "file": "Bust_of_Sulla_(loan_from_Ny_Carlsberg_Glyptotek)_-_Glyptothek_-_Munich_-_Germany_2017.jpg",
+   "author": "José Luiz",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bust said to be Sulla",
+    "es": "Busto que se cree de Sila"
+   }
+  },
+  "galo": {
+   "file": "Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg",
+   "author": "Lionel Royer",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Gauls surrender to Caesar, by Lionel Royer",
+    "es": "Los galos se rinden ante César, de Lionel Royer"
+   }
+  },
+  "cesar": {
+   "file": "Retrato_de_Julio_César_(26724093101).jpg",
+   "author": "Ángel M. Felicísimo",
+   "license": "Public domain",
+   "caption": {
+    "en": "Julius Caesar",
+    "es": "Julio César"
+   }
+  },
+  "muerte": {
+   "file": "Vincenzo_Camuccini_-_La_morte_di_Cesare_(cropped_3-2).jpg",
+   "author": "Vincenzo Camuccini",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Death of Caesar, by Vincenzo Camuccini",
+    "es": "La muerte de César, de Vincenzo Camuccini"
+   }
+  },
+  "piloty": {
+   "file": "Karl_Theodor_von_Piloty_Murder_of_Caesar_1865.jpg",
+   "author": "Karl von Piloty",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Murder of Caesar, by Karl von Piloty",
+    "es": "El asesinato de César, de Karl von Piloty"
+   }
+  },
+  "gerome": {
+   "file": "Jean-Léon_Gérôme_-_The_Death_of_Caesar_-_Walters_37884.jpg",
+   "author": "Jean-Léon Gérôme",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Death of Caesar, by Jean-Léon Gérôme",
+    "es": "La muerte de César, de Jean-Léon Gérôme"
+   }
+  },
+  "augusto": {
+   "file": "Augustus_Bevilacqua_Glyptothek_Munich_317.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Augustus (Munich)",
+    "es": "Augusto (Múnich)"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "February, 44 BC. In front of a great crowd, a man puts a crown on the head of Julius Caesar.",
+     "es": "Febrero del 44 a. C. Delante de una gran multitud, un hombre le pone una corona en la cabeza a Julio César."
+    }
+   ],
+   "image": "denario",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "music": "06_intenso",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Almost nobody claps. So Caesar takes it off. And the crowd goes wild.",
+     "es": "Casi nadie aplaude. Así que César se la quita. Y la multitud enloquece."
+    }
+   ],
+   "image": "foro",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.8
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He could be the most powerful man in Rome. But he could not be called a king. One month later, he was dead.",
+     "es": "Podía ser el hombre más poderoso de Roma. Pero no podían llamarlo rey. Un mes después, estaba muerto."
+    }
+   ],
+   "image": "cesar",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.28,
+    0.45
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Roman Republic",
+    "es": "La República romana"
+   },
+   "subtitle": {
+    "en": "The city that feared kings",
+    "es": "La ciudad que temía a los reyes"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Once, Rome did have kings. The last one was cruel. The story says that in 509 BC, a man called Brutus drove him out.",
+     "es": "Roma tuvo reyes una vez. El último era cruel. Cuenta la historia que en el 509 a. C. un hombre llamado Bruto lo expulsó."
+    }
+   ],
+   "image": "bruto",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "chapter": {
+    "en": "The rule",
+    "es": "La norma"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Never again, they said. From now on, there would be two men at the top, not one. Only for a year. And each of them could say no to the other.",
+     "es": "Nunca más, dijeron. Desde entonces mandarían dos hombres, no uno. Solo durante un año. Y cada uno podía decirle que no al otro."
+    }
+   ],
+   "image": "senado",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In practice, a few rich families ran everything. So in 494 BC, the poor did something very simple. They stopped working, and walked out.",
+     "es": "En la práctica, unas pocas familias ricas lo dirigían todo. Así que en el 494 a. C. los pobres hicieron algo muy sencillo: dejaron de trabajar y se fueron."
+    }
+   ],
+   "image": "legion",
+   "from": [
+    0.1,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It worked. They won their own officials, the tribunes. A tribune could stop any law with one word, and whoever touched him could be killed.",
+     "es": "Funcionó. Consiguieron sus propios representantes, los tribunos. Un tribuno podía parar cualquier ley con una palabra, y quien lo tocara podía morir."
+    }
+   ],
+   "image": "togado",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.55
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "It was a small city, with a system that nobody could control. And it never learned how to lose.",
+     "es": "Era una ciudad pequeña, con un sistema que nadie podía controlar. Y nunca aprendió a perder."
+    }
+   ],
+   "map": {
+    "year": -290,
+    "from": [
+     13,
+     42,
+     6.4
+    ],
+    "to": [
+     13,
+     41.5,
+     5.4
+    ],
+    "marks": [
+     {
+      "at": [
+       12.4853,
+       41.8925
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 290 BC",
+     "es": "hacia 290 a. C."
+    }
+   },
+   "chapter": {
+    "en": "The machine",
+    "es": "La máquina"
+   },
+   "music": "09_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "A Greek king called Pyrrhus came with elephants, and beat them. It cost him so many men that he said: one more victory like this, and we are finished.",
+     "es": "Un rey griego llamado Pirro llegó con elefantes y los venció. Le costó tantos hombres que dijo: una victoria más como esta y estamos acabados."
+    }
+   ],
+   "image": "pirro",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Carthage had the best navy in the sea. Rome had none. So they found a wrecked enemy ship, and copied it.",
+     "es": "Cartago tenía la mejor flota del mar. Roma, casi nada. Así que encontraron un barco enemigo naufragado y lo copiaron."
+    }
+   ],
+   "image": "barco",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In 146 BC, they destroyed Carthage. In the same year, they burned Corinth, in Greece. There was nobody left to be afraid of.",
+     "es": "En el 146 a. C. destruyeron Cartago. Ese mismo año arrasaron Corinto, en Grecia. Ya no quedaba nadie a quien temer."
+    }
+   ],
+   "image": "corinto",
+   "from": [
+    0.25,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.3,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Except themselves.",
+     "es": "Salvo a sí mismos."
+    }
+   ],
+   "map": {
+    "year": -140,
+    "from": [
+     15,
+     40,
+     3.6
+    ],
+    "to": [
+     14,
+     40,
+     2.8
+    ],
+    "date": {
+     "en": "146 BC",
+     "es": "146 a. C."
+    }
+   },
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "The money of a whole world came down these roads, and it went to very few people. A tribune called Tiberius Gracchus wanted to give some land to the poor. His enemies murdered him.",
+     "es": "Por estos caminos llegó el dinero de un mundo entero, y fue a parar a muy poca gente. Un tribuno llamado Tiberio Graco quiso repartir tierra entre los pobres. Sus enemigos lo asesinaron."
+    }
+   ],
+   "image": "via",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The river",
+    "es": "El río"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Remember the rule: nobody may touch a tribune. After that, the rules were only words. In 88 BC, a general called Sulla marched on Rome with his own army.",
+     "es": "Recuerda la norma: nadie puede tocar a un tribuno. Después de aquello, las normas eran solo palabras. En el 88 a. C., un general llamado Sila marchó sobre Roma con su propio ejército."
+    }
+   ],
+   "image": "sila",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "Forty years later, there was a better general. Caesar had spent eight years taking Gaul, which is now France. He had killed and enslaved people on a terrible scale. In Rome, they loved him.",
+     "es": "Cuarenta años después hubo un general mejor. César había pasado ocho años conquistando la Galia, la actual Francia. Había matado y esclavizado a una escala terrible. En Roma lo adoraban."
+    }
+   ],
+   "image": "galo",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Senate told him to leave his army, and come home. In January, 49 BC, he stopped at a little river: the Rubicon. It was against the law to cross it with soldiers.",
+     "es": "El Senado le ordenó dejar su ejército y volver a casa. En enero del 49 a. C. se detuvo ante un riachuelo: el Rubicón. Cruzarlo con soldados iba contra la ley."
+    }
+   ],
+   "map": {
+    "year": -49,
+    "from": [
+     11.5,
+     45,
+     7
+    ],
+    "to": [
+     12.4,
+     44.09,
+     9.5
+    ],
+    "marks": [
+     {
+      "at": [
+       12.396,
+       44.093
+      ],
+      "label": {
+       "en": "Rubicon",
+       "es": "Rubicón"
+      }
+     },
+     {
+      "at": [
+       12.4853,
+       41.8925
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     }
+    ],
+    "date": {
+     "en": "49 BC",
+     "es": "49 a. C."
+    }
+   },
+   "ask": {
+    "q": {
+     "en": "You are Caesar. What do you do?",
+     "es": "Eres César. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Obey, and go home alone",
+       "es": "Obedecer y volver solo"
+      },
+      "echo": {
+       "en": "Your enemies are waiting for you there. Caesar crossed.",
+       "es": "Allí te esperan tus enemigos. César cruzó."
+      }
+     },
+     {
+      "text": {
+       "en": "Cross the river",
+       "es": "Cruzar el río"
+      },
+      "echo": {
+       "en": "So did he. There was no way back.",
+       "es": "Él también. Ya no había vuelta atrás."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "He won. He gave the city a new calendar, almost the one on your wall. And he made himself dictator. Not for a year. For life.",
+     "es": "Ganó. Le dio a la ciudad un calendario nuevo, casi el que tienes en la pared. Y se nombró dictador. No por un año. De por vida."
+    }
+   ],
+   "image": "cesar",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.85
+   ],
+   "chapter": {
+    "en": "The knives",
+    "es": "Los cuchillos"
+   },
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "On the 15th of March, about sixty senators were waiting for him, with knives under their clothes.",
+     "es": "El 15 de marzo, unos sesenta senadores lo esperaban con cuchillos bajo la ropa."
+    }
+   ],
+   "image": "muerte",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.8
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Twenty-three wounds. A doctor examined the body, and said that only one of them had killed him.",
+     "es": "Veintitrés heridas. Un médico examinó el cuerpo y dijo que solo una lo había matado."
+    }
+   ],
+   "image": "piloty",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "cut": "hit",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "And one of the leaders had a very old name. He was called Brutus.",
+     "es": "Y uno de los jefes tenía un nombre muy antiguo. Se llamaba Bruto."
+    }
+   ],
+   "image": "bruto",
+   "from": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.4
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "They ran into the streets, shouting that Rome was free. The streets were silent. Everybody had gone home, and closed the door.",
+     "es": "Salieron a las calles gritando que Roma era libre. Las calles estaban en silencio. Todos se habían metido en casa y habían cerrado la puerta."
+    }
+   ],
+   "image": "gerome",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Another war came, and then another. The man who won them was Caesar's heir. The Senate gave him a new name: Augustus.",
+     "es": "Vino otra guerra, y luego otra. El que las ganó fue el heredero de César. El Senado le dio un nombre nuevo: Augusto."
+    }
+   ],
+   "image": "augusto",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "chapter": {
+    "en": "The word",
+    "es": "La palabra"
+   },
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He kept the Senate. He kept the elections, and the old titles. He was very careful. He never called himself a king.",
+     "es": "Conservó el Senado. Conservó las elecciones y los viejos títulos. Tuvo mucho cuidado. Nunca se llamó rey."
+    }
+   ],
+   "image": "senado",
+   "from": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "to": [
+    0.25,
+    0.5,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "For five hundred years, the Romans had been afraid of a word.",
+     "es": "Durante quinientos años, los romanos habían temido una palabra."
+    },
+    {
+     "en": "And while they were watching the word, the king walked in.",
+     "es": "Y mientras vigilaban la palabra, entró el rey."
+    }
+   ],
+   "image": "foro",
+   "from": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.3,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}

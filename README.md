@@ -97,6 +97,10 @@ npm run build
 
 Para el satélite al máximo zoom hace falta `VITE_ESRI_API_KEY` (ver `.env.example`).
 
+## Despliegue
+
+Solo se despliega `main`. `vercel.json` desactiva los despliegues de las ramas `claude/**` y `agy/**`, porque el plan gratuito admite 100 al día entre todas las apps ([límites](https://vercel.com/docs/limits)). Antes de fusionar hay que comprobar en local: `npx tsc -b --noEmit`, `npm run build` y `npm run history:test`.
+
 ## Películas: clases en formato documental
 
 Una película es una clase narrada en inglés donde la imagen sigue a la voz, con subtítulos en inglés o en español. Las clases que aún no tienen película usan el reproductor normal.
@@ -104,7 +108,7 @@ Una película es una clase narrada en inglés donde la imagen sigue a la voz, co
 - **Guion:** `data/history/films/<id>.json`. Cada plano tiene lo que se dice (`say`, frase a frase), lo que se ve (un cuadro con encuadre inicial y final, un vídeo de Wikimedia Commons o el mapa con su ruta) y la pausa final (`after`). Todo texto visible va como `{"en", "es"}`. Cada dato sale de los artículos de la clase. El formato completo está en `src/components/history/lessons/film.ts`.
 - **Montaje:** `python scripts/history/film.py <id> <carpeta de la voz> <carpeta del reconocedor>` graba la voz, pone la música, mide los tiempos, reduce las imágenes a `public/history/films/` y pone la película al día en `index.json`, la lista que lee la app. Se ejecuta en el ordenador, gratis; la cabecera del script dice qué hay que bajar.
 - **Reproductor:** `src/components/history/lessons/FilmPlayer.tsx`. Todo se calcula con el reloj del audio.
-- **Voz:** sintética, [Supertonic 3](https://github.com/supertone-inc/supertonic) (pesos con licencia OpenRAIL-M).
+- **Voz:** sintética, [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) con el narrador británico `bm_george` (licencia Apache 2.0).
 - **Música:** grabaciones de orquesta en dominio público o CC0 (Musopen, en Wikimedia Commons), guardadas con sus créditos en `data/history/music/`. Un plano con `"music": "<archivo>"` cambia de pieza; si ningún plano la pide, el script sintetiza un fondo.
 
 Las fichas de lugares en inglés citan la Wikipedia inglesa (CC BY-SA 4.0) y se descargan con el paso `details-en` de la Action.

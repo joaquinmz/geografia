@@ -1,0 +1,703 @@
+{
+ "id": "19-mayas",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Mayan City-States": "#5f9a6a",
+  "Later Mayan City-States": "#5f9a6a",
+  "Teotihuacan": "#a8483f"
+ },
+ "images": {
+  "dresde": {
+   "file": "Dresden_codex,_page_2.jpg",
+   "author": "Unknown Maya scribes",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Dresden Codex, one of the last Maya books",
+    "es": "El Códice de Dresde, uno de los últimos libros mayas"
+   }
+  },
+  "paris": {
+   "file": "Paris_Codex,_pages_4-5.jpg",
+   "author": "Unknown Maya scribes",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Paris Codex",
+    "es": "El Códice de París"
+   }
+  },
+  "landa": {
+   "file": "Diego_de_Landa.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "Diego de Landa, bishop of Yucatán",
+    "es": "Diego de Landa, obispo de Yucatán"
+   }
+  },
+  "alfabeto": {
+   "file": "De_Landa_alphabet.jpg",
+   "author": "Diego de Landa",
+   "license": "Public domain",
+   "caption": {
+    "en": "The “alphabet” of Diego de Landa",
+    "es": "El «alfabeto» de Diego de Landa"
+   }
+  },
+  "tikal": {
+   "file": "Tikal_3.jpg",
+   "author": "Mundo Maya",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Tikal, Guatemala",
+    "es": "Tikal, Guatemala"
+   }
+  },
+  "plaza": {
+   "file": "Tikal-Plaza-And-North-Acropolis.jpg",
+   "author": "Bjørn Christian Tørrissen",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The main square of Tikal",
+    "es": "La plaza mayor de Tikal"
+   }
+  },
+  "mural": {
+   "file": "Reproduction_of_Bonampak_murals_(panorama).JPG",
+   "author": "El Comandante",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The murals of Bonampak, copy",
+    "es": "Los murales de Bonampak, copia"
+   }
+  },
+  "cautivos": {
+   "file": "Maya_Presentation_of_Captives_Kimbell.jpg",
+   "author": "FA2010",
+   "license": "Public domain",
+   "caption": {
+    "en": "Prisoners are shown to the king (Kimbell Art Museum)",
+    "es": "Prisioneros ante el rey (Museo Kimbell)"
+   }
+  },
+  "escriba": {
+   "file": "Pauah_Tun_scribe_figure,_Copán,_Honduras.jpg",
+   "author": "Stefan Krasowski",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A scribe, Copán, Honduras",
+    "es": "Un escriba, Copán, Honduras"
+   }
+  },
+  "mascara": {
+   "file": "Palenque_-_Maske_des_Pakal.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The jade mask of Pakal",
+    "es": "La máscara de jade de Pakal"
+   }
+  },
+  "tumba": {
+   "file": "Tumba_de_pakal,_Chiapas.JPG",
+   "author": "Lousanroj",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The tomb of Pakal, Palenque",
+    "es": "La tumba de Pakal, Palenque"
+   }
+  },
+  "palacio": {
+   "file": "El_palacio_visto_desde_la_cúspide_del_Templo_de_las_Inscripciones.jpg",
+   "author": "Jorge Ayala",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The palace of Palenque",
+    "es": "El palacio de Palenque"
+   }
+  },
+  "estela": {
+   "file": "QuiriguaStela1.jpg",
+   "author": "Stuardo Herrera",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Carved stone, Quiriguá, Guatemala",
+    "es": "Estela de Quiriguá, Guatemala"
+   }
+  },
+  "signos": {
+   "file": "Palenque_glyphs-edit1.jpg",
+   "author": "Kwamikagami",
+   "license": "Public domain",
+   "caption": {
+    "en": "Maya writing from Palenque",
+    "es": "Escritura maya de Palenque"
+   }
+  },
+  "chichen": {
+   "file": "Chichen_Itza_3.jpg",
+   "author": "Daniel Schwen",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Chichén Itzá, Mexico",
+    "es": "Chichén Itzá, México"
+   }
+  },
+  "uxmal": {
+   "file": "Uxmal_nunnery_by_Catherwood_02.jpg",
+   "author": "Frederick Catherwood",
+   "license": "Public domain",
+   "caption": {
+    "en": "Uxmal, drawn by Frederick Catherwood",
+    "es": "Uxmal, dibujado por Frederick Catherwood"
+   }
+  }
+ },
+ "videos": {
+  "palenque": {
+   "file": "Palenque_-_Ruinenstadt_der_Maya_(CC_BY-SA_4.0).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/Palenque_-_Ruinenstadt_der_Maya_%28CC_BY-SA_4.0%29.webm/Palenque_-_Ruinenstadt_der_Maya_%28CC_BY-SA_4.0%29.webm.480p.vp9.webm",
+   "author": "ZDF/Terra X/interscience film/Faber Courtial",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Palenque, Mexico (Terra X)",
+    "es": "Palenque, México (Terra X)"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In the sixteenth century, in Mexico, a Spanish priest made a fire. He was burning books.",
+     "es": "En el siglo XVI, en México, un cura español encendió una hoguera. Estaba quemando libros."
+    }
+   ],
+   "image": "landa",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They were full of pictures, and strange signs, and he thought that they came from the devil. Only a handful of them survived.",
+     "es": "Estaban llenos de dibujos y signos extraños, y él creía que venían del demonio. Solo se salvó un puñado."
+    }
+   ],
+   "image": "dresde",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.35
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "But the same man had done something else. He had asked a Maya writer: how do you spell? And he wrote down the answer.",
+     "es": "Pero ese mismo hombre había hecho otra cosa. Le había preguntado a un escriba maya: ¿cómo se escribe? Y apuntó la respuesta."
+    }
+   ],
+   "image": "alfabeto",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Maya",
+    "es": "Los mayas"
+   },
+   "subtitle": {
+    "en": "The man who burned the books",
+    "es": "El hombre que quemó los libros"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Go back a thousand years. This was never one empire. It was dozens of cities in the forest, each one with its own king.",
+     "es": "Retrocede mil años. Esto nunca fue un imperio. Eran decenas de ciudades en la selva, cada una con su propio rey."
+    }
+   ],
+   "map": {
+    "year": 600,
+    "from": [
+     -91,
+     20,
+     4.4
+    ],
+    "to": [
+     -89.8,
+     17.8,
+     5.6
+    ],
+    "marks": [
+     {
+      "at": [
+       -89.62,
+       17.22
+      ],
+      "label": {
+       "en": "Tikal",
+       "es": "Tikal"
+      }
+     },
+     {
+      "at": [
+       -89.81,
+       18.1
+      ],
+      "label": {
+       "en": "Calakmul",
+       "es": "Calakmul"
+      }
+     },
+     {
+      "at": [
+       -92.05,
+       17.48
+      ],
+      "label": {
+       "en": "Palenque",
+       "es": "Palenque"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 600 AD",
+     "es": "hacia 600 d. C."
+    }
+   },
+   "chapter": {
+    "en": "The cities",
+    "es": "Las ciudades"
+   },
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "At Tikal, the temples are taller than the trees. Tens of thousands of people lived around them. There was no river, so they drank the rain.",
+     "es": "En Tikal, los templos son más altos que los árboles. A su alrededor vivían decenas de miles de personas. No había río, así que bebían la lluvia."
+    }
+   ],
+   "image": "tikal",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It had a great enemy, the city of Calakmul, and they fought each other for generations. In 562, Tikal lost. Its king was probably sacrificed.",
+     "es": "Tenía una gran enemiga, la ciudad de Calakmul, y lucharon durante generaciones. En el 562 perdió Tikal. A su rey probablemente lo sacrificaron."
+    }
+   ],
+   "image": "plaza",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "For a hundred and twenty years, nobody there carved a single date. Then a new king attacked again, and won.",
+     "es": "Durante ciento veinte años, nadie grabó allí ni una sola fecha. Luego un rey nuevo volvió a atacar, y ganó."
+    }
+   ],
+   "image": "cautivos",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.6,
+    0.65
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "And this is Palenque. In the year 615, it had been invaded twice, and it was close to ruin. Its new king was Pakal.",
+     "es": "Y esto es Palenque. En el año 615 la habían invadido dos veces y estaba al borde de la ruina. Su nuevo rey fue Pakal."
+    }
+   ],
+   "video": "palenque",
+   "start": 5,
+   "image": "palacio",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The king",
+    "es": "El rey"
+   },
+   "music": "10_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "He ruled for sixty-eight years. He rebuilt everything. And under a pyramid, he prepared his own tomb.",
+     "es": "Reinó sesenta y ocho años. Lo reconstruyó todo. Y bajo una pirámide preparó su propia tumba."
+    }
+   ],
+   "image": "palacio",
+   "from": [
+    0.75,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It was so well hidden that nobody found it for more than twelve hundred years.",
+     "es": "Estaba tan bien escondida que nadie la encontró en más de mil doscientos años."
+    }
+   ],
+   "image": "tumba",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.8
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "He was still there, looking up, with a face of jade.",
+     "es": "Seguía allí, mirando hacia arriba, con una cara de jade."
+    }
+   ],
+   "image": "mascara",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.55
+   ],
+   "cut": "hit",
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "They counted time better than anyone. They used a number that Rome never had: zero. They could tell you the day of the week of something that happened three thousand years before.",
+     "es": "Contaban el tiempo mejor que nadie. Usaban un número que Roma nunca tuvo: el cero. Podían fechar, día por día, algo ocurrido tres mil años antes."
+    }
+   ],
+   "image": "escriba",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "chapter": {
+    "en": "The silence",
+    "es": "El silencio"
+   },
+   "music": "01_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Every king had his life carved in stone, with exact dates. And then, in the ninth century, city after city, the dates stop.",
+     "es": "Cada rey hacía grabar su vida en piedra, con fechas exactas. Y de pronto, en el siglo IX, ciudad tras ciudad, las fechas se acaban."
+    }
+   ],
+   "image": "estela",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There was war, there was drought, and there were too many people. The forest came back.",
+     "es": "Hubo guerra, hubo sequía y había demasiada gente. La selva volvió."
+    }
+   ],
+   "image": "tikal",
+   "from": [
+    0.75,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.35,
+    0.5,
+    1
+   ],
+   "ask": {
+    "q": {
+     "en": "So, what happened to the Maya?",
+     "es": "Entonces, ¿qué fue de los mayas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "They disappeared",
+       "es": "Desaparecieron"
+      },
+      "echo": {
+       "en": "That is what everybody says. It is not true.",
+       "es": "Es lo que dice todo el mundo. No es verdad."
+      }
+     },
+     {
+      "text": {
+       "en": "They moved",
+       "es": "Se fueron a otra parte"
+      },
+      "echo": {
+       "en": "Exactly. They left the cities, and they left the kings.",
+       "es": "Exacto. Dejaron las ciudades y dejaron a los reyes."
+      }
+     }
+    ]
+   },
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "In the north, Chichén Itzá was just beginning. The last free Maya city did not fall to Spain until 1697.",
+     "es": "En el norte, Chichén Itzá estaba empezando. La última ciudad maya libre no cayó en manos de España hasta 1697."
+    }
+   ],
+   "image": "chichen",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "But the stones had become silent. In 1839, two travellers came back with drawings like this one, and the whole world wanted to know: what do they say?",
+     "es": "Pero las piedras se habían quedado mudas. En 1839, dos viajeros volvieron con dibujos como este, y el mundo entero quiso saber: ¿qué dicen?"
+    }
+   ],
+   "image": "uxmal",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The key",
+    "es": "La clave"
+   },
+   "music": "09_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Somebody found the notes of that priest. Letter by letter, they made no sense. The most famous expert in the world said that they were nonsense.",
+     "es": "Alguien encontró los apuntes de aquel cura. Letra por letra, no tenían sentido. El experto más famoso del mundo dijo que no servían para nada."
+    }
+   ],
+   "image": "alfabeto",
+   "from": [
+    0.4,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then, in 1952, a young Soviet called Yuri Knorozov looked again. These were not letters. They were syllables. The priest had asked the wrong question, and the Maya writer had given him the right answer.",
+     "es": "Entonces, en 1952, un joven soviético llamado Yuri Knorozov volvió a mirar. No eran letras. Eran sílabas. El cura había hecho la pregunta equivocada, y el escriba le había dado la respuesta correcta."
+    }
+   ],
+   "image": "signos",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Today, we can read almost all of it. The names of the kings came back, and their mothers, their wars, and their birthdays.",
+     "es": "Hoy podemos leer casi todo. Volvieron los nombres de los reyes, y sus madres, sus guerras y sus cumpleaños."
+    }
+   ],
+   "image": "mural",
+   "from": [
+    0.15,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.75,
+    0.5,
+    0.9
+   ],
+   "music": "10_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The man who burned the books had also saved the key.",
+     "es": "El hombre que quemó los libros también había guardado la llave."
+    }
+   ],
+   "image": "paris",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And if you want to hear the language, you do not need a museum.",
+     "es": "Y si quieres oír la lengua, no necesitas un museo."
+    },
+    {
+     "en": "Millions of people still speak it. They will be having breakfast now.",
+     "es": "Todavía la hablan millones de personas. Ahora mismo estarán desayunando."
+    }
+   ],
+   "map": {
+    "year": 1990,
+    "from": [
+     -90,
+     18,
+     4
+    ],
+    "to": [
+     -90.6,
+     15.6,
+     6.2
+    ],
+    "date": {
+     "en": "Today",
+     "es": "Hoy"
+    }
+   },
+   "after": 4.0
+  }
+ ]
+}

@@ -1,0 +1,851 @@
+{
+ "id": "12-grecia",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Athens": "#d08c3a",
+  "Delian League": "#d08c3a",
+  "Achaemenid Empire": "#8a5a9e"
+ },
+ "images": {
+  "ostrakon": {
+   "file": "AGMA_Ostrakon_Cimon.jpg",
+   "author": "Marsyas",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "Ostrakon with the name of Cimon (Agora Museum, Athens)",
+    "es": "Óstracon con el nombre de Cimón (Museo del Ágora, Atenas)"
+   }
+  },
+  "moneda": {
+   "file": "Tetradrachm_Athens_480-420BC_MBA_Lyon.jpg",
+   "author": "Marie-Lan Nguyen",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "Athenian silver coin, with the owl of Athena",
+    "es": "Moneda ateniense de plata, con la lechuza de Atenea"
+   }
+  },
+  "remeros": {
+   "file": "ACMA_Relief_Lenormant.jpg",
+   "author": "Marsyas",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "Rowers on an Athenian warship (Acropolis Museum)",
+    "es": "Remeros de un barco de guerra ateniense (Museo de la Acrópolis)"
+   }
+  },
+  "trirreme": {
+   "file": "Olympias.1.JPG",
+   "author": "Templar52",
+   "license": "Attribution",
+   "caption": {
+    "en": "Olympias, a modern copy of an Athenian warship",
+    "es": "Olympias, copia moderna de un barco de guerra ateniense"
+   }
+  },
+  "pnyx": {
+   "file": "The_Acropolis_of_Athens_as_seen_from_the_Pnyx_in_October_2025.jpg",
+   "author": "Nikos Kitsakis",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The Acropolis seen from the Pnyx, the hill of the assembly",
+    "es": "La Acrópolis vista desde la Pnyx, la colina de la asamblea"
+   }
+  },
+  "mujer": {
+   "file": "Athènes_Acropole_Caryatides.JPG",
+   "author": "Harrieta171",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Caryatids, Acropolis of Athens",
+    "es": "Las cariátides, Acrópolis de Atenas"
+   }
+  },
+  "persas": {
+   "file": "The_Capture_of_the_Acropolis_by_the_Persians.jpg",
+   "author": "From a book by Jacob Abbott",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Persians take the Acropolis, 19th-century engraving",
+    "es": "Los persas toman la Acrópolis, grabado del siglo XIX"
+   }
+  },
+  "pericles": {
+   "file": "Pericles_Pio-Clementino_Inv269_n5.jpg",
+   "author": "Copy of Cresilas",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "Pericles (Vatican Museums)",
+    "es": "Pericles (Museos Vaticanos)"
+   }
+  },
+  "fidias": {
+   "file": "1868_Lawrence_Alma-Tadema_-_Phidias_Showing_the_Frieze_of_the_Parthenon_to_his_Friends.jpg",
+   "author": "Lawrence Alma-Tadema",
+   "license": "Public domain",
+   "caption": {
+    "en": "Phidias shows the Parthenon frieze to his friends, by Alma-Tadema",
+    "es": "Fidias enseña el friso del Partenón a sus amigos, de Alma-Tadema"
+   }
+  },
+  "partenon": {
+   "file": "Parthenon_XL.jpg",
+   "author": "Thermos",
+   "license": "CC BY-SA 2.5",
+   "caption": {
+    "en": "The Parthenon",
+    "es": "El Partenón"
+   }
+  },
+  "hoplitas": {
+   "file": "Battle_of_Potidaea_431_BCE.jpg",
+   "author": "Wilhelm Müller, after J. A. Carstens",
+   "license": "Public domain",
+   "caption": {
+    "en": "Socrates at the battle of Potidaea",
+    "es": "Sócrates en la batalla de Potidea"
+   }
+  },
+  "peste": {
+   "file": "Plague_in_an_Ancient_City_LACMA_AC1997.10.1_(1_of_2).jpg",
+   "author": "Michiel Sweerts",
+   "license": "Public domain",
+   "caption": {
+    "en": "Plague in an Ancient City, by Michiel Sweerts",
+    "es": "La peste en una ciudad antigua, de Michiel Sweerts"
+   }
+  },
+  "alcibiades": {
+   "file": "Alcibades_being_taught_by_Socrates,_François-André_Vincent.jpg",
+   "author": "François-André Vincent",
+   "license": "Public domain",
+   "caption": {
+    "en": "Alcibiades and Socrates, by François-André Vincent",
+    "es": "Alcibíades y Sócrates, de François-André Vincent"
+   }
+  },
+  "socrates": {
+   "file": "Socrates_Louvre.jpg",
+   "author": "Copy of Lysippos (?)",
+   "license": "Public domain",
+   "caption": {
+    "en": "Socrates (Louvre)",
+    "es": "Sócrates (Louvre)"
+   }
+  },
+  "muerte": {
+   "file": "David_-_The_Death_of_Socrates.jpg",
+   "author": "Jacques-Louis David",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Death of Socrates, by Jacques-Louis David",
+    "es": "La muerte de Sócrates, de Jacques-Louis David"
+   }
+  },
+  "demos": {
+   "file": "Demos_embodiment_being_crowned_by_Democracy._Ancient_Agora_Museum_in_Athens.jpg",
+   "author": "Dorieo",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Democracy crowns the People, Athenian relief, 337 BC",
+    "es": "La Democracia corona al Pueblo, relieve ateniense, 337 a. C."
+   }
+  }
+ },
+ "videos": {
+  "acro": {
+   "file": "Acropolis.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d7/Acropolis.webm/Acropolis.webm.480p.vp9.webm",
+   "author": "Yair-haklai",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Acropolis today",
+    "es": "La Acrópolis, hoy"
+   }
+  },
+  "demo": {
+   "file": "Demokratie_in_Athen_(CC_BY_4.0).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ae/Demokratie_in_Athen_%28CC_BY_4.0%29.webm/Demokratie_in_Athen_%28CC_BY_4.0%29.webm.480p.vp9.webm",
+   "author": "ZDF/Terra X/Gruppe 5",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The assembly of Athens, reconstruction (Terra X)",
+    "es": "La asamblea de Atenas, reconstrucción (Terra X)"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This is a piece of a broken pot. It is also a weapon.",
+     "es": "Esto es un trozo de una vasija rota. También es un arma."
+    }
+   ],
+   "image": "ostrakon",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.65
+   ],
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Somebody has scratched a name on it: Cimon. If enough people wrote the same name, that man had to leave Athens for ten years.",
+     "es": "Alguien ha arañado un nombre: Cimón. Si suficientes personas escribían el mismo nombre, ese hombre tenía que irse de Atenas durante diez años."
+    }
+   ],
+   "image": "ostrakon",
+   "from": [
+    0.4,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "No crime. No trial. He had only become too important. That was the power of ordinary people, in a city that had decided to vote.",
+     "es": "Ni delito ni juicio. Solo se había vuelto demasiado importante. Ese era el poder de la gente corriente en una ciudad que había decidido votar."
+    }
+   ],
+   "image": "pnyx",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.7
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Classical Greece",
+    "es": "La Grecia clásica"
+   },
+   "subtitle": {
+    "en": "Four votes in Athens",
+    "es": "Cuatro votaciones en Atenas"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Any citizen could come to this hill, stand up, and speak. A general had one vote. So did a man who sold fish.",
+     "es": "Cualquier ciudadano podía venir a esta colina, levantarse y hablar. Un general tenía un voto. Un hombre que vendía pescado, también."
+    }
+   ],
+   "video": "demo",
+   "start": 5,
+   "image": "pnyx",
+   "from": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.3,
+    0.5,
+    1
+   ],
+   "chapter": {
+    "en": "The silver",
+    "es": "La plata"
+   },
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "But count the people who could not. Women. Foreigners. Slaves. Seven adults out of ten had no voice at all.",
+     "es": "Pero cuenta a los que no podían. Las mujeres. Los extranjeros. Los esclavos. Siete de cada diez adultos no tenían voz."
+    }
+   ],
+   "image": "mujer",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "Most officials were not even elected. They were chosen by lottery, for one year. It could be you.",
+     "es": "A la mayoría de los cargos ni siquiera los elegían. Salían por sorteo, por un año. Podía tocarte a ti."
+    }
+   ],
+   "image": "demos",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In 483 BC, the city found silver, a lot of it, in a mine nearby.",
+     "es": "En el 483 a. C., la ciudad encontró plata, muchísima, en una mina cercana."
+    }
+   ],
+   "image": "moneda",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "ask": {
+    "q": {
+     "en": "Take your share, or build warships?",
+     "es": "¿Te llevas tu parte o construyes barcos de guerra?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Give me my share",
+       "es": "Quiero mi parte"
+      },
+      "echo": {
+       "en": "Many people wanted that. A man called Themistocles changed their minds.",
+       "es": "Mucha gente quería eso. Un hombre llamado Temístocles les hizo cambiar de idea."
+      }
+     },
+     {
+      "text": {
+       "en": "Build the ships",
+       "es": "Construir los barcos"
+      },
+      "echo": {
+       "en": "So did they, in the end. A man called Themistocles convinced them.",
+       "es": "Eso votaron al final. Los convenció un hombre llamado Temístocles."
+      }
+     }
+    ]
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "They built two hundred ships. Three years later, those ships were all that Athens had left.",
+     "es": "Construyeron doscientos barcos. Tres años después, esos barcos eran lo único que le quedaba a Atenas."
+    }
+   ],
+   "image": "trirreme",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The Persians came, and burned the city. The people watched the smoke from the boats.",
+     "es": "Llegaron los persas y quemaron la ciudad. La gente veía el humo desde las barcas."
+    }
+   ],
+   "image": "persas",
+   "from": [
+    0.5,
+    0.45,
+    0.88
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "music": "06_intenso",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then, in the narrow water of Salamis, the ships that they had voted for destroyed the Persian fleet.",
+     "es": "Entonces, en las aguas estrechas de Salamina, los barcos que habían votado destruyeron la flota persa."
+    }
+   ],
+   "map": {
+    "year": -480,
+    "from": [
+     24.2,
+     38.3,
+     5.6
+    ],
+    "to": [
+     23.52,
+     37.95,
+     8.6
+    ],
+    "marks": [
+     {
+      "at": [
+       23.7266,
+       37.9715
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     },
+     {
+      "at": [
+       23.55,
+       37.955
+      ],
+      "label": {
+       "en": "Salamis",
+       "es": "Salamina"
+      }
+     }
+    ],
+    "date": {
+     "en": "480 BC",
+     "es": "480 a. C."
+    }
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And the men at the oars were not nobles. They were the poor. After that day, it was very hard to tell them to be quiet.",
+     "es": "Y los hombres que remaban no eran nobles. Eran los pobres. Después de aquel día, era muy difícil mandarlos callar."
+    }
+   ],
+   "image": "remeros",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "The second vote was about beauty. A leader called Pericles wanted temples like nothing on Earth.",
+     "es": "La segunda votación fue sobre la belleza. Un líder llamado Pericles quería templos como no había en la Tierra."
+    }
+   ],
+   "image": "pericles",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "chapter": {
+    "en": "The marble",
+    "es": "El mármol"
+   },
+   "music": "10_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The money came from other cities. They were paying Athens to protect them from Persia, and Athens spent it on itself.",
+     "es": "El dinero venía de otras ciudades. Pagaban a Atenas para que las protegiera de Persia, y Atenas se lo gastó en sí misma."
+    }
+   ],
+   "image": "fidias",
+   "from": [
+    0.25,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The assembly said yes. And the result has been standing there for two thousand four hundred years.",
+     "es": "La asamblea dijo que sí. Y el resultado lleva ahí dos mil cuatrocientos años."
+    }
+   ],
+   "video": "acro",
+   "start": 1,
+   "image": "partenon",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "The third vote was about fear, and pride. Sparta, the great power on land, had gone to war with Athens.",
+     "es": "La tercera votación fue sobre el miedo y el orgullo. Esparta, la gran potencia en tierra, había entrado en guerra con Atenas."
+    }
+   ],
+   "image": "hoplitas",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The fleet",
+    "es": "La flota"
+   },
+   "music": "09_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Behind its walls, the city filled with people, and then with plague. Pericles died of it.",
+     "es": "Tras sus murallas, la ciudad se llenó de gente, y luego de peste. Pericles murió de ella."
+    }
+   ],
+   "image": "peste",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The war made them cruel. When the small island of Melos refused to obey, Athens killed all its men, and sold the women and children.",
+     "es": "La guerra los volvió crueles. Cuando la pequeña isla de Melos se negó a obedecer, Atenas mató a todos sus hombres y vendió a las mujeres y a los niños."
+    },
+    {
+     "en": "A democracy did that.",
+     "es": "Eso lo hizo una democracia."
+    }
+   ],
+   "image": "hoplitas",
+   "from": [
+    0.65,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.6
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "Then a young man, rich, handsome, and brilliant, promised them Sicily. His name was Alcibiades.",
+     "es": "Entonces un joven rico, guapo y brillante les prometió Sicilia. Se llamaba Alcibíades."
+    }
+   ],
+   "image": "alcibiades",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.28,
+    0.4,
+    0.65
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "In 415 BC, they voted to go. It was the largest fleet that they had ever sent. Almost nobody came back.",
+     "es": "En el 415 a. C. votaron que sí. Era la mayor flota que habían enviado nunca. No volvió casi nadie."
+    }
+   ],
+   "map": {
+    "year": -415,
+    "from": [
+     21,
+     38,
+     4.6
+    ],
+    "to": [
+     17.5,
+     37.4,
+     5.2
+    ],
+    "route": [
+     [
+      23.64,
+      37.94
+     ],
+     [
+      23.3,
+      36.9
+     ],
+     [
+      22.8,
+      36.3
+     ],
+     [
+      21.4,
+      37.0
+     ],
+     [
+      19.8,
+      39.6
+     ],
+     [
+      18.4,
+      39.8
+     ],
+     [
+      16.6,
+      38.0
+     ],
+     [
+      15.29,
+      37.06
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       23.7266,
+       37.9715
+      ],
+      "label": {
+       "en": "Athens",
+       "es": "Atenas"
+      }
+     },
+     {
+      "at": [
+       15.29,
+       37.06
+      ],
+      "label": {
+       "en": "Syracuse",
+       "es": "Siracusa"
+      }
+     }
+    ],
+    "date": {
+     "en": "415 BC",
+     "es": "415 a. C."
+    }
+   },
+   "cut": "hit",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Athens lost the war. And in the last vote, they went looking for somebody to blame.",
+     "es": "Atenas perdió la guerra. Y en la última votación buscaron a quién echarle la culpa."
+    }
+   ],
+   "image": "socrates",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "chapter": {
+    "en": "The old man",
+    "es": "El viejo"
+   },
+   "music": "01_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "He was seventy years old. He was poor, and by all accounts very ugly. He spent his days asking people if they were sure.",
+     "es": "Tenía setenta años. Era pobre y, según todos, muy feo. Se pasaba los días preguntando a la gente si estaba segura."
+    }
+   ],
+   "image": "socrates",
+   "from": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.42
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "In 399 BC, hundreds of jurors voted. Guilty. Then they voted again. Death.",
+     "es": "En el 399 a. C., cientos de jurados votaron. Culpable. Luego votaron otra vez. Muerte."
+    }
+   ],
+   "image": "muerte",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.8
+   ],
+   "cut": "hit",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "His friends offered to help him escape. He refused. He had argued with the laws of Athens all his life, but he would not run away from them.",
+     "es": "Sus amigos se ofrecieron a ayudarle a escapar. Se negó. Había discutido con las leyes de Atenas toda su vida, pero no iba a huir de ellas."
+    }
+   ],
+   "image": "muerte",
+   "from": [
+    0.55,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.45
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "The same city voted for the ships, for the marble, for the disaster, and for the poison.",
+     "es": "La misma ciudad votó los barcos, el mármol, el desastre y el veneno."
+    }
+   ],
+   "image": "demos",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.65
+   ],
+   "chapter": {
+    "en": "The hill",
+    "es": "La colina"
+   },
+   "music": "10_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Democracy never promised that they would be right.",
+     "es": "La democracia nunca prometió que tendrían razón."
+    },
+    {
+     "en": "It only promised that tomorrow, they could come back, and vote again.",
+     "es": "Solo prometió que mañana podrían volver y votar otra vez."
+    }
+   ],
+   "image": "pnyx",
+   "from": [
+    0.35,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}

@@ -36,7 +36,7 @@ export interface FilmShot {
     to: MapFrame;
     /** Un camino, o varios que se dibujan a la vez. */
     route?: LngLat[] | LngLat[][];
-    marks?: { at: LngLat; label: Text }[];
+    marks?: { at: LngLat; label?: Text }[];
     date?: Text;
   };
   title?: Text;

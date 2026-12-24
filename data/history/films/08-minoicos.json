@@ -1,0 +1,836 @@
+{
+ "id": "08-minoicos",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Minoan civilization": "#d08c3a",
+  "Mycenaean Greece": "#8a5a9e"
+ },
+ "images": {
+  "toro": {
+   "file": "Knossos_bull_leaping_fresco.jpg",
+   "author": "Gleb Simonov",
+   "license": "Public domain",
+   "caption": {
+    "en": "Bull-leaping fresco, Knossos",
+    "es": "Fresco del salto del toro, Cnosos"
+   }
+  },
+  "riton": {
+   "file": "Zakros_bull's_head_rhyton_archnmus_Heraklion.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "caption": {
+    "en": "Bull’s head vessel, Zakros, Crete",
+    "es": "Vaso con cabeza de toro, Zakros, Creta"
+   }
+  },
+  "portico": {
+   "file": "Knossos_-_North_Portico_02.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The north portico at Knossos, rebuilt by Evans",
+    "es": "El pórtico norte de Cnosos, reconstruido por Evans"
+   }
+  },
+  "trono": {
+   "file": "Throne_Hall_Knossos.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The “Throne Room”, Knossos",
+    "es": "La «Sala del Trono», Cnosos"
+   }
+  },
+  "pithoi": {
+   "file": "Pithoi_storage_jars_at_Knossos.jpg",
+   "author": "Harrieta171",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Storage jars, Knossos",
+    "es": "Tinajas de almacenaje, Cnosos"
+   }
+  },
+  "delfines": {
+   "file": "Heraklion_—_Dolphin_fresco.jpg",
+   "author": "Gleb Simonov",
+   "license": "CC0",
+   "caption": {
+    "en": "Dolphin fresco, Knossos",
+    "es": "Fresco de los delfines, Cnosos"
+   }
+  },
+  "damas": {
+   "file": "Knossos_women_fresco.jpg",
+   "author": "Gleb Simonov",
+   "license": "Public domain",
+   "caption": {
+    "en": "Women in blue, Knossos",
+    "es": "Damas de azul, Cnosos"
+   }
+  },
+  "disco": {
+   "file": "Phaistos_Disc_—_Side_A.jpg",
+   "author": "Gleb Simonov",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Phaistos Disc",
+    "es": "El disco de Festo"
+   }
+  },
+  "barcos": {
+   "file": "Ship_procession_fresc,_Akrotiri,_17th_c_BC,_PMTh,_226371.jpg",
+   "author": "Zde",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Ships, fresco from Akrotiri",
+    "es": "Barcos, fresco de Acrotiri"
+   }
+  },
+  "primavera": {
+   "file": "Akrotiri_Spring_Fresco_room.jpg",
+   "author": "Gleb Simonov",
+   "license": "Public domain",
+   "caption": {
+    "en": "Spring Fresco, Akrotiri",
+    "es": "Fresco de la Primavera, Acrotiri"
+   }
+  },
+  "thera": {
+   "file": "Santorini_ASTER.jpg",
+   "author": "NASA",
+   "license": "Public domain",
+   "caption": {
+    "en": "Santorini, from space",
+    "es": "Santorini, desde el espacio"
+   }
+  },
+  "mascara": {
+   "file": "Athens_—_Mask_of_Agamemnon.jpg",
+   "author": "Gleb Simonov",
+   "license": "Public domain",
+   "caption": {
+    "en": "The so-called Mask of Agamemnon",
+    "es": "La llamada máscara de Agamenón"
+   }
+  },
+  "colmillos": {
+   "file": "Boars's_tusk_helmet_NAMA6568_Athens_Greece1.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "caption": {
+    "en": "Helmet made of boar’s tusks",
+    "es": "Casco hecho con colmillos de jabalí"
+   }
+  },
+  "leones": {
+   "file": "Underwood_&_Underwood_-_The_Lion_Gate_at_Mycenae_-_Google_Art_Project.jpg",
+   "author": "Underwood & Underwood",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Lion Gate at Mycenae",
+    "es": "La Puerta de los Leones, Micenas"
+   }
+  },
+  "muro": {
+   "file": "Tiryns_-_Cyclopean_masonry.jpg",
+   "author": "Nick Stenning",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "Walls of Tiryns",
+    "es": "Las murallas de Tirinto"
+   }
+  },
+  "tabla": {
+   "file": "NAMA_Linear_B_tablet_of_Pylos.jpg",
+   "author": "Sharon Mollerus",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Linear B tablet from Pylos",
+    "es": "Tablilla en lineal B, de Pilos"
+   }
+  },
+  "tabla2": {
+   "file": "Clay_Tablet_inscribed_with_Linear_B_script.jpg",
+   "author": "vintagedept",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Linear B tablet",
+    "es": "Tablilla en lineal B"
+   }
+  },
+  "vaso": {
+   "file": "Large_Krater_with_Armored_Men_Departing_for_Battle,_Mycenae_acropolis,_12th_century_BC_(3402016857).jpg",
+   "author": "Sharon Mollerus",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Warriors leaving for battle, Mycenae",
+    "es": "Guerreros que parten a la batalla, Micenas"
+   }
+  },
+  "acropolis": {
+   "file": "The_Acropolis_of_Mycenae.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "caption": {
+    "en": "The citadel of Mycenae",
+    "es": "La ciudadela de Micenas"
+   }
+  }
+ },
+ "videos": {
+  "knossos": {
+   "file": "Knossos_F64-2X.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Knossos_F64-2X.webm/Knossos_F64-2X.webm.480p.vp9.webm",
+   "author": "Roweromaniak",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Knossos today",
+    "es": "Cnosos, hoy"
+   }
+  },
+  "micenas": {
+   "file": "Mycenae,_Greece.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/Mycenae%2C_Greece.webm/Mycenae%2C_Greece.webm.480p.vp9.webm",
+   "author": "Le Monde en Vidéo",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "Mycenae today",
+    "es": "Micenas, hoy"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "The Greeks told a story about a king of Crete, who kept a monster in a maze. It was half man, half bull.",
+     "es": "Los griegos contaban la historia de un rey de Creta que guardaba un monstruo en un laberinto. Era mitad hombre, mitad toro."
+    }
+   ],
+   "image": "riton",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "music": "09_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "They told another about a king called Agamemnon, rich in gold, who burned Troy.",
+     "es": "Contaban otra sobre un rey llamado Agamenón, rico en oro, que incendió Troya."
+    }
+   ],
+   "image": "mascara",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "For centuries, sensible people agreed that none of it had happened. Then, somebody started digging.",
+     "es": "Durante siglos, la gente sensata estuvo de acuerdo en que nada de eso había ocurrido. Entonces alguien se puso a cavar."
+    }
+   ],
+   "image": "leones",
+   "from": [
+    0.25,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.265,
+    0.4,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.1
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Minoans and Mycenaeans",
+    "es": "Minoicos y micénicos"
+   },
+   "subtitle": {
+    "en": "What a legend forgets",
+    "es": "Lo que olvida una leyenda"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Around 1900, Arthur Evans dug into a hill in Crete, and he found a maze.",
+     "es": "Hacia 1900, Arthur Evans excavó una colina en Creta y encontró un laberinto."
+    },
+    {
+     "en": "Hundreds of rooms, stairs, and corridors, folded around one great courtyard.",
+     "es": "Cientos de habitaciones, escaleras y pasillos, plegados alrededor de un gran patio."
+    }
+   ],
+   "video": "knossos",
+   "start": 9,
+   "image": "portico",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "chapter": {
+    "en": "The maze",
+    "es": "El laberinto"
+   },
+   "music": "02_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And on the wall, there was the bull. With somebody flying over its back.",
+     "es": "Y en la pared, allí estaba el toro. Con alguien volando sobre su lomo."
+    }
+   ],
+   "image": "toro",
+   "from": [
+    0.25,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.42,
+    0.62
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "He found a stone seat, and called it the throne of Minos, the king in the story. He called the people Minoans.",
+     "es": "Encontró un asiento de piedra y lo llamó el trono de Minos, el rey de la historia. A la gente la llamó minoicos."
+    },
+    {
+     "en": "What did they call themselves? Nobody knows.",
+     "es": "¿Cómo se llamaban ellos? Nadie lo sabe."
+    }
+   ],
+   "image": "trono",
+   "from": [
+    0.45,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.87,
+    0.6,
+    0.7
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "They were a people of the sea. Their first palaces rose around 1900 BC, and their ships traded as far as Egypt.",
+     "es": "Eran un pueblo del mar. Sus primeros palacios se levantaron hacia el 1900 a. C., y sus barcos comerciaban hasta con Egipto."
+    }
+   ],
+   "map": {
+    "year": -1700,
+    "from": [
+     24.5,
+     37.2,
+     5.0
+    ],
+    "to": [
+     24.9,
+     35.6,
+     6.4
+    ],
+    "marks": [
+     {
+      "at": [
+       25.1631,
+       35.2981
+      ],
+      "label": {
+       "en": "Knossos",
+       "es": "Cnosos"
+      }
+     },
+     {
+      "at": [
+       25.4,
+       36.41
+      ],
+      "label": {
+       "en": "Thera",
+       "es": "Tera"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 1700 BC",
+     "es": "h. 1700 a. C."
+    }
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "They painted women laughing together.",
+     "es": "Pintaban mujeres riendo juntas."
+    }
+   ],
+   "image": "damas",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "Dolphins on the wall.",
+     "es": "Delfines en la pared."
+    }
+   ],
+   "image": "delfines",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "Swallows, in spring.",
+     "es": "Golondrinas en primavera."
+    }
+   ],
+   "image": "primavera",
+   "from": [
+    0.35,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And they wrote. But not one line of it can be read today.",
+     "es": "Y escribían. Pero hoy no se puede leer ni una sola línea."
+    }
+   ],
+   "image": "disco",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "This busy harbour was painted on the island of Thera. For months, the ground had been shaking there.",
+     "es": "Este puerto tan animado se pintó en la isla de Tera. Allí, el suelo llevaba meses temblando."
+    }
+   ],
+   "image": "barcos",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The island",
+    "es": "La isla"
+   },
+   "music": "06_intenso",
+   "ask": {
+    "q": {
+     "en": "You live there. What do you do?",
+     "es": "Vives allí. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Leave everything and go",
+       "es": "Dejarlo todo e irme"
+      },
+      "echo": {
+       "en": "So did they, it seems. No bodies have ever been found in the town.",
+       "es": "Eso hicieron, al parecer. Nunca se han encontrado cuerpos en la ciudad."
+      }
+     },
+     {
+      "text": {
+       "en": "Stay and wait",
+       "es": "Quedarme a esperar"
+      },
+      "echo": {
+       "en": "Most of them left. No bodies have ever been found in the town.",
+       "es": "La mayoría se marchó. Nunca se han encontrado cuerpos en la ciudad."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Around 1600 BC, the island exploded. It was one of the largest eruptions in human history. This ring is what was left.",
+     "es": "Hacia el 1600 a. C., la isla explotó. Fue una de las mayores erupciones de la historia de la humanidad. Este anillo es lo que quedó."
+    }
+   ],
+   "image": "thera",
+   "from": [
+    0.3,
+    0.45,
+    1
+   ],
+   "to": [
+    0.68,
+    0.5,
+    1
+   ],
+   "cut": "hit",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "It did not finish the Minoans. They rebuilt, and went on for more than a century.",
+     "es": "No acabó con los minoicos. Reconstruyeron y siguieron adelante más de un siglo."
+    },
+    {
+     "en": "Then, one after another, their palaces were destroyed. And the next people to run Knossos wrote in a different language.",
+     "es": "Después, uno tras otro, sus palacios fueron destruidos. Y los siguientes que mandaron en Cnosos escribían en otra lengua."
+    }
+   ],
+   "image": "pithoi",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "They came from the mainland, from places like Mycenae. And they built like people who were expecting trouble.",
+     "es": "Venían del continente, de lugares como Micenas. Y construían como quien espera problemas."
+    }
+   ],
+   "video": "micenas",
+   "start": 35,
+   "image": "acropolis",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The walls",
+    "es": "Las murallas"
+   },
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Their walls were eight metres thick. Later Greeks decided that only giants could have moved the stones: the Cyclopes.",
+     "es": "Sus murallas tenían ocho metros de grosor. Los griegos posteriores decidieron que solo unos gigantes podían haber movido esas piedras: los cíclopes."
+    }
+   ],
+   "image": "muro",
+   "from": [
+    0.55,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.86,
+    0.42,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Their warriors wore helmets of boar’s tusks, exactly as Homer would describe them.",
+     "es": "Sus guerreros llevaban cascos de colmillos de jabalí, tal y como los describiría Homero."
+    }
+   ],
+   "image": "colmillos",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.65
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "In 1876, Heinrich Schliemann opened their graves, and found this golden face. He was sure it was Agamemnon.",
+     "es": "En 1876, Heinrich Schliemann abrió sus tumbas y encontró este rostro de oro. Estaba seguro de que era Agamenón."
+    },
+    {
+     "en": "It was not. This man had been dead for centuries when Troy was supposed to have burned.",
+     "es": "No lo era. Este hombre llevaba siglos muerto cuando se supone que ardió Troya."
+    }
+   ],
+   "image": "mascara",
+   "from": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.45
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "They left clay tablets, too, and for fifty years no one could read them. What would they say? The truth about Troy? About the Minotaur?",
+     "es": "También dejaron tablillas de arcilla, y durante cincuenta años nadie supo leerlas. ¿Qué dirían? ¿La verdad sobre Troya? ¿Sobre el Minotauro?"
+    }
+   ],
+   "image": "tabla",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "chapter": {
+    "en": "The tablets",
+    "es": "Las tablillas"
+   },
+   "music": "02_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "An American scholar, Alice Kober, found the pattern. In 1952, a young architect, Michael Ventris, broke the code. It was Greek.",
+     "es": "Una investigadora estadounidense, Alice Kober, encontró el patrón. En 1952, un joven arquitecto, Michael Ventris, descifró el código. Era griego."
+    }
+   ],
+   "image": "tabla2",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "And it said: sheep. Wool. Grain. So many for this village, so many for that one.",
+     "es": "Y decía: ovejas. Lana. Grano. Tanto para esta aldea, tanto para aquella."
+    },
+    {
+     "en": "No heroes. No monsters. Just receipts.",
+     "es": "Ni héroes ni monstruos. Solo recibos."
+    }
+   ],
+   "image": "tabla2",
+   "from": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "cut": "hit",
+   "after": 1.3
+  },
+  {
+   "say": [
+    {
+     "en": "Around 1200 BC, the palaces burned, one by one. We still argue about why.",
+     "es": "Hacia el 1200 a. C. los palacios ardieron, uno a uno. Todavía discutimos por qué."
+    },
+    {
+     "en": "The fire that destroyed them baked the clay. That is the only reason we have the lists.",
+     "es": "El fuego que los destruyó coció la arcilla. Solo por eso tenemos las listas."
+    }
+   ],
+   "image": "vaso",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "music": "09_parejo",
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "After that, for about three hundred years, it seems that nobody in Greece could write.",
+     "es": "Después, durante unos trescientos años, parece que nadie en Grecia sabía escribir."
+    },
+    {
+     "en": "So they did what people do. They told stories.",
+     "es": "Así que hicieron lo que hace la gente. Contaron historias."
+    }
+   ],
+   "image": "acropolis",
+   "from": [
+    0.7,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.3,
+    0.5,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "A palace with too many rooms became a maze. A dance with a bull became a monster.",
+     "es": "Un palacio con demasiadas habitaciones se convirtió en un laberinto. Un baile con un toro se convirtió en un monstruo."
+    }
+   ],
+   "image": "toro",
+   "from": [
+    0.6,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.9
+   ],
+   "music": "10_parejo",
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The lists were true, and everybody forgot them.",
+     "es": "Las listas eran verdad, y todo el mundo las olvidó."
+    },
+    {
+     "en": "The monster was never there. And you already knew his name.",
+     "es": "El monstruo nunca estuvo allí. Y tú ya sabías cómo se llamaba."
+    }
+   ],
+   "image": "leones",
+   "from": [
+    0.265,
+    0.35,
+    0.5
+   ],
+   "to": [
+    0.25,
+    0.5,
+    0.8
+   ],
+   "after": 4.0
+  }
+ ]
+}

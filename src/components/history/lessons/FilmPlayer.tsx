@@ -47,7 +47,7 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
 
   // ---------- Mapa ----------
   const borders = useRef<Borders | null>(null);
-  const marks = useRef<{ el: HTMLElement; label: Text; shot: number; at: number }[]>([]);
+  const marks = useRef<{ el: HTMLElement; label?: Text; shot: number; at: number }[]>([]);
   useEffect(() => {
     document.body.classList.add('lesson-open', 'lesson-parchment');
     map.stop();
@@ -72,7 +72,7 @@ export const FilmPlayer: React.FC<Props> = ({ map, film, lesson, onClose, onDone
   }, [map, shots]);
   useEffect(() => {
     localStorage.setItem(SUBS_KEY, subs);
-    for (const m of marks.current) m.el.querySelector('.lesson-marker-label')!.textContent = tr(m.label, subs);
+    for (const m of marks.current) m.el.querySelector('.lesson-marker-label')!.textContent = m.label ? tr(m.label, subs) : '';
   }, [map, shots, subs]);
 
   const routes = useMemo(

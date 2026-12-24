@@ -1,0 +1,852 @@
+{
+ "id": "09-caral-olmecas",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Caral": "#d08c3a",
+  "Olmec": "#d08c3a"
+ },
+ "images": {
+  "cab1": {
+   "file": "Tres_Zapotes_Monument_A.jpg",
+   "author": "HJPD",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Colossal head, Tres Zapotes",
+    "es": "Cabeza colosal, Tres Zapotes"
+   }
+  },
+  "cab2": {
+   "file": "Cabeza_Colosal_nº1_del_Museo_Xalapa.jpg",
+   "author": "Olmec",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Colossal head 1, San Lorenzo (Xalapa museum)",
+    "es": "Cabeza colosal 1, San Lorenzo (museo de Xalapa)"
+   }
+  },
+  "cab3": {
+   "file": "Olmeca_head_in_Villahermosa.jpg",
+   "author": "Glysiak",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Colossal head from La Venta, Villahermosa",
+    "es": "Cabeza colosal de La Venta, Villahermosa"
+   }
+  },
+  "cab4": {
+   "file": "San_Lorenzo_Colossal_Head_2,_from_Veracruz.jpg",
+   "author": "rosemania",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Colossal head 2, San Lorenzo",
+    "es": "Cabeza colosal 2, San Lorenzo"
+   }
+  },
+  "caral": {
+   "file": "Mayor_Pyramid_and_circular_enclosure._Caral,_Peru.jpg",
+   "author": "Jon Gudorf Photography",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The Great Pyramid of Caral, Peru",
+    "es": "La Pirámide Mayor de Caral, Perú"
+   }
+  },
+  "caral2": {
+   "file": "PeruCaral01.jpg",
+   "author": "Håkan Svensson Xauxa",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "Caral, Peru",
+    "es": "Caral, Perú"
+   }
+  },
+  "shady": {
+   "file": "Ruth_Shady_en_Caral_2014.JPG",
+   "author": "Ruth Madelen Luna Cruz",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Ruth Shady at Caral, 2014",
+    "es": "Ruth Shady en Caral, 2014"
+   }
+  },
+  "anfi": {
+   "file": "PeruCaral24.jpg",
+   "author": "Håkan Svensson Xauxa",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "Caral, Peru",
+    "es": "Caral, Perú"
+   }
+  },
+  "ballena": {
+   "file": "Caral_-_Caza_-_Ballena.jpg",
+   "author": "Eniol",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Whale bones and fishing at Caral",
+    "es": "Huesos de ballena y pesca en Caral"
+   }
+  },
+  "altar": {
+   "file": "Altar_4_La_Venta_(Ruben_Charles).jpg",
+   "author": "Ruben Charles",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "“Altar” 4, an Olmec throne, La Venta",
+    "es": "«Altar» 4, un trono olmeca, La Venta"
+   }
+  },
+  "luchador": {
+   "file": "20041229-Luchador_Olmeca_(Museo_Nacional_de_Antropología)_MQ.jpg",
+   "author": "Luidger",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "“The Wrestler” (National Museum of Anthropology, Mexico)",
+    "es": "«El Luchador» (Museo Nacional de Antropología, México)"
+   }
+  },
+  "mascara": {
+   "file": "Olmec_mask_802.jpg",
+   "author": "Michel wal",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Olmec mask",
+    "es": "Máscara olmeca"
+   }
+  },
+  "mosaico": {
+   "file": "La_Venta_Mosaic_(Ruben_Charles).jpg",
+   "author": "Ruben Charles",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Serpentine mosaic, La Venta",
+    "es": "Mosaico de serpentina, La Venta"
+   }
+  },
+  "chavin": {
+   "file": "Chavín_de_Huántar_-_51149086708.jpg",
+   "author": "Apollo⠀",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Chavín de Huántar, Peru",
+    "es": "Chavín de Huántar, Perú"
+   }
+  },
+  "chavin2": {
+   "file": "Chavín_de_Huántar_-_51148191837.jpg",
+   "author": "Apollo⠀",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Chavín de Huántar, Peru",
+    "es": "Chavín de Huántar, Perú"
+   }
+  },
+  "lanzon": {
+   "file": "Chavin_lanzon_stela_cyark.jpg",
+   "author": "CyArk",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Lanzón, Chavín de Huántar",
+    "es": "El Lanzón, Chavín de Huántar"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "In 1862, in the south of Mexico, a man found a face in the ground.",
+     "es": "En 1862, en el sur de México, un hombre encontró una cara en el suelo."
+    }
+   ],
+   "image": "cab1",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "music": "01_parejo",
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "There was no body. There was only a stone head, almost as tall as he was.",
+     "es": "No había cuerpo. Solo una cabeza de piedra, casi tan alta como él."
+    }
+   ],
+   "image": "cab2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "The heaviest of these heads weighs as much as eight elephants. The nearest stone was a mountain range away. They had no wheels, and no horses.",
+     "es": "La más pesada de estas cabezas pesa tanto como ocho elefantes. La piedra estaba en unas montañas lejanas. No tenían ni ruedas ni caballos."
+    }
+   ],
+   "image": "cab3",
+   "from": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.45
+   ],
+   "cut": "hit",
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Caral and the Olmecs",
+    "es": "Caral y los olmecas"
+   },
+   "subtitle": {
+    "en": "How do you get strangers to lift a stone?",
+    "es": "¿Cómo consigues que unos desconocidos levanten una piedra?"
+   },
+   "after": 4.6
+  },
+  {
+   "say": [
+    {
+     "en": "Civilization began from nothing in only about six places on Earth. Two of them were here, in the Americas, and nobody had told them how.",
+     "es": "La civilización surgió de la nada en solo unos seis lugares de la Tierra. Dos estaban aquí, en América, y nadie les había dicho cómo se hacía."
+    }
+   ],
+   "map": {
+    "year": -2600,
+    "from": [
+     -85,
+     5,
+     2.2
+    ],
+    "to": [
+     -77.6,
+     -10.6,
+     5.6
+    ],
+    "marks": [
+     {
+      "at": [
+       -77.5203,
+       -10.8936
+      ],
+      "label": {
+       "en": "Caral",
+       "es": "Caral"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 2600 BC",
+     "es": "h. 2600 a. C."
+    }
+   },
+   "chapter": {
+    "en": "The flutes",
+    "es": "Las flautas"
+   },
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "This is Caral, in the desert of Peru. While Egypt was building its pyramids, people here were building theirs.",
+     "es": "Esto es Caral, en el desierto de Perú. Mientras Egipto levantaba sus pirámides, aquí levantaban las suyas."
+    }
+   ],
+   "image": "caral",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They had no writing, and no pottery. Not even a clay pot.",
+     "es": "No tenían escritura ni cerámica. Ni siquiera una olla de barro."
+    }
+   ],
+   "image": "caral2",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.8
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "The archaeologist Ruth Shady dug here for years. In a city this old, you expect walls, weapons, and broken bones.",
+     "es": "La arqueóloga Ruth Shady excavó aquí durante años. En una ciudad tan antigua, esperas murallas, armas y huesos rotos."
+    }
+   ],
+   "image": "shady",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "ask": {
+    "q": {
+     "en": "What do you think she found?",
+     "es": "¿Qué crees que encontró?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "An army",
+       "es": "Un ejército"
+      },
+      "echo": {
+       "en": "No. There was not one sign of war. What she found was thirty-two flutes.",
+       "es": "No. No había ni una señal de guerra. Lo que encontró fueron treinta y dos flautas."
+      }
+     },
+     {
+      "text": {
+       "en": "Something stranger",
+       "es": "Algo más raro"
+      },
+      "echo": {
+       "en": "You are right. There was not one sign of war. But there were thirty-two flutes.",
+       "es": "Tienes razón. No había ni una señal de guerra. Pero sí treinta y dos flautas."
+      }
+     }
+    ]
+   },
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "They were made from the bones of pelicans and condors, and left in a temple.",
+     "es": "Estaban hechas con huesos de pelícano y de cóndor, y las dejaron en un templo."
+    }
+   ],
+   "image": "anfi",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.55,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Farmers up here grew cotton. Fishermen on the coast needed nets. One side sent cotton down, and the other sent fish up.",
+     "es": "Los agricultores de aquí cultivaban algodón. Los pescadores de la costa necesitaban redes. Unos mandaban algodón hacia abajo y los otros pescado hacia arriba."
+    }
+   ],
+   "image": "ballena",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "So here is one answer. You do not force them. You trade, you play music, and people come.",
+     "es": "Aquí tienes una respuesta. No los obligas. Comercias, tocas música, y la gente viene."
+    }
+   ],
+   "image": "caral",
+   "from": [
+    0.75,
+    0.45,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "More than a thousand years later, far to the north, the Olmecs found another answer, in the swamps of Mexico.",
+     "es": "Más de mil años después, muy al norte, los olmecas encontraron otra respuesta en los pantanos de México."
+    }
+   ],
+   "map": {
+    "year": -1000,
+    "from": [
+     -88,
+     14,
+     3.4
+    ],
+    "to": [
+     -94.4,
+     17.9,
+     5.8
+    ],
+    "marks": [
+     {
+      "at": [
+       -94.76,
+       17.7536
+      ],
+      "label": {
+       "en": "San Lorenzo",
+       "es": "San Lorenzo"
+      }
+     },
+     {
+      "at": [
+       -94.0402,
+       18.1033
+      ],
+      "label": {
+       "en": "La Venta",
+       "es": "La Venta"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 1200 BC",
+     "es": "h. 1200 a. C."
+    }
+   },
+   "chapter": {
+    "en": "The faces",
+    "es": "Las caras"
+   },
+   "music": "06_intenso",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Seventeen heads have been found. Each one has a different face, and a different helmet. These are real men.",
+     "es": "Se han encontrado diecisiete cabezas. Cada una tiene una cara distinta y un casco distinto. Son hombres de verdad."
+    }
+   ],
+   "image": "cab4",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.65
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "Almost certainly, they are kings.",
+     "es": "Casi con toda seguridad, son reyes."
+    }
+   ],
+   "image": "cab2",
+   "from": [
+    0.5,
+    0.42,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.38
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "The stone was dragged for up to 150 kilometres. It took carvers, boatmen, and people to feed all of them. We still do not know exactly how it was done.",
+     "es": "La piedra se arrastró hasta 150 kilómetros. Hicieron falta escultores, barqueros y gente que les diera de comer a todos. Aún no sabemos exactamente cómo lo hicieron."
+    }
+   ],
+   "image": "cab1",
+   "from": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This was a throne. The king sat on top, above the mouth of a cave.",
+     "es": "Esto era un trono. El rey se sentaba encima, sobre la boca de una cueva."
+    }
+   ],
+   "image": "altar",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.6,
+    0.6
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "And at least two of the heads were carved out of old thrones. The seat of a king had become his face.",
+     "es": "Y al menos dos de las cabezas se tallaron en tronos viejos. El asiento de un rey se había convertido en su cara."
+    }
+   ],
+   "image": "cab3",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.1
+  },
+  {
+   "say": [
+    {
+     "en": "They could carve a man like this.",
+     "es": "Eran capaces de tallar a un hombre así."
+    }
+   ],
+   "image": "luchador",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.55
+   ],
+   "music": "02_parejo",
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "Or a face in jade.",
+     "es": "O una cara en jade."
+    }
+   ],
+   "image": "mascara",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.65
+   ],
+   "after": 0.3
+  },
+  {
+   "say": [
+    {
+     "en": "Or lay a great mosaic of green stone, with nearly five hundred blocks, and then bury it, on purpose, where nobody would see it.",
+     "es": "O colocar un gran mosaico de piedra verde, con casi quinientos bloques, y luego enterrarlo a propósito, donde nadie lo viera."
+    }
+   ],
+   "image": "mosaico",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "That is the second answer. You make the king so big that nobody asks.",
+     "es": "Esa es la segunda respuesta. Haces al rey tan grande que nadie pregunta."
+    }
+   ],
+   "image": "cab4",
+   "from": [
+    0.5,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "There was a third way, in the high Andes, at three thousand metres.",
+     "es": "Hubo una tercera manera, en lo alto de los Andes, a tres mil metros."
+    }
+   ],
+   "map": {
+    "year": -900,
+    "from": [
+     -80,
+     -4,
+     3.4
+    ],
+    "to": [
+     -77.3,
+     -9.8,
+     6.2
+    ],
+    "marks": [
+     {
+      "at": [
+       -77.1785,
+       -9.5928
+      ],
+      "label": {
+       "en": "Chavín de Huántar",
+       "es": "Chavín de Huántar"
+      }
+     }
+    ],
+    "date": {
+     "en": "c. 900 BC",
+     "es": "h. 900 a. C."
+    }
+   },
+   "chapter": {
+    "en": "The dark",
+    "es": "La oscuridad"
+   },
+   "music": "09_parejo",
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "At Chavín, the temple is a hill of stone, and it is full of tunnels.",
+     "es": "En Chavín, el templo es una colina de piedra, y está llena de túneles."
+    }
+   ],
+   "image": "chavin",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    0.85
+   ],
+   "after": 0.4
+  },
+  {
+   "say": [
+    {
+     "en": "Imagine that you have walked for weeks. A priest takes you inside. There is no light. Somewhere in the walls, someone blows a shell trumpet.",
+     "es": "Imagina que has caminado durante semanas. Un sacerdote te lleva dentro. No hay luz. En algún lugar, entre los muros, alguien sopla una trompeta de caracola."
+    }
+   ],
+   "image": "chavin2",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.75
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "And at the very centre, in the dark, stands this. Half human, half cat.",
+     "es": "Y en el mismo centro, en la oscuridad, está esto. Mitad humano, mitad felino."
+    }
+   ],
+   "image": "lanzon",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "cut": "hit",
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "The third answer needs no army, either. You show them something that they will never forget.",
+     "es": "La tercera respuesta tampoco necesita un ejército. Les enseñas algo que no olvidarán jamás."
+    }
+   ],
+   "image": "chavin",
+   "from": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 1.0
+  },
+  {
+   "say": [
+    {
+     "en": "Some of the giant heads were damaged, and by 900 BC, the ones at San Lorenzo were under the ground.",
+     "es": "Algunas de las cabezas gigantes fueron dañadas, y hacia el 900 a. C. las de San Lorenzo ya estaban bajo tierra."
+    },
+    {
+     "en": "We do not know the name of even one of those kings.",
+     "es": "No sabemos cómo se llamaba ni uno solo de esos reyes."
+    }
+   ],
+   "image": "cab2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "chapter": {
+    "en": "What is left",
+    "es": "Lo que queda"
+   },
+   "music": "10_parejo",
+   "after": 0.9
+  },
+  {
+   "say": [
+    {
+     "en": "At Caral, nobody carved a face at all. They only left the place where they used to meet.",
+     "es": "En Caral nadie talló ninguna cara. Solo dejaron el lugar donde se reunían."
+    }
+   ],
+   "image": "anfi",
+   "from": [
+    0.7,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Fear can move a stone. So can a king.",
+     "es": "El miedo puede mover una piedra. Un rey, también."
+    },
+    {
+     "en": "But the first people in the Americas to build a city did it with fish, cotton, and thirty-two flutes.",
+     "es": "Pero los primeros que construyeron una ciudad en América lo hicieron con pescado, algodón y treinta y dos flautas."
+    }
+   ],
+   "image": "caral",
+   "from": [
+    0.3,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 4.0
+  }
+ ]
+}
