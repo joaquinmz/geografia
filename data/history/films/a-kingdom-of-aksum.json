@@ -1,0 +1,1191 @@
+{
+ "id": "a-kingdom-of-aksum",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Kingdom of Axum": "#a16207"
+ },
+ "images": {
+  "a16": {
+   "file": "Rome Stele.jpg",
+   "author": "Ondřej Žváček",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "The stone that was in Rome, back in Aksum",
+    "es": "La piedra que estuvo en Roma, de vuelta en Aksum"
+   }
+  },
+  "r60": {
+   "file": "Ethiopian obelisk in Rome 1960.jpg",
+   "author": "Bair175",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The stone in Rome, about 1960",
+    "es": "La piedra en Roma, hacia 1960"
+   }
+  },
+  "r02": {
+   "file": "2 giugno 2002-Axum.JPG",
+   "author": "Lalupa",
+   "license": "Public domain",
+   "caption": {
+    "en": "Rome, 2 June 2002, a few days after the lightning",
+    "es": "Roma, 2 de junio de 2002, pocos días después del rayo"
+   }
+  },
+  "a02": {
+   "file": "Aksum obelisk.jpg",
+   "author": "Tesfawel",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The two that are standing, Aksum",
+    "es": "Las dos que siguen en pie, Aksum"
+   }
+  },
+  "a15": {
+   "file": "The North Stelae Park, Axum, Ethiopia (2812686646).jpg",
+   "author": "A. Davey from Where I Live Now: Pacific Northwest",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The biggest one, on the ground",
+    "es": "La más grande, en el suelo"
+   }
+  },
+  "a21": {
+   "file": "ET Axum asv2018-01 img41 Stelae Park.jpg",
+   "author": "A.Savin",
+   "license": "FAL",
+   "caption": {
+    "en": "The field of the stones, Aksum",
+    "es": "El campo de las piedras, Aksum"
+   }
+  },
+  "co1": {
+   "file": "AXUM. Ezanas. Circa 330-360.jpg",
+   "author": "CNG Coins",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "King Ezana, with a cross over his head",
+    "es": "El rey Ezana, con una cruz encima de la cabeza"
+   }
+  },
+  "co2": {
+   "file": "Ousas.jpg",
+   "author": "Classical Numismatic Group",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A gold coin of Aksum",
+    "es": "Una moneda de oro de Aksum"
+   }
+  },
+  "a06": {
+   "file": "Garima-Gospels-completed-project-2.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Garima Gospels",
+    "es": "Los Evangelios de Garima"
+   }
+  },
+  "a03": {
+   "file": "Hijra Abyssinia (Rashid ad-Din).jpg",
+   "author": "Rashid-al-Din Hamadani",
+   "license": "Public domain",
+   "caption": {
+    "en": "The king of Aksum and the Muslims, in a book of the 14th century",
+    "es": "El rey de Aksum y los musulmanes, en un libro del siglo XIV"
+   }
+  },
+  "a04": {
+   "file": "ET Axum asv2018-01 img45 Dungur.jpg",
+   "author": "A.Savin",
+   "license": "FAL",
+   "caption": {
+    "en": "Ruins of a great house, Aksum",
+    "es": "Ruinas de una gran casa, Aksum"
+   }
+  },
+  "a17": {
+   "file": "Axumite Palace (2827701317).jpg",
+   "author": "A. Davey from Where I Live Now: Pacific Northwest",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "A model of a palace of Aksum",
+    "es": "Maqueta de un palacio de Aksum"
+   }
+  },
+  "a10": {
+   "file": "Aksum, chiesa nuova di santa maria di zion, costruita da haile selassie negli anni '60, esterno 00,0.jpg",
+   "author": "Sailko",
+   "license": "CC BY 3.0",
+   "caption": {
+    "en": "The church of Saint Mary of Zion, Aksum",
+    "es": "La iglesia de Santa María de Sion, Aksum"
+   }
+  },
+  "a22": {
+   "file": "Small Steles near Aksum.jpg",
+   "author": "Autor desconocido",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Stones without a name, near Aksum",
+    "es": "Piedras sin nombre, cerca de Aksum"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Rome, May 2002. There is a storm. The lightning looks for the highest thing in the square, and it hits a stone twenty-four metres tall.",
+     "es": "Roma, mayo de 2002. Hay tormenta. El rayo busca lo más alto de la plaza, y le da a una piedra de veinticuatro metros."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     14,
+     41,
+     4.5
+    ],
+    "to": [
+     12.49,
+     41.7,
+     6.5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "2002",
+     "es": "2002"
+    },
+    "marks": [
+     {
+      "at": [
+       12.49,
+       41.88
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Pieces of it fall on the ground. And Italy has a problem. Because the stone isn't Italian. They promised to give it back fifty-five years ago.",
+     "es": "Caen trozos al suelo. Y a Italia se le presenta un problema. Porque la piedra no es italiana. Prometieron devolverla hace cincuenta y cinco años."
+    }
+   ],
+   "image": "r02",
+   "from": [
+    0.46,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.45,
+    0.45
+   ],
+   "after": 1
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Aksum",
+    "es": "Aksum"
+   },
+   "subtitle": {
+    "en": "The door that doesn't open",
+    "es": "La puerta que no se abre"
+   },
+   "image": "a16",
+   "from": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.85,
+    0.35
+   ],
+   "after": 4.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Look at it from below. It has a door. It has windows, and floors, one on top of another. It's a building. But it is all one stone. The door doesn't open.",
+     "es": "Mírala desde abajo. Tiene una puerta. Tiene ventanas, y pisos, uno encima de otro. Es un edificio. Pero es todo una sola piedra. La puerta no se abre."
+    }
+   ],
+   "image": "a16",
+   "from": [
+    0.5,
+    0.88,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Houses for the dead",
+    "es": "Casas para los muertos"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "It comes from here. From the mountains in the north of Ethiopia. From a kingdom that almost nobody studies at school.",
+     "es": "Viene de aquí. De las montañas del norte de Etiopía. De un reino que casi nadie estudia en el colegio."
+    }
+   ],
+   "map": {
+    "year": 300,
+    "from": [
+     30,
+     25,
+     2.6
+    ],
+    "to": [
+     40,
+     15,
+     5
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 300 AD",
+     "es": "Hacia el año 300"
+    },
+    "marks": [
+     {
+      "at": [
+       38.72,
+       14.13
+      ],
+      "label": {
+       "en": "Aksum",
+       "es": "Aksum"
+      }
+     },
+     {
+      "at": [
+       39.66,
+       15.28
+      ],
+      "label": {
+       "en": "Adulis",
+       "es": "Adulis"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "A prophet from Persia, called Mani, made a list of the four great powers of the world. Persia. Rome. China. And the fourth was this one.",
+     "es": "Un profeta de Persia, que se llamaba Mani, hizo una lista de las cuatro grandes potencias del mundo. Persia. Roma. China. Y la cuarta era esta."
+    }
+   ],
+   "map": {
+    "year": 300,
+    "from": [
+     60,
+     30,
+     2
+    ],
+    "to": [
+     44,
+     20,
+     3.4
+    ],
+    "clear": 1,
+    "marks": [
+     {
+      "at": [
+       12.49,
+       41.88
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     },
+     {
+      "at": [
+       44.58,
+       33.09
+      ],
+      "label": {
+       "en": "Persia",
+       "es": "Persia"
+      }
+     },
+     {
+      "at": [
+       38.72,
+       14.13
+      ],
+      "label": {
+       "en": "Aksum",
+       "es": "Aksum"
+      }
+     }
+    ]
+   },
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They had a port, on the Red Sea. The ships that went from the Roman world to India stopped there. They took away ivory, and gold. And they brought silk and spices.",
+     "es": "Tenían un puerto en el mar Rojo. Allí paraban los barcos que iban del mundo romano a la India. Se llevaban marfil y oro. Y traían seda y especias."
+    }
+   ],
+   "map": {
+    "year": 300,
+    "from": [
+     36,
+     22,
+     4
+    ],
+    "to": [
+     48,
+     15,
+     4
+    ],
+    "clear": 1,
+    "route": [
+     [
+      [
+       32.55,
+       29.97
+      ],
+      [
+       36,
+       24
+      ],
+      [
+       38.8,
+       18.5
+      ],
+      [
+       39.66,
+       15.28
+      ],
+      [
+       43,
+       12.8
+      ],
+      [
+       51.5,
+       12.5
+      ],
+      [
+       62,
+       15
+      ],
+      [
+       72.5,
+       18.5
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       39.66,
+       15.28
+      ],
+      "label": {
+       "en": "Adulis",
+       "es": "Adulis"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is one of their kings. In gold, and with his name in Greek, so that it could be read in the ports. In Africa, hardly anybody else had coins of their own.",
+     "es": "Este es uno de sus reyes. En oro, y con el nombre en griego, para que se leyera en los puertos. En África, casi nadie más tenía moneda propia."
+    }
+   ],
+   "image": "co2",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.51,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And when an important person died, they put up a stone for them. There are more than a hundred here. Below, in the dark, was the tomb. And above, the house. As tall as you could pay for.",
+     "es": "Y cuando moría alguien importante, le ponían una piedra. Aquí hay más de cien. Abajo, a oscuras, estaba la tumba. Y arriba, la casa. Tan alta como te la pudieras pagar."
+    }
+   ],
+   "image": "a21",
+   "from": [
+    0.75,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The house was a copy of the real ones. This is what they were like, more or less. Only that the real ones had two floors at most. The stone ones have many more. For death, people exaggerate.",
+     "es": "La casa era una copia de las de verdad. Eran así, más o menos. Solo que las de verdad tenían dos pisos como mucho. Las de piedra tienen muchos más. Para la muerte, se exagera."
+    }
+   ],
+   "image": "a17",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Somebody wanted to go further than anybody else. Thirty-three metres. More than five hundred tonnes. As far as we know, nobody in the ancient world ever tried to stand up a bigger stone.",
+     "es": "Hubo quien quiso llegar más lejos que nadie. Treinta y tres metros. Más de quinientas toneladas. Que sepamos, nadie en la Antigüedad intentó poner de pie una piedra más grande."
+    }
+   ],
+   "image": "a15",
+   "from": [
+    0.35,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.6,
+    0.65,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "There it is. We don't know if it fell on the first day, or if somebody pulled it down later. But look at the size of the people.",
+     "es": "Ahí está. No sabemos si se cayó el primer día, o si alguien la tiró más tarde. Pero fíjate en el tamaño de la gente."
+    }
+   ],
+   "image": "a15",
+   "from": [
+    0.3,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.17,
+    0.68,
+    0.4
+   ],
+   "after": 1.2,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Then a king called Ezana changed something very small. Over his head, on the coins, there used to be the moon. He took it off. And he put a cross.",
+     "es": "Después, un rey que se llamaba Ezana cambió una cosa muy pequeña. En las monedas, encima de la cabeza del rey, había una luna. La quitó. Y puso una cruz."
+    }
+   ],
+   "image": "co1",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.44,
+    0.35
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The cross",
+    "es": "La cruz"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They say it was because of his teacher. A boy from the Roman world, who was taken as a slave and ended up bringing up the king's children. It was in the fourth century. Most of Europe wasn't Christian yet.",
+     "es": "Cuentan que fue por su maestro. Un chico del mundo romano, al que hicieron esclavo, y que acabó educando a los hijos del rey. Era el siglo cuarto. Casi toda Europa seguía sin ser cristiana."
+    }
+   ],
+   "image": "a06",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.26,
+    0.33,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The letters were theirs too. This book is about fifteen hundred years old. In the churches of Ethiopia they still read those letters, out loud.",
+     "es": "Las letras también eran suyas. Este libro tiene unos mil quinientos años. En las iglesias de Etiopía todavía se leen esas letras, en voz alta."
+    }
+   ],
+   "image": "a06",
+   "from": [
+    0.72,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.72,
+    0.4,
+    0.45
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "And one day, around 615, some people arrived from the other side of the sea. Eighty men, or a few more, and their families. They came from Mecca. They were running away.",
+     "es": "Y un día, hacia el año 615, llegó gente del otro lado del mar. Ochenta hombres y pico, con sus familias. Venían de La Meca. Venían huyendo."
+    }
+   ],
+   "map": {
+    "year": 600,
+    "from": [
+     41,
+     21,
+     5
+    ],
+    "to": [
+     40,
+     17,
+     5.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 615",
+     "es": "Hacia 615"
+    },
+    "route": [
+     [
+      [
+       39.83,
+       21.42
+      ],
+      [
+       39.2,
+       20.6
+      ],
+      [
+       39.3,
+       18
+      ],
+      [
+       39.66,
+       15.28
+      ],
+      [
+       38.72,
+       14.13
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       39.83,
+       21.42
+      ],
+      "label": {
+       "en": "Mecca",
+       "es": "La Meca"
+      }
+     },
+     {
+      "at": [
+       38.72,
+       14.13
+      ],
+      "label": {
+       "en": "Aksum",
+       "es": "Aksum"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The door that did open",
+    "es": "La puerta que sí se abrió"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They followed a new prophet, called Muhammad, and in their city they were being persecuted for it. He himself had sent them here. He said that there was a king in this land who was fair.",
+     "es": "Seguían a un profeta nuevo, Mahoma, y en su ciudad los perseguían por eso. Él mismo los había mandado aquí. Decía que en esta tierra había un rey justo."
+    }
+   ],
+   "image": "a03",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.37,
+    0.6,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But behind them came two men from Mecca, with presents of the best leather, for the king and for his generals. They want them back.",
+     "es": "Pero detrás venían dos hombres de La Meca, con regalos del mejor cuero, para el rey y para sus generales. Quieren que se los devuelva."
+    }
+   ],
+   "image": "a03",
+   "from": [
+    0.82,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are the king. What do you do?",
+     "es": "Eres el rey. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Hand them over",
+       "es": "Entregarlos"
+      },
+      "echo": {
+       "en": "They are not your people. And Mecca buys and sells a lot.",
+       "es": "No son los tuyos. Y con La Meca se hacen buenos negocios."
+      }
+     },
+     {
+      "text": {
+       "en": "Throw them all out",
+       "es": "Echar a todos"
+      },
+      "echo": {
+       "en": "No trouble. And no justice either.",
+       "es": "Te quitas el problema. Y la justicia."
+      }
+     },
+     {
+      "text": {
+       "en": "Hear them first",
+       "es": "Oírlos primero"
+      },
+      "echo": {
+       "en": "That is what he did. He asked them what they believed in.",
+       "es": "Eso hizo él. Les preguntó en qué creían."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "One of them stood up. And instead of defending himself, he recited what their book says about Mary, the mother of Jesus. The tradition says that the king wept.",
+     "es": "Uno se puso de pie. Y, en vez de defenderse, recitó lo que dice su libro de María, la madre de Jesús. Cuenta la tradición que el rey lloró."
+    }
+   ],
+   "image": "a03",
+   "from": [
+    0.38,
+    0.55,
+    0.8
+   ],
+   "to": [
+    0.59,
+    0.5,
+    1
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Go, he told them. You are safe in my country.",
+     "es": "Marchaos tranquilos, les dijo. En mi país estáis a salvo."
+    }
+   ],
+   "image": "a03",
+   "from": [
+    0.59,
+    0.5,
+    1
+   ],
+   "to": [
+    0.59,
+    0.42,
+    0.8
+   ],
+   "after": 1.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Within a few years, everything had changed. Persians and Arabs ruled the sea, and the ships stopped calling. The land was tired. Aksum got smaller and smaller, until it was a town with a lot of stones.",
+     "es": "En pocos años cambió todo. En el mar mandaban persas y árabes, y los barcos dejaron de parar. La tierra estaba agotada. Aksum se fue haciendo pequeña, hasta ser un pueblo con muchas piedras."
+    }
+   ],
+   "image": "a04",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.55,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The stone that went away",
+    "es": "La piedra que se fue"
+   },
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "A holy one, though. In this church, they say, is the Ark of the Covenant. They don't show it to anyone. You will have to believe it.",
+     "es": "Eso sí, un pueblo santo. En esta iglesia, dicen, está el Arca de la Alianza. No se la enseñan a nadie. Tendrás que creértelo."
+    }
+   ],
+   "image": "a10",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Very near here, in 1896, Ethiopia had beaten an Italian army. Forty years later Mussolini came back, with planes, and with gas. And he wanted a souvenir.",
+     "es": "Muy cerca de aquí, en 1896, Etiopía había derrotado a un ejército italiano. Cuarenta años después, Mussolini volvió, con aviones y con gas. Y quiso llevarse un recuerdo."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     30,
+     28,
+     3
+    ],
+    "to": [
+     38.9,
+     14.6,
+     6.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1936",
+     "es": "1936"
+    },
+    "marks": [
+     {
+      "at": [
+       38.72,
+       14.13
+      ],
+      "label": {
+       "en": "Aksum",
+       "es": "Aksum"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "cut": "hit",
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The second biggest stone was on the ground, broken. They took it to the sea in lorries. It took them two months. And in October 1937 it was standing in Rome, in front of the ministry of the colonies.",
+     "es": "La segunda piedra más grande estaba en el suelo, rota. La bajaron al mar en camiones. Tardaron dos meses. Y en octubre de 1937 estaba de pie en Roma, delante del ministerio de las colonias."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     36,
+     18,
+     5
+    ],
+    "to": [
+     24,
+     32,
+     3.1
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1937",
+     "es": "1937"
+    },
+    "route": [
+     [
+      [
+       38.72,
+       14.13
+      ],
+      [
+       39.45,
+       15.61
+      ],
+      [
+       38.5,
+       19
+      ],
+      [
+       33.5,
+       27.5
+      ],
+      [
+       32.4,
+       31.3
+      ],
+      [
+       24,
+       34.5
+      ],
+      [
+       16,
+       37.3
+      ],
+      [
+       14.25,
+       40.85
+      ],
+      [
+       12.49,
+       41.88
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       38.72,
+       14.13
+      ],
+      "label": {
+       "en": "Aksum",
+       "es": "Aksum"
+      }
+     },
+     {
+      "at": [
+       12.49,
+       41.88
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1947, Italy signed that it would give it back. In 1956 they signed again. And in 1997, again. Meanwhile, in that ministry they had put the United Nations organisation against hunger. With the stolen stone at the door.",
+     "es": "En 1947, Italia firmó que la devolvía. En 1956 lo volvió a firmar. Y en 1997, otra vez. Mientras, en aquel ministerio habían puesto la organización de la ONU contra el hambre. Con la piedra robada en la puerta."
+    }
+   ],
+   "image": "r60",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.65,
+    0.65
+   ],
+   "after": 0.8,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "After the lightning, there are no excuses left. But the old road is no good any more, and the port is in another country, which isn't on speaking terms with Ethiopia. And the stone weighs more than a hundred and fifty tonnes.",
+     "es": "Después del rayo ya no quedan excusas. Pero la carretera de entonces ya no sirve, y el puerto está en otro país, que no se habla con Etiopía. Y la piedra pesa más de ciento cincuenta toneladas."
+    }
+   ],
+   "image": "a02",
+   "from": [
+    0.77,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.77,
+    0.45,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "How do you get it home?",
+     "es": "¿Cómo la llevas a casa?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Cut it up, and fly",
+       "es": "Cortarla, y en avión"
+      },
+      "echo": {
+       "en": "Yes. In three, through the joints of 1937.",
+       "es": "Sí. En tres, por las juntas de 1937."
+      }
+     },
+     {
+      "text": {
+       "en": "Make a copy for them",
+       "es": "Hacerles una copia"
+      },
+      "echo": {
+       "en": "Would you accept it?",
+       "es": "¿Tú la aceptarías?"
+      }
+     },
+     {
+      "text": {
+       "en": "Leave it in Rome",
+       "es": "Dejarla en Roma"
+      },
+      "echo": {
+       "en": "For fifty years, that was the plan.",
+       "es": "Durante cincuenta años, ese fue el plan."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They had to make the runway longer. And since the airport had no lights, you could only land at dawn. On the nineteenth of April 2005, with the sun coming up, one of the biggest planes in the world appeared over Aksum.",
+     "es": "Hubo que alargar la pista. Y como el aeropuerto no tenía luces, solo se podía aterrizar al amanecer. El 19 de abril de 2005, con el sol saliendo, apareció sobre Aksum uno de los aviones más grandes del mundo."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     20,
+     34,
+     3.4
+    ],
+    "to": [
+     37.5,
+     16,
+     5.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "19 April 2005",
+     "es": "19 de abril de 2005"
+    },
+    "route": [
+     [
+      [
+       12.49,
+       41.88
+      ],
+      [
+       20.07,
+       32.1
+      ],
+      [
+       38.72,
+       14.13
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       12.49,
+       41.88
+      ],
+      "label": {
+       "en": "Rome",
+       "es": "Roma"
+      }
+     },
+     {
+      "at": [
+       38.72,
+       14.13
+      ],
+      "label": {
+       "en": "Aksum",
+       "es": "Aksum"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Home",
+    "es": "A casa"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "There were priests singing, and children in the streets. Not everybody was so happy. A retired teacher told a journalist that food should come first. He was right too.",
+     "es": "Había sacerdotes cantando, y niños por las calles. No todos estaban tan contentos. Un maestro jubilado le dijo a un periodista que primero iba la comida. También tenía razón."
+    }
+   ],
+   "image": "a10",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.6,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And when they were getting the ground ready, to put it up, they found that it was full of tombs that nobody had known about. The houses of stone still had somebody at home.",
+     "es": "Y al preparar el terreno para levantarla, vieron que debajo estaba lleno de tumbas que nadie conocía. En las casas de piedra todavía había alguien."
+    }
+   ],
+   "image": "a22",
+   "from": [
+    0.9,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.78,
+    0.5,
+    0.9
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "In 2008 they stood it up again, next to the others. Nobody had seen it like that there for centuries.",
+     "es": "En 2008 la pusieron de pie, al lado de las otras. Allí no la había visto nadie así en siglos."
+    }
+   ],
+   "image": "a02",
+   "from": [
+    0.35,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.77,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It has a door, windows and a lot of floors, and nobody has ever gone in. But there was a time when somebody knocked at the door of this kingdom, with nothing. And that one did open.",
+     "es": "Tiene una puerta, ventanas y un montón de pisos, y nunca ha entrado nadie. Pero hubo un día en que alguien llamó a la puerta de este reino, sin nada. Y esa sí se abrió."
+    }
+   ],
+   "image": "a16",
+   "from": [
+    0.5,
+    0.88,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.5,
+   "music": "10_parejo"
+  }
+ ]
+}

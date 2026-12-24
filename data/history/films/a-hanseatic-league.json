@@ -128,20 +128,15 @@
    "after": 0.8
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "The Hanseatic League",
-    "La Liga Hanseática"
-   ],
-   "subtitle": [
-    "The power that didn't exist",
-    "La potencia que no existía"
-   ],
+   "say": [],
+   "title": {
+    "en": "The Hanseatic League",
+    "es": "La Liga Hanseática"
+   },
+   "subtitle": {
+    "en": "The power that didn't exist",
+    "es": "La potencia que no existía"
+   },
    "image": "hol",
    "from": [
     0.5,
@@ -153,7 +148,7 @@
     0.45,
     0.75
    ],
-   "after": 0.6,
+   "after": 4.6,
    "music": "05_intenso"
   },
   {

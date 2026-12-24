@@ -1,0 +1,911 @@
+{
+ "id": "a-caral-supe-civilization",
+ "voice": "kokoro bm_george",
+ "heroes": {},
+ "images": {
+  "p1": {
+   "file": "PeruCaral01.jpg",
+   "author": "Håkan Svensson Xauxa",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "Caral, in the Supe valley, Peru",
+    "es": "Caral, en el valle de Supe, Perú"
+   }
+  },
+  "p2": {
+   "file": "PeruCaral14.jpg",
+   "author": "Håkan Svensson Xauxa",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "A standing stone in Caral",
+    "es": "Una piedra clavada en Caral"
+   }
+  },
+  "p3": {
+   "file": "PeruCaral15.jpg",
+   "author": "Håkan Svensson Xauxa",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "A pyramid being dug out",
+    "es": "Una pirámide a medio excavar"
+   }
+  },
+  "p4": {
+   "file": "PeruCaral20.jpg",
+   "author": "Håkan Svensson Xauxa",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "A street in Caral",
+    "es": "Una calle de Caral"
+   }
+  },
+  "p5": {
+   "file": "PeruCaral21.jpg",
+   "author": "Håkan Svensson Xauxa",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "An altar for the fire",
+    "es": "Un altar para el fuego"
+   }
+  },
+  "p6": {
+   "file": "PeruCaral22.jpg",
+   "author": "Håkan Svensson Xauxa",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "Bags of stones inside a pyramid",
+    "es": "Bolsas de piedras dentro de una pirámide"
+   }
+  },
+  "p7": {
+   "file": "PeruCaral24.jpg",
+   "author": "Håkan Svensson Xauxa",
+   "license": "CC BY 2.5",
+   "caption": {
+    "en": "A staircase in Caral",
+    "es": "Una escalera de Caral"
+   }
+  },
+  "p8": {
+   "file": "Caral - Caza - Ballena.jpg",
+   "author": "Eniol",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A whale bone",
+    "es": "Un hueso de ballena"
+   }
+  },
+  "p9": {
+   "file": "Ruth Shady en Caral 2014.JPG",
+   "author": "Ruth Madelen Luna Cruz",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Ruth Shady in Caral",
+    "es": "Ruth Shady en Caral"
+   }
+  },
+  "pa": {
+   "file": "Caral 9.jpg",
+   "author": "KyleThayer",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The pyramids of Caral",
+    "es": "Las pirámides de Caral"
+   }
+  },
+  "q3": {
+   "file": "Pirámide Mayor - Caral.jpg",
+   "author": "Soto Caldaa Cesar",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The Great Pyramid of Caral",
+    "es": "La Pirámide Mayor de Caral"
+   }
+  },
+  "q4": {
+   "file": "Elementos encontrados en la ciudadela de Caral 02.jpg",
+   "author": "Mayumitorres",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "How the bags were: full, and empty",
+    "es": "Cómo eran las bolsas: llena, y vacía"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Peru, 1994. An archaeologist called Ruth Shady is walking along a dry valley. In front of her there are some hills. Everybody knows that they are hills. But she stops.",
+     "es": "Perú, 1994. Una arqueóloga que se llama Ruth Shady camina por un valle seco. Delante tiene unas colinas. Todo el mundo sabe que son colinas. Pero ella se para."
+    }
+   ],
+   "image": "p1",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They are too well made.",
+     "es": "Están demasiado bien hechas."
+    }
+   ],
+   "image": "p1",
+   "from": [
+    0.6,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.72,
+    0.45,
+    0.55
+   ],
+   "after": 1
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Caral",
+    "es": "Caral"
+   },
+   "subtitle": {
+    "en": "What is in the bag",
+    "es": "Lo que hay en la bolsa"
+   },
+   "image": "pa",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "There was a whole city down there. Pyramids, squares, streets. And nobody knew when it was from. There was something missing, something that archaeologists use to date almost everything. There wasn't a single piece of pottery.",
+     "es": "Ahí debajo había una ciudad entera. Pirámides, plazas, calles. Y nadie sabía de cuándo era. Faltaba una cosa, la que usan los arqueólogos para fechar casi todo. No había ni un trozo de cerámica."
+    }
+   ],
+   "image": "p4",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.85
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The city without pots",
+    "es": "La ciudad sin cacharros"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "She began to dig in 1996, with almost no money. She slept in a tent. The water made her workers ill. And the ones who were digging were soldiers, lent by a base nearby.",
+     "es": "Empezó a cavar en 1996, casi sin dinero. Dormía en una tienda de campaña. El agua ponía enfermos a los obreros. Y los que cavaban eran soldados, prestados por un cuartel de al lado."
+    }
+   ],
+   "image": "p9",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.53,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And inside the biggest pyramid they found this. Bags. Someone had woven them out of reeds, had filled them with stones, had carried them on their back, and had left them there. With the bag and everything.",
+     "es": "Y dentro de la pirámide más grande encontraron esto. Bolsas. Alguien las había tejido con juncos, las había llenado de piedras, las había cargado a la espalda, y las había dejado allí. Con bolsa y todo."
+    }
+   ],
+   "image": "p6",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.5,
+    0.75
+   ],
+   "after": 0.6,
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Stones have no age. But a reed does. It lives for one year, somebody cuts it, and from that day on it's a clock.",
+     "es": "Una piedra no tiene edad. Pero un junco sí. Vive un año, alguien lo corta, y desde ese día es un reloj."
+    }
+   ],
+   "image": "q4",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.7
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "How old is the bag? Before you go on, bet.",
+     "es": "¿Cuántos años tiene la bolsa? Antes de seguir, apuesta."
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Five hundred. It is from the Incas",
+       "es": "Quinientos. Es de los incas"
+      },
+      "echo": {
+       "en": "Much older. The Incas are almost yesterday.",
+       "es": "Mucho más. Los incas son casi ayer."
+      }
+     },
+     {
+      "text": {
+       "en": "Two thousand. Like the Romans",
+       "es": "Dos mil. Como los romanos"
+      },
+      "echo": {
+       "en": "Go on. Further back.",
+       "es": "Sigue. Más atrás."
+      }
+     },
+     {
+      "text": {
+       "en": "Four thousand six hundred",
+       "es": "Cuatro mil seiscientos"
+      },
+      "echo": {
+       "en": "Yes. And nobody expected it.",
+       "es": "Sí. Y no se lo esperaba nadie."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They sent the reeds to be dated in the United States. The answer came in December 2000. The one who opened it says that he was in hysterics for three days.",
+     "es": "Mandaron los juncos a fechar a Estados Unidos. La respuesta llegó en diciembre de 2000. El que la abrió cuenta que estuvo tres días histérico."
+    }
+   ],
+   "map": {
+    "year": 1980,
+    "from": [
+     -88,
+     15,
+     2.6
+    ],
+    "to": [
+     -85,
+     30,
+     3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "December 2000",
+     "es": "Diciembre de 2000"
+    },
+    "route": [
+     [
+      [
+       -77.52,
+       -10.89
+      ],
+      [
+       -82,
+       10
+      ],
+      [
+       -86,
+       28
+      ],
+      [
+       -87.6,
+       41.9
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -77.52,
+       -10.89
+      ],
+      "label": {
+       "en": "Caral",
+       "es": "Caral"
+      }
+     },
+     {
+      "at": [
+       -87.6,
+       41.9
+      ],
+      "label": {
+       "en": "Chicago",
+       "es": "Chicago"
+      }
+     }
+    ]
+   },
+   "after": 0.4,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Two thousand six hundred before Christ. When in Egypt they were building the pyramids, here they were building these. And neither knew that the other existed.",
+     "es": "Dos mil seiscientos antes de Cristo. Cuando en Egipto levantaban las pirámides, aquí levantaban estas. Y ninguno sabía que el otro existía."
+    }
+   ],
+   "map": {
+    "year": -2600,
+    "from": [
+     -25,
+     5,
+     1.8
+    ],
+    "to": [
+     -70,
+     -5,
+     2.2
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 2600 BC",
+     "es": "Hacia 2600 a. C."
+    },
+    "marks": [
+     {
+      "at": [
+       31.13,
+       29.98
+      ],
+      "label": {
+       "en": "Egypt",
+       "es": "Egipto"
+      }
+     },
+     {
+      "at": [
+       -77.52,
+       -10.89
+      ],
+      "label": {
+       "en": "Caral",
+       "es": "Caral"
+      }
+     }
+    ]
+   },
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "It was the oldest city in America. By far. So the question is another one. Why here? It almost never rains. There's sand, and there's a small river.",
+     "es": "Era la ciudad más antigua de América. Con diferencia. Así que la pregunta es otra. ¿Por qué aquí? Casi nunca llueve. Hay arena, y hay un río pequeño."
+    }
+   ],
+   "image": "p2",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.85
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Why here",
+    "es": "Por qué aquí"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The answer is in the rubbish. Caral is in the desert, more than twenty kilometres from the sea. And the bones in its rubbish are almost all from the sea. Anchovies. Sardines. Mussels.",
+     "es": "La respuesta está en la basura. Caral está en el desierto, a más de veinte kilómetros del mar. Y los huesos de su basura son casi todos del mar. Anchoas. Sardinas. Mejillones."
+    }
+   ],
+   "map": {
+    "year": -2600,
+    "from": [
+     -77.6,
+     -11,
+     7.5
+    ],
+    "to": [
+     -77.6,
+     -10.85,
+     9.3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 2600 BC",
+     "es": "Hacia 2600 a. C."
+    },
+    "route": [
+     [
+      [
+       -77.74,
+       -10.81
+      ],
+      [
+       -77.65,
+       -10.83
+      ],
+      [
+       -77.52,
+       -10.89
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -77.52,
+       -10.89
+      ],
+      "label": {
+       "en": "Caral",
+       "es": "Caral"
+      }
+     },
+     {
+      "at": [
+       -77.74,
+       -10.81
+      ],
+      "label": {
+       "en": "The fishermen",
+       "es": "Los pescadores"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "On the coast there was fish, more than they could eat. But to catch it you need nets. And in Caral they didn't have the sea. They had cotton.",
+     "es": "En la costa había pescado, más del que se podían comer. Pero para cogerlo hacen falta redes. Y en Caral no tenían mar. Tenían algodón."
+    }
+   ],
+   "image": "p8",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.45,
+    0.7
+   ],
+   "after": 0.5
+  },
+  {
+   "say": [
+    {
+     "en": "The farmers of Caral grew the cotton that the fishermen needed to make the nets.",
+     "es": "Los campesinos de Caral cultivaban el algodón que los pescadores necesitaban para hacer las redes."
+    }
+   ],
+   "image": "p9",
+   "from": [
+    0.53,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.54,
+    0.27,
+    0.42
+   ],
+   "after": 0.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "That's how Ruth Shady explains it. Some had the net, and the others had the fish. Neither could manage alone. From that, she thinks, a city was born.",
+     "es": "Así lo explica Ruth Shady. Unos tenían la red, y otros tenían el pez. Ninguno podía solo. De eso, cree ella, nació una ciudad."
+    }
+   ],
+   "image": "p4",
+   "from": [
+    0.7,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.35,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Now look at what isn't here. In the old cities of the world there's nearly always a wall. And weapons. And a picture of a king hitting someone on the head.",
+     "es": "Ahora mira lo que no hay. En las ciudades antiguas del mundo casi siempre hay una muralla. Y armas. Y un dibujo de un rey pegándole a alguien en la cabeza."
+    }
+   ],
+   "image": "p7",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.55,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "What isn't there",
+    "es": "Lo que no hay"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Here they haven't found that. They've found seeds of coca from the jungle, necklaces of shell. And in a round square, all together, thirty-two flutes. They had made them from the bones of pelicans and condors.",
+     "es": "Aquí no lo han encontrado. Han encontrado semillas de coca de la selva, collares de caracol. Y en una plaza redonda, todas juntas, treinta y dos flautas. Las habían hecho con huesos de pelícano y de cóndor."
+    }
+   ],
+   "image": "p5",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.45,
+    0.7
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "Not everybody agrees about everything. The scientists from Chicago who dated the reeds ended up in the newspapers as the discoverers of Caral. Ruth Shady had been there for years. One of them had to write a letter to put it right.",
+     "es": "No todos están de acuerdo en todo. Los científicos de Chicago que fecharon los juncos acabaron en los periódicos como los descubridores de Caral. Ruth Shady llevaba allí años. Uno de ellos tuvo que escribir una carta para aclararlo."
+    }
+   ],
+   "image": "p3",
+   "from": [
+    0.75,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.85
+   ],
+   "after": 0.6,
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The city was alive for almost a thousand years. When a building got old they didn't knock it down. They filled it with bags of stones, and built the new one on top. Like someone putting something away.",
+     "es": "La ciudad vivió casi mil años. Cuando un edificio se hacía viejo, no lo tiraban. Lo llenaban de bolsas de piedras, y hacían el nuevo encima. Como quien guarda algo."
+    }
+   ],
+   "image": "q3",
+   "from": [
+    0.15,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The drought",
+    "es": "La sequía"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And then it stopped raining in the mountains. Some four thousand two hundred years ago, the river began to dry up. For years. Perhaps for generations.",
+     "es": "Y entonces dejó de llover en las montañas. Hace unos cuatro mil doscientos años, el río empezó a secarse. Durante años. Quizá durante generaciones."
+    }
+   ],
+   "image": "p2",
+   "from": [
+    0.55,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.65,
+    0.55
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You live in Caral. There is no water, and there is no food. What do you do?",
+     "es": "Vives en Caral. No hay agua, y no hay comida. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "We take it from our neighbours",
+       "es": "Se la quitamos a los vecinos"
+      },
+      "echo": {
+       "en": "That is what a lot of cities did. Here they have found no signs of it.",
+       "es": "Eso hicieron muchas ciudades. Aquí no han encontrado señales."
+      }
+     },
+     {
+      "text": {
+       "en": "We stay and we pray",
+       "es": "Nos quedamos y rezamos"
+      },
+      "echo": {
+       "en": "Perhaps some did. But the city ended up empty.",
+       "es": "Quizá algunos. Pero la ciudad acabó vacía."
+      }
+     },
+     {
+      "text": {
+       "en": "We leave, but first we tidy up",
+       "es": "Nos vamos, pero antes recogemos"
+      },
+      "echo": {
+       "en": "That is what they did.",
+       "es": "Eso hicieron."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "They covered some of their buildings with care, and they left. They went to other places, near the river, near the sea. And there they made cities like the one they had left. Without a war, as far as we know.",
+     "es": "Taparon con cuidado algunos de sus edificios, y se fueron. A otros sitios, cerca del río, cerca del mar. Y allí hicieron ciudades como la que habían dejado. Sin una guerra, que sepamos."
+    }
+   ],
+   "map": {
+    "year": -2000,
+    "from": [
+     -77.5,
+     -10.95,
+     8
+    ],
+    "to": [
+     -77.5,
+     -10.95,
+     8.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1800 BC",
+     "es": "Hacia 1800 a. C."
+    },
+    "route": [
+     [
+      [
+       -77.52,
+       -10.89
+      ],
+      [
+       -77.42,
+       -10.9
+      ],
+      [
+       -77.36,
+       -10.93
+      ]
+     ],
+     [
+      [
+       -77.52,
+       -10.89
+      ],
+      [
+       -77.58,
+       -10.97
+      ],
+      [
+       -77.61,
+       -11.02
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       -77.52,
+       -10.89
+      ],
+      "label": {
+       "en": "Caral",
+       "es": "Caral"
+      }
+     },
+     {
+      "at": [
+       -77.61,
+       -11.02
+      ],
+      "label": {
+       "en": "Vichama",
+       "es": "Vichama"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In one of them, Vichama, they made a wall so as not to forget. There are thin bodies on it, with all their ribs showing. And higher up there's a toad, with human hands, and lightning touching its head. It is the rain, coming back.",
+     "es": "En una de ellas, Vichama, hicieron un muro para que no se olvidara. Hay cuerpos delgados, con todas las costillas marcadas. Y más arriba hay un sapo, con manos de persona, y un rayo que le toca la cabeza. Es la lluvia, que vuelve."
+    }
+   ],
+   "image": "p5",
+   "from": [
+    0.6,
+    0.55,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.75
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In 2003 they robbed Ruth Shady when she was on her way to pay the workers, and she almost died. Later came the threats, from people who want that land to sell it. In 2024 they were still coming.",
+     "es": "En 2003 asaltaron a Ruth Shady cuando iba a pagar a los obreros, y estuvo a punto de morir. Después vinieron las amenazas, de gente que quiere esa tierra para venderla. En 2024 seguían llegando."
+    }
+   ],
+   "image": "p9",
+   "from": [
+    0.53,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.54,
+    0.27,
+    0.38
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The one who stopped",
+    "es": "La que se paró"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "She went on digging. In 2025 she opened another city to the public, one of those that they built after the drought.",
+     "es": "Siguió cavando. En 2025 abrió al público otra ciudad, una de las que levantaron después de la sequía."
+    }
+   ],
+   "image": "pa",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    1
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "We don't know what they were called. We don't know what language they spoke. We don't have a single name. But one day someone filled this bag, put it on their back, climbed up, and left it here.",
+     "es": "No sabemos cómo se llamaban. No sabemos qué idioma hablaban. No tenemos ni un nombre. Pero un día alguien llenó esta bolsa, se la echó a la espalda, subió, y la dejó aquí."
+    }
+   ],
+   "image": "p6",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.5,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They didn't even take the stones out. And thanks to that, we know when it was.",
+     "es": "Ni siquiera sacó las piedras. Y gracias a eso, sabemos cuándo fue."
+    }
+   ],
+   "image": "p6",
+   "from": [
+    0.42,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.36,
+    0.55,
+    0.35
+   ],
+   "after": 2.5
+  }
+ ]
+}

@@ -1,0 +1,1111 @@
+{
+ "id": "a-vijayanagara-empire",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Vijayanagara Empire": "#d9a441",
+  "Adil Shahi Dynasty": "#4f9d8a",
+  "Bijapur Sultanate": "#4f9d8a",
+  "Ahmadnagar Sultanate": "#7a6bd1",
+  "Berar Sultanate": "#c9655a",
+  "Bahmani Sultanate": "#4f9d8a"
+ },
+ "images": {
+  "note": {
+   "file": "Hampi Chariot DSC01172.jpg",
+   "author": "Titofoodie",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The fifty rupee note, in front of the chariot",
+    "es": "El billete de cincuenta rupias, delante del carro"
+   }
+  },
+  "c5": {
+   "file": "Hampi - Kallina Ratha.jpg",
+   "author": "Leela vijay kumar Raghupathy",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The stone chariot, Hampi, India",
+    "es": "El carro de piedra, Hampi, India"
+   }
+  },
+  "tail": {
+   "file": "Chariot, Vitthala Temple, Hampi, May 2015.jpg",
+   "author": "Parthasarathi Chakrabarty",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Between the wheel and the elephant",
+    "es": "Entre la rueda y el elefante"
+   }
+  },
+  "c1": {
+   "file": "Chariot, Vitthala Temple, Hampi, May 2015.jpg",
+   "author": "Parthasarathi Chakrabarty",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The stone chariot, from the side",
+    "es": "El carro de piedra, de lado"
+   }
+  },
+  "ch6": {
+   "file": "2 Stone Chariot Lord Vishnu Hindu temple Vitthala Vittala Hampi Karnataka India April 2014.jpg",
+   "author": "Jean-Pierre Dalbéra",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "The stone chariot, Hampi",
+    "es": "El carro de piedra, Hampi"
+   }
+  },
+  "o1": {
+   "file": "Hampi 1868.jpg",
+   "author": "Edmund David Lyon",
+   "license": "Public domain",
+   "caption": {
+    "en": "The chariot in 1868, with its tower",
+    "es": "El carro en 1868, con su torre"
+   }
+  },
+  "el": {
+   "file": "Elephant Stable (Gajashale) - Centre view.jpg",
+   "author": "Balraj D",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The elephant stables, Hampi",
+    "es": "Los establos de los elefantes, Hampi"
+   }
+  },
+  "lot": {
+   "file": "Hampi Lotus Mahal 2.JPG",
+   "author": "Nithin bolar k",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "The Lotus Mahal, Hampi",
+    "es": "El Lotus Mahal, Hampi"
+   }
+  },
+  "mos": {
+   "file": "Ahmed Khan's Mosque in Hampi, Karnataka - IMG 5078.jpg",
+   "author": "Saif Arash",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Ahmad Khan's mosque, Hampi",
+    "es": "La mezquita de Ahmad Khan, Hampi"
+   }
+  },
+  "thr": {
+   "file": "Mahanavami platform - Rupesh Sarkar - 4.jpg",
+   "author": "Rupeshsarkar",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The great platform of the kings, Hampi",
+    "es": "La gran plataforma de los reyes, Hampi"
+   }
+  },
+  "thr2": {
+   "file": "Mahanavami platform - Rupesh Sarkar - 9.jpg",
+   "author": "Rupeshsarkar",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The great platform of the kings, Hampi",
+    "es": "La gran plataforma de los reyes, Hampi"
+   }
+  },
+  "haz": {
+   "file": "Hazaara Rama Temple Hampi DSC 7666.jpg",
+   "author": "Ramkumaar.vm",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Inside a temple of the royal centre, Hampi",
+    "es": "Dentro de un templo del centro real, Hampi"
+   }
+  },
+  "bou": {
+   "file": "Hampi, India, Granite boulders of Matanga Hill.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "caption": {
+    "en": "The rocks of Hampi",
+    "es": "Las rocas de Hampi"
+   }
+  },
+  "old2": {
+   "file": "NO-NB BLDSA GM2a49n.jpg",
+   "author": "Georg Morgenstierne",
+   "license": "Public domain",
+   "caption": {
+    "en": "A gate in Hampi, 1923",
+    "es": "Una puerta de Hampi, 1923"
+   }
+  },
+  "old3": {
+   "file": "NO-NB BLDSA GM2a55n.jpg",
+   "author": "Georg Morgenstierne",
+   "license": "Public domain",
+   "caption": {
+    "en": "The road through the ruins, 1923",
+    "es": "El camino entre las ruinas, 1923"
+   }
+  },
+  "camp": {
+   "file": "Battle of Talikota (detail).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The battle, painted for the sultan of Ahmadnagar, about 1565",
+    "es": "La batalla, pintada para el sultán de Ahmadnagar, hacia 1565"
+   }
+  },
+  "hus": {
+   "file": "Battle of Talikota (detail).jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The sultan of Ahmadnagar, about 1565",
+    "es": "El sultán de Ahmadnagar, hacia 1565"
+   }
+  },
+  "hats": {
+   "file": "Battle of Talikota complete panorama.png",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "Horsemen in tall hats, about 1565",
+    "es": "Jinetes con sombreros altos, hacia 1565"
+   }
+  },
+  "elb": {
+   "file": "Battle of Talikota complete panorama.png",
+   "author": "Autor desconocido",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "An elephant in the battle, about 1565",
+    "es": "Un elefante en la batalla, hacia 1565"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "This is a fifty rupee note. There are millions of them, all over India. And on the back there's a chariot, made of stone.",
+     "es": "Esto es un billete de cincuenta rupias. Hay millones, por toda la India. Y en la parte de atrás hay un carro, hecho de piedra."
+    }
+   ],
+   "image": "note",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.3,
+    0.42,
+    0.7
+   ],
+   "after": 0.6,
+   "music": "05_parejo",
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "Here is the real one. It's five hundred years old. Two elephants are pulling it. And there's something wrong with this picture.",
+     "es": "Aquí está el de verdad. Tiene quinientos años. Dos elefantes tiran de él. Y en esta imagen hay algo que no cuadra."
+    }
+   ],
+   "image": "c5",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.6,
+    0.75
+   ],
+   "after": 1,
+   "ask": {
+    "q": {
+     "en": "What is wrong with the chariot?",
+     "es": "¿Qué es lo que no cuadra en el carro?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "The wheels",
+       "es": "Las ruedas"
+      },
+      "echo": {
+       "en": "The chariot never moved. But the wheels probably did turn.",
+       "es": "El carro nunca se movió. Pero las ruedas probablemente sí giraban."
+      }
+     },
+     {
+      "text": {
+       "en": "The elephants",
+       "es": "Los elefantes"
+      },
+      "echo": {
+       "en": "Yes. Somebody put them there later.",
+       "es": "Sí. Alguien los puso ahí después."
+      }
+     },
+     {
+      "text": {
+       "en": "The roof",
+       "es": "El tejado"
+      },
+      "echo": {
+       "en": "There was a tower on it, and it is gone. But there is something stranger.",
+       "es": "Tenía una torre encima, y ya no está. Pero hay algo más raro."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "Go closer. Between the wheel and the elephant. That's a tail. And that's a leg. They belong to a horse.",
+     "es": "Acércate. Entre la rueda y el elefante. Eso es una cola. Y eso es una pata. Son de un caballo."
+    }
+   ],
+   "image": "tail",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.38,
+    0.62,
+    0.6
+   ],
+   "after": 1.4,
+   "music": "05_intenso"
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Vijayanagara",
+    "es": "Vijayanagara"
+   },
+   "subtitle": {
+    "en": "The missing horses",
+    "es": "Los caballos que faltan"
+   },
+   "image": "ch6",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "after": 4.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Around 1336, two brothers found a kingdom in the south of India, in a valley full of giant rocks. They call its capital the City of Victory. Vijayanagara.",
+     "es": "Hacia 1336, dos hermanos fundan un reino en el sur de la India, en un valle lleno de rocas gigantes. A su capital la llaman la Ciudad de la Victoria. Vijayanagara."
+    }
+   ],
+   "map": {
+    "year": 1400,
+    "from": [
+     77,
+     16,
+     3.6
+    ],
+    "to": [
+     76.6,
+     15.4,
+     4.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1336",
+     "es": "Hacia 1336"
+    },
+    "marks": [
+     {
+      "at": [
+       76.46,
+       15.33
+      ],
+      "label": {
+       "en": "Vijayanagara",
+       "es": "Vijayanagara"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The City of Victory",
+    "es": "La Ciudad de la Victoria"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Two hundred years later, half a million people may live here. A Portuguese traveller, Domingo Paes, says that it's as large as Rome. And he writes this.",
+     "es": "Doscientos años después puede que aquí vivan medio millón de personas. Un viajero portugués, Domingo Paes, dice que es tan grande como Roma. Y escribe esto."
+    }
+   ],
+   "image": "bou",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The best provided city in the world.",
+     "es": "La ciudad mejor abastecida del mundo."
+    }
+   ],
+   "image": "haz",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 0.8,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "But there's one thing it doesn't have. Horses. And without horses there's no army. The good ones come from Persia and Arabia, by sea.",
+     "es": "Pero hay una cosa que no tiene. Caballos. Y sin caballos no hay ejército. Los buenos vienen de Persia y de Arabia, por mar."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     66,
+     20,
+     2.9
+    ],
+    "to": [
+     65.5,
+     20.5,
+     3.35
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1500",
+     "es": "Hacia 1500"
+    },
+    "route": [
+     [
+      [
+       56.46,
+       27.06
+      ],
+      [
+       60,
+       24
+      ],
+      [
+       67,
+       18.5
+      ],
+      [
+       73.83,
+       15.5
+      ],
+      [
+       76.46,
+       15.33
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       56.46,
+       27.06
+      ],
+      "label": {
+       "en": "Hormuz",
+       "es": "Ormuz"
+      }
+     },
+     {
+      "at": [
+       76.46,
+       15.33
+      ],
+      "label": {
+       "en": "Vijayanagara",
+       "es": "Vijayanagara"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The price of a tail",
+    "es": "El precio de una cola"
+   },
+   "music": "09_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Many of them die on the way. So one king has an idea, so that the merchants won't be afraid. He'll pay for every horse, dead or alive. For the ones that die at sea, it's enough to bring him the tail.",
+     "es": "Muchos mueren por el camino. Así que un rey tiene una idea, para que los mercaderes no tengan miedo. Pagará todos los caballos, vivos o muertos. De los que mueran en el mar, basta con que le traigan la cola."
+    }
+   ],
+   "image": "thr2",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.65,
+    0.5,
+    0.9
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "A tail, five hundred years ago, was worth as much as a horse. That's how much they wanted them. And they carved two, in stone, in front of the chariot of a god.",
+     "es": "Una cola, hace quinientos años, valía lo mismo que un caballo. Así de mucho los querían. Y tallaron dos, en piedra, delante del carro de un dios."
+    }
+   ],
+   "image": "c1",
+   "from": [
+    0.6,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.75,
+    0.7,
+    0.45
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "To the north there are other kingdoms. Their kings are Muslims. Here they are Hindus. And for a long time the story has been told like that. Two religions, and a wall between them.",
+     "es": "Al norte hay otros reinos. Sus reyes son musulmanes. Aquí son hindúes. Y durante mucho tiempo la historia se ha contado así. Dos religiones, y un muro en medio."
+    }
+   ],
+   "map": {
+    "year": 1500,
+    "from": [
+     76.5,
+     17,
+     4.2
+    ],
+    "to": [
+     76.3,
+     17.2,
+     4.7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1500",
+     "es": "Hacia 1500"
+    },
+    "marks": [
+     {
+      "at": [
+       76.46,
+       15.33
+      ],
+      "label": {
+       "en": "Vijayanagara",
+       "es": "Vijayanagara"
+      }
+     },
+     {
+      "at": [
+       75.71,
+       16.83
+      ],
+      "label": {
+       "en": "Bijapur",
+       "es": "Bijapur"
+      }
+     },
+     {
+      "at": [
+       74.74,
+       19.09
+      ],
+      "label": {
+       "en": "Ahmadnagar",
+       "es": "Ahmadnagar"
+      }
+     },
+     {
+      "at": [
+       78.4,
+       17.38
+      ],
+      "label": {
+       "en": "Golconda",
+       "es": "Golconda"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "Behind the elephant",
+    "es": "Detrás del elefante"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Let's look behind the elephant. This building is in the middle of the Hindu capital. It's a mosque. A Muslim noble put it up in 1439. And in the inscription he calls it a hall of dharma, a Hindu word.",
+     "es": "Vamos a mirar detrás del elefante. Este edificio está en medio de la capital hindú. Es una mezquita. La levantó un noble musulmán en 1439. Y en la inscripción la llama sala del dharma, una palabra hindú."
+    }
+   ],
+   "image": "mos",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is where the king kept his elephants, they say. Look at the roofs. They're the domes of the sultans.",
+     "es": "Aquí, dicen, guardaba el rey sus elefantes. Mira los tejados. Son las cúpulas de los sultanes."
+    }
+   ],
+   "image": "el",
+   "from": [
+    0.2,
+    0.45,
+    1
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The kings wore a tall Persian hat. And one of the men who founded all this, in 1347, gave himself a title. Sultan among the kings of India.",
+     "es": "Los reyes llevaban un sombrero alto, persa. Y uno de los hombres que fundaron todo esto, en 1347, se puso un título. Sultán entre los reyes de la India."
+    }
+   ],
+   "image": "hats",
+   "from": [
+    0.35,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And then there's this man's life. Rama Raya. He began by working for a sultan, in Golconda. The sultan threw him out. So he came here, he married the king's daughter, and when there was a king who was a child, he took charge.",
+     "es": "Y luego está la vida de este hombre. Rama Raya. Empezó trabajando para un sultán, en Golconda. El sultán lo echó. Así que vino aquí, se casó con la hija del rey, y cuando hubo un rey que era un niño, se quedó con el mando."
+    }
+   ],
+   "map": {
+    "year": 1540,
+    "from": [
+     78,
+     16.5,
+     4.8
+    ],
+    "to": [
+     77.4,
+     16.3,
+     5.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1542",
+     "es": "1542"
+    },
+    "route": [
+     [
+      [
+       78.4,
+       17.38
+      ],
+      [
+       77.9,
+       16.2
+      ],
+      [
+       76.46,
+       15.33
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       78.4,
+       17.38
+      ],
+      "label": {
+       "en": "Golconda",
+       "es": "Golconda"
+      }
+     },
+     {
+      "at": [
+       76.46,
+       15.33
+      ],
+      "label": {
+       "en": "Vijayanagara",
+       "es": "Vijayanagara"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The son",
+    "es": "El hijo"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "He hired three thousand Muslim soldiers. He made friends with one sultan against another. Then with the other, against the first. For more than twenty years he was the one who decided.",
+     "es": "Contrató a tres mil soldados musulmanes. Se hacía amigo de un sultán contra otro. Luego del otro, contra el primero. Durante más de veinte años decidió él."
+    }
+   ],
+   "image": "camp",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.6,
+    0.8
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "One day one of Rama Raya's sons died. And the young sultan of Bijapur, Ali Adil Shah, did something that nobody expected. He came to give his condolences. With only a hundred horsemen.",
+     "es": "Un día murió un hijo de Rama Raya. Y el joven sultán de Bijapur, Ali Adil Shah, hizo algo que nadie esperaba. Vino a dar el pésame. Con solo cien jinetes."
+    }
+   ],
+   "map": {
+    "year": 1540,
+    "from": [
+     76.2,
+     16.4,
+     5.6
+    ],
+    "to": [
+     76.1,
+     16,
+     6.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "About 1558",
+     "es": "Hacia 1558"
+    },
+    "route": [
+     [
+      [
+       75.71,
+       16.83
+      ],
+      [
+       76.3,
+       16.2
+      ],
+      [
+       76.46,
+       15.33
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       75.71,
+       16.83
+      ],
+      "label": {
+       "en": "Bijapur",
+       "es": "Bijapur"
+      }
+     },
+     {
+      "at": [
+       76.46,
+       15.33
+      ],
+      "label": {
+       "en": "Vijayanagara",
+       "es": "Vijayanagara"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "He stayed for three days. He persuaded the old man to take off his mourning clothes. And Rama Raya's wife adopted him. The Muslim sultan was now a son of the house.",
+     "es": "Se quedó tres días. Convenció al viejo de que se quitara el luto. Y la mujer de Rama Raya lo adoptó. El sultán musulmán era ahora un hijo de la casa."
+    }
+   ],
+   "image": "lot",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.8
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "But when he left, Rama Raya didn't go with him to the gate. Ali said nothing. And he didn't forget it.",
+     "es": "Pero cuando se fue, Rama Raya no lo acompañó hasta la puerta. Ali no dijo nada. Y no lo olvidó."
+    }
+   ],
+   "image": "old2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "after": 1.4
+  },
+  {
+   "say": [
+    {
+     "en": "January 1565. Four sultans who have spent their lives fighting each other come together at last. What brings them together? Many insults, and the fear of one old man.",
+     "es": "Enero de 1565. Cuatro sultanes que se han pasado la vida peleando entre ellos se unen por fin. ¿Qué los une? Muchos desprecios, y el miedo a un viejo."
+    }
+   ],
+   "map": {
+    "year": 1560,
+    "from": [
+     76.5,
+     17.4,
+     4.7
+    ],
+    "to": [
+     76.4,
+     17,
+     5.3
+    ],
+    "clear": 1,
+    "date": {
+     "en": "January 1565",
+     "es": "Enero de 1565"
+    },
+    "route": [
+     [
+      [
+       74.74,
+       19.09
+      ],
+      [
+       76.31,
+       16.47
+      ]
+     ],
+     [
+      [
+       75.71,
+       16.83
+      ],
+      [
+       76.31,
+       16.47
+      ]
+     ],
+     [
+      [
+       78.4,
+       17.38
+      ],
+      [
+       76.31,
+       16.47
+      ]
+     ],
+     [
+      [
+       76.46,
+       15.33
+      ],
+      [
+       76.31,
+       16.47
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       76.31,
+       16.47
+      ],
+      "label": {
+       "en": "Talikota",
+       "es": "Talikota"
+      }
+     },
+     {
+      "at": [
+       76.46,
+       15.33
+      ],
+      "label": {
+       "en": "Vijayanagara",
+       "es": "Vijayanagara"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The elephant",
+    "es": "El elefante"
+   },
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "Rama Raya is more than eighty years old. He sits in the middle of the battle, on a throne, with piles of money around him, to reward the brave.",
+     "es": "Rama Raya tiene más de ochenta años. Se sienta en medio de la batalla, en un trono, con montones de dinero alrededor, para premiar a los valientes."
+    }
+   ],
+   "image": "hats",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.25,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And then an elephant comes. One of the enemy's, mad with the noise. The men who are carrying Rama Raya drop him, and they run.",
+     "es": "Y entonces llega un elefante. Uno del enemigo, enloquecido por el ruido. Los hombres que llevan a Rama Raya lo dejan caer, y echan a correr."
+    }
+   ],
+   "image": "elb",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.66,
+    0.66
+   ],
+   "after": 0.8,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "They take him to the sultan of Ahmadnagar, who has him killed at once. They say that Ali, the adopted son, was against it. When the army sees the head on a spear, the battle is over.",
+     "es": "Lo llevan ante el sultán de Ahmadnagar, que lo manda matar en el acto. Dicen que Ali, el hijo adoptivo, estaba en contra. Cuando el ejército ve la cabeza en una lanza, la batalla se ha acabado."
+    }
+   ],
+   "image": "hus",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "In the city, his brother loads five hundred and fifty elephants with treasure, and leaves. The people stay. For five months the best provided city in the world is robbed, broken and burned.",
+     "es": "En la ciudad, su hermano carga quinientos cincuenta elefantes con el tesoro, y se va. La gente se queda. Durante cinco meses, la ciudad mejor abastecida del mundo es saqueada, rota y quemada."
+    }
+   ],
+   "image": "old3",
+   "from": [
+    0.25,
+    0.5,
+    1
+   ],
+   "to": [
+    0.7,
+    0.5,
+    1
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Five months",
+    "es": "Cinco meses"
+   },
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Two years later an Italian went past. The houses were still standing, he says, but empty. There were tigers living in them.",
+     "es": "Dos años después pasó por allí un italiano. Las casas seguían en pie, dice, pero vacías. Vivían tigres en ellas."
+    }
+   ],
+   "image": "thr",
+   "from": [
+    0.65,
+    0.5,
+    1
+   ],
+   "to": [
+    0.35,
+    0.5,
+    0.9
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [
+    {
+     "en": "And the rest was put there by others, later. That it had been a war between two religions. It was a simple story, and it was very useful. Like two elephants in front of a chariot.",
+     "es": "Y el resto lo pusieron otros, después. Que había sido una guerra entre dos religiones. Era una historia sencilla, y muy útil. Como dos elefantes delante de un carro."
+    }
+   ],
+   "image": "c5",
+   "from": [
+    0.35,
+    0.7,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.62,
+    0.6
+   ],
+   "after": 0.6,
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "This photograph is from 1868. The chariot still has its tower. Later somebody took it down, probably so that it wouldn't fall. Nobody remembers when the elephants arrived.",
+     "es": "Esta fotografía es de 1868. El carro todavía tiene su torre. Luego alguien la quitó, probablemente para que no se cayera. De cuándo llegaron los elefantes no se acuerda nadie."
+    }
+   ],
+   "image": "o1",
+   "from": [
+    0.35,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.47,
+    0.52,
+    0.4
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The tail",
+    "es": "La cola"
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "But whoever put them there didn't finish the job. They left a leg, and a tail. And, in this city, a tail was enough.",
+     "es": "Pero quien los puso no terminó el trabajo. Se dejó una pata, y una cola. Y en esta ciudad, con la cola bastaba."
+    }
+   ],
+   "image": "tail",
+   "from": [
+    0.38,
+    0.62,
+    0.55
+   ],
+   "to": [
+    0.45,
+    0.5,
+    0.95
+   ],
+   "after": 1.8
+  }
+ ]
+}

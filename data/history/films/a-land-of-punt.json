@@ -185,20 +185,15 @@
    "after": 0.8
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "Punt",
-    "Punt"
-   ],
-   "subtitle": [
-    "The lost country",
-    "El país perdido"
-   ],
+   "say": [],
+   "title": {
+    "en": "Punt",
+    "es": "Punt"
+   },
+   "subtitle": {
+    "en": "The lost country",
+    "es": "El país perdido"
+   },
    "image": "deir",
    "from": [
     0.5,
@@ -210,7 +205,7 @@
     0.35,
     0.6
    ],
-   "after": 0.6,
+   "after": 4.6,
    "music": "05_intenso"
   },
   {
@@ -636,9 +631,9 @@
      6.6
     ],
     "to": [
-     33.75,
+     34.12,
      26.5,
-     9
+     8.8
     ],
     "clear": 1,
     "date": {

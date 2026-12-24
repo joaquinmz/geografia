@@ -1,0 +1,1015 @@
+{
+ "id": "a-tran-dynasty",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Đại Việt": "#0f766e",
+  "Yuan Dynasty": "#b91c1c",
+  "Mongol Empire": "#b91c1c"
+ },
+ "images": {
+  "k1": {
+   "file": "Stakes Used to Repel Mongol Invasion at Bach Dang River, 1288 (9735656156).jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "The battle, in a museum in Hanoi",
+    "es": "La batalla, en un museo de Hanói"
+   }
+  },
+  "k2": {
+   "file": "Wood Stakes Used to Destroy Mongol Fleet at Bach Dang, 1288 (9732100161).jpg",
+   "author": "Gary Todd",
+   "license": "CC0",
+   "caption": {
+    "en": "The real stakes, in a museum in Hanoi",
+    "es": "Las estacas de verdad, en un museo de Hanói"
+   }
+  },
+  "kublai": {
+   "file": "YuanEmperorAlbumKhubilaiPortrait.jpg",
+   "author": "Araniko",
+   "license": "Public domain",
+   "caption": {
+    "en": "Kublai Khan",
+    "es": "Kublai Kan"
+   }
+  },
+  "t02": {
+   "file": "Tran Hung Dao statue.jpg",
+   "author": "Rob Kniaz from San Francisco, USA",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Trần Hưng Đạo",
+    "es": "Trần Hưng Đạo"
+   }
+  },
+  "t10": {
+   "file": "Pho Minh Pagoda during festival - Tháp Phổ Minh mùa lễ hội 001.jpg",
+   "author": "I Love Triệu Đà",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A tower of the Trần, in the village they came from",
+    "es": "Una torre de los Trần, en el pueblo de donde venían"
+   }
+  },
+  "t12": {
+   "file": "National Museum Vietnamese History 32.jpg",
+   "author": "Gryffindor",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "Dragons on a door, 13th or 14th century",
+    "es": "Dragones en una puerta, siglos XIII-XIV"
+   }
+  },
+  "t13": {
+   "file": "ThapGom.jpg",
+   "author": "Ptdtch",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A house of clay, Trần dynasty",
+    "es": "Una casa de barro, dinastía Trần"
+   }
+  },
+  "t16": {
+   "file": "National Museum Vietnamese History 64.jpg",
+   "author": "Gryffindor",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A lion of clay",
+    "es": "Un león de barro"
+   }
+  },
+  "t19": {
+   "file": "Bronze ceremonial helmet from the Tran Dynasty in Dai-Viet (modern-day Vietnam) circa 12th - 13th century.JPG",
+   "author": "Prodvocalist",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A helmet of bronze, for ceremonies",
+    "es": "Un casco de bronce, para ceremonias"
+   }
+  },
+  "t18": {
+   "file": "National Museum Vietnamese History 29 (cropped).jpg",
+   "author": "National_Museum_Vietnamese_History_29.jpg: Gryffindor derivative work: Jbarta (talk)",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "A jar of the Trần",
+    "es": "Una vasija de los Trần"
+   }
+  },
+  "sel": {
+   "file": "The Mahasattva of Truc Lam leaves the Mountain 竹林大士出山圖.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "An elephant, in a painting of the 14th century",
+    "es": "Un elefante, en una pintura del siglo XIV"
+   }
+  },
+  "smo": {
+   "file": "The Mahasattva of Truc Lam leaves the Mountain 竹林大士出山圖.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The king who became a monk, 14th century",
+    "es": "El rey que se hizo monje, siglo XIV"
+   }
+  },
+  "sso": {
+   "file": "The Mahasattva of Truc Lam leaves the Mountain 竹林大士出山圖.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "His son comes out to meet him",
+    "es": "Su hijo sale a recibirlo"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "Vietnam, October 2019. A farmer is digging a field, to plant vegetables. And the spade hits something hard. It is a tree trunk. It is standing up, and it goes down, and down.",
+     "es": "Vietnam, octubre de 2019. Un campesino está cavando un campo para plantar verdura. Y la herramienta da con algo duro. Es un tronco. Está de pie, y baja, y baja."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     106.5,
+     20.5,
+     6
+    ],
+    "to": [
+     106.68,
+     20.95,
+     8.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "2019",
+     "es": "2019"
+    },
+    "marks": [
+     {
+      "at": [
+       105.84,
+       21.03
+      ],
+      "label": {
+       "en": "Hanoi",
+       "es": "Hanói"
+      }
+     },
+     {
+      "at": [
+       106.72,
+       20.93
+      ],
+      "label": {
+       "en": "The field",
+       "es": "El campo"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Next to it there's another. And another. All in rows, all of the hardest wood. In the villages round there, everybody had seen some, and threw them away. Nobody had asked who puts a forest under a field.",
+     "es": "Al lado hay otro. Y otro. Colocados, y de la madera más dura. En los pueblos de alrededor ya los habían visto más veces, y no les hacían caso. Nadie se había preguntado quién planta un bosque debajo de un campo."
+    }
+   ],
+   "image": "k2",
+   "from": [
+    0.6,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.52,
+    0.3,
+    0.55
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "The Trần Dynasty",
+    "es": "La dinastía Trần"
+   },
+   "subtitle": {
+    "en": "Waiting for the tide",
+    "es": "Esperando la marea"
+   },
+   "image": "k1",
+   "from": [
+    0.6,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.55,
+    0.6,
+    0.9
+   ],
+   "after": 4.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The Trần were fishermen. A family from the coast, rich in the end, and with friends who had weapons. In 1225 there was only a girl on the throne of Vietnam. She was about six years old.",
+     "es": "Los Trần eran pescadores. Una familia de la costa, que acabó siendo rica, y con amigos armados. En 1225, en el trono de Vietnam solo quedaba una niña. Tenía unos seis años."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     107,
+     18,
+     4.6
+    ],
+    "to": [
+     106.1,
+     20.5,
+     7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1225",
+     "es": "1225"
+    },
+    "marks": [
+     {
+      "at": [
+       105.84,
+       21.03
+      ],
+      "label": {
+       "en": "Thăng Long",
+       "es": "Thăng Long"
+      }
+     },
+     {
+      "at": [
+       106.17,
+       20.43
+      ],
+      "label": {
+       "en": "Land of the Trần",
+       "es": "Tierra de los Trần"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The fishermen",
+    "es": "Los pescadores"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They married her to a boy of the family. And the girl, very politely, gave her husband the crown. A dynasty of two hundred years ended with a wedding of children.",
+     "es": "La casaron con un niño de la familia. Y la niña, muy educada, le regaló la corona a su marido. Una dinastía de doscientos años se acabó con una boda de niños."
+    }
+   ],
+   "image": "t12",
+   "from": [
+    0.5,
+    0.35,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.6,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In 1258 the Mongols arrived. The king took out his elephants. And a Mongol general gave the order to shoot at their feet.",
+     "es": "En 1258 llegaron los mongoles. El rey sacó los elefantes. Y un general mongol dio la orden de dispararles a los pies."
+    }
+   ],
+   "image": "sel",
+   "from": [
+    0.32,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.5,
+    1
+   ],
+   "after": 0.8,
+   "cut": "hit",
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The capital fell. A prince said that they should run away to China. The king asked the old man of the family, the one who had arranged the wedding.",
+     "es": "Cayó la capital. Un príncipe dijo que lo mejor era huir a China. El rey le preguntó al viejo de la familia, al que había organizado la boda."
+    }
+   ],
+   "image": "t10",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "As long as my head hasn't fallen, he said, don't worry.",
+     "es": "Mientras no se me caiga la cabeza, dijo, no se preocupe."
+    }
+   ],
+   "image": "t16",
+   "from": [
+    0.5,
+    0.45,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.55
+   ],
+   "after": 1.5,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And nine days later, the Mongols went away. They had other things to do. But the Trần had understood something. You can lose your house, and not lose the war.",
+     "es": "Y a los nueve días, los mongoles se fueron. Tenían otras cosas que hacer. Pero los Trần habían entendido una cosa. Se puede perder la casa y no perder la guerra."
+    }
+   ],
+   "image": "t13",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "This is Kublai Khan. The owner of China, and of half the world. In 1285 he sends his son, Toghon, with a huge army. And this time they want to stay.",
+     "es": "Este es Kublai Kan. El dueño de China, y de medio mundo. En 1285 manda a su hijo Toghon, con un ejército enorme. Y esta vez quieren quedarse."
+    }
+   ],
+   "image": "kublai",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.55
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Nobody at home",
+    "es": "No hay nadie en casa"
+   },
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "The one who has to stop them is this man, the king's cousin. Trần Hưng Đạo.",
+     "es": "El que tiene que pararlos es este, un primo del rey. Trần Hưng Đạo."
+    }
+   ],
+   "image": "t02",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.2,
+    0.4
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "You are the general. They are much stronger. What do you do?",
+     "es": "Tú eres el general. Son mucho más fuertes. ¿Qué haces?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Defend the capital",
+       "es": "Defender la capital"
+      },
+      "echo": {
+       "en": "And you lose the army and the city on the same day.",
+       "es": "Y pierdes el ejército y la ciudad el mismo día."
+      }
+     },
+     {
+      "text": {
+       "en": "Surrender",
+       "es": "Rendirse"
+      },
+      "echo": {
+       "en": "The king thought about it. The general said no.",
+       "es": "El rey lo pensó. El general le dijo que no."
+      }
+     },
+     {
+      "text": {
+       "en": "Leave it empty",
+       "es": "Dejarla vacía"
+      },
+      "echo": {
+       "en": "Yes. And take away the rice.",
+       "es": "Sí. Y llevarse el arroz."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "The soldiers had two words tattooed on their arms. Death to the Mongols. When they caught one alive, they killed him for that.",
+     "es": "Los soldados llevaban dos palabras tatuadas en el brazo. Muerte a los mongoles. Al que cogían vivo, lo mataban por eso."
+    }
+   ],
+   "image": "t19",
+   "from": [
+    0.5,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.55
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Prince Toghon enters the palace. There's nobody there. There's no king, and there's no food. Then it gets hot. It rains. The men get ill. And at night, from the fields, somebody attacks them.",
+     "es": "El príncipe Toghon entra en el palacio. No hay nadie. Ni rey, ni comida. Luego llega el calor. Llueve. Los hombres enferman. Y del campo sale gente que los ataca."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     106.5,
+     24,
+     5
+    ],
+    "to": [
+     106,
+     21.2,
+     7
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1285",
+     "es": "1285"
+    },
+    "route": [
+     [
+      [
+       108.3,
+       22.8
+      ],
+      [
+       106.76,
+       21.85
+      ],
+      [
+       106.3,
+       21.2
+      ],
+      [
+       105.84,
+       21.03
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       105.84,
+       21.03
+      ],
+      "label": {
+       "en": "Thăng Long",
+       "es": "Thăng Long"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "In June they go. The son of the owner of the world crosses the border hidden in a box of copper, so that the arrows don't reach him.",
+     "es": "En junio se van. El hijo del dueño del mundo se marcha escondido en una caja de cobre, para que no le den las flechas."
+    }
+   ],
+   "image": "t18",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Kublai is furious. Two years later he sends him back. And he has learnt. This time, behind the army, there come ships loaded with rice.",
+     "es": "Kublai está furioso. Dos años después lo vuelve a mandar. Y ha aprendido. Esta vez, detrás del ejército, vienen barcos cargados de arroz."
+    }
+   ],
+   "map": {
+    "year": 1300,
+    "from": [
+     112,
+     22,
+     4.4
+    ],
+    "to": [
+     107.6,
+     21,
+     6.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1287",
+     "es": "1287"
+    },
+    "route": [
+     [
+      [
+       113.5,
+       21.8
+      ],
+      [
+       111.5,
+       20.9
+      ],
+      [
+       110.2,
+       20.2
+      ],
+      [
+       108.8,
+       20.9
+      ],
+      [
+       107.42,
+       21.05
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       105.84,
+       21.03
+      ],
+      "label": {
+       "en": "Thăng Long",
+       "es": "Thăng Long"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The river",
+    "es": "El río"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The rice never arrives. The Vietnamese let the warships go by, and they sink the ones behind. In the capital, again, there's nobody. In spring, the order is the same. Home. Some by land, and the fleet down the river.",
+     "es": "El arroz no llega. Los vietnamitas dejan pasar a los barcos de guerra, y hunden a los de detrás. En la capital, otra vez, no hay nadie. En primavera, la orden es la misma. A casa. Unos por tierra, y la flota, río abajo."
+    }
+   ],
+   "map": {
+    "year": 1300,
+    "from": [
+     106.6,
+     21,
+     7.2
+    ],
+    "to": [
+     106.6,
+     20.95,
+     8.4
+    ],
+    "clear": 1,
+    "date": {
+     "en": "March 1288",
+     "es": "Marzo de 1288"
+    },
+    "route": [
+     [
+      [
+       105.84,
+       21.03
+      ],
+      [
+       106.05,
+       21.1
+      ],
+      [
+       106.35,
+       21.1
+      ],
+      [
+       106.55,
+       21.02
+      ],
+      [
+       106.72,
+       20.93
+      ],
+      [
+       106.85,
+       20.82
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       105.84,
+       21.03
+      ],
+      "label": {
+       "en": "Thăng Long",
+       "es": "Thăng Long"
+      }
+     },
+     {
+      "at": [
+       106.72,
+       20.93
+      ],
+      "label": {
+       "en": "Bạch Đằng",
+       "es": "Bạch Đằng"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The general knows the river. It goes up and down with the sea. And he knows an old story. Three hundred and fifty years before, in this same place, somebody had used it. So he sends people to cut down trees.",
+     "es": "El general conoce el río. Sube y baja con el mar. Y conoce una historia vieja. Trescientos cincuenta años antes, en este mismo sitio, alguien lo había aprovechado. Así que manda cortar árboles."
+    }
+   ],
+   "image": "t02",
+   "from": [
+    0.5,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.45,
+    0.45,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They sharpen the trunks. They put iron on the points. At low tide they drive them into the mud, leaning. Then the water comes up. And from above, you can't see anything.",
+     "es": "Afilan los troncos. Les ponen hierro en la punta. Con la marea baja los clavan en el barro, inclinados. Luego sube el agua. Y desde arriba no se ve nada."
+    }
+   ],
+   "image": "k2",
+   "from": [
+    0.25,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.25,
+    0.3,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "It is April the ninth, at dawn. The enemy fleet comes down the river.",
+     "es": "Es el nueve de abril, al amanecer. La flota enemiga baja por el río."
+    }
+   ],
+   "image": "k1",
+   "from": [
+    0.4,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.4,
+    0.6
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "When do you attack?",
+     "es": "¿Cuándo atacas?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Now, with everything",
+       "es": "Ahora, con todo"
+      },
+      "echo": {
+       "en": "They have bigger ships. They pass over the stakes and go home.",
+       "es": "Sus barcos son más grandes. Pasan por encima de las estacas y se van."
+      }
+     },
+     {
+      "text": {
+       "en": "Now, but just a little",
+       "es": "Ahora, pero solo un poco"
+      },
+      "echo": {
+       "en": "Yes. A few boats. And then you run away.",
+       "es": "Sí. Unas pocas barcas. Y luego sales huyendo."
+      }
+     },
+     {
+      "text": {
+       "en": "When the tide goes out",
+       "es": "Cuando baje la marea"
+      },
+      "echo": {
+       "en": "They won't be there any more.",
+       "es": "Ya no estarán aquí."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": [
+    {
+     "en": "A few small boats come out, they fight badly, and they run away. The big ones go after them. They pass over the points, with the water high. And they feel that they are winning.",
+     "es": "Salen unas barcas pequeñas, pelean mal, y huyen. Los barcos grandes van detrás. Pasan por encima de las puntas, con el agua alta. Y se sienten ganadores."
+    }
+   ],
+   "image": "k1",
+   "from": [
+    0.3,
+    0.65,
+    0.7
+   ],
+   "to": [
+    0.25,
+    0.5,
+    0.5
+   ],
+   "after": 0.6,
+   "music": "06_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "And the general waits.",
+     "es": "Y el general espera."
+    }
+   ],
+   "image": "t02",
+   "from": [
+    0.5,
+    0.2,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.17,
+    0.3
+   ],
+   "after": 2.2
+  },
+  {
+   "say": [
+    {
+     "en": "The tide goes out. The ships want to go back, and the river has grown teeth. The first ones get stuck. The others crash into them. And then, yes, everybody comes out.",
+     "es": "Baja la marea. Los barcos quieren volver, y al río le han salido dientes. Los primeros se clavan. Los demás chocan contra ellos. Y entonces sí, salen todos."
+    }
+   ],
+   "image": "k1",
+   "from": [
+    0.65,
+    0.45,
+    0.6
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "after": 0.6,
+   "cut": "hit"
+  },
+  {
+   "say": [
+    {
+     "en": "It lasted from sunrise to sunset. They captured four hundred ships, and the admiral. The prince got home by land, with an arrow in him. His father threw him out of the court.",
+     "es": "Duró de sol a sol. Capturaron cuatrocientos barcos, y al almirante. El príncipe llegó a casa por tierra, herido de flecha. Su padre lo echó de la corte."
+    }
+   ],
+   "image": "kublai",
+   "from": [
+    0.5,
+    0.6,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "They had won. But the capital was in ruins, and for two years there was hunger. So the king of Vietnam did something very intelligent. He sent Kublai a statue of gold, and he apologised.",
+     "es": "Habían ganado. Pero la capital estaba en ruinas, y hubo dos años de hambre. Así que el rey de Vietnam hizo una cosa muy inteligente. Le mandó a Kublai una estatua de oro, y le pidió perdón."
+    }
+   ],
+   "image": "t12",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The one in the hammock",
+    "es": "El de la hamaca"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And then he left the throne to his son, and went to the mountains, to be a monk. Here he is. The man who beat Kublai Khan twice. In a hammock.",
+     "es": "Y después le dejó el trono a su hijo, y se fue a las montañas, de monje. Aquí está. El que derrotó dos veces a Kublai Kan. En una hamaca."
+    }
+   ],
+   "image": "smo",
+   "from": [
+    0.35,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.7
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "His son, the king, comes out to meet him, standing, with all the court. His father had taught him what a throne is for. For getting up from.",
+     "es": "Su hijo, el rey, sale a recibirlo, de pie, con toda la corte. El padre le había enseñado para qué sirve un trono. Para saber levantarse."
+    }
+   ],
+   "image": "sso",
+   "from": [
+    0.3,
+    0.55,
+    1
+   ],
+   "to": [
+    0.76,
+    0.55,
+    0.9
+   ],
+   "after": 0.7
+  },
+  {
+   "say": [
+    {
+     "en": "The general didn't want a great tomb either. He asked them to burn him, and to put his ashes under an oak. It didn't work. In Vietnam he has temples, and people ask him for things. He is a god.",
+     "es": "El general tampoco quiso una gran tumba. Pidió que lo quemaran, y que echaran las cenizas debajo de un roble. No le sirvió de nada. En Vietnam tiene templos, y la gente le pide cosas. Es un dios."
+    }
+   ],
+   "image": "t02",
+   "from": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The dynasty ended in 1400. There was a small child on the throne, and next to him a relative by marriage, with a lot of friends. Does it ring a bell?",
+     "es": "La dinastía se acabó en 1400. En el trono había un niño pequeño, y a su lado un pariente político, con muchos amigos. ¿Te suena?"
+    }
+   ],
+   "image": "t10",
+   "from": [
+    0.45,
+    0.35,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 1,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The river moved away, and left mud. The mud became a field. And there were the stakes, still pointing at the sky, waiting for the next ones. Until somebody wanted to plant vegetables.",
+     "es": "El río se fue apartando, y dejó barro. El barro se hizo campo. Y ahí seguían las estacas, apuntando al cielo, esperando a los siguientes. Hasta que alguien quiso plantar verdura."
+    }
+   ],
+   "image": "k2",
+   "from": [
+    0.52,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.5,
+   "music": "02_parejo"
+  }
+ ]
+}

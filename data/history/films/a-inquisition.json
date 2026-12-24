@@ -150,20 +150,15 @@
    "after": 1
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "The Inquisition",
-    "La Inquisición"
-   ],
-   "subtitle": [
-    "The man who asked for proof",
-    "El hombre que pidió pruebas"
-   ],
+   "say": [],
+   "title": {
+    "en": "The Inquisition",
+    "es": "La Inquisición"
+   },
+   "subtitle": {
+    "en": "The man who asked for proof",
+    "es": "El hombre que pidió pruebas"
+   },
    "image": "goya",
    "from": [
     0.3,
@@ -175,7 +170,7 @@
     0.55,
     0.8
    ],
-   "after": 0.6,
+   "after": 4.6,
    "music": "05_intenso"
   },
   {
@@ -653,14 +648,14 @@
    ],
    "image": "zia",
    "from": [
-    0.12,
-    0.6,
-    0.6
+    0.14,
+    0.8,
+    0.34
    ],
    "to": [
-    0.15,
-    0.55,
-    0.4
+    0.155,
+    0.69,
+    0.36
    ],
    "after": 0.6
   },

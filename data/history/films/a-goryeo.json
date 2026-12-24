@@ -1,0 +1,917 @@
+{
+ "id": "a-goryeo",
+ "voice": "kokoro bm_george",
+ "heroes": {
+  "Goryeo": "#0f766e",
+  "Goryeo Dynasty": "#0f766e",
+  "Mongol Empire": "#b91c1c"
+ },
+ "images": {
+  "g04": {
+   "file": "Korea-Haeinsa-Tripitaka Koreana-03.jpg",
+   "author": "Joone Hur",
+   "license": "CC BY-SA 2.0",
+   "caption": {
+    "en": "The wooden blocks, in Haeinsa",
+    "es": "Los bloques de madera, en Haeinsa"
+   }
+  },
+  "hj3": {
+   "file": "합천 해인사 장경판전.jpg",
+   "author": "Encyclopedia of Korean Culture",
+   "license": "KOGL Type 1",
+   "caption": {
+    "en": "The two halls of the blocks, Haeinsa",
+    "es": "Los dos almacenes de los bloques, Haeinsa"
+   }
+  },
+  "hj2": {
+   "file": "20170812.해인사 장경판전(Haeinsa Janggyeong Panjeon).03.jpg",
+   "author": "SpongeFan0304",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The door of the store, Haeinsa",
+    "es": "La puerta del almacén, Haeinsa"
+   }
+  },
+  "hj1": {
+   "file": "20170812.해인사 장경판전(Haeinsa Janggyeong Panjeon).05.jpg",
+   "author": "SpongeFan0304",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "The steps to the store, Haeinsa",
+    "es": "La escalera del almacén, Haeinsa"
+   }
+  },
+  "hj4": {
+   "file": "Haeinsa temple.jpg",
+   "author": "Thorfinn Stainforth",
+   "license": "GFDL",
+   "caption": {
+    "en": "The temple of Haeinsa",
+    "es": "El templo de Haeinsa"
+   }
+  },
+  "hj6": {
+   "file": "Korea-Haeinsa-21.jpg",
+   "author": "joonghijung",
+   "license": "CC BY 2.0",
+   "caption": {
+    "en": "Monks in Haeinsa",
+    "es": "Monjes en Haeinsa"
+   }
+  },
+  "g14": {
+   "file": "Korea - Seoul - National Museum - Incense Burner 0252-06a.jpg",
+   "author": "Steve46814",
+   "license": "CC BY-SA 3.0",
+   "caption": {
+    "en": "An incense burner of Goryeo, 12th century",
+    "es": "Un quemador de incienso de Goryeo, siglo XII"
+   }
+  },
+  "g15": {
+   "file": "Cosmetic box, stoneware with celadon glaze, Goryeo Dynasty.jpg",
+   "author": "User:PericlesofAthens",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A box for make-up, Goryeo",
+    "es": "Una caja de maquillaje, Goryeo"
+   }
+  },
+  "g08": {
+   "file": "Goryeonobles.jpg",
+   "author": "작가 미상",
+   "license": "Public domain",
+   "caption": {
+    "en": "Nobles of Goryeo",
+    "es": "Nobles de Goryeo"
+   }
+  },
+  "g02": {
+   "file": "금동 용머리 모양 처마 끝 장식과 작은 종 고려-金銅龍頭吐首風鐸 高麗-Rafter finial in the shape of a dragon’s head and wind chime MET h1 1999.263ab.jpg",
+   "author": "Autor desconocido",
+   "license": "CC0",
+   "caption": {
+    "en": "A dragon with a bell, from the corner of a roof",
+    "es": "Un dragón con una campana, de la esquina de un tejado"
+   }
+  },
+  "g10": {
+   "file": "Goryeo Painting.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Buddha and his court, Goryeo",
+    "es": "Un buda y su corte, Goryeo"
+   }
+  },
+  "g09": {
+   "file": "Goryeo Jijangbosal.jpg",
+   "author": "Autor desconocido",
+   "license": "Public domain",
+   "caption": {
+    "en": "The one who saves the dead, Goryeo",
+    "es": "El que salva a los muertos, Goryeo"
+   }
+  },
+  "g12": {
+   "file": "Goryeo-Illustrated manuscript of the Lotus Sutra c.1340 (2).jpg",
+   "author": "Ismoon (talk) 19:12, 15 December 2017 (UTC) (File:Goryeo-Illustrated_manuscript_of_the_Lotus_Sutra_c.1340.jpg cropped and enlightened with Photoshop)",
+   "license": "CC BY-SA 4.0",
+   "caption": {
+    "en": "A sacred book, written in gold, about 1340",
+    "es": "Un libro sagrado, escrito con oro, hacia 1340"
+   }
+  },
+  "g16": {
+   "file": "Korean book-Jikji-Selected Teachings of Buddhist Sages and Seon Masters-1377.jpg",
+   "author": "Authored by Baegun Hwaseng (1289-1374), a master of Seon Buddhism in Korea, and published by his students, Seokchan and Daljam in 1377.",
+   "license": "Public domain",
+   "caption": {
+    "en": "The Jikji, 1377",
+    "es": "El Jikji, 1377"
+   }
+  },
+  "g13": {
+   "file": "KangnidoMap.jpg",
+   "author": "Kim Sahyung, Lee Moo, Lee Hui",
+   "license": "Public domain",
+   "caption": {
+    "en": "A Korean map of the world, 15th century",
+    "es": "Un mapa coreano del mundo, siglo XV"
+   }
+  }
+ },
+ "shots": [
+  {
+   "say": [
+    {
+     "en": "South Korea, 1951, in the middle of a war. Four planes are flying over the mountains. They have orders to bomb a temple.",
+     "es": "Corea del Sur, 1951, en plena guerra. Unos aviones vuelan sobre las montañas. Tienen orden de bombardear un templo."
+    }
+   ],
+   "map": {
+    "year": 1940,
+    "from": [
+     128,
+     36.2,
+     6
+    ],
+    "to": [
+     128.1,
+     35.75,
+     8.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1951",
+     "es": "1951"
+    },
+    "route": [
+     [
+      [
+       128.07,
+       35.09
+      ],
+      [
+       128.2,
+       35.4
+      ],
+      [
+       128.1,
+       35.8
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       128.1,
+       35.8
+      ],
+      "label": {
+       "en": "Haeinsa",
+       "es": "Haeinsa"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "There are hundreds of enemy soldiers in it. It is an easy target. The leader of the group can see the roofs. And he says, nobody drops anything.",
+     "es": "Dentro hay cientos de soldados enemigos. Es un blanco fácil. El jefe del grupo ya ve los tejados. Y da una orden. Que nadie suelte nada."
+    }
+   ],
+   "image": "hj3",
+   "from": [
+    0.6,
+    0.45,
+    1
+   ],
+   "to": [
+    0.35,
+    0.6,
+    0.6
+   ],
+   "after": 1.2
+  },
+  {
+   "say": [],
+   "title": {
+    "en": "Goryeo",
+    "es": "Goryeo"
+   },
+   "subtitle": {
+    "en": "Eighty thousand pieces of wood",
+    "es": "Ochenta mil trozos de madera"
+   },
+   "image": "g04",
+   "from": [
+    0.4,
+    0.4,
+    1
+   ],
+   "to": [
+    0.5,
+    0.35,
+    0.6
+   ],
+   "after": 4.6,
+   "music": "05_intenso"
+  },
+  {
+   "say": [
+    {
+     "en": "So what was there, under those roofs? To know that, we have to go back seven hundred years, to a kingdom called Goryeo. Say it again, slowly. Goryeo. Korea. That is where the name comes from.",
+     "es": "¿Qué había debajo de esos tejados? Para saberlo hay que volver setecientos años atrás, a un reino que se llamaba Goryeo. Dilo despacio. Goryeo. Corea. De ahí viene el nombre."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     127.5,
+     37.5,
+     4.4
+    ],
+    "to": [
+     127.2,
+     37.6,
+     5.6
+    ],
+    "clear": 1,
+    "date": {
+     "en": "Around 1200",
+     "es": "Hacia 1200"
+    },
+    "marks": [
+     {
+      "at": [
+       126.55,
+       37.97
+      ],
+      "label": {
+       "en": "Gaegyeong",
+       "es": "Gaegyeong"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The kingdom of the green cups",
+    "es": "El reino de las tazas verdes"
+   },
+   "music": "01_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They made this. It is for burning incense. The smoke comes out through the ball. And down here, holding it up, there are three rabbits.",
+     "es": "Hacían esto. Es para quemar incienso. El humo sale por la bola. Y aquí abajo, sujetándolo todo, hay tres conejos."
+    }
+   ],
+   "image": "g14",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.78,
+    0.4
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "That green was their pride. The technique came from China, and they made it their own. This little box was for somebody's make-up.",
+     "es": "Ese verde era su orgullo. La técnica venía de China, y la hicieron suya. Esta cajita era para el maquillaje de alguien."
+    }
+   ],
+   "image": "g15",
+   "from": [
+    0.55,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.55,
+    0.55,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "They were good at paper too, and at ink. And at bargaining. Each empire that passed by, in the north, wanted them to kneel. And they sent presents, and went on as before.",
+     "es": "También se les daban bien el papel y la tinta. Y negociar. Cada imperio que pasaba por el norte quería que se arrodillaran. Y ellos mandaban regalos, y seguían a lo suyo."
+    }
+   ],
+   "image": "g08",
+   "from": [
+    0.4,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.35,
+    0.72,
+    0.45
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "Then came some who were not happy with presents. In 1231, the Mongols crossed the frontier.",
+     "es": "Hasta que llegaron unos que no se conformaban con regalos. En 1231, los mongoles cruzaron la frontera."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     115,
+     43,
+     3.2
+    ],
+    "to": [
+     125,
+     39,
+     4.8
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1231",
+     "es": "1231"
+    },
+    "route": [
+     [
+      [
+       102.83,
+       47.2
+      ],
+      [
+       112,
+       45
+      ],
+      [
+       120,
+       42.5
+      ],
+      [
+       124.4,
+       40.2
+      ],
+      [
+       126.55,
+       37.97
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       126.55,
+       37.97
+      ],
+      "label": {
+       "en": "Gaegyeong",
+       "es": "Gaegyeong"
+      }
+     },
+     {
+      "at": [
+       126.45,
+       37.74
+      ],
+      "label": {
+       "en": "Ganghwa",
+       "es": "Ganghwa"
+      }
+     }
+    ]
+   },
+   "after": 0.6,
+   "chapter": {
+    "en": "The island",
+    "es": "La isla"
+   },
+   "cut": "hit",
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The king and the court ran away to an island. It is there, so close that you can see the coast. The Mongols had conquered half the world on horseback. And they stopped in front of a strip of water.",
+     "es": "El rey y la corte huyeron a una isla. Está ahí, tan cerca que se ve la costa. Los mongoles habían conquistado medio mundo a caballo. Y se quedaron parados delante de un brazo de agua."
+    }
+   ],
+   "map": {
+    "year": 1200,
+    "from": [
+     126.8,
+     37.8,
+     7.4
+    ],
+    "to": [
+     126.5,
+     37.75,
+     9
+    ],
+    "clear": 1,
+    "date": {
+     "en": "1232",
+     "es": "1232"
+    },
+    "route": [
+     [
+      [
+       126.55,
+       37.97
+      ],
+      [
+       126.52,
+       37.86
+      ],
+      [
+       126.45,
+       37.74
+      ]
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       126.55,
+       37.97
+      ],
+      "label": {
+       "en": "Gaegyeong",
+       "es": "Gaegyeong"
+      }
+     },
+     {
+      "at": [
+       126.45,
+       37.74
+      ],
+      "label": {
+       "en": "Ganghwa",
+       "es": "Ganghwa"
+      }
+     }
+    ]
+   },
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But the people couldn't fit on the island. The Mongols came back again and again, for almost thirty years. In one invasion alone, they took away more than two hundred thousand people.",
+     "es": "Pero en la isla no cabía todo el mundo. Los mongoles volvieron una y otra vez, durante casi treinta años. En una sola invasión se llevaron a más de doscientas mil personas."
+    }
+   ],
+   "image": "g09",
+   "from": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.45,
+    0.15,
+    0.3
+   ],
+   "after": 1
+  },
+  {
+   "say": [
+    {
+     "en": "And they burned things. Among them, a library. Goryeo had carved in wood all the sacred books of Buddhism, and it had taken more than seventy years. It burned in 1232.",
+     "es": "Y quemaban. Entre otras cosas, una biblioteca. Goryeo había tallado en madera todos los libros sagrados del budismo, y había tardado más de setenta años. Ardió en 1232."
+    }
+   ],
+   "image": "g10",
+   "from": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.5
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "You are the king. You are on an island. Your country is burning. You have some money left, and some wood.",
+     "es": "Tú eres el rey. Estás en una isla. Tu país está ardiendo. Te queda algo de dinero, y algo de madera."
+    }
+   ],
+   "image": "g02",
+   "from": [
+    0.55,
+    0.25,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.25,
+    0.4
+   ],
+   "after": 0.6,
+   "ask": {
+    "q": {
+     "en": "What do you do with them?",
+     "es": "¿Qué haces con eso?"
+    },
+    "options": [
+     {
+      "text": {
+       "en": "Build ships",
+       "es": "Barcos"
+      },
+      "echo": {
+       "en": "Sensible. The Mongols are afraid of the water.",
+       "es": "Sensato. En el agua, los mongoles se pierden."
+      }
+     },
+     {
+      "text": {
+       "en": "Weapons, and an army",
+       "es": "Armas, y un ejército"
+      },
+      "echo": {
+       "en": "That is what almost anybody would have done.",
+       "es": "Es lo que habría hecho casi cualquiera."
+      }
+     },
+     {
+      "text": {
+       "en": "Carve the books again",
+       "es": "Tallar los libros otra vez"
+      },
+      "echo": {
+       "en": "Really? Now? Well. That is exactly what they did.",
+       "es": "¿En serio? ¿Ahora? Pues es exactamente lo que hicieron."
+      }
+     }
+    ]
+   },
+   "chapter": {
+    "en": "Start again",
+    "es": "Volver a empezar"
+   },
+   "music": "07_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "They started again. From the beginning. They cut the trees. They left the wood in sea water for three years, they boiled it with salt, and they dried it in the shade for three years more. That is what they say. Because if you hurry, it splits.",
+     "es": "Empezaron otra vez. Desde el principio. Cortaban los árboles. Dejaban la madera tres años en agua de mar, la hervían con sal, y la secaban a la sombra otros tres. Eso cuentan. Porque si tienes prisa, se raja."
+    }
+   ],
+   "image": "g04",
+   "from": [
+    0.3,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.25,
+    0.5,
+    0.35
+   ],
+   "after": 0.6,
+   "music": "03_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "And then, letter by letter, back to front, as in a mirror, so that it would print the right way round. Fifty-two million signs. And almost all of them look like the work of the same hand.",
+     "es": "Y luego, letra a letra, al revés, como en un espejo, para que al imprimir saliera bien. Cincuenta y dos millones de signos. Y casi todos parecen de la misma mano."
+    }
+   ],
+   "image": "g12",
+   "from": [
+    0.9,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "For centuries people have said that there isn't one mistake. There are some. We know, because somebody has had the patience to look for them.",
+     "es": "Durante siglos se ha dicho que no hay ni un error. Alguno hay. Lo sabemos porque alguien ha tenido la paciencia de buscarlos."
+    }
+   ],
+   "image": "g12",
+   "from": [
+    0.93,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.93,
+    0.6,
+    0.4
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "Twelve years later it was finished. More than eighty thousand blocks, carved on both sides. Did it stop the Mongols? No. In 1259 Goryeo made peace, and it became the vassal of a grandson of Genghis Khan.",
+     "es": "Doce años después estaba terminado. Más de ochenta mil bloques, tallados por las dos caras. ¿Paró a los mongoles? No. En 1259, Goryeo firmó la paz, y acabó siendo vasallo de un nieto de Gengis Kan."
+    }
+   ],
+   "image": "g04",
+   "from": [
+    0.6,
+    0.4,
+    1
+   ],
+   "to": [
+    0.7,
+    0.3,
+    0.7
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "But there are kingdoms that met the Mongols, and nothing was left of them. Goryeo bent, and it was still there. With its king, its language, and its books.",
+     "es": "Pero de otros reinos que se cruzaron con los mongoles no quedó nada. Goryeo se dobló, y siguió ahí. Con su rey, su lengua y sus libros."
+    }
+   ],
+   "image": "g13",
+   "from": [
+    0.8,
+    0.33,
+    0.8
+   ],
+   "to": [
+    0.87,
+    0.3,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "And they went on printing. This little book was made in 1377, with letters of metal, one by one. Gutenberg hadn't been born. It is the oldest one in the world that we still have.",
+     "es": "Y siguieron imprimiendo. Este librito es de 1377, y está hecho con letras de metal, sueltas, una por una. Gutenberg no había nacido. Es el más antiguo del mundo que se conserva."
+    }
+   ],
+   "image": "g16",
+   "from": [
+    0.7,
+    0.45,
+    1
+   ],
+   "to": [
+    0.2,
+    0.5,
+    0.8
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "A hundred and eighty francs",
+    "es": "Ciento ochenta francos"
+   },
+   "music": "08_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "In 1911 a jeweller in Paris bought it, for a hundred and eighty francs. It is still there today, in the National Library of France. And in Korea there are people who are still asking for it.",
+     "es": "En 1911 lo compró un joyero de París, por ciento ochenta francos. Hoy sigue allí, en la Biblioteca Nacional de Francia. Y en Corea hay quien lo sigue reclamando."
+    }
+   ],
+   "image": "g16",
+   "from": [
+    0.25,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.22,
+    0.5,
+    0.4
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "The blocks were taken to the mountains, to Haeinsa. The house that they made for them has no glass and no machines. Only windows, of different sizes, so that the air goes round. And under the floor, charcoal, salt and lime, which drink the damp.",
+     "es": "Los bloques se los llevaron a las montañas, a Haeinsa. La casa que les hicieron no tiene cristales ni máquinas. Solo ventanas, de distintos tamaños, para que el aire dé la vuelta. Y debajo del suelo, carbón, sal y cal, que se beben la humedad."
+    }
+   ],
+   "image": "hj2",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.75,
+    0.6
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "The house that breathes",
+    "es": "La casa que respira"
+   },
+   "music": "10_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Around 1970 they built a modern store for them, with all the latest things. They did a test, with a few blocks. They went mouldy. So they left them where they were.",
+     "es": "Hacia 1970 les construyeron un almacén moderno, con todos los adelantos. Hicieron la prueba con unos cuantos bloques. Les salió moho. Así que los dejaron donde estaban."
+    }
+   ],
+   "image": "hj1",
+   "from": [
+    0.45,
+    0.45,
+    1
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.6
+   ],
+   "after": 0.8
+  },
+  {
+   "say": [
+    {
+     "en": "The temple has had seven serious fires. Not one of them has reached the blocks. And so we come to 1951. To the planes.",
+     "es": "El templo ha sufrido siete incendios graves. A los bloques no ha llegado ninguno. Y así llegamos a 1951. A los aviones."
+    }
+   ],
+   "image": "hj4",
+   "from": [
+    0.3,
+    0.45,
+    0.9
+   ],
+   "to": [
+    0.6,
+    0.45,
+    0.7
+   ],
+   "after": 0.6,
+   "chapter": {
+    "en": "Nobody drops anything",
+    "es": "Que nadie suelte nada"
+   },
+   "music": "05_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "The colonel was called Kim Young-hwan. He flew over the temple with his bombs, and he went home with his bombs. In a war, you can be shot for that.",
+     "es": "El coronel se llamaba Kim Young-hwan. Pasó por encima del templo con sus bombas, y se volvió con sus bombas. En una guerra, por eso te pueden fusilar."
+    }
+   ],
+   "image": "hj3",
+   "from": [
+    0.3,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.65,
+    0.4,
+    0.5
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "An American officer demanded an explanation. And one of the Koreans told him, in the English that he had. You know Paris? You know Kyoto? In the other war, those had been spared.",
+     "es": "Un oficial americano exigió explicaciones. Y otro de los coreanos se lo contó, con el inglés que tenía. ¿Tú conocer París? ¿Tú conocer Kioto? En la otra guerra, a esas las habían respetado."
+    }
+   ],
+   "image": "hj2",
+   "from": [
+    0.5,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.52,
+    0.28,
+    0.35
+   ],
+   "after": 1.2,
+   "quote": 1
+  },
+  {
+   "say": [
+    {
+     "en": "Soldiers come, and soldiers go. They would leave the temple one day. The books had no other chance. They had already used it, in 1232.",
+     "es": "Los soldados vienen, y los soldados se van. Algún día saldrían del templo. Los libros no tenían otra oportunidad. Ya la habían gastado en 1232."
+    }
+   ],
+   "image": "hj6",
+   "from": [
+    0.3,
+    0.65,
+    0.8
+   ],
+   "to": [
+    0.45,
+    0.7,
+    0.55
+   ],
+   "after": 0.6
+  },
+  {
+   "say": [
+    {
+     "en": "An army burned it. A king without a country carved it again. And a man, seven hundred years later, looked down, and did nothing.",
+     "es": "Un ejército la quemó. Un rey sin país la volvió a tallar. Y un hombre, setecientos años después, miró hacia abajo, y no hizo nada."
+    }
+   ],
+   "image": "g04",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.75,
+    0.45,
+    0.6
+   ],
+   "after": 1.5,
+   "music": "02_parejo"
+  },
+  {
+   "say": [
+    {
+     "en": "Perhaps it is the best thing that anybody did in that whole war.",
+     "es": "Quizá sea lo mejor que se hizo en toda aquella guerra."
+    }
+   ],
+   "image": "hj3",
+   "from": [
+    0.4,
+    0.55,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "after": 2.5
+  }
+ ]
+}

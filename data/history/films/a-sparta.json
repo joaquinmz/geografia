@@ -203,20 +203,15 @@
    "after": 1
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "Sparta",
-    "Esparta"
-   ],
-   "subtitle": [
-    "A city without walls",
-    "Una ciudad sin murallas"
-   ],
+   "say": [],
+   "title": {
+    "en": "Sparta",
+    "es": "Esparta"
+   },
+   "subtitle": {
+    "en": "A city without walls",
+    "es": "Una ciudad sin murallas"
+   },
    "image": "euro",
    "from": [
     0.6,
@@ -228,7 +223,7 @@
     0.45,
     0.8
    ],
-   "after": 0.6,
+   "after": 4.6,
    "music": "05_intenso"
   },
   {

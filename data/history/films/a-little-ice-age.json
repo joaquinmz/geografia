@@ -133,20 +133,15 @@
    "after": 0.8
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "The Little Ice Age",
-    "La Pequeña Edad de Hielo"
-   ],
-   "subtitle": [
-    "Less than one degree",
-    "Menos de un grado"
-   ],
+   "say": [],
+   "title": {
+    "en": "The Little Ice Age",
+    "es": "La Pequeña Edad de Hielo"
+   },
+   "subtitle": {
+    "en": "Less than one degree",
+    "es": "Menos de un grado"
+   },
    "image": "venne",
    "from": [
     0.5,
@@ -158,7 +153,7 @@
     0.5,
     0.8
    ],
-   "after": 0.6,
+   "after": 4.6,
    "music": "05_intenso"
   },
   {

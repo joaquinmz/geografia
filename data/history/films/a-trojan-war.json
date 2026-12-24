@@ -160,20 +160,15 @@
    "after": 0.8
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "Troy",
-    "Troya"
-   ],
-   "subtitle": [
-    "A history of thieves",
-    "Una historia de ladrones"
-   ],
+   "say": [],
+   "title": {
+    "en": "Troy",
+    "es": "Troya"
+   },
+   "subtitle": {
+    "en": "A history of thieves",
+    "es": "Una historia de ladrones"
+   },
    "image": "burn",
    "from": [
     0.45,
@@ -185,7 +180,7 @@
     0.45,
     0.8
    ],
-   "after": 0.6,
+   "after": 4.6,
    "music": "05_intenso"
   },
   {
