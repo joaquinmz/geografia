@@ -327,8 +327,8 @@
   {
    "say": [
     {
-     "en": "He has just become the leader of a new country. But look at what he is wearing. A white prison cap, with two letters on it. P, G.",
-     "es": "Acaba de convertirse en el líder de un país nuevo. Pero fijaos en lo que lleva puesto. Una gorra blanca de preso, con dos letras. P, G."
+     "en": "He has just become the leader of a new country. And on his head, tonight, he is wearing a white prison cap, with two letters on it. P, G.",
+     "es": "Acaba de convertirse en el líder de un país nuevo. Y en la cabeza, esta noche, lleva una gorra blanca de preso, con dos letras. P, G."
     }
    ],
    "image": "co",
@@ -366,35 +366,16 @@
    "cut": "hit"
   },
   {
-   "say": [
-    {
-     "en": "",
-     "es": ""
-    }
-   ],
-   "title": [
-    "The prison graduates",
-    "Los graduados en la cárcel"
-   ],
-   "subtitle": [
-    "How Africa took back its countries",
-    "Cómo África recuperó sus países"
-   ],
-   "map": {
-    "year": 1960,
-    "from": [
-     10,
-     5,
-     1.6
-    ],
-    "to": [
-     15,
-     3,
-     2
-    ],
-    "clear": 1
+   "say": [],
+   "title": {
+    "en": "The prison graduates",
+    "es": "Los graduados en la cárcel"
    },
-   "after": 0.6,
+   "subtitle": {
+    "en": "How Africa took back its countries",
+    "es": "Cómo África recuperó sus países"
+   },
+   "after": 4.6,
    "music": "05_intenso"
   },
   {
