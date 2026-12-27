@@ -13,7 +13,7 @@ import {
 } from '../lib/geoUtils';
 import { Country, ItemOutcome, QuizMode, RegionScope, SpainSubdivision } from '../types/geo';
 import { COUNTRIES_BY_ID } from '../data/countries';
-import { L } from '../lib/i18n';
+import { L, countryName } from '../lib/i18n';
 
 export interface GlobePinItem {
   id: string;
@@ -34,12 +34,19 @@ interface GlobeViewProps {
   revealedTargetLabel: string | null;
   selectedExploreCountry: Country | null;
   selectedExploreSubdivision: SpainSubdivision | null;
-  cameraTarget: { center: [number, number]; zoom: number; seq: number };
+  /** offset: píxeles que se desplaza el centro cuando un panel tapa parte del mapa. */
+  cameraTarget: { center: [number, number]; zoom: number; seq: number; offset?: [number, number] };
   wrongFlashId: string | null;
   discoveredLabels: { id: string; label: string; coords: [number, number]; outcome: ItemOutcome }[];
   onCountryClick: (countryId: string) => void;
   onSubdivisionClick: (subdivisionId: string) => void;
   onPinClick: (pinId: string) => void;
+}
+
+/** Nombre del país en el idioma elegido. */
+function hoverName(props: { countryId?: string; name?: string } | null): string {
+  const c = COUNTRIES_BY_ID[props?.countryId ?? ''];
+  return c ? countryName(c.name, c.iso2) : props?.name || '';
 }
 
 export const GlobeView: React.FC<GlobeViewProps> = ({
@@ -307,7 +314,15 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
       ];
 
       // 1. Priorizar pines clicables (microestados, Ceuta/Melilla, capitales, ciudades)
-      const pinHits = map.queryRenderedFeatures(bbox, { layers: ['pins-circle', 'pins-halo'] });
+      // Al explorar, un punto pequeño no le quita el toque al país vecino (Andorra a España):
+      // si el dedo cae sobre un país, solo cuenta el punto que esté justo debajo.
+      const onCountry =
+        modeRef.current === 'explore' &&
+        scopeRef.current === 'world' &&
+        map.queryRenderedFeatures(e.point, { layers: ['countries-fill'] }).some((f) => f.properties?.isSovereign);
+      const pinHits = map.queryRenderedFeatures(onCountry ? e.point : bbox, {
+        layers: onCountry ? ['pins-circle'] : ['pins-circle', 'pins-halo'],
+      });
       if (pinHits.length > 0) {
         const pinId = pinHits[0].properties?.itemId;
         if (pinId) {
@@ -372,7 +387,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
       if (countryHits.length > 0 && countryHits[0].properties?.isSovereign) {
         map.getCanvas().style.cursor = modeRef.current === 'cities' ? 'grab' : 'pointer';
         setHoveredName(
-          modeRef.current === 'explore' ? String(countryHits[0].properties?.name || '') : null
+          modeRef.current === 'explore' ? hoverName(countryHits[0].properties) : null
         );
       } else {
         map.getCanvas().style.cursor = 'grab';
@@ -427,6 +442,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
     map.flyTo({
       center: cameraTarget.center,
       zoom: cameraTarget.zoom,
+      offset: cameraTarget.offset ?? [0, 0],
       duration: 1100,
       essential: true,
     });
@@ -737,6 +753,7 @@ export const GlobeView: React.FC<GlobeViewProps> = ({
     map.flyTo({
       center: cameraTarget.center,
       zoom: cameraTarget.zoom,
+      offset: cameraTarget.offset ?? [0, 0],
       duration: 750,
     });
   };

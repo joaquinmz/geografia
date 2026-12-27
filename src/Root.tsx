@@ -1,6 +1,7 @@
 import React, { Suspense, lazy, useState } from 'react';
 import { Loader2 } from 'lucide-react';
 import App from './App';
+import { Atlas } from './components/atlas/Atlas';
 import { HomeMenu, type Screen } from './components/HomeMenu';
 import { SectionSwitch } from './components/SectionSwitch';
 import { useLang } from './lib/i18n';
@@ -25,28 +26,29 @@ function HistoryLoadingFallback() {
 }
 
 export function Root() {
-  // Al entrar, el menú con los tres caminos: Historia, retos de geografía y globo libre.
+  // Al entrar, el menú con los tres caminos: Historia, retos de geografía y Atlas 3D.
   const [screen, setScreen] = useState<Screen>('menu');
-  // Cada vez que se entra en retos o en el globo, la parte de geografía arranca en ese modo.
-  const [launch, setLaunch] = useState<{ kind: 'quiz' | 'globe'; seq: number } | null>(null);
-  const geo = screen === 'quiz' || screen === 'globe';
+  // Cuenta las entradas en los retos: cada una abre el catálogo si no hay partida en curso.
+  const [quizEntries, setQuizEntries] = useState(0);
 
   const open = (s: Exclude<Screen, 'menu'>) => {
-    if (s === 'quiz' || s === 'globe') setLaunch((l) => ({ kind: s, seq: (l?.seq ?? 0) + 1 }));
+    if (s === 'quiz') setQuizEntries((n) => n + 1);
     setScreen(s);
   };
 
   return (
     <div className="relative h-full w-full">
       {/* Geografía sigue montada (solo invisible) para no perder la partida en curso. */}
-      <div className={geo ? 'h-full w-full' : 'invisible absolute inset-0'}>
-        <App launch={launch} />
+      <div className={screen === 'quiz' ? 'h-full w-full' : 'invisible absolute inset-0'}>
+        <App entries={quizEntries} />
       </div>
       {screen === 'history' && (
         <Suspense fallback={<HistoryLoadingFallback />}>
           <HistoryMap />
         </Suspense>
       )}
+      {/* El atlas es una sección aparte: tiene su propio globo y no comparte nada con los retos. */}
+      {screen === 'globe' && <Atlas />}
       {screen === 'menu' ? <HomeMenu onPick={open} /> : <SectionSwitch onHome={() => setScreen('menu')} />}
     </div>
   );

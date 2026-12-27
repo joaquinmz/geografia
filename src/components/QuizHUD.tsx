@@ -78,7 +78,7 @@ export const QuizHUD: React.FC<QuizHUDProps> = ({
       ? L('Capitales', 'Capitals')
       : mode === 'cities'
       ? L('Ciudades', 'Cities')
-      : 'Atlas 3D';
+      : L('Repasar', 'Review');
 
   const promptVerb =
     mode === 'countries'

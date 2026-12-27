@@ -48,7 +48,7 @@ const MODE_OPTIONS: {
   { id: 'countries', label: 'Territorios', labelEn: 'Territories', desc: 'Países, CC. AA. o provincias', descEn: 'Countries, regions or provinces', icon: Flag },
   { id: 'capitals', label: 'Capitales', labelEn: 'Capitals', desc: 'Ubica cada capital', descEn: 'Place every capital', icon: Landmark },
   { id: 'cities', label: 'Ciudades', labelEn: 'Cities', desc: 'Grandes ciudades y pines', descEn: 'Major cities and pins', icon: Building2 },
-  { id: 'explore', label: 'Atlas 3D', labelEn: '3D Atlas', desc: 'Explora el globo libremente', descEn: 'Explore the globe freely', icon: Compass },
+  { id: 'explore', label: 'Repasar', labelEn: 'Review', desc: 'Mira el mapa sin preguntas', descEn: 'Look at the map, no questions', icon: Compass },
 ];
 
 export const QuizCatalog: React.FC<QuizCatalogProps> = ({

@@ -49,7 +49,7 @@ const OPTIONS: Option[] = [
     mascot: 'pinguino',
     eyebrow: { es: 'Exploración libre', en: 'Free exploration' },
     title: { es: 'Atlas 3D', en: '3D Atlas' },
-    blurb: { es: 'Gira el globo a tu ritmo y toca cualquier territorio para consultar su ficha.', en: 'Spin the globe at your own pace and tap any territory to read its facts.' },
+    blurb: { es: 'Gira el globo y toca un país: sus idiomas, cómo está hoy, su historia y un hito.', en: 'Spin the globe and tap a country: its languages, how it is today, its history and a milestone.' },
     accentBar: 'bg-sky-500',
     eyebrowColor: 'text-sky-300',
     hoverBorder: 'hover:border-sky-400/50',

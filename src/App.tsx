@@ -62,11 +62,11 @@ const DEFAULT_REGION =
   REGION_PRESETS.find((r) => r.id === 'es-ccaa') || REGION_PRESETS[0];
 
 interface AppProps {
-  /** Desde el menú de inicio: abrir los tests (catálogo) o el globo libre. */
-  launch?: { kind: 'quiz' | 'globe'; seq: number } | null;
+  /** Veces que se ha entrado desde el menú de inicio. */
+  entries?: number;
 }
 
-export function App({ launch }: AppProps = {}) {
+export function App({ entries = 0 }: AppProps = {}) {
   const lang = useLang();
   const [activeRegion, setActiveRegion] = useState<RegionPreset>(DEFAULT_REGION);
   const [activeCustomQuiz, setActiveCustomQuiz] = useState<CustomQuiz | null>(null);
@@ -260,11 +260,10 @@ export function App({ launch }: AppProps = {}) {
   );
 
   useEffect(() => {
-    if (!launch) return;
-    if (launch.kind === 'globe') startSession(REGION_PRESETS.find((r) => r.id === 'world') || REGION_PRESETS[0], 'explore');
-    else if (mode === 'explore' || quizFinished || queueIds.length === 0) setCatalogOpen(true);
-    // Solo al pulsar en el menú (cambia seq), no cuando cambia la partida.
-  }, [launch?.seq]);
+    if (entries === 0) return;
+    if (mode === 'explore' || quizFinished || queueIds.length === 0) setCatalogOpen(true);
+    // Solo al pulsar en el menú (cambia entries), no cuando cambia la partida.
+  }, [entries]);
 
   useEffect(() => {
     if (mode === 'explore' || !startedAt || quizFinished || catalogOpen) return;
