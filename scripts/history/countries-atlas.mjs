@@ -58,17 +58,41 @@ for (let i = 0; i < ids.length; i += 50) {
 
 const intros = await getExtracts('en', Object.values(byIso).map((c) => c.en));
 
-/** Hechos del año: el texto entero del artículo «2026 in X», sin la lista de cargos ni las fiestas. */
-async function yearEvents(name) {
-  for (const n of [name, `the ${name}`]) {
-    const url = `https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=extracts|info&inprop=url&explaintext=1&titles=${encodeURIComponent(`${YEAR} in ${n}`)}`;
-    const p = Object.values((await getJson(url)).query?.pages ?? {})[0];
-    if (!p?.extract) continue;
-    const events = p.extract.split(/\n(?=== [^=])/).find((s) => /^== Events/.test(s)) ?? '';
-    return { url: p.fullurl, events: events.replace(/^== Events.*\n/, '').trim() };
+/** Del wikitexto a texto corrido: fuera notas, plantillas, archivos y marcas de enlace. */
+function plain(w) {
+  let t = w.replace(/<!--[\s\S]*?-->/g, '').replace(/<ref[^>]*\/>/g, '').replace(/<ref[\s\S]*?<\/ref>/g, '');
+  for (let prev = ''; prev !== t; ) {
+    prev = t;
+    t = t.replace(/\{\{[^{}]*\}\}/g, '');
   }
-  return null;
+  return t
+    .replace(/\[\[(?:File|Image):.*\]\]/g, '')
+    .replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1')
+    .replace(/'{2,}/g, '')
+    .trim();
 }
+
+/** Hechos del año: la sección «Events» de «2026 in X», de 20 en 20 para no saturar a Wikipedia. */
+const events = {};
+const titles = Object.values(byIso).flatMap((c) => [`${YEAR} in ${c.en}`, `${YEAR} in the ${c.en}`]);
+for (let i = 0; i < titles.length; i += 20) {
+  const base = `https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=revisions&rvprop=content&rvslots=main&titles=${encodeURIComponent(titles.slice(i, i + 20).join('|'))}`;
+  let more = '';
+  do {
+    const data = await getJson(base + more);
+    const from = Object.fromEntries((data.query?.redirects ?? []).map((r) => [r.to, r.from]));
+    for (const p of Object.values(data.query?.pages ?? {})) {
+      const text = p.revisions?.[0]?.slots?.main?.['*'];
+      if (!text) continue;
+      const section = text.split(/\n(?===[^=])/).find((s) => /^==\s*Events/.test(s)) ?? '';
+      const entry = { title: p.title, events: plain(section.replace(/^==.*\n/, '')) };
+      events[p.title] = entry;
+      if (from[p.title]) events[from[p.title]] = entry;
+    }
+    more = data.continue ? `&${new URLSearchParams(data.continue)}` : '';
+  } while (more);
+}
+const yearEvents = (name) => events[`${YEAR} in ${name}`] ?? events[`${YEAR} in the ${name}`] ?? null;
 
 for (const [iso, c] of Object.entries(byIso)) {
   const a = intros[c.en];
@@ -81,7 +105,7 @@ for (const [iso, c] of Object.entries(byIso)) {
     headOfState: named(c.state),
     headOfGovernment: named(c.gov),
     wikipedia: a ? { url: a.url, rev: a.rev, intro: a.extract } : null,
-    year: await yearEvents(c.en),
+    year: yearEvents(c.en),
     fetchedAt: new Date().toISOString().slice(0, 10),
   });
 }
