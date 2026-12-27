@@ -26,37 +26,27 @@ const byIso = {};
 for (const r of rows) byIso[r.iso.value] ??= { qid: r.c.value.split('/').pop(), en: r.en.value, es: r.es?.value };
 const missing = isos.filter((i) => !byIso[i]);
 
-/** Quien ocupa hoy el cargo: rango preferido o, si no, las declaraciones sin fecha de fin. */
-function holders(claims = []) {
-  const live = claims.filter((c) => c.rank !== 'deprecated' && !c.qualifiers?.P582 && c.mainsnak.datavalue);
-  const pref = live.filter((c) => c.rank === 'preferred');
-  return (pref.length ? pref : live.slice(-1)).map((c) => ({
-    qid: c.mainsnak.datavalue.value.id,
-    since: c.qualifiers?.P580?.[0]?.datavalue?.value.time?.slice(1, 11) ?? null,
-  }));
-}
-
-const qids = Object.values(byIso).map((c) => c.qid);
-const people = {};
-for (let i = 0; i < qids.length; i += 50) {
-  const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${qids.slice(i, i + 50).join('|')}`;
-  const { entities } = await getJson(url);
-  for (const c of Object.values(byIso)) {
-    const e = entities[c.qid];
-    if (!e) continue;
-    c.state = holders(e.claims.P35);
-    c.gov = holders(e.claims.P6);
-    for (const h of [...c.state, ...c.gov]) people[h.qid] = '';
+/** Quien ocupa hoy el cargo: solo las declaraciones vigentes (wdt: da las de mejor rango) y sin fecha de fin. */
+const holdersQuery = (prop) => `SELECT ?c ?name ?since WHERE {
+  VALUES ?c { ${Object.values(byIso).map((c) => `wd:${c.qid}`).join(' ')} }
+  ?c p:${prop} ?s . ?s a wikibase:BestRank ; ps:${prop} ?h .
+  FILTER NOT EXISTS { ?s pq:P582 ?end }
+  OPTIONAL { ?s pq:P580 ?since }
+  OPTIONAL { ?h rdfs:label ?en FILTER(lang(?en) = "en") }
+  OPTIONAL { ?h rdfs:label ?mul FILTER(lang(?mul) = "mul") }
+  BIND(COALESCE(?en, ?mul) AS ?name)
+}`;
+for (const [key, prop] of [['state', 'P35'], ['gov', 'P6']]) {
+  const res = await getJson(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(holdersQuery(prop))}`);
+  for (const r of res.results.bindings) {
+    const c = Object.values(byIso).find((x) => x.qid === r.c.value.split('/').pop());
+    (c[key] ??= []).push({ name: r.name?.value ?? '?', since: r.since?.value.slice(0, 10) ?? null });
   }
 }
-const ids = Object.keys(people);
-for (let i = 0; i < ids.length; i += 50) {
-  const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=en|mul&ids=${ids.slice(i, i + 50).join('|')}`;
-  const { entities } = await getJson(url);
-  for (const [q, e] of Object.entries(entities)) people[q] = e.labels?.en?.value ?? e.labels?.mul?.value ?? q;
-}
+console.log('Cargos descargados');
 
 const intros = await getExtracts('en', Object.values(byIso).map((c) => c.en));
+console.log('Introducciones descargadas');
 
 /** Del wikitexto a texto corrido: fuera notas, plantillas, archivos y marcas de enlace. */
 function plain(w) {
@@ -96,14 +86,13 @@ const yearEvents = (name) => events[`${YEAR} in ${name}`] ?? events[`${YEAR} in 
 
 for (const [iso, c] of Object.entries(byIso)) {
   const a = intros[c.en];
-  const named = (l) => (l ?? []).map((h) => ({ name: people[h.qid], since: h.since }));
   writeJson(join(ROOT, 'data', 'atlas', 'sources', `${iso}.json`), {
     iso2: iso,
     qid: c.qid,
     titleEn: c.en,
     titleEs: c.es ?? null,
-    headOfState: named(c.state),
-    headOfGovernment: named(c.gov),
+    headOfState: c.state ?? [],
+    headOfGovernment: c.gov ?? [],
     wikipedia: a ? { url: a.url, rev: a.rev, intro: a.extract } : null,
     year: yearEvents(c.en),
     fetchedAt: new Date().toISOString().slice(0, 10),

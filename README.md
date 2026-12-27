@@ -12,7 +12,7 @@ Aplicación web progresiva (PWA) interactiva que combina un **globo terráqueo 3
   - **Historia de la ciencia** (de Eratóstenes a internet).
   - Clases narradas con cámara cinematográfica sobre el globo 3D, flechas de campaña animadas, zonas coloreadas, cifras clave, preguntas interactivas con racha, estrellas, XP y compañero animado.
 - **Globo 3D interactivo (MapLibre GL JS v5):** rotación fluida, zoom vectorial nítido hasta microestados y alternancia entre **Globo 3D** y **Mapa 2D**.
-- **Catálogo de Geografía por continentes y subregiones:** Países, Capitales, Ciudades (+175) y Atlas 3D, más creador de quizzes personalizados.
+- **Catálogo de Geografía por continentes y subregiones:** Países, Capitales, Ciudades (+175) y un modo de repaso sin preguntas, más creador de quizzes personalizados.
 - **Guardado local + sincronización opcional en la nube.**
 
 ---
